@@ -633,7 +633,7 @@ if (kind === 'crawl') {
     process.stdout.write(`  … and ${failures.length - 20} more\n`);
   }
 } else if (kind === 'edges') {
-  // bun run import:fandom edges --type <entity type> [--limit N] [--stage]
+  // bun run import:fandom edges --type <entity type> [--from N] [--limit N] [--stage]
   //
   // Re-mappe des entites DEJA importees et ne fond que leurs
   // RELATIONS.
@@ -660,6 +660,10 @@ if (kind === 'crawl') {
     process.exit(1);
   }
   const limit = Number(opt('limit') ?? '100');
+  // Rang (1 = premiere page du type dans le registre) ou le run
+  // commence : un type de plus de ~800 pages se couvre en plusieurs
+  // runs, et sans lui chaque run relirait les memes premieres pages.
+  const from = Math.max(1, Number(opt('from') ?? '1'));
 
   // `buildMappers` charge lui-meme le registre et les vocabulaires,
   // donc les mappers voient deja les 336 lieux et les 210 fruits — ce
@@ -675,12 +679,11 @@ if (kind === 'crawl') {
 
   // Le registre dit quelle page Fandom porte chaque entite : c'est le
   // seul lien fiable entre un fichier du corpus et sa source.
-  const pages = registry.pages.filter((p) => p.entityId.startsWith(`${entityType}:`)).slice(
-    0,
-    limit,
-  );
+  const ofType = registry.pages.filter((p) => p.entityId.startsWith(`${entityType}:`));
+  const pages = ofType.slice(from - 1, from - 1 + limit);
   process.stdout.write(
-    `${pages.length} page(s) de type \`${entityType}\`, re-lecture pour les aretes…\n`,
+    `${pages.length} page(s) de type \`${entityType}\` sur ${ofType.length}`
+      + ` (rangs ${from} a ${from - 1 + pages.length}), re-lecture pour les aretes…\n`,
   );
 
   let written = 0;
@@ -708,15 +711,17 @@ if (kind === 'crawl') {
     edgesFound += relations.length;
     process.stdout.write(`  ${entry.entityId}: ${relations.length} arete(s)\n`);
     if (!stage) continue;
-    // Les relations seules : une source citee par une propriete que
-    // cette passe ne fond pas n'a pas a exister.
+    // eslint-disable-next-line no-await-in-loop
+    if (!(await addToEntity(entry.entityId, { relations }))) continue;
+    written += 1;
+    // Les relations seules, et seulement si elles ont ete fondues : une
+    // source citee par une propriete que cette passe ne fond pas n'a
+    // pas a exister.
     const cited = citedSourceIds({
       ...mapped,
       entity: { ...mapped.entity, properties: {}, relations },
     });
     for (const sourceId of cited) citedSources.add(sourceId);
-    // eslint-disable-next-line no-await-in-loop
-    if (await addToEntity(entry.entityId, { relations })) written += 1;
   }
 
   if (stage) await stageCitedSources(citedSources);
@@ -946,7 +951,7 @@ if (kind === 'crawl') {
       + '       bun run import:fandom arc-edges [--category <name>…] [--limit N] [--stage]\n'
       + '       bun run import:fandom chapter-render [--from N] [--to N] [--limit N] [--stage]\n'
       + '       bun run import:fandom appearances [--kind chapter|episode] [--from N] [--to N] [--limit N] [--stage]\n'
-      + '       bun run import:fandom edges --type <entity type> [--limit N] [--stage]\n'
+      + '       bun run import:fandom edges --type <entity type> [--from N] [--limit N] [--stage]\n'
       + '       bun run import:fandom render <page…> [--out <dir>]\n'
       + '       bun run import:fandom check-updates\n',
   );

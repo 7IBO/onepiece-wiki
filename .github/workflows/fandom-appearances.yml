@@ -36,7 +36,7 @@ on:
         required: true
         default: 'character'
         type: choice
-        options: ['character', 'devil-fruit', 'organization', 'ship', 'weapon', 'location']
+        options: ['character', 'devil-fruit', 'organization', 'ship', 'location']
       kind:
         description: 'Type de source à parcourir'
         required: true
@@ -44,7 +44,7 @@ on:
         type: choice
         options: ['chapter', 'episode']
       from:
-        description: 'Premier numéro (inclus)'
+        description: 'Premier numéro (inclus) ; pour `edges`, rang de la première page du type'
         required: true
         default: '1'
       to:
@@ -94,12 +94,14 @@ jobs:
         run: |
           bun run import:fandom edges \
             --type "${{ github.event.inputs.type }}" \
+            --from "${{ github.event.inputs.from }}" \
             --limit "${{ github.event.inputs.limit }}" \
             --stage | tee /tmp/edges.log
           {
             echo '### Liens trouvés'
             echo ''
             echo '```'
+            head -1 /tmp/edges.log
             sed -n '/arete(s) trouvee(s)/,$p' /tmp/edges.log | head -40
             echo '```'
           } >> "$GITHUB_STEP_SUMMARY"

@@ -39,7 +39,8 @@ déjà écrites, n'avaient jamais été menées au bout.
   `import/appearances-34503377009` depuis le 10/09, est fusionnée ; le
   reste (chapitres 101 à 1192, épisodes 1 à 1178) a été récolté.
 - `fandom-appearances` lance aussi `import:fandom edges` (entrée
-  `pass: edges`, `type`). Le nom du fichier reste : un
+  `pass: edges`, `type` ; `from` y donne le rang de la première page du
+  type, pour couvrir un type de plus de 800 pages en plusieurs runs). Le nom du fichier reste : un
   `workflow_dispatch` ne part que si le fichier existe sur `main`.
 - La passe `edges` écrit maintenant les sources citées par ses
   relations (`since: databook-card:1049`), comme le crawl : sans elles,
