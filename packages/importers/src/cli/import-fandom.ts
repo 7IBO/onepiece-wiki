@@ -155,6 +155,35 @@ async function addToEntity(entityId: string, fragment: unknown): Promise<boolean
   return true;
 }
 
+/**
+ * Write a stub for every cited source (`databook-card:1049`,
+ * `sbs:volume-90`) the corpus does not hold yet.
+ *
+ * Without it a relation whose `since` cites such a source is a
+ * dangling reference, and `check:references` refuses the corpus.
+ * Written AFTER the entities and never with `--overwrite`: a card
+ * already filled in by hand must not fall back to its stub.
+ */
+async function stageCitedSources(citedSources: ReadonlySet<string>): Promise<void> {
+  if (citedSources.size === 0) return;
+  let written = 0;
+  for (const sourceId of [...citedSources].sort()) {
+    const stub = stubForCitedSource(sourceId);
+    if (stub === null) continue;
+    // eslint-disable-next-line no-await-in-loop
+    const staged = await stageToLocal(buildEmitFiles(stub), {
+      repoRoot: REPO_ROOT,
+      overwrite: false,
+    });
+    written += staged.written.length;
+  }
+  if (written > 0) {
+    process.stdout.write(
+      `  sources citees : ${written} fichier(s) ecrit(s) pour ${citedSources.size} source(s)\n`,
+    );
+  }
+}
+
 /** What the ledger records about one page a run mapped. */
 function importedFrom(
   page: ParsedPage,
@@ -351,27 +380,8 @@ if (kind === 'crawl') {
         + '  Relancer avec les pages manquantes de la chaine (prev/next).\n',
     );
   }
-  // Les sources citees existent, ou la reference est pendante. On les
-  // ecrit APRES les entites, et sans `--overwrite` : une fiche deja
-  // renseignee a la main ne doit pas retomber a son stub.
-  if (stage && citedSources.size > 0) {
-    let written = 0;
-    for (const sourceId of [...citedSources].sort()) {
-      const stub = stubForCitedSource(sourceId);
-      if (stub === null) continue;
-      // eslint-disable-next-line no-await-in-loop
-      const staged = await stageToLocal(buildEmitFiles(stub), {
-        repoRoot: REPO_ROOT,
-        overwrite: false,
-      });
-      written += staged.written.length;
-    }
-    if (written > 0) {
-      process.stdout.write(
-        `  sources citees : ${written} fichier(s) ecrit(s) pour ${citedSources.size} source(s)\n`,
-      );
-    }
-  }
+  // Les sources citees existent, ou la reference est pendante.
+  if (stage) await stageCitedSources(citedSources);
 
   if (collisions.length > 0) {
     process.stdout.write(
@@ -676,6 +686,9 @@ if (kind === 'crawl') {
   let written = 0;
   let edgesFound = 0;
   const failures: string[] = [];
+  // Les sources que les aretes citent (`since: databook-card:1049`) :
+  // sans leur stub, la reference est pendante (charlotte-smoothie, 1/12).
+  const citedSources = new Set<string>();
   for (const entry of pages) {
     let page: ParsedPage;
     try {
@@ -695,9 +708,18 @@ if (kind === 'crawl') {
     edgesFound += relations.length;
     process.stdout.write(`  ${entry.entityId}: ${relations.length} arete(s)\n`);
     if (!stage) continue;
+    // Les relations seules : une source citee par une propriete que
+    // cette passe ne fond pas n'a pas a exister.
+    const cited = citedSourceIds({
+      ...mapped,
+      entity: { ...mapped.entity, properties: {}, relations },
+    });
+    for (const sourceId of cited) citedSources.add(sourceId);
     // eslint-disable-next-line no-await-in-loop
     if (await addToEntity(entry.entityId, { relations })) written += 1;
   }
+
+  if (stage) await stageCitedSources(citedSources);
 
   process.stdout.write(`\n${edgesFound} arete(s) trouvee(s).\n`);
   if (failures.length > 0) {
