@@ -437,7 +437,8 @@ CI job's "Shared checks" step.
 - **`check:dashes`**: no long dash used as a pause in the Markdown files.
   A sentence takes a colon, a comma, a period or parentheses. Quotes, code
   spans and fenced blocks are not read; an en dash between two numbers is
-  a range and stays. React Doctor's vendored skill keeps its own text.
+  a range and stays. React Doctor's vendored skill and the wiki's content
+  under `data/` keep their own text.
 - **`check:copy`**: no hype word, filler adverb, stock phrase, emoji or
   pause dash in the public wiki's texts (`apps/web` components and
   routes). The docs come later, once their filler adverbs are cut.
@@ -450,9 +451,10 @@ CI job's "Shared checks" step.
 - **`scripts/commit-message.ts`**, in the `commit-msg` hook next to
   commitlint: no credit to an AI assistant, no pause dash, a blank line
   after the header. In CI it checks the branch (a Linear `gitBranchName`,
-  or a branch the dashboard or the import workflows open), and the title,
-  body and commits of the PR. The robots' PRs quote data, so theirs are
-  checked for credits only. CI does not check the title as a Conventional
+  or a branch the dashboard or the import workflows open, a contributor's
+  fork being exempt), and the title, body and commits of the PR. The
+  robots' and the forks' PRs are checked for credits only: they quote
+  data. CI does not check the title as a Conventional
   header: `pr-area-label.yml` prefixes it with `[DEV]` or `[DATA]`, and the
   squash title is given by hand without that prefix.
 

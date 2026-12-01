@@ -53,15 +53,21 @@ jobs:
           TITLE: ${{ github.event.pull_request.title }}
           BODY: ${{ github.event.pull_request.body }}
           BRANCH: ${{ github.head_ref }}
+          FORK: ${{ github.event.pull_request.head.repo.fork }}
           BASE: ${{ github.event.pull_request.base.sha }}
           HEAD: ${{ github.event.pull_request.head.sha }}
         run: |
           status=0
-          bun scripts/commit-message.ts --branch "$BRANCH" || status=1
-          case "$BRANCH" in
-            */thi-*) mode=--body ;;
-            *) mode=--credits ;;
-          esac
+          # A contributor's fork has no Linear branch: credits only.
+          if [ "$FORK" = "true" ]; then
+            mode=--credits
+          else
+            bun scripts/commit-message.ts --branch "$BRANCH" || status=1
+            case "$BRANCH" in
+              */thi-*) mode=--body ;;
+              *) mode=--credits ;;
+            esac
+          fi
           printf '%s' "$TITLE" > "$RUNNER_TEMP/title.txt"
           bun scripts/commit-message.ts "$mode" "$RUNNER_TEMP/title.txt" || { echo "in the title"; status=1; }
           printf '%s' "$BODY" > "$RUNNER_TEMP/body.md"

@@ -8207,15 +8207,15 @@ work.
 ## Template for new entries
 
 ```
-## ADR-XXX — Title
+## ADR-XXX: Title
 
 **Date**: YYYY-MM-DD
 
 **Context**: What's the situation that requires a decision?
 
 **Options**:
-- A — Description
-- B — Description
+- A: Description
+- B: Description
 
 **Choice**: A.
 

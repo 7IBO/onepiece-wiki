@@ -16,8 +16,9 @@ import { readFileSync } from 'node:fs';
 import { pauseLines } from './pause-dash';
 
 // Adapt to the repository: texts copied from another project keep their
-// author's punctuation (React Doctor's skill, installed by its CLI).
-const VENDORED = [':!.agents/**', ':!.claude/skills/react-doctor/**'];
+// author's punctuation (React Doctor's skill, installed by its CLI), and
+// the wiki's content (data/, contributors' narratives) is not our prose.
+const VENDORED = [':!.agents/**', ':!.claude/skills/react-doctor/**', ':!data/**'];
 
 if (import.meta.main) {
   const files = execFileSync('git', ['ls-files', '-z', '*.md', '*.mdx', ...VENDORED], {
