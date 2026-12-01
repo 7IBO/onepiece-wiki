@@ -30,6 +30,9 @@ import { type Locale, t } from '../lib/chrome';
 // server-fn compiler strips it from the browser bundle.
 import { parseProgressCookie } from '../../server/progress';
 import appCss from '../styles.css?url';
+// The same hashed file `styles.css` points at, so the preload is the
+// download the stylesheet would have started later, not a second one.
+import interLatin from '@fontsource-variable/inter/files/inter-latin-wght-normal.woff2?url';
 
 export const LOCALE_COOKIE = 'web_locale';
 const PROGRESS_COOKIE = 'web_progress';
@@ -128,6 +131,14 @@ export const Route = createRootRoute({
     ],
     links: [
       { rel: 'icon', href: '/favicon.svg', type: 'image/svg+xml' },
+      // The home subtitle, the LCP element, is set in Inter.
+      {
+        rel: 'preload',
+        href: interLatin,
+        as: 'font',
+        type: 'font/woff2',
+        crossOrigin: 'anonymous',
+      },
       { rel: 'stylesheet', href: appCss },
     ],
   }),

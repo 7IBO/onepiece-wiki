@@ -134,6 +134,33 @@ presentation-layer contract is ADR-091, and the spoiler semantics are
 - No business logic in components: view-models are computed in
   `apps/web/server/views.ts` (server), components render them.
 
+## Cache (ADR-135)
+
+Every page is rendered from cookies (`web_locale`, `web_progress`,
+`web_progress_seen`), so the CDN keeps none of them, with one
+exception: **the home page requested without any cookie** goes out as
+`public, max-age=0, s-maxage=86400, stale-while-revalidate=604800`,
+`Vary: Cookie, Accept-Language`. That render is the protected state
+(titles withheld), the same for every first-time visitor of a given
+language. A home page requested with a cookie is `private, no-cache`.
+Entity pages are never shared: without a cookie they are unfiltered.
+
+The rule is `server/cache-policy.ts`; `src/start.ts` applies it.
+
+Check on a preview or production deployment, never assumed from a local
+run:
+
+```sh
+curl -s -o /dev/null -D - https://<host>/ | grep -iE "cache-control|x-vercel-cache|age|vary"
+# twice: the second answer must say HIT
+curl -s -o /dev/null -D - -H 'cookie: web_progress={"manga":100}' https://<host>/ | grep -iE "cache-control|x-vercel-cache"
+# must say private and MISS, every time
+```
+
+Fonts: Inter's latin file is preloaded from `__root.tsx` (the home
+subtitle, the LCP element, is set in Inter), and `Inter Fallback`
+(Arial sized to Inter's metrics) holds the same box until it arrives.
+
 ## Spoiler gating (the "non-spoil" part)
 
 The user's progression is a multi-dimensional cursor

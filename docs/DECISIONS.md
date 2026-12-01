@@ -8161,6 +8161,54 @@ numéro.
   plutôt que d'y figurer sans intervalle ; les arcs d'anime (filler,
   cover story) n'appartiennent à aucune saga et sont absents des deux.
 
+## ADR-135 : Le CDN garde l'accueil sans cookie, et rien d'autre
+
+**Date**: 2026-12-01
+
+**Context**: Chaque page publique lit `web_locale`, `web_progress` et
+`web_progress_seen` dans `__root.tsx`. Vercel ne peut donc rien garder
+(`public, max-age=0`, `X-Vercel-Cache: MISS`) : l'accueil se rend à
+chaque visite, depuis `iad1`. Relevé du 27/11 : LCP 2,58 s
+sur téléphone pour un budget de 2,5 s (`code/perfs.md` du socle).
+
+**Options**:
+
+- A : rendre toutes les pages sans cookie et calculer la partie
+  personnelle côté client. Rejetée pour l'instant : la promesse
+  anti-spoil repose sur un rendu déjà filtré au premier affichage
+  (aucun spoiler ne doit clignoter), et le contenu de l'accueil d'un
+  lecteur arriverait après coup. C'est une refonte, pas une correction.
+- B : partager toute page sans cookie, `Vary: Cookie`. Rejetée : sur
+  une fiche, « sans cookie » veut dire « sans filtre ». Si le CDN
+  confondait deux clés, il servirait la fiche complète à un lecteur
+  protégé.
+- C : **partager l'accueil sans cookie seulement**, `Vary: Cookie,
+  Accept-Language`, `s-maxage` d'un jour. Toute requête qui porte un
+  cookie reste `private, no-cache`.
+
+**Choice**: C.
+
+**Rationale**: Sans cookie, l'accueil est déjà l'état protégé (titres
+masqués, rien au-delà des sorties publiques). C'est la page que voit
+tout nouveau visiteur, celle que mesurent Lighthouse et les moteurs.
+Une erreur de clé du CDN y montrerait l'état protégé à un lecteur, pas
+une fiche au-delà de sa position.
+
+**Consequences**:
+
+- La règle vit dans `apps/web/server/cache-policy.ts`, appliquée par
+  le middleware de requête de `src/start.ts`. « Pas d'en-tête Cookie du
+  tout » plutôt que « aucun de nos trois cookies » : un cookie ajouté
+  plus tard ne peut pas s'y glisser par oubli.
+- Le contenu ne change qu'au build, et Vercel jette le cache d'un
+  déploiement avec lui : un jour de `s-maxage` ne sert jamais une
+  donnée périmée d'un build à l'autre.
+- `Vary: Cookie` sur Vercel ne se vérifie pas en local. Avant la
+  production, une prévisualisation se teste au curl (`WEB_APP.md`,
+  « Cache »).
+- Les fiches restent rendues à chaque visite. Les servir du cache
+  demande l'option A, un chantier à part.
+
 ## Template for new entries
 
 ```

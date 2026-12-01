@@ -42,8 +42,25 @@
  * - Type: Archivo Variable, expanded and heavy, is the branded
  *   display voice; Inter carries data and UI.
  */
+/*
+ * Fallback face sized to Inter. The home subtitle is the LCP element:
+ * painted first in Arial, it grew when Inter arrived, and that second
+ * paint became the LCP. Arial (or Liberation Sans, same metrics) scaled
+ * to Inter fills the same box, so the font swap moves nothing.
+ * Values from `next/font` for Inter. Android has none of these faces
+ * and keeps its system font unadjusted.
+ */
+@font-face {
+  font-family: 'Inter Fallback';
+  src: local('Arial'), local('Liberation Sans'), local('Helvetica');
+  ascent-override: 90.44%;
+  descent-override: 22.52%;
+  line-gap-override: 0%;
+  size-adjust: 107.12%;
+}
+
 @theme {
-  --font-sans: 'Inter Variable', ui-sans-serif, system-ui, sans-serif;
+  --font-sans: 'Inter Variable', 'Inter Fallback', ui-sans-serif, system-ui, sans-serif;
   --font-display: 'Archivo Variable', ui-sans-serif, system-ui, sans-serif;
 
   /* Encre neutre. Le fond ne porte plus de teinte : c'est l'illustration
