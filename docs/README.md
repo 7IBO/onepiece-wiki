@@ -24,6 +24,7 @@ ADR log for decisions — docs describe; the schema files decide.
 | [ROADMAP.md](ROADMAP.md)                               | Phases and current state.                                                                                                                                               |
 | [STATE.md](STATE.md)                                   | Living handoff: where things stand, open threads — read to resume.                                                                                                      |
 | [DATA_EXPANSION_PLAN.md](DATA_EXPANSION_PLAN.md)       | Fandom-informed plan to expand the model (executing cluster by cluster).                                                                                                |
+| [REFONTE.md](REFONTE.md)                               | Public site redesign: direction and the quality conditions every `apps/web` PR meets.                                                                                   |
 
 ## Quick "where do I…?"
 
@@ -32,4 +33,5 @@ ADR log for decisions — docs describe; the schema files decide.
 - **Understand spoilers / false beliefs / reveals** → `EPISTEMIC_MODEL.md`.
 - **Understand the build artifact / SDK reads** → `BUILD_PIPELINE.md`.
 - **Resume mid-stream work** → `STATE.md`.
+- **Change a public page** → `REFONTE.md` (direction, quality conditions).
 - **See why a decision was made** → `DECISIONS.md` (search the ADR).
