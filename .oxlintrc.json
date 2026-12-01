@@ -23,5 +23,16 @@
     ".turbo",
     "packages/schemas/generated",
     "data"
+  ],
+  "overrides": [
+    {
+      "files": [
+        "scripts/check-*.ts",
+        "scripts/commit-message.ts"
+      ],
+      "rules": {
+        "no-console": "off"
+      }
+    }
   ]
 }

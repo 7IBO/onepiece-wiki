@@ -40,9 +40,15 @@ jobs:
       - name: Install dependencies
         run: bun install --frozen-lockfile
 
-      # No credit to an AI assistant in the title, body, branch or commits
-      # (7IBO/socle, rule 1). Values go through env, never inline.
-      - name: Attribution check
+      # No credit to an AI assistant and no dash used as a pause in the
+      # title, the body or the commits, and a branch named after its Linear
+      # issue or opened by the wiki's own robots (7IBO/socle, rule 1;
+      # docs/CONVENTIONS.md, Shared checks). The title and the commits get
+      # the body's rules only: the dashboard's and the importers' PRs are
+      # not Conventional Commits, and they quote data, whose punctuation is
+      # the source's, so theirs are checked for credits only. Values go
+      # through env, never inline.
+      - name: Commit and pull request conventions
         env:
           TITLE: ${{ github.event.pull_request.title }}
           BODY: ${{ github.event.pull_request.body }}
@@ -50,14 +56,19 @@ jobs:
           BASE: ${{ github.event.pull_request.base.sha }}
           HEAD: ${{ github.event.pull_request.head.sha }}
         run: |
-          bun scripts/check-attribution.ts --text "$TITLE"
-          bun scripts/check-attribution.ts --branch "$BRANCH"
-          printf '%s' "$BODY" > "$RUNNER_TEMP/body.md"
-          bun scripts/check-attribution.ts "$RUNNER_TEMP/body.md"
           status=0
-          for sha in $(git rev-list "$BASE..$HEAD"); do
+          bun scripts/commit-message.ts --branch "$BRANCH" || status=1
+          case "$BRANCH" in
+            */thi-*) mode=--body ;;
+            *) mode=--credits ;;
+          esac
+          printf '%s' "$TITLE" > "$RUNNER_TEMP/title.txt"
+          bun scripts/commit-message.ts "$mode" "$RUNNER_TEMP/title.txt" || { echo "in the title"; status=1; }
+          printf '%s' "$BODY" > "$RUNNER_TEMP/body.md"
+          bun scripts/commit-message.ts "$mode" "$RUNNER_TEMP/body.md" || { echo "in the body"; status=1; }
+          for sha in $(git rev-list --no-merges "$BASE..$HEAD"); do
             git log -1 --format=%B "$sha" > "$RUNNER_TEMP/message.txt"
-            bun scripts/check-attribution.ts "$RUNNER_TEMP/message.txt" || { echo "in commit $sha"; status=1; }
+            bun scripts/commit-message.ts "$mode" "$RUNNER_TEMP/message.txt" || { echo "in commit $sha"; status=1; }
           done
           exit $status
 
@@ -69,6 +80,16 @@ jobs:
 
       - name: Dead-code check (knip)
         run: bun run knip
+
+      # The shared checks (7IBO/socle, outils/scripts): no Linear id in a
+      # file, no dash used as a pause in the docs, no hype in the public
+      # wiki's texts, no file or comment block past its length.
+      - name: Shared checks
+        run: |
+          bun run check:ids
+          bun run check:dashes
+          bun run check:copy
+          bun run check:quality
 
       - name: Schema check
         run: bun run schema:check
