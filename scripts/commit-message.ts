@@ -1,12 +1,8 @@
 #!/usr/bin/env bun
-// The commit and pull request conventions (docs/CONVENTIONS.md, Shared checks): a
-// Conventional Commits header in English, a branch named after its Linear
-// issue, no dash used as a pause in a message or a title, and no line that
-// credits an AI assistant. No dependency but the dash rule
-// (./pause-dash.ts), so that the same rules run in the commit-msg hook
-// (lefthook.yml) and in CI, where the pull request's title becomes
-// the squash commit.
-//
+// The commit and pull request conventions (docs/CONVENTIONS.md, Shared
+// checks): a Conventional header, a branch named after its Linear issue,
+// no pause dash, no credit to an AI assistant. Run by the commit-msg hook
+// (lefthook.yml) and by CI.
 //   bun scripts/commit-message.ts <file>        a commit message (the hook)
 //   bun scripts/commit-message.ts --title "…"   a pull request's title
 //   bun scripts/commit-message.ts --branch "…"  a branch name
@@ -40,7 +36,7 @@ const MAX_COMMIT_HEADER = 100;
 const MAX_TITLE = 100;
 
 const HEADER = new RegExp(
-  `^(${TYPES.join('|')})(\\([a-z0-9][a-z0-9/,-]*\\))?(!)?: (\\S.*)$`,
+  `^(${TYPES.join('|')})(\\([a-z0-9][a-z0-9/,+-]*\\))?(!)?: (\\S.*)$`,
 );
 
 /** Headers git or GitHub write themselves: kept as they are. */
@@ -83,7 +79,8 @@ const BRANCH = /^(revert-\d+-)?[a-z0-9-]+\/thi-\d+-[a-z0-9_-]+$/;
  * The branches the wiki's own robots open: the dashboard's save flow
  * (packages/github-client) and the Fandom import workflows.
  */
-const ROBOT_BRANCH = /^(create|edit|narrative|cast|incoming|import|audit)\/[a-z0-9._/-]+$/;
+const ROBOT_BRANCH =
+  /^(revert-\d+-)?(create|edit|narrative|cast|incoming|import|audit)\/[a-z0-9._/-]+$/;
 /** A squash title ends with its issue, as in `(THI-NN)`. */
 const TITLE_ISSUE: RegExp | null = /\(THI-\d+\)$/;
 

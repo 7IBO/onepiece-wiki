@@ -40,6 +40,7 @@ describe('commit message', () => {
   test('an unknown type, a period, a long header', () => {
     expect(checkCommitMessage('feature: add search')).toHaveLength(1);
     expect(checkCommitMessage('data(onepiece): add chapter 1100')).toEqual([]);
+    expect(checkCommitMessage('feat(data+web): show the arcs')).toEqual([]);
     expect(checkCommitMessage('feat: add search.')).toHaveLength(1);
     expect(checkCommitMessage(`feat: ${'a'.repeat(100)}`)).toHaveLength(1);
   });
@@ -205,6 +206,7 @@ describe('branch', () => {
   test('the branches the dashboard and the import workflows open', () => {
     expect(checkBranch('edit/character-monkey-d-luffy/1764600000')).toEqual([]);
     expect(checkBranch('import/fandom-33134143443')).toEqual([]);
+    expect(checkBranch('revert-170-import/chapter-render-33134615739')).toEqual([]);
     expect(checkBranch('audit/fandom-structure-33134143443')).toEqual([]);
   });
 

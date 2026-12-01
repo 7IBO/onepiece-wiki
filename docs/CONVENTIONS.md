@@ -452,7 +452,9 @@ CI job's "Shared checks" step.
   after the header. In CI it checks the branch (a Linear `gitBranchName`,
   or a branch the dashboard or the import workflows open), and the title,
   body and commits of the PR. The robots' PRs quote data, so theirs are
-  checked for credits only.
+  checked for credits only. CI does not check the title as a Conventional
+  header: `pr-area-label.yml` prefixes it with `[DEV]` or `[DATA]`, and the
+  squash title is given by hand without that prefix.
 
 React Doctor no longer runs as a second CI job (one job per PR, to keep
 the shared minutes): run `bun run doctor` in the session before a PR that
