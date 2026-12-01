@@ -1,5 +1,5 @@
 /**
- * Which document responses the CDN may share (THI-2361, ADR-134).
+ * Which document responses the CDN may share (ADR-134).
  *
  * The public app renders every page from cookies: `web_locale`, the
  * spoiler cursor `web_progress`, the banner flag `web_progress_seen`.

@@ -131,7 +131,7 @@ export const Route = createRootRoute({
     ],
     links: [
       { rel: 'icon', href: '/favicon.svg', type: 'image/svg+xml' },
-      // The home subtitle, the LCP element, is set in Inter (THI-2361).
+      // The home subtitle, the LCP element, is set in Inter.
       {
         rel: 'preload',
         href: interLatin,

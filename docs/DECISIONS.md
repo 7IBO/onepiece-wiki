@@ -8168,7 +8168,7 @@ numéro.
 **Context**: Chaque page publique lit `web_locale`, `web_progress` et
 `web_progress_seen` dans `__root.tsx`. Vercel ne peut donc rien garder
 (`public, max-age=0`, `X-Vercel-Cache: MISS`) : l'accueil se rend à
-chaque visite, depuis `iad1`. Relevé du 27/11 (THI-2361) : LCP 2,58 s
+chaque visite, depuis `iad1`. Relevé du 27/11 : LCP 2,58 s
 sur téléphone pour un budget de 2,5 s (`code/perfs.md` du socle).
 
 **Options**:

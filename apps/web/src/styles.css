@@ -43,12 +43,12 @@
  *   display voice; Inter carries data and UI.
  */
 /*
- * Police de secours calee sur Inter (THI-2361). Le sous-titre de
- * l'accueil est l'element du LCP : peint d'abord en Arial, il
- * grandissait a l'arrivee d'Inter, et ce second rendu redevenait le LCP.
- * Arial (ou Liberation Sans, de memes metriques) a la taille d'Inter
- * occupe la meme boite : l'echange de police ne deplace plus rien.
- * Valeurs reprises de `next/font` pour Inter.
+ * Fallback face sized to Inter. The home subtitle is the LCP element:
+ * painted first in Arial, it grew when Inter arrived, and that second
+ * paint became the LCP. Arial (or Liberation Sans, same metrics) scaled
+ * to Inter fills the same box, so the font swap moves nothing.
+ * Values from `next/font` for Inter. Android has none of these faces
+ * and keeps its system font unadjusted.
  */
 @font-face {
   font-family: 'Inter Fallback';

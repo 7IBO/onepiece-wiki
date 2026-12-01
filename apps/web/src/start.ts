@@ -2,8 +2,12 @@
  * TanStack Start instance — one request middleware that stamps the
  * cache headers of document responses. The decision (which page, which
  * header) lives in `server/cache-policy.ts`; this file only applies it.
+ *
+ * Declaring an instance replaces Start's default request middleware,
+ * which is the CSRF check on server functions. It is restated here,
+ * with the library's own default filter, so it is not lost.
  */
-import { createMiddleware, createStart } from '@tanstack/react-start';
+import { createCsrfMiddleware, createMiddleware, createStart } from '@tanstack/react-start';
 import { documentCacheHeaders } from '../server/cache-policy';
 
 const documentCache = createMiddleware({ type: 'request' }).server(
@@ -25,5 +29,8 @@ const documentCache = createMiddleware({ type: 'request' }).server(
 );
 
 export const startInstance = createStart(() => ({
-  requestMiddleware: [documentCache],
+  requestMiddleware: [
+    createCsrfMiddleware({ filter: (ctx) => ctx.handlerType === 'serverFn' }),
+    documentCache,
+  ],
 }));

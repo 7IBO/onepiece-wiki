@@ -1,6 +1,6 @@
 /**
  * The CDN shares the cookie-less home page and nothing else
- * (THI-2361, ADR-134). The failure this guards against is a spoiler:
+ * (ADR-134). The failure this guards against is a spoiler:
  * a shared copy of a page rendered for one reader served to another.
  */
 import { describe, expect, test } from 'bun:test';
