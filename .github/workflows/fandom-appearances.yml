@@ -14,10 +14,29 @@
 # Passe à ARÊTES SEULES : `addToEntity` → `mergeEntity`. Les propriétés
 # des sources ne sont jamais touchées, et un second passage sur le même
 # intervalle n'écrit rien.
+#
+# `pass: edges` lance l'autre passe à arêtes seules, `import:fandom edges` :
+# elle relit les pages d'un type déjà importé et ne fond que ses relations
+# (équipage, fruit mangé, origine…), tombées à l'import faute de cible.
+# Écrite en septembre, elle n'avait aucun workflow (audit du 29/11).
+# Le nom du fichier reste : un `workflow_dispatch` ne se lance que si le
+# fichier existe déjà sur `main`.
 name: fandom-appearances
 on:
   workflow_dispatch:
     inputs:
+      pass:
+        description: 'Passe à lancer : apparitions par chapitre, ou liens d''un type'
+        required: true
+        default: 'appearances'
+        type: choice
+        options: ['appearances', 'edges']
+      type:
+        description: 'Pour `edges` seulement : le type à relire'
+        required: true
+        default: 'character'
+        type: choice
+        options: ['character', 'devil-fruit', 'organization', 'ship', 'weapon', 'location']
       kind:
         description: 'Type de source à parcourir'
         required: true
@@ -34,7 +53,7 @@ on:
         default: '200'
       limit:
         description: >-
-          Plafond de pages pour ce run. Une requête rendue par source,
+          Plafond de pages pour ce run. Une requête par page,
           ~1 s chacune : 800 tient dans le timeout, 1200 non.
         required: true
         default: '400'
@@ -54,6 +73,7 @@ jobs:
       - run: bun run schema:generate
 
       - name: Lire les apparitions et fondre les arêtes
+        if: github.event.inputs.pass == 'appearances'
         run: |
           bun run import:fandom appearances \
             --kind "${{ github.event.inputs.kind }}" \
@@ -69,6 +89,21 @@ jobs:
             echo '```'
           } >> "$GITHUB_STEP_SUMMARY"
 
+      - name: Relire un type et fondre ses liens
+        if: github.event.inputs.pass == 'edges'
+        run: |
+          bun run import:fandom edges \
+            --type "${{ github.event.inputs.type }}" \
+            --limit "${{ github.event.inputs.limit }}" \
+            --stage | tee /tmp/edges.log
+          {
+            echo '### Liens trouvés'
+            echo ''
+            echo '```'
+            sed -n '/arete(s) trouvee(s)/,$p' /tmp/edges.log | head -40
+            echo '```'
+          } >> "$GITHUB_STEP_SUMMARY"
+
       # Même ordre que `fandom-import`, et pour la même raison : la
       # récolte est l'artefact cher et irrejouable, elle atteint une
       # branche AVANT qu'on la juge.
@@ -80,12 +115,18 @@ jobs:
             echo "pushed=false" >> "$GITHUB_OUTPUT"
             exit 0
           fi
-          branch="import/appearances-${{ github.run_id }}"
+          if [ "${{ github.event.inputs.pass }}" = "edges" ]; then
+            branch="import/edges-${{ github.event.inputs.type }}-${{ github.run_id }}"
+            what="liens ${{ github.event.inputs.type }}"
+          else
+            branch="import/appearances-${{ github.run_id }}"
+            what="apparitions ${{ github.event.inputs.kind }} ${{ github.event.inputs.from }}-${{ github.event.inputs.to }}"
+          fi
           git config user.name "fandom-importer[bot]"
           git config user.email "noreply@one-piece.wiki"
           git checkout -b "$branch"
           git add data/
-          git commit -m "data(import): apparitions ${{ github.event.inputs.kind }} ${{ github.event.inputs.from }}-${{ github.event.inputs.to }} (run ${{ github.run_id }})"
+          git commit -m "data(import): $what (run ${{ github.run_id }})"
           git push -u origin "$branch"
           echo "pushed=true" >> "$GITHUB_OUTPUT"
           echo "branch=$branch" >> "$GITHUB_OUTPUT"
