@@ -8161,7 +8161,7 @@ numéro.
   plutôt que d'y figurer sans intervalle ; les arcs d'anime (filler,
   cover story) n'appartiennent à aucune saga et sont absents des deux.
 
-## ADR-136 : Le CDN garde l'accueil sans cookie, et rien d'autre
+## ADR-135 : Le CDN garde l'accueil sans cookie, et rien d'autre
 
 **Date**: 2026-12-01
 

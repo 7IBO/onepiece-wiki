@@ -134,7 +134,7 @@ presentation-layer contract is ADR-091, and the spoiler semantics are
 - No business logic in components: view-models are computed in
   `apps/web/server/views.ts` (server), components render them.
 
-## Cache (ADR-136)
+## Cache (ADR-135)
 
 Every page is rendered from cookies (`web_locale`, `web_progress`,
 `web_progress_seen`), so the CDN keeps none of them, with one

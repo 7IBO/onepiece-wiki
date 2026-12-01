@@ -1,5 +1,5 @@
 /**
- * Which document responses the CDN may share (ADR-136). Every page
+ * Which document responses the CDN may share (ADR-135). Every page
  * renders from cookies, so none could be shared.
  * The one exception is the home page requested with no Cookie header at
  * all: that is the protected state (release titles withheld), the same
