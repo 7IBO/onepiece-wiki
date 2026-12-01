@@ -34,6 +34,14 @@
     {
       "type": "adapted-by",
       "target": "anime-episode:113"
+    },
+    {
+      "type": "features",
+      "target": "character:chaka"
+    },
+    {
+      "type": "features",
+      "target": "character:bentham"
     }
   ],
   "slug_history": [

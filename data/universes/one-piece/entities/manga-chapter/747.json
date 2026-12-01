@@ -38,6 +38,30 @@
     {
       "type": "adapted-by",
       "target": "anime-episode:683"
+    },
+    {
+      "type": "features",
+      "target": "character:monkey-d-luffy"
+    },
+    {
+      "type": "features",
+      "target": "character:bartolomeo"
+    },
+    {
+      "type": "features",
+      "target": "character:baby-5"
+    },
+    {
+      "type": "features",
+      "target": "character:bastille"
+    },
+    {
+      "type": "features",
+      "target": "character:qing-jiao-chin-jao"
+    },
+    {
+      "type": "features",
+      "target": "character:boo"
     }
   ],
   "slug_history": [

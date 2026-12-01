@@ -30,6 +30,17 @@
     {
       "type": "adapted-by",
       "target": "anime-episode:357"
+    },
+    {
+      "type": "features",
+      "target": "character:absalom"
+    },
+    {
+      "type": "features",
+      "target": "character:cosmo",
+      "qualifiers": {
+        "appearance_type": "cover_story"
+      }
     }
   ],
   "slug_history": [

@@ -38,6 +38,14 @@
     {
       "type": "adapted-by",
       "target": "anime-episode:163"
+    },
+    {
+      "type": "features",
+      "target": "character:braham"
+    },
+    {
+      "type": "features",
+      "target": "character:aisa"
     }
   ],
   "slug_history": [

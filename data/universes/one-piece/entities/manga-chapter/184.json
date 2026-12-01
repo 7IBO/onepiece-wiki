@@ -34,6 +34,10 @@
     {
       "type": "adapted-by",
       "target": "anime-episode:114"
+    },
+    {
+      "type": "features",
+      "target": "character:babe"
     }
   ],
   "slug_history": [

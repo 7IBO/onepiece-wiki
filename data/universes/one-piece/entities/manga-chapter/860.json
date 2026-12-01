@@ -34,6 +34,50 @@
     {
       "type": "adapted-by",
       "target": "anime-episode:830"
+    },
+    {
+      "type": "features",
+      "target": "character:aladdin"
+    },
+    {
+      "type": "features",
+      "target": "character:charlotte-praline"
+    },
+    {
+      "type": "features",
+      "target": "character:capone-bege"
+    },
+    {
+      "type": "features",
+      "target": "character:charlotte-smoothie"
+    },
+    {
+      "type": "features",
+      "target": "character:charlotte-katakuri"
+    },
+    {
+      "type": "features",
+      "target": "character:charlotte-perospero-charlotte-perosperaw"
+    },
+    {
+      "type": "features",
+      "target": "character:charlotte-bassquarte"
+    },
+    {
+      "type": "features",
+      "target": "character:charlotte-compote"
+    },
+    {
+      "type": "features",
+      "target": "character:charlotte-angel"
+    },
+    {
+      "type": "features",
+      "target": "character:charlotte-cinnamon"
+    },
+    {
+      "type": "features",
+      "target": "character:charlotte-poire"
     }
   ],
   "slug_history": [

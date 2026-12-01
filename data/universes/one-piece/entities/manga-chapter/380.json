@@ -30,6 +30,17 @@
     {
       "type": "adapted-by",
       "target": "anime-episode:267"
+    },
+    {
+      "type": "features",
+      "target": "character:fullbody",
+      "qualifiers": {
+        "appearance_type": "cover_story"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:baskerville"
     }
   ],
   "slug_history": [

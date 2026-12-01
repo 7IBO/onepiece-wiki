@@ -34,6 +34,50 @@
     {
       "type": "adapted-by",
       "target": "anime-episode:463"
+    },
+    {
+      "type": "features",
+      "target": "character:blamenco"
+    },
+    {
+      "type": "features",
+      "target": "character:blenheim"
+    },
+    {
+      "type": "features",
+      "target": "character:atmos"
+    },
+    {
+      "type": "features",
+      "target": "character:bizarre"
+    },
+    {
+      "type": "features",
+      "target": "character:monkey-d-luffy"
+    },
+    {
+      "type": "features",
+      "target": "character:borsalino"
+    },
+    {
+      "type": "features",
+      "target": "character:komille"
+    },
+    {
+      "type": "features",
+      "target": "character:bastille"
+    },
+    {
+      "type": "features",
+      "target": "character:dalmation"
+    },
+    {
+      "type": "features",
+      "target": "character:cancer"
+    },
+    {
+      "type": "features",
+      "target": "character:fullbody"
     }
   ],
   "slug_history": [

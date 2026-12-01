@@ -30,6 +30,24 @@
     {
       "type": "adapted-by",
       "target": "anime-episode:297"
+    },
+    {
+      "type": "features",
+      "target": "character:funkfreed"
+    },
+    {
+      "type": "features",
+      "target": "character:daz-bonez",
+      "qualifiers": {
+        "appearance_type": "cover_story"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:bentham",
+      "qualifiers": {
+        "appearance_type": "cover_story"
+      }
     }
   ],
   "slug_history": [
