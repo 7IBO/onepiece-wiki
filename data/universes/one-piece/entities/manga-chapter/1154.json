@@ -22,6 +22,17 @@
     {
       "type": "part-of-volume",
       "target": "volume:113"
+    },
+    {
+      "type": "features",
+      "target": "character:ocho",
+      "qualifiers": {
+        "appearance_type": "cover_story"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:buckingham-stussy"
     }
   ],
   "slug_history": [

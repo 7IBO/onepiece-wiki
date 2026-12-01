@@ -34,6 +34,25 @@
     {
       "type": "adapted-by",
       "target": "anime-episode:965"
+    },
+    {
+      "type": "features",
+      "target": "character:blenheim"
+    },
+    {
+      "type": "features",
+      "target": "character:andre"
+    },
+    {
+      "type": "features",
+      "target": "character:crocus"
+    },
+    {
+      "type": "features",
+      "target": "character:capone-bege",
+      "qualifiers": {
+        "appearance_type": "cover_story"
+      }
     }
   ],
   "slug_history": [

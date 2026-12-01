@@ -22,6 +22,17 @@
     {
       "type": "part-of-volume",
       "target": "volume:113"
+    },
+    {
+      "type": "features",
+      "target": "character:buckingham-stussy"
+    },
+    {
+      "type": "features",
+      "target": "character:monkey-d-luffy",
+      "qualifiers": {
+        "appearance_type": "cover_story"
+      }
     }
   ],
   "slug_history": [

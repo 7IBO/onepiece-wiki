@@ -34,6 +34,31 @@
     {
       "type": "adapted-by",
       "target": "anime-episode:1115"
+    },
+    {
+      "type": "features",
+      "target": "character:monkey-d-luffy",
+      "qualifiers": {
+        "appearance_type": "cover_story"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:bepo"
+    },
+    {
+      "type": "features",
+      "target": "character:avalo-pizarro",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:catarina-devon",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
     }
   ],
   "slug_history": [

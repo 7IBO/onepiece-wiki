@@ -34,6 +34,57 @@
     {
       "type": "adapted-by",
       "target": "anime-episode:986"
+    },
+    {
+      "type": "features",
+      "target": "character:monkey-d-luffy"
+    },
+    {
+      "type": "features",
+      "target": "character:bee-girl"
+    },
+    {
+      "type": "features",
+      "target": "character:grasshopper-man"
+    },
+    {
+      "type": "features",
+      "target": "character:chochin-man"
+    },
+    {
+      "type": "features",
+      "target": "character:babanuki",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:capone-bege",
+      "qualifiers": {
+        "appearance_type": "cover_story"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:charlotte-chiffon",
+      "qualifiers": {
+        "appearance_type": "cover_story"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:capone-pez",
+      "qualifiers": {
+        "appearance_type": "cover_story"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:charlotte-lola",
+      "qualifiers": {
+        "appearance_type": "cover_story"
+      }
     }
   ],
   "slug_history": [

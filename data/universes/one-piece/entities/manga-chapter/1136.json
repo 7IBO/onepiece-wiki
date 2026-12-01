@@ -26,6 +26,14 @@
     {
       "type": "adapted-by",
       "target": "anime-episode:1166"
+    },
+    {
+      "type": "features",
+      "target": "character:monkey-d-luffy"
+    },
+    {
+      "type": "features",
+      "target": "character:collun"
     }
   ],
   "slug_history": [

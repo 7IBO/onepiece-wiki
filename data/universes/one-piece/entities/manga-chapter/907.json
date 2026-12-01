@@ -34,6 +34,26 @@
     {
       "type": "adapted-by",
       "target": "anime-episode:887"
+    },
+    {
+      "type": "features",
+      "target": "character:monkey-d-luffy"
+    },
+    {
+      "type": "features",
+      "target": "character:borsalino"
+    },
+    {
+      "type": "features",
+      "target": "character:gion"
+    },
+    {
+      "type": "features",
+      "target": "character:catacombo"
+    },
+    {
+      "type": "features",
+      "target": "character:fullbody"
     }
   ],
   "slug_history": [

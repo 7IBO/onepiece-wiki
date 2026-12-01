@@ -34,6 +34,25 @@
     {
       "type": "adapted-by",
       "target": "anime-episode:940"
+    },
+    {
+      "type": "features",
+      "target": "character:basil-hawkins"
+    },
+    {
+      "type": "features",
+      "target": "character:charlotte-montd-or",
+      "qualifiers": {
+        "appearance_type": "cover_story"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:ashura-doji"
+    },
+    {
+      "type": "features",
+      "target": "character:bean-washing-hag"
     }
   ],
   "slug_history": [

@@ -26,6 +26,26 @@
     {
       "type": "adapted-by",
       "target": "anime-episode:1174"
+    },
+    {
+      "type": "features",
+      "target": "character:brogy"
+    },
+    {
+      "type": "features",
+      "target": "character:ange"
+    },
+    {
+      "type": "features",
+      "target": "character:bent"
+    },
+    {
+      "type": "features",
+      "target": "character:bjorn"
+    },
+    {
+      "type": "features",
+      "target": "character:collun"
     }
   ],
   "slug_history": [
