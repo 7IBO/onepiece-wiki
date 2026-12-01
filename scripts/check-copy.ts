@@ -22,6 +22,7 @@ import { hasPause, QUOTED } from './pause-dash';
 export const MARKDOWN = /^apps\/web\/.*\.mdx?$/;
 export const INTERFACE = [
   /^apps\/web\/src\/(components|routes)\/(?!.*__tests__\/).*\.tsx$/,
+  /^apps\/web\/src\/lib\/chrome\.ts$/, // the interface's strings, both locales
 ];
 export const EXEMPT = [
   /(^|\/)upstream\//, // a vendored text keeps its author's words

@@ -440,8 +440,9 @@ CI job's "Shared checks" step.
   a range and stays. React Doctor's vendored skill and the wiki's content
   under `data/` keep their own text.
 - **`check:copy`**: no hype word, filler adverb, stock phrase, emoji or
-  pause dash in the public wiki's texts (`apps/web` components and
-  routes). The docs come later, once their filler adverbs are cut.
+  pause dash in the public wiki's texts (`apps/web` components, routes
+  and `lib/chrome.ts`). The docs come later, once their filler adverbs
+  are cut.
 - **`check:quality`**: a file under 600 lines (1,000 for a test), a
   comment block under 12 lines, no block of 10 lines copied twice
   (jscpd). What was already over is listed in
