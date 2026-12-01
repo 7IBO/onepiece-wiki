@@ -7579,6 +7579,9 @@ dans `IDEAS.md`.
 
 **Date**: 2026-08-28
 
+**Amendé par ADR-134** (2026-12-01) : sans position, une fiche se lit à
+sa première apparition et les cartes n'affichent ni statut ni épithète.
+
 **Context**: `isSourceVisible` traitait un axe non renseigné comme
 « pas de filtre » : `manga-chapter:9999` était visible pour un lecteur
 sans curseur manga. Conséquence mesurée sur un lecteur au **chapitre
@@ -8183,25 +8186,28 @@ l'audit et l'écrire dans le dépôt.
   la bannière de première visite protège.
 - B : sans position, axe à zéro partout : protège, mais vide le site,
   le mauvais accueil qu'ADR-123 refusait.
-- C : **sans position, une fiche se lit à la première apparition de son
-  entité** : la position effective de la fiche est sa source de début.
-  Les listes et la recherche gardent ADR-123.
+- C : **sans position, rien ne dit plus que la première apparition** :
+  une fiche se lit à sa source de début (c'est sa position effective) ;
+  les listes, l'accueil et la recherche gardent toutes les entités
+  (ADR-123), mais leurs cartes n'affichent ni statut ni épithète.
 
 **Choice**: C, avec la direction écrite dans `docs/REFONTE.md`.
 
 **Rationale**: C garde ce qui rendait A juste (le site n'est jamais
 vide, toutes les entités restent listées et trouvables) et ferme le cas
-le plus fréquent et le plus coûteux : l'arrivée directe sur une fiche,
-où un seul coup d'œil au statut spoile. La première apparition est
-toujours connue du lecteur qui cherche ce nom, puisqu'il l'a déjà
-croisé. La règle reste écrite une fois, dans la couche de vues
+le plus fréquent et le plus coûteux : un seul coup d'œil au statut
+spoile, que ce soit en arrivant sur une fiche ou sur une carte
+(« Mort » sur celle d'Ace, par `cardStatusTag`). L'hypothèse, à
+vérifier par les tests avec des lecteurs, est qu'un lecteur qui cherche
+un nom a déjà croisé l'entité, donc connaît sa première apparition. La règle reste écrite une fois, dans la couche de vues
 publique, et le dashboard n'est pas touché.
 
 **Consequences**:
 
 - Une entité sans source de début n'a que son nom et l'invitation à
-  dire où on en est. Les 83 personnages sans date et les 14 noms datés
-  du ch. 1 à tort deviennent donc visibles comme défauts : ils se
+  dire où on en est. Les 83 personnages sans date et les noms datés à
+  tort du ch. 1 (Sabo, Ace, Sanji et d'autres ; Luffy, Shanks et Benn
+  Beckman le sont à juste titre) deviennent donc visibles comme défauts : ils se
   corrigent avant d'appliquer la règle (ordre des travaux de
   `docs/REFONTE.md`).
 - Le test anti-spoil de `docs/REFONTE.md` couvre aussi ce cas : une
@@ -8209,6 +8215,9 @@ publique, et le dashboard n'est pas touché.
   première apparition.
 - La description de chaque page suit la même règle, ce qui ferme le
   résumé de Google.
+- ADR-123 reste vrai pour ce qu'il filtre (quelles entités sont
+  listées) ; ADR-134 l'amende pour ce qu'une page sans position dit
+  de chacune.
 - Les titres des chapitres et des épisodes dans leurs propres listes ne
   sont pas concernés : c'est ADR-123, et le masquage des sorties
   récentes, qui les couvrent.
