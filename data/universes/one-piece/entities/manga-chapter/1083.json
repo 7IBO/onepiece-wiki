@@ -30,6 +30,35 @@
     {
       "type": "adapted-by",
       "target": "anime-episode:1117"
+    },
+    {
+      "type": "features",
+      "target": "character:belo-betty"
+    },
+    {
+      "type": "features",
+      "target": "character:ahiru"
+    },
+    {
+      "type": "features",
+      "target": "character:aramaki",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:blueno",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:chaka",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
     }
   ],
   "slug_history": [

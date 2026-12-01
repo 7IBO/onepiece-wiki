@@ -34,6 +34,51 @@
     {
       "type": "adapted-by",
       "target": "anime-episode:1022"
+    },
+    {
+      "type": "features",
+      "target": "character:monkey-d-luffy",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:charlotte-perospero-charlotte-perosperaw"
+    },
+    {
+      "type": "features",
+      "target": "character:who-s-who",
+      "qualifiers": {
+        "appearance_type": "cover_story"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:black-maria",
+      "qualifiers": {
+        "appearance_type": "cover_story"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:bao-huang"
+    },
+    {
+      "type": "features",
+      "target": "character:chome"
+    },
+    {
+      "type": "features",
+      "target": "character:bishamon"
+    },
+    {
+      "type": "features",
+      "target": "character:ocho"
+    },
+    {
+      "type": "features",
+      "target": "character:carrot"
     }
   ],
   "slug_history": [

@@ -26,6 +26,33 @@
     {
       "type": "adapted-by",
       "target": "anime-episode:1168"
+    },
+    {
+      "type": "features",
+      "target": "character:monkey-d-luffy"
+    },
+    {
+      "type": "features",
+      "target": "character:brogy"
+    },
+    {
+      "type": "features",
+      "target": "character:who-s-who",
+      "qualifiers": {
+        "appearance_type": "cover_story"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:ange"
+    },
+    {
+      "type": "features",
+      "target": "character:biblo"
+    },
+    {
+      "type": "features",
+      "target": "character:cerberus"
     }
   ],
   "slug_history": [

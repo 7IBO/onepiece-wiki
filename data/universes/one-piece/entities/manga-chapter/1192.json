@@ -15,7 +15,19 @@
       "territory": "jp"
     }
   },
-  "relations": [],
+  "relations": [
+    {
+      "type": "features",
+      "target": "character:monkey-d-luffy"
+    },
+    {
+      "type": "features",
+      "target": "character:brogy",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    }
+  ],
   "slug_history": [
     "chapter-1192"
   ]

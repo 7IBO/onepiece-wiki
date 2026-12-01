@@ -22,6 +22,29 @@
     {
       "type": "part-of-volume",
       "target": "volume:115"
+    },
+    {
+      "type": "features",
+      "target": "character:ange",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:collun"
+    },
+    {
+      "type": "features",
+      "target": "character:bent"
+    },
+    {
+      "type": "features",
+      "target": "character:bjorn"
+    },
+    {
+      "type": "features",
+      "target": "character:brogy"
     }
   ],
   "slug_history": [
