@@ -22,5 +22,14 @@
       "value": "02-19"
     }
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "originates-from",
+      "target": "location:island-of-rare-animals"
+    },
+    {
+      "type": "resides-in",
+      "target": "location:island-of-rare-animals"
+    }
+  ]
 }

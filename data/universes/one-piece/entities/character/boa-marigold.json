@@ -37,5 +37,21 @@
       "value": "S"
     }
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "originates-from",
+      "target": "location:calm-belt",
+      "qualifiers": {
+        "since": "databook-card:0559"
+      }
+    },
+    {
+      "type": "resides-in",
+      "target": "location:amazon-lily"
+    },
+    {
+      "type": "ate-fruit",
+      "target": "devil-fruit:hebi-hebi-no-mi-model-king-cobra"
+    }
+  ]
 }

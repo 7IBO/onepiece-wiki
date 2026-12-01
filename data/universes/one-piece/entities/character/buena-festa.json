@@ -25,5 +25,10 @@
       }
     ]
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "crew:festival-pirates"
+    }
+  ]
 }

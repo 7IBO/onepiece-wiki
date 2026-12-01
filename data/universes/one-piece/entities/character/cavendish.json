@@ -58,5 +58,20 @@
       "value": "XF"
     }
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "crew:beautiful-pirates",
+      "qualifiers": {
+        "since": "manga-chapter:704"
+      }
+    },
+    {
+      "type": "originates-from",
+      "target": "location:bourgeois-kingdom",
+      "qualifiers": {
+        "since": "databook-card:0849"
+      }
+    }
+  ]
 }

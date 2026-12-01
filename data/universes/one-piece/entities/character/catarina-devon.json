@@ -42,5 +42,17 @@
       "value": "F"
     }
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "resides-in",
+      "target": "location:hachinosu",
+      "qualifiers": {
+        "since": "manga-chapter:1059"
+      }
+    },
+    {
+      "type": "ate-fruit",
+      "target": "devil-fruit:inu-inu-no-mi-model-kyubi-no-kitsune"
+    }
+  ]
 }

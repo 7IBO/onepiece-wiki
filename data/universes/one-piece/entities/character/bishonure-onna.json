@@ -19,5 +19,18 @@
       }
     ]
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "crew:beasts-pirates"
+    },
+    {
+      "type": "resides-in",
+      "target": "location:onigashima"
+    },
+    {
+      "type": "ate-fruit",
+      "target": "devil-fruit:smile"
+    }
+  ]
 }

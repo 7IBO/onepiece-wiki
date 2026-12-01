@@ -37,5 +37,17 @@
       "value": "F"
     }
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "originates-from",
+      "target": "location:mokomo-dukedom",
+      "qualifiers": {
+        "since": "databook-card:0955"
+      }
+    },
+    {
+      "type": "resides-in",
+      "target": "location:zou"
+    }
+  ]
 }

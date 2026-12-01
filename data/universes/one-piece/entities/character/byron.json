@@ -38,5 +38,13 @@
       }
     ]
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "resides-in",
+      "target": "location:toroa",
+      "qualifiers": {
+        "since": "manga-chapter:501"
+      }
+    }
+  ]
 }

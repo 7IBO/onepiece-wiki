@@ -24,5 +24,10 @@
       }
     ]
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "crew:world-pirates"
+    }
+  ]
 }

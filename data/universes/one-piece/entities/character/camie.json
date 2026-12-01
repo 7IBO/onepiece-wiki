@@ -31,5 +31,17 @@
       "value": "X"
     }
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "originates-from",
+      "target": "location:ryugu-kingdom",
+      "qualifiers": {
+        "since": "databook-card:0494"
+      }
+    },
+    {
+      "type": "resides-in",
+      "target": "location:mermaid-cove"
+    }
+  ]
 }

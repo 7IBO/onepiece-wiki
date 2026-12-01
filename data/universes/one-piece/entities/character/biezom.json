@@ -35,5 +35,14 @@
       }
     ]
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "crew:bounty-pirates"
+    },
+    {
+      "type": "resides-in",
+      "target": "location:dressrosa"
+    }
+  ]
 }

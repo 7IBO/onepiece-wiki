@@ -31,5 +31,13 @@
       "value": "X"
     }
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "originates-from",
+      "target": "location:skypiea",
+      "qualifiers": {
+        "since": "databook-card:0296"
+      }
+    }
+  ]
 }

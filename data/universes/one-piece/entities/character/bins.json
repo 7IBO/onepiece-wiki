@@ -24,5 +24,10 @@
       }
     ]
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "ate-fruit",
+      "target": "devil-fruit:mosa-mosa-no-mi"
+    }
+  ]
 }

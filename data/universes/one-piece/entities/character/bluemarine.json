@@ -28,5 +28,10 @@
       }
     ]
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "crew:roger-pirates"
+    }
+  ]
 }

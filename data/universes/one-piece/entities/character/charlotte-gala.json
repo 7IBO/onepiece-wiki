@@ -27,5 +27,13 @@
       "value": "09-29"
     }
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "organization:charlotte-family",
+      "qualifiers": {
+        "since": "sbs:volume-85"
+      }
+    }
+  ]
 }

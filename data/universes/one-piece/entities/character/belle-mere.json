@@ -41,5 +41,17 @@
       "value": "S"
     }
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "originates-from",
+      "target": "location:conomi-islands",
+      "qualifiers": {
+        "since": "databook-card:0107"
+      }
+    },
+    {
+      "type": "resides-in",
+      "target": "location:cocoyasi-village"
+    }
+  ]
 }

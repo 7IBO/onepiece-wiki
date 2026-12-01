@@ -22,5 +22,13 @@
       "value": "06-14"
     }
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "crew:candy-pirates",
+      "qualifiers": {
+        "since": "manga-chapter:510"
+      }
+    }
+  ]
 }

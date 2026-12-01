@@ -27,5 +27,27 @@
       "value": "07-22"
     }
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "organization:charlotte-family",
+      "qualifiers": {
+        "since": "manga-chapter:896"
+      }
+    },
+    {
+      "type": "member-of",
+      "target": "crew:big-mom-pirates",
+      "qualifiers": {
+        "since": "manga-chapter:896"
+      }
+    },
+    {
+      "type": "originates-from",
+      "target": "location:totto-land",
+      "qualifiers": {
+        "since": "databook-card:0997"
+      }
+    }
+  ]
 }

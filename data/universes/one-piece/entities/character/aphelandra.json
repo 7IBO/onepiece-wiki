@@ -22,5 +22,14 @@
       "value": "08-01"
     }
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "originates-from",
+      "target": "location:calm-belt"
+    },
+    {
+      "type": "resides-in",
+      "target": "location:amazon-lily"
+    }
+  ]
 }

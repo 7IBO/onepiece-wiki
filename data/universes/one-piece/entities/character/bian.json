@@ -27,5 +27,17 @@
       }
     ]
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "crew:tontatta-pirates",
+      "qualifiers": {
+        "since": "manga-chapter:717"
+      }
+    },
+    {
+      "type": "ate-fruit",
+      "target": "devil-fruit:mushi-mushi-no-mi-model-suzumebachi"
+    }
+  ]
 }
