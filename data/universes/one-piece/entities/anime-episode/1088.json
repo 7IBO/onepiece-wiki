@@ -11,7 +11,42 @@
       "value_key": "anime-episode.1088.title"
     }
   },
-  "relations": [],
+  "relations": [
+    {
+      "type": "features",
+      "target": "character:boa-sandersonia"
+    },
+    {
+      "type": "features",
+      "target": "character:boa-marigold"
+    },
+    {
+      "type": "features",
+      "target": "character:catarina-devon",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:aphelandra",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:belo-betty"
+    },
+    {
+      "type": "features",
+      "target": "character:monkey-d-luffy"
+    },
+    {
+      "type": "features",
+      "target": "character:caribou"
+    }
+  ],
   "slug_history": [
     "episode-1088"
   ]

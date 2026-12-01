@@ -11,7 +11,12 @@
       "value_key": "anime-episode.1033.title"
     }
   },
-  "relations": [],
+  "relations": [
+    {
+      "type": "features",
+      "target": "character:monkey-d-luffy"
+    }
+  ],
   "slug_history": [
     "episode-1033"
   ]

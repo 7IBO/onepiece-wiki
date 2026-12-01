@@ -11,7 +11,16 @@
       "value_key": "anime-episode.907.title"
     }
   },
-  "relations": [],
+  "relations": [
+    {
+      "type": "features",
+      "target": "character:balloon"
+    },
+    {
+      "type": "features",
+      "target": "character:anne"
+    }
+  ],
   "slug_history": [
     "episode-907"
   ]

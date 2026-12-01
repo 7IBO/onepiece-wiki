@@ -11,7 +11,59 @@
       "value_key": "anime-episode.1116.title"
     }
   },
-  "relations": [],
+  "relations": [
+    {
+      "type": "features",
+      "target": "character:alvida"
+    },
+    {
+      "type": "features",
+      "target": "character:cabaji"
+    },
+    {
+      "type": "features",
+      "target": "character:bonk-punch",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:building-snake",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:benn-beckman",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:brogy",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:crocus",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:ahiru"
+    },
+    {
+      "type": "features",
+      "target": "character:belo-betty"
+    }
+  ],
   "slug_history": [
     "episode-1116"
   ]

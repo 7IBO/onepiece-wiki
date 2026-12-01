@@ -11,7 +11,24 @@
       "value_key": "anime-episode.967.title"
     }
   },
-  "relations": [],
+  "relations": [
+    {
+      "type": "features",
+      "target": "character:bluemarine"
+    },
+    {
+      "type": "features",
+      "target": "character:crocus"
+    },
+    {
+      "type": "features",
+      "target": "character:bancro"
+    },
+    {
+      "type": "features",
+      "target": "character:cb-gallant"
+    }
+  ],
   "slug_history": [
     "episode-967"
   ]

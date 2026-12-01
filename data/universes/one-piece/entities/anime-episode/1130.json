@@ -11,7 +11,20 @@
       "value_key": "anime-episode.1130.title"
     }
   },
-  "relations": [],
+  "relations": [
+    {
+      "type": "features",
+      "target": "character:buckingham-stussy"
+    },
+    {
+      "type": "features",
+      "target": "character:barbell"
+    },
+    {
+      "type": "features",
+      "target": "character:bogard"
+    }
+  ],
   "slug_history": [
     "episode-1130"
   ]
