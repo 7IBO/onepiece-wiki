@@ -164,6 +164,7 @@ const STRINGS = {
   contributeHistory: { en: 'History', fr: 'Historique' },
   footerContribute: { en: 'Contribute', fr: 'Contribuer' },
   footerSupport: { en: 'Support', fr: 'Soutenir' },
+  footerLegal: { en: 'Legal notice', fr: 'Mentions légales' },
 
   // v6 "La Gazette" additions (append-only)
   members: { en: 'Members', fr: 'Membres' },
