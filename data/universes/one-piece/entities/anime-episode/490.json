@@ -15,6 +15,44 @@
     {
       "type": "part-of-arc",
       "target": "arc:post-war"
+    },
+    {
+      "type": "features",
+      "target": "character:capone-bege"
+    },
+    {
+      "type": "features",
+      "target": "character:basil-hawkins"
+    },
+    {
+      "type": "features",
+      "target": "character:browndros-beardriguez"
+    },
+    {
+      "type": "features",
+      "target": "character:brannew"
+    },
+    {
+      "type": "features",
+      "target": "character:avalo-pizarro",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:catarina-devon",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:bepo"
+    },
+    {
+      "type": "features",
+      "target": "character:monkey-d-luffy"
     }
   ],
   "slug_history": [

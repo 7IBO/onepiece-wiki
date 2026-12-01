@@ -15,6 +15,18 @@
     {
       "type": "part-of-arc",
       "target": "arc:skypiea"
+    },
+    {
+      "type": "features",
+      "target": "character:aisa"
+    },
+    {
+      "type": "features",
+      "target": "character:chiya"
+    },
+    {
+      "type": "features",
+      "target": "character:coburn"
     }
   ],
   "slug_history": [
