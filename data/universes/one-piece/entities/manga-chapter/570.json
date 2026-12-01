@@ -30,6 +30,38 @@
     {
       "type": "adapted-by",
       "target": "anime-episode:479"
+    },
+    {
+      "type": "features",
+      "target": "character:monkey-d-luffy"
+    },
+    {
+      "type": "features",
+      "target": "character:decalvan-brothers"
+    },
+    {
+      "type": "features",
+      "target": "character:a-o"
+    },
+    {
+      "type": "features",
+      "target": "character:andre"
+    },
+    {
+      "type": "features",
+      "target": "character:choi"
+    },
+    {
+      "type": "features",
+      "target": "character:delacuaji"
+    },
+    {
+      "type": "features",
+      "target": "character:borsalino"
+    },
+    {
+      "type": "features",
+      "target": "character:daz-bonez"
     }
   ],
   "slug_history": [

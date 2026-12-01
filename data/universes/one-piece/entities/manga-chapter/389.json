@@ -30,6 +30,32 @@
     {
       "type": "adapted-by",
       "target": "anime-episode:274"
+    },
+    {
+      "type": "features",
+      "target": "character:monkey-d-luffy"
+    },
+    {
+      "type": "features",
+      "target": "character:fullbody",
+      "qualifiers": {
+        "appearance_type": "cover_story"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:funkfreed"
+    },
+    {
+      "type": "features",
+      "target": "character:blueno"
+    },
+    {
+      "type": "features",
+      "target": "character:bentham",
+      "qualifiers": {
+        "appearance_type": "cover_story"
+      }
     }
   ],
   "slug_history": [

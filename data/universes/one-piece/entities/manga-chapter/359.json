@@ -30,6 +30,14 @@
     {
       "type": "adapted-by",
       "target": "anime-episode:251"
+    },
+    {
+      "type": "features",
+      "target": "character:corgy"
+    },
+    {
+      "type": "features",
+      "target": "character:blueno"
     }
   ],
   "slug_history": [

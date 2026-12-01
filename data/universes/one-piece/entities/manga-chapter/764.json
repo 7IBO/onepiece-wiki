@@ -34,6 +34,21 @@
     {
       "type": "adapted-by",
       "target": "anime-episode:704"
+    },
+    {
+      "type": "features",
+      "target": "character:monkey-d-luffy",
+      "qualifiers": {
+        "appearance_type": "cover_story"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:buffalo"
+    },
+    {
+      "type": "features",
+      "target": "character:baby-5"
     }
   ],
   "slug_history": [

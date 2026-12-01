@@ -30,6 +30,17 @@
     {
       "type": "adapted-by",
       "target": "anime-episode:119"
+    },
+    {
+      "type": "features",
+      "target": "character:camie",
+      "qualifiers": {
+        "appearance_type": "cover_story"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:daz-bonez"
     }
   ],
   "slug_history": [

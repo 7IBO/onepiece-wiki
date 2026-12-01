@@ -30,6 +30,29 @@
     {
       "type": "adapted-by",
       "target": "anime-episode:107"
+    },
+    {
+      "type": "features",
+      "target": "character:fullbody",
+      "qualifiers": {
+        "appearance_type": "cover_story"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:chaka"
+    },
+    {
+      "type": "features",
+      "target": "character:daz-bonez"
+    },
+    {
+      "type": "features",
+      "target": "character:bentham"
+    },
+    {
+      "type": "features",
+      "target": "character:akumai"
     }
   ],
   "slug_history": [

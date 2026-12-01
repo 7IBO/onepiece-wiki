@@ -34,6 +34,25 @@
     {
       "type": "adapted-by",
       "target": "anime-episode:514"
+    },
+    {
+      "type": "features",
+      "target": "character:monkey-d-luffy",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:bepo"
+    },
+    {
+      "type": "features",
+      "target": "character:avalo-pizarro"
+    },
+    {
+      "type": "features",
+      "target": "character:catarina-devon"
     }
   ],
   "slug_history": [
