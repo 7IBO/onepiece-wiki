@@ -30,6 +30,18 @@
     {
       "type": "adapted-by",
       "target": "anime-episode:1128"
+    },
+    {
+      "type": "features",
+      "target": "character:monkey-d-luffy"
+    },
+    {
+      "type": "features",
+      "target": "character:borsalino"
+    },
+    {
+      "type": "features",
+      "target": "character:bluegrass"
     }
   ],
   "slug_history": [

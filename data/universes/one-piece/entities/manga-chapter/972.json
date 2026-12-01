@@ -34,6 +34,21 @@
     {
       "type": "adapted-by",
       "target": "anime-episode:975"
+    },
+    {
+      "type": "features",
+      "target": "character:ashura-doji"
+    },
+    {
+      "type": "features",
+      "target": "character:banzaburo"
+    },
+    {
+      "type": "features",
+      "target": "character:monkey-d-luffy",
+      "qualifiers": {
+        "appearance_type": "cover_story"
+      }
     }
   ],
   "slug_history": [

@@ -11,7 +11,24 @@
       "value_key": "anime-episode.1124.title"
     }
   },
-  "relations": [],
+  "relations": [
+    {
+      "type": "features",
+      "target": "character:monkey-d-luffy"
+    },
+    {
+      "type": "features",
+      "target": "character:borsalino"
+    },
+    {
+      "type": "features",
+      "target": "character:brogy"
+    },
+    {
+      "type": "features",
+      "target": "character:bluegrass"
+    }
+  ],
   "slug_history": [
     "episode-1124"
   ]

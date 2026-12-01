@@ -27,5 +27,20 @@
       "value": "02-27"
     }
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "organization:charlotte-family",
+      "qualifiers": {
+        "since": "sbs:volume-86"
+      }
+    },
+    {
+      "type": "member-of",
+      "target": "crew:big-mom-pirates",
+      "qualifiers": {
+        "since": "sbs:volume-86"
+      }
+    }
+  ]
 }

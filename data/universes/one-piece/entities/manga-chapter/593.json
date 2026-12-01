@@ -34,6 +34,34 @@
     {
       "type": "adapted-by",
       "target": "anime-episode:512"
+    },
+    {
+      "type": "features",
+      "target": "character:alvida"
+    },
+    {
+      "type": "features",
+      "target": "character:cabaji"
+    },
+    {
+      "type": "features",
+      "target": "character:chaka"
+    },
+    {
+      "type": "features",
+      "target": "character:bunny-joe"
+    },
+    {
+      "type": "features",
+      "target": "organization:coffee-monkeys"
+    },
+    {
+      "type": "features",
+      "target": "character:camie"
+    },
+    {
+      "type": "features",
+      "target": "character:daz-bonez"
     }
   ],
   "slug_history": [

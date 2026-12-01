@@ -11,7 +11,88 @@
       "value_key": "anime-episode.840.title"
     }
   },
-  "relations": [],
+  "relations": [
+    {
+      "type": "features",
+      "target": "character:charlotte-katakuri"
+    },
+    {
+      "type": "features",
+      "target": "character:charlotte-oven"
+    },
+    {
+      "type": "features",
+      "target": "character:charlotte-smoothie"
+    },
+    {
+      "type": "features",
+      "target": "character:charlotte-daifuku"
+    },
+    {
+      "type": "features",
+      "target": "character:charlotte-perospero-charlotte-perosperaw"
+    },
+    {
+      "type": "features",
+      "target": "character:charlotte-brulee"
+    },
+    {
+      "type": "features",
+      "target": "character:charlotte-nusstorte"
+    },
+    {
+      "type": "features",
+      "target": "character:charlotte-citron"
+    },
+    {
+      "type": "features",
+      "target": "character:charlotte-montd-or"
+    },
+    {
+      "type": "features",
+      "target": "character:charlotte-amande"
+    },
+    {
+      "type": "features",
+      "target": "character:charlotte-bassquarte"
+    },
+    {
+      "type": "features",
+      "target": "character:capone-bege"
+    },
+    {
+      "type": "features",
+      "target": "character:charlotte-chiffon"
+    },
+    {
+      "type": "features",
+      "target": "character:capone-pez"
+    },
+    {
+      "type": "features",
+      "target": "character:monkey-d-luffy"
+    },
+    {
+      "type": "features",
+      "target": "character:carrot"
+    },
+    {
+      "type": "features",
+      "target": "character:charlotte-mash"
+    },
+    {
+      "type": "features",
+      "target": "character:charlotte-galette"
+    },
+    {
+      "type": "features",
+      "target": "character:charlotte-custard"
+    },
+    {
+      "type": "features",
+      "target": "character:charlotte-tablet"
+    }
+  ],
   "slug_history": [
     "episode-840"
   ]

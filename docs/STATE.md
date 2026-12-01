@@ -15,10 +15,51 @@ this file is the current status + the open threads.
 > consciemment, pas à les interdire. Casser + migrer le corpus d'un
 > coup est le mode normal.
 
-**Last updated**: 2026-09-10 (apparitions lisibles, 336 lieux, titres
+**Last updated**: 2026-12-01 (les fiches se relient : apparitions et
+liens fusionnés). Avant : 2026-09-10 (apparitions lisibles, 336 lieux, titres
 japonais complets — corpus 4 049 ; puis import de masse 2 557 → 3 696 ;
 ADR-131 sources citées matérialisées, ADR-132 contraintes fausses
 retirées, ADR-133 progression par arc groupé par saga)
+
+## 2026-12-01 : les fiches se relient
+
+L'audit du 29/11 trouvait des fiches en impasse : 5 liens d'équipage,
+1 fruit mangé, 0 apparition sur `main`. Deux passes à arêtes seules,
+déjà écrites, n'avaient jamais été menées au bout.
+
+| relation     | avant |      après |
+| ------------ | ----: | ---------: |
+| `features`   |     0 | **10 294** |
+| `member-of`  |     5 |    **241** |
+| `resides-in` |     0 |    **123** |
+| `ate-fruit`  |     1 |     **75** |
+
+- La récolte des chapitres 1 à 100, restée sur
+  `import/appearances-34503377009` depuis le 10/09, est fusionnée ; le
+  reste (chapitres 101 à 1192, épisodes 1 à 1178) a été récolté.
+- `fandom-appearances` lance aussi `import:fandom edges` (entrée
+  `pass: edges`, `type` ; `from` y donne le rang de la première page du
+  type, pour couvrir un type de plus de 800 pages en plusieurs runs). Le nom du fichier reste : un
+  `workflow_dispatch` ne part que si le fichier existe sur `main`.
+- La passe `edges` écrit maintenant les sources citées par ses
+  relations (`since: databook-card:1049`), comme le crawl : sans elles,
+  `check:references` refusait le corpus.
+
+Deux sortes de liens lus sur Fandom sont laissées en avertissement,
+parce que le schéma les refuse (`check:coherence`) :
+
+- l'**origine** d'un personnage (51 liens) : `originates-from` part
+  d'une race, et `born-in` dit un lieu de naissance, ce qu'une origine
+  n'est pas toujours. Il faut décider quelle relation la porte ;
+- une **appartenance sans source citée** (30) : `member-of` exige
+  `since`.
+
+**Ce qui manque encore** : les cibles hors corpus. 455 personnages sur
+2 539 (l'import s'est arrêté à la lettre D) : Robin, Franky, Brook,
+Jinbe, Chopper n'existent pas, donc ni leurs liens ni leurs
+apparitions. Après l'import complet des personnages, relancer les deux
+passes (`pass: edges` type par type, puis `pass: appearances`) : elles
+n'écrivent que ce qui manque.
 
 ## 2026-09-10 — Qui apparaît dans une source, et 336 lieux
 

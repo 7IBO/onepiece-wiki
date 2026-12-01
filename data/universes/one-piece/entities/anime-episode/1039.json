@@ -11,7 +11,20 @@
       "value_key": "anime-episode.1039.title"
     }
   },
-  "relations": [],
+  "relations": [
+    {
+      "type": "features",
+      "target": "character:who-s-who"
+    },
+    {
+      "type": "features",
+      "target": "character:ocho"
+    },
+    {
+      "type": "features",
+      "target": "character:monkey-d-luffy"
+    }
+  ],
   "slug_history": [
     "episode-1039"
   ]

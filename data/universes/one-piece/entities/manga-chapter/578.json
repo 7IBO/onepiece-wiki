@@ -30,6 +30,42 @@
     {
       "type": "adapted-by",
       "target": "anime-episode:487"
+    },
+    {
+      "type": "features",
+      "target": "character:monkey-d-luffy"
+    },
+    {
+      "type": "features",
+      "target": "character:blenheim"
+    },
+    {
+      "type": "features",
+      "target": "character:atmos"
+    },
+    {
+      "type": "features",
+      "target": "character:agushily"
+    },
+    {
+      "type": "features",
+      "target": "character:andre"
+    },
+    {
+      "type": "features",
+      "target": "character:blondie"
+    },
+    {
+      "type": "features",
+      "target": "character:catarina-devon"
+    },
+    {
+      "type": "features",
+      "target": "character:avalo-pizarro"
+    },
+    {
+      "type": "features",
+      "target": "character:bepo"
     }
   ],
   "slug_history": [

@@ -11,7 +11,16 @@
       "value_key": "anime-episode.562.title"
     }
   },
-  "relations": [],
+  "relations": [
+    {
+      "type": "features",
+      "target": "character:monkey-d-luffy"
+    },
+    {
+      "type": "features",
+      "target": "organization:ammo-knights"
+    }
+  ],
   "slug_history": [
     "episode-562"
   ]

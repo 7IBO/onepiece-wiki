@@ -27,5 +27,13 @@
       }
     ]
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "organization:accino-family",
+      "qualifiers": {
+        "since": "anime-episode:326"
+      }
+    }
+  ]
 }

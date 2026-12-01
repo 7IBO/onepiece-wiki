@@ -155,6 +155,35 @@ async function addToEntity(entityId: string, fragment: unknown): Promise<boolean
   return true;
 }
 
+/**
+ * Write a stub for every cited source (`databook-card:1049`,
+ * `sbs:volume-90`) the corpus does not hold yet.
+ *
+ * Without it a relation whose `since` cites such a source is a
+ * dangling reference, and `check:references` refuses the corpus.
+ * Written AFTER the entities and never with `--overwrite`: a card
+ * already filled in by hand must not fall back to its stub.
+ */
+async function stageCitedSources(citedSources: ReadonlySet<string>): Promise<void> {
+  if (citedSources.size === 0) return;
+  let written = 0;
+  for (const sourceId of [...citedSources].sort()) {
+    const stub = stubForCitedSource(sourceId);
+    if (stub === null) continue;
+    // eslint-disable-next-line no-await-in-loop
+    const staged = await stageToLocal(buildEmitFiles(stub), {
+      repoRoot: REPO_ROOT,
+      overwrite: false,
+    });
+    written += staged.written.length;
+  }
+  if (written > 0) {
+    process.stdout.write(
+      `  sources citees : ${written} fichier(s) ecrit(s) pour ${citedSources.size} source(s)\n`,
+    );
+  }
+}
+
 /** What the ledger records about one page a run mapped. */
 function importedFrom(
   page: ParsedPage,
@@ -351,27 +380,8 @@ if (kind === 'crawl') {
         + '  Relancer avec les pages manquantes de la chaine (prev/next).\n',
     );
   }
-  // Les sources citees existent, ou la reference est pendante. On les
-  // ecrit APRES les entites, et sans `--overwrite` : une fiche deja
-  // renseignee a la main ne doit pas retomber a son stub.
-  if (stage && citedSources.size > 0) {
-    let written = 0;
-    for (const sourceId of [...citedSources].sort()) {
-      const stub = stubForCitedSource(sourceId);
-      if (stub === null) continue;
-      // eslint-disable-next-line no-await-in-loop
-      const staged = await stageToLocal(buildEmitFiles(stub), {
-        repoRoot: REPO_ROOT,
-        overwrite: false,
-      });
-      written += staged.written.length;
-    }
-    if (written > 0) {
-      process.stdout.write(
-        `  sources citees : ${written} fichier(s) ecrit(s) pour ${citedSources.size} source(s)\n`,
-      );
-    }
-  }
+  // Les sources citees existent, ou la reference est pendante.
+  if (stage) await stageCitedSources(citedSources);
 
   if (collisions.length > 0) {
     process.stdout.write(
@@ -623,7 +633,7 @@ if (kind === 'crawl') {
     process.stdout.write(`  … and ${failures.length - 20} more\n`);
   }
 } else if (kind === 'edges') {
-  // bun run import:fandom edges --type <entity type> [--limit N] [--stage]
+  // bun run import:fandom edges --type <entity type> [--from N] [--limit N] [--stage]
   //
   // Re-mappe des entites DEJA importees et ne fond que leurs
   // RELATIONS.
@@ -650,6 +660,10 @@ if (kind === 'crawl') {
     process.exit(1);
   }
   const limit = Number(opt('limit') ?? '100');
+  // Rang (1 = premiere page du type dans le registre) ou le run
+  // commence : un type de plus de ~800 pages se couvre en plusieurs
+  // runs, et sans lui chaque run relirait les memes premieres pages.
+  const from = Math.max(1, Number(opt('from') ?? '1'));
 
   // `buildMappers` charge lui-meme le registre et les vocabulaires,
   // donc les mappers voient deja les 336 lieux et les 210 fruits — ce
@@ -665,17 +679,19 @@ if (kind === 'crawl') {
 
   // Le registre dit quelle page Fandom porte chaque entite : c'est le
   // seul lien fiable entre un fichier du corpus et sa source.
-  const pages = registry.pages.filter((p) => p.entityId.startsWith(`${entityType}:`)).slice(
-    0,
-    limit,
-  );
+  const ofType = registry.pages.filter((p) => p.entityId.startsWith(`${entityType}:`));
+  const pages = ofType.slice(from - 1, from - 1 + limit);
   process.stdout.write(
-    `${pages.length} page(s) de type \`${entityType}\`, re-lecture pour les aretes…\n`,
+    `${pages.length} page(s) de type \`${entityType}\` sur ${ofType.length}`
+      + ` (rangs ${from} a ${from - 1 + pages.length}), re-lecture pour les aretes…\n`,
   );
 
   let written = 0;
   let edgesFound = 0;
   const failures: string[] = [];
+  // Les sources que les aretes citent (`since: databook-card:1049`) :
+  // sans leur stub, la reference est pendante (charlotte-smoothie, 1/12).
+  const citedSources = new Set<string>();
   for (const entry of pages) {
     let page: ParsedPage;
     try {
@@ -696,8 +712,19 @@ if (kind === 'crawl') {
     process.stdout.write(`  ${entry.entityId}: ${relations.length} arete(s)\n`);
     if (!stage) continue;
     // eslint-disable-next-line no-await-in-loop
-    if (await addToEntity(entry.entityId, { relations })) written += 1;
+    if (!(await addToEntity(entry.entityId, { relations }))) continue;
+    written += 1;
+    // Les relations seules, et seulement si elles ont ete fondues : une
+    // source citee par une propriete que cette passe ne fond pas n'a
+    // pas a exister.
+    const cited = citedSourceIds({
+      ...mapped,
+      entity: { ...mapped.entity, properties: {}, relations },
+    });
+    for (const sourceId of cited) citedSources.add(sourceId);
   }
+
+  if (stage) await stageCitedSources(citedSources);
 
   process.stdout.write(`\n${edgesFound} arete(s) trouvee(s).\n`);
   if (failures.length > 0) {
@@ -924,7 +951,7 @@ if (kind === 'crawl') {
       + '       bun run import:fandom arc-edges [--category <name>…] [--limit N] [--stage]\n'
       + '       bun run import:fandom chapter-render [--from N] [--to N] [--limit N] [--stage]\n'
       + '       bun run import:fandom appearances [--kind chapter|episode] [--from N] [--to N] [--limit N] [--stage]\n'
-      + '       bun run import:fandom edges --type <entity type> [--limit N] [--stage]\n'
+      + '       bun run import:fandom edges --type <entity type> [--from N] [--limit N] [--stage]\n'
       + '       bun run import:fandom render <page…> [--out <dir>]\n'
       + '       bun run import:fandom check-updates\n',
   );

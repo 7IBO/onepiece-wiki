@@ -30,6 +30,18 @@
     {
       "type": "adapted-by",
       "target": "anime-episode:1155"
+    },
+    {
+      "type": "features",
+      "target": "character:bluegrass"
+    },
+    {
+      "type": "features",
+      "target": "character:belo-betty"
+    },
+    {
+      "type": "features",
+      "target": "character:ahiru"
     }
   ],
   "slug_history": [

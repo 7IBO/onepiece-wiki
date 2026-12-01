@@ -11,7 +11,28 @@
       "value_key": "anime-episode.1022.title"
     }
   },
-  "relations": [],
+  "relations": [
+    {
+      "type": "features",
+      "target": "character:chome"
+    },
+    {
+      "type": "features",
+      "target": "character:bishamon"
+    },
+    {
+      "type": "features",
+      "target": "character:ocho"
+    },
+    {
+      "type": "features",
+      "target": "character:monkey-d-luffy"
+    },
+    {
+      "type": "features",
+      "target": "character:charlotte-perospero-charlotte-perosperaw"
+    }
+  ],
   "slug_history": [
     "episode-1022"
   ]

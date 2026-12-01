@@ -19,5 +19,13 @@
       }
     ]
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "resides-in",
+      "target": "location:ido",
+      "qualifiers": {
+        "since": "anime-episode:99"
+      }
+    }
+  ]
 }

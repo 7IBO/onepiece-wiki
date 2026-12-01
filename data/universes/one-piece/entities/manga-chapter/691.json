@@ -30,6 +30,82 @@
     {
       "type": "adapted-by",
       "target": "anime-episode:617"
+    },
+    {
+      "type": "features",
+      "target": "character:monkey-d-luffy"
+    },
+    {
+      "type": "features",
+      "target": "character:chappe"
+    },
+    {
+      "type": "features",
+      "target": "character:beeyo"
+    },
+    {
+      "type": "features",
+      "target": "character:ally"
+    },
+    {
+      "type": "features",
+      "target": "character:borsalino"
+    },
+    {
+      "type": "features",
+      "target": "character:komille"
+    },
+    {
+      "type": "features",
+      "target": "character:cancer"
+    },
+    {
+      "type": "features",
+      "target": "character:dalmation"
+    },
+    {
+      "type": "features",
+      "target": "character:bastille"
+    },
+    {
+      "type": "features",
+      "target": "character:catacombo"
+    },
+    {
+      "type": "features",
+      "target": "character:daigin"
+    },
+    {
+      "type": "features",
+      "target": "character:brannew"
+    },
+    {
+      "type": "features",
+      "target": "character:bogard"
+    },
+    {
+      "type": "features",
+      "target": "character:heercomes-dasun"
+    },
+    {
+      "type": "features",
+      "target": "character:fullbody"
+    },
+    {
+      "type": "features",
+      "target": "character:belle-mere"
+    },
+    {
+      "type": "features",
+      "target": "character:kandre"
+    },
+    {
+      "type": "features",
+      "target": "character:ain"
+    },
+    {
+      "type": "features",
+      "target": "character:bins"
     }
   ],
   "slug_history": [

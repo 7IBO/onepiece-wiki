@@ -11,7 +11,16 @@
       "value_key": "anime-episode.927.title"
     }
   },
-  "relations": [],
+  "relations": [
+    {
+      "type": "features",
+      "target": "character:chome"
+    },
+    {
+      "type": "features",
+      "target": "character:bishamon"
+    }
+  ],
   "slug_history": [
     "episode-927"
   ]

@@ -43,5 +43,10 @@
       "value": "XF"
     }
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "ate-fruit",
+      "target": "devil-fruit:kobu-kobu-no-mi"
+    }
+  ]
 }

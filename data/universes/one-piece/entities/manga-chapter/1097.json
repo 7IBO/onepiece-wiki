@@ -30,6 +30,14 @@
     {
       "type": "adapted-by",
       "target": "anime-episode:1131"
+    },
+    {
+      "type": "features",
+      "target": "character:bekori"
+    },
+    {
+      "type": "features",
+      "target": "character:belo-betty"
     }
   ],
   "slug_history": [

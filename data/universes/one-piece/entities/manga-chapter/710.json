@@ -34,6 +34,18 @@
     {
       "type": "adapted-by",
       "target": "anime-episode:640"
+    },
+    {
+      "type": "features",
+      "target": "character:monkey-d-luffy"
+    },
+    {
+      "type": "features",
+      "target": "character:bellamy"
+    },
+    {
+      "type": "features",
+      "target": "character:bartolomeo"
     }
   ],
   "slug_history": [

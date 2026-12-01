@@ -31,5 +31,14 @@
       "value": "XF"
     }
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "resides-in",
+      "target": "location:reverse-mountain"
+    },
+    {
+      "type": "resides-in",
+      "target": "location:twin-cape"
+    }
+  ]
 }

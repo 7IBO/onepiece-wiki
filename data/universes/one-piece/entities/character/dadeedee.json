@@ -19,5 +19,10 @@
       }
     ]
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "resides-in",
+      "target": "location:cocoyasi-village"
+    }
+  ]
 }

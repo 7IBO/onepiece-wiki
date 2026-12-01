@@ -11,7 +11,31 @@
       "value_key": "anime-episode.925.title"
     }
   },
-  "relations": [],
+  "relations": [
+    {
+      "type": "features",
+      "target": "character:absalom",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:carrot"
+    },
+    {
+      "type": "features",
+      "target": "character:monkey-d-luffy"
+    },
+    {
+      "type": "features",
+      "target": "character:chome"
+    },
+    {
+      "type": "features",
+      "target": "character:bishamon"
+    }
+  ],
   "slug_history": [
     "episode-925"
   ]

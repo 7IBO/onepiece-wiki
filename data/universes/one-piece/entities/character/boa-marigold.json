@@ -37,5 +37,14 @@
       "value": "S"
     }
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "resides-in",
+      "target": "location:amazon-lily"
+    },
+    {
+      "type": "ate-fruit",
+      "target": "devil-fruit:hebi-hebi-no-mi-model-king-cobra"
+    }
+  ]
 }

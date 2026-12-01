@@ -34,6 +34,37 @@
     {
       "type": "adapted-by",
       "target": "anime-episode:717"
+    },
+    {
+      "type": "features",
+      "target": "character:buffalo",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:bomba"
+    },
+    {
+      "type": "features",
+      "target": "character:bian"
+    },
+    {
+      "type": "features",
+      "target": "character:bobomba"
+    },
+    {
+      "type": "features",
+      "target": "character:baxcon"
+    },
+    {
+      "type": "features",
+      "target": "character:daikon"
+    },
+    {
+      "type": "features",
+      "target": "character:chao"
     }
   ],
   "slug_history": [

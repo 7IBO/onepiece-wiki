@@ -34,6 +34,77 @@
     {
       "type": "adapted-by",
       "target": "anime-episode:924"
+    },
+    {
+      "type": "features",
+      "target": "character:charlotte-smoothie"
+    },
+    {
+      "type": "features",
+      "target": "character:charlotte-cracker",
+      "qualifiers": {
+        "appearance_type": "cover_story"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:charlotte-perospero-charlotte-perosperaw"
+    },
+    {
+      "type": "features",
+      "target": "character:charlotte-daifuku"
+    },
+    {
+      "type": "features",
+      "target": "character:charlotte-zuccotto"
+    },
+    {
+      "type": "features",
+      "target": "character:charlotte-bassquarte"
+    },
+    {
+      "type": "features",
+      "target": "character:charlotte-montd-or"
+    },
+    {
+      "type": "features",
+      "target": "character:charlotte-tablet"
+    },
+    {
+      "type": "features",
+      "target": "character:charlotte-mobile"
+    },
+    {
+      "type": "features",
+      "target": "character:charlotte-raisin"
+    },
+    {
+      "type": "features",
+      "target": "character:charlotte-compote"
+    },
+    {
+      "type": "features",
+      "target": "character:charlotte-effiler"
+    },
+    {
+      "type": "features",
+      "target": "character:charlotte-galette"
+    },
+    {
+      "type": "features",
+      "target": "character:charlotte-poire"
+    },
+    {
+      "type": "features",
+      "target": "character:charlotte-flampe"
+    },
+    {
+      "type": "features",
+      "target": "ship:queen-mama-chanter"
+    },
+    {
+      "type": "features",
+      "target": "character:asashichi"
     }
   ],
   "slug_history": [

@@ -11,7 +11,28 @@
       "value_key": "anime-episode.573.title"
     }
   },
-  "relations": [],
+  "relations": [
+    {
+      "type": "features",
+      "target": "character:camie"
+    },
+    {
+      "type": "features",
+      "target": "character:adelle"
+    },
+    {
+      "type": "features",
+      "target": "organization:ammo-knights"
+    },
+    {
+      "type": "features",
+      "target": "character:monkey-d-luffy"
+    },
+    {
+      "type": "features",
+      "target": "character:den"
+    }
+  ],
   "slug_history": [
     "episode-573"
   ]

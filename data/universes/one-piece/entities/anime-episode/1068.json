@@ -11,7 +11,24 @@
       "value_key": "anime-episode.1068.title"
     }
   },
-  "relations": [],
+  "relations": [
+    {
+      "type": "features",
+      "target": "character:carrot"
+    },
+    {
+      "type": "features",
+      "target": "character:boogie"
+    },
+    {
+      "type": "features",
+      "target": "character:comp"
+    },
+    {
+      "type": "features",
+      "target": "character:monkey-d-luffy"
+    }
+  ],
   "slug_history": [
     "episode-1068"
   ]
