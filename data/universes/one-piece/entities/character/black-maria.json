@@ -43,5 +43,28 @@
       "value": "S"
     }
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "crew:beasts-pirates"
+    },
+    {
+      "type": "originates-from",
+      "target": "location:wano-country",
+      "qualifiers": {
+        "since": "databook-card:1553"
+      }
+    },
+    {
+      "type": "resides-in",
+      "target": "location:onigashima",
+      "qualifiers": {
+        "since": "manga-chapter:981"
+      }
+    },
+    {
+      "type": "ate-fruit",
+      "target": "devil-fruit:kumo-kumo-no-mi-model-rosamygale-grauvogeli"
+    }
+  ]
 }

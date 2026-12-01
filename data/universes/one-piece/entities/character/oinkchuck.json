@@ -19,5 +19,10 @@
       }
     ]
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "crew:thriller-bark-pirates"
+    }
+  ]
 }

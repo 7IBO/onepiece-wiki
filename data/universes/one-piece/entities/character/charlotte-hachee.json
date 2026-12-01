@@ -27,5 +27,14 @@
       "value": "12-10"
     }
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "organization:charlotte-family"
+    },
+    {
+      "type": "member-of",
+      "target": "crew:big-mom-pirates"
+    }
+  ]
 }

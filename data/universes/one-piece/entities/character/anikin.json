@@ -24,5 +24,14 @@
       }
     ]
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "resides-in",
+      "target": "location:nanohana"
+    },
+    {
+      "type": "resides-in",
+      "target": "location:arabasta-kingdom"
+    }
+  ]
 }

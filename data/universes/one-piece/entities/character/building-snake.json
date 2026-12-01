@@ -28,5 +28,13 @@
       }
     ]
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "crew:red-hair-pirates",
+      "qualifiers": {
+        "since": "manga-chapter:41"
+      }
+    }
+  ]
 }

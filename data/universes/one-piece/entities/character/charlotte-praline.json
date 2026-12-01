@@ -36,5 +36,34 @@
       "value": "S"
     }
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "crew:sun-pirates",
+      "qualifiers": {
+        "since": "manga-chapter:830"
+      }
+    },
+    {
+      "type": "member-of",
+      "target": "organization:charlotte-family",
+      "qualifiers": {
+        "since": "manga-chapter:830"
+      }
+    },
+    {
+      "type": "member-of",
+      "target": "crew:big-mom-pirates",
+      "qualifiers": {
+        "since": "manga-chapter:830"
+      }
+    },
+    {
+      "type": "originates-from",
+      "target": "location:totto-land",
+      "qualifiers": {
+        "since": "databook-card:0997"
+      }
+    }
+  ]
 }

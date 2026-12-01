@@ -46,5 +46,31 @@
       }
     ]
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "organization:buggy-s-delivery",
+      "qualifiers": {
+        "since": "manga-chapter:1058"
+      }
+    },
+    {
+      "type": "member-of",
+      "target": "crew:buggy-and-alvida-alliance",
+      "qualifiers": {
+        "since": "manga-chapter:1058"
+      }
+    },
+    {
+      "type": "member-of",
+      "target": "crew:buggy-pirates",
+      "qualifiers": {
+        "since": "manga-chapter:1058"
+      }
+    },
+    {
+      "type": "resides-in",
+      "target": "location:karai-bari-island"
+    }
+  ]
 }

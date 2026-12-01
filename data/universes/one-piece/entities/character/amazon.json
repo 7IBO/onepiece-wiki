@@ -31,5 +31,20 @@
       "value": "X"
     }
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "originates-from",
+      "target": "location:skypiea",
+      "qualifiers": {
+        "since": "databook-card:0281"
+      }
+    },
+    {
+      "type": "resides-in",
+      "target": "location:skypiea",
+      "qualifiers": {
+        "since": "manga-chapter:238"
+      }
+    }
+  ]
 }

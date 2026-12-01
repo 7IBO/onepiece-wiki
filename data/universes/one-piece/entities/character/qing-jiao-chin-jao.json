@@ -49,5 +49,14 @@
       "value": "F"
     }
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "crew:happo-navy"
+    },
+    {
+      "type": "resides-in",
+      "target": "location:kano-country"
+    }
+  ]
 }

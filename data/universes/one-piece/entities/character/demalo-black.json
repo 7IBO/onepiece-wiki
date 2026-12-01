@@ -54,5 +54,13 @@
       "value": "S"
     }
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "crew:fake-straw-hat-crew",
+      "qualifiers": {
+        "since": "manga-chapter:598"
+      }
+    }
+  ]
 }

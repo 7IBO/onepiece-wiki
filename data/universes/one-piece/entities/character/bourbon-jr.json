@@ -37,5 +37,13 @@
       "value": "F"
     }
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "originates-from",
+      "target": "location:arabasta-kingdom",
+      "qualifiers": {
+        "since": "databook-card:209"
+      }
+    }
+  ]
 }

@@ -43,5 +43,13 @@
       "value": "F"
     }
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "originates-from",
+      "target": "location:totto-land",
+      "qualifiers": {
+        "since": "databook-card:0477"
+      }
+    }
+  ]
 }

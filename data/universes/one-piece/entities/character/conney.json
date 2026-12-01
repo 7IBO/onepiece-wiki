@@ -37,5 +37,17 @@
       "value": "XF"
     }
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "originates-from",
+      "target": "location:sorbet-kingdom",
+      "qualifiers": {
+        "since": "databook-card:1818"
+      }
+    },
+    {
+      "type": "resides-in",
+      "target": "location:sorbet-kingdom"
+    }
+  ]
 }

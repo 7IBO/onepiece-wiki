@@ -27,5 +27,13 @@
       }
     ]
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "crew:spade-pirates",
+      "qualifiers": {
+        "since": "manga-chapter:552"
+      }
+    }
+  ]
 }

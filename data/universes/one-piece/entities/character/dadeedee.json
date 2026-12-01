@@ -19,5 +19,14 @@
       }
     ]
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "originates-from",
+      "target": "location:conomi-islands"
+    },
+    {
+      "type": "resides-in",
+      "target": "location:cocoyasi-village"
+    }
+  ]
 }

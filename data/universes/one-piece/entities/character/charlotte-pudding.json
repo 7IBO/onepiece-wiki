@@ -36,5 +36,31 @@
       "value": "XF"
     }
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "organization:charlotte-family",
+      "qualifiers": {
+        "since": "manga-chapter:812"
+      }
+    },
+    {
+      "type": "member-of",
+      "target": "crew:big-mom-pirates",
+      "qualifiers": {
+        "since": "manga-chapter:812"
+      }
+    },
+    {
+      "type": "originates-from",
+      "target": "location:totto-land",
+      "qualifiers": {
+        "since": "databook-card:0983"
+      }
+    },
+    {
+      "type": "ate-fruit",
+      "target": "devil-fruit:memo-memo-no-mi"
+    }
+  ]
 }

@@ -48,5 +48,10 @@
       "value": "X"
     }
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "crew:black-cat-pirates"
+    }
+  ]
 }

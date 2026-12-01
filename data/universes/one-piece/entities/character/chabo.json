@@ -32,5 +32,10 @@
       "value": "06-14"
     }
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "originates-from",
+      "target": "location:conomi-islands"
+    }
+  ]
 }
