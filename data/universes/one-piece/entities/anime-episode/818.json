@@ -11,7 +11,28 @@
       "value_key": "anime-episode.818.title"
     }
   },
-  "relations": [],
+  "relations": [
+    {
+      "type": "features",
+      "target": "character:charlotte-pudding"
+    },
+    {
+      "type": "features",
+      "target": "character:charlotte-brulee"
+    },
+    {
+      "type": "features",
+      "target": "character:carrot"
+    },
+    {
+      "type": "features",
+      "target": "character:charlotte-opera"
+    },
+    {
+      "type": "features",
+      "target": "character:monkey-d-luffy"
+    }
+  ],
   "slug_history": [
     "episode-818"
   ]

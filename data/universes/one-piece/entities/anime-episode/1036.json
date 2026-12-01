@@ -11,7 +11,48 @@
       "value_key": "anime-episode.1036.title"
     }
   },
-  "relations": [],
+  "relations": [
+    {
+      "type": "features",
+      "target": "character:monkey-d-luffy"
+    },
+    {
+      "type": "features",
+      "target": "character:bb"
+    },
+    {
+      "type": "features",
+      "target": "character:bao-huang"
+    },
+    {
+      "type": "features",
+      "target": "character:ocho"
+    },
+    {
+      "type": "features",
+      "target": "character:babanuki"
+    },
+    {
+      "type": "features",
+      "target": "character:briscola"
+    },
+    {
+      "type": "features",
+      "target": "character:charlotte-perospero-charlotte-perosperaw"
+    },
+    {
+      "type": "features",
+      "target": "character:ashura-doji"
+    },
+    {
+      "type": "features",
+      "target": "character:black-maria"
+    },
+    {
+      "type": "features",
+      "target": "character:who-s-who"
+    }
+  ],
   "slug_history": [
     "episode-1036"
   ]

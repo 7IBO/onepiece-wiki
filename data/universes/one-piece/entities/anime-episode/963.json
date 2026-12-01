@@ -11,7 +11,24 @@
       "value_key": "anime-episode.963.title"
     }
   },
-  "relations": [],
+  "relations": [
+    {
+      "type": "features",
+      "target": "character:andre"
+    },
+    {
+      "type": "features",
+      "target": "character:atmos"
+    },
+    {
+      "type": "features",
+      "target": "character:blenheim"
+    },
+    {
+      "type": "features",
+      "target": "character:ashura-doji"
+    }
+  ],
   "slug_history": [
     "episode-963"
   ]
