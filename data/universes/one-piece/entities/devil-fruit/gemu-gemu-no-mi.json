@@ -21,5 +21,10 @@
       }
     ]
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "held-by",
+      "target": "crew:fischer-s-pirates"
+    }
+  ]
 }
