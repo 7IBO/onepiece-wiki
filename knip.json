@@ -31,6 +31,7 @@
         "vite.config.ts",
         "scripts/*.ts",
         "src/router.tsx",
+        "src/start.ts",
         "src/routeTree.gen.ts",
         "src/routes/**/*.{ts,tsx}"
       ]

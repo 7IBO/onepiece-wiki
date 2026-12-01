@@ -42,8 +42,25 @@
  * - Type: Archivo Variable, expanded and heavy, is the branded
  *   display voice; Inter carries data and UI.
  */
+/*
+ * Police de secours calee sur Inter (THI-2361). Le sous-titre de
+ * l'accueil est l'element du LCP : peint d'abord en Arial, il
+ * grandissait a l'arrivee d'Inter, et ce second rendu redevenait le LCP.
+ * Arial (ou Liberation Sans, de memes metriques) a la taille d'Inter
+ * occupe la meme boite : l'echange de police ne deplace plus rien.
+ * Valeurs reprises de `next/font` pour Inter.
+ */
+@font-face {
+  font-family: 'Inter Fallback';
+  src: local('Arial'), local('Liberation Sans'), local('Helvetica');
+  ascent-override: 90.44%;
+  descent-override: 22.52%;
+  line-gap-override: 0%;
+  size-adjust: 107.12%;
+}
+
 @theme {
-  --font-sans: 'Inter Variable', ui-sans-serif, system-ui, sans-serif;
+  --font-sans: 'Inter Variable', 'Inter Fallback', ui-sans-serif, system-ui, sans-serif;
   --font-display: 'Archivo Variable', ui-sans-serif, system-ui, sans-serif;
 
   /* Encre neutre. Le fond ne porte plus de teinte : c'est l'illustration
