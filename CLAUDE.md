@@ -1,4 +1,4 @@
-# Claude Code Instructions — One Piece Wiki
+# Claude Code Instructions: One Piece Wiki
 
 > Shared rules first: read [7IBO/socle](https://github.com/7IBO/socle)
 > (`CLAUDE.md`, then the file of the topic at hand: git, PR, review, CI,
@@ -26,17 +26,17 @@ universe in scope right now is One Piece.
 At the start of any session, read these files in order:
 
 1. `/CLAUDE.md` (this file)
-2. `/docs/STATE.md` — current status + open/blocked threads (read this
+2. `/docs/STATE.md`: current status + open/blocked threads (read this
    first to resume work mid-stream)
-3. `/docs/VISION.md` — product intent, audiences, competitor read, and the
+3. `/docs/VISION.md`: product intent, audiences, competitor read, and the
    maintainer's **design taste calibration** (9 iterations, 7 rejected).
    Mandatory before any `apps/web`, importer or acquisition work.
-4. `/docs/ARCHITECTURE.md` — high-level vision and stack
-5. `/docs/DATA_MODEL.md` — the three primitives and all data concepts
-6. `/docs/SCHEMA_SPEC.md` — formal spec of schema files
-7. `/docs/CONVENTIONS.md` — naming, code style, file organization
-8. `/docs/ROADMAP.md` — phases and current state
-9. `/docs/DECISIONS.md` — log of architectural decisions
+4. `/docs/ARCHITECTURE.md`: high-level vision and stack
+5. `/docs/DATA_MODEL.md`: the three primitives and all data concepts
+6. `/docs/SCHEMA_SPEC.md`: formal spec of schema files
+7. `/docs/CONVENTIONS.md`: naming, code style, file organization
+8. `/docs/ROADMAP.md`: phases and current state
+9. `/docs/DECISIONS.md`: log of architectural decisions
 
 If any task touches a specialized area, also read the relevant deep-dive doc:
 
@@ -46,7 +46,7 @@ If any task touches a specialized area, also read the relevant deep-dive doc:
 - `/docs/DASHBOARD_ARCHITECTURE.md` for dashboard work
 - `/docs/I18N_STRATEGY.md` for any translation-related work
 - `/docs/IMAGES.md` for image entities, upload, R2 storage, licensing
-- `/docs/PUBLIC_API_DESIGN.md` for anything touching the future public REST API, wire formats, SDK API surface, or API versioning (design-only, not yet implemented — cf. ADR-025)
+- `/docs/PUBLIC_API_DESIGN.md` for anything touching the future public REST API, wire formats, SDK API surface, or API versioning (design-only, not yet implemented: cf. ADR-025)
 
 ## Non-negotiable rules
 
@@ -65,7 +65,7 @@ If any task touches a specialized area, also read the relevant deep-dive doc:
   `devil-fruit:gomu-gomu-no-mi`, `manga-chapter:1044`. The id and the slug
   say the **same thing**: the id is `type:` followed by the entity's slug,
   never a shorter nickname (ADR-126). IDs are immutable. Slugs may
-  change (with redirect history) — and an id follows.
+  change (with redirect history), and an id follows.
 - **No parenthesised data in a slug or an id** (ADR-124): a parenthesis in a
   source name carries an edition, a disambiguator or a precision, never the
   identity. `Mr. 3 (Galdino)` → `character:mr-3`, display name unchanged.
@@ -114,7 +114,7 @@ If any task touches a specialized area, also read the relevant deep-dive doc:
 - **Formatter**: dprint (oxfmt under consideration when it stabilises)
 - **Type checker**: `tsc --noEmit`, cached via Turborepo
 - **Tests (unit)**: `bun test` (the repo standardised on Bun's built-in
-  test runner; Vitest was removed — see ADR-030)
+  test runner; Vitest was removed: see ADR-030)
 - **Tests (e2e)**: Playwright
 - **Git hooks**: lefthook
 - **Commit convention**: Conventional Commits, enforced by commitlint
@@ -151,10 +151,10 @@ A task is done when all of the following are true:
 5. `bun run lint` passes with zero warnings on touched files
 6. `bun run format` has been applied
 7. **Affected apps build.** If a change can touch the build (deps,
-   `apps/dashboard`, vite/nitro config, etc.), run the app build —
-   `bun run -F @onepiece-wiki/dashboard build` — before committing.
+   `apps/dashboard`, vite/nitro config, etc.), run the app build
+   (`bun run -F @onepiece-wiki/dashboard build`) before committing.
    CI now runs this too. **Deploy config (`vercel.json`, nitro preset,
-   `NITRO_PRESET`) cannot be verified locally** — those changes only
+   `NITRO_PRESET`) cannot be verified locally**: those changes only
    prove out on the platform, so flag them for human review and never
    merge them blind (lesson from #23: a `vercel.json` `buildCommand`
    change passed every local check but broke the Vercel deployment).

@@ -12,11 +12,11 @@ Every historisable value carries up to four axes of metadata beyond the
 value itself:
 
 1. **When** the value applies (`since`, optional `until`)
-2. **Who believes it** — implicit in `epistemic_status` or explicit in
+2. **Who believes it**: implicit in `epistemic_status` or explicit in
    `believed_by` / `known_truth_by`
-3. **Whether it's true** — `epistemic_status`, optionally with
+3. **Whether it's true**: `epistemic_status`, optionally with
    `actual_value` for the real truth
-4. **What event triggered it** — optional `event` reference
+4. **What event triggered it**: optional `event` reference
 
 ## Epistemic statuses
 
@@ -181,7 +181,7 @@ definition of `review_status` and its sibling qualifier `assisted_by`.
 ]
 ```
 
-### Reclassification by reveal — the Nika case
+### Reclassification by reveal: the Nika case
 
 The Gomu Gomu no Mi reveal (chapter 1044) is the canonical **multi-axis** case:
 the fruit's `classification`, its true `name`, and its `zoan_model` (ADR-039)

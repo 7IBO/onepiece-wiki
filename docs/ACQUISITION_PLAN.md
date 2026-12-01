@@ -2,7 +2,7 @@
 
 Analyse de la demande « avoir notre worker pour récupérer toutes
 données Fandom et TMDB », écrite après avoir **compté** le corpus, le
-registre d'import et le catalogue Fandom — pas d'après les intentions
+registre d'import et le catalogue Fandom, pas d'après les intentions
 des docs.
 
 ## 1. Ce qui est déjà là
@@ -18,7 +18,7 @@ crawl → PUSH sur une branche → valide → rapporte → ouvre la PR
 ```
 
 > « Run 8 mapped 398 chapters and threw every one away because a
-> single staged file failed validation. » — d'où le push **avant**
+> single staged file failed validation. » : d'où le push **avant**
 > toute validation : le crawl est l'artefact cher et non rejouable,
 > il atteint une branche avant qu'on ait le droit de le juger.
 
@@ -43,7 +43,7 @@ suivies**, et rien d'autre.
 | `anime-episode` |          1176 |              1176 |
 | `volume`        |           115 |               115 |
 | `character`     |         **1** |                10 |
-| tout le reste   |         **0** |                 — |
+| tout le reste   |         **0** |                 - |
 
 Les 49 arcs, le fruit, l'équipage, les sagas ne viennent pas du
 crawl : ils ont été semés à la main ou importés par un autre chemin.
@@ -53,7 +53,7 @@ crawl : ils ont été semés à la main ou importés par un autre chemin.
 D'après `docs/audits/fandom-structure-2026-08-27.json` (transclusions
 réelles, plafonnées à 500 par l'échantillonnage) :
 
-**Un mapper existe, zéro page importée** — c'est le trou immédiat :
+**Un mapper existe, zéro page importée** : c'est le trou immédiat :
 
 | template         |                             pages | mapper            |
 | ---------------- | --------------------------------: | ----------------- |
@@ -65,7 +65,7 @@ réelles, plafonnées à 500 par l'échantillonnage) :
 | Weapon Box       |                               112 | `weapon` ✅       |
 | Arc Box          |                                70 | `arc` ✅          |
 
-**Aucun mapper** — invisibles tant qu'on n'en écrit pas un :
+**Aucun mapper** : invisibles tant qu'on n'en écrit pas un :
 
 | template     |  pages | type au schéma  |
 | ------------ | -----: | --------------- |
@@ -95,7 +95,7 @@ Et c'est TMDB qui répond aux deux trous que j'ai mesurés côté rendu :
 | **français** | 2522 clés sur 2572    | titre + synopsis d'épisode en FR                                        |
 
 Les 3 entités `image` du corpus pointent d'ailleurs sur
-`images.onepiece-wiki.example` — **un domaine fictif**. Il n'y a
+`images.onepiece-wiki.example`: **un domaine fictif**. Il n'y a
 aucune vraie image, toute l'illustration du site est générée.
 
 ### Rien n'avance tout seul
@@ -124,25 +124,25 @@ décident, et aucune n'est négociable :
 
 1. **La source de vérité est git.** `CLAUDE.md` : « The source of
    truth is JSON files in `/data` ». Un worker ne peut pas écrire
-   dans une base — sa sortie est un commit et une PR.
+   dans une base : sa sortie est un commit et une PR.
 2. **Rien ne merge sans humain** (ADR-079 §4). Le worker alimente la
    file de modération, il ne publie pas.
 3. **Le crawl est long.** 1 500 personnages avec un batcher
    respectueux, ce sont des dizaines de minutes. Une fonction
    serverless Vercel plafonne à 60 s (Hobby) / 300 s (Pro).
-   **Elle ne peut pas porter le crawl** — seulement le déclencher.
+   **Elle ne peut pas porter le crawl** : seulement le déclencher.
 
 D'où la conclusion, qui est un peu moins excitante que « bâtissons un
 worker » : **le bon worker est celui qu'on a déjà**. Un runner GitHub
 Actions donne 6 h de timeout, un egress normal, les secrets, et le
-dépôt est déjà sous la main — pas de checkout distant, pas de jeton à
+dépôt est déjà sous la main, pas de checkout distant, pas de jeton à
 fabriquer pour pousser. Un worker Vercel devrait de toute façon
 pousser sur GitHub, avec moins de temps et plus de pièces.
 
 Ce que Vercel apporte, en revanche, c'est le **poste de pilotage** :
 le dashboard y tourne déjà, il a déjà une App GitHub et Octokit, il a
 déjà la file de modération. Il lui manque le droit `actions: write`
-sur l'App — un réglage, pas un chantier — pour déclencher les runs et
+sur l'App (un réglage, pas un chantier) pour déclencher les runs et
 montrer la frontière.
 
 ## 4. Ce qu'il faut construire, par ordre de rendement
@@ -153,7 +153,7 @@ montrer la frontière.
    (`fandom-pages.json`) porte déjà la moitié de l'information.
 2. **Un cron qui avance seul.** Décommenter `fandom-sync` est un
    geste ; le vrai travail est un run périodique qui lit la frontière,
-   prend le prochain lot, et ouvre **une PR par lot** — assez petite
+   prend le prochain lot, et ouvre **une PR par lot** : assez petite
    pour être relue.
 3. **Le client TMDB.** C'est ce qui débloque les images et le
    français, les deux trous les plus visibles à l'écran. Le chemin
@@ -173,7 +173,7 @@ montrer la frontière.
 - **`overwrite` sur un ré-import.** Le flag existe et le workflow
   prévient qu'il **écrase** ce qu'un humain a corrigé. Un worker
   périodique doit savoir distinguer « le mapper a appris à lire un
-  champ de plus » de « quelqu'un a corrigé cette valeur à la main » —
+  champ de plus » de « quelqu'un a corrigé cette valeur à la main »,
   aujourd'hui il ne le sait pas.
 - **Le quota Vercel.** Chaque PR d'import déclenche deux déploiements
   de preview. À une cinquantaine de PR, le plan gratuit (100
