@@ -4,7 +4,7 @@
  */
 import { createFileRoute } from '@tanstack/react-router';
 import { type ReactElement } from 'react';
-import { legalNotice } from '../lib/legal';
+import { CONTACT, legalNotice } from '../lib/legal';
 import { useLocale } from './__root';
 
 export const Route = createFileRoute('/legal')({
@@ -26,10 +26,25 @@ function LegalPage(): ReactElement {
         <section key={section.title} className='border-t border-line py-5'>
           <h2 className='label-xs text-gold'>{section.title}</h2>
           {section.lines.map((line) => (
-            <p key={line} className='mt-2 text-[15px] leading-relaxed text-fg'>{line}</p>
+            <p key={line} className='mt-2 text-[15px] leading-relaxed text-fg'>
+              <WithContactLink line={line} />
+            </p>
           ))}
         </section>
       ))}
     </div>
+  );
+}
+
+/** The contact address, wherever a line names it, becomes a mail link. */
+function WithContactLink({ line }: { readonly line: string; }): ReactElement {
+  const at = line.indexOf(CONTACT);
+  if (at === -1) return <>{line}</>;
+  return (
+    <>
+      {line.slice(0, at)}
+      <a href={`mailto:${CONTACT}`} className='text-gold underline underline-offset-2'>{CONTACT}</a>
+      {line.slice(at + CONTACT.length)}
+    </>
   );
 }
