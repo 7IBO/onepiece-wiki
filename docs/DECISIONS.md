@@ -8161,7 +8161,7 @@ numéro.
   plutôt que d'y figurer sans intervalle ; les arcs d'anime (filler,
   cover story) n'appartiennent à aucune saga et sont absents des deux.
 
-## ADR-134: The shared checks of 7IBO/socle run in the one CI job
+## ADR-136: The shared checks of 7IBO/socle run in the one CI job
 
 **Date**: 2026-12-01
 
