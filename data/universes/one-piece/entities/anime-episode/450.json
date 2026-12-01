@@ -11,7 +11,20 @@
       "value_key": "anime-episode.450.title"
     }
   },
-  "relations": [],
+  "relations": [
+    {
+      "type": "features",
+      "target": "character:daz-bonez"
+    },
+    {
+      "type": "features",
+      "target": "character:monkey-d-luffy"
+    },
+    {
+      "type": "features",
+      "target": "character:bentham"
+    }
+  ],
   "slug_history": [
     "episode-450"
   ]

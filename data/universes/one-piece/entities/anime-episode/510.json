@@ -11,7 +11,20 @@
       "value_key": "anime-episode.510.title"
     }
   },
-  "relations": [],
+  "relations": [
+    {
+      "type": "features",
+      "target": "character:monkey-d-luffy"
+    },
+    {
+      "type": "features",
+      "target": "character:bunny-joe"
+    },
+    {
+      "type": "features",
+      "target": "character:caroline"
+    }
+  ],
   "slug_history": [
     "episode-510"
   ]

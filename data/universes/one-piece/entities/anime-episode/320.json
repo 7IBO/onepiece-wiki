@@ -15,6 +15,17 @@
     {
       "type": "part-of-arc",
       "target": "arc:post-enies-lobby"
+    },
+    {
+      "type": "features",
+      "target": "character:monkey-d-luffy"
+    },
+    {
+      "type": "features",
+      "target": "character:arlong",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
     }
   ],
   "slug_history": [

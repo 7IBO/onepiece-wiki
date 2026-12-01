@@ -11,7 +11,23 @@
       "value_key": "anime-episode.68.title"
     }
   },
-  "relations": [],
+  "relations": [
+    {
+      "type": "features",
+      "target": "character:monkey-d-luffy"
+    },
+    {
+      "type": "features",
+      "target": "character:arlong",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:bogard"
+    }
+  ],
   "slug_history": [
     "episode-68"
   ]

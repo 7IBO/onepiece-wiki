@@ -11,7 +11,68 @@
       "value_key": "anime-episode.742.title"
     }
   },
-  "relations": [],
+  "relations": [
+    {
+      "type": "features",
+      "target": "character:monkey-d-luffy"
+    },
+    {
+      "type": "features",
+      "target": "character:qing-jiao-chin-jao"
+    },
+    {
+      "type": "features",
+      "target": "character:bartolomeo"
+    },
+    {
+      "type": "features",
+      "target": "character:bastille"
+    },
+    {
+      "type": "features",
+      "target": "character:cavendish"
+    },
+    {
+      "type": "features",
+      "target": "character:blue-gilly"
+    },
+    {
+      "type": "features",
+      "target": "character:abdullah"
+    },
+    {
+      "type": "features",
+      "target": "character:boo"
+    },
+    {
+      "type": "features",
+      "target": "character:cotton"
+    },
+    {
+      "type": "features",
+      "target": "character:chao"
+    },
+    {
+      "type": "features",
+      "target": "character:daikon"
+    },
+    {
+      "type": "features",
+      "target": "character:bobomba"
+    },
+    {
+      "type": "features",
+      "target": "character:bomba"
+    },
+    {
+      "type": "features",
+      "target": "character:baxcon"
+    },
+    {
+      "type": "features",
+      "target": "character:baby-5"
+    }
+  ],
   "slug_history": [
     "episode-742"
   ]
