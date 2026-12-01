@@ -31,13 +31,5 @@
       "value": "X"
     }
   },
-  "relations": [
-    {
-      "type": "originates-from",
-      "target": "location:ohara",
-      "qualifiers": {
-        "since": "databook-card:0426"
-      }
-    }
-  ]
+  "relations": []
 }

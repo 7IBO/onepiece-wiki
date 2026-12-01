@@ -24,10 +24,6 @@
   },
   "relations": [
     {
-      "type": "member-of",
-      "target": "crew:trump-pirates"
-    },
-    {
       "type": "ate-fruit",
       "target": "devil-fruit:kachi-kachi-no-mi"
     }

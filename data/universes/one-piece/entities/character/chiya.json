@@ -19,10 +19,5 @@
       }
     ]
   },
-  "relations": [
-    {
-      "type": "originates-from",
-      "target": "location:jaya"
-    }
-  ]
+  "relations": []
 }

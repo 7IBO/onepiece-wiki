@@ -49,10 +49,5 @@
       }
     ]
   },
-  "relations": [
-    {
-      "type": "member-of",
-      "target": "crew:heart-pirates"
-    }
-  ]
+  "relations": []
 }

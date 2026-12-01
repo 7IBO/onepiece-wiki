@@ -29,10 +29,6 @@
   },
   "relations": [
     {
-      "type": "member-of",
-      "target": "crew:silver-pirate-alliance"
-    },
-    {
       "type": "ate-fruit",
       "target": "devil-fruit:koro-koro-no-mi"
     }

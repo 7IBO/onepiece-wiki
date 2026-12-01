@@ -49,10 +49,6 @@
   },
   "relations": [
     {
-      "type": "originates-from",
-      "target": "location:notice"
-    },
-    {
       "type": "ate-fruit",
       "target": "devil-fruit:bane-bane-no-mi"
     }

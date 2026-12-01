@@ -27,13 +27,12 @@ L'audit du 29/11 trouvait des fiches en impasse : 5 liens d'équipage,
 1 fruit mangé, 0 apparition sur `main`. Deux passes à arêtes seules,
 déjà écrites, n'avaient jamais été menées au bout.
 
-| relation          | avant |      après |
-| ----------------- | ----: | ---------: |
-| `features`        |     0 | **10 294** |
-| `member-of`       |     5 |    **271** |
-| `resides-in`      |     0 |    **123** |
-| `ate-fruit`       |     1 |     **75** |
-| `originates-from` |     0 |     **51** |
+| relation     | avant |      après |
+| ------------ | ----: | ---------: |
+| `features`   |     0 | **10 294** |
+| `member-of`  |     5 |    **241** |
+| `resides-in` |     0 |    **123** |
+| `ate-fruit`  |     1 |     **75** |
 
 - La récolte des chapitres 1 à 100, restée sur
   `import/appearances-34503377009` depuis le 10/09, est fusionnée ; le
@@ -45,6 +44,15 @@ déjà écrites, n'avaient jamais été menées au bout.
 - La passe `edges` écrit maintenant les sources citées par ses
   relations (`since: databook-card:1049`), comme le crawl : sans elles,
   `check:references` refusait le corpus.
+
+Deux sortes de liens lus sur Fandom sont laissées en avertissement,
+parce que le schéma les refuse (`check:coherence`) :
+
+- l'**origine** d'un personnage (51 liens) : `originates-from` part
+  d'une race, et `born-in` dit un lieu de naissance, ce qu'une origine
+  n'est pas toujours. Il faut décider quelle relation la porte ;
+- une **appartenance sans source citée** (30) : `member-of` exige
+  `since`.
 
 **Ce qui manque encore** : les cibles hors corpus. 455 personnages sur
 2 539 (l'import s'est arrêté à la lettre D) : Robin, Franky, Brook,

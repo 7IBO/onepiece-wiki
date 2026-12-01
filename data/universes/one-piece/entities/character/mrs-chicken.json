@@ -24,10 +24,6 @@
   },
   "relations": [
     {
-      "type": "originates-from",
-      "target": "location:goa-kingdom"
-    },
-    {
       "type": "resides-in",
       "target": "location:foosha-village"
     }

@@ -19,10 +19,6 @@
   },
   "relations": [
     {
-      "type": "originates-from",
-      "target": "location:swallow-island"
-    },
-    {
       "type": "resides-in",
       "target": "location:swallow-island"
     },

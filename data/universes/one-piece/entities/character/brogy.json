@@ -50,10 +50,6 @@
   },
   "relations": [
     {
-      "type": "member-of",
-      "target": "crew:giant-warrior-pirates"
-    },
-    {
       "type": "resides-in",
       "target": "location:elbaph"
     }

@@ -32,10 +32,6 @@
   },
   "relations": [
     {
-      "type": "member-of",
-      "target": "crew:world-pirates"
-    },
-    {
       "type": "ate-fruit",
       "target": "devil-fruit:moa-moa-no-mi"
     }

@@ -52,13 +52,6 @@
       "qualifiers": {
         "since": "manga-chapter:584"
       }
-    },
-    {
-      "type": "originates-from",
-      "target": "location:goa-kingdom",
-      "qualifiers": {
-        "since": "databook-card:0661"
-      }
     }
   ]
 }

@@ -42,10 +42,5 @@
       "value": "X"
     }
   },
-  "relations": [
-    {
-      "type": "originates-from",
-      "target": "location:wano-country"
-    }
-  ]
+  "relations": []
 }

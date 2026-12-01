@@ -50,13 +50,6 @@
   },
   "relations": [
     {
-      "type": "originates-from",
-      "target": "location:taya-kingdom",
-      "qualifiers": {
-        "since": "sbs:volume-110"
-      }
-    },
-    {
       "type": "ate-fruit",
       "target": "devil-fruit:mori-mori-no-mi"
     }

@@ -26,10 +26,6 @@
   },
   "relations": [
     {
-      "type": "member-of",
-      "target": "crew:schneider-pirates"
-    },
-    {
       "type": "ate-fruit",
       "target": "devil-fruit:tori-tori-no-mi-model-eagle"
     }

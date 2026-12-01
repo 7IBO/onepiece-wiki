@@ -59,13 +59,6 @@
       }
     },
     {
-      "type": "originates-from",
-      "target": "location:totto-land",
-      "qualifiers": {
-        "since": "databook-card:1049"
-      }
-    },
-    {
       "type": "ate-fruit",
       "target": "devil-fruit:shibo-shibo-no-mi"
     }

@@ -33,13 +33,6 @@
   },
   "relations": [
     {
-      "type": "originates-from",
-      "target": "location:organ-islands",
-      "qualifiers": {
-        "since": "databook-card:0052"
-      }
-    },
-    {
       "type": "resides-in",
       "target": "location:orange-town"
     }

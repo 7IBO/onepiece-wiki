@@ -47,10 +47,6 @@
   },
   "relations": [
     {
-      "type": "member-of",
-      "target": "crew:donquixote-pirates"
-    },
-    {
       "type": "ate-fruit",
       "target": "devil-fruit:guru-guru-no-mi"
     }

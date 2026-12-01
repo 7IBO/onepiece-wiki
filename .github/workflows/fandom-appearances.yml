@@ -138,7 +138,7 @@ jobs:
         if: steps.push.outputs.pushed == 'true'
         continue-on-error: true
         run: |
-          if bun run validate && bun run check:references; then
+          if bun run validate && bun run check:references && bun run check:coherence; then
             echo "### Validation : OK" >> "$GITHUB_STEP_SUMMARY"
           else
             {

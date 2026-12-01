@@ -45,17 +45,6 @@
   },
   "relations": [
     {
-      "type": "member-of",
-      "target": "crew:beasts-pirates"
-    },
-    {
-      "type": "originates-from",
-      "target": "location:wano-country",
-      "qualifiers": {
-        "since": "databook-card:1553"
-      }
-    },
-    {
       "type": "resides-in",
       "target": "location:onigashima",
       "qualifiers": {

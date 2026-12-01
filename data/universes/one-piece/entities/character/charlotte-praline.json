@@ -57,13 +57,6 @@
       "qualifiers": {
         "since": "manga-chapter:830"
       }
-    },
-    {
-      "type": "originates-from",
-      "target": "location:totto-land",
-      "qualifiers": {
-        "since": "databook-card:0997"
-      }
     }
   ]
 }

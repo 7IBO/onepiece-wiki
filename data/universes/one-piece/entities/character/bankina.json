@@ -27,10 +27,5 @@
       "value": "12-17"
     }
   },
-  "relations": [
-    {
-      "type": "originates-from",
-      "target": "location:syrup-village"
-    }
-  ]
+  "relations": []
 }

@@ -50,10 +50,5 @@
       }
     ]
   },
-  "relations": [
-    {
-      "type": "originates-from",
-      "target": "location:ryugu-kingdom"
-    }
-  ]
+  "relations": []
 }

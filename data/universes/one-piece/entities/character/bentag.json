@@ -34,10 +34,5 @@
       }
     ]
   },
-  "relations": [
-    {
-      "type": "member-of",
-      "target": "crew:bounty-pirates"
-    }
-  ]
+  "relations": []
 }

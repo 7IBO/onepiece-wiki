@@ -25,10 +25,5 @@
       }
     ]
   },
-  "relations": [
-    {
-      "type": "member-of",
-      "target": "crew:bayan-pirates"
-    }
-  ]
+  "relations": []
 }

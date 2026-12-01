@@ -21,10 +21,6 @@
   },
   "relations": [
     {
-      "type": "originates-from",
-      "target": "location:ryugu-kingdom"
-    },
-    {
       "type": "resides-in",
       "target": "location:mermaid-cove"
     }

@@ -27,14 +27,5 @@
       }
     ]
   },
-  "relations": [
-    {
-      "type": "member-of",
-      "target": "crew:bounty-pirates"
-    },
-    {
-      "type": "member-of",
-      "target": "crew:dance-pirates"
-    }
-  ]
+  "relations": []
 }

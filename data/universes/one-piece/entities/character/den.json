@@ -47,13 +47,6 @@
   },
   "relations": [
     {
-      "type": "originates-from",
-      "target": "location:ryugu-kingdom",
-      "qualifiers": {
-        "since": "databook-card:0740"
-      }
-    },
-    {
       "type": "resides-in",
       "target": "location:sea-forest"
     }

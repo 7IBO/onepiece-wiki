@@ -48,13 +48,6 @@
   },
   "relations": [
     {
-      "type": "originates-from",
-      "target": "location:wano-country",
-      "qualifiers": {
-        "since": "databook-card:1353"
-      }
-    },
-    {
       "type": "resides-in",
       "target": "location:flower-capital"
     }

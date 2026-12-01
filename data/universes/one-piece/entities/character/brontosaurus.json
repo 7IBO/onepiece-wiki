@@ -24,10 +24,6 @@
   },
   "relations": [
     {
-      "type": "originates-from",
-      "target": "location:little-garden"
-    },
-    {
       "type": "resides-in",
       "target": "location:little-garden"
     }
