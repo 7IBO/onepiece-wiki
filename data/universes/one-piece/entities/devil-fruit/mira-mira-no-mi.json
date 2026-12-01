@@ -24,5 +24,13 @@
       }
     ]
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "held-by",
+      "target": "character:charlotte-brulee",
+      "qualifiers": {
+        "since": "manga-chapter:831"
+      }
+    }
+  ]
 }

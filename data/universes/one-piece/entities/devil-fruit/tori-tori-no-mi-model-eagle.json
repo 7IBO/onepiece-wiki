@@ -26,5 +26,10 @@
       }
     ]
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "held-by",
+      "target": "character:wazu"
+    }
+  ]
 }

@@ -24,5 +24,13 @@
       }
     ]
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "held-by",
+      "target": "character:daz-bonez",
+      "qualifiers": {
+        "since": "manga-chapter:160"
+      }
+    }
+  ]
 }
