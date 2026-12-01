@@ -8161,7 +8161,7 @@ numéro.
   plutôt que d'y figurer sans intervalle ; les arcs d'anime (filler,
   cover story) n'appartiennent à aucune saga et sont absents des deux.
 
-## ADR-134 — Le CDN garde l'accueil sans cookie, et rien d'autre
+## ADR-136 : Le CDN garde l'accueil sans cookie, et rien d'autre
 
 **Date**: 2026-12-01
 
@@ -8173,16 +8173,16 @@ sur téléphone pour un budget de 2,5 s (`code/perfs.md` du socle).
 
 **Options**:
 
-- A — Rendre toutes les pages sans cookie et calculer la partie
+- A : rendre toutes les pages sans cookie et calculer la partie
   personnelle côté client. Rejetée pour l'instant : la promesse
   anti-spoil repose sur un rendu déjà filtré au premier affichage
   (aucun spoiler ne doit clignoter), et le contenu de l'accueil d'un
   lecteur arriverait après coup. C'est une refonte, pas une correction.
-- B — Partager toute page sans cookie, `Vary: Cookie`. Rejetée : sur
+- B : partager toute page sans cookie, `Vary: Cookie`. Rejetée : sur
   une fiche, « sans cookie » veut dire « sans filtre ». Si le CDN
   confondait deux clés, il servirait la fiche complète à un lecteur
   protégé.
-- C — **Partager l'accueil sans cookie seulement**, `Vary: Cookie,
+- C : **partager l'accueil sans cookie seulement**, `Vary: Cookie,
   Accept-Language`, `s-maxage` d'un jour. Toute requête qui porte un
   cookie reste `private, no-cache`.
 

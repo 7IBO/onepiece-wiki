@@ -1,33 +1,14 @@
 /**
- * Which document responses the CDN may share (ADR-134).
+ * Which document responses the CDN may share (ADR-136). Every page
+ * renders from cookies, so none could be shared.
+ * The one exception is the home page requested with no Cookie header at
+ * all: that is the protected state (release titles withheld), the same
+ * for every visitor with the same Accept-Language.
  *
- * The public app renders every page from cookies: `web_locale`, the
- * spoiler cursor `web_progress`, the banner flag `web_progress_seen`.
- * A page rendered from a cookie cannot sit in a shared cache, so every
- * visit used to render on the server (`public, max-age=0`, MISS).
- *
- * The home page is the one exception that is safe to share. A visitor
- * who carries NO cookie gets the home page's protected state: the
- * reading card asks for a position and every release title is
- * withheld (`routes/index.tsx`, « Two states »). That response depends
- * on nothing but the `Accept-Language` header, so the CDN may keep one
- * copy per language header and serve it to every first-time visitor.
- *
- * Why only the home page: on an entity page, « no cookie » means « no
- * filtering » (`progress.ts`). A shared copy of that page would be the
- * unfiltered one, and a CDN that mis-keyed it would hand it to a reader
- * who asked to be protected. On the home page the same mistake would
- * show that reader the protected state: titles withheld, only the
- * corpus totals any new visitor sees. Still a bug, which is why the
- * `Vary` keying is checked on a preview deployment before production
- * (curl with and without a cookie, `docs/WEB_APP.md` § Cache).
- *
- * Why « no Cookie header at all » rather than « none of our three
- * cookies »: a cookie added later can never leak into a shared copy by
- * being forgotten here.
- *
- * The CDN copy lives until the next deployment (Vercel drops a
- * deployment's cache with it) or a day, whichever comes first: the
+ * Entity pages stay out: without a cookie they are unfiltered, and a
+ * mis-keyed CDN would hand that copy to a protected reader. « No Cookie
+ * header » rather than « none of our cookies », so a cookie added later
+ * cannot slip in. Vercel drops the copy with each deployment, and the
  * content only changes at build time.
  */
 

@@ -1,5 +1,5 @@
 /**
- * TanStack Start instance — one request middleware that stamps the
+ * TanStack Start instance: one request middleware that stamps the
  * cache headers of document responses. The decision (which page, which
  * header) lives in `server/cache-policy.ts`; this file only applies it.
  *
