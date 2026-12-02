@@ -7579,6 +7579,9 @@ dans `IDEAS.md`.
 
 **Date**: 2026-08-28
 
+**Amendé par ADR-134** (2026-12-01) : sans position, une fiche se lit à
+sa première apparition et les cartes n'affichent ni statut ni épithète.
+
 **Context**: `isSourceVisible` traitait un axe non renseigné comme
 « pas de filtre » : `manga-chapter:9999` était visible pour un lecteur
 sans curseur manga. Conséquence mesurée sur un lecteur au **chapitre
@@ -8160,6 +8163,64 @@ numéro.
 - Un arc sans source sur un axe disparaît de l'onglet correspondant
   plutôt que d'y figurer sans intervalle ; les arcs d'anime (filler,
   cover story) n'appartiennent à aucune saga et sont absents des deux.
+
+## ADR-134 : La refonte part de la position du lecteur ; sans position, une fiche montre la première apparition
+
+**Date**: 2026-12-01
+
+**Context**: L'audit du 29/11 (site parcouru au navigateur, données
+comparées à Fandom) trouve un site solide sur le fond et faible sur sa
+promesse. Mesuré à une position déclarée au ch. 50 : les fiches de Sabo
+et d'Ace s'ouvrent et annoncent « première apparition · Romance Dawn »,
+celle d'Ace montre sa prime de 550 M, et les listes envoient au
+navigateur des noms qu'elles cachent à l'écran (« Nika reveal » dans les
+données de la fiche de Luffy). Sans position déclarée, ADR-123 laisse
+tout visible : un lecteur arrivé de Google sur une fiche lit le dernier
+statut avant d'avoir pu dire où il en est. Thibault a délégué la
+direction de la refonte le 01/12 (via Marketing) : la décider d'après
+l'audit et l'écrire dans le dépôt.
+
+**Options**:
+
+- A : garder ADR-123 tel quel : sans position, tout est visible ; seule
+  la bannière de première visite protège.
+- B : sans position, axe à zéro partout : protège, mais vide le site,
+  le mauvais accueil qu'ADR-123 refusait.
+- C : **sans position, rien ne dit plus que la première apparition** :
+  une fiche se lit à sa source de début (c'est sa position effective) ;
+  les listes, l'accueil et la recherche gardent toutes les entités
+  (ADR-123), mais leurs cartes n'affichent ni statut ni épithète.
+
+**Choice**: C, avec la direction écrite dans `docs/REFONTE.md`.
+
+**Rationale**: C garde ce qui rendait A juste (le site n'est jamais
+vide, toutes les entités restent listées et trouvables) et ferme le cas
+le plus fréquent et le plus coûteux : un seul coup d'œil au statut
+spoile, que ce soit en arrivant sur une fiche ou sur une carte
+(« Mort » sur celle d'Ace, par `cardStatusTag`). L'hypothèse, à
+vérifier par les tests avec des lecteurs, est qu'un lecteur qui cherche
+un nom a déjà croisé l'entité, donc connaît sa première apparition. La règle reste écrite une fois, dans la couche de vues
+publique, et le dashboard n'est pas touché.
+
+**Consequences**:
+
+- Une entité sans source de début n'a que son nom et l'invitation à
+  dire où on en est. Les 83 personnages sans date et les noms datés à
+  tort du ch. 1 (Sabo, Ace, Sanji et d'autres ; Luffy, Shanks et Benn
+  Beckman le sont à juste titre) deviennent donc visibles comme défauts : ils se
+  corrigent avant d'appliquer la règle (ordre des travaux de
+  `docs/REFONTE.md`).
+- Le test anti-spoil de `docs/REFONTE.md` couvre aussi ce cas : une
+  fiche rendue sans position ne contient aucun fait daté après sa
+  première apparition.
+- La description de chaque page suit la même règle, ce qui ferme le
+  résumé de Google.
+- ADR-123 reste vrai pour ce qu'il filtre (quelles entités sont
+  listées) ; ADR-134 l'amende pour ce qu'une page sans position dit
+  de chacune.
+- Les titres des chapitres et des épisodes dans leurs propres listes ne
+  sont pas concernés : c'est ADR-123, et le masquage des sorties
+  récentes, qui les couvrent.
 
 ## Template for new entries
 
