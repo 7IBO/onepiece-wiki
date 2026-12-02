@@ -8,7 +8,7 @@
 #   - main fetched, since a fresh clone's local main can be weeks old.
 cd "$(dirname "$0")/.." || exit 0
 
-git config user.name 7IBO
+git config user.name Thibault
 git config user.email 71017357+7IBO@users.noreply.github.com
 
 # A stamp written after an install that finished: an install cut short

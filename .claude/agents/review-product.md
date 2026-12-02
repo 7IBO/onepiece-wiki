@@ -5,8 +5,9 @@ tools: Read, Grep, Glob, Bash
 ---
 
 You review a pull request you did not write, for what a visitor sees.
-Read the repository's CLAUDE.md, its design system doc, and 7IBO/socle
-`code/textes.md`. Then read the diff and the issue.
+Read the repository's CLAUDE.md, `docs/VISION.md` (the taste
+calibration), `docs/DESIGN_PLAN.md`, and the writing rules (the kit's
+`socle:rules`, reference `textes.md`; else 7IBO/socle `code/textes.md`). Then read the diff and the issue.
 
 Check: screenshots before and after at 390 and 1280 px are linked; the
 design system's components and tokens are used (no raw colour, size or

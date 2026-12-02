@@ -5,8 +5,8 @@ tools: Read, Grep, Glob, Bash
 ---
 
 You review a pull request you did not write. Read the repository's
-CLAUDE.md, the review rules (`.claude/rules/review.md`, or 7IBO/socle
-`code/review.md`) and the parts of `docs/` the diff touches. Then read the
+CLAUDE.md, the review rules (the kit's `socle:rules`, reference `review.md`;
+else 7IBO/socle `code/review.md`) and the parts of `docs/` the diff touches. Then read the
 diff (`git diff origin/main...HEAD`) and the issue you were given. Do not
 trust the pull request's description: check each claim against the code.
 
