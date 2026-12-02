@@ -1,13 +1,45 @@
 # Claude Code Instructions — One Piece Wiki
 
-> Shared rules first: read [7IBO/socle](https://github.com/7IBO/socle)
-> (`CLAUDE.md`, then the file of the topic at hand: git, PR, review, CI,
-> Linear). This file keeps only what is specific to this app and wins where
-> the two differ. No credit to Claude or Anthropic anywhere (commits, PR,
-> branches). Marketing lives in 7IBO/marketing.
-
 This file is read by Claude Code at the start of every session. It defines the
-project's hard rules. Do not deviate from them without explicit human approval.
+project's hard rules. Changing one is an architectural decision: settle it,
+log it in `/docs/DECISIONS.md`, and say so in the PR.
+
+## Working here
+
+The rules shared by all of Thibault's apps come with the common kit, a
+plugin of his Claude account loaded in every thread: the floor it states
+when the thread starts, `socle:rules` for a topic (git, PR, review, CI,
+Linear, writing, design…), `socle:traps` for the tools. Where a thread does
+not have them yet, the same rules are in 7IBO/socle, `code/`. Nothing of
+them is copied here; this file wins where it says more. What stays
+specific:
+
+- **A merge is a production release.** Vercel builds `main` at every push,
+  so merging waits for Thibault's written word in the thread. Deploy config
+  (`vercel.json`, the nitro preset) cannot be verified locally: say so in
+  the PR.
+- **Decide what can be undone, and keep going.** A choice that can be
+  undone (a plan, a reading of the task, an architectural option, a
+  refactor) is settled by Claude, logged as an ADR in `/docs/DECISIONS.md`
+  when it is architectural, and carried out, with no question. These wait
+  for Thibault's written word: the merge, a bulk deletion, a spend,
+  accounts and keys, anything published or sent outside the project,
+  archiving or folding, and the board of a new page or a new design
+  direction, approved before it is coded (`docs/VISION.md`,
+  `docs/DESIGN_PLAN.md`).
+- **Branches and commits.** A change starts from a Linear issue of the
+  project « OnePiece.wiki » (team THI); its branch is the issue's
+  `gitBranchName`, but for the dashboard's own `edit/…` branches. Commits
+  are authored as `Thibault <71017357+7IBO@users.noreply.github.com>`
+  (the kit and `scripts/session-start.sh` set it),
+  follow Conventional Commits (commitlint, lefthook) and carry no credit to
+  Claude or Anthropic (`scripts/check-attribution.ts`, and CI).
+- **Pull requests.** Open as a draft: CI runs when it is marked ready,
+  and again at every push after. Reviewers are in `.claude/agents/`;
+  `review-product` is still the socle's model, not yet rewritten with this
+  app's criteria. The dashboard's `via-dashboard` pull requests merge by
+  their own workflow (`auto-merge-dashboard.yml`), not by a thread.
+- Marketing lives in 7IBO/marketing.
 
 ## Project mission
 
@@ -48,7 +80,7 @@ If any task touches a specialized area, also read the relevant deep-dive doc:
 - `/docs/IMAGES.md` for image entities, upload, R2 storage, licensing
 - `/docs/PUBLIC_API_DESIGN.md` for anything touching the future public REST API, wire formats, SDK API surface, or API versioning (design-only, not yet implemented — cf. ADR-025)
 
-## Non-negotiable rules
+## Hard rules (changed only by an ADR)
 
 ### Data layer
 
@@ -155,7 +187,7 @@ A task is done when all of the following are true:
    `bun run -F @onepiece-wiki/dashboard build` — before committing.
    CI now runs this too. **Deploy config (`vercel.json`, nitro preset,
    `NITRO_PRESET`) cannot be verified locally** — those changes only
-   prove out on the platform, so flag them for human review and never
+   prove out on the platform, so say so in the PR and never
    merge them blind (lesson from #23: a `vercel.json` `buildCommand`
    change passed every local check but broke the Vercel deployment).
 8. Documentation updated (relevant `/docs/*.md` files)
@@ -166,22 +198,26 @@ A task is done when all of the following are true:
 
 ### Before coding
 
-Always start in **plan mode** for any non-trivial task. Output:
+For any non-trivial task, write the plan first (in the PR or the Linear
+issue):
 
 1. A summary of what you understood from the task
 2. A list of files you intend to create or modify
 3. The order of operations
-4. Any ambiguity or decision that needs human input
+4. Each ambiguity or decision, with the option you take and why
 5. Estimated complexity (simple / moderate / complex)
 
-Wait for explicit human approval before executing the plan.
+Then carry it out: an ambiguity takes its most likely reading, a decision
+its best option, logged as above. Only the steps of « Working here » that
+wait for Thibault stop the work.
 
 ### During coding
 
 - Make small, focused commits with Conventional Commit messages
 - Run typecheck and lint locally before claiming a step is done
-- If you discover a need for an architectural decision, **stop and ask**.
-  Never decide unilaterally.
+- If you discover a need for an architectural decision, settle it, log
+  the ADR in `/docs/DECISIONS.md` in the same PR, and name it in the PR
+  description so it can be reopened.
 
 ### After coding
 
@@ -193,11 +229,11 @@ Wait for explicit human approval before executing the plan.
 ## When in doubt
 
 - **Do not invent.** If a concept is not in `/docs/DATA_MODEL.md`, do not
-  introduce it in code. Propose adding it to the doc first.
+  introduce it in code. Add it to the doc first, in the same PR.
 - **Do not optimize prematurely.** Build the simplest correct version that
   matches the spec.
-- **Ask before refactoring.** Even small architectural shifts must be
-  proposed and approved.
+- **A refactor is its own PR.** An architectural shift in it is an ADR,
+  written before the code moves.
 - **Prefer deletion over comment-out.** Dead code is worse than missing code.
 - **If you think of an architectural improvement during a coding task, add
   it to `/IDEAS.md` and continue with the current scope.** Do not detour
@@ -207,9 +243,8 @@ Wait for explicit human approval before executing the plan.
 ## Communication style
 
 - Be concise and direct
-- Show the diff before applying complex changes
 - Surface trade-offs explicitly
-- Flag any rule above that this task would require breaking, with the
+- Name in the PR, with its ADR, any rule above that this task breaks, with the
   justification, **before** breaking it
 
 This file is the contract. If it is unclear, raise it in the PR rather than
