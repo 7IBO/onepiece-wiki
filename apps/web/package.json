@@ -8,6 +8,7 @@
     "build": "vite build && bun scripts/bundle-db.ts",
     "start": "bun .output/server/index.mjs",
     "art:preview": "bun scripts/art-preview.ts",
+    "reference:capture": "bun scripts/capture-reference.ts",
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {

@@ -1,0 +1,124 @@
+# Reference design: OnePiece.wiki
+
+The index of the public site's design: where its canvases live, which
+code they show, and the grid of pages × states. The method is the
+`design` skill of the common kit; the redesign's direction is
+`docs/REFONTE.md` (ADR-134), the taste calibration `docs/VISION.md` §4.
+This file covers `apps/web` only; the dashboard has no reference yet.
+
+## Links
+
+| What                                         | Link                                                               |
+| -------------------------------------------- | ------------------------------------------------------------------ |
+| Design system                                | Not made yet: THI-2548 draws it from the code, from this reference |
+| Canvas « OnePiece.wiki, design » (reference) | https://claude.ai/artifact/NDpNAphyctSRDeoyNFh2k2                  |
+| Propositions                                 | Not made yet: opens with the first board (THI-2550)                |
+| Archives 2026                                | Not made yet                                                       |
+
+The reference canvas has five pages: Accueil et navigation, Listes,
+Fiches, Histoire (arcs, chapters, episodes), Recherche et erreurs. Each
+frame is one view at 390 and 1280 px side by side, with its address, its
+state and the commit it shows. Screenshots are uploaded to the canvas's
+image store, never into its files (511 files per version).
+
+## Last recapture
+
+Last recapture: `c2ba690` (09/12/2026)
+Interface folders: `apps/web/src/`, `apps/web/server/`
+
+The script `reference.mjs` of the skill reads these two lines: keep their
+words.
+
+`c2ba690` is the commit Vercel deployed to production on 02/12/2026. The
+cloud container cannot reach the live site, so the capture runs a
+production build of that commit, with the SQLite artifact built from the
+same commit's `/data`: same code, same data.
+
+## How to recapture
+
+```bash
+bun packages/db-builder/src/cli/build.ts
+bun run -F @onepiece-wiki/web build
+PORT=3100 bun apps/web/.output/server/index.mjs &
+bun run -F @onepiece-wiki/web reference:capture http://localhost:3100 dist/reference
+```
+
+`apps/web/scripts/capture-reference.ts` holds the list of views, in the
+order of the grid below. It captures in French, dark mode, with the
+first-visit banner closed except on its own view. Long pages are cut at
+7000 px tall at 390 px and 5000 px at 1280 px; `meta.json` keeps each
+full height, and the canvas frame says where a page was cut.
+
+A recapture uploads the new images, points each frame to its new
+address, deletes the old images, then updates the commit above.
+
+## This app's own rule
+
+The common rule, with what `docs/REFONTE.md` part 3 adds: every visible
+change of the redesign goes through a board on « Propositions » before
+the code, and a pull request that changes a page shows its screenshots
+before and after, at 390 and 1280 px. A new page or a new direction
+waits for Thibault's approval on the board.
+
+## Taste calibration
+
+Kept in `docs/VISION.md` §4 (nine iterations, seven rejected) and in
+`docs/REFONTE.md` part 1, « Ce qui est refusé ». For colour, ADR-112 and
+the header of the `@theme` block of `apps/web/src/styles.css` win over
+the older lines of VISION §4. A remark Thibault makes on a board is added
+to VISION §4 the same day.
+
+## Witness data
+
+No accounts: the site is public and the reader's only state is three
+cookies (`web_locale`, `web_progress`, `web_progress_seen`).
+
+- Complete entity: `character:monkey-d-luffy` (bounty history,
+  affiliations, gallery, sub-pages).
+- Almost empty entity: `character:bit`, `devil-fruit:nibi-nibi-no-mi`.
+- Declared position: manga chapter 50 (`web_progress={"manga":50}`),
+  before Sabo's real first appearance.
+
+## Pages to look at
+
+`docs/look.json` is not written yet: it comes with the first board, which
+is when `look` runs.
+
+## Pages × states
+
+« yes » is on the canvas; « no » is a state the page can have that is
+not captured; « n/a » cannot happen, with the reason below. The site is
+dark only, so every capture is dark.
+
+| Page                                                            | Canvas page | Empty             | Few         | Many        | Incomplete | Loading | Error           | Position set     | 390 | 1280 |
+| --------------------------------------------------------------- | ----------- | ----------------- | ----------- | ----------- | ---------- | ------- | --------------- | ---------------- | --- | ---- |
+| Home                                                            | Accueil     | n/a               | n/a         | yes         | n/a        | n/a     | no              | yes              | yes | yes  |
+| Home, first visit                                               | Accueil     | n/a               | n/a         | yes         | n/a        | n/a     | n/a             | n/a              | yes | yes  |
+| Position dialog                                                 | Accueil     | yes               | n/a         | n/a         | n/a        | n/a     | no              | no               | yes | yes  |
+| Search palette                                                  | Accueil     | no                | yes         | no          | n/a        | no      | no              | no               | yes | yes  |
+| Type list (10 types)                                            | Listes      | n/a               | yes (sagas) | yes         | n/a        | n/a     | n/a             | yes (characters) | yes | yes  |
+| Character sheet                                                 | Fiches      | n/a               | yes (Bit)   | yes (Luffy) | yes        | n/a     | n/a             | yes              | yes | yes  |
+| Character sub-pages                                             | Fiches      | no                | yes         | no          | n/a        | n/a     | n/a             | no               | yes | yes  |
+| Devil fruit sheet                                               | Fiches      | n/a               | yes         | yes         | yes        | n/a     | n/a             | no               | yes | yes  |
+| Crew sheet and former members                                   | Fiches      | n/a               | n/a         | yes         | n/a        | n/a     | n/a             | no               | yes | yes  |
+| Location, organisation, ship, weapon, event, document, platform | Fiches      | n/a               | yes         | n/a         | yes        | n/a     | n/a             | no               | yes | yes  |
+| Arc, saga, volume                                               | Histoire    | n/a               | yes         | n/a         | n/a        | n/a     | n/a             | no               | yes | yes  |
+| Chapter, episode                                                | Histoire    | n/a               | yes         | n/a         | n/a        | n/a     | n/a             | no               | yes | yes  |
+| SBS, databook card                                              | Histoire    | n/a               | yes         | n/a         | n/a        | n/a     | n/a             | no               | yes | yes  |
+| Search results                                                  | Recherche   | yes (empty query) | no          | yes         | n/a        | n/a     | yes (no result) | no               | yes | yes  |
+| Not found (type, entity)                                        | Recherche   | n/a               | n/a         | n/a         | n/a        | n/a     | yes             | n/a              | yes | yes  |
+
+Why « n/a »:
+
+- Loading: pages are rendered on the server and arrive whole; the site
+  shows no waiting state. The redesign adds one (REFONTE part 2,
+  « Vitesse »), drawn on its boards.
+- Server error: no view triggers one without breaking the code. Seen on
+  09/12: `/sitemap.xml` answers 500 (THI-2477).
+- Empty list: no entity type is empty in the data.
+- Both 404 views render the same page.
+
+Seen in the reference, already planned elsewhere: with a position at
+chapter 50, Sabo's sheet still opens and says « Première apparition ·
+Romance Dawn » (REFONTE part 4, step 5); interface labels in spaced
+capitals and long dashes (REFONTE part 4, step 6).
