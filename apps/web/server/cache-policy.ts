@@ -1,14 +1,14 @@
 /**
- * Which document responses the CDN may share (ADR-135). Every page
- * renders from cookies, so none could be shared, but for the home page
- * requested with no Cookie header at all: the protected state (release
- * titles withheld), the same for every visitor with one Accept-Language.
+ * Which document responses the CDN may share (ADR-135): the home page
+ * requested with no Cookie header at all. That render is the protected
+ * state (release titles withheld), the same for every visitor with one
+ * Accept-Language. Vercel neither caches a response that varies on
+ * Cookie nor puts cookies in its key, so a reader with cookies can get
+ * this copy: `src/lib/chrome-sync.ts` reloads the data in the browser.
  *
- * Entity pages stay out: without a cookie they are unfiltered, and a
- * mis-keyed CDN would hand that copy to a protected reader. « No Cookie
- * header » rather than « none of our cookies », so a cookie added later
- * cannot slip in. Vercel drops the copy with each deployment, and the
- * content only changes at build time.
+ * Entity pages stay out: without a cookie they are unfiltered, and the
+ * shared copy would reach a protected reader. Vercel drops the copy
+ * with each deployment, and the content only changes at build time.
  */
 
 export type DocumentRequest = {
@@ -28,11 +28,9 @@ export const SHARED_CACHE_CONTROL =
 /** A response rendered from the visitor's cookies. */
 export const PRIVATE_CACHE_CONTROL = 'private, no-cache';
 
-/**
- * `Cookie` keys the shared copy to the request that has none;
- * `Accept-Language` keeps the French and English renders apart.
- */
-export const SHARED_VARY = 'Cookie, Accept-Language';
+/** Keeps the French and English renders apart. Never `Cookie`: Vercel
+ *  refuses to cache a response that varies on it. */
+export const SHARED_VARY = 'Accept-Language';
 
 /**
  * The cache headers a document response must carry, or null when this
@@ -45,6 +43,6 @@ export function documentCacheHeaders(
   if (!SHAREABLE_PATHS.has(request.pathname)) return null;
   if (request.status !== 200) return null;
   return request.hasCookie
-    ? { 'Cache-Control': PRIVATE_CACHE_CONTROL, Vary: SHARED_VARY }
+    ? { 'Cache-Control': PRIVATE_CACHE_CONTROL }
     : { 'Cache-Control': SHARED_CACHE_CONTROL, Vary: SHARED_VARY };
 }

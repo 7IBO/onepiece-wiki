@@ -14,7 +14,7 @@ import {
 const home = { method: 'GET', pathname: '/', hasCookie: false, status: 200 } as const;
 
 describe('documentCacheHeaders', () => {
-  test('the cookie-less home page is shared by the CDN, keyed on cookie and language', () => {
+  test('the cookie-less home page is shared by the CDN, keyed on language', () => {
     expect(documentCacheHeaders(home)).toEqual({
       'Cache-Control': SHARED_CACHE_CONTROL,
       Vary: SHARED_VARY,
@@ -29,8 +29,11 @@ describe('documentCacheHeaders', () => {
   test('a home page rendered from a cookie stays private', () => {
     expect(documentCacheHeaders({ ...home, hasCookie: true })).toEqual({
       'Cache-Control': PRIVATE_CACHE_CONTROL,
-      Vary: SHARED_VARY,
     });
+  });
+
+  test('the shared copy never varies on Cookie, which Vercel refuses to cache', () => {
+    expect(SHARED_VARY.toLowerCase()).not.toContain('cookie');
   });
 
   test('HEAD follows GET', () => {

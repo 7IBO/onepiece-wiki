@@ -16,16 +16,24 @@
  * content. The reader's position is still always on screen and one
  * click away from being changed — it is the label of the control.
  */
-import { createRootRoute, HeadContent, Link, Outlet, Scripts } from '@tanstack/react-router';
+import {
+  createRootRoute,
+  HeadContent,
+  Link,
+  Outlet,
+  Scripts,
+  useRouter,
+} from '@tanstack/react-router';
 import { createServerFn } from '@tanstack/react-start';
 import { getCookie, getRequestHeader } from '@tanstack/react-start/server';
-import { type ReactElement, type ReactNode } from 'react';
+import { type ReactElement, type ReactNode, useEffect } from 'react';
 import { type ProgressCursor } from '../api';
 import { BANNER_COOKIE, FirstRunBanner } from '../components/FirstRunBanner';
 import { LocaleSwitcher } from '../components/LocaleSwitcher';
 import { ProgressControl } from '../components/ProgressControl';
 import { SearchBox } from '../components/SearchBox';
 import { type Locale, t } from '../lib/chrome';
+import { renderedForAnotherReader } from '../lib/chrome-sync';
 // Plain (non bun:sqlite) server module — safe for a mixed import; the
 // server-fn compiler strips it from the browser bundle.
 import { parseProgressCookie } from '../../server/progress';
@@ -167,9 +175,31 @@ function RootDocument({ children }: { readonly children: ReactNode; }): ReactEle
   );
 }
 
+/**
+ * Reloads the route data once after hydration when the page was
+ * rendered for another reader: the home page the CDN shares was
+ * rendered without cookies (ADR-135). The shared copy is the
+ * protected state, so what changes on reload is only what this
+ * reader's own cookies unlock.
+ */
+function useResyncWithCookies(chrome: Chrome | undefined): void {
+  const router = useRouter();
+  useEffect(() => {
+    if (chrome === undefined) return;
+    const stale = renderedForAnotherReader(chrome, {
+      locale: readClientCookie(LOCALE_COOKIE),
+      progress: readClientCookie(PROGRESS_COOKIE),
+      banner: readClientCookie(BANNER_COOKIE),
+    });
+    if (stale) void router.invalidate();
+    // Once, against the first render: later renders come from cookies.
+  }, []);
+}
+
 function RootLayout(): ReactElement {
   const locale = useLocale();
   const chrome = Route.useLoaderData()?.chrome;
+  useResyncWithCookies(chrome);
   const progress: ProgressCursor = chrome?.progress ?? { manga: null, anime: null };
   const showBanner = chrome !== undefined && chrome.progressUnset && !chrome.bannerDismissed;
   // Remount the control when the cursor changes so its form fields
