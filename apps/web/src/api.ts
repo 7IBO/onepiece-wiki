@@ -83,6 +83,15 @@ function asLocale(value: unknown): Locale {
   return value === 'fr' ? 'fr' : 'en';
 }
 
+/**
+ * True when a URL segment can be an id or a slug. A route checks it
+ * before calling a server function, so `/robots.txt` or `/x.txt` reach
+ * the not-found page (404) instead of the validator's error (500).
+ */
+export function isSlugParam(value: string): boolean {
+  return SLUG_PATTERN.test(value);
+}
+
 function asSlug(value: unknown): string {
   if (typeof value !== 'string' || !SLUG_PATTERN.test(value)) {
     throw new Error('Invalid slug parameter.');

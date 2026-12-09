@@ -44,6 +44,7 @@ import {
   type GatedEntityView,
   type ImageView,
   type InfoboxRelationRowView,
+  isSlugParam,
   type LabelledValue,
   type MemberRowView,
   type PropertyEntryView,
@@ -86,12 +87,14 @@ import { entityTint } from '../lib/entity-tint';
 import { heroStatRows } from '../lib/hero-stats';
 import { Markdown } from '../lib/markdown';
 import { validateScopeSearch } from '../lib/scope';
+import { canonicalUrl, entityDescription, seoHead } from '../lib/seo';
 import { useLocale } from './__root';
 
 export const Route = createFileRoute('/$type_/$slug')({
   validateSearch: validateScopeSearch,
   loaderDeps: ({ search }) => ({ scope: search.scope ?? null }),
   loader: async ({ context, params, deps }) => {
+    if (!isSlugParam(params.type) || !isSlugParam(params.slug)) throw notFound();
     const view = await fetchEntity({
       data: {
         locale: context.locale,
@@ -101,11 +104,21 @@ export const Route = createFileRoute('/$type_/$slug')({
       },
     });
     if (view === null) throw notFound();
-    return view;
+    return {
+      ...view,
+      seo: {
+        description: entityDescription(view, context.locale),
+        canonical: canonicalUrl(`/${view.urlSegment}/${view.slug}`),
+      },
+    };
   },
-  head: ({ loaderData }) => ({
-    meta: [{ title: `${loaderData?.name ?? 'Entry'} — One Piece Wiki` }],
-  }),
+  head: ({ loaderData }) => {
+    const seo = seoHead(loaderData?.seo);
+    return {
+      meta: [{ title: `${loaderData?.name ?? 'Entry'} — One Piece Wiki` }, ...seo.meta],
+      links: [...seo.links],
+    };
+  },
   component: EntityPage,
 });
 

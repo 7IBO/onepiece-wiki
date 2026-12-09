@@ -78,6 +78,7 @@ If any task touches a specialized area, also read the relevant deep-dive doc:
 - `/docs/DASHBOARD_ARCHITECTURE.md` for dashboard work
 - `/docs/I18N_STRATEGY.md` for any translation-related work
 - `/docs/IMAGES.md` for image entities, upload, R2 storage, licensing
+- `/docs/SEO.md` for titles, descriptions, canonical addresses, the sitemap and robots.txt
 - `/docs/PUBLIC_API_DESIGN.md` for anything touching the future public REST API, wire formats, SDK API surface, or API versioning (design-only, not yet implemented — cf. ADR-025)
 
 ## Hard rules (changed only by an ADR)

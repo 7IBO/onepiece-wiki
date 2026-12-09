@@ -34,6 +34,12 @@ export const Route = createFileRoute('/search')({
       title: loaderData?.query === undefined || loaderData.query === ''
         ? 'Search — One Piece Wiki'
         : `${loaderData.query} — One Piece Wiki`,
+    }, {
+      // A results page is a variant of the corpus, not a page of its
+      // own (docs/SEO.md, pages kept out): robots.txt closes `/search`,
+      // and this covers a robot that arrives by a link anyway.
+      name: 'robots',
+      content: 'noindex, follow',
     }],
   }),
   component: SearchPage,

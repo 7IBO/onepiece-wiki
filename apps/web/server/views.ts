@@ -527,6 +527,8 @@ export type EntityView = {
 export type GatedEntityView = {
   readonly kind: 'gated';
   readonly type: string;
+  /** Segment d'URL declare au schema (`url_segment`), for the canonical address. */
+  readonly urlSegment: string;
   readonly typeLabel: string;
   readonly slug: string;
   readonly name: string;
@@ -2929,7 +2931,14 @@ export async function buildEntityView(
   // (a chapter you have not reached) — show the name and withhold
   // everything else.
   if (!isEntityVisible(row, cursor)) {
-    return { kind: 'gated', type: row.type, typeLabel, slug: row.slug, name };
+    return {
+      kind: 'gated',
+      type: row.type,
+      urlSegment: urlSegmentOf(cat, row.type),
+      typeLabel,
+      slug: row.slug,
+      name,
+    };
   }
 
   const edges = db.listRelationsFrom(row.id).filter((edge) => isEdgeVisible(edge, cursor));

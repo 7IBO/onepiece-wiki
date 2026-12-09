@@ -8161,6 +8161,44 @@ numéro.
   plutôt que d'y figurer sans intervalle ; les arcs d'anime (filler,
   cover story) n'appartiennent à aucune saga et sont absents des deux.
 
+## ADR-134 — Ce que lisent les moteurs : canonical sur le segment du schéma, sitemap ouvert par paliers
+
+**Date**: 2026-12-09
+
+**Context**: THI-2477. `/robots.txt` et `/sitemap.xml` répondaient 500 :
+aucune route ne les servait, et `/$type` passait `robots.txt` au
+validateur de slug du serveur, qui lève une erreur au lieu de répondre
+« introuvable ». Aucune page n'avait de description ni d'adresse
+canonique, alors que chaque fiche répond sous deux adresses
+(`/character/…` et `/characters/…`, l'id du type et son `url_segment`).
+
+**Options**:
+
+- Canonical : A, l'id du type (ce que disait WEB_APP.md) ; B, le
+  `url_segment` du schéma, celui de tous les liens internes.
+- Sitemap : C, toutes les fiches d'un coup (environ 4 000) ; D, une
+  ouverture par paliers datés, les fiches les plus liées d'abord.
+- Origine : E, l'origine de la requête ; F, une constante de production.
+
+**Choice**: B, D, F.
+
+**Rationale**: B, parce que les liens, la recherche et les cartes
+pointent déjà sur le segment ; une canonique qui contredit les liens
+internes envoie deux signaux. D, par la règle du socle (`code/seo.md`)
+et la chute de Koleko du 12/11/2026 ; le classement par arêtes entrantes
+écrites (`is_inferred = 0`) met Luffy avant l'épisode 734. F, parce
+qu'une prévisualisation Vercel doit désigner la production comme
+canonique ; `onepiece.wiki` est le domaine principal (THI-2440).
+
+**Consequences**: `server/sitemap.ts` porte `SITEMAP_OPENING` (début le
+2026-12-15, 250 fiches par jour) ; changer l'une des deux valeurs est
+une variable SEO, notée au journal de `docs/SEO.md`. Les sous-pages
+(ADR-110) restent indexables mais hors du sitemap. Pas de `hreflang` :
+une adresse sert les deux langues selon le cookie, il n'y a pas
+d'adresse par langue à relier. Pas de `lastmod` : le corpus ne date pas
+la dernière modification d'une fiche, et une date fausse vaut moins
+qu'aucune.
+
 ## Template for new entries
 
 ```

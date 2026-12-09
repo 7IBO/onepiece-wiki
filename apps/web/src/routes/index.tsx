@@ -45,9 +45,17 @@ import { Crossed } from '../components/home/Crossed';
 import { Explore } from '../components/home/Explore';
 import { Hero } from '../components/home/Hero';
 import { Releases } from '../components/home/Releases';
+import { canonicalUrl, homeDescription, seoHead } from '../lib/seo';
 
 export const Route = createFileRoute('/')({
-  loader: ({ context }) => fetchHome({ data: { locale: context.locale } }),
+  loader: async ({ context }) => ({
+    ...await fetchHome({ data: { locale: context.locale } }),
+    seo: { description: homeDescription(context.locale), canonical: canonicalUrl('/') },
+  }),
+  head: ({ loaderData }) => {
+    const seo = seoHead(loaderData?.seo);
+    return { meta: [...seo.meta], links: [...seo.links] };
+  },
   component: HomePage,
 });
 
