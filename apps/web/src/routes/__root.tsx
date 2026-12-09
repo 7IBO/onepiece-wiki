@@ -33,7 +33,7 @@ import { LocaleSwitcher } from '../components/LocaleSwitcher';
 import { ProgressControl } from '../components/ProgressControl';
 import { SearchBox } from '../components/SearchBox';
 import { type Locale, t } from '../lib/chrome';
-import { renderedForAnotherReader } from '../lib/chrome-sync';
+import { renderedForAnotherReader, resyncOnce } from '../lib/chrome-sync';
 // Plain (non bun:sqlite) server module — safe for a mixed import; the
 // server-fn compiler strips it from the browser bundle.
 import { parseProgressCookie } from '../../server/progress';
@@ -194,16 +194,12 @@ function useResyncWithCookies(chrome: Chrome | undefined): void {
   const router = useRouter();
   useEffect(() => {
     if (chrome === undefined) return;
-    // Hydration reuses the server's context without running
-    // `beforeLoad`, so the client branch has seen neither value yet.
-    lastExtent = chrome.extent;
-    lastLocale = chrome.locale;
     const stale = renderedForAnotherReader(chrome, {
       locale: readClientCookie(LOCALE_COOKIE),
       progress: readClientCookie(PROGRESS_COOKIE),
       banner: readClientCookie(BANNER_COOKIE),
     });
-    if (stale) void router.invalidate();
+    if (stale) resyncOnce(() => router.invalidate());
     // Once, against the first render: later renders come from cookies.
   }, []);
 }
@@ -211,6 +207,13 @@ function useResyncWithCookies(chrome: Chrome | undefined): void {
 function RootLayout(): ReactElement {
   const locale = useLocale();
   const chrome = Route.useLoaderData()?.chrome;
+  if (!import.meta.env.SSR && chrome !== undefined) {
+    // Hydration reuses the server's context without running
+    // `beforeLoad`, so the client branch must learn both values here,
+    // before any effect can ask the router to reload.
+    lastExtent = chrome.extent;
+    lastLocale = chrome.locale;
+  }
   useResyncWithCookies(chrome);
   const progress: ProgressCursor = chrome?.progress ?? { manga: null, anime: null };
   const showBanner = chrome !== undefined && chrome.progressUnset && !chrome.bannerDismissed;

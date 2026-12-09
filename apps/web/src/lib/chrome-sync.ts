@@ -41,3 +41,19 @@ export function renderedForAnotherReader(
   if (progress.anime !== rendered.progress.anime) return true;
   return (cookies.banner === '1') !== rendered.bannerDismissed;
 }
+
+let resynced = false;
+
+/**
+ * Reloads the route data once per page load, however many parts of
+ * the page ask for it: the root (other cookies) and the home page
+ * (counts withheld) can both find the shared copy wrong, and the home
+ * page can mount again while the reload runs. Only the first render
+ * after hydration can be a shared copy; every later one is the
+ * browser's own.
+ */
+export function resyncOnce(invalidate: () => Promise<void>): void {
+  if (resynced) return;
+  resynced = true;
+  void invalidate();
+}

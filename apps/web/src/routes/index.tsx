@@ -45,6 +45,7 @@ import { Crossed } from '../components/home/Crossed';
 import { Explore } from '../components/home/Explore';
 import { Hero } from '../components/home/Hero';
 import { Releases } from '../components/home/Releases';
+import { resyncOnce } from '../lib/chrome-sync';
 
 export const Route = createFileRoute('/')({
   // A document render may be shared by the CDN, so it can come back
@@ -59,7 +60,7 @@ function HomePage(): ReactElement {
   const router = useRouter();
   const countsWithheld = view.totalEntities === null;
   useEffect(() => {
-    if (countsWithheld) void router.invalidate();
+    if (countsWithheld) resyncOnce(() => router.invalidate());
   }, [countsWithheld, router]);
   const reading = view.reading;
   return (

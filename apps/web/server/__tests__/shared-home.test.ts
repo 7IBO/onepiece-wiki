@@ -34,12 +34,14 @@ describe.skipIf(!hasArtifact)('the shared home page (real artifact)', () => {
     for (const release of shared.releases) expect(release.title).toBeNull();
   });
 
-  test('shows a reader at chapter 1 no release their own page would hide', async () => {
+  test('shows no reader a release their own page would hide', async () => {
     const { buildHomeView } = await import('../views.ts');
     const shared = withholdCorpusCounts(await buildHomeView('en', { manga: null, anime: null }));
-    const own = await buildHomeView('en', { manga: 1, anime: 1 });
-    const key = (r: { sourceType: string; number: number | null; }): string =>
-      `${r.sourceType}:${r.number}`;
-    expect(shared.releases.map(key)).toEqual(own.releases.map(key));
+    for (
+      const cursor of [{ manga: 1, anime: 1 }, { manga: 1, anime: null }, { manga: null, anime: 1 }]
+    ) {
+      const own = await buildHomeView('en', cursor);
+      expect(shared.releases).toEqual(own.releases);
+    }
   });
 });
