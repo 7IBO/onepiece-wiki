@@ -22,8 +22,14 @@ export const ISSUE_ID = /(?<![a-z0-9])THI-\d+/gi;
 export const PR_REFERENCE =
   /\b(?:PR|pull request|issue)s?:? {0,2}#\d+|github\.com\/(?:7IBO|inlinrhq)\/[\w.-]+\/(?:pull|issues)\/\d+/gi;
 
-/** Files allowed to name one, from the root of the repository. */
-export const EXEMPT = new Set(['scripts/commit-message.test.ts']);
+/**
+ * Files allowed to name one, from the root of the repository. The dated
+ * audit is an archive: its table and its notes are about tickets.
+ */
+export const EXEMPT = new Set([
+  'scripts/commit-message.test.ts',
+  'docs/audits/2026-11-29-audit-site-et-refonte.md',
+]);
 
 /** The ids a text names, each with its line. */
 export function issueIds(
