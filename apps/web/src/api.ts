@@ -12,9 +12,10 @@
  * spoiler ever flashes on the client.
  */
 import { createServerFn } from '@tanstack/react-start';
-import { getCookie } from '@tanstack/react-start/server';
+import { getCookie, getRequestHeader } from '@tanstack/react-start/server';
 import { parseProgressCookie, type ProgressCursor } from '../server/progress';
 import { buildSearchView } from '../server/search';
+import { isShareableHomeRender, withholdCorpusCounts } from '../server/shared-home';
 import {
   buildEntityPreview,
   buildEntityView,
@@ -99,11 +100,19 @@ function readProgress(): ProgressCursor {
 }
 
 export const fetchHome = createServerFn({ method: 'GET' })
-  .inputValidator((input: { locale: Locale; }) => ({ locale: asLocale(input.locale) }))
+  .inputValidator((input: { locale: Locale; forDocument: boolean; }) => ({
+    locale: asLocale(input.locale),
+    forDocument: input.forDocument === true,
+  }))
   // The home page leads with the reader's position and withholds the
   // titles of releases beyond it, so it needs the cursor like any
   // other view.
-  .handler(({ data }) => buildHomeView(data.locale, readProgress()));
+  .handler(async ({ data }) => {
+    const view = await buildHomeView(data.locale, readProgress());
+    return isShareableHomeRender(data.forDocument, getRequestHeader('cookie'))
+      ? withholdCorpusCounts(view)
+      : view;
+  });
 
 export const fetchTypeList = createServerFn({ method: 'GET' })
   .inputValidator((input: { locale: Locale; type: string; }) => ({

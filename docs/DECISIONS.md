@@ -8259,12 +8259,14 @@ version du 01/12 (`Vary: Cookie, Accept-Language`) aurait répondu MISS
 
 **Choice**: D.
 
-**Rationale**: Sans cookie, l'accueil est l'état protégé (titres
-masqués, rien au-delà des sorties publiques). Un lecteur qui le reçoit
-voit donc moins que sa position, jamais plus, pendant les 200 ms du
-rechargement (mesure locale). C'est la page de tout nouveau visiteur,
-celle que mesurent Lighthouse et les moteurs, et pour eux rien ne se
-recharge.
+**Rationale**: La copie partagée ne porte que ce que tout lecteur
+peut voir : titres des sorties masqués, aucun compte, aucune tuile de
+type (comptés sans curseur, ils diraient à un lecteur au chapitre 100
+qu'il en existe 1193). Un lecteur qui la reçoit voit donc moins que sa
+position, jamais plus, pendant les 200 ms du rechargement (mesure
+locale). C'est la page de tout nouveau visiteur, celle que mesurent
+Lighthouse et les moteurs : son contenu principal sort du cache, les
+comptes arrivent après l'hydratation.
 
 **Consequences**:
 
@@ -8273,6 +8275,11 @@ recharge.
   tout » plutôt que « aucun de nos trois cookies » : un cookie ajouté
   plus tard ne peut pas s'y glisser par oubli. Une requête avec cookie
   reste `private, no-cache` quand elle atteint la fonction.
+- Ce que la copie retire vit dans `apps/web/server/shared-home.ts` :
+  un rendu de document sans aucun cookie perd ses comptes et ses
+  types, et la page d'accueil les recharge après l'hydratation. Un
+  test vérifie que la copie ne montre à un lecteur au chapitre 1
+  aucune sortie que sa propre page cacherait.
 - La comparaison vit dans `src/lib/chrome-sync.ts`, appelée une fois
   par `__root.tsx`. Elle ne compare que ce qu'un cookie décide : sans
   cookie de langue, la langue du serveur reste.

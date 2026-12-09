@@ -141,7 +141,9 @@ Every page is rendered from cookies (`web_locale`, `web_progress`,
 exception: **the home page requested without any cookie** goes out as
 `public, max-age=0, s-maxage=86400, stale-while-revalidate=604800`,
 `Vary: Accept-Language`. That render is the protected state (titles
-withheld), the same for every first-time visitor of a given language.
+withheld) and carries no count and no type tile, which counted without
+a cursor would be a spoiler (`server/shared-home.ts`); the home page
+fetches them after hydration.
 A home page rendered from a cookie is `private, no-cache`. Entity pages
 are never shared: without a cookie they are unfiltered.
 

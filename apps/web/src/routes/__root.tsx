@@ -95,12 +95,18 @@ const readServerChrome = createServerFn({ method: 'GET' }).handler(async (): Pro
 /**
  * Last extent seen from the server, kept for the CLIENT branch of
  * `resolveChrome`: a client-side navigation re-runs `beforeLoad` with
- * only cookies to read, and the corpus is not in a cookie. Seeded by
- * the first (server-rendered) pass, so it is present from the first
- * client navigation onwards; before that it is the empty cursor and
- * the gauge simply renders without its bar.
+ * only cookies to read, and the corpus is not in a cookie. Seeded
+ * after hydration from the server's render (`useResyncWithCookies`),
+ * so it is present from the first client pass onwards.
  */
 let lastExtent: ProgressCursor = { manga: null, anime: null };
+
+/**
+ * The language the server chose from Accept-Language, kept so a client
+ * pass without a language cookie keeps it rather than switching to
+ * what `navigator` says. Seeded with the extent after hydration.
+ */
+let lastLocale: Locale | null = null;
 
 function readClientCookie(name: string): string | undefined {
   return new RegExp(`(?:^|;\\s*)${name}=([^;]*)`).exec(document.cookie)?.[1];
@@ -111,6 +117,8 @@ async function resolveChrome(): Promise<Chrome> {
   const fromCookie = readClientCookie(LOCALE_COOKIE);
   const locale: Locale = fromCookie === 'en' || fromCookie === 'fr'
     ? fromCookie
+    : lastLocale !== null
+    ? lastLocale
     : navigator.language.toLowerCase().startsWith('fr')
     ? 'fr'
     : 'en';
@@ -186,6 +194,10 @@ function useResyncWithCookies(chrome: Chrome | undefined): void {
   const router = useRouter();
   useEffect(() => {
     if (chrome === undefined) return;
+    // Hydration reuses the server's context without running
+    // `beforeLoad`, so the client branch has seen neither value yet.
+    lastExtent = chrome.extent;
+    lastLocale = chrome.locale;
     const stale = renderedForAnotherReader(chrome, {
       locale: readClientCookie(LOCALE_COOKIE),
       progress: readClientCookie(PROGRESS_COOKIE),
