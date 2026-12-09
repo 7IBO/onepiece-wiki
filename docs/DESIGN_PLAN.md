@@ -2,7 +2,7 @@
 
 Analyse des dix planches validées et des douze annotations du canevas,
 puis le plan par type d'entité. Écrit après avoir **rendu** chaque
-planche et **compté** le corpus — pas d'après les noms de fichiers.
+planche et **compté** le corpus, pas d'après les noms de fichiers.
 
 ## 1. Ce que le dossier `design/` contient vraiment
 
@@ -14,13 +14,13 @@ Deux jeux, et un seul est une spec.
 | `design/v2/` | 10 planches + `canvas.json` annoté          | la spec validée                             |
 
 `design/canvas.json` le dit lui-même : « 4 directions, même page
-(Luffy), mêmes données. Archivo partout — c'est la seule chose que tu
+(Luffy), mêmes données. Archivo partout : c'est la seule chose que tu
 as validée. Les variables sont la couleur et le layout. » Chaque
 direction porte sa note de risque. **Les implémenter serait
 implémenter des propositions écartées.**
 
 Une annotation de v1 mérite pourtant d'être retenue, parce que v2 l'a
-absorbée : « C — CHRONOLOGIE. L'axe du temps EST le layout : chaque
+absorbée : « C, CHRONOLOGIE. L'axe du temps EST le layout : chaque
 donnée est accrochée au chapitre où elle devient vraie. C'est le seul
 qui montre notre vrai différenciateur. » C'est ce que rend aujourd'hui
 la fiche du fruit (« Hito Hito no Mi · révélé au ch. 1044 » au-dessus
@@ -60,23 +60,23 @@ C'est le chiffre le plus important de cette analyse.
 | type                    |   corpus | planche dédiée         |
 | ----------------------- | -------: | ---------------------- |
 | `manga-chapter`         | **1193** | Chapitre ✅ fait       |
-| `anime-episode`         | **1174** | — (même grammaire)     |
-| `volume`                |  **115** | — (conteneur)          |
-| `arc`                   |   **50** | — ✅ fait              |
+| `anime-episode`         | **1174** | : (même grammaire)     |
+| `volume`                |  **115** | : (conteneur)          |
+| `arc`                   |   **50** | : ✅ fait              |
 | `character`             |   **10** | Personnage ✅ fait     |
-| `streaming-platform`    |        4 | —                      |
-| `image`                 |        3 | —                      |
-| `event`                 |        2 | —                      |
+| `streaming-platform`    |        4 | -                      |
+| `image`                 |        3 | -                      |
+| `event`                 |        2 | -                      |
 | `crew`                  |    **1** | Équipage ❌            |
 | `devil-fruit`           |    **1** | Fruit ✅ fait          |
-| `document`, `reference` |    1 + 1 | —                      |
+| `document`, `reference` |    1 + 1 | -                      |
 | `saga`                  |    **0** | requis par Progression |
 
 **39 types sont déclarés au schéma ; 12 existent dans le corpus.**
 
 Les planches qui montrent le mieux le design décrivent des types à
 **10, 1 et 1** entités. Les types qui ont de la masse sont les types
-ORDINAUX — chapitres, épisodes, volumes, arcs — et ce sont eux qui
+ORDINAUX (chapitres, épisodes, volumes, arcs) et ce sont eux qui
 viennent d'être faits.
 
 Donc « faire les autres entités » se scinde en deux travaux de nature
@@ -87,7 +87,7 @@ très différente, et il faut le dire avant de commencer :
 - **(B) de la donnée** pour les types dont les planches parlent : sans
   elle, la planche Équipage a **un** équipage à rendre.
 
-## 4. Plan (A) — layout, par ordre de rendement
+## 4. Plan (A): layout, par ordre de rendement
 
 1. ~~**Apparitions en liste à hauteur constante.**~~ **Fait.**
    `components/SourceRow.tsx`, aux valeurs exactes de `Main.dc.html`.
@@ -97,13 +97,13 @@ très différente, et il faut le dire avant de commencer :
    `span 8` ; à 4 colonnes le titre du chapitre était tronqué à
    « They Call Him "… ». Les gabarits `character`, `crew`,
    `organization`, `devil-fruit`, `anime-episode`, `arc`, `saga` et le
-   gabarit générique ont été corrigés en conséquence — et
+   gabarit générique ont été corrigés en conséquence, et
    `anime-episode` a reçu la grille miroir de celle du chapitre, parce
    que sur un épisode l'adaptation arrive comme arête ENTRANTE et
    atterrit justement dans `appearances`.
 2. **Équipage** (`Equipage.dc.html`) : **fait pour la partie qui ne
    dépendait que du rendu.** Le rôle passe en badge sur le portrait, la
-   période d'appartenance garde sa ligne — on empilait les deux dans
+   période d'appartenance garde sa ligne : on empilait les deux dans
    une ligne tronquée (« Captain · since Romance Da… »), qui ne nomme
    ni le rôle ni le moment.
 
@@ -122,7 +122,7 @@ très différente, et il faut le dire avant de commencer :
 3. **Épisode** : **fait.** Grille miroir de celle du chapitre. La
    différence est le SENS de l'adaptation : sur un chapitre
    `adapted-by` sort, sur un épisode le même fait arrive comme arête
-   ENTRANTE et atterrit dans `appearances` — qui est donc la substance
+   ENTRANTE et atterrit dans `appearances` : qui est donc la substance
    de la page, en `span 8`.
 4. **Volume** : **vérifié au rendu.** Le conteneur, le ruban et le
    registre à trois colonnes sont corrects par la grammaire partagée ;
@@ -131,7 +131,7 @@ très différente, et il faut le dire avant de commencer :
    aujourd'hui : à deux langues, une bascule vaut mieux qu'un menu.
    À reprendre quand une troisième arrive.
 6. **Audit anti-spoil** : **fait, et il a trouvé quelque chose.** Les
-   compteurs de section sont bons, les titres sont masqués — mais
+   compteurs de section sont bons, les titres sont masqués, mais
    `buildTypeListView` et `buildHomeView` ne filtrent pas du tout, donc
    un lecteur au chapitre 100 voit 1093 tuiles après sa position. C'est
    exactement ce que la règle interdit, et c'est un choix produit :
@@ -140,7 +140,7 @@ très différente, et il faut le dire avant de commencer :
 **Le plan (A) est donc épuisé**, sauf ce qui est bloqué sur un
 arbitrage ou sur de la donnée. Ce qui reste est le plan (B).
 
-## 5. Plan (B) — la donnée, qui est le vrai goulot
+## 5. Plan (B) : la donnée, qui est le vrai goulot
 
 Par ordre de déblocage :
 
@@ -163,14 +163,14 @@ Par ordre de déblocage :
 
 Trois questions, toutes mesurées, aucune tranchée :
 
-1. **`opens_at`** — 46 arcs sur 50 sans ancre anti-spoil ; 3 des 4
+1. **`opens_at`** : 46 arcs sur 50 sans ancre anti-spoil ; 3 des 4
    ancres existantes contredisent la dérivation.
-2. **Axe de curseur vide** — manga:100 + anime non renseigné rend
+2. **Axe de curseur vide** : manga:100 + anime non renseigné rend
    « Bonney's Nika Punch » dans la recherche.
-3. **`saga:east-blue`** — une saga modélisée en arc ; bloque Progression.
+3. **`saga:east-blue`** : une saga modélisée en arc ; bloque Progression.
 
 Et deux manques que le manifeste v2 parque lui-même dans `IDEAS.md`,
-chacun demandant un ADR : **la précision de `since`** (le cas Rocks —
+chacun demandant un ADR : **la précision de `since`** (le cas Rocks,
 « présence attestée ≠ date connue », visible sur la planche Équipage)
 et **le marqueur « cette information n'existe pas dans l'œuvre »**,
 dont le panneau « page incomplète » a besoin pour distinguer

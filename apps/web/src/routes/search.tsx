@@ -32,8 +32,8 @@ export const Route = createFileRoute('/search')({
   head: ({ loaderData }) => ({
     meta: [{
       title: loaderData?.query === undefined || loaderData.query === ''
-        ? 'Search — One Piece Wiki'
-        : `${loaderData.query} — One Piece Wiki`,
+        ? 'Search · One Piece Wiki'
+        : `${loaderData.query} · One Piece Wiki`,
     }],
   }),
   component: SearchPage,

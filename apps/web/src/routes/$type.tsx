@@ -59,7 +59,7 @@ export const Route = createFileRoute('/$type')({
     return view;
   },
   head: ({ loaderData }) => ({
-    meta: [{ title: `${loaderData?.label ?? 'Wiki'} — One Piece Wiki` }],
+    meta: [{ title: `${loaderData?.label ?? 'Wiki'} · One Piece Wiki` }],
   }),
   component: TypeListPage,
 });

@@ -42,7 +42,7 @@ import type { BoxMapContext } from '../fandom/box.ts';
 import { enrichChapterFromRendered, isSeededChapterTitle } from '../fandom/chapter-rendered.ts';
 import { mapChapter } from '../fandom/chapter.ts';
 import { mapCharacter } from '../fandom/character.ts';
-import { citedSourceIds, stubForCitedSource } from '../fandom/cited-sources.ts';
+import { citedSourceIds } from '../fandom/cited-sources.ts';
 import { FandomClient, type ParsedPage } from '../fandom/client.ts';
 import { crawl, type CrawlResult, type MapperKind } from '../fandom/crawl.ts';
 import { mapCrew } from '../fandom/crew.ts';
@@ -67,6 +67,7 @@ import { mapShip } from '../fandom/ship.ts';
 import { loadVocabularyIndexes } from '../fandom/vocabulary.ts';
 import { mapVolume } from '../fandom/volume.ts';
 import { mapWeapon } from '../fandom/weapon.ts';
+import { stageCitedSources } from './stage-cited-sources.ts';
 
 const MAPPER_KINDS: readonly MapperKind[] = [
   'chapter',
@@ -153,35 +154,6 @@ async function addToEntity(entityId: string, fragment: unknown): Promise<boolean
   if (after === before) return false;
   await Bun.write(path, after);
   return true;
-}
-
-/**
- * Write a stub for every cited source (`databook-card:1049`,
- * `sbs:volume-90`) the corpus does not hold yet.
- *
- * Without it a relation whose `since` cites such a source is a
- * dangling reference, and `check:references` refuses the corpus.
- * Written AFTER the entities and never with `--overwrite`: a card
- * already filled in by hand must not fall back to its stub.
- */
-async function stageCitedSources(citedSources: ReadonlySet<string>): Promise<void> {
-  if (citedSources.size === 0) return;
-  let written = 0;
-  for (const sourceId of [...citedSources].sort()) {
-    const stub = stubForCitedSource(sourceId);
-    if (stub === null) continue;
-    // eslint-disable-next-line no-await-in-loop
-    const staged = await stageToLocal(buildEmitFiles(stub), {
-      repoRoot: REPO_ROOT,
-      overwrite: false,
-    });
-    written += staged.written.length;
-  }
-  if (written > 0) {
-    process.stdout.write(
-      `  sources citees : ${written} fichier(s) ecrit(s) pour ${citedSources.size} source(s)\n`,
-    );
-  }
 }
 
 /** What the ledger records about one page a run mapped. */
