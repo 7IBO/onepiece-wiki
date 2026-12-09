@@ -12,7 +12,8 @@ when the thread starts, `socle:rules` for a topic (git, PR, review, CI,
 Linear, writing, design…), `socle:traps` for the tools. Where a thread does
 not have them yet, the same rules are in 7IBO/socle, `code/`. Nothing of
 them is copied here; this file wins where it says more. What stays
-specific:
+specific is below, and in `docs/regles.md` (what waits for Thibault,
+budgets, backups, the values the kit marks `LOCAL`, dated gaps):
 
 - **A merge is a production release.** Vercel builds `main` at every push,
   so merging waits for Thibault's written word in the thread. Deploy config
