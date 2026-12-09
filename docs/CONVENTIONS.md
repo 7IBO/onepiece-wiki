@@ -355,11 +355,9 @@ Required for non-trivial commits. Explain **why**, not what.
 ## Branches
 
 - `main` is always green
-- Feature branches: `feat/<scope>/<slug>` (e.g.
-  `feat/dashboard/entity-ref-input`)
-- Fix branches: `fix/<scope>/<slug>`
+- A change made in a thread: the `gitBranchName` of its Linear issue
+  (CLAUDE.md, « Working here »)
 - Data branches (from dashboard PRs): `edit/<entity-id>/<short-hash>`
-- Schema branches: `schema/<change-summary>`
 
 ## Pull requests
 
@@ -408,8 +406,8 @@ description.
 
 - ≥1 approver for regular PRs
 - ≥2 approvers for `schema-breaking` PRs
-- Self-merge allowed for `docs` PRs after CI passes (phase 1, admin-only
-  team)
+- Every merge to `main` is deployed by Vercel, so a thread merges only on
+  Thibault's written word, docs included (CLAUDE.md, « Working here »)
 
 ## Linting
 

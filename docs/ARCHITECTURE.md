@@ -270,8 +270,8 @@ SEO/SSG, the spoiler cursor, search, and per-type templates
 
 - **Vercel** hosts both apps (`apps/dashboard`, `apps/web`).
 - **Cloudflare R2** holds the image bucket, fronted by Cloudflare's CDN.
-- **GitHub Actions** runs CI: lint, typecheck, test, build, and on `main`
-  triggers a Vercel deployment.
+- **GitHub Actions** runs CI on pull requests: lint, typecheck, test,
+  build. Vercel builds `main` itself at every push.
 - **The SQLite artifact** is built either at deploy time (Vercel build) or
   in CI and committed to a release. The exact strategy is documented in
   `/docs/BUILD_PIPELINE.md`.

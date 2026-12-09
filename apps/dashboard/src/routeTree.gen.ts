@@ -9,30 +9,25 @@
 // Additionally, you should also exclude this file from your linter and/or formatter to prevent it from being checked or modified.
 
 import { Route as rootRouteImport } from './routes/__root'
-import { Route as LoginRouteImport } from './routes/login'
-import { Route as HistoryRouteImport } from './routes/history'
-import { Route as ExploreRouteImport } from './routes/explore'
 import { Route as IndexRouteImport } from './routes/index'
-import { Route as TypesTypeRouteImport } from './routes/types.$type'
-import { Route as ApiSplatRouteImport } from './routes/api/$'
+import { Route as ExploreRouteImport } from './routes/explore'
+import { Route as HistoryRouteImport } from './routes/history'
+import { Route as LoginRouteImport } from './routes/login'
 import { Route as AdminQueueRouteImport } from './routes/admin.queue'
-import { Route as TypesTypeIndexRouteImport } from './routes/types.$type.index'
-import { Route as TypesTypeTableRouteImport } from './routes/types.$type.table'
-import { Route as TypesTypeNewRouteImport } from './routes/types.$type.new'
-import { Route as TypesTypeSlugRouteImport } from './routes/types.$type.$slug'
+import { Route as ApiSplatRouteImport } from './routes/api/$'
+import { Route as TypesTypeRouteImport } from './routes/types.$type'
 import { Route as SourcesTypeSlugRouteImport } from './routes/sources.$type.$slug'
+import { Route as TypesTypeIndexRouteImport } from './routes/types.$type.index'
+import { Route as TypesTypeSlugRouteImport } from './routes/types.$type.$slug'
+import { Route as TypesTypeNewRouteImport } from './routes/types.$type.new'
+import { Route as TypesTypeTableRouteImport } from './routes/types.$type.table'
 import { Route as TypesTypeSlugIndexRouteImport } from './routes/types.$type.$slug.index'
-import { Route as TypesTypeSlugHistoryRouteImport } from './routes/types.$type.$slug.history'
 import { Route as TypesTypeSlugApparitionsRouteImport } from './routes/types.$type.$slug.apparitions'
+import { Route as TypesTypeSlugHistoryRouteImport } from './routes/types.$type.$slug.history'
 
-const LoginRoute = LoginRouteImport.update({
-  id: '/login',
-  path: '/login',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const HistoryRoute = HistoryRouteImport.update({
-  id: '/history',
-  path: '/history',
+const IndexRoute = IndexRouteImport.update({
+  id: '/',
+  path: '/',
   getParentRoute: () => rootRouteImport,
 } as any)
 const ExploreRoute = ExploreRouteImport.update({
@@ -40,19 +35,14 @@ const ExploreRoute = ExploreRouteImport.update({
   path: '/explore',
   getParentRoute: () => rootRouteImport,
 } as any)
-const IndexRoute = IndexRouteImport.update({
-  id: '/',
-  path: '/',
+const HistoryRoute = HistoryRouteImport.update({
+  id: '/history',
+  path: '/history',
   getParentRoute: () => rootRouteImport,
 } as any)
-const TypesTypeRoute = TypesTypeRouteImport.update({
-  id: '/types/$type',
-  path: '/types/$type',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const ApiSplatRoute = ApiSplatRouteImport.update({
-  id: '/api/$',
-  path: '/api/$',
+const LoginRoute = LoginRouteImport.update({
+  id: '/login',
+  path: '/login',
   getParentRoute: () => rootRouteImport,
 } as any)
 const AdminQueueRoute = AdminQueueRouteImport.update({
@@ -60,19 +50,24 @@ const AdminQueueRoute = AdminQueueRouteImport.update({
   path: '/admin/queue',
   getParentRoute: () => rootRouteImport,
 } as any)
+const ApiSplatRoute = ApiSplatRouteImport.update({
+  id: '/api/$',
+  path: '/api/$',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const TypesTypeRoute = TypesTypeRouteImport.update({
+  id: '/types/$type',
+  path: '/types/$type',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const SourcesTypeSlugRoute = SourcesTypeSlugRouteImport.update({
+  id: '/sources/$type/$slug',
+  path: '/sources/$type/$slug',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const TypesTypeIndexRoute = TypesTypeIndexRouteImport.update({
   id: '/',
   path: '/',
-  getParentRoute: () => TypesTypeRoute,
-} as any)
-const TypesTypeTableRoute = TypesTypeTableRouteImport.update({
-  id: '/table',
-  path: '/table',
-  getParentRoute: () => TypesTypeRoute,
-} as any)
-const TypesTypeNewRoute = TypesTypeNewRouteImport.update({
-  id: '/new',
-  path: '/new',
   getParentRoute: () => TypesTypeRoute,
 } as any)
 const TypesTypeSlugRoute = TypesTypeSlugRouteImport.update({
@@ -80,19 +75,19 @@ const TypesTypeSlugRoute = TypesTypeSlugRouteImport.update({
   path: '/$slug',
   getParentRoute: () => TypesTypeRoute,
 } as any)
-const SourcesTypeSlugRoute = SourcesTypeSlugRouteImport.update({
-  id: '/sources/$type/$slug',
-  path: '/sources/$type/$slug',
-  getParentRoute: () => rootRouteImport,
+const TypesTypeNewRoute = TypesTypeNewRouteImport.update({
+  id: '/new',
+  path: '/new',
+  getParentRoute: () => TypesTypeRoute,
+} as any)
+const TypesTypeTableRoute = TypesTypeTableRouteImport.update({
+  id: '/table',
+  path: '/table',
+  getParentRoute: () => TypesTypeRoute,
 } as any)
 const TypesTypeSlugIndexRoute = TypesTypeSlugIndexRouteImport.update({
   id: '/',
   path: '/',
-  getParentRoute: () => TypesTypeSlugRoute,
-} as any)
-const TypesTypeSlugHistoryRoute = TypesTypeSlugHistoryRouteImport.update({
-  id: '/history',
-  path: '/history',
   getParentRoute: () => TypesTypeSlugRoute,
 } as any)
 const TypesTypeSlugApparitionsRoute =
@@ -101,6 +96,11 @@ const TypesTypeSlugApparitionsRoute =
     path: '/apparitions',
     getParentRoute: () => TypesTypeSlugRoute,
   } as any)
+const TypesTypeSlugHistoryRoute = TypesTypeSlugHistoryRouteImport.update({
+  id: '/history',
+  path: '/history',
+  getParentRoute: () => TypesTypeSlugRoute,
+} as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
@@ -217,18 +217,11 @@ export interface RootRouteChildren {
 
 declare module '@tanstack/react-router' {
   interface FileRoutesByPath {
-    '/login': {
-      id: '/login'
-      path: '/login'
-      fullPath: '/login'
-      preLoaderRoute: typeof LoginRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/history': {
-      id: '/history'
-      path: '/history'
-      fullPath: '/history'
-      preLoaderRoute: typeof HistoryRouteImport
+    '/': {
+      id: '/'
+      path: '/'
+      fullPath: '/'
+      preLoaderRoute: typeof IndexRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/explore': {
@@ -238,25 +231,18 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof ExploreRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/': {
-      id: '/'
-      path: '/'
-      fullPath: '/'
-      preLoaderRoute: typeof IndexRouteImport
+    '/history': {
+      id: '/history'
+      path: '/history'
+      fullPath: '/history'
+      preLoaderRoute: typeof HistoryRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/types/$type': {
-      id: '/types/$type'
-      path: '/types/$type'
-      fullPath: '/types/$type'
-      preLoaderRoute: typeof TypesTypeRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/api/$': {
-      id: '/api/$'
-      path: '/api/$'
-      fullPath: '/api/$'
-      preLoaderRoute: typeof ApiSplatRouteImport
+    '/login': {
+      id: '/login'
+      path: '/login'
+      fullPath: '/login'
+      preLoaderRoute: typeof LoginRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/admin/queue': {
@@ -266,25 +252,32 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof AdminQueueRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/api/$': {
+      id: '/api/$'
+      path: '/api/$'
+      fullPath: '/api/$'
+      preLoaderRoute: typeof ApiSplatRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/types/$type': {
+      id: '/types/$type'
+      path: '/types/$type'
+      fullPath: '/types/$type'
+      preLoaderRoute: typeof TypesTypeRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/sources/$type/$slug': {
+      id: '/sources/$type/$slug'
+      path: '/sources/$type/$slug'
+      fullPath: '/sources/$type/$slug'
+      preLoaderRoute: typeof SourcesTypeSlugRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/types/$type/': {
       id: '/types/$type/'
       path: '/'
       fullPath: '/types/$type/'
       preLoaderRoute: typeof TypesTypeIndexRouteImport
-      parentRoute: typeof TypesTypeRoute
-    }
-    '/types/$type/table': {
-      id: '/types/$type/table'
-      path: '/table'
-      fullPath: '/types/$type/table'
-      preLoaderRoute: typeof TypesTypeTableRouteImport
-      parentRoute: typeof TypesTypeRoute
-    }
-    '/types/$type/new': {
-      id: '/types/$type/new'
-      path: '/new'
-      fullPath: '/types/$type/new'
-      preLoaderRoute: typeof TypesTypeNewRouteImport
       parentRoute: typeof TypesTypeRoute
     }
     '/types/$type/$slug': {
@@ -294,12 +287,19 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof TypesTypeSlugRouteImport
       parentRoute: typeof TypesTypeRoute
     }
-    '/sources/$type/$slug': {
-      id: '/sources/$type/$slug'
-      path: '/sources/$type/$slug'
-      fullPath: '/sources/$type/$slug'
-      preLoaderRoute: typeof SourcesTypeSlugRouteImport
-      parentRoute: typeof rootRouteImport
+    '/types/$type/new': {
+      id: '/types/$type/new'
+      path: '/new'
+      fullPath: '/types/$type/new'
+      preLoaderRoute: typeof TypesTypeNewRouteImport
+      parentRoute: typeof TypesTypeRoute
+    }
+    '/types/$type/table': {
+      id: '/types/$type/table'
+      path: '/table'
+      fullPath: '/types/$type/table'
+      preLoaderRoute: typeof TypesTypeTableRouteImport
+      parentRoute: typeof TypesTypeRoute
     }
     '/types/$type/$slug/': {
       id: '/types/$type/$slug/'
@@ -308,18 +308,18 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof TypesTypeSlugIndexRouteImport
       parentRoute: typeof TypesTypeSlugRoute
     }
-    '/types/$type/$slug/history': {
-      id: '/types/$type/$slug/history'
-      path: '/history'
-      fullPath: '/types/$type/$slug/history'
-      preLoaderRoute: typeof TypesTypeSlugHistoryRouteImport
-      parentRoute: typeof TypesTypeSlugRoute
-    }
     '/types/$type/$slug/apparitions': {
       id: '/types/$type/$slug/apparitions'
       path: '/apparitions'
       fullPath: '/types/$type/$slug/apparitions'
       preLoaderRoute: typeof TypesTypeSlugApparitionsRouteImport
+      parentRoute: typeof TypesTypeSlugRoute
+    }
+    '/types/$type/$slug/history': {
+      id: '/types/$type/$slug/history'
+      path: '/history'
+      fullPath: '/types/$type/$slug/history'
+      preLoaderRoute: typeof TypesTypeSlugHistoryRouteImport
       parentRoute: typeof TypesTypeSlugRoute
     }
   }
