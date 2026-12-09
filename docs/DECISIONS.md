@@ -8168,7 +8168,7 @@ numéro.
 **Context**: The wiki had no probe and sent its errors nowhere. The
 deployment outage of 20 November stayed unseen for days, and since
 2 December the site's function hangs until Vercel's 300 s limit on 430
-requests, on every kind of path, with nobody told (THI-2539). Thibault's
+requests, on every kind of path, with nobody told. Thibault's
 apps share two channels (7IBO/socle `ops/outils-communs.md`): Better
 Stack probes for what falls, the console 7ibo.dev for the errors, one
 token per app.
@@ -8199,7 +8199,7 @@ change. The package has no dependency but Zod.
   listeners in the browser, and the dashboard's final 500. The browser
   posts to a relay, `POST /api/client-error`, which validates, scrubs and
   sends on; it always answers 204.
-- Nothing leaves without `CONSOLE_INGEST_TOKEN` (THI-2547, Thibault's).
+- Nothing leaves without `CONSOLE_INGEST_TOKEN` (Thibault's gesture).
 - A hang throws nothing: only the probes' 30 s timeout sees it.
 - Full detail in `/docs/MONITORING.md`.
 

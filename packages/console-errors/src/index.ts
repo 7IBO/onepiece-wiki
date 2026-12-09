@@ -1,5 +1,5 @@
 /**
- * @onepiece-wiki/console-errors — sends the wiki's errors to the console
+ * @onepiece-wiki/console-errors sends the wiki's errors to the console
  * of Thibault's apps (`POST https://console.7ibo.dev/api/ingest/errors`,
  * one token per app, the common format of 7IBO/console `src/lib/ingest.ts`,
  * as Koleko sends it). Shared by `apps/web` and `apps/dashboard`.
@@ -142,13 +142,40 @@ export class OncePerMinute {
 
 const sharedLimiter = new OncePerMinute();
 
+/**
+ * A fixed number of reports a minute, per process. The browser relay is
+ * public, so a caller varying a word would pass `OncePerMinute`; this cap
+ * keeps client reports well under the console's 60 a minute per app, so
+ * the server's own errors always find room.
+ */
+export class PerMinuteBudget {
+  readonly #limit: number;
+  #windowStart = 0;
+  #used = 0;
+
+  constructor(limit: number) {
+    this.#limit = limit;
+  }
+
+  /** False once the minute's budget is spent. */
+  take(now: number): boolean {
+    if (now - this.#windowStart >= ONCE_PER_MS) {
+      this.#windowStart = now;
+      this.#used = 0;
+    }
+    if (this.#used >= this.#limit) return false;
+    this.#used += 1;
+    return true;
+  }
+}
+
 /** A given error's key for the minute: its text without what varies. */
 function keyOf(report: ErrorReport): string {
   const shape = (text: string): string => text.replace(/\d+/g, '<n>');
   return [report.source, shape(report.route), report.name, shape(report.message)].join('\n');
 }
 
-/** An error already sent once in this request, so a second layer skips it. */
+/** Errors already sent by this process, so a second layer skips them. */
 const reported = new WeakSet<object>();
 
 export type ReportOptions = {

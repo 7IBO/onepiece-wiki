@@ -7,20 +7,27 @@ Two channels, as for every app of Thibault's (7IBO/socle,
 
 ## 1. Probes (Better Stack)
 
+Two probes for the public site (home page and health), as for every
+public site of Thibault's, and one for the dashboard, which is a second
+site on its own domain. The home page probe can be created before this
+monitoring reaches production; the two health probes come after the
+merge, once their routes answer, or they would start red.
+
 Settings of every probe: every 180 s, four regions (eu, us, as, au),
 confirmation 60 s, recovery 180 s, **timeout 30 s**, alert by e-mail.
 
-| Probe                                | URL                                              | Passes when                      |
-| ------------------------------------ | ------------------------------------------------ | -------------------------------- |
-| OnePiece.wiki · page d'accueil       | `https://onepiece.wiki/`                         | the page holds `Latest releases` |
-| OnePiece.wiki · santé (site et base) | `https://onepiece.wiki/api/health`               | the body holds `"ok":true`       |
-| OnePiece.wiki · fiche                | `https://onepiece.wiki/character/monkey-d-luffy` | the page holds `Monkey D. Luffy` |
-| OnePiece.wiki · dashboard            | `https://dashboard.one-piece.wiki/api/health`    | the body holds `"ok":true`       |
+| Probe                                | URL                                           | Passes when                      |
+| ------------------------------------ | --------------------------------------------- | -------------------------------- |
+| OnePiece.wiki · page d'accueil       | `https://onepiece.wiki/`                      | the page holds `Latest releases` |
+| OnePiece.wiki · santé (site et base) | `https://onepiece.wiki/api/health`            | the body holds `"ok":true`       |
+| OnePiece.wiki · dashboard            | `https://dashboard.one-piece.wiki/api/health` | the body holds `"ok":true`       |
 
 The home page's keyword is `Latest releases`, not the title: the title is
 in the document shell and survives an error page, while the releases are
 read from the corpus. The home page is served in English to a client with
-no cookie and no `Accept-Language`, which is what a probe is.
+no cookie and no `Accept-Language`, which is what a probe is. Once the
+home page is served from the CDN cache, that probe reads the cached copy
+and only the health probe still reaches the function.
 
 ### Why the timeout matters
 
@@ -50,7 +57,9 @@ format (7IBO/console `src/lib/ingest.ts`, the same body as Koleko's
 (frames only), `route`, `method`, `version` (`VERCEL_GIT_COMMIT_SHA`),
 `environment` (`VERCEL_ENV`), `at`, `routeType`.
 
-What leaves names no one: never a full address, a cookie or an IP; the
+No personal data leaves, which is why the privacy notice needs no new
+processor: the console is Thibault's own tool, and what leaves names no
+one: never a full address, a cookie or an IP; the
 message, the route and the stack are scrubbed of e-mails, query strings,
 long tokens, runs of 6 digits or more and quoted values. A browser frame
 keeps its script path (`/assets/…`). 2.5 seconds, no retry, a given error
@@ -72,8 +81,17 @@ A thrown `redirect()` or `notFound()` is routing, not a failure, and is
 not sent. The browser holds no token: it posts to `POST /api/client-error`
 on the site, which checks the body (`clientErrorSchema`: four fields,
 size-capped, nothing else), scrubs it and sends it on with
-`source: "client"`. The relay always answers 204. A page sends at most five
-reports; errors from browser extensions are ignored.
+`source: "client"`. The relay always answers 204. It takes only JSON,
+only from the site's own pages (Start's same-origin check, put back in
+`src/start.ts`, since a start instance replaces Start's default check
+on server functions), and passes ten reports a minute per server copy,
+far under the console's 60 a minute per app, so the server's errors
+always find room. A page sends at most five reports; errors from browser
+extensions are ignored.
+
+A server function that fails under a page is sent twice: once by the
+server (`server-fn`) and once by the browser, whose router boundary
+caught it (`render`). Kept on purpose: the second says which page broke.
 
 ### The token
 
@@ -81,7 +99,7 @@ reports; errors from browser extensions are ignored.
 and `one-piece-wiki-v4-dashboard`, **Production only**: without it nothing
 leaves, so previews and local runs send nothing. The console holds the
 same value under its own variable for this app. Creating it is
-Thibault's gesture (THI-2547), never pasted in a thread or a ticket.
+Thibault's gesture, never pasted in a thread or a ticket.
 
 To stop the sending: remove the variable from both projects and
 redeploy them, or take the console's variable out.
@@ -89,6 +107,6 @@ redeploy them, or take the console's variable out.
 ## 4. Known gaps
 
 - A hang throws nothing: it is seen by the probes only (section 1).
-- The site's legal notice (THI-2040) says what the wiki keeps; error
-  reports name no one, but a sentence saying they go to the console
-  belongs there once it is live.
+- The site's legal notice, still to come, says what the wiki keeps; a
+  sentence that error reports, which name no one, go to Thibault's
+  console belongs there.

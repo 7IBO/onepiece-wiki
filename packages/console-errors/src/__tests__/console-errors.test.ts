@@ -5,6 +5,7 @@ import {
   CONSOLE_ERRORS_URL,
   errorReport,
   OncePerMinute,
+  PerMinuteBudget,
   reportToConsole,
   routeOf,
   scrub,
@@ -95,6 +96,14 @@ describe('OncePerMinute', () => {
     expect(limiter.first('a', 59_999)).toBe(false);
     expect(limiter.first('b', 1)).toBe(true);
     expect(limiter.first('a', 60_000)).toBe(true);
+  });
+});
+
+describe('PerMinuteBudget', () => {
+  test('lets a fixed number through each minute', () => {
+    const budget = new PerMinuteBudget(2);
+    expect([budget.take(0), budget.take(1), budget.take(2)]).toEqual([true, true, false]);
+    expect(budget.take(60_000)).toBe(true);
   });
 });
 
