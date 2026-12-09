@@ -50,7 +50,11 @@ import { canonicalUrl, homeDescription, seoHead } from '../lib/seo';
 export const Route = createFileRoute('/')({
   loader: async ({ context }) => ({
     ...await fetchHome({ data: { locale: context.locale } }),
-    seo: { description: homeDescription(context.locale), canonical: canonicalUrl('/') },
+    seo: {
+      description: homeDescription(context.locale),
+      canonical: canonicalUrl('/'),
+      indexable: true,
+    },
   }),
   head: ({ loaderData }) => {
     const seo = seoHead(loaderData?.seo);

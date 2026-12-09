@@ -68,6 +68,9 @@ export const Route = createFileRoute('/$type_/$slug_/$section')({
       seo: {
         description: sectionDescription(view, sectionLabel, context.locale),
         canonical: canonicalUrl(section === null ? base : `${base}/${section.id}`),
+        // Sub-pages repeat their overview's facts: out of the index for
+        // now (docs/SEO.md). Reopening them is an SEO change of its own.
+        indexable: false,
       },
     };
   },

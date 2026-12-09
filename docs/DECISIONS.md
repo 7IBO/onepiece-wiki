@@ -8161,43 +8161,54 @@ numéro.
   plutôt que d'y figurer sans intervalle ; les arcs d'anime (filler,
   cover story) n'appartiennent à aucune saga et sont absents des deux.
 
-## ADR-134 — Ce que lisent les moteurs : canonical sur le segment du schéma, sitemap ouvert par paliers
+## ADR-134 — Ce que lisent les moteurs : canonique sur le segment du schéma, fiches ouvertes par paliers, descriptions sans fait
 
 **Date**: 2026-12-09
 
-**Context**: THI-2477. `/robots.txt` et `/sitemap.xml` répondaient 500 :
-aucune route ne les servait, et `/$type` passait `robots.txt` au
-validateur de slug du serveur, qui lève une erreur au lieu de répondre
-« introuvable ». Aucune page n'avait de description ni d'adresse
-canonique, alors que chaque fiche répond sous deux adresses
-(`/character/…` et `/characters/…`, l'id du type et son `url_segment`).
+**Context**: `/robots.txt` et `/sitemap.xml` répondaient 500 : aucune
+route ne les servait, et `/$type` passait `robots.txt` au validateur de
+slug du serveur, qui lève une erreur au lieu de répondre « introuvable ».
+Aucune page n'avait de description ni d'adresse canonique, alors que
+chaque fiche répond sous deux adresses (`/character/…` et
+`/characters/…`, l'id du type et son `url_segment`).
 
 **Options**:
 
-- Canonical : A, l'id du type (ce que disait WEB_APP.md) ; B, le
+- Canonique : A, l'id du type (ce que disait WEB_APP.md) ; B, le
   `url_segment` du schéma, celui de tous les liens internes.
-- Sitemap : C, toutes les fiches d'un coup (environ 4 000) ; D, une
-  ouverture par paliers datés, les fiches les plus liées d'abord.
-- Origine : E, l'origine de la requête ; F, une constante de production.
+- Ouverture : C, toutes les fiches d'un coup (environ 4 000, plus cinq
+  sous-pages chacune) ; D, des paliers datés qui tiennent à la fois le
+  sitemap et un `noindex, follow` sur les fiches pas encore ouvertes.
+- Description : E, les faits de l'infobox ; F, le nom, le type et ce
+  que la page contient, sans aucun fait.
+- Origine : G, l'origine de la requête ; H, une constante de production.
 
-**Choice**: B, D, F.
+**Choice**: B, D, F, H.
 
 **Rationale**: B, parce que les liens, la recherche et les cartes
-pointent déjà sur le segment ; une canonique qui contredit les liens
-internes envoie deux signaux. D, par la règle du socle (`code/seo.md`)
-et la chute de Koleko du 12/11/2026 ; le classement par arêtes entrantes
-écrites (`is_inferred = 0`) met Luffy avant l'épisode 734. F, parce
-qu'une prévisualisation Vercel doit désigner la production comme
-canonique ; `onepiece.wiki` est le domaine principal (THI-2440).
+pointent déjà sur le segment. D, par la règle du socle (`code/seo.md`) :
+un sitemap limité ne limite rien si les pages restent indexables par
+leurs liens ; Koleko a poussé 52 000 pages le 10/11/2026 et ses
+impressions sont tombées de 3 000 à 40 par jour à partir du 12/11. F,
+parce qu'un résultat de recherche est lu par quelqu'un qui n'a réglé
+aucune progression : la première version, relue, affichait « Status:
+Dead » pour Ace et le vrai nom du fruit du chapitre 1044. La fiche
+filtre ses faits, l'extrait ne le peut pas. H, parce qu'une
+prévisualisation doit désigner la production comme canonique, et que
+`onepiece.wiki` la sert.
 
 **Consequences**: `server/sitemap.ts` porte `SITEMAP_OPENING` (début le
-2026-12-15, 250 fiches par jour) ; changer l'une des deux valeurs est
-une variable SEO, notée au journal de `docs/SEO.md`. Les sous-pages
-(ADR-110) restent indexables mais hors du sitemap. Pas de `hreflang` :
-une adresse sert les deux langues selon le cookie, il n'y a pas
-d'adresse par langue à relier. Pas de `lastmod` : le corpus ne date pas
-la dernière modification d'une fiche, et une date fausse vaut moins
-qu'aucune.
+2026-12-15, 250 fiches par jour) et l'ordre d'ouverture : par palier de
+type (personnages, fruits, équipages, organisations, arcs… puis
+chapitres et épisodes ; un type absent de la liste passe en dernier),
+puis par arêtes entrantes écrites. Un import qui ajoute des arêtes peut
+échanger deux fiches d'un même type autour de la limite du jour : c'est
+accepté. Changer une valeur est une variable SEO, notée au journal de
+`docs/SEO.md`. Les sous-pages (ADR-110) sont `noindex, follow` pour
+l'instant. Pas de `hreflang` : une adresse sert les deux langues selon
+le cookie, donc le français n'est pas indexé ; un écart daté dans
+`docs/SEO.md`. Pas de `lastmod` : le corpus ne date pas la dernière
+modification d'une fiche.
 
 ## Template for new entries
 

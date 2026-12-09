@@ -609,8 +609,8 @@ defaulting to the production dashboard.
 ## URLs (2026-08-09)
 
 Page URLs are **`/{segment}/{slug}`**, where the segment is the type's
-`url_segment` from its schema — `/characters/monkey-d-luffy`,
-`/chapters/1044` — type listings at `/{segment}`, and entity sub-pages
+`url_segment` from its schema (`/characters/monkey-d-luffy`,
+`/chapters/1044`), type listings at `/{segment}`, and entity sub-pages
 at **`/{segment}/{slug}/{section}`** (ADR-110), whose segment is a
 kebab-case English id from `src/lib/entity-sections.ts`. The entity
 TYPE ID is still accepted in place of the segment (`/character/…`),
@@ -620,7 +620,7 @@ The historical `/e/{type}/{slug}` and `/t/{type}` paths 301-redirect
 to the canonical form, preserving `?scope=`. `$type` is validated
 against the catalogue server-side (unknown → not-found flow). Links are
 root-relative; only the canonical address and the sitemap name the
-production origin, `https://onepiece.wiki` (`src/lib/seo.ts`, THI-2440).
+production origin, `https://onepiece.wiki` (`src/lib/seo.ts`).
 
 ## Image treatment (2026-08-09 — "moins IA")
 

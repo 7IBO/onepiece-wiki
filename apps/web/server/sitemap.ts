@@ -1,18 +1,19 @@
 /**
- * `robots.txt` and `sitemap.xml` (THI-2477, docs/SEO.md).
+ * `robots.txt` and `sitemap.xml` (docs/SEO.md).
  *
- * The sitemap lists the home page, every type listing and the
- * overview page of each entity. Sub-pages (ADR-110) stay indexable but
- * out of the sitemap: they are reached from their overview, and
- * listing them would multiply the count by five.
+ * The sitemap lists the home page, every public type listing and the
+ * overview page of each opened entity. Sub-pages (ADR-110) are
+ * `noindex, follow` and out of the sitemap for now: they repeat their
+ * overview's facts.
  *
  * Entity pages OPEN IN STEPS (socle `code/seo.md`): a daily cap from a
- * start date, most linked-to entities first. Koleko pushed 52,000 new
- * pages in one release on 10/11/2026 and its impressions fell from
- * about 3,000 to 40 a day; this wiki has about 4,000 entity pages and
- * offers them a few hundred a day instead. The list grows on its own
- * every day, with no deployment, because the sitemap is computed per
- * request from the date.
+ * start date, in `rankEntries` order. Koleko pushed 52,000 new pages in
+ * one release on 10/11/2026 and its impressions fell from about 3,000
+ * to 40 a day from 12/11; this wiki has about 4,000 entity pages and
+ * opens them a few hundred a day instead. A page not yet opened is
+ * left out of the sitemap AND answers `noindex, follow`. The set grows
+ * every day with no deployment, because both are computed from the
+ * date.
  */
 import { SITE_ORIGIN } from '../src/lib/seo';
 import { getCatalogue } from './catalogue';
@@ -64,15 +65,14 @@ export function renderSitemap(paths: readonly string[], origin: string = SITE_OR
 }
 
 /**
- * Closed to robots: the search results (a variant of the corpus), the
- * server functions the pages call, and the two legacy prefixes that
- * only redirect. Everything else is open.
+ * Closed to robots: the server functions the pages call. The search
+ * results stay open so robots read their `noindex`; the legacy `/e/`
+ * and `/t/` prefixes stay open so robots follow their 301.
  */
 export function renderRobots(origin: string = SITE_ORIGIN): string {
   return [
     'User-agent: *',
     'Allow: /',
-    'Disallow: /search',
     'Disallow: /_serverFn/',
     '',
     `Sitemap: ${origin}/sitemap.xml`,
@@ -80,14 +80,92 @@ export function renderRobots(origin: string = SITE_ORIGIN): string {
   ].join('\n');
 }
 
+/**
+ * Which types are offered first (ADR-091 presentation binding: the
+ * pages a searcher looks for before the pages that list them). A type
+ * absent from this list still opens, after all of these, so a new type
+ * needs no code change.
+ */
+const TYPE_TIERS: readonly string[] = [
+  'character',
+  'devil-fruit',
+  'crew',
+  'organization',
+  'arc',
+  'saga',
+  'location',
+  'ship',
+  'weapon',
+  'manga-chapter',
+  'volume',
+  'anime-episode',
+  'sbs',
+];
+
+function tierOf(type: string): number {
+  const index = TYPE_TIERS.indexOf(type);
+  return index === -1 ? TYPE_TIERS.length : index;
+}
+
+/**
+ * Every public entity in opening order: by type tier, then by the
+ * number of authored edges pointing at it, then by id. A data import
+ * that adds edges can swap two pages of the same type around the day's
+ * boundary; that churn stays inside one type and is accepted.
+ */
+export function rankEntries(
+  rows: readonly db.SitemapEntryRow[],
+  isPublic: (type: string) => boolean,
+): readonly db.SitemapEntryRow[] {
+  return rows
+    .filter((row) => isPublic(row.type))
+    .toSorted((a, b) =>
+      tierOf(a.type) - tierOf(b.type)
+      || b.inbound - a.inbound
+      || `${a.type}:${a.slug}`.localeCompare(`${b.type}:${b.slug}`)
+    );
+}
+
+let ranked: Promise<readonly db.SitemapEntryRow[]> | null = null;
+
+/** The ranking is fixed for the life of a deployment: the corpus is read-only. */
+function rankedEntries(): Promise<readonly db.SitemapEntryRow[]> {
+  ranked ??= getCatalogue().then((cat) =>
+    rankEntries(
+      db.listSitemapEntries(),
+      (type) => cat.entityTypes.get(type)?.public_listing !== false,
+    )
+  );
+  return ranked;
+}
+
+/**
+ * Whether an entity page is open to search engines on `today`. A page
+ * not yet opened answers `noindex, follow`, so the cap holds for pages
+ * a robot reaches by a link, not only for the sitemap.
+ */
+export async function isEntityOpened(
+  type: string,
+  slug: string,
+  today: Date = new Date(),
+): Promise<boolean> {
+  const entries = await rankedEntries();
+  const count = openedCount(entries.length, today);
+  for (let i = 0; i < count; i += 1) {
+    const entry = entries[i];
+    if (entry !== undefined && entry.type === type && entry.slug === slug) return true;
+  }
+  return false;
+}
+
 /** Every path the sitemap lists on `today`, home first. */
 export async function sitemapPaths(today: Date = new Date()): Promise<readonly string[]> {
   const cat = await getCatalogue();
   const segmentOf = (type: string): string => cat.entityTypes.get(type)?.url_segment ?? type;
   const listings = db.listTypeCounts()
-    .filter((row) => row.count > 0)
+    .filter((row) => row.count > 0 && cat.entityTypes.get(row.type)?.public_listing !== false)
     .map((row) => `/${segmentOf(row.type)}`);
-  const entries = db.listSitemapEntries();
+  const entries = await rankedEntries();
   const opened = entries.slice(0, openedCount(entries.length, today));
   return ['/', ...listings, ...opened.map((row) => `/${segmentOf(row.type)}/${row.slug}`)];
 }

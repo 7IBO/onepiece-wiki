@@ -63,6 +63,7 @@ export const Route = createFileRoute('/$type')({
       seo: {
         description: typeListDescription(view, context.locale),
         canonical: canonicalUrl(`/${view.urlSegment}`),
+        indexable: true,
       },
     };
   },

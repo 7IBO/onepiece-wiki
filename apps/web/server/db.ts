@@ -220,14 +220,13 @@ function getStatements(): Statements {
     hasDisplayName: db.prepare(HAS_DISPLAY_NAME_SQL),
     // Every entity with the number of AUTHORED edges pointing at it
     // (inverse rows are materialised, so `is_inferred = 0` keeps each
-    // edge once). The count orders the sitemap's opening in steps:
-    // the most linked-to pages are offered to search engines first.
+    // edge once). `server/sitemap.ts` ranks on it to open pages to
+    // search engines in steps.
     sitemapEntries: db.prepare(
       `SELECT e.type, e.slug, COUNT(r.target_entity_id) AS inbound
          FROM entities e
          LEFT JOIN relations r ON r.target_entity_id = e.id AND r.is_inferred = 0
-        GROUP BY e.id
-        ORDER BY inbound DESC, e.id`,
+        GROUP BY e.id`,
     ),
   };
   return statements;
@@ -269,7 +268,7 @@ export function maxOrdinal(type: string): number | null {
   return row?.n ?? null;
 }
 
-/** One entity as the sitemap needs it, most linked-to first. */
+/** One entity as the sitemap ranks it. */
 export type SitemapEntryRow = {
   readonly type: string;
   readonly slug: string;

@@ -527,7 +527,7 @@ export type EntityView = {
 export type GatedEntityView = {
   readonly kind: 'gated';
   readonly type: string;
-  /** Segment d'URL declare au schema (`url_segment`), for the canonical address. */
+  /** The type's `url_segment` from its schema, for the canonical address. */
   readonly urlSegment: string;
   readonly typeLabel: string;
   readonly slug: string;

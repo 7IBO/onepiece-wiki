@@ -1,5 +1,5 @@
 /**
- * `/robots.txt` (THI-2477). The rules live in `server/sitemap.ts`,
+ * `/robots.txt`. The rules live in `server/sitemap.ts`,
  * imported inside the handler so `bun:sqlite` never enters the
  * browser graph.
  */
@@ -13,7 +13,7 @@ export const Route = createFileRoute('/robots.txt')({
         return new Response(renderRobots(), {
           headers: {
             'content-type': 'text/plain; charset=utf-8',
-            'cache-control': 'public, max-age=3600',
+            'cache-control': 'public, max-age=3600, s-maxage=3600',
           },
         });
       },

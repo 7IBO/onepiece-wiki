@@ -139,8 +139,10 @@ Ces étapes ne sont pas scriptables depuis le dépôt :
    pas neutre — Vercel l'interprète comme « la sortie est la Root
    Directory » et a publié `apps/web/` **en statique**, servant le code
    source et renvoyant 404 sur toutes les routes.
-4. Brancher le domaine (`one-piece.wiki` est le nom retenu dans
-   `WEB_APP.md`) sur ce projet, **pas** sur celui du dashboard.
+4. Brancher le domaine sur ce projet, **pas** sur celui du dashboard.
+   ✅ fait : `onepiece.wiki` sert la production (`www` et l'adresse
+   `vercel.app` y redirigent en 301, constaté le 09/12/2026) ; c'est
+   l'origine des adresses canoniques et du sitemap (`docs/SEO.md`).
 
 `ONEPIECE_DB_PATH` n'est **pas** nécessaire : le hook de build place
 l'artefact là où la résolution le cherche déjà.

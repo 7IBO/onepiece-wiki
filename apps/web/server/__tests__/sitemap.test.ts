@@ -1,11 +1,18 @@
 /**
- * `robots.txt` and `sitemap.xml` (THI-2477). The pure parts always
+ * `robots.txt` and `sitemap.xml`. The pure parts always
  * run; the corpus part needs the build artifact, like views.test.ts.
  */
 import { describe, expect, test } from 'bun:test';
 import { existsSync } from 'node:fs';
 import { resolve } from 'node:path';
-import { openedCount, renderRobots, renderSitemap, sitemapPaths } from '../sitemap.ts';
+import {
+  isEntityOpened,
+  openedCount,
+  rankEntries,
+  renderRobots,
+  renderSitemap,
+  sitemapPaths,
+} from '../sitemap.ts';
 
 const DB_PATH = resolve(import.meta.dirname, '..', '..', '..', '..', 'dist', 'onepiece.db');
 const opening = { start: '2026-12-15', perDay: 250 };
@@ -26,9 +33,10 @@ describe('openedCount', () => {
 });
 
 describe('renderers', () => {
-  test('robots.txt closes search and names the sitemap', () => {
+  test('robots.txt leaves search open for its noindex and names the sitemap', () => {
     const robots = renderRobots('https://example.test');
-    expect(robots).toContain('Disallow: /search\n');
+    expect(robots).not.toContain('/search');
+    expect(robots).toContain('Disallow: /_serverFn/');
     expect(robots).toContain('Sitemap: https://example.test/sitemap.xml');
   });
 
@@ -36,6 +44,20 @@ describe('renderers', () => {
     const xml = renderSitemap(['/', '/a&b'], 'https://example.test');
     expect(xml).toStartWith('<?xml version="1.0" encoding="UTF-8"?>');
     expect(xml).toContain('<loc>https://example.test/a&amp;b</loc>');
+  });
+});
+
+describe('rankEntries', () => {
+  test('ranks by type tier, then inbound edges, and drops what is not public', () => {
+    const rows = [
+      { type: 'anime-episode', slug: '1', inbound: 50 },
+      { type: 'character', slug: 'zoro', inbound: 3 },
+      { type: 'character', slug: 'luffy', inbound: 9 },
+      { type: 'brand-new-type', slug: 'x', inbound: 99 },
+      { type: 'streaming-platform', slug: 'netflix', inbound: 80 },
+    ];
+    const ranked = rankEntries(rows, (type) => type !== 'streaming-platform');
+    expect(ranked.map((row) => row.slug)).toEqual(['luffy', 'zoro', '1', 'x']);
   });
 });
 
@@ -48,11 +70,20 @@ describe.skipIf(!existsSync(DB_PATH))('sitemap paths (real artifact)', () => {
     expect(new Set(before).size).toBe(before.length);
   });
 
-  test('the most linked-to entities open first, on their canonical segment', async () => {
+  test('characters open first, on their canonical segment', async () => {
     const day = await sitemapPaths(new Date('2026-12-15T08:00:00Z'));
     const entities = day.filter((path) => path.split('/').length === 3);
     expect(entities.length).toBe(250);
     expect(entities).toContain('/characters/monkey-d-luffy');
+    expect(entities.every((path) => path.startsWith('/characters/'))).toBe(true);
     expect(new Set(day).size).toBe(day.length);
+    expect(day).not.toContain('/platforms');
+  });
+
+  test('a page is indexable exactly when the sitemap offers it', async () => {
+    const day = new Date('2026-12-15T08:00:00Z');
+    expect(await isEntityOpened('character', 'monkey-d-luffy', day)).toBe(true);
+    expect(await isEntityOpened('anime-episode', '734', day)).toBe(false);
+    expect(await isEntityOpened('character', 'monkey-d-luffy', new Date('2026-12-01'))).toBe(false);
   });
 });

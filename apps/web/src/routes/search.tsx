@@ -36,8 +36,8 @@ export const Route = createFileRoute('/search')({
         : `${loaderData.query} — One Piece Wiki`,
     }, {
       // A results page is a variant of the corpus, not a page of its
-      // own (docs/SEO.md, pages kept out): robots.txt closes `/search`,
-      // and this covers a robot that arrives by a link anyway.
+      // own (docs/SEO.md, pages kept out). robots.txt leaves `/search`
+      // open so that robots can read this.
       name: 'robots',
       content: 'noindex, follow',
     }],

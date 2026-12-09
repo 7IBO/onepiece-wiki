@@ -279,9 +279,9 @@ const STRINGS = {
     fr: 'Rien dans cette section pour le moment.',
   },
 
-  // Search-engine descriptions (THI-2477). `{label}` and `{count}` are
-  // filled by `lib/seo.ts`; each text stays under 160 characters once
-  // filled with the longest type label.
+  // Search-engine descriptions (docs/SEO.md). `{label}` and `{count}`
+  // are filled by `lib/seo.ts`. None names a fact of the corpus: a
+  // search result is read before any progress is set.
   seoHome: {
     en:
       'A One Piece encyclopedia that hides what comes after the chapter or episode you have reached: characters, crews, Devil Fruits, arcs, episodes.',
@@ -290,13 +290,19 @@ const STRINGS = {
   },
   seoTypeList: {
     en:
-      '{label}: {count} One Piece entries, browsable without spoilers past the chapter or episode you have reached.',
+      'The {count} One Piece {label} pages, browsable without spoilers past the chapter or episode you have reached.',
     fr:
-      '{label} : {count} entrées One Piece, à parcourir sans spoiler au-delà du chapitre ou de l’épisode où tu en es.',
+      'Les {count} fiches {label} de One Piece, à parcourir sans spoiler au-delà du chapitre ou de l’épisode où tu en es.',
+  },
+  seoEntity: {
+    en:
+      'facts, connections and appearances, shown only up to the chapter or episode you have reached.',
+    fr:
+      'fiche, liens et apparitions, montrés seulement jusqu’au chapitre ou à l’épisode où tu en es.',
   },
   seoGated: {
-    en: 'Shown once your reading progress reaches it.',
-    fr: 'Affiché quand ta progression l’atteint.',
+    en: 'shown once your progress reaches this page.',
+    fr: 'affichée quand ta progression atteint cette fiche.',
   },
 } as const;
 

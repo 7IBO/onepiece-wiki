@@ -1,5 +1,5 @@
 /**
- * What search engines read (THI-2477): the canonical address and the
+ * What search engines read: the canonical address and the
  * description, built from the view model the page itself renders.
  */
 import { describe, expect, it } from 'bun:test';
@@ -11,6 +11,7 @@ import {
   entityDescription,
   homeDescription,
   sectionDescription,
+  seoHead,
   SITE_ORIGIN,
   typeListDescription,
 } from '../seo';
@@ -69,15 +70,21 @@ describe('clipDescription', () => {
 });
 
 describe('entityDescription', () => {
-  it('opens on the name and type, then the facts, without repeating the name', () => {
-    expect(entityDescription(luffy, 'en')).toBe(
-      'Monkey D. Luffy (Character, One Piece). Epithet: Straw Hat; Bounty: 3B Berry; '
-        + 'Ate fruit: Gomu Gomu no Mi; First appearance: Romance Dawn.',
+  it('names the entity and its type, and no fact of the corpus', () => {
+    const text = entityDescription(luffy, 'en');
+    expect(text).toBe(
+      'Monkey D. Luffy (Character, One Piece): facts, connections and appearances, '
+        + 'shown only up to the chapter or episode you have reached.',
     );
+    for (const fact of ['Straw Hat', '3B Berry', 'Gomu Gomu no Mi', 'Romance Dawn']) {
+      expect(text).not.toContain(fact);
+    }
   });
 
   it('follows French punctuation', () => {
-    expect(entityDescription(luffy, 'fr')).toContain('Epithet : Straw Hat ; Bounty');
+    expect(entityDescription(luffy, 'fr')).toStartWith(
+      'Monkey D. Luffy (Character, One Piece) : fiche',
+    );
   });
 
   it('says nothing but the name of a page beyond the reader’s progress', () => {
@@ -87,16 +94,25 @@ describe('entityDescription', () => {
       typeLabel: 'Character',
     } as unknown as EntityPageView;
     expect(entityDescription(gated, 'en')).toBe(
-      'Joy Boy (Character, One Piece). Shown once your reading progress reaches it.',
+      'Joy Boy (Character, One Piece): shown once your progress reaches this page.',
     );
   });
 
   it('gives a sub-page its own description', () => {
-    expect(sectionDescription(luffy, 'Connections', 'en').startsWith('Connections: Monkey D.'))
-      .toBe(
-        true,
-      );
+    expect(sectionDescription(luffy, 'Connections', 'en')).toStartWith('Connections: Monkey D.');
     expect(sectionDescription(luffy, null, 'en')).toBe(entityDescription(luffy, 'en'));
+  });
+});
+
+describe('seoHead', () => {
+  const seo = { description: 'd', canonical: `${SITE_ORIGIN}/x` };
+
+  it('keeps a page not yet opened out of the index, links still followed', () => {
+    expect(seoHead({ ...seo, indexable: false }).meta).toContainEqual({
+      name: 'robots',
+      content: 'noindex, follow',
+    });
+    expect(seoHead({ ...seo, indexable: true }).meta.some((m) => m.name === 'robots')).toBe(false);
   });
 });
 
@@ -107,10 +123,10 @@ describe('listing and home', () => {
   } as unknown as TypeListView;
 
   it('counts the entries in the reader’s locale', () => {
-    expect(typeListDescription(list, 'en')).toStartWith('Character: 1,234 One Piece entries');
+    expect(typeListDescription(list, 'en')).toStartWith('The 1,234 One Piece Character pages');
     // The thousands separator is a narrow or a plain no-break space,
     // depending on the ICU data the runtime ships.
-    expect(typeListDescription(list, 'fr')).toMatch(/^Character : 1\s234 entrées One Piece/);
+    expect(typeListDescription(list, 'fr')).toMatch(/^Les 1\s234 fiches Character de One Piece/);
   });
 
   it('stays under the limit in both languages', () => {
