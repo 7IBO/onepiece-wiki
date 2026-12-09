@@ -32,6 +32,7 @@
         "@base-ui-components/react": "^1.0.0-rc.0",
         "@base-ui/react": "1.4.1",
         "@fontsource-variable/geist": "5.2.8",
+        "@onepiece-wiki/console-errors": "workspace:*",
         "@onepiece-wiki/github-client": "workspace:*",
         "@onepiece-wiki/schema-engine": "workspace:*",
         "@onepiece-wiki/schemas": "workspace:*",
@@ -73,6 +74,7 @@
         "@base-ui/react": "1.4.1",
         "@fontsource-variable/archivo": "5.3.0",
         "@fontsource-variable/inter": "5.2.8",
+        "@onepiece-wiki/console-errors": "workspace:*",
         "@onepiece-wiki/schema-engine": "workspace:*",
         "@onepiece-wiki/schemas": "workspace:*",
         "@tailwindcss/vite": "^4.3.0",
@@ -90,6 +92,17 @@
         "nitro": "^3.0.260311-beta",
         "typescript": "^5.7.0",
         "vite": "^8.0.0",
+      },
+    },
+    "packages/console-errors": {
+      "name": "@onepiece-wiki/console-errors",
+      "version": "0.0.0",
+      "dependencies": {
+        "zod": "^3.23.8",
+      },
+      "devDependencies": {
+        "@onepiece-wiki/tsconfig": "workspace:*",
+        "typescript": "^5.7.0",
       },
     },
     "packages/db-builder": {
@@ -562,6 +575,8 @@
     "@octokit/rest": ["@octokit/rest@22.0.1", "", { "dependencies": { "@octokit/core": "^7.0.6", "@octokit/plugin-paginate-rest": "^14.0.0", "@octokit/plugin-request-log": "^6.0.0", "@octokit/plugin-rest-endpoint-methods": "^17.0.0" } }, "sha512-Jzbhzl3CEexhnivb1iQ0KJ7s5vvjMWcmRtq5aUsKmKDrRW6z3r84ngmiFKFvpZjpiU/9/S6ITPFRpn5s/3uQJw=="],
 
     "@octokit/types": ["@octokit/types@16.0.0", "", { "dependencies": { "@octokit/openapi-types": "^27.0.0" } }, "sha512-sKq+9r1Mm4efXW1FCk7hFSeJo4QKreL/tTbR0rz/qx/r1Oa2VV83LTA/H/MuCOX7uCIJmQVRKBcbmWoySjAnSg=="],
+
+    "@onepiece-wiki/console-errors": ["@onepiece-wiki/console-errors@workspace:packages/console-errors"],
 
     "@onepiece-wiki/dashboard": ["@onepiece-wiki/dashboard@workspace:apps/dashboard"],
 

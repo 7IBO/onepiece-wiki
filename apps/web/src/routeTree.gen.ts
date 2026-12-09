@@ -13,6 +13,8 @@ import { Route as IndexRouteImport } from './routes/index'
 import { Route as TypeRouteImport } from './routes/$type'
 import { Route as SearchRouteImport } from './routes/search'
 import { Route as TypeSlugRouteImport } from './routes/$type_.$slug'
+import { Route as ApiClientErrorRouteImport } from './routes/api.client-error'
+import { Route as ApiHealthRouteImport } from './routes/api.health'
 import { Route as TTypeRouteImport } from './routes/t.$type'
 import { Route as TypeSlugSectionRouteImport } from './routes/$type_.$slug_.$section'
 import { Route as ETypeSlugRouteImport } from './routes/e.$type.$slug'
@@ -37,6 +39,16 @@ const TypeSlugRoute = TypeSlugRouteImport.update({
   path: '/$type/$slug',
   getParentRoute: () => rootRouteImport,
 } as any)
+const ApiClientErrorRoute = ApiClientErrorRouteImport.update({
+  id: '/api/client-error',
+  path: '/api/client-error',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ApiHealthRoute = ApiHealthRouteImport.update({
+  id: '/api/health',
+  path: '/api/health',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const TTypeRoute = TTypeRouteImport.update({
   id: '/t/$type',
   path: '/t/$type',
@@ -58,6 +70,8 @@ export interface FileRoutesByFullPath {
   '/$type': typeof TypeRoute
   '/search': typeof SearchRoute
   '/$type/$slug': typeof TypeSlugRoute
+  '/api/client-error': typeof ApiClientErrorRoute
+  '/api/health': typeof ApiHealthRoute
   '/t/$type': typeof TTypeRoute
   '/$type/$slug/$section': typeof TypeSlugSectionRoute
   '/e/$type/$slug': typeof ETypeSlugRoute
@@ -67,6 +81,8 @@ export interface FileRoutesByTo {
   '/$type': typeof TypeRoute
   '/search': typeof SearchRoute
   '/$type/$slug': typeof TypeSlugRoute
+  '/api/client-error': typeof ApiClientErrorRoute
+  '/api/health': typeof ApiHealthRoute
   '/t/$type': typeof TTypeRoute
   '/$type/$slug/$section': typeof TypeSlugSectionRoute
   '/e/$type/$slug': typeof ETypeSlugRoute
@@ -77,6 +93,8 @@ export interface FileRoutesById {
   '/$type': typeof TypeRoute
   '/search': typeof SearchRoute
   '/$type_/$slug': typeof TypeSlugRoute
+  '/api/client-error': typeof ApiClientErrorRoute
+  '/api/health': typeof ApiHealthRoute
   '/t/$type': typeof TTypeRoute
   '/$type_/$slug_/$section': typeof TypeSlugSectionRoute
   '/e/$type/$slug': typeof ETypeSlugRoute
@@ -88,6 +106,8 @@ export interface FileRouteTypes {
     | '/$type'
     | '/search'
     | '/$type/$slug'
+    | '/api/client-error'
+    | '/api/health'
     | '/t/$type'
     | '/$type/$slug/$section'
     | '/e/$type/$slug'
@@ -97,6 +117,8 @@ export interface FileRouteTypes {
     | '/$type'
     | '/search'
     | '/$type/$slug'
+    | '/api/client-error'
+    | '/api/health'
     | '/t/$type'
     | '/$type/$slug/$section'
     | '/e/$type/$slug'
@@ -106,6 +128,8 @@ export interface FileRouteTypes {
     | '/$type'
     | '/search'
     | '/$type_/$slug'
+    | '/api/client-error'
+    | '/api/health'
     | '/t/$type'
     | '/$type_/$slug_/$section'
     | '/e/$type/$slug'
@@ -116,6 +140,8 @@ export interface RootRouteChildren {
   TypeRoute: typeof TypeRoute
   SearchRoute: typeof SearchRoute
   TypeSlugRoute: typeof TypeSlugRoute
+  ApiClientErrorRoute: typeof ApiClientErrorRoute
+  ApiHealthRoute: typeof ApiHealthRoute
   TTypeRoute: typeof TTypeRoute
   TypeSlugSectionRoute: typeof TypeSlugSectionRoute
   ETypeSlugRoute: typeof ETypeSlugRoute
@@ -151,6 +177,20 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof TypeSlugRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/api/client-error': {
+      id: '/api/client-error'
+      path: '/api/client-error'
+      fullPath: '/api/client-error'
+      preLoaderRoute: typeof ApiClientErrorRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/api/health': {
+      id: '/api/health'
+      path: '/api/health'
+      fullPath: '/api/health'
+      preLoaderRoute: typeof ApiHealthRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/t/$type': {
       id: '/t/$type'
       path: '/t/$type'
@@ -180,6 +220,8 @@ const rootRouteChildren: RootRouteChildren = {
   TypeRoute: TypeRoute,
   SearchRoute: SearchRoute,
   TypeSlugRoute: TypeSlugRoute,
+  ApiClientErrorRoute: ApiClientErrorRoute,
+  ApiHealthRoute: ApiHealthRoute,
   TTypeRoute: TTypeRoute,
   TypeSlugSectionRoute: TypeSlugSectionRoute,
   ETypeSlugRoute: ETypeSlugRoute,
@@ -189,10 +231,11 @@ export const routeTree = rootRouteImport
   ._addFileTypes<FileRouteTypes>()
 
 import type { getRouter } from './router.tsx'
-import type { createStart } from '@tanstack/react-start'
+import type { startInstance } from './start.ts'
 declare module '@tanstack/react-start' {
   interface Register {
     ssr: true
     router: Awaited<ReturnType<typeof getRouter>>
+    config: Awaited<ReturnType<typeof startInstance.getOptions>>
   }
 }

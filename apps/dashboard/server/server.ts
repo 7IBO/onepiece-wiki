@@ -47,6 +47,7 @@
  *
  * Listens on 127.0.0.1:4101. Vite proxies /api/*.
  */
+import { reportToConsole } from '@onepiece-wiki/console-errors';
 import {
   authorizeUrl,
   exchangeCode,
@@ -2375,6 +2376,15 @@ export async function handleApiRequest(req: Request): Promise<Response> {
   }
 
   try {
+    // Probe « OnePiece.wiki · santé du dashboard » (/docs/MONITORING.md):
+    // `ok` while the GitHub App config loaded, since without it no
+    // contribution can be saved. Never cached.
+    if (req.method === 'GET' && path === '/api/health') {
+      return json({ ok: config !== null }, config === null ? 503 : 200, {
+        'cache-control': 'no-store',
+      });
+    }
+
     // ── Auth (stateless signed cookies — ADR-017) ──
     if (req.method === 'GET' && path === '/api/auth/login/github') {
       if (config === null) return serviceUnavailable(`Auth disabled: ${configError}`);
@@ -2671,6 +2681,12 @@ export async function handleApiRequest(req: Request): Promise<Response> {
   } catch (err) {
     const message = err instanceof Error ? err.message : String(err);
     process.stderr.write(`API error on ${req.method} ${path}: ${message}\n`);
+    await reportToConsole(err, {
+      source: 'server',
+      route: path,
+      method: req.method,
+      routeType: 'api',
+    });
     return new Response(JSON.stringify({ error: message }), {
       status: 500,
       headers: { 'content-type': 'application/json' },
