@@ -16,11 +16,11 @@ merge, once their routes answer, or they would start red.
 Settings of every probe: every 180 s, four regions (eu, us, as, au),
 confirmation 60 s, recovery 180 s, **timeout 30 s**, alert by e-mail.
 
-| Probe                                | URL                                           | Passes when                      |
-| ------------------------------------ | --------------------------------------------- | -------------------------------- |
-| OnePiece.wiki · page d'accueil       | `https://onepiece.wiki/`                      | the page holds `Latest releases` |
-| OnePiece.wiki · santé (site et base) | `https://onepiece.wiki/api/health`            | the body holds `"ok":true`       |
-| OnePiece.wiki · dashboard            | `https://dashboard.one-piece.wiki/api/health` | the body holds `"ok":true`       |
+| Probe                                    | URL                                           | Passes when                      |
+| ---------------------------------------- | --------------------------------------------- | -------------------------------- |
+| OnePiece.wiki · page d'accueil (5382056) | `https://onepiece.wiki/`                      | the page holds `Latest releases` |
+| OnePiece.wiki · santé (site et base)     | `https://onepiece.wiki/api/health`            | the body holds `"ok":true`       |
+| OnePiece.wiki · dashboard                | `https://dashboard.one-piece.wiki/api/health` | the body holds `"ok":true`       |
 
 The home page's keyword is `Latest releases`, not the title: the title is
 in the document shell and survives an error page, while the releases are
