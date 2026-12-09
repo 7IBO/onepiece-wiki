@@ -1,4 +1,4 @@
-# Inventory — One Piece Wiki Phase 1
+# Inventory: One Piece Wiki Phase 1
 
 Complete reference of every entity type, property type, relation type,
 vocabulary, primitive value type, and universal qualifier defined for
@@ -12,12 +12,12 @@ Phase 1. This is the canonical inventory; all other docs reference it.
 > ADR-049 the schema files are split**: universal "core" lives in
 > `/data/schemas/**`, One-Piece-specific schemas in
 > `/data/universes/one-piece/schemas/**` (auto-scoped to `one-piece`). Sections
-> 2–5 below list the **merged** catalogue (`core ∪ one-piece`) — what a One-Piece
+> 2–5 below list the **merged** catalogue (`core ∪ one-piece`): what a One-Piece
 > editor sees; they do not mark which side a type lives on (see ADR-049 for the
 > partition). When in doubt, read the schema files or run `bun run schema:check`
 > / `bun run check:coherence`. **Known lag
 > (2026-06-14):** the §1 directory tree and the §2 per-type _allowed
-> relations_ predate ADR-033/034's prefer-inferred cleanup — the deleted
+> relations_ predate ADR-033/034's prefer-inferred cleanup: the deleted
 > inverse mirrors (`eaten-by`, `used-by`, `wielded-by`, `enables-technique`,
 > `birthplace-of`, `depicts`, `mentored-by`, `has-member-race`, `borne-by`,
 > `contains-arc`, `contains-location`, `causes-event`, `replaced-by`,
@@ -267,7 +267,7 @@ Allowed relations: `member-of`, `ate-fruit`, `uses-technique`,
 | `classification`            | yes      | yes        | no          | Vocabulary `devil-fruit-classifications` |
 | `awakened`                  | no       | yes        | no          | Boolean                                  |
 | `awakening_outcome`         | no       | yes        | no          | Vocabulary `awakening-outcomes`          |
-| `weakness`                  | no       | yes        | no          | Multi — `devil-fruit-drawback-kinds`     |
+| `weakness`                  | no       | yes        | no          | Multi: `devil-fruit-drawback-kinds`      |
 | `abilities_description_key` | no       | yes        | yes         | Short description key                    |
 
 Allowed relations: `eaten-by`, `held-by`, `interacts-with-fruit`,
@@ -329,7 +329,7 @@ Allowed relations: `part-of-location`, `contains-location`,
 | `name`            | yes      | yes        | yes         |                              |
 | `technique_type`  | yes      | no         | no          | Vocabulary `technique-types` |
 | `is_secret`       | no       | yes        | no          | Boolean (e.g. Rokuōgan)      |
-| `requires_haki`   | no       | no         | no          | Multi — `haki-types`         |
+| `requires_haki`   | no       | no         | no          | Multi: `haki-types`          |
 | `description_key` | no       | no         | yes         |                              |
 
 Allowed relations: `used-by`, `enabled-by-fruit`, `derived-from`,
@@ -375,7 +375,7 @@ Allowed relations: `crewed-by`, `flies-flag`,
 | `description_key`       | no       | no         | yes         |                                     |
 | `lifespan`              | no       | no         | no          | Average                             |
 | `average_height`        | no       | no         | no          |                                     |
-| `slave_price`           | no       | yes        | no          | Berry — recurring quantified field  |
+| `slave_price`           | no       | yes        | no          | Berry: recurring quantified field   |
 | `danger_classification` | no       | no         | no          | Vocabulary `danger-classifications` |
 
 Allowed relations: `has-member-race`, `hybrid-of`, `originates-from`,
@@ -385,11 +385,11 @@ Allowed relations: `has-member-race`, `hybrid-of`, `originates-from`,
 
 #### `title`
 
-| Property          | Required | Historical | Localizable | Notes                        |
-| ----------------- | -------- | ---------- | ----------- | ---------------------------- |
-| `name`            | yes      | yes        | yes         |                              |
-| `description_key` | no       | no         | yes         |                              |
-| `single_holder`   | no       | no         | no          | Boolean — only one at a time |
+| Property          | Required | Historical | Localizable | Notes                       |
+| ----------------- | -------- | ---------- | ----------- | --------------------------- |
+| `name`            | yes      | yes        | yes         |                             |
+| `description_key` | no       | no         | yes         |                             |
+| `single_holder`   | no       | no         | no          | Boolean: only one at a time |
 
 Allowed relations: `borne-by`, `granted-by`, `depicted-by`.
 
@@ -525,13 +525,13 @@ Allowed relations: `contains-arc`.
 
 #### `event`
 
-| Property        | Required | Historical | Localizable | Notes                         |
-| --------------- | -------- | ---------- | ----------- | ----------------------------- |
-| `event_subtype` | yes      | no         | no          | Vocabulary `event-subtypes`   |
-| `narrative_key` | no       | no         | yes         |                               |
-| `first_source`  | yes      | no         | no          | source_ref                    |
-| `last_source`   | no       | no         | no          | source_ref                    |
-| `is_public`     | no       | no         | no          | Boolean — affects propagation |
+| Property        | Required | Historical | Localizable | Notes                        |
+| --------------- | -------- | ---------- | ----------- | ---------------------------- |
+| `event_subtype` | yes      | no         | no          | Vocabulary `event-subtypes`  |
+| `narrative_key` | no       | no         | yes         |                              |
+| `first_source`  | yes      | no         | no          | source_ref                   |
+| `last_source`   | no       | no         | no          | source_ref                   |
+| `is_public`     | no       | no         | no          | Boolean: affects propagation |
 
 Allowed relations: `participant`,
 `occurs-during-arc`, `caused-by-event`, `causes-event`, `part-of-event`,
@@ -576,7 +576,7 @@ Allowed relations: `depicted-by`. Inbound: `voices`, `portrays` (from
 | ------------------------ | -------- | ---------- | ----------- | ------------------------------ |
 | `name`                   | yes      | yes        | yes         |                                |
 | `material_subtype`       | yes      | no         | no          | Vocabulary `material-subtypes` |
-| `nullifies_devil_fruits` | no       | no         | no          | Boolean — `true` for Seastone  |
+| `nullifies_devil_fruits` | no       | no         | no          | Boolean: `true` for Seastone   |
 | `description_key`        | no       | no         | yes         |                                |
 
 Allowed relations: `depicted-by`. Inbound: `material-of` (from `ship` /
@@ -595,16 +595,16 @@ unit, and qualifier policy (section 6).
 | Property          | Value type | Constraints                  | Vocabulary                |
 | ----------------- | ---------- | ---------------------------- | ------------------------- |
 | `name`            | `i18n_key` | name_type qualifier required | `name-types`              |
-| `epithet`         | `i18n_key` | given_by qualifier optional  | —                         |
-| `description_key` | `i18n_key` | —                            | —                         |
-| `caption_key`     | `i18n_key` | —                            | —                         |
-| `alt_text_key`    | `i18n_key` | required for `image`         | —                         |
-| `narrative_key`   | `i18n_key` | —                            | —                         |
-| `title_key`       | `i18n_key` | —                            | —                         |
-| `question_key`    | `i18n_key` | sbs-qa                       | —                         |
-| `answer_key`      | `i18n_key` | sbs-qa                       | —                         |
+| `epithet`         | `i18n_key` | given_by qualifier optional  | -                         |
+| `description_key` | `i18n_key` | -                            | -                         |
+| `caption_key`     | `i18n_key` | -                            | -                         |
+| `alt_text_key`    | `i18n_key` | required for `image`         | -                         |
+| `narrative_key`   | `i18n_key` | -                            | -                         |
+| `title_key`       | `i18n_key` | -                            | -                         |
+| `question_key`    | `i18n_key` | sbs-qa                       | -                         |
+| `answer_key`      | `i18n_key` | sbs-qa                       | -                         |
 | `reference_kind`  | `enum`     | required for `reference`     | reference-kinds (ADR-093) |
-| `accessed_at`     | `date`     | reference                    | — (ADR-093)               |
+| `accessed_at`     | `date`     | reference                    | : (ADR-093)               |
 | `document_kind`   | `enum`     | required for `document`      | document-kinds (ADR-094)  |
 
 ### 3.2 Numeric properties
@@ -615,36 +615,36 @@ unit, and qualifier policy (section 6).
 | `age`             | `number`   | year  | min:0                 |
 | `height`          | `number`   | cm    | min:0                 |
 | `weight`          | `number`   | kg    | min:0                 |
-| `population`      | `number`   | —     | min:0                 |
-| `number`          | `number`   | —     | min:0                 |
-| `page_count`      | `number`   | —     | min:1                 |
-| `page`            | `number`   | —     | min:1 (sbs-qa locus)  |
+| `population`      | `number`   | -     | min:0                 |
+| `number`          | `number`   | -     | min:0                 |
+| `page_count`      | `number`   | -     | min:1                 |
+| `page`            | `number`   | -     | min:1 (sbs-qa locus)  |
 | `slave_price`     | `number`   | berry | min:0, historised     |
 | `log_pose_time`   | `number`   | hour  | min:0                 |
 | `runtime_minutes` | `number`   | min   | min:0                 |
-| `saga_number`     | `number`   | —     | min:1                 |
-| `arc_number`      | `number`   | —     | min:1                 |
-| `film_number`     | `number`   | —     | min:1 (film ordinal)  |
-| `season_number`   | `number`   | —     | min:1 (live-action)   |
+| `saga_number`     | `number`   | -     | min:1                 |
+| `arc_number`      | `number`   | -     | min:1                 |
+| `film_number`     | `number`   | -     | min:1 (film ordinal)  |
+| `season_number`   | `number`   | -     | min:1 (live-action)   |
 | `width`           | `number`   | px    | min:0                 |
 | `height` (image)  | `number`   | px    | min:0                 |
-| `crew_capacity`   | `number`   | —     | min:0                 |
+| `crew_capacity`   | `number`   | -     | min:0                 |
 | `lifespan`        | `number`   | year  | (race average)        |
 | `average_height`  | `number`   | cm    | (race average)        |
 
 ### 3.3 Dates and temporal references
 
-| Property        | Value type   | Notes                                                                              |
-| --------------- | ------------ | ---------------------------------------------------------------------------------- |
-| `birthday`      | `date`       | MM-DD only (no year for characters)                                                |
-| `released_at`   | `date`       | Unified release date; `territory` qualifier (enum `release-territories`) — ADR-067 |
-| `founded_at`    | `source_ref` | When in-fiction the founding occurred                                              |
-| `disbanded_at`  | `source_ref` | When in-fiction disbanded                                                          |
-| `built_at`      | `source_ref` | Ship                                                                               |
-| `destroyed_at`  | `source_ref` | Ship                                                                               |
-| `spoiler_since` | `source_ref` | Image safety threshold                                                             |
-| `first_source`  | `source_ref` | Event span start                                                                   |
-| `last_source`   | `source_ref` | Event span end                                                                     |
+| Property        | Value type   | Notes                                                                             |
+| --------------- | ------------ | --------------------------------------------------------------------------------- |
+| `birthday`      | `date`       | MM-DD only (no year for characters)                                               |
+| `released_at`   | `date`       | Unified release date; `territory` qualifier (enum `release-territories`): ADR-067 |
+| `founded_at`    | `source_ref` | When in-fiction the founding occurred                                             |
+| `disbanded_at`  | `source_ref` | When in-fiction disbanded                                                         |
+| `built_at`      | `source_ref` | Ship                                                                              |
+| `destroyed_at`  | `source_ref` | Ship                                                                              |
+| `spoiler_since` | `source_ref` | Image safety threshold                                                            |
+| `first_source`  | `source_ref` | Event span start                                                                  |
+| `last_source`   | `source_ref` | Event span end                                                                    |
 
 ### 3.4 Categorical (enum-backed)
 
@@ -680,26 +680,26 @@ unit, and qualifier policy (section 6).
 
 ### 3.5 Boolean
 
-| Property                 | Value type | Notes                                   |
-| ------------------------ | ---------- | --------------------------------------- |
-| `awakened`               | `boolean`  | Devil Fruit                             |
-| `oda_supervised`         | `boolean`  | Film                                    |
-| `is_public`              | `boolean`  | Event — controls knowledge propagation  |
-| `single_holder`          | `boolean`  | Title                                   |
-| `nullifies_devil_fruits` | `boolean`  | Material — `true` for Seastone          |
-| `anime_original`         | `boolean`  | Anime-episode — filler / anime-only     |
-| `is_color_spread`        | `boolean`  | Manga-chapter — opens on a color spread |
-| `is_secret`              | `boolean`  | Technique — secret / unrevealed variant |
+| Property                 | Value type | Notes                                  |
+| ------------------------ | ---------- | -------------------------------------- |
+| `awakened`               | `boolean`  | Devil Fruit                            |
+| `oda_supervised`         | `boolean`  | Film                                   |
+| `is_public`              | `boolean`  | Event: controls knowledge propagation  |
+| `single_holder`          | `boolean`  | Title                                  |
+| `nullifies_devil_fruits` | `boolean`  | Material: `true` for Seastone          |
+| `anime_original`         | `boolean`  | Anime-episode: filler / anime-only     |
+| `is_color_spread`        | `boolean`  | Manga-chapter: opens on a color spread |
+| `is_secret`              | `boolean`  | Technique: secret / unrevealed variant |
 
 ### 3.6 References
 
 | Property         | Value type | Target type      |
 | ---------------- | ---------- | ---------------- |
 | `url`            | `string`   | (R2 URL)         |
-| `attribution`    | `string`   | —                |
-| `source_origin`  | `string`   | —                |
-| `asker_pen_name` | `string`   | — (sbs-qa)       |
-| `climate`        | `string`   | —                |
+| `attribution`    | `string`   | -                |
+| `source_origin`  | `string`   | -                |
+| `asker_pen_name` | `string`   | : (sbs-qa)       |
+| `climate`        | `string`   | -                |
 | `blood_type`     | `string`   | A, B, AB, O, +/− |
 
 ---
@@ -719,7 +719,7 @@ generates inverses automatically when `inverse_inferred: true`.
 | `subordinate-to`  | `crew`, `organization`              | `crew`, `organization` | `has-subordinate` | since, until                                                    |
 | `member-state-of` | `location`                          | `organization`         | `member-states`   | since, until, membership_status                                 |
 
-(ADR-099 removed `led-by`: leadership is a membership function —
+(ADR-099 removed `led-by`: leadership is a membership function,
 `member-of{role: leader|captain}`; both `loyalty_status` and
 `membership_status` now share the merged `membership-statuses`
 vocabulary, § 5.53.)
@@ -730,9 +730,9 @@ vocabulary, § 5.53.)
 | ------------------ | ----------- | ------------- | ------------------- | ----------------------- |
 | `ate-fruit`        | `character` | `devil-fruit` | `eaten-by`          | since, epistemic_status |
 | `uses-technique`   | `character` | `technique`   | `used-by`           | since, mastery_level    |
-| `enabled-by-fruit` | `technique` | `devil-fruit` | `enables-technique` | —                       |
+| `enabled-by-fruit` | `technique` | `devil-fruit` | `enables-technique` | -                       |
 | `wields-weapon`    | `character` | `weapon`      | `wielded-by`        | since, until            |
-| `forged-by`        | `weapon`    | `character`   | `forged-weapon`     | —                       |
+| `forged-by`        | `weapon`    | `character`   | `forged-weapon`     | -                       |
 
 ### 4.3 Relationships
 
@@ -747,20 +747,20 @@ vocabulary, § 5.53.)
 
 | Type              | From        | To         | Inverse           | Qualifiers   |
 | ----------------- | ----------- | ---------- | ----------------- | ------------ |
-| `belongs-to-race` | `character` | `race`     | `has-member-race` | —            |
-| `hybrid-of`       | `race`      | `race`     | `has-hybrid`      | —            |
-| `born-in`         | `character` | `location` | `birthplace-of`   | —            |
+| `belongs-to-race` | `character` | `race`     | `has-member-race` | -            |
+| `hybrid-of`       | `race`      | `race`     | `has-hybrid`      | -            |
+| `born-in`         | `character` | `location` | `birthplace-of`   | -            |
 | `resides-in`      | `character` | `location` | `home-of`         | since, until |
-| `originates-from` | `race`      | `location` | `origin-of-race`  | —            |
+| `originates-from` | `race`      | `location` | `origin-of-race`  | -            |
 
 ### 4.5 Geographic
 
 | Type                 | From                   | To          | Inverse               | Qualifiers   |
 | -------------------- | ---------------------- | ----------- | --------------------- | ------------ |
-| `part-of-location`   | `location`             | `location`  | `contains-location`   | —            |
+| `part-of-location`   | `location`             | `location`  | `contains-location`   | -            |
 | `based-in`           | `crew`, `organization` | `location`  | `houses-organization` | since        |
 | `controls-territory` | `organization`, `crew` | `location`  | `controlled-by`       | since, until |
-| `set-in`             | `event`, `arc`         | `location`  | `setting-of`          | —            |
+| `set-in`             | `event`, `arc`         | `location`  | `setting-of`          | -            |
 | `ruled-by`           | `location`             | `character` | `rules`               | since, until |
 
 ### 4.6 Titles & inheritance
@@ -768,7 +768,7 @@ vocabulary, § 5.53.)
 | Type          | From        | To                          | Inverse        | Qualifiers                     |
 | ------------- | ----------- | --------------------------- | -------------- | ------------------------------ |
 | `bears-title` | `character` | `title`                     | `borne-by`     | since, until, epistemic_status |
-| `granted-by`  | `title`     | `character`, `organization` | `grants-title` | —                              |
+| `granted-by`  | `title`     | `character`, `organization` | `grants-title` | -                              |
 
 ### 4.7 Ship-related
 
@@ -778,20 +778,20 @@ vocabulary, § 5.53.)
 | `flies-flag` | `ship`, `crew` | `image` | `flag-of`     | since        |
 | `replaces`   | `ship`         | `ship`  | `replaced-by` | since        |
 
-(ADR-099 removed `captains`: ship↔people routes through the crew —
+(ADR-099 removed `captains`: ship↔people routes through the crew,
 `crewed-by` + incoming `member-of` roles.)
 
 ### 4.8 Source ↔ entity
 
-| Type             | From                        | To         | Inverse                | Qualifiers                                                                                                                                                               |
-| ---------------- | --------------------------- | ---------- | ---------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| `features`       | source types + `arc`        | any entity | `featured-in` _(gen.)_ | appearance_type (optional — shown _or_ evoked), role (optional, `narrative-roles`); absorbs former `references`/`mentions` (ADR-069) and `features-characters` (ADR-105) |
-| `clarifies-fact` | `sbs`, `sbs-qa`, `databook` | any entity | `clarified-in`         | property_name                                                                                                                                                            |
+| Type             | From                        | To         | Inverse                | Qualifiers                                                                                                                                                              |
+| ---------------- | --------------------------- | ---------- | ---------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `features`       | source types + `arc`        | any entity | `featured-in` _(gen.)_ | appearance_type (optional: shown _or_ evoked), role (optional, `narrative-roles`); absorbs former `references`/`mentions` (ADR-069) and `features-characters` (ADR-105) |
+| `clarifies-fact` | `sbs`, `sbs-qa`, `databook` | any entity | `clarified-in`         | property_name                                                                                                                                                           |
 
 (ADR-099 removed `introduces-character`: first appearance is DERIVED
 from the earliest `features` edge per character. ADR-105 removed
 `features-characters`: granularity is carried by the SOURCE TYPE of a
-`features` edge — chapter/episode/film = presence in that unit, `arc` =
+`features` edge: chapter/episode/film = presence in that unit, `arc` =
 the character's narrative `role` in the arc.)
 
 ### 4.9 Source ↔ source (adaptation)
@@ -804,20 +804,20 @@ the character's narrative `role` in the arc.)
 
 | Type                | From                             | To                   | Inverse          | Qualifiers         |
 | ------------------- | -------------------------------- | -------------------- | ---------------- | ------------------ |
-| `part-of-arc`       | `manga-chapter`, `anime-episode` | `arc`                | `(inferred)`     | —                  |
+| `part-of-arc`       | `manga-chapter`, `anime-episode` | `arc`                | `(inferred)`     | -                  |
 | `part-of-volume`    | `manga-chapter`, `sbs`           | `volume`             | `collects`       | since              |
-| `qa-of`             | `sbs-qa`                         | `sbs`                | `has-qa`         | —                  |
+| `qa-of`             | `sbs-qa`                         | `sbs`                | `has-qa`         | -                  |
 | `has-cover-story`   | `manga-chapter`                  | `arc`                | `cover-story-in` | installment_number |
 | `part-of-series`    | `live-action-episode`            | `live-action-series` | `(inferred)`     | since              |
-| `part-of-saga`      | `arc`                            | `saga`               | `contains-arc`   | —                  |
-| `occurs-during-arc` | `event`                          | `arc`                | `contains-event` | —                  |
+| `part-of-saga`      | `arc`                            | `saga`               | `contains-arc`   | -                  |
+| `occurs-during-arc` | `event`                          | `arc`                | `contains-event` | -                  |
 
 ### 4.11 Events
 
 | Type              | From    | To                                  | Inverse           | Qualifiers                          |
 | ----------------- | ------- | ----------------------------------- | ----------------- | ----------------------------------- |
 | `participant`     | `event` | `character`, `crew`, `organization` | `participated-in` | side, role, outcome, notable_action |
-| `caused-by-event` | `event` | `event`                             | `causes-event`    | —                                   |
+| `caused-by-event` | `event` | `event`                             | `causes-event`    | -                                   |
 | `part-of-event`   | `event` | `event`                             | `has-phase`       | phase_order                         |
 
 ### 4.12 Concept embodiment
@@ -831,7 +831,7 @@ the character's narrative `role` in the arc.)
 | Type           | From                | To           | Inverse         | Qualifiers                   |
 | -------------- | ------------------- | ------------ | --------------- | ---------------------------- |
 | `depicted-by`  | (most entity types) | `image`      | `depicts`       | role, period, context, since |
-| `sourced-from` | `image`             | source types | `sources-image` | —                            |
+| `sourced-from` | `image`             | source types | `sources-image` | -                            |
 
 ### 4.14 Documents (ADR-094)
 
@@ -873,7 +873,7 @@ the character's narrative `role` in the arc.)
 | Type       | From            | To                                 | Inverse       | Qualifiers |
 | ---------- | --------------- | ---------------------------------- | ------------- | ---------- |
 | `profiles` | `databook-card` | `character`, `devil-fruit`, `ship` | `profiled-by` | since      |
-| `card-of`  | `databook-card` | `databook`                         | `has-card`    | —          |
+| `card-of`  | `databook-card` | `databook`                         | `has-card`    | -          |
 
 ---
 
@@ -902,7 +902,7 @@ values have localized labels (EN, FR at minimum).
 `common`, `full_name`, `true_name`, `nickname`, `alias`,
 `codename`, `insult`, `honorific`, `mistranslation`,
 `native_script`, `romanized`, `literal_meaning`
-(`epithet` and `title` were removed by ADR-098 — the dedicated
+(`epithet` and `title` were removed by ADR-098: the dedicated
 `epithet` property and the `bears-title` relation are the homes)
 
 ### 5.5 `appearance-types`
@@ -910,7 +910,7 @@ values have localized labels (EN, FR at minimum).
 `full`, `silhouette`, `partial`, `mentioned`, `flashback`,
 `cover_story`, `recap`, `vision`, `photograph`, `portrait`, `corpse`,
 `imagined`, `revelation`, `wanted_poster`, `eyecatcher`
-(the manner on a `features` edge — shown or, for `mentioned`, evoked)
+(the manner on a `features` edge: shown or, for `mentioned`, evoked)
 
 ### 5.6 `character-statuses`
 
@@ -936,10 +936,10 @@ values have localized labels (EN, FR at minimum).
 `captain`, `leader`, `first_mate`, `vice_captain`, `navigator`, `cook`,
 `doctor`, `archaeologist`, `shipwright`, `musician`, `sniper`,
 `helmsman`, `apprentice`, `cabin_boy`, `combatant`, `tactician`
-(`leader` added by ADR-099 — `member-of{role: leader}` is the single
+(`leader` added by ADR-099: `member-of{role: leader}` is the single
 home for who leads any group, replacing the removed `led-by`)
 
-### 5.11 `loyalty-statuses` — REMOVED (ADR-099)
+### 5.11 `loyalty-statuses`: REMOVED (ADR-099)
 
 Merged into `membership-statuses` (§ 5.53), now shared by
 `member-of.loyalty_status` and `member-state-of.membership_status`.
@@ -1110,7 +1110,7 @@ and `Filler`)
 ### 5.41 `release-territories`
 
 `jp`, `worldwide`, `north_america`, `europe`, `asia`, `other`
-(qualifier values for `released_at` — ADR-067)
+(qualifier values for `released_at`: ADR-067)
 
 ### 5.42 `adaptation-coverage`
 
@@ -1180,7 +1180,7 @@ and `Filler`)
 (ADR-099 merged `loyalty-statuses` in: one vocabulary for the state of
 a membership, shared by `member-of.loyalty_status` and
 `member-state-of.membership_status`; `founding_member` unified to
-`founder`, `presumed_dead_member` dropped — that is the epistemic
+`founder`, `presumed_dead_member` dropped: that is the epistemic
 model's job)
 
 ### 5.54 `occupations`
@@ -1217,7 +1217,7 @@ model's job)
 
 ### 5.60 `danger-classifications`
 
-`type_a`, `type_b`, `type_c` — World-Government race danger tiers (values
+`type_a`, `type_b`, `type_c`: World-Government race danger tiers (values
 provisional `[V]`, to verify against canon before freeze).
 
 ### 5.61 `devil-fruit-drawback-kinds`
@@ -1252,12 +1252,12 @@ qualifier is declared in the **qualifier-type registry**
 (`/data/schemas/qualifier-types/*.json`, 28 entries: 8 `base` + 20
 `common`) with localized labels/descriptions and picker metadata; the
 dashboard derives its qualifier UI from the registry via
-`/api/schemas` — nothing is hardcoded.
+`/api/schemas`: nothing is hardcoded.
 
 | Qualifier          | Value type                 | Default     | Meaning                                             |
 | ------------------ | -------------------------- | ----------- | --------------------------------------------------- |
 | `since`            | `source_ref`               | (required)  | When this value starts applying                     |
-| `attested_by`      | `entity_ref[]` (reference) | —           | External reference(s) attesting the value (ADR-093) |
+| `attested_by`      | `entity_ref[]` (reference) | -           | External reference(s) attesting the value (ADR-093) |
 | `until`            | `source_ref`               | none        | When this value stops applying                      |
 | `source`           | `source_ref`               | = since     | Source citing the value                             |
 | `epistemic_status` | enum                       | `true`      | What kind of truth (see 5.1)                        |
@@ -1337,9 +1337,9 @@ These exist on every entity, declared once in primitives.
 `live-action-series`, `live-action-episode`, `anime-special`,
 `live-performance`, `sbs`, `sbs-qa`, `databook`, `arc`
 
-(The first eleven are units — the edge asserts presence in that exact
+(The first eleven are units: the edge asserts presence in that exact
 unit, and is what "appearances out of total chapters/episodes" counts.
-`arc` is a container: its edges carry `role`, not presence — ADR-105.)
+`arc` is a container: its edges carry `role`, not presence, ADR-105.)
 
 ### 9.2 Entity types that can be `depicted-by` images
 
@@ -1376,7 +1376,7 @@ depicted by another image).
 - **Property types**: 104 (some shared across multiple entity types)
 - **Relation types**: 63 (canonical declared; inverses are build-generated)
 - **Vocabularies**: 64
-- **Qualifier types**: 28 (8 base + 20 common — the ADR-078 registry)
+- **Qualifier types**: 28 (8 base + 20 common, the ADR-078 registry)
 - **Primitive value types**: 10
 - **Universal qualifiers**: 14 (on property values) + 4 (on relations, ADR-037)
 - **Source-type entities**: 5 (chapter, episode, film, sbs, databook)
@@ -1406,7 +1406,7 @@ What Phase 1 ships with:
 - ~10 chapters (1, 50, 95, 100, 432, 1043, 1044, 1053)
 - 1 ship (Going Merry)
 - 2 events (Luffy meets Zoro, first bounty)
-- 1 image (Luffy primary portrait) — optional
+- 1 image (Luffy primary portrait): optional
 - EN translations for everything
 - FR translations for ~3 characters as proof of i18n
 

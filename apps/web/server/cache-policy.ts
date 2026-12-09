@@ -1,9 +1,8 @@
 /**
  * Which document responses the CDN may share (ADR-135). Every page
- * renders from cookies, so none could be shared.
- * The one exception is the home page requested with no Cookie header at
- * all: that is the protected state (release titles withheld), the same
- * for every visitor with the same Accept-Language.
+ * renders from cookies, so none could be shared, but for the home page
+ * requested with no Cookie header at all: the protected state (release
+ * titles withheld), the same for every visitor with one Accept-Language.
  *
  * Entity pages stay out: without a cookie they are unfiltered, and a
  * mis-keyed CDN would hand that copy to a protected reader. « No Cookie

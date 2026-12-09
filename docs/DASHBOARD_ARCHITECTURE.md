@@ -80,12 +80,12 @@ apps/dashboard/app/routes/
 All write paths are server functions (TanStack Start), validated with Zod
 at entry:
 
-- `loadSchemasFn()` — returns the loaded, validated schemas
-- `getEntityFn(id)` — reads an entity from SQLite
-- `listEntitiesFn(type, query)` — list with pagination and search
-- `submitEditFn({ entityId, changes, baseSha, message })` — opens a PR
-- `submitNewEntityFn({ type, data })` — opens a PR creating a new entity
-- `getDraftsFn()` — lists user's drafts from server-side store
+- `loadSchemasFn()`: returns the loaded, validated schemas
+- `getEntityFn(id)`: reads an entity from SQLite
+- `listEntitiesFn(type, query)`: list with pagination and search
+- `submitEditFn({ entityId, changes, baseSha, message })`: opens a PR
+- `submitNewEntityFn({ type, data })`: opens a PR creating a new entity
+- `getDraftsFn()`: lists user's drafts from server-side store
   (phase 1: no server store; drafts are client-only)
 
 ### Core data flow for editing
@@ -297,7 +297,7 @@ properties flagged `required` or `recommended` plus its
 `recommended_relations`; `filled` counts those the entity actually
 carries (≥1 entry for a property, ≥1 relation of the recommended type).
 Computed in `apps/dashboard/server/completeness.ts` from the
-already-loaded snapshot — schema-driven (no property name in code), no
+already-loaded snapshot: schema-driven (no property name in code), no
 extra I/O, O(entities) per request. Advisory only: validation never
 blocks on it. The type list route renders it as a subtle
 `filled/expected` meter per row (amber while incomplete, muted
@@ -305,26 +305,26 @@ checkmark when full); the home page shows counts only.
 
 ## Cross-type data explorer (`/explore`, `GET /api/audit`)
 
-One flat, filterable list of EVERY entity across all types — the
+One flat, filterable list of EVERY entity across all types: the
 maintainer's audit surface for "what's missing where".
 
 **Endpoint**: `GET /api/audit` (public read, like the other catalogue
 endpoints) returns `{ rows }`, one row per entity in the snapshot:
 
-- `id`, `type`, `slug`, `displayName {en,fr}` — same resolution as the
+- `id`, `type`, `slug`, `displayName {en,fr}`: same resolution as the
   list endpoints (`buildDisplayNames`).
-- `completeness {filled, expected}` — reuses
+- `completeness {filled, expected}`: reuses
   `server/completeness.ts` (ADR-083), not duplicated.
-- `missingRecommended: string[]` — the LIST of expected fields the
+- `missingRecommended: string[]`: the LIST of expected fields the
   entity lacks: required-or-recommended property ids with no content
   (same `propertyHasContent` semantics as the meter, exported
   additively from `completeness.ts`) plus `recommended_relations`
   types with no edge.
-- `missingTranslations: string[]` — i18n keys the entity references
+- `missingTranslations: string[]`: i18n keys the entity references
   (`canonical_name_key` + every property entry's `value_key`) that
   lack EN or FR text in the loaded translation files, reported per
   missing locale as `key (en)` / `key (fr)`.
-- `values` — every present property with ALL its entries (not just
+- `values`: every present property with ALL its entries (not just
   the latest), each pre-rendered server-side to a display string the
   way lists render values: translated `value_key`, vocabulary labels
   for enum/multi_enum (resolved through the catalogue, never
@@ -332,7 +332,7 @@ endpoints) returns `{ rows }`, one row per entity in the snapshot:
   entity/source refs. One string per entry, EN-first with FR
   fallback. The entry's `since` provenance is a COMPACT display
   ("C96", "E45", "SBS 4", a film's display name…) resolved through
-  the server-side `SOURCE_ABBR` map + display names — never the raw
+  the server-side `SOURCE_ABBR` map + display names: never the raw
   `type:slug` id. Additively (explorer v2), each entry also carries
   `raw {value | value_key, since}` (the machine-readable slice
   inline editors need) and each property carries `valueType` /
@@ -341,14 +341,14 @@ endpoints) returns `{ rows }`, one row per entity in the snapshot:
 All per-entity computation is pure in `apps/dashboard/server/audit.ts`
 (unit-tested in `server/__tests__/audit.test.ts`); the handler in
 `server.ts` only gathers the snapshot + per-entity translations +
-display names. Payload is a few hundred KB at catalogue scale —
+display names. Payload is a few hundred KB at catalogue scale,
 accepted, same O(entities) budget as `/api/sources`.
 
 **Route**: `/explore` (`apps/dashboard/src/routes/explore.tsx`, sidebar
 entry under Overview). Sticky toolbar with a name/slug/id search box,
 an entity-type multi-select and a "Displayed properties" multi-select
 (both the same stay-open Popover+Command pattern as the form's
-multi-enum picker — localized label rows with a right-side check, NO
+multi-enum picker: localized label rows with a right-side check, NO
 raw ids, fixed `w-64` popup, trigger height matching the search input
 `h-10 → sm:h-8`), plus three toggle filters: missing translations,
 missing values (`missingRecommended` non-empty), and hide-complete
@@ -357,10 +357,10 @@ property DECLARED by the selected entity types (all types when the
 filter is empty), from the schema catalogue.
 
 Rows show the display name (linking to the entity page), a type chip
-and amber "N missing translations" / "N missing values" badges —
+and amber "N missing translations" / "N missing values" badges,
 never the slug/id. Two modes:
 
-- **No property chosen (default)**: rows are always-expanded compact —
+- **No property chosen (default)**: rows are always-expanded compact,
   the full values summary (property labels localized from the
   catalogue, every entry with its compact `since`) plus the
   missing-expected chips sit directly under the entity line, with the
@@ -371,7 +371,7 @@ never the slug/id. Two modes:
   value renders an amber "—" warning chip (advisory, not an error);
   a property not declared by that row's type renders a plain muted
   dash. Editable cells (non-localizable `string` / `number` /
-  `boolean` / `enum` / `date` — the LATEST entry of historical
+  `boolean` / `enum` / `date`: the LATEST entry of historical
   properties, the singleton otherwise) swap in the matching inline
   editor on click (input / select / toggle / date input), committing
   on blur/Enter/pick into a local draft store; Escape cancels. A "⋯"
@@ -379,7 +379,7 @@ never the slug/id. Two modes:
   cases (refs, multi_enum, markdown, localizable keys stay read-only
   inline). A sticky save bar (one primary button, "Save N change(s)")
   opens ONE PR per edited entity through the same `api.saveEntity`
-  endpoint as the table view — the save fetches each entity fresh
+  endpoint as the table view: the save fetches each entity fresh
   (data + SHA + translations) and splices the edited scalar into the
   latest entry, preserving its qualifiers; Cancel resets the drafts.
 
@@ -393,36 +393,36 @@ on screen).
 in BOTH directions plus detected inconsistencies between a relation
 and its stored inverse:
 
-- `outgoing` — the entity's own relations: `{ relationType, target,
+- `outgoing`, the entity's own relations: `{ relationType, target,
   qualifiers, targetRoute, targetDisplayName }`. `targetRoute` is the
   `{ type, slug }` pair for deep-linking (entity ids are
   `type:fileBase`, and the file base may differ from the slug), null
   for dangling targets.
-- `incoming` — a reverse scan over ALL entities for relations whose
+- `incoming`: a reverse scan over ALL entities for relations whose
   target is this entity: `{ relationType, sourceEntityId, qualifiers,
   sourceRoute, sourceDisplayName }`. The client renders these under
   the relation type's **inverse** label from the schema catalogue.
-- `conflicts` — each `{ kind, relationType, otherEntityId, detail }`:
-  - `duplicate-symmetric` — the same relation type is stored on BOTH
+- `conflicts`: each `{ kind, relationType, otherEntityId, detail }`:
+  - `duplicate-symmetric`: the same relation type is stored on BOTH
     sides between the same two entities (A stores rel→B and B stores
     rel→A) with matching `since`. The build pipeline generates
     inverses, so storing both sides double-stores the edge. Detection
     is schema-driven, never a hardcoded type list: the trigger is the
     same relation-type id in opposite directions; symmetric labels
     (`active == inverse`) only enrich the message.
-  - `duplicate-edge` — the same `(type, target)` appears twice in one
+  - `duplicate-edge`: the same `(type, target)` appears twice in one
     entity's relations with no distinguishing `since`/`until`.
-  - `qualifier-mismatch` — both sides store the same symmetric edge
+  - `qualifier-mismatch`: both sides store the same symmetric edge
     with DIFFERENT `since` values.
 
 Pure logic lives in `apps/dashboard/server/links.ts` (unit-tested);
-the reverse index is built in one pass — O(entities × relations) per
+the reverse index is built in one pass: O(entities × relations) per
 request, the same accepted scan budget as the cast endpoint
 (ADR-019/ADR-021 risk note). Display names + routes are resolved in
 `server.ts` from the already-loaded snapshot.
 
 The client surface is the unified **`InferredRelations`** section
-(`apps/dashboard/src/form/RelationsEditor.tsx`) — since 2026-08-09
+(`apps/dashboard/src/form/RelationsEditor.tsx`): since 2026-08-09
 the separate `EntityLinksPanel` is DELETED (it duplicated both the
 outgoing relations editor and the incoming section; maintainer
 directive: one design, one surface, data shown once). Incoming edges
@@ -433,9 +433,9 @@ dual-mode surface as the edge editor (SideSheet mobile / inline
 sticky panel desktop) with a jump link to the storing entity; the
 group header carries the "auto" badge and the ADR-097 `Gérer` entry
 point (or the `/sources` cast-manager link for cast relations). The
-panel's unique content — coherence banners (duplicate-edge /
+panel's unique content: coherence banners (duplicate-edge /
 qualifier-mismatch warnings, both-directions info) and fetch-error
-retry — moved into this section. Localized EN/FR via `UI_STRINGS`.
+retry: moved into this section. Localized EN/FR via `UI_STRINGS`.
 
 ## Narrative editor (per-entity prose Markdown)
 
@@ -443,30 +443,30 @@ Narratives are the per-locale prose files of
 `/docs/DATA_MODEL.md` § Narratives, stored at
 `data/universes/<u>/narratives/<locale>/<entityType>/<fileBase>.md`
 (same `<fileBase>` as the entity JSON). The dashboard edits them
-without ever touching entity JSON — content ≠ structure.
+without ever touching entity JSON: content ≠ structure.
 
 Endpoints (same splat route as everything else):
 
 - `GET /api/entities/:type/:slug/narrative` →
-  `{ en: string|null, fr: string|null }` — raw Markdown per locale,
+  `{ en: string|null, fr: string|null }`: raw Markdown per locale,
   `null` when the file doesn't exist. Public read; served from the
-  data source (fs in dev, in-memory Vite bundle in prod — the prod
+  data source (fs in dev, in-memory Vite bundle in prod: the prod
   glob in `server/data-source.ts` bundles `data/**/*.md` alongside the
   JSON, so narrative reads lag until redeploy exactly like entity
   reads, ADR-019).
-- `POST /api/entities/:type/:slug/narrative` with `{ en?, fr? }` —
+- `POST /api/entities/:type/:slug/narrative` with `{ en?, fr? }`,
   session required, same anonymous rate limit and blocked-login guard
   as the entity save. Each submitted locale is normalized
   (`server/narrative.ts`, pure + unit-tested: trailing-newline
   hygiene, 10k-char concision cap); non-empty text is committed,
   empty text DELETES the locale's file (`content: null` →
   `sha: null` tree entry in `commitMultipleFiles`). The PR mechanics
-  are `submitNarrativeEdit` in `packages/github-client` — one commit,
+  are `submitNarrativeEdit` in `packages/github-client`: one commit,
   one PR titled `[DATA] Edit narrative of <entityId>`, labels
   `edit`/`via-dashboard`/`area:data`/`narrative` (+`anonymous`), and
   the same resume-PR routing as entity saves (an open PR by the same
   contributor on the same entity receives the commit instead). No
-  optimistic locking in v1 — same trade-off as the cast flow
+  optimistic locking in v1: same trade-off as the cast flow
   (ADR-021): tiny concurrent-edit surface, GitHub merge-time conflict
   detection as the net.
 
@@ -474,8 +474,8 @@ The client surface is `NarrativeEditor`
 (`apps/dashboard/src/components/NarrativeEditor.tsx`), rendered on the
 entity page below the form and above the links panels. Collapsed by
 default ("par défaut, rien d'ouvert"); EN/FR tabs over a plain
-Markdown textarea with a discreet word counter and a "keep it concise
-— much lighter than a Fandom article" hint; read-only with a sign-in
+Markdown textarea with a discreet word counter and a "keep it concise,
+much lighter than a Fandom article" hint; read-only with a sign-in
 link until a session exists (same gating as the form); the save button
 POSTs only the touched locales and reuses the standard PR toasts
 (opened / commit added / no-op). Strings live at the end of
@@ -490,8 +490,8 @@ first, capped at 50 (one page of Octokit `repos.listCommits` with a
 config as every other GitHub call). Each row is
 `{ sha, shortSha, message, authorName, authorLogin?, date, htmlUrl }`.
 The file path is derived from the entity id's slug part
-(`type:fileBase` → `data/universes/<universe>/entities/<type>/<fileBase>.json`)
-— no entity type is hardcoded. Without GitHub App credentials (local
+(`type:fileBase` → `data/universes/<universe>/entities/<type>/<fileBase>.json`),
+no entity type is hardcoded. Without GitHub App credentials (local
 dev) or with the App not installed, the endpoint answers a clean
 `503 { error }`.
 
@@ -504,11 +504,11 @@ the commit list in a full-bleed Card (`divide-y` rows: message first
 line, author + localized relative/absolute date, mono short-SHA chip,
 external link to the commit). `api.entityHistory` folds the 503 into
 an `unavailable` variant which renders as an info Banner ("History
-requires the GitHub connection — unavailable in dev"); other failures
+requires the GitHub connection: unavailable in dev"); other failures
 render `<LoadFailed>` with retry. The entity page header's "History ·
 <shortSha>" affordance is an internal link to this page.
 
-## Authentication (phase 1 — admin-only)
+## Authentication (phase 1: admin-only)
 
 - A GitHub App is installed on the data repo
 - Admin users authenticate via GitHub OAuth (App permissions)
@@ -520,11 +520,11 @@ This is intentionally a binary tier: every signed-in user has the
 same powers as the maintainer. It works because the allow-list is
 short and trusted.
 
-## Authentication (phase 7 — four-tier model with anonymous writes)
+## Authentication (phase 7: four-tier model with anonymous writes)
 
 Per ADR-015 + ADR-016 + ADR-017, Phase 7 opens dashboard writes to
 **anyone with a session**, anonymous or GitHub. Auth is a hand-rolled
-stateless signed-cookie layer (HMAC-SHA256, no DB, no external lib —
+stateless signed-cookie layer (HMAC-SHA256, no DB, no external lib,
 ADR-017 reverted the brief better-auth adoption). The cookie carries a
 discriminated union `{kind: 'github' | 'anonymous', ...}`; the route
 handlers project it onto a `DashboardSession` shape via
@@ -553,26 +553,26 @@ In code:
   The bot is the sole listed commit author; the human is named once
   in the PR body's `Contributors` section (ADR-016). This means
   authenticated users no longer see PR commits on their GitHub
-  contribution graph — accepted trade-off.
+  contribution graph: accepted trade-off.
 - **Anonymous flow**: the contributor signs in at `/login` with a
   self-chosen pseudo. `POST /api/auth/anonymous` validates the value
   (1-32 chars, restricted alphabet via `normalizeNickname`) and sets
-  the cookie. No row is allocated server-side — the cookie itself
+  the cookie. No row is allocated server-side: the cookie itself
   carries `{kind: 'anonymous', nickname, expiresAt}`. The pseudo
-  lands in the PR body as bold plain text — never with `@` — so a
+  lands in the PR body as bold plain text (never with `@`) so a
   reviewer can never confuse the self-chosen label for a real
   GitHub handle.
 
 Anti-abuse surface:
 
 - **Per-session rate-limit** (in-memory token bucket keyed on the
-  session identity — login for GitHub, pseudo for anonymous;
+  session identity: login for GitHub, pseudo for anonymous;
   falls back to IP for visitors who somehow hit the rate-limit
   code path). Tunable env vars:
   - `ANON_WRITE_LIMIT_PER_HOUR=10` (PR opens per session per hour)
   - `ANON_UPLOAD_LIMIT_PER_HOUR=20` (R2 presigns per session per hour)
   - Admins are exempt.
-- **`BLOCKED_GITHUB_USERNAMES`** blocks authenticated trolls — the
+- **`BLOCKED_GITHUB_USERNAMES`** blocks authenticated trolls: the
   session cookie still issues but every write returns 403.
 - **`BLOCKED_IPS`** blocks anonymous abuse without a code change.
   Matched against the `X-Forwarded-For` first-hop or the connecting
@@ -586,7 +586,7 @@ Section rendered on the home page when a session is present.
 Backed by `GET /api/me/contributions` which calls
 `listOpenContributions(octokit, cfg, identity)`:
 
-- Identity comes from the session — never from a query string, so
+- Identity comes from the session: never from a query string, so
   one user can't peek at another's list.
 - The GitHub search query targets the data repo with
   `label:via-dashboard` (and `label:anonymous` for anonymous
@@ -595,7 +595,7 @@ Backed by `GET /api/me/contributions` which calls
   open PR for the current session on the entity load and serves the
   PR-branch content (not main's), so the contributor resumes from
   their in-flight state. Subsequent saves on that entity append a
-  commit to the existing PR rather than opening a new one — the
+  commit to the existing PR rather than opening a new one: the
   "1 PR per entity per contributor" invariant holds without the
   contributor having to think about it.
 - A blue banner on the entity page surfaces the open PR number +
@@ -618,7 +618,7 @@ parses the contributor from the body's Contributors bullet) + the
 Review-on-GitHub link, **Approve & merge** (→ `/api/admin/promote`) and
 **Reject** (→ `/api/admin/reject`). `/api/auth/me` now carries
 `admin: true` for configured admins so the client can gate the surface.
-**Slice 2 (same PR):** in-app structured diff — admin-gated
+**Slice 2 (same PR):** in-app structured diff: admin-gated
 `GET /api/admin/pulls/:n/detail` computes the per-entity property
 diffs + relation add/remove deltas + changed translation keys
 server-side (`server/diff.ts`, pure + unit-tested) from the PR's
@@ -690,7 +690,7 @@ CI runs validate + build on every PR; if it fails, the PR shows red.
 
 - Coding "if entity type is character then …" anywhere
 - Importing specific property names into components
-- Bypassing the form generator for "tricky" types — extend the generator
+- Bypassing the form generator for "tricky" types: extend the generator
   instead
 - Persisting state on the server without auth
 - Skipping Zod validation on the server because "the client already

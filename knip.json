@@ -10,7 +10,8 @@
     "react-dom",
     "@base-ui-components/react",
     "lefthook",
-    "shadcn"
+    "shadcn",
+    "jscpd"
   ],
   "workspaces": {
     ".": {

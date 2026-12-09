@@ -36,13 +36,13 @@ existe à 100 % côté Fandom et à 0 % chez nous.
 | --------------- | ----: | ----: | --------: | ----------------------------- |
 | `anime-episode` | 1 176 | **0** |     **0** | `Kanji` 100 %, `Romaji` 100 % |
 | `character`     |   451 | **1** |     **1** | `jname` 100 %, `rname` 72 %   |
-| `manga-chapter` | 1 193 | 1 193 |     1 193 | —                             |
-| `devil-fruit`   |   210 |   210 |        49 | —                             |
-| `crew`          |   139 |   138 |       138 | —                             |
+| `manga-chapter` | 1 193 | 1 193 |     1 193 | -                             |
+| `devil-fruit`   |   210 |   210 |        49 | -                             |
+| `crew`          |   139 |   138 |       138 | -                             |
 
 Les mappers « * Box » (fruit, équipage, navire, arme, organisation)
 passent par `box.ts` et sortent les trois locales. Les deux mappers les
-plus anciens — **personnage** et **épisode** — ne le font pas :
+plus anciens (**personnage** et **épisode**) ne le font pas :
 
 - le mapper d'épisode **nomme** `Kanji` et `Romaji` dans son propre
   docblock, puis ne les lit jamais ; son type de sortie est
@@ -58,10 +58,10 @@ seule requête réseau supplémentaire au-delà d'un ré-import.
 
 | champ                                       |    remplissage | ce qu'il donne                                           | ce qu'il faut pour le prendre                                     |
 | ------------------------------------------- | -------------: | -------------------------------------------------------- | ----------------------------------------------------------------- |
-| `Kanji` / `Romaji`                          |          100 % | les titres `ja` / `ja-latn`                              | rien — voir §2                                                    |
+| `Kanji` / `Romaji`                          |          100 % | les titres `ja` / `ja-latn`                              | rien: voir §2                                                     |
 | **`charDebut`**                             |       **52 %** | la liste des personnages qui **débutent** dans l'épisode | l'arête `features` + `is_first`, et l'index de titres du registre |
 | `techDebut`                                 |           65 % | les techniques qui débutent                              | le type `technique` existe, **0 entité**                          |
-| `Airdate_Funi` / `Airdate_4` / `Airdate_RM` | 80 / 50 / 48 % | les dates de diffusion par territoire                    | rien — `released_at` porte déjà le qualificatif `territory`       |
+| `Airdate_Funi` / `Airdate_4` / `Airdate_RM` | 80 / 50 / 48 % | les dates de diffusion par territoire                    | rien : `released_at` porte déjà le qualificatif `territory`       |
 | `locationDebut`                             |           22 % | les lieux qui débutent                                   | le type `location` existe, **0 entité**                           |
 | `Opening` / `Ending`                        |           10 % | le générique                                             | le type `theme-song` existe, **0 entité**                         |
 
@@ -73,7 +73,7 @@ coup les compteurs d'en-tête de chapitre, « personnages présents »,
 
 Un piège à ne pas répéter : `rating` est la **part d'audience japonaise**
 (3,9 %), pas une classification de contenu. Le mapper le déclare déjà
-comme ignoré délibéré — la bonne façon de traiter un champ qu'on
+comme ignoré délibéré : la bonne façon de traiter un champ qu'on
 comprend mais qu'on refuse.
 
 ## 4. `colorscheme` : une identité visuelle canonique, ignorée
@@ -85,7 +85,7 @@ dizaine de valeurs distinctes par échantillon :
 `Galley-LaCompanyColors`…
 
 C'est une **palette par faction**, pas par entité. Aujourd'hui la teinte
-d'une entité est dérivée du hachage de son id (`entity-tint.ts`) — d'où
+d'une entité est dérivée du hachage de son id (`entity-tint.ts`) : d'où
 la remarque du mainteneur sur « les couleurs random de contours ». Une
 palette canonique par faction remplacerait un hasard par un fait.
 
@@ -100,8 +100,8 @@ implémenté ici.
 résout cela par un **bouton** qui bascule l'affichage.
 
 Nous, c'est l'axe `since` qui le porte : deux entrées de `age`, l'une
-ancrée avant l'ellipse, l'autre après. Le champ `age2` est donc lisible
-— mais son ancre (« le chapitre 597 ») n'est pas dans l'infobox. La
+ancrée avant l'ellipse, l'autre après. Le champ `age2` est donc lisible,
+mais son ancre (« le chapitre 597 ») n'est pas dans l'infobox. La
 prendre demanderait de décider une ancre, ce qui est exactement ce qu'un
 import ne doit pas faire. **Laissé en avertissement.**
 
@@ -113,7 +113,7 @@ import ne doit pas faire. **Laissé en avertissement.**
 | **Simple Box**               |       263 | `concept` (0 entité)             | fourre-tout : Volume Vide, Will of D… `extra1`/`extra1title` 65 % portent une donnée libre                                                                          |
 | **Song Box**                 |       207 | `theme-song` (0 entité)          | `Singer` 100 %, `Use` 92 % (prose : « Opening: Episodes 1-47 »), `Length` 80 %, `Album` 70 %                                                                        |
 | **Game Box**                 |        87 | `video-game` (0 entité)          | `release` 100 % (multi-territoire), `platform` 97 %, `genre` 95 %, `developer`/`publisher` 92 %                                                                     |
-| **Spin-Off Chapter Box**     |        84 | —                                | hors périmètre : les séries dérivées ne sont pas le canon One Piece                                                                                                 |
+| **Spin-Off Chapter Box**     |        84 | -                                | hors périmètre : les séries dérivées ne sont pas le canon One Piece                                                                                                 |
 | **Fighting Style Box**       |        60 | `technique` (0 entité)           | `focus` 100 %, `user` 92 %, `meaning` 90 %                                                                                                                          |
 | **Race Box**                 |        41 | `race` (0 entité)                | `features` 87 % (prose descriptive), `homeland` 75 %                                                                                                                |
 | **Merch Box**                |        39 | `merchandise` (0 entité)         | `type` 100 %, `date` 97 %, `price` 74 %                                                                                                                             |
@@ -121,12 +121,12 @@ import ne doit pas faire. **Laissé en avertissement.**
 | **Movie Box**                |        28 | `film` (0 entité)                | `date` 100 %, `time` 92 %, `director` 67 % ; **24 champs**, la boîte la plus dense                                                                                  |
 | **Event Box**                |        26 | `event` (2 entités)              | `location` 92 %, `outcome` 88 % (prose), `instigator` 80 %, `duration` 53 %                                                                                         |
 | **Occupation Box**           |        23 | vocabulaire `occupations`        | pas une entité : alimente un vocabulaire déjà existant                                                                                                              |
-| **International box**        |        19 | —                                | hors périmètre : c'est de la méta-édition par pays                                                                                                                  |
-| **Live-Action Episode Box**  |        16 | `live-action-episode` (0 entité) | `Airdate` 100 %, `Episode`/`Season` 100 %, `Runtime` 100 % — la boîte la plus propre de tout l'inventaire                                                           |
-| **Manga Box**                |        12 | —                                | hors périmètre : décrit des séries dérivées                                                                                                                         |
-| **Scroll Box / Message Box** | 500 / 137 | —                                | **ce ne sont pas des entités** : ce sont des bandeaux de mise en page. Leur présence en tête du classement par volume est un artefact de comptage, pas un gisement. |
+| **International box**        |        19 | -                                | hors périmètre : c'est de la méta-édition par pays                                                                                                                  |
+| **Live-Action Episode Box**  |        16 | `live-action-episode` (0 entité) | `Airdate` 100 %, `Episode`/`Season` 100 %, `Runtime` 100 % : la boîte la plus propre de tout l'inventaire                                                           |
+| **Manga Box**                |        12 | -                                | hors périmètre : décrit des séries dérivées                                                                                                                         |
+| **Scroll Box / Message Box** | 500 / 137 | -                                | **ce ne sont pas des entités** : ce sont des bandeaux de mise en page. Leur présence en tête du classement par volume est un artefact de comptage, pas un gisement. |
 
-## 6 bis. Qui apparaît dans une source — et pourquoi ce n'est pas dans l'infobox
+## 6 bis. Qui apparaît dans une source, et pourquoi ce n'est pas dans l'infobox
 
 La question « quelles entités sont présentes dans ce chapitre / cet
 épisode / ce film » ne se répond **pas** depuis l'infobox. Relevé sur
@@ -136,7 +136,7 @@ les pages rendues :
 | -------- | ------------------------------------- | ---------: | ---------------------------- |
 | chapitre | « Characters »                        |    39 / 40 | `<table class="CharTable">`  |
 | épisode  | « Characters in Order of Appearance » |    40 / 40 | `<ul>` dans un bloc défilant |
-| film     | « Characters in Order of Appearance » | **4 / 28** | —                            |
+| film     | « Characters in Order of Appearance » | **4 / 28** | -                            |
 
 **Le film n'est pas couvert, et c'est une mesure, pas un renoncement.**
 Sa section n'existe que sur 4 pages sur 28 ; ce qu'il porte à la place
@@ -149,13 +149,13 @@ par page sur _Film: Red_, qui n'a pas la section du tout.
 Elle groupe **par faction** (colonnes : Pirates, Marines, World
 Government, Bounty Hunters, Shipwrights, Revolutionary Army, Citizens,
 Animals) **puis par équipage** (`<dt>`). C'est tentant, et c'est un
-piège : `narrative-roles` — le vocabulaire du qualificatif `role` —
+piège : `narrative-roles`, le vocabulaire du qualificatif `role`,
 porte protagoniste, antagoniste, mentor, allié… pas une faction. Et
 déduire une appartenance d'équipage **à la date du chapitre** serait
 une inférence, pas une lecture. Le groupement est donc **ignoré**.
 
 Ce qui est lu, en revanche : l'annotation entre parenthèses. Relevé sur
-six pages — `(flashback)` 21 fois, `(cover)` 7 — et elle tombe
+six pages (`(flashback)` 21 fois, `(cover)` 7) et elle tombe
 exactement sur le vocabulaire `appearance-types`.
 
 ### Ce qui est perdu, et qui demande un ADR
@@ -179,7 +179,7 @@ aucun n'est un ordinal.
 > plaçait d'abord `charDebut` en tête et l'Island Box en dernier. La
 > mesure dit l'inverse : les **451 personnages importés portent 6
 > relations à eux tous**, et le mapper de personnage explique pourquoi
-> — `origin` (89 % des Char Box) et `residence` (62 %) pointent des
+> : `origin` (89 % des Char Box) et `residence` (62 %) pointent des
 > lieux qui **n'existent pas** dans le corpus. Ce n'est pas un défaut
 > de résolution : testé avec un registre peuplé, le résultat est le
 > même. Importer les lieux est donc le premier déblocage, et il en
@@ -196,7 +196,7 @@ aucun n'est un ordinal.
 4. ~~`charDebut`~~ **dépassé** : la section « Characters » du chapitre
    et « Characters in Order of Appearance » de l'épisode couvrent
    39/40 et 40/40 des pages, contre 52 % pour `charDebut`, et elles
-   donnent TOUTES les apparitions, pas seulement les débuts. Fait —
+   donnent TOUTES les apparitions, pas seulement les débuts. Fait,
    voir §6 bis.
 5. Les dates de diffusion par territoire (`released_at` + `territory`).
 6. Live-Action Episode Box, puis Album, puis Game : trois boîtes propres
@@ -204,11 +204,11 @@ aucun n'est un ordinal.
 
 **Refusé, et pourquoi** :
 
-- les fichiers `image` de Fandom — ADR-107 ;
-- `age2` / `switch` — l'ancre d'historisation n'est pas dans la source ;
-- Spin-Off Chapter/Volume, Manga Box, International box — séries
+- les fichiers `image` de Fandom: ADR-107 ;
+- `age2` / `switch` : l'ancre d'historisation n'est pas dans la source ;
+- Spin-Off Chapter/Volume, Manga Box, International box : séries
   dérivées et méta-édition, hors du canon que le wiki décrit ;
-- Scroll Box, Message Box, Article Message Box — des bandeaux, pas des
+- Scroll Box, Message Box, Article Message Box : des bandeaux, pas des
   entités.
 
 **Demande un ADR avant toute ligne de code** :

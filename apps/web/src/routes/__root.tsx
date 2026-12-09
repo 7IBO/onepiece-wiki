@@ -235,7 +235,7 @@ function RootLayout(): ReactElement {
             rel='noreferrer'
             className='font-medium text-muted transition-colors duration-150 hover:text-fg'
           >
-            GitHub — {t(locale, 'footerContribute')}
+            GitHub · {t(locale, 'footerContribute')}
           </a>
           <a
             href={SUPPORT_URL}
