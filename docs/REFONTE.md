@@ -101,7 +101,7 @@ Budgets du socle (`code/perfs.md`), mesurés par Lighthouse en mobile sur
 fiche.
 
 - **Bloquant.** La PR ne dégrade pas le LCP de ces trois pages. Une fois
-  l'accueil servi du cache (THI-2361), la condition devient : LCP sous
+  l'accueil servi du cache, la condition devient : LCP sous
   2,5 s.
 - CLS sous 0,05 ; INP sous 200 ms chez les vrais visiteurs, une fois la
   mesure en place.
@@ -110,7 +110,7 @@ fiche.
 
 ### Accessibilité
 
-- **Bloquant**, dès qu'axe tourne dans Playwright en CI (THI-2042).
+- **Bloquant**, dès qu'axe tourne dans Playwright en CI.
   Aucune nouvelle violation « serious » ou « critical » sur les pages
   touchées.
 - Contraste AA partout ; focus or visible au clavier ; cibles de 44 px
@@ -140,7 +140,7 @@ fiche.
 
 ### Textes
 
-- **Bloquant**, dès que le contrôle des textes tourne en CI (THI-2041).
+- **Bloquant**, dès que le contrôle des textes tourne en CI.
   La PR n'ajoute aucun tiret long et aucun libellé en capitales espacées
   dans l'interface. Au 01/12, `apps/web/src/lib/chrome.ts` porte 26
   tirets longs (13 par langue), plus celui des titres de page
@@ -177,8 +177,8 @@ erreurs, vides et 404.
 2. La passe des liens (équipages, fruits, lieux) et la récolte des
    apparitions : la donnée est dans les pages Fandom déjà lues, mais
    aucun workflow ne la lance.
-3. L'accueil servi du cache, LCP sous 2,5 s (THI-2361).
-4. Les contrôles du socle (THI-2040, THI-2041, THI-2042), puis le test
+3. L'accueil servi du cache, LCP sous 2,5 s.
+4. Les contrôles du socle, puis le test
    anti-spoil de la partie 2.
 5. Les fuites relevées le 29/11 : fiches de Sabo et d'Ace ouvertes au
    ch. 50, noms présents dans les données d'hydratation, noms datés à

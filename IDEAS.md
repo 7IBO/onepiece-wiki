@@ -15,7 +15,7 @@ A reference from another doc to an entry here is a forward-pointer
 
 ---
 
-## In-universe documents as first-class entities — PROMOTED (ADR-094, 2026-08-08)
+## In-universe documents as first-class entities: PROMOTED (ADR-094, 2026-08-08)
 
 Implemented: `document` entity type + `document-kinds` vocabulary +
 `issued-by` relation, with `profiles` / `held-by` / `depicted-by`
@@ -28,13 +28,13 @@ when actual poster images arrive.
 Already documented in `/docs/DATA_MODEL.md` § "Knowledge graph" as a
 deferred concept. Each character carries a list of facts they have
 learned, with when, from whom, and how. Enables a "perspective of
-character X at chapter Y" reader mode — for example, what does Zoro
+character X at chapter Y" reader mode: for example, what does Zoro
 know about Sabo's survival at chapter 730?
 
 Out of Phase 1 scope. Promote when the basic spoiler filter is
 shipped and contributors are asking for finer-grained POV filtering.
 
-## External attestation references — PROMOTED (ADR-093, 2026-08-08)
+## External attestation references: PROMOTED (ADR-093, 2026-08-08)
 
 Implemented: core `reference` entity type (url, reference_kind,
 accessed_at) + `attested_by` base qualifier (entity_ref → reference,
@@ -52,7 +52,7 @@ Includes:
   vocabulary as confirmed relations, but never folded into the main
   graph)
 
-The risk is contamination — theories drifting into the canonical
+The risk is contamination: theories drifting into the canonical
 graph. The separation must be enforced at the schema level, not just
 in UI.
 
@@ -60,7 +60,7 @@ in UI.
 
 `voice-cast` and `live-action-cast` entity types linking in-universe
 characters to real-world performers and the productions they appear
-in. Distinct from in-universe entities — they're meta-canon.
+in. Distinct from in-universe entities: they're meta-canon.
 
 Phase considerations: when the live-action Netflix run becomes a
 significant content stream and users want to read about
@@ -73,7 +73,7 @@ optimistic-locking-via-SHA approach (Phase 4) suffices while the
 contributor count is small. Relevant when active editors exceed ~10
 or when conflicts on the same entity become frequent.
 
-Not architectural — the data model doesn't need to change. It's a UX
+Not architectural: the data model doesn't need to change. It's a UX
 investment in `apps/dashboard`.
 
 ## In-app schema admin panel
@@ -99,19 +99,19 @@ Surface would include:
 Save flow: schema files are still the source of truth, so the panel
 opens a PR per change (same flow as entity edits). Schema mutations
 are far higher-stakes than entity edits (downstream code, types,
-build pipeline) so the PR needs CI to pass before merge — schema
+build pipeline) so the PR needs CI to pass before merge: schema
 admin edits should NEVER auto-merge.
 
 **Prerequisites before promoting to roadmap:**
 
 1. Schema migration story (`schema_version` bumps + per-entity
-   migrations) — currently informal.
+   migrations): currently informal.
 2. A clear list of which schema fields are safe vs. dangerous to
    change at runtime (rename property id ⇒ rewrite every entity).
 3. RBAC: schema editing is admin-only, distinct from data editing.
 
 Related forward-pointer: when the table view (`/types/:type/table`)
-gets popular, the schema admin panel is the natural next layer up —
+gets popular, the schema admin panel is the natural next layer up,
 let maintainers fix the schema as easily as they fix data.
 
 ## AI-assisted editing + external-source ingest
@@ -123,17 +123,17 @@ Two related capabilities the dashboard could grow:
 A side panel that talks to an LLM (Claude / GPT) and can:
 
 - Suggest values for empty fields ("you have no `epithet` for this
-  character — Fandom lists 'Pirate King's right hand'; apply?").
+  character: Fandom lists 'Pirate King's right hand'; apply?").
 - Translate name/description fields between locales when one side is
   filled and the other isn't.
 - Summarize prose narratives into structured `personality_traits` /
   `abilities` lists.
 - Sanity-check edits ("you set status=alive but the latest
-  `died_at_chapter` is set — was that intentional?").
+  `died_at_chapter` is set: was that intentional?").
 - Bulk-propose edits across an entity type ("fill missing `gender`
   on 47 characters") with a per-suggestion accept/reject UI.
 
-Each AI suggestion becomes a normal form edit — same draft +
+Each AI suggestion becomes a normal form edit: same draft +
 PR flow, same Co-authored-by attribution, same review path. The
 LLM never bypasses the schema or the PR gate. `assisted_by`
 qualifier on touched entries records which agent generated the
@@ -148,14 +148,14 @@ session, hard cap per maintainer per day.
 Pull data from the existing One Piece corpus on the web. Two
 priority sources:
 
-- **Fandom (One Piece Wiki)** — `https://onepiece.fandom.com`
+- **Fandom (One Piece Wiki)**: `https://onepiece.fandom.com`
   - Structured fields via MediaWiki API + DBpedia-style
     infoboxes (bounty, devil fruit, crew, status…).
   - Unstructured prose (history, abilities, trivia) for narrative
     drafting, with the LLM extracting structured candidates.
-  - Image licensing is fair-use Wikia content — image ingest stays
+  - Image licensing is fair-use Wikia content: image ingest stays
     OUT of scope; only metadata + text.
-- **api-onepiece.com** — `https://api.api-onepiece.com/v2/<resource>/<locale>`
+- **api-onepiece.com**: `https://api.api-onepiece.com/v2/<resource>/<locale>`
   - Examples:
     `https://api.api-onepiece.com/v2/luffy-techniques/fr`,
     `https://api.api-onepiece.com/v2/locates/fr`
@@ -177,10 +177,10 @@ external sources fill _only_ missing locale slots.
 ### Prerequisites before promoting to roadmap
 
 1. `assisted_by` qualifier vocabulary needs entries for the
-   anticipated AI agents (claude, gpt-4o, gemini, …) — currently
+   anticipated AI agents (claude, gpt-4o, gemini, …): currently
    the qualifier is free-form text.
 2. Image / fair-use story for Fandom (we explicitly punt on this
-   here — text + structured only).
+   here: text + structured only).
 3. Rate-limit + caching layer for external HTTP calls; failures
    degrade silently rather than blocking edit flows.
 4. Per-source confidence weights so the LLM doesn't treat
@@ -194,7 +194,7 @@ Today the form has one hand-coded derivation: uploading an image
 through `ImageUpload` auto-fills `format` (from MIME type) and
 `image_width` / `image_height` (decoded in-browser). The hook lives
 on `EntryValue` and uses a dedicated `setEmptyProperty` plumbed from
-`EntityForm` — clean for one case, doesn't scale to N.
+`EntityForm`: clean for one case, doesn't scale to N.
 
 What "generic" would look like:
 
@@ -211,7 +211,7 @@ What "generic" would look like:
 - Apply rule: derived fields only set when currently empty (same
   guard as today's image flow), so manual overrides win.
 - Derived state is opt-out per field via a tiny eye-toggle on the
-  cell — useful for the rare case where a maintainer really wants
+  cell: useful for the rare case where a maintainer really wants
   `format: gif` on a PNG (e.g. mis-named asset).
 
 **Prerequisites before promoting to roadmap:**
@@ -219,13 +219,13 @@ What "generic" would look like:
 1. Settle the deriver naming + namespacing (probably `<source>:<op>`
    like the example) and decide if maintainers can define new ones
    per-project or if it's a built-in closed set.
-2. Resolve cyclic dependency handling — A derives from B, B from A
+2. Resolve cyclic dependency handling: A derives from B, B from A
    should error at schema-load, not at runtime.
 3. Decide on derivation timing: on every change, or only when the
    source field transitions from empty to set (the latter avoids
    live re-derivation flicker while typing).
 4. The table view (`/types/<type>/table`) needs to honour derivers
-   too — bulk-saving 50 rows after uploading 50 images should fill
+   too: bulk-saving 50 rows after uploading 50 images should fill
    the format column without 50 manual clicks.
 
 ---
@@ -235,7 +235,7 @@ What "generic" would look like:
 Goal: make "who appears where" data quick to enter and easy to
 audit. Today an entity's `appears-in` relations live deep in the
 entity's relations editor, one at a time. The cast of a given
-chapter has no UI surface at all — you'd have to scan every
+chapter has no UI surface at all: you'd have to scan every
 character entity's relations array to find them.
 
 **Data model: no schema change needed.** The
@@ -245,7 +245,7 @@ encode this. The qualifier `appearance_type` (main / secondary /
 flashback / cameo …) is already part of the schema. We just need
 two UI surfaces over the existing data.
 
-### Architectural constraint — sources ARE entities
+### Architectural constraint: sources ARE entities
 
 Sources (`manga-chapter`, `anime-episode`, `film`, `sbs`,
 `databook`) are themselves entities in `data/.../entities/`. We
@@ -258,18 +258,18 @@ do NOT want to break the existing entity edit flow for them:
 - The "Apparitions" surface on the entity edit page must NOT
   render for entities whose type is in `SOURCE_TYPE_IDS` (already
   defined in `apps/dashboard/api/server.ts`). Sources are the
-  destinations of apparitions, never the origin — `appears-in`
+  destinations of apparitions, never the origin: `appears-in`
   isn't even a valid relation from a source type per the schema's
   `valid_from_types`. Showing an "Apparitions: 0" empty state on
   a chapter's edit page would be visually wrong and confusing.
 - For non-source entities, the Apparitions block lives in its own
-  TAB or sub-page (`/types/character/monkey-d-luffy/apparitions`) — NOT
+  TAB or sub-page (`/types/character/monkey-d-luffy/apparitions`), NOT
   inline on the main edit page. The main page stays focused on
   property + relation editing. A small badge on the tab header
   (`Apparitions · 47`) gives the count without polluting the
   default view.
 
-### Surface 1 — per-source cast (the killer feature)
+### Surface 1: per-source cast (the killer feature)
 
 Route: `/sources/$type/$slug` (e.g. `/sources/manga-chapter/1`).
 
@@ -294,13 +294,13 @@ Layout:
 
 Server side:
 
-- New endpoint `GET /api/sources/:type/:slug/cast` — reverse-
+- New endpoint `GET /api/sources/:type/:slug/cast`: reverse-
   scans every entity in the catalogue for `relations[]` whose
   `type === 'appears-in'` AND `target === '<type>:<slug>'`,
   groups by entity-type. The catalogue snapshot is in-memory
   already (data-source bundle), so this is fast even at 10k
   entities.
-- New endpoint `POST /api/sources/:type/:slug/cast` —
+- New endpoint `POST /api/sources/:type/:slug/cast`,
   bulk mutation: `{ add: [{entityId, qualifiers}], remove:
   [entityId] }`. Server applies each delta to the appropriate
   entity JSON, then commits **all touched entity files in ONE
@@ -310,16 +310,16 @@ Server side:
 
 Frontend:
 
-- `src/routes/sources.$type.$slug.tsx` — list cast, group by
+- `src/routes/sources.$type.$slug.tsx`: list cast, group by
   entity-type, inline qualifier edits, bulk add via
   `MultiEntityRefInput` already in `inputs.tsx` (works exactly
   like `believed_by`).
 - Same Save UX as the entity editor (dirty indicator, save bar,
   toast).
 
-### Surface 2 — per-entity apparitions timeline
+### Surface 2: per-entity apparitions timeline
 
-Route: `/types/$type/$slug/apparitions` — a separate sub-page,
+Route: `/types/$type/$slug/apparitions`, a separate sub-page,
 NOT inlined on the main entity edit page (see "Architectural
 constraint" above). The main edit page gets a tab strip near the
 top:
@@ -330,7 +330,7 @@ top:
 
 The Apparitions tab is hidden entirely when the entity type is a
 source. Today the Relations section shows `appears-in` mixed
-with every other relation type — tedious to scan. The sub-page
+with every other relation type: tedious to scan. The sub-page
 shows ONLY `appears-in` relations, grouped by source-type tabs:
 
 ```
@@ -347,7 +347,7 @@ Apparitions  (12 total — 8 manga · 3 anime · 1 film)
 └─────────────────────────────────────────────────────┘
 ```
 
-Same data, different lens — still mutates the entity's own
+Same data, different lens: still mutates the entity's own
 `relations[]`, no new endpoint.
 
 ### Edge cases worth solving early
@@ -387,7 +387,7 @@ since "1 PR touching N entity files" is a new flow distinct from
 
 Today: the dashboard only edits entities that already exist on
 disk. Adding a new character / chapter / devil-fruit means
-hand-writing a JSON file in `data/...` and committing — a
+hand-writing a JSON file in `data/...` and committing: a
 maintainer-only operation.
 
 **Goal**: a "+ New entity" affordance that makes entity creation
@@ -397,7 +397,7 @@ the same kind of PR-via-dashboard contribution as edits.
 
 - "+ New" button on each type's list page (`/types/character` →
   next to "Table view"). Goes to `/types/$type/new`.
-- **Mobile-friendly from day one** — see the "Mobile-first
+- **Mobile-friendly from day one**: see the "Mobile-first
   dashboard UX hardening" entry below. Slug input + form must
   work one-handed on a phone (touch targets, no hover-only
   affordances, sheet-based pickers). The expected primary
@@ -410,7 +410,7 @@ the same kind of PR-via-dashboard contribution as edits.
   - `slug: ''` (user input)
   - `schema_version: <current>`
   - `properties: {}` (empty; required ones flagged red in the
-    sidebar — already wired)
+    sidebar: already wired)
   - `relations: []`
 - Slug input above the form, with live validation:
   - kebab-case regex
@@ -422,7 +422,7 @@ the same kind of PR-via-dashboard contribution as edits.
 
 ### Server
 
-- New endpoint `POST /api/entities/:type` (no slug in URL — slug
+- New endpoint `POST /api/entities/:type` (no slug in URL: slug
   comes from body).
 - Validates:
   - slug format (Slug schema brand from `@onepiece-wiki/schemas`)
@@ -438,7 +438,7 @@ the same kind of PR-via-dashboard contribution as edits.
 
 ### Frontend wiring
 
-- `src/routes/types.$type.new.tsx` — wraps EntityForm with the
+- `src/routes/types.$type.new.tsx`: wraps EntityForm with the
   blank initial state + slug input.
 - After PR opens, redirect to `/types/$type/$slug` so the
   contributor can continue editing (resume-PR flow kicks in on
@@ -450,10 +450,10 @@ the same kind of PR-via-dashboard contribution as edits.
    The dashboard's bundled data source won't know about it until
    the next deploy. The contributor will see a "no entity found"
    if they refresh the entity page. Mitigation: after the PR
-   opens, surface a "Your entity is in PR #N — it'll appear on the
+   opens, surface a "Your entity is in PR #N: it'll appear on the
    dashboard after merge + deploy" banner instead of redirecting.
-2. **Slug already exists in a closed/merged PR but not on main yet**
-   — the catalogue snapshot is from main, so we won't see it. The
+2. **Slug already exists in a closed/merged PR but not on main yet**:
+   the catalogue snapshot is from main, so we won't see it. The
    server's slug-uniqueness check passes, the new PR conflicts on
    `data/.../$slug.json` with the open PR. Real-world impact:
    second contributor's PR fails to merge with a clear conflict;
@@ -485,7 +485,7 @@ the same kind of PR-via-dashboard contribution as edits.
 Current dashboard is laid out for a desktop maintainer at a
 keyboard: 16rem fixed sidebar, multi-column popovers, hover-
 based affordances, dense forms designed for ~1280px+ viewports.
-The expected primary contributor workflow is the opposite —
+The expected primary contributor workflow is the opposite,
 someone watching an episode on their phone, pausing every few
 minutes to log "Luffy used X technique against Y character in
 this scene." This needs a top-to-bottom UX pass before opening
@@ -493,7 +493,7 @@ contributions to non-power-users.
 
 ### Inventory of what breaks below ~768px today
 
-1. **AppSidebar** is hidden via `lg:block` — no replacement on
+1. **AppSidebar** is hidden via `lg:block`: no replacement on
    mobile, so the entity-type list is unreachable from any page
    that isn't `/`. Effectively the user is stuck on whichever
    page they landed on.
@@ -514,7 +514,7 @@ contributions to non-power-users.
    without leaving an obvious "close" affordance reachable with
    thumb.
 6. **EntityEditDrawer** (right-side panel for linked entities)
-   slides in at `max-w-[64rem]` — on mobile that's the whole
+   slides in at `max-w-[64rem]`: on mobile that's the whole
    screen, but there's no swipe-to-close gesture and the
    close button sits in the top-right corner (unreachable
    one-handed on a 6.7" phone).
@@ -523,12 +523,12 @@ contributions to non-power-users.
    means a contributor has to scroll past the GitHub section to
    reach "Continue without signing in" at the bottom.
 8. **DraftsIndicator + LocaleSwitcher + Sign-in** in the header
-   compete for horizontal space — they all collapse to icons-
+   compete for horizontal space: they all collapse to icons-
    only at < 640px but the dropdowns they trigger then overflow.
 9. **Sonner toasts** at `position='top-right'` are fine on
    desktop, awkward on mobile (cover the Save button after a
    `noOp` save). Should be `top-center` on small viewports.
-10. **DiffPopover** is `w-[min(40rem,calc(100vw-2rem))]` — the
+10. **DiffPopover** is `w-[min(40rem,calc(100vw-2rem))]`: the
     viewport clamp works, but the per-row 50/50 split becomes
     cramped under ~400px. Unified-instead-of-split mode would
     read better on phone.
@@ -536,7 +536,7 @@ contributions to non-power-users.
 ### Architectural moves
 
 1. **Adopt a "container query" mindset, not viewport-only.** Most
-   components shouldn't care about the window — they should react
+   components shouldn't care about the window: they should react
    to their container width via `@container` queries (Tailwind v4
    supports `@xs:`, `@md:` etc. via the `@tailwindcss/container-
    queries` plugin). E.g. EntityForm rendered inside
@@ -567,10 +567,10 @@ contributions to non-power-users.
 
 Current bundle sizes (from the last Vite build):
 
-- `_libs/@aws-sdk/client-s3+[...].mjs` — **733 KB** (165 KB gzip)
+- `_libs/@aws-sdk/client-s3+[...].mjs`: **733 KB** (165 KB gzip)
   ⚠️ shipped server-only but bundled in the SSR chunk
-- `_libs/@tanstack/react-router+[...].mjs` — 649 KB (135 KB gzip)
-- `_libs/@base-ui/react+[...].mjs` — 408 KB (88 KB gzip)
+- `_libs/@tanstack/react-router+[...].mjs`: 649 KB (135 KB gzip)
+- `_libs/@base-ui/react+[...].mjs`: 408 KB (88 KB gzip)
 - Client routes are decently small (10–25 KB each)
 
 **Action items:**
@@ -579,7 +579,7 @@ Current bundle sizes (from the last Vite build):
   presign-upload). Today it leaks into the SSR bundle because
   `r2.ts` is imported from `server.ts` and Vite's tree-shake
   doesn't isolate it from any browser-bundled neighbour. Audit.
-- Lazy-load the table view (`types.$type.table.tsx`) — biggest
+- Lazy-load the table view (`types.$type.table.tsx`): biggest
   client route at 24 KB. Split via dynamic import.
 - Pre-bundled data (ADR-019) inflates the SSR by ~80 KB today.
   At 1000+ entities this becomes significant. The same
@@ -611,12 +611,12 @@ before deep-refactoring.
 ### Prerequisites before promoting to roadmap
 
 1. Pick the bottom-nav library (Base UI doesn't ship a Tab Bar
-   primitive — could be a custom 80-line component, or pull in
+   primitive: could be a custom 80-line component, or pull in
    `vaul` / `@radix-ui/react-tabs` etc.).
-2. Decide what "mobile" means concretely — Tailwind's `md`
+2. Decide what "mobile" means concretely: Tailwind's `md`
    breakpoint (768px), or detect by pointer-coarse + max-width
    together (catches small-screen-mouse vs large-screen-touch).
-3. Budget for usability testing on real phones — at least
+3. Budget for usability testing on real phones: at least
    one round with the maintainer on an iPhone + an Android
    mid-range before opening to contributors.
 
@@ -709,7 +709,7 @@ data model.
 
 Opt-in account (post-launch, post-DB-introduction) representing
 the reader as a fictional pirate captain with a bounty computed
-from their contribution stats. Light gamification — bounty
+from their contribution stats. Light gamification: bounty
 increases per merged PR, per reviewed entity, per added image.
 Avoids leveling/XP fatigue.
 
@@ -753,13 +753,13 @@ pattern.
 A native or wrapped-PWA mobile app with push notifications on new
 chapter / episode publication. Deferred to Phase 9+ at earliest.
 
-## 2026-06-14 — maintainer vision drop (parked pending their own ADRs)
+## 2026-06-14: maintainer vision drop (parked pending their own ADRs)
 
 - **SEO / visibility programme** for the public reading app: prerendered
   entity pages, structured data (schema.org), sitemaps per progression-safe
   surface, canonical URLs (slugs already stable), i18n hreflang.
 - **Streaming-platform partnerships / affiliate links**: RESOLVED into
-  ADR-089 (2026-08-08) — architecture fixed (canonical URLs in `/data`,
+  ADR-089 (2026-08-08): architecture fixed (canonical URLs in `/data`,
   render-time decoration from deploy config, `rel="sponsored nofollow"` +
   mandatory disclosure). Implementation stays gated on an actual signed
   program; any future PR starts from the ADR-089 contract.
@@ -767,7 +767,7 @@ chapter / episode publication. Deferred to Phase 9+ at earliest.
   fluid/responsive; reading-position cursor UX ("I'm at episode N /
   chapter M") as the first-run experience; manga↔anime cross-medium jump
   (adapted-by is in the data); per-medium coverage badges (manga / anime /
-  live-action / films / specials — entity types all exist since ADR-060..065).
+  live-action / films / specials: entity types all exist since ADR-060..065).
 - **Dashboard UX coherence pass 2 (W-F2)**: Button/Banner are adopted
   (audit 2026-06-14: 1 raw `<a>` left) but variant/size usage is scattered
   per surface; define per-context conventions (primary action per page,
@@ -780,7 +780,7 @@ characters but carry no source for that specific claim. Today the
 relation/entry-level `source` base qualifier covers "where does this
 info come from" for the WHOLE entry (and the qualifier sheet now always
 surfaces it). True per-item provenance (each believer cites its own
-chapter) would need qualifier-on-qualifier structures — a data-model
+chapter) would need qualifier-on-qualifier structures: a data-model
 extension (e.g. `believed_by: [{ target, source }]`). Park until a real
 editorial need shows up; needs its own ADR + migration if promoted.
 
@@ -811,8 +811,8 @@ légitimement le document racine, la mise en page et le 404.
 
 `since` est un `source_ref` qui affirme « à partir de cette source ».
 Quand on sait seulement qu'un personnage **était présent** au chapitre N
-sans qu'aucune case ne montre son arrivée — l'équipage de Rocks, Karoo
-chez les Chapeaux de Paille — écrire `since: manga-chapter:N` affirme
+sans qu'aucune case ne montre son arrivée : l'équipage de Rocks, Karoo
+chez les Chapeaux de Paille : écrire `since: manga-chapter:N` affirme
 une date d'arrivée qui n'est pas dans l'œuvre.
 
 `attested_by` ne couvre pas ce cas : il désigne une référence externe
@@ -820,7 +820,7 @@ une date d'arrivée qui n'est pas dans l'œuvre.
 
 Piste : un qualificateur de **précision** sur `since` (`exact` par
 défaut, `at_latest` sinon), plutôt qu'un second champ propre à
-`member-of` — toutes les propriétés historisées en bénéficieraient d'un
+`member-of` : toutes les propriétés historisées en bénéficieraient d'un
 coup. L'UI distingue alors « à bord depuis le ch. 6 » de « présent au
 ch. 130, arrivée inconnue ».
 
@@ -832,7 +832,7 @@ implémentation. Soulevé par les maquettes `design/v2`.
 Le panneau de contribution d'une page pauvre nomme les propriétés
 attendues sans valeur. Sans marqueur d'absence **délibérée**, il
 réclamera éternellement la date de naissance d'un personnage qu'Oda n'a
-jamais datée — et un contributeur finira par inventer une valeur pour
+jamais datée, et un contributeur finira par inventer une valeur pour
 faire taire l'alerte. C'est le pire résultat possible pour un wiki dont
 la promesse est la traçabilité.
 
@@ -854,8 +854,8 @@ l'épisode 92 » ne peut pas s'écrire aujourd'hui. ADR-122 retient le
 média le mieux documenté, ce qui est un choix par défaut, pas la
 vérité.
 
-`search_gates` a déjà la bonne forme — `(doc_id, source_type, ordinal)`,
-plusieurs lignes par document — et la recherche filtre déjà « visible
+`search_gates` a déjà la bonne forme : `(doc_id, source_type, ordinal)`,
+plusieurs lignes par document, et la recherche filtre déjà « visible
 ssi le curseur a dépassé TOUTES les ancres ». Faire passer la page
 d'entité sur cette même table ferait coïncider les deux filtrages, ce
 que le commentaire d'en-tête de `search.ts` annonce déjà comme
@@ -885,8 +885,8 @@ peut être réattribué à une autre entité (donc si l'unicité porte sur
 Demande du mainteneur (2026-09-09) : le site principal accepte un
 paramètre `?preview` et rend les données **en tenant compte des
 changements locaux non publiés** du dashboard. En mode preview, un
-widget flottant en bas à droite — le registre d'un badge d'extension,
-type bandeau « site de test » — annonce qu'on prévisualise des
+widget flottant en bas à droite : le registre d'un badge d'extension,
+type bandeau « site de test » : annonce qu'on prévisualise des
 changements en cours, liste les pages affectées **et les langues**, et
 permet de fermer la preview.
 
@@ -901,7 +901,7 @@ c'était un second moteur de rendu, pas un aperçu des brouillons.
 Les brouillons vivent dans **IndexedDB** (`apps/dashboard/src/form/use-draft.ts`),
 clé `dashboard.draft.v1.<entityId>`, valeur `{data, translations, savedAt,
 version}`, TTL 24 h, plus un `BroadcastChannel` pour la synchro entre
-onglets. `listDrafts()` rend déjà `{entityId, savedAt}` — de quoi
+onglets. `listDrafts()` rend déjà `{entityId, savedAt}` : de quoi
 alimenter « les pages affectées » sans rien inventer.
 
 **IndexedDB est cloisonné par ORIGINE.** Le dashboard est servi depuis
@@ -912,30 +912,30 @@ morte avant d'être écrite. C'est la première chose à trancher.
 
 Trois transports possibles :
 
-1. **`postMessage` entre onglets** — le dashboard ouvre le site et lui
+1. **`postMessage` entre onglets** : le dashboard ouvre le site et lui
    passe le brouillon avec une origine cible explicite ; le site le
    garde en `sessionStorage` (sa propre origine). Aucun changement
    d'infra, aucun état serveur, rien ne sort du navigateur. Le moins
    cher qui soit correct.
-2. **Une seule origine** (site + `/admin`) — IndexedDB devient partagé
+2. **Une seule origine** (site + `/admin`) : IndexedDB devient partagé
    et tout devient trivial. Mais ça touche la config Vercel, que
    `CLAUDE.md` interdit de merger sans revue humaine (leçon #23).
-3. **Brouillons côté serveur** — le plus utile à terme (ils
+3. **Brouillons côté serveur** : le plus utile à terme (ils
    survivraient à un changement de machine, les deux apps les liraient),
    le plus gros chantier.
 
 ### La seconde décision : comment rendre l'aperçu
 
 `CLAUDE.md` : « Never write code that mutates SQLite at runtime ». Un
-aperçu doit donc **shadower une lecture**, pas muter la base — la
+aperçu doit donc **shadower une lecture**, pas muter la base : la
 distinction mérite d'être écrite noir sur blanc dans l'ADR.
 
 Le seul dessin qui tienne la promesse « même logique » est un **overlay
 de lecture à portée requête** : une couche qui substitue les
 `data`/`translations` du brouillon pour cette entité juste avant que
 `buildEntityView` construise ses vues. Un seul moteur de rendu, une
-seule grille anti-spoil, un seul jeu de view models. L'alternative — un
-chemin de rendu séparé pour l'aperçu — est exactement ce que faisait
+seule grille anti-spoil, un seul jeu de view models. L'alternative: un
+chemin de rendu séparé pour l'aperçu : est exactement ce que faisait
 `apps/preview`, et elle rediverge.
 
 Le seam à ouvrir est dans `apps/web/server/views.ts` et `server/db.ts`.

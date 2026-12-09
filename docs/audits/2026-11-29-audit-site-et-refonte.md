@@ -278,7 +278,7 @@ Le langage d'interaction est cohérent mais trop discret sur les cartes et trop 
 
 Le site parle bien, mais il a les tics qu'on attribue à une IA. Compté dans le HTML de 8 pages et dans `apps/web/src/lib/chrome.ts`.
 
-- **Tirets cadratins (—).** 26 dans les textes d'interface (13 par langue), plus les titres de page et deux libellés d'accessibilité, de 1 à 4 par page. Exemples : « les titres restent masqués — seul ce qui est paru est affiché », « les titres, non — ils racontent », « Ces données sont libres — », « GitHub — Contribuer », « Cette page n'existe pas — ou n'a pas encore été consignée ». Tous se récrivent en deux phrases ou avec deux-points. Le socle demande un contrôle automatique (THI-2040).
+- **Tirets cadratins (`—`).** 26 dans les textes d'interface (13 par langue), plus les titres de page et deux libellés d'accessibilité, de 1 à 4 par page. Exemples : « les titres restent masqués — seul ce qui est paru est affiché », « les titres, non — ils racontent », « Ces données sont libres — », « GitHub — Contribuer », « Cette page n'existe pas — ou n'a pas encore été consignée ». Tous se récrivent en deux phrases ou avec deux-points. Le socle demande un contrôle automatique (THI-2040).
 - **Titres de page avec le tiret** : « Monkey D. Luffy — One Piece Wiki ». Une barre ou un tiret court suffit.
 - **Formules à effet.** « Lis sans te faire spoiler. », « ils racontent », « nommées, pas devinées », « Aucune page, aucune recherche, aucune illustration ne te montrera la suite » : la triade et l'antithèse courte sont les deux figures les plus repérées comme « écrites par une IA ».
 - **Petites capitales espacées** : 17 étiquettes par fiche (voir la grille unslop).

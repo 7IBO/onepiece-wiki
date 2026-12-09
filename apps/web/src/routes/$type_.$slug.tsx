@@ -104,7 +104,7 @@ export const Route = createFileRoute('/$type_/$slug')({
     return view;
   },
   head: ({ loaderData }) => ({
-    meta: [{ title: `${loaderData?.name ?? 'Entry'} — One Piece Wiki` }],
+    meta: [{ title: `${loaderData?.name ?? 'Entry'} · One Piece Wiki` }],
   }),
   component: EntityPage,
 });

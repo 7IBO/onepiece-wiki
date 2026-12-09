@@ -162,15 +162,15 @@ The checkboxes are filled by CI.
 
 Standard labels:
 
-- `edit` — content edit
-- `new-entity` — creates a new entity
-- `via-dashboard` — submitted via the editing UI
-- `vocabulary` — adds/edits a vocabulary value
-- `schema-additive` — schema change that is rétro-compatible (safe)
-- `schema-breaking` — schema change with migration (gated)
-- `narrative` — touches narrative files
-- `translation` — touches translation files
-- `bot:claude-code` — opened by Claude Code (when relevant)
+- `edit`: content edit
+- `new-entity`: creates a new entity
+- `via-dashboard`: submitted via the editing UI
+- `vocabulary`: adds/edits a vocabulary value
+- `schema-additive` : schema change that is rétro-compatible (safe)
+- `schema-breaking`: schema change with migration (gated)
+- `narrative`: touches narrative files
+- `translation`: touches translation files
+- `bot:claude-code`: opened by Claude Code (when relevant)
 
 Labels are applied at PR creation by the dashboard.
 
@@ -282,7 +282,7 @@ auto-merge (squash) on any dashboard PR whose co-author appears in the
 `AUTO_MERGE_ADMINS` repo secret.
 
 Once auto-merge is enabled, GitHub merges the PR automatically the
-moment CI passes — so the maintainer's edit lands on `main` within ~30
+moment CI passes, so the maintainer's edit lands on `main` within ~30
 seconds of clicking Save in the dashboard, without ever leaving the
 dashboard.
 
@@ -310,7 +310,7 @@ The workflow only auto-merges when **all** of:
 - the PR is not a draft, AND
 - at least one commit has a `Co-authored-by:` trailer whose login is
   in `AUTO_MERGE_ADMINS`, AND
-- CI eventually passes (enforced by branch protection — without it,
+- CI eventually passes (enforced by branch protection: without it,
   GitHub's auto-merge will fire as soon as merge is possible).
 
 External contributors editing via fork get the normal manual review

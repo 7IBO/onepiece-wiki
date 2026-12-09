@@ -9,17 +9,17 @@
 // Additionally, you should also exclude this file from your linter and/or formatter to prevent it from being checked or modified.
 
 import { Route as rootRouteImport } from './routes/__root'
-import { Route as SearchRouteImport } from './routes/search'
-import { Route as TypeRouteImport } from './routes/$type'
 import { Route as IndexRouteImport } from './routes/index'
-import { Route as TTypeRouteImport } from './routes/t.$type'
+import { Route as TypeRouteImport } from './routes/$type'
+import { Route as SearchRouteImport } from './routes/search'
 import { Route as TypeSlugRouteImport } from './routes/$type_.$slug'
-import { Route as ETypeSlugRouteImport } from './routes/e.$type.$slug'
+import { Route as TTypeRouteImport } from './routes/t.$type'
 import { Route as TypeSlugSectionRouteImport } from './routes/$type_.$slug_.$section'
+import { Route as ETypeSlugRouteImport } from './routes/e.$type.$slug'
 
-const SearchRoute = SearchRouteImport.update({
-  id: '/search',
-  path: '/search',
+const IndexRoute = IndexRouteImport.update({
+  id: '/',
+  path: '/',
   getParentRoute: () => rootRouteImport,
 } as any)
 const TypeRoute = TypeRouteImport.update({
@@ -27,14 +27,9 @@ const TypeRoute = TypeRouteImport.update({
   path: '/$type',
   getParentRoute: () => rootRouteImport,
 } as any)
-const IndexRoute = IndexRouteImport.update({
-  id: '/',
-  path: '/',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const TTypeRoute = TTypeRouteImport.update({
-  id: '/t/$type',
-  path: '/t/$type',
+const SearchRoute = SearchRouteImport.update({
+  id: '/search',
+  path: '/search',
   getParentRoute: () => rootRouteImport,
 } as any)
 const TypeSlugRoute = TypeSlugRouteImport.update({
@@ -42,14 +37,19 @@ const TypeSlugRoute = TypeSlugRouteImport.update({
   path: '/$type/$slug',
   getParentRoute: () => rootRouteImport,
 } as any)
-const ETypeSlugRoute = ETypeSlugRouteImport.update({
-  id: '/e/$type/$slug',
-  path: '/e/$type/$slug',
+const TTypeRoute = TTypeRouteImport.update({
+  id: '/t/$type',
+  path: '/t/$type',
   getParentRoute: () => rootRouteImport,
 } as any)
 const TypeSlugSectionRoute = TypeSlugSectionRouteImport.update({
   id: '/$type_/$slug_/$section',
   path: '/$type/$slug/$section',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ETypeSlugRoute = ETypeSlugRouteImport.update({
+  id: '/e/$type/$slug',
+  path: '/e/$type/$slug',
   getParentRoute: () => rootRouteImport,
 } as any)
 
@@ -123,11 +123,11 @@ export interface RootRouteChildren {
 
 declare module '@tanstack/react-router' {
   interface FileRoutesByPath {
-    '/search': {
-      id: '/search'
-      path: '/search'
-      fullPath: '/search'
-      preLoaderRoute: typeof SearchRouteImport
+    '/': {
+      id: '/'
+      path: '/'
+      fullPath: '/'
+      preLoaderRoute: typeof IndexRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/$type': {
@@ -137,18 +137,11 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof TypeRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/': {
-      id: '/'
-      path: '/'
-      fullPath: '/'
-      preLoaderRoute: typeof IndexRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/t/$type': {
-      id: '/t/$type'
-      path: '/t/$type'
-      fullPath: '/t/$type'
-      preLoaderRoute: typeof TTypeRouteImport
+    '/search': {
+      id: '/search'
+      path: '/search'
+      fullPath: '/search'
+      preLoaderRoute: typeof SearchRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/$type_/$slug': {
@@ -158,11 +151,11 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof TypeSlugRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/e/$type/$slug': {
-      id: '/e/$type/$slug'
-      path: '/e/$type/$slug'
-      fullPath: '/e/$type/$slug'
-      preLoaderRoute: typeof ETypeSlugRouteImport
+    '/t/$type': {
+      id: '/t/$type'
+      path: '/t/$type'
+      fullPath: '/t/$type'
+      preLoaderRoute: typeof TTypeRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/$type_/$slug_/$section': {
@@ -170,6 +163,13 @@ declare module '@tanstack/react-router' {
       path: '/$type/$slug/$section'
       fullPath: '/$type/$slug/$section'
       preLoaderRoute: typeof TypeSlugSectionRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/e/$type/$slug': {
+      id: '/e/$type/$slug'
+      path: '/e/$type/$slug'
+      fullPath: '/e/$type/$slug'
+      preLoaderRoute: typeof ETypeSlugRouteImport
       parentRoute: typeof rootRouteImport
     }
   }

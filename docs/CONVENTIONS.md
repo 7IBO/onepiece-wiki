@@ -8,7 +8,7 @@ here are non-negotiable.
 
 ### IDs
 
-- Format: `<entity-type>:<slug>` — and the `<slug>` half **is** the
+- Format: `<entity-type>:<slug>`, and the `<slug>` half **is** the
   entity's `slug` field, not a shorter nickname (ADR-126). `id` and
   `type + slug` must be derivable from one another in both directions.
 - Always kebab-case
@@ -22,7 +22,7 @@ Examples: `character:monkey-d-luffy`, `devil-fruit:gomu-gomu-no-mi`,
 For sources with intrinsic numeric ordering (chapters, episodes, volumes),
 the slug **is** the number: id `manga-chapter:1044`, slug `1044`, URL
 `/manga-chapter/1044`. Not `manga-chapter:nika-reveal`, and no longer
-`chapter-1044` — the id is what the anti-spoiler gate reads (ADR-125),
+`chapter-1044`: the id is what the anti-spoiler gate reads (ADR-125),
 so the slug follows it rather than the other way round.
 
 ### Slugs
@@ -31,7 +31,7 @@ so the slug follows it rather than the other way round.
 - English only
 - Maximum 60 characters
 - No special characters other than `-`
-- **No parenthesised data** — see below
+- **No parenthesised data**: see below
 - Should match the most widely-used name in the English-speaking community
 
 Examples: `monkey-d-luffy`, `gomu-gomu-no-mi` (not `gum-gum-fruit`,
@@ -40,7 +40,7 @@ Examples: `monkey-d-luffy`, `gomu-gomu-no-mi` (not `gum-gum-fruit`,
 #### No parenthesised data (ADR-124)
 
 A parenthesis in a source name never carries the identity of the thing;
-it carries a qualifier — an edition (`Belle-Mère (VIZ Media)`), a
+it carries a qualifier: an edition (`Belle-Mère (VIZ Media)`), a
 disambiguator (`Zeus (Homies)`), a precision (`Mr. 3 (Galdino)`). It is
 stripped from the slug, and only from the slug: the DISPLAY name keeps
 what the source writes.
@@ -48,7 +48,7 @@ what the source writes.
     Mr. 3 (Galdino)   → id character:mr-3,      name "Mr. 3 (Galdino)"
     Belle-Mère (VIZ)  → id character:belle-mere
 
-Enforced in ONE place — `packages/importers/src/slug.ts`, the single
+Enforced in ONE place: `packages/importers/src/slug.ts`, the single
 `slugify` every id passes through. Two source pages that differ only by
 their parenthesis therefore collapse onto one slug; `import:fandom
 crawl` refuses the second and names the page that took the id, rather
@@ -120,7 +120,7 @@ re-case them when crossing into TypeScript code.
 vocabulary IDs like `blood-types`; vocabulary values like `A_plus`,
 `confirmed`, `believed_by_world`. They are chosen by schema authors
 in `/data/schemas/`. Renaming them would mean renaming user data and
-would break PRs, search indexes, and external integrations — so they
+would break PRs, search indexes, and external integrations, so they
 stay as-is on every surface.
 
 Concrete examples:
@@ -155,8 +155,8 @@ exactly **one location**: the SDK's row mappers
 `packages/sdk/src/client.ts`). Nowhere else in the codebase should
 this conversion happen.
 
-The full design for the future public REST API — request shape,
-anti-spoiler enforcement, versioning, wire-format adapters — lives
+The full design for the future public REST API: request shape,
+anti-spoiler enforcement, versioning, wire-format adapters: lives
 in `/docs/PUBLIC_API_DESIGN.md`. The architectural decision is
 recorded as ADR-025 in `/docs/DECISIONS.md`.
 
@@ -355,11 +355,9 @@ Required for non-trivial commits. Explain **why**, not what.
 ## Branches
 
 - `main` is always green
-- Feature branches: `feat/<scope>/<slug>` (e.g.
-  `feat/dashboard/entity-ref-input`)
-- Fix branches: `fix/<scope>/<slug>`
+- A change made in a thread: the `gitBranchName` of its Linear issue
+  (CLAUDE.md, « Working here »)
 - Data branches (from dashboard PRs): `edit/<entity-id>/<short-hash>`
-- Schema branches: `schema/<change-summary>`
 
 ## Pull requests
 
@@ -408,8 +406,8 @@ description.
 
 - ≥1 approver for regular PRs
 - ≥2 approvers for `schema-breaking` PRs
-- Self-merge allowed for `docs` PRs after CI passes (phase 1, admin-only
-  team)
+- Every merge to `main` is deployed by Vercel, so a thread merges only on
+  Thibault's written word, docs included (CLAUDE.md, « Working here »)
 
 ## Linting
 
@@ -424,14 +422,53 @@ Notable rules:
 - Enforce import order
 - Forbid relative imports that traverse more than one directory up
 
+## Shared checks
+
+The checks every app of the maintainer runs, copied from 7IBO/socle
+(`outils/scripts`, commit `5b07039`, 2026-12-01) and adapted in the head
+of each script. Each one runs alone (`bun run check:<name>`) and in the
+CI job's "Shared checks" step.
+
+- **`check:ids`**: no Linear issue id in a file or a path, and no pull
+  request or issue number in code. Ids live in Linear, the branch and the
+  PR; a comment says the reason in words. The docs may cite a PR.
+- **`check:dashes`**: no long dash used as a pause in the Markdown files.
+  A sentence takes a colon, a comma, a period or parentheses. Quotes, code
+  spans and fenced blocks are not read; an en dash between two numbers is
+  a range and stays. React Doctor's vendored skill and the wiki's content
+  under `data/` keep their own text.
+- **`check:copy`**: no hype word, filler adverb, stock phrase, emoji or
+  pause dash in the public wiki's texts (`apps/web` components, routes
+  and `lib/chrome.ts`). The docs come later, once their filler adverbs
+  are cut.
+- **`check:quality`**: a file under 600 lines (1,000 for a test), a
+  comment block under 12 lines, no block of 10 lines copied twice
+  (jscpd). What was already over is listed in
+  `scripts/quality-baseline.json` with a ceiling: it may shrink, never
+  grow. `bun scripts/check-quality.ts --update` lowers the entries of the
+  files a branch changed.
+- **`scripts/commit-message.ts`**, in the `commit-msg` hook next to
+  commitlint: no credit to an AI assistant, no pause dash, a blank line
+  after the header. In CI it checks the branch (a Linear `gitBranchName`,
+  or a branch the dashboard or the import workflows open, a contributor's
+  fork being exempt), and the title, body and commits of the PR. The
+  robots' and the forks' PRs are checked for credits only: they quote
+  data. CI does not check the title as a Conventional
+  header: `pr-area-label.yml` prefixes it with `[DEV]` or `[DATA]`, and the
+  squash title is given by hand without that prefix.
+
+React Doctor no longer runs as a second CI job (one job per PR, to keep
+the shared minutes): run `bun run doctor` in the session before a PR that
+touches React code (the `react-doctor` skill).
+
 ## Formatting
 
 `dprint` runs on every commit via lefthook and is checked in CI (`oxfmt`
-remains under consideration for when it stabilises — see CLAUDE.md).
+remains under consideration for when it stabilises: see CLAUDE.md).
 Configuration in `dprint.json` at the root; the WASM plugins are pinned as
 npm devDependencies (`@dprint/typescript` et al.) so CI and offline
 environments never fetch from plugins.dprint.dev. Always run it through
-`bun run format` — a globally-installed `dprint` CLI of a different
+`bun run format`: a globally-installed `dprint` CLI of a different
 version corrupts the plugin cache.
 
 Width: 100 columns. Semicolons: yes. Quotes: single. Trailing commas: all
@@ -447,11 +484,11 @@ spec does not enforce.
 - **Omit fields equal to their schema default.** A field whose value
   matches the Zod default for that property MUST NOT appear in the entity
   JSON. The most common cases:
-  - `"slug_history": []` — omit; the default is `[]`.
-  - `"epistemic_status": "true"` — omit on any property entry or relation
+  - `"slug_history": []`: omit; the default is `[]`.
+  - `"epistemic_status": "true"`: omit on any property entry or relation
     qualifier; the default is `"true"`.
-  - `"assisted_by"` — omit when absent (human-entered values).
-  - `"review_status": "reviewed"` — omit; the default is `"reviewed"`.
+  - `"assisted_by"`: omit when absent (human-entered values).
+  - `"review_status": "reviewed"`: omit; the default is `"reviewed"`.
   - Any property-type-declared qualifier with a `default` value matching
     the entry (e.g. `"loyalty_status": "member"` on a `member-of`
     relation).
@@ -461,7 +498,7 @@ spec does not enforce.
   with default-equal fields fails CI.
 - **Rationale.** Diffs stay minimal and readable. When a default changes
   in a schema migration, only the entities that _actively_ override it
-  show up in the diff — making review of behaviour changes possible.
+  show up in the diff: making review of behaviour changes possible.
 
 ## Testing
 
@@ -548,7 +585,7 @@ follow-up; new code follows them immediately.
 - **One primary action per view** (`variant='default'`): the action
   that advances the flow (Save, Approve & merge, New). Everything
   else is `outline` (secondary), `ghost` (navigation/inline), or
-  `outline + text-destructive` (destructive — Reject, Remove).
+  `outline + text-destructive` (destructive: Reject, Remove).
 - **Destructive actions** never use `variant='default'`; confirmation
   is required only when the action is not recoverable via GitHub
   (closing a PR is recoverable → no confirm; deleting staged R2
@@ -562,18 +599,18 @@ follow-up; new code follows them immediately.
 - **Loading**: skeletons (`<Skeleton>`) for page resources (never
   spinners); button-level busy state = disabled + label swap
   ("Working…" pattern).
-- **Links**: `<Button render={<Link/>}>` / `render={<a/>}` — never a
+- **Links**: `<Button render={<Link/>}>` / `render={<a/>}`, never a
   raw styled `<a>`/`<button>` (`__root` nav is the audited exception
   until its dedicated pass).
 
 ### Layout, borders & responsive (added 2026-08-07, redesign audit)
 
 - **Layout tokens**: `--header-h` (styles.css) is the single source of
-  truth for the header height — every sticky offset (`top-[var(--header-h)]`,
+  truth for the header height: every sticky offset (`top-[var(--header-h)]`,
   save bars) derives from it; never hardcode a pixel offset.
   `--page-px` is the mobile page gutter; the `bleed` utility cancels it.
 - **Mobile is full-bleed** (< `sm`): top-level cards, lists and tables
-  span edge-to-edge — no side borders, no radius, hairline `border-y`
+  span edge-to-edge: no side borders, no radius, hairline `border-y`
   separators only. Use `<Card bleed>` / the `bleed` utility. From `sm:`
   up, surfaces go back to boxed (`rounded-lg`+stroke). Never nest a
   `bleed` surface inside another padded container.
@@ -582,7 +619,7 @@ follow-up; new code follows them immediately.
   inside a bordered box don't add their own boxes (chips/ghost instead).
   If a surface needs a second nested stroke, restructure it.
 - **Breakpoints**: design mobile-first with `sm` (640) and `lg` (1024)
-  as the two structural switches — `lg` is where the sidebar appears
+  as the two structural switches: `lg` is where the sidebar appears
   and the BottomNav disappears, so _desktop-only chrome is `lg:`-gated,
   not `sm:`-gated_ (the 640–1024 tablet band uses the mobile nav).
 - **One nav system per breakpoint**: below `lg` the BottomNav is the
@@ -592,7 +629,7 @@ follow-up; new code follows them immediately.
 - **Typography floor**: 12px (`text-xs`) minimum for any readable text;
   form controls are ≥16px below `sm` (`text-base sm:text-xs`) so iOS
   Safari never focus-zooms. `text-[10px]`/`text-[9px]` are forbidden.
-- **Focus & invalid**: one recipe kit-wide —
+- **Focus & invalid**: one recipe kit-wide,
   `focus-visible:border-ring focus-visible:ring-2 ring-ring/40` and
   `aria-invalid:border-destructive aria-invalid:ring-destructive/40`.
   Components never invent their own.
@@ -601,15 +638,15 @@ follow-up; new code follows them immediately.
 
 Every property row in a form or list communicates exactly one of:
 
-| State               | Signal                                             |
-| ------------------- | -------------------------------------------------- |
-| filled              | value shown, muted ✓ in nav                        |
-| empty (optional)    | hollow marker, muted                               |
-| empty (recommended) | hollow **amber** marker + "recommended" chip       |
-| defaulted (omitted) | value shown with a subtle "default" tag — the JSON |
-|                     | omits it (format:data strips defaults); editors    |
-|                     | must not "fix" it                                  |
-| invalid             | destructive border/ring + inline message           |
+| State               | Signal                                            |
+| ------------------- | ------------------------------------------------- |
+| filled              | value shown, muted ✓ in nav                       |
+| empty (optional)    | hollow marker, muted                              |
+| empty (recommended) | hollow **amber** marker + "recommended" chip      |
+| defaulted (omitted) | value shown with a subtle "default" tag: the JSON |
+|                     | omits it (format:data strips defaults); editors   |
+|                     | must not "fix" it                                 |
+| invalid             | destructive border/ring + inline message          |
 
 Epistemic/review badges are orthogonal to these states and render as
 chips on the value, never as row states.

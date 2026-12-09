@@ -13,15 +13,15 @@ bun run build:db
 
 (`bun run build:data` is the historical alias and runs the same CLI;
 `build:db` goes through the Turborepo task of the same name, which is
-uncached — the artifact is disposable and written outside the package
+uncached: the artifact is disposable and written outside the package
 directory.)
 
 This runs `packages/db-builder` against `/data`. Output:
 
-- `/dist/onepiece.db` — SQLite, read-only at runtime (the search index
+- `/dist/onepiece.db`: SQLite, read-only at runtime (the search index
   is inside it: ADR-108 replaced the planned Pagefind sidecar)
-- `/dist/manifest.json` — build metadata (commit hash, date, counts)
-- `/dist/translations/` — per-locale resolved string bundles (optional
+- `/dist/manifest.json`: build metadata (commit hash, date, counts)
+- `/dist/translations/`: per-locale resolved string bundles (optional
   optimization)
 
 ## Pipeline stages
@@ -76,14 +76,14 @@ carries both. Materialized inverse rows carry:
 - `label` = the relation type's localized **`inverse`** labels
   (stored rows carry the `active` labels), as a sorted
   `locale → string` JSON object
-- every qualifier and axis mirrored from the stored edge — including
+- every qualifier and axis mirrored from the stored edge: including
   the epistemic base qualifiers (ADR-037: a hidden link is equally
   hidden in both directions)
 
 **Dedup invariant**: when the opposite direction is itself stored in
 the JSON (known double-stored symmetric edges, e.g. the three
 `family-of` pairs ace↔luffy / ace↔sabo / luffy↔sabo), no inverse is
-materialized for either side — the two stored rows already cover both
+materialized for either side: the two stored rows already cover both
 directions, and the artifact never contains two rows for the same
 (type, source, target) unless the source JSON does.
 
@@ -130,7 +130,7 @@ Build a reachability map across sources:
 
 ### 9. Search index (ADR-108)
 
-Build the SQLite search index — **inside the artifact, at build time**.
+Build the SQLite search index: **inside the artifact, at build time**.
 Nothing about search is computed at request time: SQLite is derived and
 disposable, and CLAUDE.md forbids mutating it at runtime.
 
@@ -139,32 +139,32 @@ the resolved translations and emits three tables plus an FTS5 index
 (§ 10 below for the DDL). It is **fully schema-driven**:
 
 - a property is indexed **iff its property type declares
-  `value_type: "i18n_key"`** — i.e. iff its values are localizable
+  `value_type: "i18n_key"`**: i.e. iff its values are localizable
   text. Numbers, enums, dates and refs are not text and are not
   indexed. No property id appears anywhere in the builder.
 - a value is classified **`name` iff its property type declares
   `romanizable: true`**. That flag exists (ADR-095) to mark "name-like
-  values (`name`, `epithet`, `title_key`) — never free text", which is
+  values (`name`, `epithet`, `title_key`): never free text", which is
   exactly the distinction ranking needs. Any other localizable value is
   `text`; the entity's slug is indexed as `slug`.
 - display-name priority (`name_rank`) comes from the entity's
   `canonical_name_key`, then from the entity type's
-  `display_name_properties` — mirroring `resolveEntityName` in the
+  `display_name_properties`: mirroring `resolveEntityName` in the
   reader app.
 - **only the UI locales (`en`, `fr`) are indexed.** `ja` / `ja-latn`
   are DATA locales (ADR-095): dashboard-only, never surfaced in the
-  public UI — and a search hit IS a surfacing, since it is the reason a
+  public UI, and a search hit IS a surfacing, since it is the reason a
   row appears. They stay in the `translations` table. A locale whose
   value is byte-identical (after folding) to one already emitted for
   the same entry is skipped: cross-locale matching already covers it.
 - `actual_value` (the concealed truth behind a believed value) is
-  **never** indexed — it would make a reveal findable before the reveal.
+  **never** indexed: it would make a reveal findable before the reveal.
 
 **Spoiler anchors are materialized, not computed at query time.** Every
 doc gets a row in `search_gates` for each numeric progression anchor
 that gates it: the entity's own id when it is a numbered source
 (`manga-chapter:1044`), its `first_appearance_source`, and the entry's
-own `since`. Per source type only the LATEST ordinal survives — a doc
+own `since`. Per source type only the LATEST ordinal survives: a doc
 is visible only once the reader has passed every one of its anchors.
 The builder does not know which source types are cursor axes; it emits
 every numeric anchor and the reader app (a presentation binding,
@@ -175,7 +175,7 @@ reader's fuzzy pass can score a query term against a document's best
 word rather than against the union of all its words. Folding
 (`normalizeSearchText`) and trigram slicing live in
 `packages/schemas/src/search-text.ts`, shared verbatim with the query
-side — a divergence between the two would silently stop matching.
+side: a divergence between the two would silently stop matching.
 
 Output is fully sorted and `doc_id`s are assigned in that order, so two
 builds of the same data are byte-identical.
@@ -335,7 +335,7 @@ above is illustrative.
 
 After the search rows are inserted, still inside the writer's
 transaction, the external-content index is built with
-`INSERT INTO search_fts(search_fts) VALUES('rebuild')` — so the
+`INSERT INTO search_fts(search_fts) VALUES('rebuild')`, so the
 artifact is never observable with a stale index.
 
 ### 11. Manifest

@@ -10,14 +10,14 @@ progression.
 
 The architecture optimizes for three properties, in order:
 
-1. **Correctness of the data model** — the model must be able to express
+1. **Correctness of the data model**: the model must be able to express
    facts as nuanced as "Sabo is alive (true), but believed dead by the world
    after chapter 956 (false belief), revealed alive to Luffy in chapter 731
    (private knowledge), and re-confirmed publicly in chapter 1054".
-2. **Maintainability** — schema-driven everything. No property name is
+2. **Maintainability**: schema-driven everything. No property name is
    hardcoded. Adding a new entity type or property never requires code
    changes in the dashboard.
-3. **Performance at read time** — the public app must feel instant, even with
+3. **Performance at read time**: the public app must feel instant, even with
    tens of thousands of entities and complex spoiler filters. This is
    achieved through aggressive build-time precomputation into SQLite.
 
@@ -230,11 +230,11 @@ ships incrementally through Phase 6; its **foundation skeleton** lives in
 Archives"), built on the same TanStack Start recipe as the dashboard
 (ADR-018/019) but with a distinct, dark-first editorial design (own
 Tailwind v4 `@theme` tokens in `src/styles.css`, Fraunces display serif +
-Inter body — no dashboard chrome reuse). Dev port: **4200**.
+Inter body, no dashboard chrome reuse). Dev port: **4200**.
 
 Data path (all reads, zero writes):
 
-- **`server/db.ts`** — prepared `bun:sqlite` statements over
+- **`server/db.ts`**: prepared `bun:sqlite` statements over
   `/dist/onepiece.db` (types with counts, entities by type, entity +
   properties + relations + translations + narratives). The app runs
   under Bun in dev (`bun --bun vite dev`) and prod
@@ -243,15 +243,15 @@ Data path (all reads, zero writes):
   directions from `source_entity_id` alone, thanks to the ADR-086
   materialized inverse rows, with per-direction display labels taken
   from the artifact's `label` column.
-- **`server/catalogue.ts`** — schema catalogue via schema-engine
+- **`server/catalogue.ts`**: schema catalogue via schema-engine
   (labels for entity types / properties / vocabularies / qualifier
   registry; never hardcoded), using the dashboard's dual sourcing:
   fs in dev, `import.meta.glob` in-memory bundle in prod.
-- **`server/views.ts`** — assembles display-ready view models
+- **`server/views.ts`**: assembles display-ready view models
   (localized names via the `translations` table, vocabulary labels,
   epistemic badges, `actual_value` reveals, narrative markdown).
   Components render only; no business logic client-side.
-- **`src/api.ts`** — TanStack Start server functions (`fetchHome`,
+- **`src/api.ts`**: TanStack Start server functions (`fetchHome`,
   `fetchTypeList`, `fetchEntity`) called from route loaders.
 
 Routes: `/` (types grouped by `ui_hint.group` + counts), `/t/<type>`
@@ -270,8 +270,8 @@ SEO/SSG, the spoiler cursor, search, and per-type templates
 
 - **Vercel** hosts both apps (`apps/dashboard`, `apps/web`).
 - **Cloudflare R2** holds the image bucket, fronted by Cloudflare's CDN.
-- **GitHub Actions** runs CI: lint, typecheck, test, build, and on `main`
-  triggers a Vercel deployment.
+- **GitHub Actions** runs CI on pull requests: lint, typecheck, test,
+  build. Vercel builds `main` itself at every push.
 - **The SQLite artifact** is built either at deploy time (Vercel build) or
   in CI and committed to a release. The exact strategy is documented in
   `/docs/BUILD_PIPELINE.md`.
@@ -310,8 +310,8 @@ no code changes:
 
 - Add `/data/universes/naruto/`
 - Put that universe's **own** schema types in
-  `/data/universes/naruto/schemas/{entity-types,property-types,relation-types,vocabulary}/`
-  — the loader auto-scopes a folder's files to its universe (ADR-036). The
+  `/data/universes/naruto/schemas/{entity-types,property-types,relation-types,vocabulary}/`:
+  the loader auto-scopes a folder's files to its universe (ADR-036). The
   **shared core** in `/data/schemas/**` is universal and inherited by every
   universe: `image`, the media / narrative container types (`manga-chapter`,
   `anime-episode`, `film`, `arc`, `saga`, `event`), `person`, generic property
