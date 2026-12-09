@@ -27,6 +27,8 @@ interface View {
   readonly banner?: boolean;
   /** Open an overlay before the capture; captures the first screen only. */
   readonly open?: 'progress' | 'search';
+  /** HTTP status the view must answer; 200 when absent. */
+  readonly status?: number;
 }
 
 const VIEWS: readonly View[] = [
@@ -75,8 +77,8 @@ const VIEWS: readonly View[] = [
   { id: 'search-results', path: '/search?q=luffy' },
   { id: 'search-empty-query', path: '/search?q=' },
   { id: 'search-no-result', path: '/search?q=zzqx' },
-  { id: 'not-found-type', path: '/nope' },
-  { id: 'not-found-entity', path: '/character/nope' },
+  { id: 'not-found-type', path: '/nope', status: 404 },
+  { id: 'not-found-entity', path: '/character/nope', status: 404 },
 ];
 
 const VIEWPORTS = [
@@ -102,61 +104,77 @@ async function main(): Promise<void> {
   mkdirSync(out, { recursive: true });
   const browser = await chromium.launch();
   const captured: Captured[] = [];
-  for (const viewport of VIEWPORTS) {
-    for (const view of VIEWS) {
-      const context = await browser.newContext({
-        viewport,
-        deviceScaleFactor: 1,
-        colorScheme: 'dark',
-      });
-      const cookies: { name: string; value: string; url: string; }[] = [
-        { name: 'web_locale', value: view.locale ?? 'fr', url: base },
-      ];
-      if (view.banner !== true) cookies.push({ name: 'web_progress_seen', value: '1', url: base });
-      if (view.chapter !== undefined) {
-        cookies.push({
-          name: 'web_progress',
-          value: encodeURIComponent(JSON.stringify({ manga: view.chapter })),
-          url: base,
+  const wrong: string[] = [];
+  try {
+    for (const viewport of VIEWPORTS) {
+      for (const view of VIEWS) {
+        const context = await browser.newContext({
+          viewport,
+          deviceScaleFactor: 1,
+          colorScheme: 'dark',
         });
+        const cookies: { name: string; value: string; url: string; }[] = [
+          { name: 'web_locale', value: view.locale ?? 'fr', url: base },
+        ];
+        if (view.banner !== true) {
+          cookies.push({ name: 'web_progress_seen', value: '1', url: base });
+        }
+        if (view.chapter !== undefined) {
+          cookies.push({
+            name: 'web_progress',
+            value: encodeURIComponent(JSON.stringify({ manga: view.chapter })),
+            url: base,
+          });
+        }
+        await context.addCookies(cookies);
+        const page = await context.newPage();
+        const response = await page.goto(base + view.path, { waitUntil: 'networkidle' });
+        await page.evaluate(async () => {
+          await document.fonts.ready;
+        });
+        if (view.open === 'progress') {
+          await page.locator('button[aria-haspopup="dialog"]').first().click();
+        } else if (view.open === 'search') {
+          await page.keyboard.press('Control+k');
+          await page.keyboard.type('luf', { delay: 50 });
+        }
+        await page.waitForTimeout(view.open === undefined ? 300 : 800);
+        const fullHeight = await page.evaluate(() => document.documentElement.scrollHeight);
+        const height = view.open === undefined
+          ? Math.min(fullHeight, MAX_HEIGHT[viewport.width] ?? fullHeight)
+          : viewport.height;
+        await page.screenshot({
+          path: `${out}/${view.id}-${viewport.width}.png`,
+          clip: { x: 0, y: 0, width: viewport.width, height },
+          fullPage: view.open === undefined,
+        });
+        captured.push({
+          id: view.id,
+          width: viewport.width,
+          path: view.path,
+          status: response?.status() ?? null,
+          fullHeight,
+          height,
+        });
+        const status = response?.status() ?? null;
+        if (status !== (view.status ?? 200)) {
+          wrong.push(`${view.path} at ${viewport.width} px answered ${String(status)}`);
+        }
+        await context.close();
       }
-      await context.addCookies(cookies);
-      const page = await context.newPage();
-      const response = await page.goto(base + view.path, { waitUntil: 'networkidle' });
-      await page.evaluate(async () => {
-        await document.fonts.ready;
-      });
-      if (view.open === 'progress') {
-        await page.locator('button[aria-haspopup="dialog"]').first().click();
-      } else if (view.open === 'search') {
-        await page.keyboard.press('Control+k');
-        await page.keyboard.type('luf', { delay: 50 });
-      }
-      await page.waitForTimeout(view.open === undefined ? 300 : 800);
-      const fullHeight = await page.evaluate(() => document.documentElement.scrollHeight);
-      const height = view.open === undefined
-        ? Math.min(fullHeight, MAX_HEIGHT[viewport.width] ?? fullHeight)
-        : viewport.height;
-      await page.screenshot({
-        path: `${out}/${view.id}-${viewport.width}.png`,
-        clip: { x: 0, y: 0, width: viewport.width, height },
-        fullPage: view.open === undefined,
-      });
-      captured.push({
-        id: view.id,
-        width: viewport.width,
-        path: view.path,
-        status: response?.status() ?? null,
-        fullHeight,
-        height,
-      });
-      await context.close();
     }
+  } finally {
+    await browser.close();
   }
-  await browser.close();
   writeFileSync(`${out}/meta.json`, `${JSON.stringify(captured, null, 1)}\n`);
   // oxlint-disable-next-line no-console
   console.log(`${captured.length} captures in ${out}`);
+  if (wrong.length > 0) {
+    // A wrong status means a stale build or a renamed slug: these captures are not the reference.
+    // oxlint-disable-next-line no-console
+    console.error(`Unexpected status:\n${wrong.join('\n')}`);
+    process.exitCode = 1;
+  }
 }
 
 await main();

@@ -8,12 +8,12 @@ This file covers `apps/web` only; the dashboard has no reference yet.
 
 ## Links
 
-| What                                         | Link                                                               |
-| -------------------------------------------- | ------------------------------------------------------------------ |
-| Design system                                | Not made yet: THI-2548 draws it from the code, from this reference |
-| Canvas « OnePiece.wiki, design » (reference) | https://claude.ai/artifact/NDpNAphyctSRDeoyNFh2k2                  |
-| Propositions                                 | Not made yet: opens with the first board (THI-2550)                |
-| Archives 2026                                | Not made yet                                                       |
+| What                                         | Link                                                   |
+| -------------------------------------------- | ------------------------------------------------------ |
+| Design system                                | Not made yet: drawn from the code, from this reference |
+| Canvas « OnePiece.wiki, design » (reference) | https://claude.ai/artifact/NDpNAphyctSRDeoyNFh2k2      |
+| Propositions                                 | Not made yet: opens with the first board               |
+| Archives 2026                                | Not made yet                                           |
 
 The reference canvas has five pages: Accueil et navigation, Listes,
 Fiches, Histoire (arcs, chapters, episodes), Recherche et erreurs. Each
@@ -92,10 +92,10 @@ dark only, so every capture is dark.
 
 | Page                                                            | Canvas page | Empty             | Few         | Many        | Incomplete | Loading | Error           | Position set     | 390 | 1280 |
 | --------------------------------------------------------------- | ----------- | ----------------- | ----------- | ----------- | ---------- | ------- | --------------- | ---------------- | --- | ---- |
-| Home                                                            | Accueil     | n/a               | n/a         | yes         | n/a        | n/a     | no              | yes              | yes | yes  |
+| Home                                                            | Accueil     | n/a               | n/a         | yes         | n/a        | n/a     | n/a             | yes              | yes | yes  |
 | Home, first visit                                               | Accueil     | n/a               | n/a         | yes         | n/a        | n/a     | n/a             | n/a              | yes | yes  |
-| Position dialog                                                 | Accueil     | yes               | n/a         | n/a         | n/a        | n/a     | no              | no               | yes | yes  |
-| Search palette                                                  | Accueil     | no                | yes         | no          | n/a        | no      | no              | no               | yes | yes  |
+| Position dialog                                                 | Accueil     | yes               | n/a         | n/a         | n/a        | n/a     | n/a             | no               | yes | yes  |
+| Search palette                                                  | Accueil     | no                | yes         | no          | n/a        | no      | n/a             | no               | yes | yes  |
 | Type list (10 types)                                            | Listes      | n/a               | yes (sagas) | yes         | n/a        | n/a     | n/a             | yes (characters) | yes | yes  |
 | Character sheet                                                 | Fiches      | n/a               | yes (Bit)   | yes (Luffy) | yes        | n/a     | n/a             | yes              | yes | yes  |
 | Character sub-pages                                             | Fiches      | no                | yes         | no          | n/a        | n/a     | n/a             | no               | yes | yes  |
@@ -114,7 +114,7 @@ Why « n/a »:
   shows no waiting state. The redesign adds one (REFONTE part 2,
   « Vitesse »), drawn on its boards.
 - Server error: no view triggers one without breaking the code. Seen on
-  09/12: `/sitemap.xml` answers 500 (THI-2477).
+  09/12: `/sitemap.xml` answers 500; the robots and sitemap fix is open.
 - Empty list: no entity type is empty in the data.
 - Both 404 views render the same page.
 
