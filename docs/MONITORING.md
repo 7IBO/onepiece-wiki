@@ -1,0 +1,94 @@
+# Monitoring
+
+What tells us the wiki is down, slow or failing, before a reader does.
+Two channels, as for every app of Thibault's (7IBO/socle,
+`ops/outils-communs.md`): **Better Stack** for what falls or goes silent,
+**the console** (console.7ibo.dev) for the errors. ADR-137.
+
+## 1. Probes (Better Stack)
+
+Settings of every probe: every 180 s, four regions (eu, us, as, au),
+confirmation 60 s, recovery 180 s, **timeout 30 s**, alert by e-mail.
+
+| Probe                                | URL                                              | Passes when                      |
+| ------------------------------------ | ------------------------------------------------ | -------------------------------- |
+| OnePiece.wiki · page d'accueil       | `https://onepiece.wiki/`                         | the page holds `Latest releases` |
+| OnePiece.wiki · santé (site et base) | `https://onepiece.wiki/api/health`               | the body holds `"ok":true`       |
+| OnePiece.wiki · fiche                | `https://onepiece.wiki/character/monkey-d-luffy` | the page holds `Monkey D. Luffy` |
+| OnePiece.wiki · dashboard            | `https://dashboard.one-piece.wiki/api/health`    | the body holds `"ok":true`       |
+
+The home page's keyword is `Latest releases`, not the title: the title is
+in the document shell and survives an error page, while the releases are
+read from the corpus. The home page is served in English to a client with
+no cookie and no `Accept-Language`, which is what a probe is.
+
+### Why the timeout matters
+
+Since 2 December 2026 the site's single function (`/__server`) has hung
+until Vercel's 300 s limit on 430 requests, on every kind of path
+(`/`, lists, entity pages, even `/robots.txt`): the whole process stops
+answering, not one page. No error is thrown, so nothing reaches the
+console; the probes see it as a timeout after 30 s, from four regions.
+
+## 2. Health routes
+
+- **Site**, `GET /api/health` (`apps/web/src/routes/api.health.ts`,
+  `apps/web/server/health.ts`): reads the highest chapter and episode
+  from the SQLite artifact. `200 {"ok":true,"chapters":…,"episodes":…,"ms":…}`
+  when the corpus answers with chapters, `503 {"ok":false,…}` otherwise.
+  `cache-control: no-store`, so each probe reaches a function.
+- **Dashboard**, `GET /api/health` (`apps/dashboard/server/server.ts`):
+  `ok` while the GitHub App config loaded, since without it no
+  contribution can be saved. It does not call GitHub.
+
+## 3. Errors to the console
+
+`@onepiece-wiki/console-errors` posts each error to
+`POST https://console.7ibo.dev/api/ingest/errors`, in the console's common
+format (7IBO/console `src/lib/ingest.ts`, the same body as Koleko's
+`lib/server/console-errors.ts`): `source`, `name`, `message`, `stack`
+(frames only), `route`, `method`, `version` (`VERCEL_GIT_COMMIT_SHA`),
+`environment` (`VERCEL_ENV`), `at`, `routeType`.
+
+What leaves names no one: never a full address, a cookie or an IP; the
+message, the route and the stack are scrubbed of e-mails, query strings,
+long tokens, runs of 6 digits or more and quoted values. A browser frame
+keeps its script path (`/assets/…`). 2.5 seconds, no retry, a given error
+(source, route, name, message with its numbers out) once a minute per
+copy of the server; an error object is sent once even if two layers see
+it.
+
+Where errors are caught:
+
+| Where                                        | What                                                               |
+| -------------------------------------------- | ------------------------------------------------------------------ |
+| `apps/web/src/start.ts`, function middleware | every server function that throws, in SSR and on client navigation |
+| `apps/web/src/start.ts`, request middleware  | what escapes a whole request                                       |
+| `apps/web/src/router.tsx`, `defaultOnCatch`  | a render error caught by the router's boundary, in the browser     |
+| `apps/web/src/lib/client-errors.ts`          | uncaught errors and rejections of the site's own scripts           |
+| `apps/dashboard/server/server.ts`            | an `/api/*` request that ends in the final 500                     |
+
+A thrown `redirect()` or `notFound()` is routing, not a failure, and is
+not sent. The browser holds no token: it posts to `POST /api/client-error`
+on the site, which checks the body (`clientErrorSchema`: four fields,
+size-capped, nothing else), scrubs it and sends it on with
+`source: "client"`. The relay always answers 204. A page sends at most five
+reports; errors from browser extensions are ignored.
+
+### The token
+
+`CONSOLE_INGEST_TOKEN`, in the Vercel projects `one-piece-wiki-v4-web`
+and `one-piece-wiki-v4-dashboard`, **Production only**: without it nothing
+leaves, so previews and local runs send nothing. The console holds the
+same value under its own variable for this app. Creating it is
+Thibault's gesture (THI-2547), never pasted in a thread or a ticket.
+
+To stop the sending: remove the variable from both projects and
+redeploy them, or take the console's variable out.
+
+## 4. Known gaps
+
+- A hang throws nothing: it is seen by the probes only (section 1).
+- The site's legal notice (THI-2040) says what the wiki keeps; error
+  reports name no one, but a sentence saying they go to the console
+  belongs there once it is live.

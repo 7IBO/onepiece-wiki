@@ -8161,6 +8161,48 @@ numéro.
   plutôt que d'y figurer sans intervalle ; les arcs d'anime (filler,
   cover story) n'appartiennent à aucune saga et sont absents des deux.
 
+## ADR-137 — Probes and errors leave by Better Stack and the console, from one shared package
+
+**Date**: 2026-12-09
+
+**Context**: The wiki had no probe and sent its errors nowhere. The
+deployment outage of 20 November stayed unseen for days, and since
+2 December the site's function hangs until Vercel's 300 s limit on 430
+requests, on every kind of path, with nobody told (THI-2539). Thibault's
+apps share two channels (7IBO/socle `ops/outils-communs.md`): Better
+Stack probes for what falls, the console 7ibo.dev for the errors, one
+token per app.
+
+**Options**:
+
+- A — Health routes on both apps, Better Stack probes on them and on
+  real pages, and a small workspace package `@onepiece-wiki/console-errors`
+  used by `apps/web` and `apps/dashboard` to post errors to the console.
+- B — The same, with the reporter copied into each app.
+- C — A hosted error tracker (Sentry, Better Stack errors) with its SDK.
+
+**Choice**: A.
+
+**Rationale**: the console is where Thibault reads every app's errors;
+a second tracker would be a third channel. The wiki and its dashboard are
+one app with one token, and the rule "logic lives in `/packages`" puts
+the shared code in a package rather than two copies. The body is the
+console's common format, as Koleko sends it, so the console needs no
+change. The package has no dependency but Zod.
+
+**Consequences**:
+
+- `GET /api/health` on the site reads the SQLite artifact; on the
+  dashboard it reports whether the GitHub App config loaded.
+- Errors are caught by a function and a request middleware
+  (`apps/web/src/start.ts`), the router's `defaultOnCatch` and window
+  listeners in the browser, and the dashboard's final 500. The browser
+  posts to a relay, `POST /api/client-error`, which validates, scrubs and
+  sends on; it always answers 204.
+- Nothing leaves without `CONSOLE_INGEST_TOKEN` (THI-2547, Thibault's).
+- A hang throws nothing: only the probes' 30 s timeout sees it.
+- Full detail in `/docs/MONITORING.md`.
+
 ## Template for new entries
 
 ```
