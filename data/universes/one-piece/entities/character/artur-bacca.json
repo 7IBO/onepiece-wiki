@@ -17,5 +17,14 @@
       }
     ]
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "resides-in",
+      "target": "location:swallow-island"
+    },
+    {
+      "type": "ate-fruit",
+      "target": "devil-fruit:dero-dero-no-mi"
+    }
+  ]
 }

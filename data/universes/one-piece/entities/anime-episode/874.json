@@ -11,7 +11,82 @@
       "value_key": "anime-episode.874.title"
     }
   },
-  "relations": [],
+  "relations": [
+    {
+      "type": "features",
+      "target": "character:monkey-d-luffy"
+    },
+    {
+      "type": "features",
+      "target": "character:carrot"
+    },
+    {
+      "type": "features",
+      "target": "character:charlotte-smoothie"
+    },
+    {
+      "type": "features",
+      "target": "character:charlotte-cinnamon"
+    },
+    {
+      "type": "features",
+      "target": "character:charlotte-amande"
+    },
+    {
+      "type": "features",
+      "target": "character:capone-bege"
+    },
+    {
+      "type": "features",
+      "target": "character:charlotte-chiffon"
+    },
+    {
+      "type": "features",
+      "target": "character:capone-pez"
+    },
+    {
+      "type": "features",
+      "target": "character:charlotte-montd-or"
+    },
+    {
+      "type": "features",
+      "target": "character:charlotte-perospero-charlotte-perosperaw"
+    },
+    {
+      "type": "features",
+      "target": "character:charlotte-bavarois"
+    },
+    {
+      "type": "features",
+      "target": "character:charlotte-daifuku"
+    },
+    {
+      "type": "features",
+      "target": "character:charlotte-citron"
+    },
+    {
+      "type": "features",
+      "target": "character:cosette",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:charlotte-pudding",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:aladdin"
+    },
+    {
+      "type": "features",
+      "target": "character:charlotte-praline"
+    }
+  ],
   "slug_history": [
     "episode-874"
   ]

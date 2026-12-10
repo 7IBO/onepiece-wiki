@@ -11,7 +11,43 @@
       "value_key": "anime-episode.795.title"
     }
   },
-  "relations": [],
+  "relations": [
+    {
+      "type": "features",
+      "target": "character:monkey-d-luffy"
+    },
+    {
+      "type": "features",
+      "target": "character:charlotte-pudding"
+    },
+    {
+      "type": "features",
+      "target": "character:carrot"
+    },
+    {
+      "type": "features",
+      "target": "character:capone-bege"
+    },
+    {
+      "type": "features",
+      "target": "character:capone-pez"
+    },
+    {
+      "type": "features",
+      "target": "character:charlotte-chiffon"
+    },
+    {
+      "type": "features",
+      "target": "character:ally",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:charlotte-perospero-charlotte-perosperaw"
+    }
+  ],
   "slug_history": [
     "episode-795"
   ]

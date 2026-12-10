@@ -34,6 +34,25 @@
     {
       "type": "adapted-by",
       "target": "anime-episode:970"
+    },
+    {
+      "type": "features",
+      "target": "character:crocus"
+    },
+    {
+      "type": "features",
+      "target": "character:cb-gallant"
+    },
+    {
+      "type": "features",
+      "target": "character:bancro"
+    },
+    {
+      "type": "features",
+      "target": "character:charlotte-lola",
+      "qualifiers": {
+        "appearance_type": "cover_story"
+      }
     }
   ],
   "slug_history": [

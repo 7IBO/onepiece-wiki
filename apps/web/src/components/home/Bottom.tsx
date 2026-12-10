@@ -21,7 +21,7 @@ import { useLocale } from '../../routes/__root';
 import { SectionTitle } from './SectionTitle';
 
 export function Contribute(
-  { total, groups }: { readonly total: number; readonly groups: readonly TypeGroup[]; },
+  { total, groups }: { readonly total: number | null; readonly groups: readonly TypeGroup[]; },
 ): ReactElement {
   const locale = useLocale();
   // Real counts only. The plate showed « Sources citées 9 411 » and
@@ -56,17 +56,27 @@ export function Contribute(
               </Link>
             </div>
           </div>
-          <dl className='w-full shrink-0 lg:w-47.5'>
-            <Stat label={t(locale, 'entitiesIndexed')} value={total} last={biggest.length === 0} />
-            {biggest.map((type, i) => (
+          {
+            /* No figures in the copy the CDN shares (ADR-135): they
+              arrive with the reader's own fetch after hydration. */
+          }
+          {total === null ? null : (
+            <dl className='w-full shrink-0 lg:w-47.5'>
               <Stat
-                key={type.id}
-                label={type.label}
-                value={type.count}
-                last={i === biggest.length - 1}
+                label={t(locale, 'entitiesIndexed')}
+                value={total}
+                last={biggest.length === 0}
               />
-            ))}
-          </dl>
+              {biggest.map((type, i) => (
+                <Stat
+                  key={type.id}
+                  label={type.label}
+                  value={type.count}
+                  last={i === biggest.length - 1}
+                />
+              ))}
+            </dl>
+          )}
         </div>
       </div>
     </section>

@@ -30,6 +30,21 @@
     {
       "type": "adapted-by",
       "target": "anime-episode:609"
+    },
+    {
+      "type": "features",
+      "target": "character:monkey-d-luffy"
+    },
+    {
+      "type": "features",
+      "target": "character:caribou",
+      "qualifiers": {
+        "appearance_type": "cover_story"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:beeyo"
     }
   ],
   "slug_history": [

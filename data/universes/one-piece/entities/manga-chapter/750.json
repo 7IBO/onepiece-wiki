@@ -38,6 +38,54 @@
     {
       "type": "adapted-by",
       "target": "anime-episode:687"
+    },
+    {
+      "type": "features",
+      "target": "character:monkey-d-luffy"
+    },
+    {
+      "type": "features",
+      "target": "character:cavendish"
+    },
+    {
+      "type": "features",
+      "target": "character:baby-5"
+    },
+    {
+      "type": "features",
+      "target": "character:bartolomeo"
+    },
+    {
+      "type": "features",
+      "target": "character:bastille"
+    },
+    {
+      "type": "features",
+      "target": "character:qing-jiao-chin-jao"
+    },
+    {
+      "type": "features",
+      "target": "character:boo"
+    },
+    {
+      "type": "features",
+      "target": "character:bomba"
+    },
+    {
+      "type": "features",
+      "target": "character:bobomba"
+    },
+    {
+      "type": "features",
+      "target": "character:cotton"
+    },
+    {
+      "type": "features",
+      "target": "character:abdullah"
+    },
+    {
+      "type": "features",
+      "target": "character:blue-gilly"
     }
   ],
   "slug_history": [

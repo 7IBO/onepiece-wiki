@@ -27,5 +27,13 @@
       }
     ]
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "crew:roger-pirates",
+      "qualifiers": {
+        "since": "manga-chapter:967"
+      }
+    }
+  ]
 }

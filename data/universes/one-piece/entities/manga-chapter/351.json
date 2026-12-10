@@ -30,6 +30,17 @@
     {
       "type": "adapted-by",
       "target": "anime-episode:247"
+    },
+    {
+      "type": "features",
+      "target": "character:monkey-d-luffy",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:blueno"
     }
   ],
   "slug_history": [

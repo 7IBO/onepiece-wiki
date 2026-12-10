@@ -15,6 +15,22 @@
     {
       "type": "part-of-arc",
       "target": "arc:skypiea"
+    },
+    {
+      "type": "features",
+      "target": "character:coburn"
+    },
+    {
+      "type": "features",
+      "target": "character:aruyutayan-v"
+    },
+    {
+      "type": "features",
+      "target": "character:aisa"
+    },
+    {
+      "type": "features",
+      "target": "character:monkey-d-luffy"
     }
   ],
   "slug_history": [

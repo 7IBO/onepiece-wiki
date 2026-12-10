@@ -22,6 +22,37 @@
     {
       "type": "part-of-volume",
       "target": "volume:113"
+    },
+    {
+      "type": "features",
+      "target": "character:monkey-d-luffy"
+    },
+    {
+      "type": "features",
+      "target": "character:brogy"
+    },
+    {
+      "type": "features",
+      "target": "character:ange"
+    },
+    {
+      "type": "features",
+      "target": "character:bent"
+    },
+    {
+      "type": "features",
+      "target": "character:bjorn"
+    },
+    {
+      "type": "features",
+      "target": "character:collun"
+    },
+    {
+      "type": "features",
+      "target": "character:clou-d-clover",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
     }
   ],
   "slug_history": [

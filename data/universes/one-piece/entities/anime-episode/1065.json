@@ -11,7 +11,12 @@
       "value_key": "anime-episode.1065.title"
     }
   },
-  "relations": [],
+  "relations": [
+    {
+      "type": "features",
+      "target": "character:boogie"
+    }
+  ],
   "slug_history": [
     "episode-1065"
   ]

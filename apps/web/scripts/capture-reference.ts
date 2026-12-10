@@ -2,11 +2,8 @@
 /**
  * Captures the reference of the public site: every view of
  * docs/design.md's pages × states grid, at 390 and 1280 px, in French
- * and dark mode, as PNG files for the « OnePiece.wiki, design » canvas.
- *
- *   bun run -F @onepiece-wiki/web build
- *   PORT=3100 bun apps/web/.output/server/index.mjs &
- *   bun run -F @onepiece-wiki/web reference:capture [baseUrl] [outDir]
+ * and dark mode, for the « OnePiece.wiki, design » canvas (how to run
+ * it: docs/design.md).
  *
  * Capture a production build, never `vite dev`: the dev server injects
  * scripts that move the page as it opens. Long pages are cut at

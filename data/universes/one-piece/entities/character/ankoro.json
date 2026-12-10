@@ -22,5 +22,13 @@
       "value": "11-23"
     }
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "crew:flying-pirates",
+      "qualifiers": {
+        "since": "manga-chapter:606"
+      }
+    }
+  ]
 }

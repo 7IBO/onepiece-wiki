@@ -11,7 +11,20 @@
       "value_key": "anime-episode.753.title"
     }
   },
-  "relations": [],
+  "relations": [
+    {
+      "type": "features",
+      "target": "character:monkey-d-luffy"
+    },
+    {
+      "type": "features",
+      "target": "character:bariete"
+    },
+    {
+      "type": "features",
+      "target": "character:carrot"
+    }
+  ],
   "slug_history": [
     "episode-753"
   ]

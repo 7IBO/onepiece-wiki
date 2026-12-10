@@ -130,6 +130,7 @@ type Statements = {
   readonly searchFuzzy: Statement;
   readonly displayName: Statement;
   readonly hasDisplayName: Statement;
+  readonly sitemapEntries: Statement;
 };
 
 let statements: Statements | null = null;
@@ -217,6 +218,16 @@ function getStatements(): Statements {
     searchFuzzy: db.prepare(SEARCH_FUZZY_SQL),
     displayName: db.prepare(DISPLAY_NAME_SQL),
     hasDisplayName: db.prepare(HAS_DISPLAY_NAME_SQL),
+    // Every entity with the number of AUTHORED edges pointing at it
+    // (inverse rows are materialised, so `is_inferred = 0` keeps each
+    // edge once). `server/sitemap.ts` ranks on it to open pages to
+    // search engines in steps.
+    sitemapEntries: db.prepare(
+      `SELECT e.type, e.slug, COUNT(r.target_entity_id) AS inbound
+         FROM entities e
+         LEFT JOIN relations r ON r.target_entity_id = e.id AND r.is_inferred = 0
+        GROUP BY e.id`,
+    ),
   };
   return statements;
 }
@@ -255,6 +266,17 @@ export function listGateKeys(): readonly GateKeyRow[] {
 export function maxOrdinal(type: string): number | null {
   const row = getStatements().axisMax.get(type) as { n: number | null; } | null;
   return row?.n ?? null;
+}
+
+/** One entity as the sitemap ranks it. */
+export type SitemapEntryRow = {
+  readonly type: string;
+  readonly slug: string;
+  readonly inbound: number;
+};
+
+export function listSitemapEntries(): readonly SitemapEntryRow[] {
+  return getStatements().sitemapEntries.all() as SitemapEntryRow[];
 }
 
 export function listEntitiesByType(type: string): readonly EntityRow[] {

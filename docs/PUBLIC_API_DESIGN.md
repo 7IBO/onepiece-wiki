@@ -7,19 +7,19 @@
 > Ratified by ADR-025. Open questions at the bottom must be answered
 > by a follow-up ADR before any `packages/api-*` package is created.
 
-## 0. Regime gate — this document applies post-freeze only
+## 0. Regime gate: this document applies post-freeze only
 
 **Everything below describes the _post-freeze_ regime.** It applies
 only once the schema-freeze milestone is declared and `apps/api/`
 ships v1.0.0.
 
 **Until then the project is pre-freeze** (ADR-029): the schema is
-volatile, and breaking changes — rename, remove, retype a property
-/ relation / vocabulary value — are **routine**. Pre-freeze they are
+volatile, and breaking changes: rename, remove, retype a property
+/ relation / vocabulary value: are **routine**. Pre-freeze they are
 handled in a single PR by migrating `/data`, bumping `schema_version`
 and updating the internal consumers (`sdk`, `dashboard`, `preview`)
 in lockstep. **No deprecation, no aliasing, no wire-format adapters,
-no MAJOR bumps** — there are no external consumers to insulate. The
+no MAJOR bumps**: there are no external consumers to insulate. The
 `api:impact` analyzer (§ 8) is advisory-only pre-freeze and becomes a
 blocking gate only at the freeze.
 
@@ -46,7 +46,7 @@ Out of scope for v1 (may come later, with its own ADR each):
 
 - Write access (suggestions stay on the dashboard PR flow)
 - GraphQL surface
-- Webhooks / push — **delivery** deferred, but the event taxonomy
+- Webhooks / push: **delivery** deferred, but the event taxonomy
   and the build-pipeline emit seam are now fixed in ADR-028 so the
   architecture stays webhook-ready (see § 13a)
 - Authenticated tiers with elevated quotas
@@ -76,13 +76,13 @@ packages/schema-engine  ──►  packages/schemas/generated/
 
 Each `packages/api-vN/` is an independent workspace containing:
 
-- `wire-format/<resource>.ts` — one adapter per resource, mapping
+- `wire-format/<resource>.ts`: one adapter per resource, mapping
   the current SDK shape to the frozen wire shape.
-- `routes/<resource>.ts` — HTTP route handlers.
-- `openapi/` — OpenAPI generator scoped to this version.
-- `CHANGELOG.md` — Keep-a-changelog format, one entry per
+- `routes/<resource>.ts`: HTTP route handlers.
+- `openapi/`: OpenAPI generator scoped to this version.
+- `CHANGELOG.md`: Keep-a-changelog format, one entry per
   `MINOR.PATCH` release.
-- `package.json` — `name: "@onepiece-wiki/api-v1"`.
+- `package.json`: `name: "@onepiece-wiki/api-v1"`.
 
 `apps/api/` mounts each `packages/api-vN/` under its URL prefix:
 
@@ -120,13 +120,13 @@ property names (which is where most other projects get it wrong).
 
 ### Optional query parameters
 
-| Parameter           | Type                         | Notes                                                                                          |
-| ------------------- | ---------------------------- | ---------------------------------------------------------------------------------------------- |
-| `fields`            | comma-separated property IDs | Trim the `properties` object to the listed IDs.                                                |
-| `include_relations` | `true` (default) \| `false`  | When `false`, omit the `relations[]` array.                                                    |
-| `limit`             | integer                      | Pagination, list endpoints. Default 50, max 200.                                               |
-| `cursor`            | opaque string                | Pagination, list endpoints.                                                                    |
-| `precise`           | `true` \| `false` (default)  | Bypass arc-bucket cache normalization for `progression`. Use sparingly — kills cache hit rate. |
+| Parameter           | Type                         | Notes                                                                                         |
+| ------------------- | ---------------------------- | --------------------------------------------------------------------------------------------- |
+| `fields`            | comma-separated property IDs | Trim the `properties` object to the listed IDs.                                               |
+| `include_relations` | `true` (default) \| `false`  | When `false`, omit the `relations[]` array.                                                   |
+| `limit`             | integer                      | Pagination, list endpoints. Default 50, max 200.                                              |
+| `cursor`            | opaque string                | Pagination, list endpoints.                                                                   |
+| `precise`           | `true` \| `false` (default)  | Bypass arc-bucket cache normalization for `progression`. Use sparingly: kills cache hit rate. |
 
 ### Error envelope
 
@@ -147,7 +147,7 @@ Stable codes (excerpt; full list lives in OpenAPI):
 - `PROGRESSION_INVALID`
 - `LANG_REQUIRED`
 - `ENTITY_NOT_FOUND`
-- `ENTITY_NOT_YET_VISIBLE` (the entity exists but appears after the consumer's progression — return 404, not 403, to avoid leaking existence)
+- `ENTITY_NOT_YET_VISIBLE` (the entity exists but appears after the consumer's progression: return 404, not 403, to avoid leaking existence)
 - `RATE_LIMITED`
 - `INVALID_FIELD_SELECTION`
 - `UNSUPPORTED_API_VERSION`
@@ -210,7 +210,7 @@ Conventions visible in this example:
 - **Translation resolution**: `value_key` preserved alongside resolved `value`. If `lang=fr` and the `fr` key is missing, the response falls back to `en` and includes a `translation_fallback: "en"` flag at the entry level.
 - **Historical properties** are arrays (`name`, `bounty`); non-historical are single objects (`blood_type`).
 - **Anti-spoiler filtering**: only entries whose `since_source` is reachable from `progression` are included. If the entire property has no reachable entry, the property key is omitted entirely.
-- **Locale-independent fields** (numbers, enums, refs) are not duplicated — only `i18n_key` values get the `value_key` + `value` pair.
+- **Locale-independent fields** (numbers, enums, refs) are not duplicated: only `i18n_key` values get the `value_key` + `value` pair.
 
 ### Vocabulary
 
@@ -257,7 +257,7 @@ GET /api/v1/narratives/character/monkey-d-luffy?progression=manga-chapter:1044&l
 }
 ```
 
-Narratives can be chunked by progression — each chunk only renders if its `progression_threshold` is reached. The server pre-filters; the client receives only chunks it's allowed to see.
+Narratives can be chunked by progression: each chunk only renders if its `progression_threshold` is reached. The server pre-filters; the client receives only chunks it's allowed to see.
 
 ### Listing
 
@@ -311,7 +311,7 @@ The single non-negotiable invariant. Five rules:
 2. **Filter on the server, never client.** A response must not contain any value whose `since_source` is unreachable from `progression`. A response must not contain any relation whose `since` qualifier is unreachable.
 3. **Existence is itself a spoiler.** An entity introduced after the consumer's progression returns 404 `ENTITY_NOT_YET_VISIBLE`, not 200 with empty content and not 403 (which would confirm existence).
 4. **Cache key includes a normalized progression.** Default normalization is to arc boundaries (`manga-chapter:1044` → `arc:wano-island:end`). Opt out with `?precise=true`.
-5. **Epistemic status is preserved in the response.** A consumer caught up to chapter X may see "Sabo is dead" with `epistemic_status: "believed_by_world"` even when the reader knows Sabo is alive — the API exposes the world's belief at that point in time, not the omniscient truth. (Logic delegated to the SDK's `visibleProperties` / `visibleRelations` filters, already in `packages/sdk/src/spoiler-filter.ts`.)
+5. **Epistemic status is preserved in the response.** A consumer caught up to chapter X may see "Sabo is dead" with `epistemic_status: "believed_by_world"` even when the reader knows Sabo is alive: the API exposes the world's belief at that point in time, not the omniscient truth. (Logic delegated to the SDK's `visibleProperties` / `visibleRelations` filters, already in `packages/sdk/src/spoiler-filter.ts`.)
 
 ## 8. Versioning
 
@@ -335,7 +335,7 @@ The URL only carries the MAJOR. A pinned client targeting `/api/v1/` automatical
 | Add new entity type to wire-format | MINOR                            | New paths under existing endpoints.                                                                   |
 | Add new property to wire-format    | MINOR                            | New field in response.                                                                                |
 | Add new vocabulary to wire-format  | MINOR                            | New label space.                                                                                      |
-| Add new enum value                 | **MINOR — documented risk**      | Clients with exhaustive `switch` break. Documented anti-pattern: never exhaustive-match on API enums. |
+| Add new enum value                 | **MINOR, documented risk**       | Clients with exhaustive `switch` break. Documented anti-pattern: never exhaustive-match on API enums. |
 | Bug fix changing returned value    | **PATCH or MAJOR**               | PATCH if the old value was a clear bug; MAJOR if it was documented behavior, even if wrong.           |
 | Performance / latency improvement  | PATCH                            | No contract change.                                                                                   |
 | Rename property                    | **MAJOR**                        | Contract rupture.                                                                                     |
@@ -382,7 +382,7 @@ Four ways an adapter handles a schema change.
 
 | Strategy             | When                                                        | Adapter action                                                                                                                             | Version impact                                                                 |
 | -------------------- | ----------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------ |
-| **Ignore**           | New property added to data; not yet exposed by adapter      | Nothing — `toV1Wire` doesn't read it                                                                                                       | None                                                                           |
+| **Ignore**           | New property added to data; not yet exposed by adapter      | Nothing: `toV1Wire` doesn't read it                                                                                                        | None                                                                           |
 | **Alias**            | Property renamed in data                                    | Adapter reads new name, exposes old name                                                                                                   | None (transparent)                                                             |
 | **Freeze + warning** | Property `value_type` changed in a way incompatible with v1 | Adapter returns sentinel (`null`, last-known value, or 410-style flag) + response includes `Warning: 199 - "Field X frozen in v1, see v2"` | MINOR (the warning is itself new behavior)                                     |
 | **Hard fail**        | Property deleted from data with no fallback path            | Adapter cannot produce response; impact analyzer blocks the PR                                                                             | Requires human decision: either restore data, add a fallback, or initiate `v2` |
@@ -439,7 +439,7 @@ RESULT: PR is BLOCKED until resolution.
 A generated, machine-readable **`field-lifecycle.json`**: for every
 property, relation and vocabulary value, `introduced_in` (API version +
 date), `deprecated_in?`, `removed_in?`, `renamed_from?`. Generated by
-diffing the committed compat snapshots (ADR-042) per release — never
+diffing the committed compat snapshots (ADR-042) per release: never
 hand-maintained. Exposed at `GET /api/v1/meta/fields` and rendered as
 the doc site's field changelog, so a consumer can ask "since when does
 `slave_price` exist, and when was `volume` (string) removed?" without
@@ -457,9 +457,9 @@ drift from the wire contract.
 
 `GET /api/v1/:type/:slug/history` returns two layers: the
 **in-universe** value history (the four axes already on every
-historisable value — since / source / epistemic) and the **editorial**
+historisable value: since / source / epistemic) and the **editorial**
 history (when each change landed, contributor, PR number) emitted at
-build time from the entity file's git log — no runtime GitHub calls.
+build time from the entity file's git log: no runtime GitHub calls.
 
 ### Version lifecycle
 
@@ -543,12 +543,12 @@ ValidatedCatalogue + packages/api-vN/wire-format/  ──►  printer  ──►
 
 The printer is an extension of the generator built in ADR-024 Phase A. It walks the wire-format adapters and emits:
 
-- `components.schemas` — one per wire-format type (`CharacterV1`, `BountyEntryV1`, …)
-- `paths` — one per route handler
-- `components.parameters` — common parameters (`progression`, `lang`, `fields`, …)
-- `components.responses` — common envelopes (`ErrorEnvelope`, `Pagination`)
-- `info.version` — `MINOR.PATCH` (the URL only carries MAJOR; the OpenAPI carries the exact bump)
-- `examples` — auto-generated from a curated fixture set (Luffy, Zoro, Wano arc, etc.)
+- `components.schemas`: one per wire-format type (`CharacterV1`, `BountyEntryV1`, …)
+- `paths`: one per route handler
+- `components.parameters`: common parameters (`progression`, `lang`, `fields`, …)
+- `components.responses`: common envelopes (`ErrorEnvelope`, `Pagination`)
+- `info.version`: `MINOR.PATCH` (the URL only carries MAJOR; the OpenAPI carries the exact bump)
+- `examples`: auto-generated from a curated fixture set (Luffy, Zoro, Wano arc, etc.)
 
 **Lint**: `spectral lint` in CI with a project ruleset (extends `spectral:oas`, adds project-specific rules like "all paths require `progression` parameter unless on an allow-list").
 
@@ -557,14 +557,14 @@ The printer is an extension of the generator built in ADR-024 Phase A. It walks 
 **Hosting**: `/api/v1/openapi.json` serves the current latest MINOR.PATCH. Archived snapshots under `docs/api-versions/v1/` are served as static files (also via `/api/v1/openapi-1.4.2.json` for direct access).
 
 **Interactive doc**: `/api/v1/docs` is an **interactive API reference with a
-built-in request playground** — the maintainer wants consumers to _test
+built-in request playground**: the maintainer wants consumers to _test
 requests_ against the live API, see the formats, and browse versions, not just
 read. Default pick: **Scalar** (open-source, self-hosted, embeddable, themable,
-free) — it renders the generated OpenAPI, offers a "try it" console, and a
+free): it renders the generated OpenAPI, offers a "try it" console, and a
 **version switcher** across the archived `openapi-<MINOR>.<PATCH>.json`
 snapshots. The same docs app surfaces the **per-version CHANGELOG** (§8) and the
 **schema-contract changelog** derived from the `schema-snapshot.json` lockfile
-(ADR-042 — the additive/breaking diffs of the data contract). **Redoc** stays an
+(ADR-042: the additive/breaking diffs of the data contract). **Redoc** stays an
 optional zero-JS fallback if a purely read-only, maximally-cacheable reference
 is also wanted for SEO/CDN. (Resolves open question #8 toward a
 playground-capable renderer.)
@@ -583,7 +583,7 @@ playground-capable renderer.)
 
 - Optional anonymous API key for higher quotas (free, self-service).
 - Authenticated tier (GitHub OAuth) for elevated quotas.
-- Commercial tier — not in v1 scope, would require a business decision first.
+- Commercial tier, not in v1 scope, would require a business decision first.
 
 **Abuse mitigation**:
 
@@ -608,7 +608,7 @@ playground-capable renderer.)
 - `Vary: X-API-Version, Accept-Language` (matters once locale-negotiation enters via headers; query param `?lang=` participates in the URL key naturally)
 - Cloudflare CDN in front of Vercel absorbs ≥95% of reads at the edge.
 
-**Bundle strategy**: the SQLite `.db` artifact is bundled into the Vercel function (per ADR-019's pattern for the dashboard). When `.db` size approaches 250MB, migrate to Turso or D1 — both compatible with `better-sqlite3`'s API surface, so the SDK code doesn't change.
+**Bundle strategy**: the SQLite `.db` artifact is bundled into the Vercel function (per ADR-019's pattern for the dashboard). When `.db` size approaches 250MB, migrate to Turso or D1, both compatible with `better-sqlite3`'s API surface, so the SDK code doesn't change.
 
 ## 12. Implementation phasing (deferred)
 
@@ -649,7 +649,7 @@ These must be answered by a follow-up ADR before phase 1 starts.
 Answered by ADR-080 (2026-06-14): field-lifecycle registry, official npm
 SDK, per-entity history endpoint, and the header model (URL MAJOR +
 `X-API-Version`; no per-request date pinning) are ratified as above.
-9. **Old MAJOR support duration**: 12 months minimum, 18 months default — confirm 18?
+9. **Old MAJOR support duration**: 12 months minimum, 18 months default, confirm 18?
 10. **CHANGELOG file**: one per `packages/api-vN/` (Keep-a-changelog) vs single top-level `docs/API_CHANGELOG.md`?
 11. **Enum-value addition policy**: MINOR (documented risk) or MAJOR (zero surprise)? Direction: MAJOR for `epistemic_status`, MINOR for decorative vocabularies.
 12. **OpenAPI snapshot storage**: in-repo under `docs/api-versions/v1/openapi-*.json` vs externalized (R2, GitHub Releases)?
@@ -689,7 +689,7 @@ emit seam are fixed now so nothing forecloses it.
 PR-merge flow. The build manifest already records build metadata;
 the prerequisite is a **manifest-to-manifest diff** (entities and
 sources added or changed since the previous build). `db-builder`
-refactors must preserve this diff capability — it is the single seam
+refactors must preserve this diff capability: it is the single seam
 every webhook feature reads from, and it also feeds the Phase 6.6
 `/help-wanted` and "recently revealed" surfaces.
 
@@ -701,12 +701,12 @@ fixed here.
 
 ## 14. References
 
-- ADR-028 — Anticipate availability links + webhook event model (this section's source)
-- ADR-025 — Public REST API with versioned wire-format adapters
-- ADR-024 — End-to-end type-safe SDK from generated Zod schemas (Phase A, prerequisite for the SDK side)
-- ADR-019 — Bundle `/data` into the dashboard SSR output for serverless deploys (informs the bundling strategy for `apps/api/`)
-- ADR-018 — Migrate dashboard from Vite + standalone Bun API to TanStack Start (sets the framework precedent for `apps/api/`)
-- ADR-015 — Open contributions with two-stage R2 + admin moderation queue (informs the auth / rate-limit baseline)
-- `/docs/ARCHITECTURE.md` § "Future considerations" — flags the API as future scope; this doc is the deferred design
-- `/docs/CONVENTIONS.md` § "Wire formats and SDK conventions" — codifies the naming split
-- `/docs/ROADMAP.md` § "Public API" — phased delivery plan
+- ADR-028: Anticipate availability links + webhook event model (this section's source)
+- ADR-025: Public REST API with versioned wire-format adapters
+- ADR-024: End-to-end type-safe SDK from generated Zod schemas (Phase A, prerequisite for the SDK side)
+- ADR-019: Bundle `/data` into the dashboard SSR output for serverless deploys (informs the bundling strategy for `apps/api/`)
+- ADR-018: Migrate dashboard from Vite + standalone Bun API to TanStack Start (sets the framework precedent for `apps/api/`)
+- ADR-015: Open contributions with two-stage R2 + admin moderation queue (informs the auth / rate-limit baseline)
+- `/docs/ARCHITECTURE.md` § "Future considerations": flags the API as future scope; this doc is the deferred design
+- `/docs/CONVENTIONS.md` § "Wire formats and SDK conventions": codifies the naming split
+- `/docs/ROADMAP.md` § "Public API": phased delivery plan

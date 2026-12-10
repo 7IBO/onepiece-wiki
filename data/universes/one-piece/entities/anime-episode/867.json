@@ -11,7 +11,68 @@
       "value_key": "anime-episode.867.title"
     }
   },
-  "relations": [],
+  "relations": [
+    {
+      "type": "features",
+      "target": "character:charlotte-flampe"
+    },
+    {
+      "type": "features",
+      "target": "character:monkey-d-luffy"
+    },
+    {
+      "type": "features",
+      "target": "character:charlotte-katakuri"
+    },
+    {
+      "type": "features",
+      "target": "character:charlotte-montd-or"
+    },
+    {
+      "type": "features",
+      "target": "character:charlotte-marnier"
+    },
+    {
+      "type": "features",
+      "target": "character:charlotte-perospero-charlotte-perosperaw"
+    },
+    {
+      "type": "features",
+      "target": "character:charlotte-bavarois"
+    },
+    {
+      "type": "features",
+      "target": "character:capone-bege"
+    },
+    {
+      "type": "features",
+      "target": "character:charlotte-smoothie"
+    },
+    {
+      "type": "features",
+      "target": "character:charlotte-citron"
+    },
+    {
+      "type": "features",
+      "target": "character:charlotte-cinnamon"
+    },
+    {
+      "type": "features",
+      "target": "character:charlotte-chiffon"
+    },
+    {
+      "type": "features",
+      "target": "character:capone-pez"
+    },
+    {
+      "type": "features",
+      "target": "character:charlotte-pudding"
+    },
+    {
+      "type": "features",
+      "target": "character:charlotte-oven"
+    }
+  ],
   "slug_history": [
     "episode-867"
   ]

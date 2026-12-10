@@ -15,6 +15,18 @@
     {
       "type": "part-of-arc",
       "target": "arc:water-7"
+    },
+    {
+      "type": "features",
+      "target": "character:monkey-d-luffy"
+    },
+    {
+      "type": "features",
+      "target": "character:corgy"
+    },
+    {
+      "type": "features",
+      "target": "character:dago"
     }
   ],
   "slug_history": [

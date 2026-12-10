@@ -12,9 +12,11 @@
  * spoiler ever flashes on the client.
  */
 import { createServerFn } from '@tanstack/react-start';
-import { getCookie } from '@tanstack/react-start/server';
+import { getCookie, getRequestHeader } from '@tanstack/react-start/server';
 import { parseProgressCookie, type ProgressCursor } from '../server/progress';
 import { buildSearchView } from '../server/search';
+import { isShareableHomeRender, withholdCorpusCounts } from '../server/shared-home';
+import { isEntityOpened } from '../server/sitemap';
 import {
   buildEntityPreview,
   buildEntityView,
@@ -83,8 +85,17 @@ function asLocale(value: unknown): Locale {
   return value === 'fr' ? 'fr' : 'en';
 }
 
+/**
+ * Whether a URL segment can be a type or an entity slug at all. Route
+ * loaders check it first, so `/sitemap.xml` or `/favicon.ico` read as
+ * a 404 instead of failing the server function's validation (a 500).
+ */
+export function isSlug(value: string): boolean {
+  return SLUG_PATTERN.test(value);
+}
+
 function asSlug(value: unknown): string {
-  if (typeof value !== 'string' || !SLUG_PATTERN.test(value)) {
+  if (typeof value !== 'string' || !isSlug(value)) {
     throw new Error('Invalid slug parameter.');
   }
   return value;
@@ -99,11 +110,19 @@ function readProgress(): ProgressCursor {
 }
 
 export const fetchHome = createServerFn({ method: 'GET' })
-  .inputValidator((input: { locale: Locale; }) => ({ locale: asLocale(input.locale) }))
+  .inputValidator((input: { locale: Locale; forDocument: boolean; }) => ({
+    locale: asLocale(input.locale),
+    forDocument: input.forDocument === true,
+  }))
   // The home page leads with the reader's position and withholds the
   // titles of releases beyond it, so it needs the cursor like any
   // other view.
-  .handler(({ data }) => buildHomeView(data.locale, readProgress()));
+  .handler(async ({ data }) => {
+    const view = await buildHomeView(data.locale, readProgress());
+    return isShareableHomeRender(data.forDocument, getRequestHeader('cookie'))
+      ? withholdCorpusCounts(view)
+      : view;
+  });
 
 export const fetchTypeList = createServerFn({ method: 'GET' })
   .inputValidator((input: { locale: Locale; type: string; }) => ({
@@ -171,6 +190,17 @@ export const fetchEntity = createServerFn({ method: 'GET' })
     slug: asSlug(input.slug),
     scope: asScope(input.scope),
   }))
-  .handler(({ data }) =>
-    buildEntityView(data.type, data.slug, data.locale, readProgress(), data.scope)
-  );
+  .handler(async ({ data }) => {
+    const view = await buildEntityView(
+      data.type,
+      data.slug,
+      data.locale,
+      readProgress(),
+      data.scope,
+    );
+    if (view === null) return null;
+    // Whether search engines may index the overview yet (docs/SEO.md,
+    // opening in steps). Read here so the view model stays about the
+    // corpus and the route only renders the answer.
+    return { ...view, indexable: await isEntityOpened(view.type, view.slug) };
+  });

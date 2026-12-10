@@ -1,0 +1,69 @@
+# Rules memo: what is OnePiece.wiki's own
+
+Written on 2026-12-09, gaps read again on 2026-12-10. The rules shared by all of Thibault's
+apps are not copied here: they come with the common kit, a plugin of his
+Claude account (its floor at the start of each thread, `socle:rules` for a
+topic, `socle:traps` for the tools; without the kit, 7IBO/socle `code/`).
+This memo keeps only what is this repository's own, and wins where it says
+more. `/CLAUDE.md` stays the contract: its hard rules are not repeated
+here.
+
+## What waits for Thibault here
+
+- **A merge to `main`**: Vercel builds `main` at every push, so a merge is
+  a production release. Exception: the dashboard's `via-dashboard` pull
+  requests, merged by `auto-merge-dashboard.yml`.
+- **Deploy config** (`vercel.json`, the nitro preset, `NITRO_PRESET`):
+  cannot be verified locally, said in the pull request, never merged
+  blind.
+- **The R2 bucket** (images, `docs/IMAGES.md`): it is production storage.
+  `bun run setup:r2-cors`, a bulk upload or a deletion there waits.
+- **Turning on a scheduled workflow**: `fandom-sync.yml` keeps its
+  `schedule:` commented out; enabling it writes to the repository on its
+  own.
+- **The board of a new page or a new design direction**, approved before
+  it is coded (`docs/VISION.md`, `docs/DESIGN_PLAN.md`).
+
+## Budgets and quotas
+
+- **GitHub Actions**: the repository is public, its minutes are free. CI
+  runs on ready pull requests only (`ci.yml`), React Doctor in a second
+  job (`react-doctor.yml`).
+- **Vercel**: Thibault's Pro plan is shared by every app, with **100
+  deployments per rolling 24 hours for the whole account**. Each push to
+  `main` counts as one.
+- **Linear**: the team's 250 unarchived tickets are shared by every app.
+
+## Server and backups
+
+- No VPS: the site and the dashboard run on Vercel. The server rules do
+  not apply here.
+- The source of truth is the JSON under `/data`, versioned in Git and
+  kept by GitHub; SQLite is rebuilt at each build. Images live in R2 only.
+- Only the home page has an uptime probe; the health routes and the
+  error reports to the console come with their own pull request.
+
+## For the kit's LOCAL marks
+
+- **Commands**: `bun install`, `bun run typecheck`, `bun run lint`,
+  `bun test`, `bun run format`, `bun run validate`; build:
+  `bun run -F @onepiece-wiki/dashboard build`. The `toolchain` skill
+  gives the full sequence before a push.
+- **Interface**: tokens in `apps/web/src/styles.css` (`@theme`), the
+  public site in `docs/WEB_APP.md`, taste and rejected directions in
+  `docs/VISION.md`. UI in French and English (`web_locale` cookie); slugs
+  and URLs in English.
+- **Jobs**: the Fandom pipeline, `docs/FANDOM_SYNC.md` and the
+  `fandom-*.yml` workflows, started by hand.
+- **Docs**: `docs/STATE.md` is read first by each thread; decisions are
+  ADRs in `docs/DECISIONS.md`.
+
+## Dated gaps to the shared rules (2026-12-10)
+
+- The Fandom sync is designed for a CI schedule (`docs/FANDOM_SYNC.md`),
+  against the jobs rule; the choice is settled when it resumes.
+- `review-product` is still the socle's model, not yet rewritten with
+  this app's criteria.
+- Older docs (`docs/STATE.md`, `docs/DEPLOYMENT.md`, part of
+  `docs/DESIGN_PLAN.md`) and older commits are in French; new ones are in
+  English.

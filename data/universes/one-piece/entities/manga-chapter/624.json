@@ -38,6 +38,18 @@
     {
       "type": "adapted-by",
       "target": "anime-episode:13"
+    },
+    {
+      "type": "features",
+      "target": "character:aladdin"
+    },
+    {
+      "type": "features",
+      "target": "character:arlong"
+    },
+    {
+      "type": "features",
+      "target": "character:choo"
     }
   ],
   "slug_history": [

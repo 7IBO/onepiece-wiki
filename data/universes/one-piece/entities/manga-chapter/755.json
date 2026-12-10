@@ -38,6 +38,26 @@
     {
       "type": "adapted-by",
       "target": "anime-episode:693"
+    },
+    {
+      "type": "features",
+      "target": "character:bartolomeo"
+    },
+    {
+      "type": "features",
+      "target": "character:bomba"
+    },
+    {
+      "type": "features",
+      "target": "character:bian"
+    },
+    {
+      "type": "features",
+      "target": "character:cotton"
+    },
+    {
+      "type": "features",
+      "target": "character:chao"
     }
   ],
   "slug_history": [

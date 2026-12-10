@@ -11,7 +11,24 @@
       "value_key": "anime-episode.655.title"
     }
   },
-  "relations": [],
+  "relations": [
+    {
+      "type": "features",
+      "target": "character:bartolomeo"
+    },
+    {
+      "type": "features",
+      "target": "character:cavendish"
+    },
+    {
+      "type": "features",
+      "target": "character:agilia-acilia"
+    },
+    {
+      "type": "features",
+      "target": "character:monkey-d-luffy"
+    }
+  ],
   "slug_history": [
     "episode-655"
   ]

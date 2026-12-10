@@ -11,7 +11,28 @@
       "value_key": "anime-episode.1134.title"
     }
   },
-  "relations": [],
+  "relations": [
+    {
+      "type": "features",
+      "target": "character:borsalino"
+    },
+    {
+      "type": "features",
+      "target": "character:conney"
+    },
+    {
+      "type": "features",
+      "target": "character:alpha"
+    },
+    {
+      "type": "features",
+      "target": "character:alvida"
+    },
+    {
+      "type": "features",
+      "target": "character:monkey-d-luffy"
+    }
+  ],
   "slug_history": [
     "episode-1134"
   ]

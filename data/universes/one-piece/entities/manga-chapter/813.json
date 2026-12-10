@@ -34,6 +34,17 @@
     {
       "type": "adapted-by",
       "target": "anime-episode:764"
+    },
+    {
+      "type": "features",
+      "target": "character:capone-bege"
+    },
+    {
+      "type": "features",
+      "target": "character:crocus",
+      "qualifiers": {
+        "appearance_type": "cover_story"
+      }
     }
   ],
   "slug_history": [

@@ -22,6 +22,10 @@
     {
       "type": "part-of-volume",
       "target": "volume:114"
+    },
+    {
+      "type": "features",
+      "target": "character:buckingham-stussy"
     }
   ],
   "slug_history": [

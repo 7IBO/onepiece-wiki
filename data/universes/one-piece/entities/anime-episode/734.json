@@ -11,7 +11,66 @@
       "value_key": "anime-episode.734.title"
     }
   },
-  "relations": [],
+  "relations": [
+    {
+      "type": "features",
+      "target": "character:monkey-d-luffy"
+    },
+    {
+      "type": "features",
+      "target": "character:abdullah"
+    },
+    {
+      "type": "features",
+      "target": "character:qing-jiao-chin-jao"
+    },
+    {
+      "type": "features",
+      "target": "character:bartolomeo"
+    },
+    {
+      "type": "features",
+      "target": "character:baby-5"
+    },
+    {
+      "type": "features",
+      "target": "character:bomba"
+    },
+    {
+      "type": "features",
+      "target": "character:cotton"
+    },
+    {
+      "type": "features",
+      "target": "character:daikon"
+    },
+    {
+      "type": "features",
+      "target": "character:chao"
+    },
+    {
+      "type": "features",
+      "target": "character:blue-gilly",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:boo",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:baxcon"
+    },
+    {
+      "type": "features",
+      "target": "character:bian"
+    }
+  ],
   "slug_history": [
     "episode-734"
   ]

@@ -202,13 +202,25 @@ describe('registry-resolved relations + occupation matching', () => {
         target: 'crew:straw-hat-pirates',
         qualifiers: { since: 'manga-chapter:5' },
       },
-      { type: 'originates-from', target: 'location:wano' },
       { type: 'ate-fruit', target: 'devil-fruit:gomu-gomu-no-mi' },
     ]);
+    // No character relation carries an origin yet: `originates-from`
+    // starts from a race, so the value stays a warning.
+    expect(result!.warnings.some((w) => w.startsWith('origin:'))).toBe(true);
     // Wrong-type target (a character can't be a member-of target),
     // unknown page, and former lines all surface as warnings.
     expect(result!.warnings.some((w) => w.includes('not a valid member-of target'))).toBe(true);
     expect(result!.warnings.some((w) => w.includes('unresolved "[[Nowhere Island]]"'))).toBe(true);
+  });
+
+  it('keeps a member-of without a cited source as a warning', () => {
+    const bare = syntheticPage(
+      '{{Char Box|ename=Test Guy|first=Chapter 1{{Qref|chap=1}}'
+        + '|affiliation=[[Straw Hat Pirates]]}}',
+    );
+    const result = mapCharacter(bare, { titleIndex, occupations });
+    expect(result!.entity.relations).toEqual([]);
+    expect(result!.warnings.some((w) => w.includes('member-of needs since'))).toBe(true);
   });
 
   it('matches occupations exactly against the vocabulary, flags the rest', () => {

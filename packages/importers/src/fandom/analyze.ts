@@ -537,7 +537,7 @@ export function renderMarkdownSummary(report: AnalyzeReport): string {
   const lines: string[] = [];
   const matchedCategories = report.categories.filter((c) => c.entityType !== null).length;
   const mappedInfoboxes = report.infoboxes.filter((b) => b.mapper !== null).length;
-  lines.push(`# Fandom structural analysis — ${report.wiki}`);
+  lines.push(`# Fandom structural analysis: ${report.wiki}`);
   lines.push('');
   lines.push(`Generated: ${report.generatedAt}`);
   lines.push('');
@@ -560,7 +560,7 @@ export function renderMarkdownSummary(report: AnalyzeReport): string {
     const ignored = box.fields.filter((f) => f.handling === 'ignored').length;
     const unmapped = box.fields.filter((f) => f.handling === 'unmapped').length;
     lines.push(
-      `| ${box.template} | ${box.mapper ?? '—'} | ${box.entityType ?? '—'} | `
+      `| ${box.template} | ${box.mapper ?? '-'} | ${box.entityType ?? '-'} | `
         + `${box.transclusionsSampled} | ${mapped}/${ignored}/${unmapped} |`,
     );
   }
@@ -602,7 +602,7 @@ export function renderMarkdownSummary(report: AnalyzeReport): string {
     const st = box.structure;
     if (st.pages === 0) continue;
     lines.push('');
-    lines.push(`### ${box.template} — ${st.pages} page(s) surveyed`);
+    lines.push(`### ${box.template}: ${st.pages} page(s) surveyed`);
     lines.push('');
     lines.push(
       `${st.qrefsPerPage.toFixed(1)} Qref citation(s) and `
@@ -643,7 +643,7 @@ export function renderMarkdownSummary(report: AnalyzeReport): string {
         ?.fields.find((f) => f.name === gap.field)?.shape;
       lines.push(
         `| ${gap.template} | ${gap.field} | ${gap.occurrences} | `
-          + `${shape === undefined ? '—' : describeShape(shape)} |`,
+          + `${shape === undefined ? '-' : describeShape(shape)} |`,
       );
     }
   }

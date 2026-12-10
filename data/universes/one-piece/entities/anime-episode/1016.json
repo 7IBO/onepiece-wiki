@@ -11,7 +11,16 @@
       "value_key": "anime-episode.1016.title"
     }
   },
-  "relations": [],
+  "relations": [
+    {
+      "type": "features",
+      "target": "character:monkey-d-luffy"
+    },
+    {
+      "type": "features",
+      "target": "character:black-maria"
+    }
+  ],
   "slug_history": [
     "episode-1016"
   ]

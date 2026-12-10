@@ -34,6 +34,29 @@
     {
       "type": "adapted-by",
       "target": "anime-episode:87"
+    },
+    {
+      "type": "features",
+      "target": "character:monkey-d-luffy"
+    },
+    {
+      "type": "features",
+      "target": "character:chess"
+    },
+    {
+      "type": "features",
+      "target": "character:chessmarimo"
+    },
+    {
+      "type": "features",
+      "target": "character:dalton"
+    },
+    {
+      "type": "features",
+      "target": "character:birdy",
+      "qualifiers": {
+        "appearance_type": "cover_story"
+      }
     }
   ],
   "slug_history": [

@@ -15,6 +15,14 @@
     {
       "type": "part-of-arc",
       "target": "arc:whisky-peak"
+    },
+    {
+      "type": "features",
+      "target": "character:mr-9"
+    },
+    {
+      "type": "features",
+      "target": "character:monkey-d-luffy"
     }
   ],
   "slug_history": [

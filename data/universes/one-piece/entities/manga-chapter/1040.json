@@ -30,6 +30,14 @@
     {
       "type": "adapted-by",
       "target": "anime-episode:1067"
+    },
+    {
+      "type": "features",
+      "target": "character:boogie"
+    },
+    {
+      "type": "features",
+      "target": "character:comp"
     }
   ],
   "slug_history": [

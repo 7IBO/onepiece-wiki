@@ -34,6 +34,26 @@
     {
       "type": "adapted-by",
       "target": "anime-episode:696"
+    },
+    {
+      "type": "features",
+      "target": "character:monkey-d-luffy"
+    },
+    {
+      "type": "features",
+      "target": "character:cavendish"
+    },
+    {
+      "type": "features",
+      "target": "character:bartolomeo"
+    },
+    {
+      "type": "features",
+      "target": "character:baby-5"
+    },
+    {
+      "type": "features",
+      "target": "character:qing-jiao-chin-jao"
     }
   ],
   "slug_history": [
