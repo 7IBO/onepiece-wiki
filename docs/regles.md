@@ -1,6 +1,6 @@
 # Rules memo: what is OnePiece.wiki's own
 
-Written on 2026-12-09 (THI-2531). The rules shared by all of Thibault's
+Written on 2026-12-09, gaps read again on 2026-12-10. The rules shared by all of Thibault's
 apps are not copied here: they come with the common kit, a plugin of his
 Claude account (its floor at the start of each thread, `socle:rules` for a
 topic, `socle:traps` for the tools; without the kit, 7IBO/socle `code/`).
@@ -40,7 +40,8 @@ here.
   not apply here.
 - The source of truth is the JSON under `/data`, versioned in Git and
   kept by GitHub; SQLite is rebuilt at each build. Images live in R2 only.
-- No uptime probe and no error reporting yet (THI-2539).
+- Only the home page has an uptime probe; the health routes and the
+  error reports to the console come with their own pull request.
 
 ## For the kit's LOCAL marks
 
@@ -57,12 +58,10 @@ here.
 - **Docs**: `docs/STATE.md` is read first by each thread; decisions are
   ADRs in `docs/DECISIONS.md`.
 
-## Dated gaps to the shared rules (2026-12-09)
+## Dated gaps to the shared rules (2026-12-10)
 
-- No legal notice yet (THI-2043).
 - The Fandom sync is designed for a CI schedule (`docs/FANDOM_SYNC.md`),
   against the jobs rule; the choice is settled when it resumes.
-- No check of ids, dashes or file size in CI yet (THI-2041).
 - `review-product` is still the socle's model, not yet rewritten with
   this app's criteria.
 - Older docs (`docs/STATE.md`, `docs/DEPLOYMENT.md`, part of
