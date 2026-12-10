@@ -11,7 +11,40 @@
       "value_key": "anime-episode.1071.title"
     }
   },
-  "relations": [],
+  "relations": [
+    {
+      "type": "features",
+      "target": "character:monkey-d-luffy"
+    },
+    {
+      "type": "features",
+      "target": "character:boa-marigold",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:boa-sandersonia",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:charlotte-katakuri",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:arlong",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    }
+  ],
   "slug_history": [
     "episode-1071"
   ]

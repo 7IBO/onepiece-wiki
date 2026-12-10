@@ -11,7 +11,54 @@
       "value_key": "anime-episode.516.title"
     }
   },
-  "relations": [],
+  "relations": [
+    {
+      "type": "features",
+      "target": "character:monkey-d-luffy"
+    },
+    {
+      "type": "features",
+      "target": "character:boa-sandersonia"
+    },
+    {
+      "type": "features",
+      "target": "character:boa-marigold"
+    },
+    {
+      "type": "features",
+      "target": "character:cosmos"
+    },
+    {
+      "type": "features",
+      "target": "character:belladonna"
+    },
+    {
+      "type": "features",
+      "target": "character:bluefan"
+    },
+    {
+      "type": "features",
+      "target": "character:borsalino",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:camie",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:aisa"
+    },
+    {
+      "type": "features",
+      "target": "character:aphelandra"
+    }
+  ],
   "slug_history": [
     "episode-516"
   ]

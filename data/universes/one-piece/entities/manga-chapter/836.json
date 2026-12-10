@@ -34,6 +34,36 @@
     {
       "type": "adapted-by",
       "target": "anime-episode:798"
+    },
+    {
+      "type": "features",
+      "target": "character:monkey-d-luffy"
+    },
+    {
+      "type": "features",
+      "target": "character:charlotte-lola",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:charlotte-cracker"
+    },
+    {
+      "type": "features",
+      "target": "character:charlotte-brulee"
+    },
+    {
+      "type": "features",
+      "target": "character:charlotte-pudding",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:carrot"
     }
   ],
   "slug_history": [

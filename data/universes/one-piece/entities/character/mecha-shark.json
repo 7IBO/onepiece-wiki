@@ -19,5 +19,13 @@
       }
     ]
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "resides-in",
+      "target": "location:egghead",
+      "qualifiers": {
+        "since": "manga-chapter:1061"
+      }
+    }
+  ]
 }

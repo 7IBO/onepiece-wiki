@@ -11,7 +11,32 @@
       "value_key": "anime-episode.774.title"
     }
   },
-  "relations": [],
+  "relations": [
+    {
+      "type": "features",
+      "target": "character:monkey-d-luffy"
+    },
+    {
+      "type": "features",
+      "target": "character:carrot"
+    },
+    {
+      "type": "features",
+      "target": "character:concelot"
+    },
+    {
+      "type": "features",
+      "target": "character:bb"
+    },
+    {
+      "type": "features",
+      "target": "character:bepo"
+    },
+    {
+      "type": "features",
+      "target": "character:bariete"
+    }
+  ],
   "slug_history": [
     "episode-774"
   ]

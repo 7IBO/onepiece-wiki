@@ -1,19 +1,12 @@
 /**
- * `robots.txt` and `sitemap.xml` (docs/SEO.md).
+ * `robots.txt` and `sitemap.xml` (docs/SEO.md, ADR-138).
  *
- * The sitemap lists the home page, every public type listing and the
- * overview page of each opened entity. Sub-pages (ADR-110) are
- * `noindex, follow` and out of the sitemap for now: they repeat their
- * overview's facts.
- *
- * Entity pages OPEN IN STEPS (socle `code/seo.md`): a daily cap from a
- * start date, in `rankEntries` order. Koleko pushed 52,000 new pages in
- * one release on 10/11/2026 and its impressions fell from about 3,000
- * to 40 a day from 12/11; this wiki has about 4,000 entity pages and
- * opens them a few hundred a day instead. A page not yet opened is
- * left out of the sitemap AND answers `noindex, follow`. The set grows
- * every day with no deployment, because both are computed from the
- * date.
+ * The sitemap lists the home page, every public listing and each opened
+ * entity overview; sub-pages stay out (ADR-110). Entity pages open in
+ * steps from a start date, a daily cap in `rankEntries` order, because
+ * a site that pushes thousands of new pages at once loses its ranking
+ * (the Koleko lesson in ADR-138). A page not yet opened is out of the
+ * sitemap and answers `noindex, follow`; both follow the date.
  */
 import { SITE_ORIGIN } from '../src/lib/seo';
 import { getCatalogue } from './catalogue';
@@ -23,12 +16,23 @@ import * as db from './db';
  * The opening schedule. Changing either value is an SEO change: it is
  * logged in the Journal of docs/SEO.md, one variable per release.
  */
-export const SITEMAP_OPENING = {
-  /** First day entity pages are offered, UTC, `YYYY-MM-DD`. */
-  start: '2026-12-15',
+export const SITEMAP_OPENING: SitemapOpening = {
+  /**
+   * First day entity pages are offered, UTC, `YYYY-MM-DD`. `null` until
+   * launch: the whole site answers `noindex` (docs/DEPLOYMENT.md § 5),
+   * so no sitemap is served and robots.txt names none.
+   */
+  start: null,
   /** Entity pages added per day from `start`. */
   perDay: 250,
-} as const;
+};
+
+type SitemapOpening = { readonly start: string | null; readonly perDay: number; };
+
+/** Whether the sitemap is served at all (false until launch). */
+export function isSitemapOpen(opening: SitemapOpening = SITEMAP_OPENING): boolean {
+  return opening.start !== null;
+}
 
 const DAY_MS = 86_400_000;
 
@@ -36,8 +40,9 @@ const DAY_MS = 86_400_000;
 export function openedCount(
   total: number,
   today: Date,
-  opening: { readonly start: string; readonly perDay: number; } = SITEMAP_OPENING,
+  opening: SitemapOpening = SITEMAP_OPENING,
 ): number {
+  if (opening.start === null) return 0;
   const start = Date.parse(`${opening.start}T00:00:00Z`);
   if (Number.isNaN(start) || today.getTime() < start) return 0;
   const days = Math.floor((today.getTime() - start) / DAY_MS) + 1;
@@ -69,15 +74,13 @@ export function renderSitemap(paths: readonly string[], origin: string = SITE_OR
  * results stay open so robots read their `noindex`; the legacy `/e/`
  * and `/t/` prefixes stay open so robots follow their 301.
  */
-export function renderRobots(origin: string = SITE_ORIGIN): string {
-  return [
-    'User-agent: *',
-    'Allow: /',
-    'Disallow: /_serverFn/',
-    '',
-    `Sitemap: ${origin}/sitemap.xml`,
-    '',
-  ].join('\n');
+export function renderRobots(
+  origin: string = SITE_ORIGIN,
+  opening: SitemapOpening = SITEMAP_OPENING,
+): string {
+  const lines = ['User-agent: *', 'Allow: /', 'Disallow: /_serverFn/', ''];
+  if (isSitemapOpen(opening)) lines.push(`Sitemap: ${origin}/sitemap.xml`, '');
+  return lines.join('\n');
 }
 
 /**
@@ -148,9 +151,10 @@ export async function isEntityOpened(
   type: string,
   slug: string,
   today: Date = new Date(),
+  opening: SitemapOpening = SITEMAP_OPENING,
 ): Promise<boolean> {
   const entries = await rankedEntries();
-  const count = openedCount(entries.length, today);
+  const count = openedCount(entries.length, today, opening);
   for (let i = 0; i < count; i += 1) {
     const entry = entries[i];
     if (entry !== undefined && entry.type === type && entry.slug === slug) return true;
@@ -159,13 +163,16 @@ export async function isEntityOpened(
 }
 
 /** Every path the sitemap lists on `today`, home first. */
-export async function sitemapPaths(today: Date = new Date()): Promise<readonly string[]> {
+export async function sitemapPaths(
+  today: Date = new Date(),
+  opening: SitemapOpening = SITEMAP_OPENING,
+): Promise<readonly string[]> {
   const cat = await getCatalogue();
   const segmentOf = (type: string): string => cat.entityTypes.get(type)?.url_segment ?? type;
   const listings = db.listTypeCounts()
     .filter((row) => row.count > 0 && cat.entityTypes.get(row.type)?.public_listing !== false)
     .map((row) => `/${segmentOf(row.type)}`);
   const entries = await rankedEntries();
-  const opened = entries.slice(0, openedCount(entries.length, today));
+  const opened = entries.slice(0, openedCount(entries.length, today, opening));
   return ['/', ...listings, ...opened.map((row) => `/${segmentOf(row.type)}/${row.slug}`)];
 }

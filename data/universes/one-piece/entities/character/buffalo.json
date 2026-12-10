@@ -45,5 +45,10 @@
       }
     ]
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "ate-fruit",
+      "target": "devil-fruit:guru-guru-no-mi"
+    }
+  ]
 }

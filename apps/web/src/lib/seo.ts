@@ -70,6 +70,18 @@ export function sectionDescription(
   return clipDescription(`${sectionLabel}${COLON[locale]}${base}`);
 }
 
+/** The `seo` an entity overview's loader returns. */
+export function entitySeo(
+  view: EntityPageView & { readonly indexable: boolean; },
+  locale: Locale,
+): PageSeo {
+  return {
+    description: entityDescription(view, locale),
+    canonical: canonicalUrl(`/${view.urlSegment}/${view.slug}`),
+    indexable: view.indexable,
+  };
+}
+
 export function typeListDescription(view: TypeListView, locale: Locale): string {
   const count = new Intl.NumberFormat(locale).format(view.items.length);
   return clipDescription(
@@ -94,4 +106,13 @@ export function seoHead(seo: PageSeo | undefined): {
     ],
     links: [{ rel: 'canonical', href: seo.canonical }],
   };
+}
+
+/** A page's whole `head`: its title, then `seoHead`. */
+export function pageHead(title: string, seo: PageSeo | undefined): {
+  meta: ({ title: string; } | { name: string; content: string; })[];
+  links: { rel: string; href: string; }[];
+} {
+  const { meta, links } = seoHead(seo);
+  return { meta: [{ title }, ...meta], links: [...links] };
 }

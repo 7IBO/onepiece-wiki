@@ -34,6 +34,18 @@
     {
       "type": "adapted-by",
       "target": "anime-episode:963"
+    },
+    {
+      "type": "features",
+      "target": "character:ashura-doji"
+    },
+    {
+      "type": "features",
+      "target": "character:atmos"
+    },
+    {
+      "type": "features",
+      "target": "character:andre"
     }
   ],
   "slug_history": [

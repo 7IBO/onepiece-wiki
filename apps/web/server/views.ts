@@ -179,7 +179,7 @@ export type CrossedView = {
 
 export type HomeView = {
   readonly groups: readonly TypeGroup[];
-  readonly totalEntities: number;
+  readonly totalEntities: number | null; // null when shared (ADR-135)
   /** The works just behind the cursor; empty when none is declared. */
   readonly crossed: readonly CrossedView[];
   /** Inclusive ordinal span of `crossed`, for the section's overline. */
@@ -527,7 +527,6 @@ export type EntityView = {
 export type GatedEntityView = {
   readonly kind: 'gated';
   readonly type: string;
-  /** The type's `url_segment` from its schema, for the canonical address. */
   readonly urlSegment: string;
   readonly typeLabel: string;
   readonly slug: string;
@@ -2926,19 +2925,11 @@ export async function buildEntityView(
   const typeLabel = entityTypeLabel(cat, row.type, locale);
   const name = resolveEntityName(row, cat, locale, cursor);
 
-  // Progression gate (WEB_APP.md rule 3): when every appearance anchor
-  // sits beyond the cursor — or the entity IS a beyond-cursor source
-  // (a chapter you have not reached) — show the name and withhold
-  // everything else.
+  // Progression gate (WEB_APP.md rule 3): every appearance anchor, or
+  // the entity itself as a source, sits beyond the cursor.
   if (!isEntityVisible(row, cursor)) {
-    return {
-      kind: 'gated',
-      type: row.type,
-      urlSegment: urlSegmentOf(cat, row.type),
-      typeLabel,
-      slug: row.slug,
-      name,
-    };
+    const urlSegment = urlSegmentOf(cat, row.type);
+    return { kind: 'gated', type: row.type, urlSegment, typeLabel, slug: row.slug, name };
   }
 
   const edges = db.listRelationsFrom(row.id).filter((edge) => isEdgeVisible(edge, cursor));

@@ -34,6 +34,22 @@
     {
       "type": "adapted-by",
       "target": "anime-episode:1038"
+    },
+    {
+      "type": "features",
+      "target": "character:bepo"
+    },
+    {
+      "type": "features",
+      "target": "character:who-s-who"
+    },
+    {
+      "type": "features",
+      "target": "character:black-maria"
+    },
+    {
+      "type": "features",
+      "target": "character:bao-huang"
     }
   ],
   "slug_history": [

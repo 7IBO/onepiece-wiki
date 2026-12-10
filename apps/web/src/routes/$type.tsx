@@ -39,7 +39,7 @@
  */
 import { createFileRoute, notFound } from '@tanstack/react-router';
 import { type ReactElement, useMemo, useState } from 'react';
-import { type EntityListItem, fetchTypeList, isSlugParam } from '../api';
+import { type EntityListItem, fetchTypeList, isSlug } from '../api';
 import { CardGrid, EntityCard } from '../components/EntityCard';
 import { ScopeContext } from '../components/EntityChip';
 import { FacetSidebar } from '../components/list/FacetSidebar';
@@ -53,7 +53,7 @@ import { useLocale } from './__root';
 export const Route = createFileRoute('/$type')({
   validateSearch: validateScopeSearch,
   loader: async ({ context, params }) => {
-    if (!isSlugParam(params.type)) throw notFound();
+    if (!isSlug(params.type)) throw notFound();
     const view = await fetchTypeList({
       data: { locale: context.locale, type: params.type },
     });
@@ -70,7 +70,7 @@ export const Route = createFileRoute('/$type')({
   head: ({ loaderData }) => {
     const seo = seoHead(loaderData?.seo);
     return {
-      meta: [{ title: `${loaderData?.label ?? 'Wiki'} — One Piece Wiki` }, ...seo.meta],
+      meta: [{ title: `${loaderData?.label ?? 'Wiki'} · One Piece Wiki` }, ...seo.meta],
       links: [...seo.links],
     };
   },

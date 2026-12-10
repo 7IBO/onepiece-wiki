@@ -25,5 +25,10 @@
       "value": "01-01"
     }
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "ate-fruit",
+      "target": "devil-fruit:bijo-bijo-no-mi"
+    }
+  ]
 }

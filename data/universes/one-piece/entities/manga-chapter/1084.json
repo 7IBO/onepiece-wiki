@@ -30,6 +30,17 @@
     {
       "type": "adapted-by",
       "target": "anime-episode:1118"
+    },
+    {
+      "type": "features",
+      "target": "character:bian"
+    },
+    {
+      "type": "features",
+      "target": "character:carrot",
+      "qualifiers": {
+        "appearance_type": "cover_story"
+      }
     }
   ],
   "slug_history": [

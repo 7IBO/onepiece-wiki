@@ -30,6 +30,33 @@
     {
       "type": "adapted-by",
       "target": "anime-episode:392"
+    },
+    {
+      "type": "features",
+      "target": "character:monkey-d-luffy"
+    },
+    {
+      "type": "features",
+      "target": "character:capone-bege"
+    },
+    {
+      "type": "features",
+      "target": "character:basil-hawkins"
+    },
+    {
+      "type": "features",
+      "target": "character:bepo"
+    },
+    {
+      "type": "features",
+      "target": "character:camie"
+    },
+    {
+      "type": "features",
+      "target": "character:blueno",
+      "qualifiers": {
+        "appearance_type": "cover_story"
+      }
     }
   ],
   "slug_history": [

@@ -30,11 +30,17 @@ describe('openedCount', () => {
   test('never offers more than the corpus holds', () => {
     expect(openedCount(4000, new Date('2027-06-01T00:00:00Z'), opening)).toBe(4000);
   });
+
+  test('offers nothing while the opening has no start (before launch)', () => {
+    expect(openedCount(4000, new Date('2027-06-01T00:00:00Z'), { start: null, perDay: 250 })).toBe(
+      0,
+    );
+  });
 });
 
 describe('renderers', () => {
   test('robots.txt leaves search open for its noindex and names the sitemap', () => {
-    const robots = renderRobots('https://example.test');
+    const robots = renderRobots('https://example.test', opening);
     expect(robots).not.toContain('/search');
     expect(robots).toContain('Disallow: /_serverFn/');
     expect(robots).toContain('Sitemap: https://example.test/sitemap.xml');
@@ -63,7 +69,7 @@ describe('rankEntries', () => {
 
 describe.skipIf(!existsSync(DB_PATH))('sitemap paths (real artifact)', () => {
   test('home and listings before the start, each path once', async () => {
-    const before = await sitemapPaths(new Date('2026-01-01T00:00:00Z'));
+    const before = await sitemapPaths(new Date('2026-01-01T00:00:00Z'), opening);
     expect(before[0]).toBe('/');
     expect(before).toContain('/characters');
     expect(before.every((path) => path.split('/').length === 2)).toBe(true);
@@ -71,7 +77,7 @@ describe.skipIf(!existsSync(DB_PATH))('sitemap paths (real artifact)', () => {
   });
 
   test('characters open first, on their canonical segment', async () => {
-    const day = await sitemapPaths(new Date('2026-12-15T08:00:00Z'));
+    const day = await sitemapPaths(new Date('2026-12-15T08:00:00Z'), opening);
     const entities = day.filter((path) => path.split('/').length === 3);
     expect(entities.length).toBe(250);
     expect(entities).toContain('/characters/monkey-d-luffy');
@@ -82,8 +88,9 @@ describe.skipIf(!existsSync(DB_PATH))('sitemap paths (real artifact)', () => {
 
   test('a page is indexable exactly when the sitemap offers it', async () => {
     const day = new Date('2026-12-15T08:00:00Z');
-    expect(await isEntityOpened('character', 'monkey-d-luffy', day)).toBe(true);
-    expect(await isEntityOpened('anime-episode', '734', day)).toBe(false);
-    expect(await isEntityOpened('character', 'monkey-d-luffy', new Date('2026-12-01'))).toBe(false);
+    expect(await isEntityOpened('character', 'monkey-d-luffy', day, opening)).toBe(true);
+    expect(await isEntityOpened('anime-episode', '734', day, opening)).toBe(false);
+    expect(await isEntityOpened('character', 'monkey-d-luffy', new Date('2026-12-01'), opening))
+      .toBe(false);
   });
 });

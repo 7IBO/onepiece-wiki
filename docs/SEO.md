@@ -1,6 +1,6 @@
 # SEO: what search engines read
 
-Written 2026-12-09 (ADR-134). The common rules are the kit's
+Written 2026-12-09 (ADR-138). The common rules are the kit's
 (`socle:rules`, topic SEO); this file says where each item lives in
 this app, what is kept out on purpose, the gaps to the rules, and the
 journal of SEO changes.
@@ -46,6 +46,11 @@ journal of SEO changes.
 
 ## Opening in steps
 
+Until launch the whole site answers `X-Robots-Tag: noindex, nofollow`
+(`docs/DEPLOYMENT.md` § 5): `SITEMAP_OPENING.start` is `null`,
+`/sitemap.xml` answers 404 and `robots.txt` names no sitemap. On launch
+day the start takes that date.
+
 Home and every public listing are open from the start. Entity
 overviews open from `SITEMAP_OPENING.start`, `SITEMAP_OPENING.perDay`
 more each day (UTC), in the order of `rankEntries`: by type tier, then
@@ -69,3 +74,4 @@ per release.
 | Date       | Variable                                                                                                                                                                | Before → after                                                |
 | ---------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------- |
 | 2026-12-09 | First SEO release: robots.txt, sitemap and opening from 2026-12-15 at 250 entity pages a day, a description and a canonical per page, `noindex` on search and sub-pages | none (robots.txt and sitemap answered 500) → as written above |
+| 2026-12-10 | `SITEMAP_OPENING.start`, while the site is closed until launch                                                                                                          | 2026-12-15 → `null` (no sitemap, robots.txt names none)       |

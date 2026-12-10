@@ -27,5 +27,20 @@
       }
     ]
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "resides-in",
+      "target": "location:goa-kingdom",
+      "qualifiers": {
+        "since": "manga-chapter:587"
+      }
+    },
+    {
+      "type": "resides-in",
+      "target": "location:dawn-island",
+      "qualifiers": {
+        "since": "manga-chapter:587"
+      }
+    }
+  ]
 }

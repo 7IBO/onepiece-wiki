@@ -34,6 +34,10 @@
     {
       "type": "adapted-by",
       "target": "anime-episode:880"
+    },
+    {
+      "type": "features",
+      "target": "character:belo-betty"
     }
   ],
   "slug_history": [

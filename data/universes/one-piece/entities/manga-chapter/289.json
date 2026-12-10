@@ -30,6 +30,17 @@
     {
       "type": "adapted-by",
       "target": "anime-episode:188"
+    },
+    {
+      "type": "features",
+      "target": "character:coburn"
+    },
+    {
+      "type": "features",
+      "target": "character:komille",
+      "qualifiers": {
+        "appearance_type": "cover_story"
+      }
     }
   ],
   "slug_history": [

@@ -30,6 +30,18 @@
     {
       "type": "adapted-by",
       "target": "anime-episode:311"
+    },
+    {
+      "type": "features",
+      "target": "character:monkey-d-luffy"
+    },
+    {
+      "type": "features",
+      "target": "ship:going-merry"
+    },
+    {
+      "type": "features",
+      "target": "character:dago"
     }
   ],
   "slug_history": [

@@ -4,8 +4,8 @@ Comment les deux applications arrivent en ligne, et ce qui ne peut se
 vérifier que sur la plateforme.
 
 > **Règle du projet** (`/CLAUDE.md`, définition du « done », point 7) : la
-> configuration de déploiement — `vercel.json`, preset nitro,
-> `NITRO_PRESET` — **ne peut pas être vérifiée en local**. Elle ne se
+> configuration de déploiement : `vercel.json`, preset nitro,
+> `NITRO_PRESET` : **ne peut pas être vérifiée en local**. Elle ne se
 > prouve que sur la plateforme. Ne jamais la merger à l'aveugle. Rappel
 > de l'incident #23 : un changement de `buildCommand` passait tous les
 > checks locaux et cassait le déploiement Vercel.
@@ -55,7 +55,7 @@ pas.
 Conséquence : **on garde un seul driver SQLite** pour le build et pour la
 lecture, et l'abstraction Node envisagée par ADR-012 reste au placard.
 
-## 3. Embarquer la base dans le bundle — résolu
+## 3. Embarquer la base dans le bundle : résolu
 
 Deux défauts se cachaient l'un derrière l'autre. Les deux sont corrigés.
 
@@ -90,7 +90,7 @@ SQLite artifact not found at /var/task/dist/onepiece.db
 ```
 
 `apps/web/scripts/bundle-db.ts`, branché en fin de `build`, copie
-l'artefact **à côté de l'entrée serveur** — dans
+l'artefact **à côté de l'entrée serveur** : dans
 `.vercel/output/functions/__server.func/dist/` sur Vercel, dans
 `.output/server/dist/` sinon. C'est exactement là que la remontée
 existante aboutit : aucune variable d'environnement n'est nécessaire,
@@ -105,7 +105,7 @@ données vivaient dans `dist/onepiece.db-wal`.
 
 Tout fonctionnait en local **uniquement parce que le fichier annexe se
 trouvait à côté**. Le premier transport du seul `.db` livrait une base
-vide — c'est ce qui s'est produit au premier essai de bundling.
+vide : c'est ce qui s'est produit au premier essai de bundling.
 
 `packages/db-builder/src/writer.ts` termine désormais par
 `wal_checkpoint(TRUNCATE)` puis `journal_mode = DELETE` : l'artefact
@@ -131,12 +131,12 @@ Ces étapes ne sont pas scriptables depuis le dépôt :
 
 1. **Créer un second projet Vercel** sur `7IBO/one-piece-wiki-v4`. ✅ fait
 2. Régler sa **Root Directory** sur `apps/web`, et activer **« Include
-   files outside the root directory »** — le build a besoin des
+   files outside the root directory »** : le build a besoin des
    workspaces et de `/data`. ✅ fait
 3. **Laisser les trois overrides ÉTEINTS** (Build Command, Output
    Directory, Install Command) : `apps/web/vercel.json` fournit les
    commandes et fait autorité. Un override **activé mais vide** n'est
-   pas neutre — Vercel l'interprète comme « la sortie est la Root
+   pas neutre : Vercel l'interprète comme « la sortie est la Root
    Directory » et a publié `apps/web/` **en statique**, servant le code
    source et renvoyant 404 sur toutes les routes.
 4. Brancher le domaine sur ce projet, **pas** sur celui du dashboard.
@@ -147,7 +147,44 @@ Ces étapes ne sont pas scriptables depuis le dépôt :
 `ONEPIECE_DB_PATH` n'est **pas** nécessaire : le hook de build place
 l'artefact là où la résolution le cherche déjà.
 
-## 5. Contrainte de fond à garder en tête
+## 5. Fermé aux moteurs jusqu'au lancement
+
+Tranché le 10/12, Thibault peut le rouvrir : un site pas fini
+n'est pas indexé. Les deux projets Vercel (`apps/web` et
+`apps/dashboard`) le disent de la même façon, dans le code :
+
+- un en-tête `X-Robots-Tag: noindex, nofollow` sur toutes les réponses,
+  posé par une `routeRules` de nitro dans `vite.config.ts`. Le preset
+  `vercel` en fait une route d'en-têtes dans
+  `.vercel/output/config.json` ; sur le serveur node, un middleware ;
+- un `robots.txt` en 200 qui laisse explorer (`Allow: /`, sans
+  sitemap) : `public/robots.txt` pour le dashboard, la route
+  `robots[.]txt.ts` pour le site (`docs/SEO.md`). Un `Disallow`
+  empêcherait Google de relire les pages et d'y voir le `noindex` :
+  l'accueil déjà indexé de `one-piece.wiki` y resterait.
+
+Pas de `sitemap.xml` sur le site : tant que `SITEMAP_OPENING.start`
+(`apps/web/server/sitemap.ts`) vaut `null`, l'adresse répond 404 et
+`robots.txt` ne nomme aucun sitemap.
+
+Le jour du lancement : retirer la `routeRules` du site, donner à
+`SITEMAP_OPENING.start` la date du jour (les fiches s'ouvrent alors par
+paliers, `docs/SEO.md`), ajouter la propriété Search Console et y
+envoyer le sitemap.
+
+Vérifier après chaque déploiement :
+`curl -sI https://onepiece.wiki/ | grep -i x-robots` et
+`curl -s https://onepiece.wiki/robots.txt`.
+
+### Journal SEO
+
+Une ligne par variable changée, avec la date et la valeur avant et après.
+
+| Date  | Variable                  | Avant                   | Après                           |
+| ----- | ------------------------- | ----------------------- | ------------------------------- |
+| 10/12 | Indexation (deux projets) | ouverte, robots.txt 500 | `noindex, nofollow`, robots 200 |
+
+## 6. Contrainte de fond à garder en tête
 
 Le corpus est lu depuis un fichier SQLite embarqué dans le déploiement.
 C'est parfait pour de la donnée de référence qui ne change qu'au build,
@@ -156,7 +193,7 @@ vérité ; SQLite est dérivé et jetable ; on n'écrit jamais dedans à
 l'exécution).
 
 En revanche, dès qu'on ajoutera des **comptes utilisateurs** (progression
-personnelle, favoris, profil — cf. `VISION.md` §5.3), cette donnée-là
+personnelle, favoris, profil : cf. `VISION.md` §5.3), cette donnée-là
 sera _mutable et par utilisateur_. Elle ne peut pas vivre dans un
 artefact de build en lecture seule, ni dans `/data`. Il faudra un
 véritable stockage d'exécution, et ce sera une décision d'architecture à

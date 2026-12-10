@@ -38,6 +38,21 @@
     {
       "type": "adapted-by",
       "target": "anime-episode:55"
+    },
+    {
+      "type": "features",
+      "target": "character:monkey-d-luffy"
+    },
+    {
+      "type": "features",
+      "target": "character:bogard",
+      "qualifiers": {
+        "appearance_type": "cover_story"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:birdy"
     }
   ],
   "slug_history": [

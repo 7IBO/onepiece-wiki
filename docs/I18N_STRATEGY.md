@@ -31,7 +31,7 @@ values.
 
 ### 3. Content (entity-specific data)
 
-Names, descriptions, narratives — everything that varies per entity per
+Names, descriptions, narratives: everything that varies per entity per
 locale.
 
 - **Storage**: parallel tree under `/data/universes/<u>/translations/`
@@ -46,15 +46,15 @@ Three related but distinct names appear across the data model and
 schemas. The full specification lives in `/docs/SCHEMA_SPEC.md` under
 "Localization terminology"; this section is the editor-facing summary.
 
-- **`i18n_key`** — the **`value_type`** on a property type that marks
+- **`i18n_key`**: the **`value_type`** on a property type that marks
   the property's values as localizable. Property types with this
   `value_type` store i18n keys, not literal strings.
 
-- **`value_key`** — the **field** inside a historisable property entry
+- **`value_key`**: the **field** inside a historisable property entry
   that holds the i18n key, replacing the bare `value` when the property
   is localizable.
 
-- **`canonical_name_key`** — a **top-level field on the entity** holding
+- **`canonical_name_key`**: a **top-level field on the entity** holding
   the i18n key for its canonical display name. Distinct from the
   historisable `name` property: `canonical_name_key` is what listings,
   breadcrumbs, and search results render.
@@ -139,9 +139,9 @@ edition variant → the key's `default` → the `en` fallback.
 A name entry's `name_type` distinguishes not only common/true/alias/… but
 three **script/meaning axes**:
 
-- `native_script` — the original Japanese (kanji/kana), e.g. `ゴムゴムの実`.
-- `romanized` — the Hepburn romanization, e.g. `Gomu Gomu no Mi`.
-- `literal_meaning` — an English/French gloss, e.g. "Gum-Gum".
+- `native_script`: the original Japanese (kanji/kana), e.g. `ゴムゴムの実`.
+- `romanized`: the Hepburn romanization, e.g. `Gomu Gomu no Mi`.
+- `literal_meaning`: an English/French gloss, e.g. "Gum-Gum".
 
 `native_script` and `romanized` are **locale-neutral content**: the same
 string resolves under every UI locale (store it once; `en`, `fr` share it)
@@ -244,10 +244,10 @@ The data model never needs to change to support a new locale.
 
 Since 2026-08-08 the locale set is two-tiered:
 
-- **UI locales** (`Locale`: `en`, `fr`) — what the dashboard and the
+- **UI locales** (`Locale`: `en`, `fr`), what the dashboard and the
   public wiki chrome render in, what display-name resolution falls
   back through. Unchanged.
-- **Data locales** (`DataLocale`: `en`, `fr`, `ja`, `ja-latn`) — the
+- **Data locales** (`DataLocale`: `en`, `fr`, `ja`, `ja-latn`), the
   locales a TRANSLATION VALUE may exist in. `ja` is the original
   Japanese script; `ja-latn` (proper BCP-47 subtag) is the romanized
   transliteration.
@@ -255,10 +255,10 @@ Since 2026-08-08 the locale set is two-tiered:
 `ja` and `ja-latn` are **editable in the dashboard only**: the entity
 form offers a 日本語 input on every localizable value, and a Rōmaji
 input ONLY on property types flagged `romanizable: true` (`name`,
-`epithet`, `title_key` — name-like values; never descriptions,
+`epithet`, `title_key`: name-like values; never descriptions,
 narratives or any free text). Neither appears in any locale switcher,
 and the public wiki does not render them in v1 (they ride the
-`translations` table for future use — e.g. a "original name" infobox
+`translations` table for future use: e.g. a "original name" infobox
 row). Narratives stay `en`/`fr`.
 
 Storage is the normal per-locale tree

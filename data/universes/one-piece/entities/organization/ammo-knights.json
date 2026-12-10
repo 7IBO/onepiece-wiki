@@ -16,5 +16,13 @@
       "value": "unknown"
     }
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "based-in",
+      "target": "location:fish-man-island",
+      "qualifiers": {
+        "since": "manga-chapter:609"
+      }
+    }
+  ]
 }

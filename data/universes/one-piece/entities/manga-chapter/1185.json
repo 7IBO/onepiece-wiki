@@ -18,7 +18,12 @@
       "territory": "jp"
     }
   },
-  "relations": [],
+  "relations": [
+    {
+      "type": "features",
+      "target": "character:candelle"
+    }
+  ],
   "slug_history": [
     "chapter-1185"
   ]

@@ -22,6 +22,18 @@
     {
       "type": "part-of-volume",
       "target": "volume:115"
+    },
+    {
+      "type": "features",
+      "target": "character:crocus"
+    },
+    {
+      "type": "features",
+      "target": "character:boa-sandersonia"
+    },
+    {
+      "type": "features",
+      "target": "character:boa-marigold"
     }
   ],
   "slug_history": [

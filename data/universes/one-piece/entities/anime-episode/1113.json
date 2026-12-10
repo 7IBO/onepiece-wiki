@@ -11,7 +11,12 @@
       "value_key": "anime-episode.1113.title"
     }
   },
-  "relations": [],
+  "relations": [
+    {
+      "type": "features",
+      "target": "character:avalo-pizarro"
+    }
+  ],
   "slug_history": [
     "episode-1113"
   ]

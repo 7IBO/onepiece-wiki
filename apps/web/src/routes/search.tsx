@@ -32,8 +32,8 @@ export const Route = createFileRoute('/search')({
   head: ({ loaderData }) => ({
     meta: [{
       title: loaderData?.query === undefined || loaderData.query === ''
-        ? 'Search — One Piece Wiki'
-        : `${loaderData.query} — One Piece Wiki`,
+        ? 'Search · One Piece Wiki'
+        : `${loaderData.query} · One Piece Wiki`,
     }, {
       // A results page is a variant of the corpus, not a page of its
       // own (docs/SEO.md, pages kept out). robots.txt leaves `/search`

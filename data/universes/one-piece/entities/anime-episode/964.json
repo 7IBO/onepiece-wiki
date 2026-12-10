@@ -11,7 +11,16 @@
       "value_key": "anime-episode.964.title"
     }
   },
-  "relations": [],
+  "relations": [
+    {
+      "type": "features",
+      "target": "character:atmos"
+    },
+    {
+      "type": "features",
+      "target": "character:andre"
+    }
+  ],
   "slug_history": [
     "episode-964"
   ]

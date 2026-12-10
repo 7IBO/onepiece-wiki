@@ -30,6 +30,22 @@
     {
       "type": "adapted-by",
       "target": "anime-episode:1116"
+    },
+    {
+      "type": "features",
+      "target": "character:alvida"
+    },
+    {
+      "type": "features",
+      "target": "character:cabaji"
+    },
+    {
+      "type": "features",
+      "target": "character:belo-betty"
+    },
+    {
+      "type": "features",
+      "target": "character:ahiru"
     }
   ],
   "slug_history": [

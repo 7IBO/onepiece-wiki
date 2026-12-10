@@ -34,6 +34,17 @@
     {
       "type": "adapted-by",
       "target": "anime-episode:494"
+    },
+    {
+      "type": "features",
+      "target": "character:absalom",
+      "qualifiers": {
+        "appearance_type": "cover_story"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:monkey-d-luffy"
     }
   ],
   "slug_history": [

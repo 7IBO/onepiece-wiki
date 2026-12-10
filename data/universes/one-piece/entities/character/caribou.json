@@ -49,5 +49,10 @@
       "value": "XF"
     }
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "ate-fruit",
+      "target": "devil-fruit:numa-numa-no-mi"
+    }
+  ]
 }
