@@ -15,6 +15,34 @@
     {
       "type": "part-of-arc",
       "target": "arc:amazon-lily"
+    },
+    {
+      "type": "features",
+      "target": "character:boa-sandersonia"
+    },
+    {
+      "type": "features",
+      "target": "character:boa-marigold"
+    },
+    {
+      "type": "features",
+      "target": "character:belladonna"
+    },
+    {
+      "type": "features",
+      "target": "character:monkey-d-luffy"
+    },
+    {
+      "type": "features",
+      "target": "character:aphelandra"
+    },
+    {
+      "type": "features",
+      "target": "character:cosmos"
+    },
+    {
+      "type": "features",
+      "target": "character:bluefan"
     }
   ],
   "slug_history": [

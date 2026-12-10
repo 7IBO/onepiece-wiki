@@ -22,5 +22,13 @@
       "value": "11-21"
     }
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "organization:baroque-works",
+      "qualifiers": {
+        "since": "manga-chapter:128"
+      }
+    }
+  ]
 }

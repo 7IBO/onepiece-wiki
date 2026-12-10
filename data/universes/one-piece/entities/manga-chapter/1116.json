@@ -30,6 +30,22 @@
     {
       "type": "adapted-by",
       "target": "anime-episode:1149"
+    },
+    {
+      "type": "features",
+      "target": "character:komille"
+    },
+    {
+      "type": "features",
+      "target": "character:chaka"
+    },
+    {
+      "type": "features",
+      "target": "character:crocus"
+    },
+    {
+      "type": "features",
+      "target": "character:ahiru"
     }
   ],
   "slug_history": [

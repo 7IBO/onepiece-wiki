@@ -11,7 +11,72 @@
       "value_key": "anime-episode.1087.title"
     }
   },
-  "relations": [],
+  "relations": [
+    {
+      "type": "features",
+      "target": "character:benn-beckman"
+    },
+    {
+      "type": "features",
+      "target": "character:bonk-punch"
+    },
+    {
+      "type": "features",
+      "target": "character:monkey-d-luffy",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:aramaki",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:catarina-devon",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:boa-marigold",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:boa-sandersonia",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:aphelandra",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:cosmos",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:bluefan",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    }
+  ],
   "slug_history": [
     "episode-1087"
   ]

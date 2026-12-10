@@ -15,6 +15,33 @@
     {
       "type": "part-of-arc",
       "target": "arc:marineford"
+    },
+    {
+      "type": "features",
+      "target": "character:atmos"
+    },
+    {
+      "type": "features",
+      "target": "character:borsalino"
+    },
+    {
+      "type": "features",
+      "target": "character:blamenco"
+    },
+    {
+      "type": "features",
+      "target": "character:monkey-d-luffy",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:brannew"
+    },
+    {
+      "type": "features",
+      "target": "character:dalmation"
     }
   ],
   "slug_history": [

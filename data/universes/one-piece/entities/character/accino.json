@@ -33,5 +33,17 @@
       }
     ]
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "organization:accino-family",
+      "qualifiers": {
+        "since": "anime-episode:326"
+      }
+    },
+    {
+      "type": "ate-fruit",
+      "target": "devil-fruit:atsu-atsu-no-mi"
+    }
+  ]
 }

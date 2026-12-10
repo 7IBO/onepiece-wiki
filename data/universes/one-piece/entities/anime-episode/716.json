@@ -11,7 +11,32 @@
       "value_key": "anime-episode.716.title"
     }
   },
-  "relations": [],
+  "relations": [
+    {
+      "type": "features",
+      "target": "character:chao"
+    },
+    {
+      "type": "features",
+      "target": "character:bian"
+    },
+    {
+      "type": "features",
+      "target": "character:bomba"
+    },
+    {
+      "type": "features",
+      "target": "character:baxcon"
+    },
+    {
+      "type": "features",
+      "target": "character:bobomba"
+    },
+    {
+      "type": "features",
+      "target": "character:monkey-d-luffy"
+    }
+  ],
   "slug_history": [
     "episode-716"
   ]

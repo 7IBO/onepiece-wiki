@@ -11,6 +11,7 @@
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
 import { Route as TypeRouteImport } from './routes/$type'
+import { Route as LegalRouteImport } from './routes/legal'
 import { Route as SearchRouteImport } from './routes/search'
 import { Route as TypeSlugRouteImport } from './routes/$type_.$slug'
 import { Route as TTypeRouteImport } from './routes/t.$type'
@@ -25,6 +26,11 @@ const IndexRoute = IndexRouteImport.update({
 const TypeRoute = TypeRouteImport.update({
   id: '/$type',
   path: '/$type',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const LegalRoute = LegalRouteImport.update({
+  id: '/legal',
+  path: '/legal',
   getParentRoute: () => rootRouteImport,
 } as any)
 const SearchRoute = SearchRouteImport.update({
@@ -56,6 +62,7 @@ const ETypeSlugRoute = ETypeSlugRouteImport.update({
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
   '/$type': typeof TypeRoute
+  '/legal': typeof LegalRoute
   '/search': typeof SearchRoute
   '/$type/$slug': typeof TypeSlugRoute
   '/t/$type': typeof TTypeRoute
@@ -65,6 +72,7 @@ export interface FileRoutesByFullPath {
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
   '/$type': typeof TypeRoute
+  '/legal': typeof LegalRoute
   '/search': typeof SearchRoute
   '/$type/$slug': typeof TypeSlugRoute
   '/t/$type': typeof TTypeRoute
@@ -75,6 +83,7 @@ export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
   '/$type': typeof TypeRoute
+  '/legal': typeof LegalRoute
   '/search': typeof SearchRoute
   '/$type_/$slug': typeof TypeSlugRoute
   '/t/$type': typeof TTypeRoute
@@ -86,6 +95,7 @@ export interface FileRouteTypes {
   fullPaths:
     | '/'
     | '/$type'
+    | '/legal'
     | '/search'
     | '/$type/$slug'
     | '/t/$type'
@@ -95,6 +105,7 @@ export interface FileRouteTypes {
   to:
     | '/'
     | '/$type'
+    | '/legal'
     | '/search'
     | '/$type/$slug'
     | '/t/$type'
@@ -104,6 +115,7 @@ export interface FileRouteTypes {
     | '__root__'
     | '/'
     | '/$type'
+    | '/legal'
     | '/search'
     | '/$type_/$slug'
     | '/t/$type'
@@ -114,6 +126,7 @@ export interface FileRouteTypes {
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
   TypeRoute: typeof TypeRoute
+  LegalRoute: typeof LegalRoute
   SearchRoute: typeof SearchRoute
   TypeSlugRoute: typeof TypeSlugRoute
   TTypeRoute: typeof TTypeRoute
@@ -135,6 +148,13 @@ declare module '@tanstack/react-router' {
       path: '/$type'
       fullPath: '/$type'
       preLoaderRoute: typeof TypeRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/legal': {
+      id: '/legal'
+      path: '/legal'
+      fullPath: '/legal'
+      preLoaderRoute: typeof LegalRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/search': {
@@ -178,6 +198,7 @@ declare module '@tanstack/react-router' {
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
   TypeRoute: TypeRoute,
+  LegalRoute: LegalRoute,
   SearchRoute: SearchRoute,
   TypeSlugRoute: TypeSlugRoute,
   TTypeRoute: TTypeRoute,
@@ -189,10 +210,11 @@ export const routeTree = rootRouteImport
   ._addFileTypes<FileRouteTypes>()
 
 import type { getRouter } from './router.tsx'
-import type { createStart } from '@tanstack/react-start'
+import type { startInstance } from './start.ts'
 declare module '@tanstack/react-start' {
   interface Register {
     ssr: true
     router: Awaited<ReturnType<typeof getRouter>>
+    config: Awaited<ReturnType<typeof startInstance.getOptions>>
   }
 }

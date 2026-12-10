@@ -7,7 +7,7 @@ version: "1.0.0"
 # Data model
 
 The source of truth is **JSON files in `/data`**. SQLite is a derived,
-disposable build artifact — never write code that mutates SQLite at
+disposable build artifact: never write code that mutates SQLite at
 runtime. Full spec: `/docs/DATA_MODEL.md`, `/docs/SCHEMA_SPEC.md`.
 
 ## Hard rules
@@ -15,7 +15,7 @@ runtime. Full spec: `/docs/DATA_MODEL.md`, `/docs/SCHEMA_SPEC.md`.
 - **Zod is generated**, not hand-written. Entity/qualifier validation
   comes from `/data/schemas/**` via `bun run schema:generate` into
   `packages/schemas/generated/`. To change a shape: edit the schema
-  JSON, regenerate — never hand-author entity Zod.
+  JSON, regenerate: never hand-author entity Zod.
 - **No hardcoded names.** Property, relation, qualifier and
   entity-type ids are discovered through the schema catalogue
   (`loadSchemas` / the dashboard `/api/schemas`). Never hardcode
@@ -33,12 +33,12 @@ runtime. Full spec: `/docs/DATA_MODEL.md`, `/docs/SCHEMA_SPEC.md`.
 - **IDs are `type:slug`, immutable.** Slugs are kebab-case English and
   appear in URLs; ids never do.
 - **Introduce concepts in `/docs/DATA_MODEL.md` first**, then code. If
-  it isn't in the doc, don't invent it — add the doc + an ADR.
+  it isn't in the doc, don't invent it: add the doc + an ADR.
 
 ## Renames / breaking shape changes (pre-freeze regime, ADR-029/030)
 
 The schema is volatile and there are no external API consumers yet, so
-breaking changes are routine and done in one PR — no deprecation, no
+breaking changes are routine and done in one PR: no deprecation, no
 aliasing:
 
 1. edit the schema file

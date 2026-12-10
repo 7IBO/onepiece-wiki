@@ -34,6 +34,13 @@
     {
       "type": "adapted-by",
       "target": "anime-episode:296"
+    },
+    {
+      "type": "features",
+      "target": "character:babe",
+      "qualifiers": {
+        "appearance_type": "cover_story"
+      }
     }
   ],
   "slug_history": [

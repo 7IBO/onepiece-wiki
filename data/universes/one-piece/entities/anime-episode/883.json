@@ -11,7 +11,39 @@
       "value_key": "anime-episode.883.title"
     }
   },
-  "relations": [],
+  "relations": [
+    {
+      "type": "features",
+      "target": "character:atatchi"
+    },
+    {
+      "type": "features",
+      "target": "character:monkey-d-luffy"
+    },
+    {
+      "type": "features",
+      "target": "character:bluejam",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:carrot"
+    },
+    {
+      "type": "features",
+      "target": "character:beer-vi"
+    },
+    {
+      "type": "features",
+      "target": "character:belo-betty"
+    },
+    {
+      "type": "features",
+      "target": "character:ahiru"
+    }
+  ],
   "slug_history": [
     "episode-883"
   ]

@@ -30,6 +30,31 @@
     {
       "type": "adapted-by",
       "target": "anime-episode:1065"
+    },
+    {
+      "type": "features",
+      "target": "character:charlotte-oven",
+      "qualifiers": {
+        "appearance_type": "cover_story"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:charlotte-pudding",
+      "qualifiers": {
+        "appearance_type": "cover_story"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:decuplets",
+      "qualifiers": {
+        "appearance_type": "cover_story"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:boogie"
     }
   ],
   "slug_history": [

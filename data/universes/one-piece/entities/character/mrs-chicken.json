@@ -22,5 +22,10 @@
       "value": "02-08"
     }
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "resides-in",
+      "target": "location:foosha-village"
+    }
+  ]
 }

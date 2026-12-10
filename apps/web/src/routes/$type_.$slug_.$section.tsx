@@ -69,7 +69,7 @@ export const Route = createFileRoute('/$type_/$slug_/$section')({
         loaderData?.view.name ?? 'Entry',
         loaderData?.sectionLabel,
         'One Piece Wiki',
-      ].filter((part) => part !== null && part !== undefined).join(' — '),
+      ].filter((part) => part !== null && part !== undefined).join(' · '),
     }],
   }),
   component: EntitySectionPage,

@@ -19,5 +19,13 @@
       }
     ]
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "held-by",
+      "target": "crew:beasts-pirates",
+      "qualifiers": {
+        "since": "manga-chapter:689"
+      }
+    }
+  ]
 }

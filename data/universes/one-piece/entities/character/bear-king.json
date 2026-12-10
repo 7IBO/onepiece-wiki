@@ -22,5 +22,10 @@
       }
     ]
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "ate-fruit",
+      "target": "devil-fruit:kachi-kachi-no-mi"
+    }
+  ]
 }

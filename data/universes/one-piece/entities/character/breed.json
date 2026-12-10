@@ -27,5 +27,17 @@
       }
     ]
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "crew:breed-pirates",
+      "qualifiers": {
+        "since": "anime-episode:625"
+      }
+    },
+    {
+      "type": "ate-fruit",
+      "target": "devil-fruit:peto-peto-no-mi"
+    }
+  ]
 }

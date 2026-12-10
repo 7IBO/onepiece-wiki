@@ -36,13 +36,13 @@ See `/docs/CONTRIBUTING.md` (to be written) for development workflow.
 
 All documentation lives in `/docs`. Start with:
 
-1. [`ARCHITECTURE.md`](./docs/ARCHITECTURE.md) — vision, stack, monorepo layout
-2. [`DATA_MODEL.md`](./docs/DATA_MODEL.md) — entities, properties, relations,
+1. [`ARCHITECTURE.md`](./docs/ARCHITECTURE.md): vision, stack, monorepo layout
+2. [`DATA_MODEL.md`](./docs/DATA_MODEL.md): entities, properties, relations,
    historisation
-3. [`SCHEMA_SPEC.md`](./docs/SCHEMA_SPEC.md) — how schemas are defined
-4. [`CONVENTIONS.md`](./docs/CONVENTIONS.md) — naming, code style
-5. [`ROADMAP.md`](./docs/ROADMAP.md) — phases and current state
-6. [`DECISIONS.md`](./docs/DECISIONS.md) — architectural decision log
+3. [`SCHEMA_SPEC.md`](./docs/SCHEMA_SPEC.md): how schemas are defined
+4. [`CONVENTIONS.md`](./docs/CONVENTIONS.md): naming, code style
+5. [`ROADMAP.md`](./docs/ROADMAP.md): phases and current state
+6. [`DECISIONS.md`](./docs/DECISIONS.md): architectural decision log
 
 Deep dives (read when relevant):
 

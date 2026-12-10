@@ -27,5 +27,13 @@
       }
     ]
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "crew:phoenix-pirates",
+      "qualifiers": {
+        "since": "anime-episode:326"
+      }
+    }
+  ]
 }

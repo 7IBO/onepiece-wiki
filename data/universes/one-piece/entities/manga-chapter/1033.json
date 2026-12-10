@@ -34,6 +34,13 @@
     {
       "type": "adapted-by",
       "target": "anime-episode:1060"
+    },
+    {
+      "type": "features",
+      "target": "character:monkey-d-luffy",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
     }
   ],
   "slug_history": [

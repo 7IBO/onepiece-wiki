@@ -19,5 +19,13 @@
       }
     ]
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "resides-in",
+      "target": "location:water-7",
+      "qualifiers": {
+        "since": "anime-episode:318"
+      }
+    }
+  ]
 }

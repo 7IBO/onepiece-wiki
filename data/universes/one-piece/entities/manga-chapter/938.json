@@ -34,6 +34,14 @@
     {
       "type": "adapted-by",
       "target": "anime-episode:935"
+    },
+    {
+      "type": "features",
+      "target": "character:basil-hawkins"
+    },
+    {
+      "type": "features",
+      "target": "character:carrot"
     }
   ],
   "slug_history": [

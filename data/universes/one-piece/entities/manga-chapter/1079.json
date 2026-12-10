@@ -30,6 +30,33 @@
     {
       "type": "adapted-by",
       "target": "anime-episode:1112"
+    },
+    {
+      "type": "features",
+      "target": "character:monkey-d-luffy",
+      "qualifiers": {
+        "appearance_type": "cover_story"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:boogie"
+    },
+    {
+      "type": "features",
+      "target": "character:bubblegum"
+    },
+    {
+      "type": "features",
+      "target": "character:comp"
+    },
+    {
+      "type": "features",
+      "target": "character:brogy"
+    },
+    {
+      "type": "features",
+      "target": "character:benn-beckman"
     }
   ],
   "slug_history": [

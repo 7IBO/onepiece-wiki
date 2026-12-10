@@ -45,5 +45,13 @@
       }
     ]
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "crew:new-fish-man-pirates",
+      "qualifiers": {
+        "since": "manga-chapter:611"
+      }
+    }
+  ]
 }

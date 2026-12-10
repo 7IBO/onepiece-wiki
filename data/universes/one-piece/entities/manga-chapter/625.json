@@ -38,6 +38,10 @@
     {
       "type": "adapted-by",
       "target": "anime-episode:13"
+    },
+    {
+      "type": "features",
+      "target": "character:aladdin"
     }
   ],
   "slug_history": [

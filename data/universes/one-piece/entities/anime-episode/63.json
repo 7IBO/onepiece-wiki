@@ -15,6 +15,29 @@
     {
       "type": "part-of-arc",
       "target": "arc:reverse-mountain"
+    },
+    {
+      "type": "features",
+      "target": "character:crocus"
+    },
+    {
+      "type": "features",
+      "target": "character:monkey-d-luffy"
+    },
+    {
+      "type": "features",
+      "target": "crew:rumbar-pirates",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:mr-9"
+    },
+    {
+      "type": "features",
+      "target": "character:mr-13"
     }
   ],
   "slug_history": [

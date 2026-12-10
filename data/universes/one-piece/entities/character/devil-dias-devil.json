@@ -27,5 +27,13 @@
       "value": "09-18"
     }
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "crew:acumate-pirates",
+      "qualifiers": {
+        "since": "manga-chapter:497"
+      }
+    }
+  ]
 }

@@ -34,6 +34,25 @@
     {
       "type": "adapted-by",
       "target": "anime-episode:113"
+    },
+    {
+      "type": "features",
+      "target": "character:monkey-d-luffy",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:bentham"
+    },
+    {
+      "type": "features",
+      "target": "character:babe"
+    },
+    {
+      "type": "features",
+      "target": "character:cowboy"
     }
   ],
   "slug_history": [

@@ -11,7 +11,24 @@
       "value_key": "anime-episode.968.title"
     }
   },
-  "relations": [],
+  "relations": [
+    {
+      "type": "features",
+      "target": "character:crocus"
+    },
+    {
+      "type": "features",
+      "target": "character:bluemarine"
+    },
+    {
+      "type": "features",
+      "target": "character:cb-gallant"
+    },
+    {
+      "type": "features",
+      "target": "character:bancro"
+    }
+  ],
   "slug_history": [
     "episode-968"
   ]
