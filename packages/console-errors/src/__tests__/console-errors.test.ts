@@ -224,6 +224,9 @@ describe('pingConsole', () => {
     expect(ping.due(0)).toBe(true);
     expect(ping.due(day - 1)).toBe(false);
     expect(ping.due(day)).toBe(true);
+    ping.failed(day);
+    expect(ping.due(day + 60 * 60 * 1_000 - 1)).toBe(false);
+    expect(ping.due(day + 60 * 60 * 1_000)).toBe(true);
   });
 });
 

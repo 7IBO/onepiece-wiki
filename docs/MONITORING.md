@@ -103,7 +103,8 @@ audience, the team and that the subject is the production of one of the
 two projects it lists for the wiki (`one-piece-wiki-v4-web`,
 `one-piece-wiki-v4-dashboard`, 7IBO/console `src/lib/apps.ts`). Nobody
 makes or pastes a token. A preview's signature would be refused, so
-previews and local runs sign nothing and send nothing.
+previews and local runs do not sign: they send nothing unless
+`CONSOLE_INGEST_TOKEN` is set there.
 
 `CONSOLE_INGEST_TOKEN`, if ever set in a project, is used only when the
 signature fails (1 s at most to get it). Once signed errors are seen
@@ -117,7 +118,8 @@ freezes.
 
 Each server process pings `POST https://console.7ibo.dev/api/ingest/ping`
 at its first request, then at the first request of each day
-(`keepAlive`), signed the same way. Once the wiki has pinged, 26 hours
+(`keepAlive`), signed the same way; a ping that fails is tried again an
+hour later. Once the wiki has pinged, 26 hours
 with nothing from it is a line of the console's « À traiter ».
 
 The proof that the tie works is one test error seen in the console's

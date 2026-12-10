@@ -8,7 +8,8 @@
  * the message and the stack are scrubbed of e-mails, query strings, long
  * tokens, long runs of digits and quoted values. In production the send
  * is signed by Vercel for the console (`consoleToken`); a preview or a
- * local run has no signature the console accepts and sends nothing. Every
+ * local run does not sign and sends nothing unless `CONSOLE_INGEST_TOKEN`
+ * is set. Every
  * send leaves after the answer, handed to `waitUntil`. See
  * /docs/MONITORING.md.
  */
@@ -24,8 +25,10 @@ export const CONSOLE_AUDIENCE = 'https://console.7ibo.dev';
 /** The console's rule: 2.5 seconds, no retry, a given error once a minute. */
 const TIMEOUT_MS = 2_500;
 const ONCE_PER_MS = 60_000;
-/** Vercel's exchange for a signed token gets part of the 2.5 seconds. */
+/** Vercel's exchange for a signed token takes at most this part of the 2.5 seconds. */
 const SIGN_TIMEOUT_MS = 1_000;
+/** A failed ping is tried again an hour later, not a day. */
+const PING_RETRY_MS = 60 * 60 * 1_000;
 /** A sign of life at the first request, then once a day. */
 const PING_EVERY_MS = 24 * 60 * 60 * 1_000;
 /** Errors remembered for that minute, the oldest forgotten first. */
@@ -189,6 +192,11 @@ function keyOf(report: ErrorReport): string {
 /** Errors already sent by this process, so a second layer skips them. */
 const reported = new WeakSet<object>();
 
+/** What is left of the 2.5 seconds once the token is known. */
+function remaining(startedAt: number): number {
+  return Math.max(1, TIMEOUT_MS - (performance.now() - startedAt));
+}
+
 /** Asks Vercel for a token signed for the console's audience. */
 export type Signer = () => Promise<string>;
 
@@ -267,6 +275,7 @@ export async function reportToConsole(
   const report = errorReport(error, place, env, now);
   const limiter = options.limiter ?? sharedLimiter;
   if (!limiter.first(keyOf(report), now.getTime())) return false;
+  const startedAt = performance.now();
   const token = await consoleToken(env, options.sign);
   if (token === null) return false;
   const send = options.send ?? fetch;
@@ -278,7 +287,7 @@ export async function reportToConsole(
         'content-type': 'application/json',
       },
       body: JSON.stringify(report),
-      signal: AbortSignal.timeout(TIMEOUT_MS),
+      signal: AbortSignal.timeout(remaining(startedAt)),
     });
     if (!res.ok) process.stderr.write(`[console-errors] refused ${res.status}\n`);
     return res.ok;
@@ -308,6 +317,7 @@ export type PingOptions = {
  */
 export async function pingConsole(options: PingOptions = {}): Promise<boolean> {
   const env = options.env ?? process.env;
+  const startedAt = performance.now();
   const token = await consoleToken(env, options.sign);
   if (token === null) return false;
   const send = options.send ?? fetch;
@@ -315,7 +325,7 @@ export async function pingConsole(options: PingOptions = {}): Promise<boolean> {
     const res = await send(CONSOLE_PING_URL, {
       method: 'POST',
       headers: { authorization: `Bearer ${token}` },
-      signal: AbortSignal.timeout(TIMEOUT_MS),
+      signal: AbortSignal.timeout(remaining(startedAt)),
     });
     if (!res.ok) process.stderr.write(`[console-errors] ping refused ${res.status}\n`);
     return res.ok;
@@ -336,17 +346,27 @@ export class DailyPing {
     this.#lastAt = now;
     return true;
   }
+
+  /** After a ping that did not get through: due again in an hour. */
+  failed(now: number): void {
+    this.#lastAt = now - PING_EVERY_MS + PING_RETRY_MS;
+  }
 }
 
 const sharedPing = new DailyPing();
 
 /**
  * Called on each request: the first one of a process, then the first one
- * of each day, sends a ping after the answer. A process with no token
- * sends nothing.
+ * of each day, sends a ping after the answer; one that fails is tried
+ * again an hour later. A process with no token sends nothing.
  */
 export function keepAlive(now: number = Date.now()): void {
-  if (sharedPing.due(now)) inBackground(pingConsole());
+  if (!sharedPing.due(now)) return;
+  inBackground(
+    pingConsole().then((ok) => {
+      if (!ok) sharedPing.failed(Date.now());
+    }),
+  );
 }
 
 /**
