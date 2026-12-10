@@ -11,7 +11,28 @@
       "value_key": "anime-episode.962.title"
     }
   },
-  "relations": [],
+  "relations": [
+    {
+      "type": "features",
+      "target": "character:ashura-doji"
+    },
+    {
+      "type": "features",
+      "target": "character:banzaburo"
+    },
+    {
+      "type": "features",
+      "target": "character:atmos"
+    },
+    {
+      "type": "features",
+      "target": "character:blenheim"
+    },
+    {
+      "type": "features",
+      "target": "character:andre"
+    }
+  ],
   "slug_history": [
     "episode-962"
   ]

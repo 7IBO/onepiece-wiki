@@ -34,6 +34,17 @@
     {
       "type": "adapted-by",
       "target": "anime-episode:15"
+    },
+    {
+      "type": "features",
+      "target": "character:ikaros-much"
+    },
+    {
+      "type": "features",
+      "target": "character:crocus",
+      "qualifiers": {
+        "appearance_type": "cover_story"
+      }
     }
   ],
   "slug_history": [

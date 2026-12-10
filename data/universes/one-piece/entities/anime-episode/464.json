@@ -15,6 +15,14 @@
     {
       "type": "part-of-arc",
       "target": "arc:marineford"
+    },
+    {
+      "type": "features",
+      "target": "character:dalmation"
+    },
+    {
+      "type": "features",
+      "target": "character:choi"
     }
   ],
   "slug_history": [

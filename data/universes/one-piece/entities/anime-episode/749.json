@@ -11,7 +11,20 @@
       "value_key": "anime-episode.749.title"
     }
   },
-  "relations": [],
+  "relations": [
+    {
+      "type": "features",
+      "target": "character:monkey-d-luffy"
+    },
+    {
+      "type": "features",
+      "target": "character:bartolomeo"
+    },
+    {
+      "type": "features",
+      "target": "character:bill"
+    }
+  ],
   "slug_history": [
     "episode-749"
   ]

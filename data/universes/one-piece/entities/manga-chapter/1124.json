@@ -34,6 +34,22 @@
     {
       "type": "adapted-by",
       "target": "anime-episode:1155"
+    },
+    {
+      "type": "features",
+      "target": "character:monkey-d-luffy"
+    },
+    {
+      "type": "features",
+      "target": "character:brogy"
+    },
+    {
+      "type": "features",
+      "target": "character:borsalino"
+    },
+    {
+      "type": "features",
+      "target": "character:atatchi"
     }
   ],
   "slug_history": [

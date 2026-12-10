@@ -34,6 +34,34 @@
     {
       "type": "adapted-by",
       "target": "anime-episode:731"
+    },
+    {
+      "type": "features",
+      "target": "character:monkey-d-luffy"
+    },
+    {
+      "type": "features",
+      "target": "character:bartolomeo"
+    },
+    {
+      "type": "features",
+      "target": "character:boo"
+    },
+    {
+      "type": "features",
+      "target": "character:qing-jiao-chin-jao"
+    },
+    {
+      "type": "features",
+      "target": "character:bomba"
+    },
+    {
+      "type": "features",
+      "target": "character:cotton"
+    },
+    {
+      "type": "features",
+      "target": "character:chao"
     }
   ],
   "slug_history": [

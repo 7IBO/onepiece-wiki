@@ -11,7 +11,28 @@
       "value_key": "anime-episode.1038.title"
     }
   },
-  "relations": [],
+  "relations": [
+    {
+      "type": "features",
+      "target": "character:monkey-d-luffy"
+    },
+    {
+      "type": "features",
+      "target": "character:bao-huang"
+    },
+    {
+      "type": "features",
+      "target": "character:black-maria"
+    },
+    {
+      "type": "features",
+      "target": "character:briscola"
+    },
+    {
+      "type": "features",
+      "target": "character:caiman-lady"
+    }
+  ],
   "slug_history": [
     "episode-1038"
   ]

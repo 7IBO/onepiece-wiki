@@ -24,5 +24,13 @@
       }
     ]
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "held-by",
+      "target": "character:charlotte-montd-or",
+      "qualifiers": {
+        "since": "manga-chapter:846"
+      }
+    }
+  ]
 }

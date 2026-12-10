@@ -48,5 +48,10 @@
       "value": "X"
     }
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "ate-fruit",
+      "target": "devil-fruit:mori-mori-no-mi"
+    }
+  ]
 }

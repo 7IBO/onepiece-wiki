@@ -24,5 +24,10 @@
       }
     ]
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "resides-in",
+      "target": "location:sabaody-archipelago"
+    }
+  ]
 }

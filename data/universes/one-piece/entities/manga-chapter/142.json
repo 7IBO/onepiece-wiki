@@ -34,6 +34,20 @@
     {
       "type": "adapted-by",
       "target": "anime-episode:91"
+    },
+    {
+      "type": "features",
+      "target": "character:chess",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:dalton",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
     }
   ],
   "slug_history": [

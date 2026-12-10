@@ -45,5 +45,10 @@
       }
     ]
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "resides-in",
+      "target": "location:sea-forest"
+    }
+  ]
 }

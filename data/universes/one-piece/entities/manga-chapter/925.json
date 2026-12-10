@@ -34,6 +34,37 @@
     {
       "type": "adapted-by",
       "target": "anime-episode:918"
+    },
+    {
+      "type": "features",
+      "target": "character:absalom"
+    },
+    {
+      "type": "features",
+      "target": "character:avalo-pizarro"
+    },
+    {
+      "type": "features",
+      "target": "character:catarina-devon"
+    },
+    {
+      "type": "features",
+      "target": "character:aramaki",
+      "qualifiers": {
+        "appearance_type": "silhouette"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:ashura-doji"
+    },
+    {
+      "type": "features",
+      "target": "character:bunbuku"
+    },
+    {
+      "type": "features",
+      "target": "character:carrot"
     }
   ],
   "slug_history": [

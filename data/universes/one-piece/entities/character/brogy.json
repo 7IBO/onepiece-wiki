@@ -48,5 +48,10 @@
       "value": "F"
     }
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "resides-in",
+      "target": "location:elbaph"
+    }
+  ]
 }

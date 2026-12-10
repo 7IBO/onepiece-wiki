@@ -11,7 +11,20 @@
       "value_key": "anime-episode.817.title"
     }
   },
-  "relations": [],
+  "relations": [
+    {
+      "type": "features",
+      "target": "character:monkey-d-luffy"
+    },
+    {
+      "type": "features",
+      "target": "character:charlotte-opera"
+    },
+    {
+      "type": "features",
+      "target": "character:charlotte-pudding"
+    }
+  ],
   "slug_history": [
     "episode-817"
   ]

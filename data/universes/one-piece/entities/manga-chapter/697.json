@@ -30,6 +30,36 @@
     {
       "type": "adapted-by",
       "target": "anime-episode:623"
+    },
+    {
+      "type": "features",
+      "target": "character:monkey-d-luffy"
+    },
+    {
+      "type": "features",
+      "target": "character:baby-5"
+    },
+    {
+      "type": "features",
+      "target": "character:buffalo"
+    },
+    {
+      "type": "features",
+      "target": "character:caribou",
+      "qualifiers": {
+        "appearance_type": "cover_story"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:baburu",
+      "qualifiers": {
+        "appearance_type": "cover_story"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:beeyo"
     }
   ],
   "slug_history": [

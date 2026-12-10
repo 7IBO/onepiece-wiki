@@ -25,5 +25,13 @@
       }
     ]
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "resides-in",
+      "target": "location:elbaph",
+      "qualifiers": {
+        "since": "manga-chapter:1134"
+      }
+    }
+  ]
 }

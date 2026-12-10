@@ -34,6 +34,51 @@
     {
       "type": "adapted-by",
       "target": "anime-episode:885"
+    },
+    {
+      "type": "features",
+      "target": "character:monkey-d-luffy",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:bian"
+    },
+    {
+      "type": "features",
+      "target": "organization:ammo-knights"
+    },
+    {
+      "type": "features",
+      "target": "character:dalton"
+    },
+    {
+      "type": "features",
+      "target": "character:beer-vi"
+    },
+    {
+      "type": "features",
+      "target": "character:moqueca"
+    },
+    {
+      "type": "features",
+      "target": "character:couran"
+    },
+    {
+      "type": "features",
+      "target": "character:daz-bonez",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:bentham",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
     }
   ],
   "slug_history": [

@@ -22,5 +22,10 @@
       "value": "08-01"
     }
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "resides-in",
+      "target": "location:amazon-lily"
+    }
+  ]
 }

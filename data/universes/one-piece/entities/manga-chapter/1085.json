@@ -30,6 +30,21 @@
     {
       "type": "adapted-by",
       "target": "anime-episode:1119"
+    },
+    {
+      "type": "features",
+      "target": "character:blueno"
+    },
+    {
+      "type": "features",
+      "target": "character:aramaki"
+    },
+    {
+      "type": "features",
+      "target": "character:monkey-d-luffy",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
     }
   ],
   "slug_history": [

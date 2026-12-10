@@ -11,7 +11,28 @@
       "value_key": "anime-episode.1133.title"
     }
   },
-  "relations": [],
+  "relations": [
+    {
+      "type": "features",
+      "target": "character:bekori"
+    },
+    {
+      "type": "features",
+      "target": "character:bulldog"
+    },
+    {
+      "type": "features",
+      "target": "character:conney"
+    },
+    {
+      "type": "features",
+      "target": "character:abdullah"
+    },
+    {
+      "type": "features",
+      "target": "character:belo-betty"
+    }
+  ],
   "slug_history": [
     "episode-1133"
   ]

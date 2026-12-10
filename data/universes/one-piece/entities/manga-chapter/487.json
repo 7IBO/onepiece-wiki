@@ -38,6 +38,17 @@
     {
       "type": "adapted-by",
       "target": "anime-episode:380"
+    },
+    {
+      "type": "features",
+      "target": "character:crocus"
+    },
+    {
+      "type": "features",
+      "target": "character:alice",
+      "qualifiers": {
+        "appearance_type": "cover_story"
+      }
     }
   ],
   "slug_history": [

@@ -943,3 +943,15 @@ Le seam à ouvrir est dans `apps/web/server/views.ts` et `server/db.ts`.
 **ADR obligatoire** : ça touche la frontière entre le dashboard et le
 web, le contrat d'immuabilité de l'artefact, et le transport
 inter-origines.
+
+## Une relation pour l'origine d'un personnage (1/12/2026)
+
+Le champ `origin` des Char Box de Fandom (90 % des pages) n'a pas de
+relation qui l'accepte : `originates-from` part d'une `race`, et
+`born-in` dit un lieu de naissance, ce qu'une origine n'est pas
+toujours (Fandom y met souvent une mer ou un pays). Le mapper le laisse
+en avertissement depuis le 1/12 ; 51 liens attendent.
+
+Deux pistes : élargir `originates-from` aux personnages, ou mapper
+`origin` vers `born-in` quand la cible est un lieu précis. **ADR
+obligatoire** : c'est un choix de modèle de données.

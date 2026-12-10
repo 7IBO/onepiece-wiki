@@ -11,7 +11,23 @@
       "value_key": "anime-episode.897.title"
     }
   },
-  "relations": [],
+  "relations": [
+    {
+      "type": "features",
+      "target": "character:monkey-d-luffy"
+    },
+    {
+      "type": "features",
+      "target": "character:aggie-68",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:basil-hawkins"
+    }
+  ],
   "slug_history": [
     "episode-897"
   ]

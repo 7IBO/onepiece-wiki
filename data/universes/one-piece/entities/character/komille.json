@@ -32,5 +32,10 @@
       "value": "10-01"
     }
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "resides-in",
+      "target": "location:g-2"
+    }
+  ]
 }

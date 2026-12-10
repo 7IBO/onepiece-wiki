@@ -11,7 +11,28 @@
       "value_key": "anime-episode.47.title"
     }
   },
-  "relations": [],
+  "relations": [
+    {
+      "type": "features",
+      "target": "character:alvida"
+    },
+    {
+      "type": "features",
+      "target": "character:cabaji"
+    },
+    {
+      "type": "features",
+      "target": "character:chouchou"
+    },
+    {
+      "type": "features",
+      "target": "crew:buggy-pirates"
+    },
+    {
+      "type": "features",
+      "target": "character:monkey-d-luffy"
+    }
+  ],
   "slug_history": [
     "episode-47"
   ]

@@ -31,5 +31,17 @@
       }
     ]
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "crew:big-mom-pirates",
+      "qualifiers": {
+        "since": "manga-chapter:651"
+      }
+    },
+    {
+      "type": "resides-in",
+      "target": "location:whole-cake-island"
+    }
+  ]
 }

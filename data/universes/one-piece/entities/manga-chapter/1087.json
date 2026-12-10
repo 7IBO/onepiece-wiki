@@ -30,6 +30,22 @@
     {
       "type": "adapted-by",
       "target": "anime-episode:1121"
+    },
+    {
+      "type": "features",
+      "target": "character:avalo-pizarro"
+    },
+    {
+      "type": "features",
+      "target": "character:brannew"
+    },
+    {
+      "type": "features",
+      "target": "character:fullbody"
+    },
+    {
+      "type": "features",
+      "target": "character:bogard"
     }
   ],
   "slug_history": [

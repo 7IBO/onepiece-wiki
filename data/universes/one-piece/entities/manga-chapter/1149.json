@@ -22,6 +22,37 @@
     {
       "type": "part-of-volume",
       "target": "volume:113"
+    },
+    {
+      "type": "features",
+      "target": "character:monkey-d-luffy",
+      "qualifiers": {
+        "appearance_type": "cover_story"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:brogy"
+    },
+    {
+      "type": "features",
+      "target": "character:ange"
+    },
+    {
+      "type": "features",
+      "target": "character:blade"
+    },
+    {
+      "type": "features",
+      "target": "character:collun"
+    },
+    {
+      "type": "features",
+      "target": "character:bent"
+    },
+    {
+      "type": "features",
+      "target": "character:bjorn"
     }
   ],
   "slug_history": [

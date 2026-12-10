@@ -30,6 +30,21 @@
     {
       "type": "adapted-by",
       "target": "anime-episode:151"
+    },
+    {
+      "type": "features",
+      "target": "character:monkey-d-luffy",
+      "qualifiers": {
+        "appearance_type": "wanted_poster"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:benn-beckman"
+    },
+    {
+      "type": "features",
+      "target": "character:cancer"
     }
   ],
   "slug_history": [

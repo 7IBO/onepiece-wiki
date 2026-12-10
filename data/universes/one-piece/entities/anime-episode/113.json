@@ -15,6 +15,29 @@
     {
       "type": "part-of-arc",
       "target": "arc:arabasta"
+    },
+    {
+      "type": "features",
+      "target": "character:babe"
+    },
+    {
+      "type": "features",
+      "target": "character:bentham"
+    },
+    {
+      "type": "features",
+      "target": "character:monkey-d-luffy",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:cowboy"
+    },
+    {
+      "type": "features",
+      "target": "character:daz-bonez"
     }
   ],
   "slug_history": [

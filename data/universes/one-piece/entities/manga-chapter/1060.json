@@ -34,6 +34,18 @@
     {
       "type": "adapted-by",
       "target": "anime-episode:1089"
+    },
+    {
+      "type": "features",
+      "target": "character:monkey-d-luffy"
+    },
+    {
+      "type": "features",
+      "target": "character:caribou"
+    },
+    {
+      "type": "features",
+      "target": "character:belo-betty"
     }
   ],
   "slug_history": [

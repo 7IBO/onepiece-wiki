@@ -24,5 +24,13 @@
       }
     ]
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "held-by",
+      "target": "character:avalo-pizarro",
+      "qualifiers": {
+        "since": "manga-chapter:1080"
+      }
+    }
+  ]
 }

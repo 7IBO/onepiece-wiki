@@ -49,5 +49,24 @@
       "value": "X"
     }
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "organization:charlotte-family",
+      "qualifiers": {
+        "since": "manga-chapter:835"
+      }
+    },
+    {
+      "type": "member-of",
+      "target": "crew:big-mom-pirates",
+      "qualifiers": {
+        "since": "manga-chapter:835"
+      }
+    },
+    {
+      "type": "ate-fruit",
+      "target": "devil-fruit:bisu-bisu-no-mi"
+    }
+  ]
 }

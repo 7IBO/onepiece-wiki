@@ -15,6 +15,30 @@
     {
       "type": "part-of-arc",
       "target": "arc:loguetown"
+    },
+    {
+      "type": "features",
+      "target": "character:carmen"
+    },
+    {
+      "type": "features",
+      "target": "character:carne"
+    },
+    {
+      "type": "features",
+      "target": "character:patty"
+    },
+    {
+      "type": "features",
+      "target": "character:monkey-d-luffy"
+    },
+    {
+      "type": "features",
+      "target": "character:cabaji"
+    },
+    {
+      "type": "features",
+      "target": "character:alvida"
     }
   ],
   "slug_history": [

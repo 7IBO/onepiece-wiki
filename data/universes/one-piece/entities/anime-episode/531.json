@@ -15,6 +15,22 @@
     {
       "type": "part-of-arc",
       "target": "arc:fish-man-island"
+    },
+    {
+      "type": "features",
+      "target": "character:caribou"
+    },
+    {
+      "type": "features",
+      "target": "organization:ammo-knights"
+    },
+    {
+      "type": "features",
+      "target": "character:monkey-d-luffy"
+    },
+    {
+      "type": "features",
+      "target": "character:camie"
     }
   ],
   "slug_history": [

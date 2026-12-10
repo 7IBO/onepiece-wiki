@@ -11,7 +11,52 @@
       "value_key": "anime-episode.1148.title"
     }
   },
-  "relations": [],
+  "relations": [
+    {
+      "type": "features",
+      "target": "character:monkey-d-luffy"
+    },
+    {
+      "type": "features",
+      "target": "character:charlotte-smoothie"
+    },
+    {
+      "type": "features",
+      "target": "character:charlotte-montd-or"
+    },
+    {
+      "type": "features",
+      "target": "character:brogy"
+    },
+    {
+      "type": "features",
+      "target": "character:chouchou"
+    },
+    {
+      "type": "features",
+      "target": "character:boodle"
+    },
+    {
+      "type": "features",
+      "target": "character:cosmos"
+    },
+    {
+      "type": "features",
+      "target": "character:belladonna"
+    },
+    {
+      "type": "features",
+      "target": "character:demalo-black"
+    },
+    {
+      "type": "features",
+      "target": "character:carrot"
+    },
+    {
+      "type": "features",
+      "target": "character:concelot"
+    }
+  ],
   "slug_history": [
     "episode-1148"
   ]

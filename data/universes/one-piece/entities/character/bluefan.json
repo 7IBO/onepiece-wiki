@@ -30,5 +30,10 @@
       }
     ]
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "resides-in",
+      "target": "location:amazon-lily"
+    }
+  ]
 }

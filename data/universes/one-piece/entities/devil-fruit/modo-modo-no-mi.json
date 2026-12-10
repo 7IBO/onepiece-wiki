@@ -24,5 +24,13 @@
       }
     ]
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "held-by",
+      "target": "character:ain",
+      "qualifiers": {
+        "since": "anime-episode:577"
+      }
+    }
+  ]
 }

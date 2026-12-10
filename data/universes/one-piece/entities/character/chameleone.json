@@ -29,5 +29,10 @@
       }
     ]
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "ate-fruit",
+      "target": "devil-fruit:kopi-kopi-no-mi"
+    }
+  ]
 }

@@ -38,6 +38,37 @@
     {
       "type": "adapted-by",
       "target": "anime-episode:883"
+    },
+    {
+      "type": "features",
+      "target": "character:aramaki"
+    },
+    {
+      "type": "features",
+      "target": "character:monkey-d-luffy",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "organization:ammo-knights"
+    },
+    {
+      "type": "features",
+      "target": "character:beer-vi"
+    },
+    {
+      "type": "features",
+      "target": "character:belo-betty"
+    },
+    {
+      "type": "features",
+      "target": "character:ahiru"
+    },
+    {
+      "type": "features",
+      "target": "character:atatchi"
     }
   ],
   "slug_history": [
