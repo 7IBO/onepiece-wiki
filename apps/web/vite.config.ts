@@ -25,12 +25,24 @@ import { defineConfig } from 'vite';
 const nitroPreset = process.env['NITRO_PRESET']
   ?? (process.env['VERCEL'] !== undefined ? 'vercel' : 'node-server');
 
+// Search engines stay out until launch (settled 10/12):
+// every response, pages and static files alike, says noindex,
+// nofollow, and `public/robots.txt` lets crawlers in so they can read
+// it. Remove both on launch day. Nitro turns the route rule into a
+// Vercel route header and into a middleware on the node server.
+const preLaunchHeaders = { 'X-Robots-Tag': 'noindex, nofollow' };
+
 export default defineConfig({
   plugins: [
     tailwindcss(),
     tanstackStart({ srcDirectory: 'src' }),
     react(),
-    nitro({ config: { preset: nitroPreset } }),
+    nitro({
+      config: {
+        preset: nitroPreset,
+        routeRules: { '/**': { headers: preLaunchHeaders } },
+      },
+    }),
   ],
   resolve: {
     alias: {
