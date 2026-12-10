@@ -6,9 +6,9 @@ demonstrably working and reviewed.**
 
 Current phase is tracked at the top of this file. Update it as you progress.
 
-> **Current phase**: 4.3 — Contribution surface expansion (entity creation + apparitions hub + mobile triage). 4.2 shipped end-to-end (admin PR flow verified on prod).
+> **Current phase**: 4.3, Contribution surface expansion (entity creation + apparitions hub + mobile triage). 4.2 shipped end-to-end (admin PR flow verified on prod).
 >
-> **Post-4.3 execution order** — **re-sequenced by ADR-032**
+> **Post-4.3 execution order**: **re-sequenced by ADR-032**
 > (tooling-before-ingest): the dashboard/admin tooling lands first so
 > the 3.5 bulk ingest runs into mature triage/review tools. Order →
 > **W-F (UI-coherence foundation) → W-A (coherence linter) → W-B (admin
@@ -16,10 +16,10 @@ Current phase is tracked at the top of this file. Update it as you progress.
 > value editor, pulls 5 fwd) → W-E (availability links, ADR-028) → W-D
 > (media library + image UX)**, then resume **3.5 → 6 → 7 → 8 → 9+**.
 > The per-workstream breakdown is in `/docs/STATE.md` § "Active plan".
-> (Supersedes the ADR-027 ordering; phase specs below are unchanged —
+> (Supersedes the ADR-027 ordering; phase specs below are unchanged,
 > only timing moves.)
 
-## Phase 1 — Foundations
+## Phase 1: Foundations
 
 **Goal**: a typed, validated data model with a handful of real entities,
 and the tooling to validate them.
@@ -82,7 +82,7 @@ and the tooling to validate them.
    - Note: `assisted_by` and `review_status` are **universal base
      qualifiers** (see `/docs/SCHEMA_SPEC.md` § "Base qualifiers" and
      `/docs/DATA_MODEL.md` § "Provenance and review status"). They are
-     declared once at the schema-engine level — no per-property-type or
+     declared once at the schema-engine level: no per-property-type or
      per-relation-type work is required to enable them on every value.
 
 6. **Initial entities**
@@ -99,16 +99,16 @@ and the tooling to validate them.
      exercising the reuse pattern (depicted-by multiple characters)
 
 7. **Validation pipeline**
-   - `bun run schema:check` — meta-validate schemas
-   - `bun run schema:generate` — emit Zod
-   - `bun run validate` — validate all entity JSON
-   - `bun run check:references` — resolve all references
+   - `bun run schema:check`: meta-validate schemas
+   - `bun run schema:generate`: emit Zod
+   - `bun run validate`: validate all entity JSON
+   - `bun run check:references`: resolve all references
 
 8. **Documentation**
    - All docs in `/docs/` exist (this set + deep dives written as needed)
    - `/docs/DECISIONS.md` started
 
-## Phase 2 — Build pipeline
+## Phase 2: Build pipeline
 
 **Goal**: turn JSON into a queryable SQLite, with derived fields computed.
 
@@ -138,7 +138,7 @@ and the tooling to validate them.
      - Public events reveal facts to all participants
      - Death events transitively update status
    - SQLite writer (`better-sqlite3`), denormalized for read
-   - Search index generation (FTS5 + trigrams, ADR-108 — replaced the
+   - Search index generation (FTS5 + trigrams, ADR-108: replaced the
      planned Pagefind sidecar)
    - Build manifest with build metadata
 
@@ -174,20 +174,20 @@ and the tooling to validate them.
    **Exit criteria**: the package builds, `bun run typecheck` passes
    across the affected workspaces, the public interface is documented
    in `packages/importers/README.md`, and no concrete importer is
-   implemented yet — those land in Phase 3 onward.
+   implemented yet: those land in Phase 3 onward.
 
-## Phase 3 — Preview app
+## Phase 3: Preview app
 
 > **Retiré (2026-09-09).** `apps/preview` a été supprimé : 435 lignes,
 > un serveur Bun rendant du HTML brut depuis le SDK, sans design, sans
 > cookie de progression, et sans rien de commun avec le rendu de
-> `apps/web`. Il a rempli son rôle — prouver le modèle de données de
-> bout en bout — et le site principal fait désormais tout ce qu'il
+> `apps/web`. Il a rempli son rôle : prouver le modèle de données de
+> bout en bout, et le site principal fait désormais tout ce qu'il
 > faisait, mieux. Un second moteur de rendu que plus personne
 > n'utilise ne fait que diverger.
 >
-> Ce que le mainteneur veut à la place — prévisualiser les brouillons
-> du dashboard **dans le site principal**, avec un badge flottant —
+> Ce que le mainteneur veut à la place : prévisualiser les brouillons
+> du dashboard **dans le site principal**, avec un badge flottant,
 > est décrit dans `IDEAS.md` et demande un ADR.
 >
 > Les critères ci-dessous sont conservés comme registre de ce que la
@@ -210,9 +210,9 @@ acts as a development sandbox for the dashboard.
    - TanStack Start setup
    - Read SQLite via server function (or build-time data injection)
    - Routes:
-     - `/preview` — type listing
-     - `/preview/[type]` — entity listing of that type
-     - `/preview/[type]/[slug]` — entity detail
+     - `/preview`: type listing
+     - `/preview/[type]`: entity listing of that type
+     - `/preview/[type]/[slug]`: entity detail
    - Spoiler progression UI (in-page input or local-storage persisted)
    - Locale switcher
    - Search index integration (ADR-108)
@@ -262,12 +262,12 @@ acts as a development sandbox for the dashboard.
      review pass surfaced (mismatches, gaps in the source data, prompt
      issues).
 
-## Phase 3.5 — Fandom EN + TMDB bulk ingest
+## Phase 3.5: Fandom EN + TMDB bulk ingest
 
 **Goal**: populate the entire One Piece corpus from two external
 sources so the public web app (Phase 6) has real data to render.
 Scope, source mapping, model deltas and rationale are fully spelled
-out in **ADR-026** — this section lists the build order.
+out in **ADR-026**: this section lists the build order.
 
 **Scheduling**: starts after Phase 4.3 ships. The bulk ingest will
 produce thousands of `auto_imported` entities and is unusable
@@ -288,7 +288,7 @@ deferred to Phase 6.
 - The build pipeline produces a SQLite the preview app reads
   without errors.
 - Re-running any importer produces a diff PR, not a blind
-  overwrite — idempotence demonstrated end-to-end on at least
+  overwrite: idempotence demonstrated end-to-end on at least
   one entity type.
 - A retrospective documents how many composite-qualifier cases
   the parser missed, which entity types yielded the worst
@@ -379,7 +379,7 @@ deferred to Phase 6.
       pass the model's epistemic axis stays empty for auto-
       imported data.
 
-## Phase 4 — Dashboard (admin-only)
+## Phase 4: Dashboard (admin-only)
 
 **Goal**: edit data through forms generated from schemas, submit changes as
 GitHub PRs.
@@ -412,10 +412,10 @@ GitHub PRs.
    - Server functions for read (delegates to SDK) and write (delegates to
      github-client)
    - Routes:
-     - `/dashboard` — home
-     - `/dashboard/[type]` — entity list
-     - `/dashboard/[type]/[id]/edit` — entity form
-     - `/dashboard/[type]/new` — new entity form
+     - `/dashboard`: home
+     - `/dashboard/[type]`: entity list
+     - `/dashboard/[type]/[id]/edit`: entity form
+     - `/dashboard/[type]/new`: new entity form
    - Form generator that consumes a schema and produces a form tree
 
 4. **Value-input components**
@@ -465,12 +465,12 @@ GitHub PRs.
      `✨ Suggest` button calls a server function returning a draft
      value the editor can accept, edit, or reject.
    - The server function reuses the prompts and mapping patterns
-     proven during the Phase 3 bulk import — the same heuristics that
+     proven during the Phase 3 bulk import: the same heuristics that
      already produced acceptable data, exposed as an inline affordance.
    - **Phase 4 operator model**: Claude Code in a side session. The
      server function returns a structured request; the maintainer
      pastes it into Claude Code, copies the response back. No direct
-     Anthropic API integration in this phase — the manual paste-flow
+     Anthropic API integration in this phase: the manual paste-flow
      keeps cost predictable and lets the prompts mature before
      productisation.
    - **Provenance**: accepted suggestions land as values with
@@ -481,7 +481,7 @@ GitHub PRs.
      with a direct API call. Triggered by the criteria in the
      "AI scale-up criteria" section at the bottom of this file.
 
-## Phase 4.3 — Contribution surface expansion
+## Phase 4.3: Contribution surface expansion
 
 **Goal**: broaden what a contributor can do through the dashboard
 beyond "edit a known entity". Three independent slices, each
@@ -492,7 +492,7 @@ shippable on its own.
 - A non-admin contributor can create a brand-new entity (character,
   chapter, devil-fruit, …) via the dashboard and land it as a PR.
 - A contributor can edit the **cast of a single source** (a chapter,
-  episode, film) from one screen — bulk-add/remove apparitions and
+  episode, film) from one screen: bulk-add/remove apparitions and
   ship a single PR that touches every affected entity file.
 - Every entity that is _not_ a source surfaces an **Apparitions tab**
   showing its `appears-in` relations grouped by source-type.
@@ -530,25 +530,25 @@ shippable on its own.
 
 5. **Redesign follow-ups** (2026-08-07 UX audit + ADR-083; the
    layout/field-state/completeness core shipped with the audit PR)
-   - **Narratives editor** — the "light text section" on entity pages:
+   - **Narratives editor**: the "light text section" on entity pages:
      read/write `/data/universes/<u>/narratives/<locale>/<type>/<id>.md`
      through the PR flow, light Markdown + `[[entity]]` autocomplete
      (concept already fully specced in DATA_MODEL § Narratives; this is
      UI + one server route, no data-model change).
-   - **Cross-field recommendation rules** — "status=alive but died_at
+   - **Cross-field recommendation rules**: "status=alive but died_at
      set" hints. Parked in IDEAS.md; requires its own ADR (declarative
      rules evaluated by the same engine as `check:coherence`, surfaced
      as non-blocking form banners). First rules come from
      EPISTEMIC_MODEL's documented anti-patterns.
-   - **Microcopy/i18n sweep** — the audit counted ~35 hardcoded English
+   - **Microcopy/i18n sweep**: the audit counted ~35 hardcoded English
      strings across chrome; fold them into the locale catalogue.
-   - **External images decision** — Fandom/onepiece-api image ingestion
+   - **External images decision**: Fandom/onepiece-api image ingestion
      is currently FORBIDDEN (ADR-079 §5 + IMAGES.md licence policy).
      Any import affordance needs a maintainer ADR reversing that with a
      licence/attribution answer; until then the sanctioned path is
      metadata-only import + the native licence-first upload flow.
 
-6. **IDEAS promotions delivered 2026-08-08** (ADR-093 / ADR-094 —
+6. **IDEAS promotions delivered 2026-08-08** (ADR-093 / ADR-094,
    model shipped, corpus + rendering to grow)
    - `reference` entities + `attested_by` base qualifier are live;
      next: footnote-style citation rendering in the public wiki, an
@@ -560,7 +560,7 @@ shippable on its own.
      images per the IMAGES.md walkthrough when images arrive, then
      the cover-story narrative thread (IDEAS) on top.
 
-## Phase 5 — Referential and schema management
+## Phase 5: Referential and schema management
 
 **Scheduling**: deferred until the dashboard volume justifies it
 (per ADR-027). Editing vocabularies and schemas via direct GitHub
@@ -600,10 +600,10 @@ dashboard.
    - Migrations are reversible where possible
    - CI fails if migrations leave the data in an invalid state
 
-## Phase 6 — Public web app
+## Phase 6: Public web app
 
 **Goal**: ship a public wiki polished enough that it acts as its own
-marketing — quality of UX + data depth attracts contributors without
+marketing: quality of UX + data depth attracts contributors without
 external promotion (per ADR-027).
 
 **Scheduling**: executes after Phase 3.5 ships. Comes **before**
@@ -614,7 +614,7 @@ opening); both deferred until the public app proves demand.
 
 - The public app is live at a custom domain with Lighthouse ≥ 95
   on five representative pages.
-- All nine entity templates render with custom design — no generic
+- All nine entity templates render with custom design: no generic
   JSON dumps visible to users.
 - Spoiler cursor works end-to-end (URL-shareable, persisted,
   per-fact filtering).
@@ -626,9 +626,9 @@ opening); both deferred until the public app proves demand.
 ### Sub-phases
 
 Each sub-phase ships independently with its own preview deploy. The
-order is sequential — earlier sub-phases unblock later ones.
+order is sequential: earlier sub-phases unblock later ones.
 
-> **Status (2026-08-08)** — "One Piece Wiki v1" (ADR-091,
+> **Status (2026-08-08)**: "One Piece Wiki v1" (ADR-091,
 > `/docs/WEB_APP.md`) ships a first pragmatic slice of 6.0 + 6.1 +
 > 6.2 on the maintainer's directive: wiki identity + footer, per-type
 > templates (character / crew / source / arc / devil-fruit with
@@ -639,7 +639,7 @@ order is sequential — earlier sub-phases unblock later ones.
 > below (bounty timeline SVG, onboarding modal, URL-hash cursor,
 > Pagefind, SSG/ISR, locale routes) remain the target.
 
-#### Phase 6.0 — Foundations
+#### Phase 6.0: Foundations
 
 - `apps/web` (TanStack Start) reads the SQLite build artifact via
   `packages/sdk`. SSG by default, ISR for the rare freshness-needing
@@ -654,7 +654,7 @@ order is sequential — earlier sub-phases unblock later ones.
 **Exit**: `/en/types/character/monkey-d-luffy` renders a clean basic page;
 Lighthouse ≥ 95 on cold visit.
 
-#### Phase 6.1 — Per-entity-type templates
+#### Phase 6.1: Per-entity-type templates
 
 Nine bespoke page templates (no generic property dumper visible to
 end users):
@@ -671,12 +671,12 @@ end users):
   appearances, fruit reveals), new introductions (characters,
   locations, techniques, fruits, ships), OP/ED, prev/next episode,
   **"where to watch" availability links** (Netflix / Disney+ /
-  Crunchyroll / ADN / Prime Video, region-aware — see ADR-028).
+  Crunchyroll / ADN / Prime Video, region-aware: see ADR-028).
 - **manga-chapter**: cover image, cover story, cast by faction
   (from the Fandom `CharTable` ingest), first appearances + first
   full appearances, author comment, trivia, linked anime episode,
   **"where to read" availability links** (MANGA Plus / Shōnen
-  Jump+ / Viz, region-aware — see ADR-028).
+  Jump+ / Viz, region-aware: see ADR-028).
 - **devil-fruit**: visual, classification timeline (e.g. Gomu Gomu
   Paramecia → Mythical Zoan with the epistemic transition rendered),
   current + previous users, awakening flag, techniques grouped by
@@ -695,7 +695,7 @@ end users):
 **Exit**: each template hand-validated on five real entities; design
 review passed; no raw JSON dumps anywhere.
 
-#### Phase 6.2 — Spoiler cursor (the killer feature)
+#### Phase 6.2: Spoiler cursor (the killer feature)
 
 - Onboarding modal on first visit: "where are you in One Piece?"
   (manga chapter # / anime episode # / films seen / SBS up to).
@@ -713,18 +713,18 @@ review passed; no raw JSON dumps anywhere.
 and the Joy Boy reveal entirely; sharing the URL preserves the
 cursor for a friend.
 
-#### Phase 6.3 — Search, ⌘K, facets
+#### Phase 6.3: Search, ⌘K, facets
 
 - ~~Pagefind indexes the SSG output at build.~~ **Shipped differently
   (ADR-108)**: an FTS5 + trigram index built INTO `dist/onepiece.db` by
   `packages/db-builder`. Pagefind was rejected because its index is
   client-side, so the browser would receive every string the reader's
   cursor forbids.
-- ~~Dedicated `/search` route~~ **shipped** — `apps/web/src/routes/search.tsx`,
+- ~~Dedicated `/search` route~~ **shipped**: `apps/web/src/routes/search.tsx`,
   plus a field in the top bar. Full-text, prefix, accent-insensitive,
   typo-tolerant (Dice trigram fallback), cross-locale EN/FR.
 - ~~Search itself spoiler-aware (results filtered by cursor).~~
-  **Shipped** — anchors are materialized per indexed string and applied
+  **Shipped**: anchors are materialized per indexed string and applied
   in SQL before the LIMIT; both "the entity's existence is a spoiler"
   and "a later name is a spoiler" are covered and tested.
 - **Still open**: ⌘K palette (reuse the dashboard implementation from
@@ -735,7 +735,7 @@ cursor for a friend.
 filterable by facet; results respect the cursor. _(Second half met;
 the facet bar remains.)_
 
-#### Phase 6.4 — Visual polish + internal links
+#### Phase 6.4: Visual polish + internal links
 
 The phase that creates the "wow" reaction:
 
@@ -759,12 +759,12 @@ The phase that creates the "wow" reaction:
 **Exit**: a fan opens ten random pages and feels compelled to
 screenshot.
 
-#### Phase 6.5 — SEO, social, JSON-LD
+#### Phase 6.5: SEO, social, JSON-LD
 
 - `sitemap.xml` partitioned by entity type.
 - JSON-LD per page (`Person`, `TVEpisode`, `BookSeries`,
   `ImageObject` as appropriate).
-- OG image generation via Satori — one per entity, rendered at
+- OG image generation via Satori: one per entity, rendered at
   build, served from R2 or Cloudflare image transform.
 - Strict canonical URLs.
 - Hreflang cross-linking between EN ↔ FR.
@@ -775,7 +775,7 @@ screenshot.
 **Exit**: Google indexes correctly within a week of soft launch;
 sharing a URL on Twitter / Discord produces a beautiful preview.
 
-#### Phase 6.6 — Contributor surfaces (public-facing)
+#### Phase 6.6: Contributor surfaces (public-facing)
 
 The contribution acquisition flow lives on public pages:
 
@@ -793,13 +793,13 @@ The contribution acquisition flow lives on public pages:
 **Exit**: a curious visitor finds "what to help with" in under 30
 seconds without reading any documentation.
 
-#### Phase 6.7 — Perf pass and soft launch
+#### Phase 6.7: Perf pass and soft launch
 
 - Critical CSS inlined; JS payload < 50 KB initial; per-route code
   split.
 - Lighthouse 100/100/100/100 on five representative pages.
 - Responsive test on five real devices.
-- Plausible or Cloudflare Analytics wired in — no own DB, no
+- Plausible or Cloudflare Analytics wired in: no own DB, no
   cookies, GDPR-clean.
 - Discord set up; link in the footer.
 - Soft launch: one post on r/OnePiece, one on r/OnePieceFR. No
@@ -808,7 +808,7 @@ seconds without reading any documentation.
 **Exit**: at least 100 unique visitors on day one; Discord open
 and reachable; first inbound contributor signal logged.
 
-## Phase 7 — Community opening
+## Phase 7: Community opening
 
 **Scheduling**: executes after Phase 6 soft launch and only when
 contributor inflow justifies the 3-tier auth + moderation queue
@@ -853,7 +853,7 @@ See ADR-015 for the decision detail.
 
 Per ADR-015 the work splits into four shippable sub-phases:
 
-#### Phase 7.0 — Lock down admin set (config-only)
+#### Phase 7.0: Lock down admin set (config-only)
 
 - Reduce `ADMIN_GITHUB_USERNAMES` to `7IBO` (current sole admin).
 - Add a `BLOCKED_GITHUB_USERNAMES` env-var placeholder (read but
@@ -863,9 +863,9 @@ Per ADR-015 the work splits into four shippable sub-phases:
 - **Exit**: only `7IBO` can sign into the dashboard today; the
   config surface for tier expansion is in place.
 
-#### Phase 7.1 — Two-stage R2 storage
+#### Phase 7.1: Two-stage R2 storage
 
-> **Status — code landed early.** The two-stage R2 plumbing already
+> **Status: code landed early.** The two-stage R2 plumbing already
 > shipped on `main` alongside the Phase 4.x dashboard work, ahead of
 > Phase 7's formal start: `apps/dashboard/api/r2.ts`
 > (`presignUpload` + `presignRead`), `apps/dashboard/api/admin-promote.ts`
@@ -887,8 +887,8 @@ Per ADR-015 the work splits into four shippable sub-phases:
 - New value-encoding `staging://<key>` on the entity `url` property
   → dashboard renders via `/api/preview/...`; downstream code knows
   this is "draft only".
-- **Promotion is dashboard-driven** (see ADR-015 "Promotion path
-  — revised"). The bytes never move until an explicit admin
+- **Promotion is dashboard-driven** (see ADR-015 "Promotion path:
+  revised"). The bytes never move until an explicit admin
   Approve in the queue UI (Phase 7.3) → server endpoint
   `POST /api/admin/promote` calls `apps/dashboard/api/admin-promote.ts`:
   S3-copies `pending/key` → `images/key`, pushes a rewrite commit
@@ -908,7 +908,7 @@ Per ADR-015 the work splits into four shippable sub-phases:
   one operation. PR rejected → `pending/` object deleted
   immediately + lifecycle as belt-and-suspenders.
 
-#### Phase 7.2 — Open writes to anyone (anonymous + authenticated)
+#### Phase 7.2: Open writes to anyone (anonymous + authenticated)
 
 Revised per ADR-015 "Anonymous writes" section: writes do NOT
 require GitHub login. Login is opt-in for attribution.
@@ -921,7 +921,7 @@ require GitHub login. Login is opt-in for attribution.
 - `submitEntityEdit` accepts `contributorLogin: string | null`.
   When non-null, the PR opens with `Co-authored-by:
   <login>@users.noreply.github.com` + `@mention` in the body.
-  When null, no trailer at all — PR is bot-authored — and the
+  When null, no trailer at all (PR is bot-authored) and the
   body says "Anonymous contribution" with a hashed IP
   fingerprint for correlation.
 - New env vars + in-memory rate limiter:
@@ -938,12 +938,12 @@ require GitHub login. Login is opt-in for attribution.
   sees them in the GitHub PR list AND in `/admin/queue` (7.3).
   Rate-limit prevents drive-by spam at modest scale.
 
-#### Phase 7.3 — Admin moderation queue
+#### Phase 7.3: Admin moderation queue
 
-> **Status — partially landed.** The server endpoints this UI drives,
+> **Status: partially landed.** The server endpoints this UI drives,
 > `POST /api/admin/promote` and `POST /api/admin/reject`, already exist
 > (`apps/dashboard/api/admin-promote.ts`). The gated `/admin/queue`
-> route and its per-PR detail view are **not built yet** — that UI is
+> route and its per-PR detail view are **not built yet**: that UI is
 > the bulk of the remaining 7.3 work, on top of the existing backend.
 
 - New gated route `/admin/queue` (403 for non-admins).
@@ -962,7 +962,7 @@ require GitHub login. Login is opt-in for attribution.
 - **Exit**: admin can triage the whole queue without leaving the
   dashboard. GitHub PRs remain the source of truth.
 
-## Phase 8 — Public REST API v1 (designed, deferred)
+## Phase 8: Public REST API v1 (designed, deferred)
 
 **Status**: designed in `/docs/PUBLIC_API_DESIGN.md`, ratified by
 ADR-025, **not scheduled for implementation**. Listed here so the
@@ -998,19 +998,19 @@ against, with a stable contract and automated OpenAPI.
 `feat/public-api-v1` integration branch):
 
 1. **Doc-only** (already shipped in ADR-025's PR)
-2. **SDK camelCase** — extension of ADR-024 Phase A: emit a parallel
+2. **SDK camelCase**, extension of ADR-024 Phase A: emit a parallel
    camelCase view of the generated Zod schemas; row mappers convert
-3. **Foundation** — `apps/api` workspace, routing, error envelope,
+3. **Foundation**: `apps/api` workspace, routing, error envelope,
    rate-limit middleware, health endpoint
-4. **Wire-format v1** — `packages/api-v1` skeleton, per-resource
+4. **Wire-format v1**: `packages/api-v1` skeleton, per-resource
    adapters, round-trip tests
-5. **Read endpoints** — entities, vocabularies, narratives, listing,
+5. **Read endpoints**: entities, vocabularies, narratives, listing,
    search
-6. **i18n resolution** — `value_key` → text pipeline, fallback rules,
+6. **i18n resolution**: `value_key` → text pipeline, fallback rules,
    vocabulary labels
-7. **OpenAPI + docs** — printer, Redoc static, Spectral lint,
+7. **OpenAPI + docs**: printer, Redoc static, Spectral lint,
    generated-client round-trip test
-8. **Versioning + monitoring** — impact analyzer, CHANGELOG
+8. **Versioning + monitoring**: impact analyzer, CHANGELOG
    enforcement, observability
 
 **Blocking dependencies before scheduling**:
@@ -1021,10 +1021,10 @@ against, with a stable contract and automated OpenAPI.
 
 **Anti-pattern**: do not start the implementation of any sub-phase
 before the open questions are closed. The cost of re-doing wire-format
-decisions after the first byte is shipped is asymmetric — the API is
+decisions after the first byte is shipped is asymmetric: the API is
 a contract, not a refactor target.
 
-## Phase 9+ — Beyond
+## Phase 9+: Beyond
 
 Areas under consideration but not scheduled:
 
@@ -1035,7 +1035,7 @@ Areas under consideration but not scheduled:
   demand emerges
 - **Cross-universe** (Naruto, Bleach, …)
 - **Mobile apps**
-- **Affiliate links on platform availability** — architecture fixed by
+- **Affiliate links on platform availability**: architecture fixed by
   ADR-089 (canonical URLs in `/data`, render-time decoration from deploy
   config, `rel="sponsored nofollow"` + mandatory disclosure); gated on an
   actual signed affiliate program, not on engineering.

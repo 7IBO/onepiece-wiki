@@ -34,6 +34,14 @@
     {
       "type": "adapted-by",
       "target": "anime-episode:261"
+    },
+    {
+      "type": "features",
+      "target": "character:blueno"
+    },
+    {
+      "type": "features",
+      "target": "character:bentham"
     }
   ],
   "slug_history": [

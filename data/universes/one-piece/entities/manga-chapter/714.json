@@ -34,6 +34,37 @@
     {
       "type": "adapted-by",
       "target": "anime-episode:644"
+    },
+    {
+      "type": "features",
+      "target": "character:monkey-d-luffy"
+    },
+    {
+      "type": "features",
+      "target": "character:caribou",
+      "qualifiers": {
+        "appearance_type": "cover_story"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:bellamy"
+    },
+    {
+      "type": "features",
+      "target": "character:cavendish"
+    },
+    {
+      "type": "features",
+      "target": "character:bartolomeo"
+    },
+    {
+      "type": "features",
+      "target": "character:qing-jiao-chin-jao"
+    },
+    {
+      "type": "features",
+      "target": "character:peekatha-krotch"
     }
   ],
   "slug_history": [

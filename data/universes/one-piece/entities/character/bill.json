@@ -19,5 +19,17 @@
       }
     ]
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "crew:silver-pirate-alliance",
+      "qualifiers": {
+        "since": "anime-episode:746"
+      }
+    },
+    {
+      "type": "ate-fruit",
+      "target": "devil-fruit:gutsu-gutsu-no-mi"
+    }
+  ]
 }

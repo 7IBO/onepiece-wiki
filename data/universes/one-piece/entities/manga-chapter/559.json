@@ -34,6 +34,26 @@
     {
       "type": "adapted-by",
       "target": "anime-episode:468"
+    },
+    {
+      "type": "features",
+      "target": "character:monkey-d-luffy"
+    },
+    {
+      "type": "features",
+      "target": "character:decalvan-brothers"
+    },
+    {
+      "type": "features",
+      "target": "character:bizarre"
+    },
+    {
+      "type": "features",
+      "target": "character:amadob"
+    },
+    {
+      "type": "features",
+      "target": "character:blondie"
     }
   ],
   "slug_history": [

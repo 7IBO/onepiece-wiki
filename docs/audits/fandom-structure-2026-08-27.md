@@ -1,4 +1,4 @@
-# Fandom structural analysis — https://onepiece.fandom.com
+# Fandom structural analysis: https://onepiece.fandom.com
 
 Generated: 2026-08-27T15:17:25.747Z
 
@@ -15,46 +15,46 @@ Generated: 2026-08-27T15:17:25.747Z
 | Chapter Box             | chapter   | manga-chapter       |                  500 | 5/0/7                          |
 | Char Box                | character | character           |                  500 | 18/0/12                        |
 | Episode Box             | episode   | anime-episode       |                  500 | 6/1/36                         |
-| Scroll Box              | —         | —                   |                  500 | 0/0/1                          |
-| Island Box              | —         | —                   |                  414 | 0/0/14                         |
-| Simple Box              | —         | —                   |                  263 | 0/0/29                         |
-| Devil Fruit Box         | —         | devil-fruit         |                  211 | 0/0/13                         |
-| Song Box                | —         | —                   |                  207 | 0/0/26                         |
-| Crew Box                | —         | crew                |                  149 | 0/0/13                         |
-| Ship Box                | —         | ship                |                  141 | 0/0/15                         |
-| Message Box             | —         | —                   |                  137 | 0/0/2                          |
+| Scroll Box              | -         | -                   |                  500 | 0/0/1                          |
+| Island Box              | -         | -                   |                  414 | 0/0/14                         |
+| Simple Box              | -         | -                   |                  263 | 0/0/29                         |
+| Devil Fruit Box         | -         | devil-fruit         |                  211 | 0/0/13                         |
+| Song Box                | -         | -                   |                  207 | 0/0/26                         |
+| Crew Box                | -         | crew                |                  149 | 0/0/13                         |
+| Ship Box                | -         | ship                |                  141 | 0/0/15                         |
+| Message Box             | -         | -                   |                  137 | 0/0/2                          |
 | Volume Box              | volume    | volume              |                  115 | 4/0/1                          |
-| Organization Box        | —         | organization        |                  114 | 0/0/18                         |
-| Weapon Box              | —         | weapon              |                  112 | 0/0/12                         |
-| Game Box                | —         | —                   |                   87 | 0/0/23                         |
-| Spin-Off Chapter Box    | —         | —                   |                   84 | 0/0/15                         |
-| Arc Box                 | —         | arc                 |                   70 | 0/0/18                         |
-| Fighting Style Box      | —         | —                   |                   60 | 0/0/12                         |
-| Spin-Off Volume Box     | —         | —                   |                   51 | 0/0/17                         |
-| Race Box                | —         | race                |                   41 | 0/0/12                         |
-| Merch Box               | —         | —                   |                   39 | 0/0/19                         |
-| Album Box               | —         | album               |                   31 | 0/0/8                          |
-| Movie Box               | —         | —                   |                   28 | 0/0/24                         |
-| Event Box               | —         | event               |                   26 | 0/0/20                         |
-| Occupation Box          | —         | —                   |                   23 | 0/0/9                          |
-| International box       | —         | —                   |                   19 | 0/0/12                         |
-| Live-Action Episode Box | —         | live-action-episode |                   16 | 0/0/11                         |
-| Scroll box              | —         | —                   |                   13 | 0/0/1                          |
-| Manga Box               | —         | —                   |                   12 | 0/0/14                         |
-| Saga Box                | —         | saga                |                   11 | 0/0/7                          |
-| OVA Box                 | —         | —                   |                    3 | 0/0/19                         |
-| Animanga Box            | —         | —                   |                    2 | 0/0/18                         |
-| Facebook box            | —         | —                   |                    1 | 0/0/0                          |
-| Game box                | —         | —                   |                    1 | 0/0/7                          |
-| Ship box                | —         | ship                |                    1 | 0/0/7                          |
-| Article Message Box     | —         | —                   |                    0 | 0/0/0                          |
-| Crew box                | —         | crew                |                    0 | 0/0/0                          |
-| Fighting Style box      | —         | —                   |                    0 | 0/0/0                          |
-| Weapon box              | —         | weapon              |                    0 | 0/0/0                          |
+| Organization Box        | -         | organization        |                  114 | 0/0/18                         |
+| Weapon Box              | -         | weapon              |                  112 | 0/0/12                         |
+| Game Box                | -         | -                   |                   87 | 0/0/23                         |
+| Spin-Off Chapter Box    | -         | -                   |                   84 | 0/0/15                         |
+| Arc Box                 | -         | arc                 |                   70 | 0/0/18                         |
+| Fighting Style Box      | -         | -                   |                   60 | 0/0/12                         |
+| Spin-Off Volume Box     | -         | -                   |                   51 | 0/0/17                         |
+| Race Box                | -         | race                |                   41 | 0/0/12                         |
+| Merch Box               | -         | -                   |                   39 | 0/0/19                         |
+| Album Box               | -         | album               |                   31 | 0/0/8                          |
+| Movie Box               | -         | -                   |                   28 | 0/0/24                         |
+| Event Box               | -         | event               |                   26 | 0/0/20                         |
+| Occupation Box          | -         | -                   |                   23 | 0/0/9                          |
+| International box       | -         | -                   |                   19 | 0/0/12                         |
+| Live-Action Episode Box | -         | live-action-episode |                   16 | 0/0/11                         |
+| Scroll box              | -         | -                   |                   13 | 0/0/1                          |
+| Manga Box               | -         | -                   |                   12 | 0/0/14                         |
+| Saga Box                | -         | saga                |                   11 | 0/0/7                          |
+| OVA Box                 | -         | -                   |                    3 | 0/0/19                         |
+| Animanga Box            | -         | -                   |                    2 | 0/0/18                         |
+| Facebook box            | -         | -                   |                    1 | 0/0/0                          |
+| Game box                | -         | -                   |                    1 | 0/0/7                          |
+| Ship box                | -         | ship                |                    1 | 0/0/7                          |
+| Article Message Box     | -         | -                   |                    0 | 0/0/0                          |
+| Crew box                | -         | crew                |                    0 | 0/0/0                          |
+| Fighting Style box      | -         | -                   |                    0 | 0/0/0                          |
+| Weapon box              | -         | weapon              |                    0 | 0/0/0                          |
 
 ## Field inventory
 
-Value shapes across the sampled pages — the input for schema work. `enum_like` means few distinct values over many pages (a vocabulary candidate); `wikilink` / `wikilink_list` mean the field points at other entities (a relation candidate, not a string property); `template` means the value needs its own parser.
+Value shapes across the sampled pages: the input for schema work. `enum_like` means few distinct values over many pages (a vocabulary candidate); `wikilink` / `wikilink_list` mean the field points at other entities (a relation candidate, not a string property); `template` means the value needs its own parser.
 
 ### Chapter Box → `manga-chapter`
 
@@ -736,7 +736,7 @@ Value shapes across the sampled pages — the input for schema work. `enum_like`
 
 Where the bulk of the data actually lives: recurring section headings, wikitable column signatures (rows are entities or edges, not fields) and `{{Qref}}` citation density (the per-source anchors that fill the `since` axis and the appearance edges).
 
-### Chapter Box — 40 page(s) surveyed
+### Chapter Box: 40 page(s) surveyed
 
 0.1 Qref citation(s) and 62 wikilink(s) per page.
 
@@ -780,7 +780,7 @@ Where the bulk of the data actually lives: recurring section headings, wikitable
 | Pirates · Marines · Citizens · Bounty Hunters · Animals · Outlaws                                   |      1 |    1 |
 | Pirates · Marines · Citizens · Bounty Hunters                                                       |      1 |    1 |
 
-### Char Box — 29 page(s) surveyed
+### Char Box: 29 page(s) surveyed
 
 74.4 Qref citation(s) and 191 wikilink(s) per page.
 
@@ -807,7 +807,7 @@ Where the bulk of the data actually lives: recurring section headings, wikitable
 | Summit War Saga            |    17 |
 | Marineford Arc             |    16 |
 
-### Episode Box — 40 page(s) surveyed
+### Episode Box: 40 page(s) surveyed
 
 0.1 Qref citation(s) and 53 wikilink(s) per page.
 
@@ -827,7 +827,7 @@ Where the bulk of the data actually lives: recurring section headings, wikitable
 | Short Summary Part 1              |     1 |
 | Short Summary Part 2              |     1 |
 
-### Scroll Box — 3 page(s) surveyed
+### Scroll Box: 3 page(s) surveyed
 
 105.7 Qref citation(s) and 282 wikilink(s) per page.
 
@@ -854,7 +854,7 @@ Where the bulk of the data actually lives: recurring section headings, wikitable
 | Physical Abilities          |     2 |
 | Relationships               |     2 |
 
-### Island Box — 40 page(s) surveyed
+### Island Box: 40 page(s) surveyed
 
 14.9 Qref citation(s) and 69 wikilink(s) per page.
 
@@ -888,7 +888,7 @@ Where the bulk of the data actually lives: recurring section headings, wikitable
 | First Appearance · Descriptions · Events · Image |      1 |   16 |
 | Name · Position · Notes                          |      1 |    6 |
 
-### Simple Box — 40 page(s) surveyed
+### Simple Box: 40 page(s) surveyed
 
 40.7 Qref citation(s) and 181 wikilink(s) per page.
 
@@ -938,7 +938,7 @@ Where the bulk of the data actually lives: recurring section headings, wikitable
 | Timeslot · Period · Episodes                                                                                                                                                                                                                                                                                               |      1 |    6 |
 | Bounty Threshold · Explanation                                                                                                                                                                                                                                                                                             |      1 |    6 |
 
-### Devil Fruit Box — 40 page(s) surveyed
+### Devil Fruit Box: 40 page(s) surveyed
 
 28.4 Qref citation(s) and 57 wikilink(s) per page.
 
@@ -965,7 +965,7 @@ Where the bulk of the data actually lives: recurring section headings, wikitable
 | Past                        |     3 |
 | Adaptation Differences      |     2 |
 
-### Song Box — 40 page(s) surveyed
+### Song Box: 40 page(s) surveyed
 
 1.2 Qref citation(s) and 39 wikilink(s) per page.
 
@@ -998,7 +998,7 @@ Where the bulk of the data actually lives: recurring section headings, wikitable
 | Japanese Kanji · Japanese Rōmaji · English Translation |      4 |   42 |
 | Year · Version · Album · Track No.                     |      1 |   24 |
 
-### Crew Box — 39 page(s) surveyed
+### Crew Box: 39 page(s) surveyed
 
 23.4 Qref citation(s) and 86 wikilink(s) per page.
 
@@ -1029,7 +1029,7 @@ Where the bulk of the data actually lives: recurring section headings, wikitable
 | --------------------------------------- | -----: | ---: |
 | Image · Appearance · Chapter · Episodes |      1 |   10 |
 
-### Ship Box — 40 page(s) surveyed
+### Ship Box: 40 page(s) surveyed
 
 15.2 Qref citation(s) and 54 wikilink(s) per page.
 
@@ -1060,7 +1060,7 @@ Where the bulk of the data actually lives: recurring section headings, wikitable
 | -------------------------- | -----: | ---: |
 | Channel · Image · Contents |      1 |    3 |
 
-### Message Box — 2 page(s) surveyed
+### Message Box: 2 page(s) surveyed
 
 0.0 Qref citation(s) and 23 wikilink(s) per page.
 
@@ -1098,7 +1098,7 @@ Where the bulk of the data actually lives: recurring section headings, wikitable
 | Prize A · Prize B · Prize C · Prize D · Prize E · Prize F · Prize G · Prize H · Prize I · Prize J · Prize K · Prize L · Prize M · Total |      1 |    1 |
 | Prize A · Prize B · Prize C · Prize D · Prize E · Prize F · Prize G · Prize H · Prize I · Prize J · Prize K · Total                     |      1 |    1 |
 
-### Volume Box — 40 page(s) surveyed
+### Volume Box: 40 page(s) surveyed
 
 0.1 Qref citation(s) and 42 wikilink(s) per page.
 
@@ -1130,7 +1130,7 @@ Where the bulk of the data actually lives: recurring section headings, wikitable
 | (no header row)                                 |     40 |   40 |
 | Magazine Version · Volume Version · Explanation |      4 |    5 |
 
-### Organization Box — 40 page(s) surveyed
+### Organization Box: 40 page(s) surveyed
 
 36.2 Qref citation(s) and 113 wikilink(s) per page.
 
@@ -1167,7 +1167,7 @@ Where the bulk of the data actually lives: recurring section headings, wikitable
 | Information · Members                                                                            |      1 |    3 |
 | Image · Name · Status · Abilities                                                                |      1 |    3 |
 
-### Weapon Box — 40 page(s) surveyed
+### Weapon Box: 40 page(s) surveyed
 
 15.5 Qref citation(s) and 44 wikilink(s) per page.
 
@@ -1194,7 +1194,7 @@ Where the bulk of the data actually lives: recurring section headings, wikitable
 | Video Game Only Techniques  |     3 |
 | Adaptation Differences      |     2 |
 
-### Game Box — 40 page(s) surveyed
+### Game Box: 40 page(s) surveyed
 
 0.9 Qref citation(s) and 146 wikilink(s) per page.
 
@@ -1244,7 +1244,7 @@ Where the bulk of the data actually lives: recurring section headings, wikitable
 | Other Pirates · Others                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  |      1 |   15 |
 | Playable Characters · Character · Image · Costumes                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      |      1 |   13 |
 
-### Spin-Off Chapter Box — 40 page(s) surveyed
+### Spin-Off Chapter Box: 40 page(s) surveyed
 
 0.0 Qref citation(s) and 71 wikilink(s) per page.
 
@@ -1288,7 +1288,7 @@ Where the bulk of the data actually lives: recurring section headings, wikitable
 | Pirates · World Government · Revolutionaries · Citizens · Other |      1 |    1 |
 | Detectives · Passengers · Train Staff                           |      1 |    1 |
 
-### Arc Box — 40 page(s) surveyed
+### Arc Box: 40 page(s) surveyed
 
 32.5 Qref citation(s) and 95 wikilink(s) per page.
 
@@ -1315,7 +1315,7 @@ Where the bulk of the data actually lives: recurring section headings, wikitable
 | A Promise to Return: Bidding Farewell with a Song             |     1 |
 | A Tale of Revenge: The Flying Fish Riders and Duval's Tragedy |     1 |
 
-### Fighting Style Box — 40 page(s) surveyed
+### Fighting Style Box: 40 page(s) surveyed
 
 30.1 Qref citation(s) and 62 wikilink(s) per page.
 
@@ -1342,7 +1342,7 @@ Where the bulk of the data actually lives: recurring section headings, wikitable
 | Post-Timeskip         |     3 |
 | Training              |     3 |
 
-### Spin-Off Volume Box — 40 page(s) surveyed
+### Spin-Off Volume Box: 40 page(s) surveyed
 
 1.1 Qref citation(s) and 35 wikilink(s) per page.
 
@@ -1376,7 +1376,7 @@ Where the bulk of the data actually lives: recurring section headings, wikitable
 | Title · Pages                                   |      5 |   11 |
 | Magazine Version · Volume Version · Explanation |      3 |    8 |
 
-### Race Box — 40 page(s) surveyed
+### Race Box: 40 page(s) surveyed
 
 23.3 Qref citation(s) and 73 wikilink(s) per page.
 
@@ -1408,7 +1408,7 @@ Where the bulk of the data actually lives: recurring section headings, wikitable
 | Unit · Status · Notes · Prototypes · Seraphim · Mark III · Non-Canon |      1 |   29 |
 | Name · Body Conversion · Notes                                       |      1 |   19 |
 
-### Merch Box — 39 page(s) surveyed
+### Merch Box: 39 page(s) surveyed
 
 2.3 Qref citation(s) and 37 wikilink(s) per page.
 
@@ -1450,7 +1450,7 @@ Where the bulk of the data actually lives: recurring section headings, wikitable
 | April         |      8 |    8 |
 | January       |      7 |    8 |
 
-### Album Box — 31 page(s) surveyed
+### Album Box: 31 page(s) surveyed
 
 0.5 Qref citation(s) and 10 wikilink(s) per page.
 
@@ -1488,7 +1488,7 @@ Where the bulk of the data actually lives: recurring section headings, wikitable
 | Track · Time · Title · Artist · Collaborator                                                           |      1 |   11 |
 | Track · Time · Content                                                                                 |      1 |    7 |
 
-### Movie Box — 28 page(s) surveyed
+### Movie Box: 28 page(s) surveyed
 
 3.3 Qref citation(s) and 109 wikilink(s) per page.
 
@@ -1527,7 +1527,7 @@ Where the bulk of the data actually lives: recurring section headings, wikitable
 | Voice actor · Character · English Voice Actor                                                                                                                                                                                            |      1 |   20 |
 | One Piece: Stampede · Director · Script · Unit directors · Storyboard · Character designer · Chief animation supervisor · Supernovas ship design · Pirates design · Animation supervisors · Effects animation supervisor · Key animators |      1 |   10 |
 
-### Event Box — 26 page(s) surveyed
+### Event Box: 26 page(s) surveyed
 
 16.8 Qref citation(s) and 85 wikilink(s) per page.
 
@@ -1558,7 +1558,7 @@ Where the bulk of the data actually lives: recurring section headings, wikitable
 | --------------- | -----: | ---: |
 | (no header row) |      1 |    7 |
 
-### Occupation Box — 23 page(s) surveyed
+### Occupation Box: 23 page(s) surveyed
 
 18.4 Qref citation(s) and 67 wikilink(s) per page.
 
@@ -1590,7 +1590,7 @@ Where the bulk of the data actually lives: recurring section headings, wikitable
 | Name · Notes    |      3 |   12 |
 | (no header row) |      1 |   10 |
 
-### International box — 19 page(s) surveyed
+### International box: 19 page(s) surveyed
 
 1.0 Qref citation(s) and 129 wikilink(s) per page.
 
@@ -1640,7 +1640,7 @@ Where the bulk of the data actually lives: recurring section headings, wikitable
 | Character · Filipino Dub Name                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             |      1 |    4 |
 | Original Name · Changed Name · Monkey D. Luffy · Ντρέηκ (Drake) · Roronoa Zoro · Μπλακ Τζακ (Blackjack) · Nami · Μπόνι (Bonney) · Usopp · Γκας (Gus) · Sanji · Σάννυ (Sunny) · Tony Tony Chopper · Μπίλι (Billy) · Miss All-Sunday / Nico Robin · Δεσποινίς Ντόλυ (Miss Dolly) · Koby · Ρος (Ross) · Helmeppo · Χελμέρο (Helmero)Λάρι (Larry) · Gol D. Roger · Χρυσός Ρότζερ (Gold Roger)Χρυσοδάχτυλος Ρότζερ (Goldfinger Roger)(Arabasta onwards, he is called by his original name, Gol D. Roger) · Chouchou · Τουτού (Tutu) · Mohji · Θηριοδαμαστής Άγριων Ζώων (Tamer of Wild Animals) · Cabaji · Ακροβάτης (Acrobat) · Kaya · Σούζι (Suzie) · Tamanegi · Τόμι (Tommy) · Kuro · Κάπταιν Πητ (Captain Pete) · Kuina · Κέλι (Kelly) · Zeff · Τζεφ (Jeff) · Merry · Μάριο (Mario) · Patty · Τόνι (Tony) · Don Krieg · Δον Σαμ (Don Sam) · Dracule Mihawk · Γεράκι (Hawk) · Arlong · Ρίτσι (Richie) · Nojiko · Νόρα (Nora) · Bell-mère · Πάτι (Patty) · Genzo · Μπόμπι (Bobby) · Chew · Σίλυ (Silly) · Kuroobi · Καρχαρίας (Shark) · Hatchan · Χταπόδης (Octopus) · Nezumi · Ναύαρχος το Ποντίκι (Admiral Mouse) · Monkey D. Dragon · Λάκι (Lucky)Δράκος (Dragon) · Monkey D. Garp · Ριτς (Rich) · Smoker · Καπετάν Καπνός (Captain Smoke) · Tashigi · Ρόζι (Rosie)Πέννυ (Penny) · Apis · Λιάνα (Liana) · Ryu · Λάκι Ρου (Lucky Roux) · Kureha · Κρουέλα (Cruella) · Hiriluk · Χουρίκι (Huriki) · Crocus · Ρόκι (Rocky) · Miss Wednesday · Δεσποινίς Τζούλι (Miss Julie)(Vivi's real name wasn't changed) · Mr. 9 · Χούλιο (Julio)(It was later changed back to Mr. 9) · Karoo · Μαλού (Maloo) · Brogy · Γκρισίνο (Grissino) · Mr. 3 · Πράκτορας 3 (Agent 3) · Miss Goldenweek · Δεσποινίς Χάιντι (Miss Heidi) · Mr. 0Sir Crocodile · Πράκτορας 0 (Agent 0)Κύριος Κροκόδειλος (Mr. Crocodile) · Mr. 2 Bon Kurei · Πράκτορας 2 (Agent 2) · Wapol · Πόλυ (Polly) · Portgas D. AceFire Fist Ace · Πόρτους Έις (Portus Ace)Έις Φωτιά (Ace Fire)                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                               |      1 |    0 |
 
-### Live-Action Episode Box — 16 page(s) surveyed
+### Live-Action Episode Box: 16 page(s) surveyed
 
 2.9 Qref citation(s) and 102 wikilink(s) per page.
 
@@ -1654,7 +1654,7 @@ Where the bulk of the data actually lives: recurring section headings, wikitable
 | Synopsis                          |    16 |
 | Trivia                            |    16 |
 
-### Scroll box — 13 page(s) surveyed
+### Scroll box: 13 page(s) surveyed
 
 57.2 Qref citation(s) and 299 wikilink(s) per page.
 
@@ -1685,7 +1685,7 @@ Where the bulk of the data actually lives: recurring section headings, wikitable
 | ---------------------------------------------------------- | -----: | ---: |
 | Playable Characters · Character · Image · Style · Costumes |      1 |   37 |
 
-### Manga Box — 12 page(s) surveyed
+### Manga Box: 12 page(s) surveyed
 
 7.8 Qref citation(s) and 147 wikilink(s) per page.
 
@@ -1729,7 +1729,7 @@ Where the bulk of the data actually lives: recurring section headings, wikitable
 | # · Cover · Release Date                                                         |      1 |    5 |
 | Author Comments · Chapter · Issue · Translation · Transcript                     |      1 |    2 |
 
-### Saga Box — 11 page(s) surveyed
+### Saga Box: 11 page(s) surveyed
 
 0.5 Qref citation(s) and 26 wikilink(s) per page.
 
@@ -1741,7 +1741,7 @@ Where the bulk of the data actually lives: recurring section headings, wikitable
 | Trivia          |     8 |
 | References      |     5 |
 
-### OVA Box — 3 page(s) surveyed
+### OVA Box: 3 page(s) surveyed
 
 2.7 Qref citation(s) and 81 wikilink(s) per page.
 
@@ -1767,7 +1767,7 @@ Where the bulk of the data actually lives: recurring section headings, wikitable
 | Japanese VA · Character |      1 |   15 |
 | Role · Voice Actor      |      1 |    8 |
 
-### Animanga Box — 2 page(s) surveyed
+### Animanga Box: 2 page(s) surveyed
 
 12.5 Qref citation(s) and 409 wikilink(s) per page.
 
@@ -1794,11 +1794,11 @@ Where the bulk of the data actually lives: recurring section headings, wikitable
 | Cover · Release Date · # · Chapter                                                            |      1 |  199 |
 | Episode Number · Episode Name · Date · Combined Length · Manga Chapters Covered · Description |      1 |    7 |
 
-### Facebook box — 1 page(s) surveyed
+### Facebook box: 1 page(s) surveyed
 
 0.0 Qref citation(s) and 26 wikilink(s) per page.
 
-### Game box — 1 page(s) surveyed
+### Game box: 1 page(s) surveyed
 
 0.0 Qref citation(s) and 6 wikilink(s) per page.
 
@@ -1815,7 +1815,7 @@ Where the bulk of the data actually lives: recurring section headings, wikitable
 | Gameplay        |     1 |
 | Site Navigation |     1 |
 
-### Ship box — 1 page(s) surveyed
+### Ship box: 1 page(s) surveyed
 
 1.0 Qref citation(s) and 23 wikilink(s) per page.
 

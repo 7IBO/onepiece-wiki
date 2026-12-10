@@ -31,5 +31,10 @@
       "value": "X"
     }
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "resides-in",
+      "target": "location:mermaid-cove"
+    }
+  ]
 }

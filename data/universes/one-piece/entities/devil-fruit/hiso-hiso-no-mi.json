@@ -24,5 +24,13 @@
       }
     ]
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "held-by",
+      "target": "character:apis",
+      "qualifiers": {
+        "since": "anime-episode:54"
+      }
+    }
+  ]
 }

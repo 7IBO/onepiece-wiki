@@ -34,6 +34,25 @@
     {
       "type": "adapted-by",
       "target": "anime-episode:911"
+    },
+    {
+      "type": "features",
+      "target": "character:monkey-d-luffy"
+    },
+    {
+      "type": "features",
+      "target": "character:bepo"
+    },
+    {
+      "type": "features",
+      "target": "character:ashura-doji",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:carrot"
     }
   ],
   "slug_history": [

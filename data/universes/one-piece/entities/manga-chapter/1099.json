@@ -30,6 +30,26 @@
     {
       "type": "adapted-by",
       "target": "anime-episode:1133"
+    },
+    {
+      "type": "features",
+      "target": "character:bekori"
+    },
+    {
+      "type": "features",
+      "target": "character:conney"
+    },
+    {
+      "type": "features",
+      "target": "character:bulldog"
+    },
+    {
+      "type": "features",
+      "target": "character:belo-betty"
+    },
+    {
+      "type": "features",
+      "target": "character:abdullah"
     }
   ],
   "slug_history": [

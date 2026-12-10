@@ -11,7 +11,28 @@
       "value_key": "anime-episode.955.title"
     }
   },
-  "relations": [],
+  "relations": [
+    {
+      "type": "features",
+      "target": "character:basil-hawkins"
+    },
+    {
+      "type": "features",
+      "target": "character:monkey-d-luffy"
+    },
+    {
+      "type": "features",
+      "target": "character:ocho"
+    },
+    {
+      "type": "features",
+      "target": "character:ashura-doji"
+    },
+    {
+      "type": "features",
+      "target": "character:chokyumei-no-chosuke"
+    }
+  ],
   "slug_history": [
     "episode-955"
   ]

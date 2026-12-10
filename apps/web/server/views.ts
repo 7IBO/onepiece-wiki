@@ -179,7 +179,7 @@ export type CrossedView = {
 
 export type HomeView = {
   readonly groups: readonly TypeGroup[];
-  readonly totalEntities: number;
+  readonly totalEntities: number | null; // null when shared (ADR-135)
   /** The works just behind the cursor; empty when none is declared. */
   readonly crossed: readonly CrossedView[];
   /** Inclusive ordinal span of `crossed`, for the section's overline. */

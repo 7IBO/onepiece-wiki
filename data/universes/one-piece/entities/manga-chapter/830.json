@@ -30,6 +30,44 @@
     {
       "type": "adapted-by",
       "target": "anime-episode:790"
+    },
+    {
+      "type": "features",
+      "target": "character:monkey-d-luffy"
+    },
+    {
+      "type": "features",
+      "target": "character:charlotte-opera"
+    },
+    {
+      "type": "features",
+      "target": "character:charlotte-moscato"
+    },
+    {
+      "type": "features",
+      "target": "character:charlotte-montd-or"
+    },
+    {
+      "type": "features",
+      "target": "character:charlotte-galette"
+    },
+    {
+      "type": "features",
+      "target": "character:aladdin",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:charlotte-praline",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:carrot"
     }
   ],
   "slug_history": [

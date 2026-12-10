@@ -30,6 +30,14 @@
     {
       "type": "adapted-by",
       "target": "anime-episode:277"
+    },
+    {
+      "type": "features",
+      "target": "character:clou-d-clover"
+    },
+    {
+      "type": "features",
+      "target": "character:busshiri"
     }
   ],
   "slug_history": [

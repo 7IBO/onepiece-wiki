@@ -48,14 +48,14 @@ Every schema (entity-type, property-type, relation-type, vocabulary) may
 carry an optional `universes: string[]`:
 
 - **Omitted / empty** → **shared core**: present in every universe
-  (the generic backbone — `character`, `image`, `name`, `status`, the
+  (the generic backbone: `character`, `image`, `name`, `status`, the
   epistemic-status / canon-scope / name-type vocabularies, …).
 - **A list** (e.g. `["one-piece"]`) scopes it to those universes only
   (`devil-fruit`, `bounty`, `haki`, SBS, …).
 
 A universe's effective catalogue is `core ∪ its own schemas`. **Invariant
 (enforced by `check:coherence`):** a schema may only reference schemas
-present in every universe where it itself is present — so a core schema
+present in every universe where it itself is present, so a core schema
 may reference only core schemas, while a `["one-piece"]` schema may
 reference core + one-piece schemas. A violation is reported as
 `SCHEMA_UNIVERSE_SCOPE_LEAK`.
@@ -66,22 +66,22 @@ A file in `/data/schemas/entity-types/<id>.json`.
 
 ### Fields
 
-| Field                     | Type     | Required | Description                                                                                                                                                                                                                  |
-| ------------------------- | -------- | -------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| `$schema`                 | string   | yes      | Meta-schema reference                                                                                                                                                                                                        |
-| `id`                      | string   | yes      | Type identifier, kebab-case (e.g. `character`)                                                                                                                                                                               |
-| `schema_version`          | integer  | yes      | Toujours `1` jusqu'au lancement (ADR-115)                                                                                                                                                                                    |
-| `universes`               | string[] | no       | Universe ids this type belongs to. Omitted/empty = shared **core** (every universe). A list scopes it (e.g. `["one-piece"]`). See ADR-035 / "Universe scoping" below                                                         |
-| `labels`                  | object   | yes      | Locale → label, used in UI and breadcrumbs                                                                                                                                                                                   |
-| `short_labels`            | object   | no       | Locale → SHORT label, for inline use where the context already carries the distinction (« Chapter 1044 », not « Manga chapter 1044 »). Omitted → callers fall back to `labels` (ADR-127)                                     |
-| `public_listing`          | boolean  | no       | Does this type belong in the PUBLIC wiki's home, listings and search? Default `true`. `false` (e.g. `streaming-platform`) hides the rubric only — the entity's page is still served and relations still link to it (ADR-127) |
-| `url_segment`             | string   | yes      | Segment used in URLs (kebab-case English, e.g. `characters`)                                                                                                                                                                 |
-| `properties`              | array    | yes      | Allowed property declarations                                                                                                                                                                                                |
-| `allowed_relations`       | string[] | yes      | IDs of relation types entities of this type may participate in                                                                                                                                                               |
-| `recommended_relations`   | string[] | no       | Subset of `allowed_relations` a complete article is expected to carry (ADR-083). `schema:check` rejects entries not in `allowed_relations`                                                                                   |
-| `requires_translations`   | boolean  | no       | If true, translations are mandatory for the entity's `canonical_name_key` and all `i18n_key`-valued properties                                                                                                               |
-| `display_name_properties` | string[] | no       | Property ids scanned, in priority order, to resolve the display name (latest entry of the first present one wins). Omitted → falls back to the default `['name', 'title_key']` (ADR-031)                                     |
-| `ui_hint`                 | object   | no       | Hints for the dashboard (icon, color, group)                                                                                                                                                                                 |
+| Field                     | Type     | Required | Description                                                                                                                                                                                                                 |
+| ------------------------- | -------- | -------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `$schema`                 | string   | yes      | Meta-schema reference                                                                                                                                                                                                       |
+| `id`                      | string   | yes      | Type identifier, kebab-case (e.g. `character`)                                                                                                                                                                              |
+| `schema_version`          | integer  | yes      | Toujours `1` jusqu'au lancement (ADR-115)                                                                                                                                                                                   |
+| `universes`               | string[] | no       | Universe ids this type belongs to. Omitted/empty = shared **core** (every universe). A list scopes it (e.g. `["one-piece"]`). See ADR-035 / "Universe scoping" below                                                        |
+| `labels`                  | object   | yes      | Locale → label, used in UI and breadcrumbs                                                                                                                                                                                  |
+| `short_labels`            | object   | no       | Locale → SHORT label, for inline use where the context already carries the distinction (« Chapter 1044 », not « Manga chapter 1044 »). Omitted → callers fall back to `labels` (ADR-127)                                    |
+| `public_listing`          | boolean  | no       | Does this type belong in the PUBLIC wiki's home, listings and search? Default `true`. `false` (e.g. `streaming-platform`) hides the rubric only: the entity's page is still served and relations still link to it (ADR-127) |
+| `url_segment`             | string   | yes      | Segment used in URLs (kebab-case English, e.g. `characters`)                                                                                                                                                                |
+| `properties`              | array    | yes      | Allowed property declarations                                                                                                                                                                                               |
+| `allowed_relations`       | string[] | yes      | IDs of relation types entities of this type may participate in                                                                                                                                                              |
+| `recommended_relations`   | string[] | no       | Subset of `allowed_relations` a complete article is expected to carry (ADR-083). `schema:check` rejects entries not in `allowed_relations`                                                                                  |
+| `requires_translations`   | boolean  | no       | If true, translations are mandatory for the entity's `canonical_name_key` and all `i18n_key`-valued properties                                                                                                              |
+| `display_name_properties` | string[] | no       | Property ids scanned, in priority order, to resolve the display name (latest entry of the first present one wins). Omitted → falls back to the default `['name', 'title_key']` (ADR-031)                                    |
+| `ui_hint`                 | object   | no       | Hints for the dashboard (icon, color, group)                                                                                                                                                                                |
 
 ### Property declaration
 
@@ -102,7 +102,7 @@ localizable, and what default qualifiers it carries.
 
 `recommended` (default `false`) is the Wikipedia-style completeness tier
 (ADR-083): a complete article is expected to carry the property, but its
-absence never fails validation. `required` implies recommended — never set
+absence never fails validation. `required` implies recommended: never set
 both flags on one declaration.
 
 The shape of values is defined in the corresponding property type file.
@@ -240,13 +240,13 @@ A qualifier is metadata on a value entry. Qualifiers come in two flavors:
 
 Both flavors are declared in the **qualifier-type registry**
 (`/data/schemas/qualifier-types/*.json`, meta-schema
-`qualifier-type.schema.json` — ADR-078). Each entry carries `kind`
+`qualifier-type.schema.json`: ADR-078). Each entry carries `kind`
 (`base` | `common`), localized `labels`/`descriptions`, `value_type`,
 optional `enum_ref` / `entity_type_filter` / `multi` /
 `mirrors_entry_value`, and a display `order`. The registry is loaded
 into the schema catalogue (exposed to the dashboard via `/api/schemas`
 as `qualifierTypes`) and is the single source the form generator
-derives qualifier UI from — application code must not hardcode
+derives qualifier UI from: application code must not hardcode
 qualifier ids or shapes. The tables below document the shipped
 registry contents; validation of entity JSON is unchanged (base
 qualifiers stay typed in the generated validators).
@@ -257,7 +257,7 @@ The following qualifiers are **implicit on every historisable property**.
 They are provided by the schema engine and MUST NOT be listed in a
 property type's `default_qualifiers` or `allowed_qualifiers`. They serve
 two roles: expressing epistemic nuance (false beliefs, reveals, partial
-knowledge — see `/docs/EPISTEMIC_MODEL.md`) and tracking AI-assisted
+knowledge: see `/docs/EPISTEMIC_MODEL.md`) and tracking AI-assisted
 entry plus human-review state (see `/docs/DATA_MODEL.md` § "Provenance
 and review status").
 
@@ -278,7 +278,7 @@ MUST NOT appear in entity JSON. A typical human-edited value therefore
 carries none of these qualifiers; an AI-generated value awaiting review
 typically carries `assisted_by` and `review_status: "not_reviewed"`.
 
-Example — an AI-suggested epithet awaiting human review:
+Example: an AI-suggested epithet awaiting human review:
 
 ```json
 {
@@ -294,9 +294,9 @@ Example — an AI-suggested epithet awaiting human review:
 
 Each property type declares its own qualifiers via two fields:
 
-- **`default_qualifiers`** — keys shown in the form by default. The form
+- **`default_qualifiers`**: keys shown in the form by default. The form
   generator surfaces these as primary inputs on every entry.
-- **`allowed_qualifiers`** — additional keys accessible behind a "more
+- **`allowed_qualifiers`**: additional keys accessible behind a "more
   options" affordance in the form. Editors who need them can reveal them;
   most edits won't.
 
@@ -304,14 +304,14 @@ Ids referenced in `default_qualifiers` (or in `allowed_qualifiers`
 without richer metadata) resolve against the registry's `common`
 entries. Common property-declared qualifiers across the model:
 
-| Qualifier          | Type                    | Meaning                                                |
-| ------------------ | ----------------------- | ------------------------------------------------------ |
-| `since`            | source_ref              | First source where this value applies                  |
-| `since_precision`  | enum (since-precisions) | How to read `since` — `exact` (default) or `at_latest` |
-| `until`            | source_ref              | Last source where this value applies (optional)        |
-| `source`           | source_ref              | Source proving the value                               |
-| `canon_scope`      | enum (canon-scopes)     | Restricts the value to a specific canon                |
-| `in_universe_date` | string                  | In-universe date (e.g. `"12_years_before_story"`)      |
+| Qualifier          | Type                    | Meaning                                               |
+| ------------------ | ----------------------- | ----------------------------------------------------- |
+| `since`            | source_ref              | First source where this value applies                 |
+| `since_precision`  | enum (since-precisions) | How to read `since`: `exact` (default) or `at_latest` |
+| `until`            | source_ref              | Last source where this value applies (optional)       |
+| `source`           | source_ref              | Source proving the value                              |
+| `canon_scope`      | enum (canon-scopes)     | Restricts the value to a specific canon               |
+| `in_universe_date` | string                  | In-universe date (e.g. `"12_years_before_story"`)     |
 
 A property type may also declare bespoke qualifiers in
 `allowed_qualifiers` (e.g. `issued_by` on `bounty`).
@@ -389,7 +389,7 @@ These mirror the property epistemic axis (see `/docs/DATA_MODEL.md`
 § "Epistemic status on relations"). `revealed_since` is the relation-only
 addition: the reveal point of a hidden link, distinct from `since` (when
 the link holds in-universe). The temporal/citation qualifiers `since`,
-`until`, `source` remain **relation-type-declared** (not base) — declare
+`until`, `source` remain **relation-type-declared** (not base): declare
 them in `qualifiers` where the relation needs them.
 
 Default-equal base qualifiers MUST NOT appear in entity JSON
@@ -399,14 +399,14 @@ generated inverse edge) and the SDK `RelationRecord` surfaces them.
 
 ### When `since` is required on a relation
 
-Most relations should carry `since` — it anchors the relation to a
+Most relations should carry `since`: it anchors the relation to a
 specific source and makes spoiler filtering possible. Declare it
 `required: true` on the relation type whenever the relation can be
 unambiguously anchored to a chapter, episode, or other source entity.
 
-For a small number of relations involving **pre-canon events** — facts
+For a small number of relations involving **pre-canon events**: facts
 established before the story begins or during periods with no specific
-source coverage (Void Century, distant backstory, mythological eras) —
+source coverage (Void Century, distant backstory, mythological eras),
 `since` cannot point to a meaningful source. In those cases the relation
 declares `since` as `required: false` and uses `during_period` instead.
 
@@ -535,12 +535,12 @@ enumerated lists with localized labels and optional metadata.
 Three related but distinct names appear across the data model and
 schemas. Use these exact terms; do not coin synonyms.
 
-- **`i18n_key`** — the **`value_type`** name that marks a property value
+- **`i18n_key`**: the **`value_type`** name that marks a property value
   as localizable. Declared on a property type:
   `"value_type": "i18n_key"`. The dashboard's value-input registry maps
   this to `I18nKeyInput` (see `/docs/DASHBOARD_ARCHITECTURE.md`).
 
-- **`value_key`** — the **field** that carries an `i18n_key` inside a
+- **`value_key`**: the **field** that carries an `i18n_key` inside a
   historisable property entry. Replaces the bare `value` when the
   property type's `value_type` is `i18n_key`. Example:
 
@@ -550,7 +550,7 @@ schemas. Use these exact terms; do not coin synonyms.
   ]
   ```
 
-- **`canonical_name_key`** — a dedicated **field on the entity itself**
+- **`canonical_name_key`**: a dedicated **field on the entity itself**
   (not inside a property entry) holding the i18n key for the entity's
   canonical display name. Used by listings, breadcrumbs, search results,
   and inverse-relation rendering, so the app never has to pick the
@@ -666,7 +666,7 @@ The following are breaking changes and require a migration script:
 
 All breaking changes:
 
-1. Bump `schema_version` on the affected schema file — **suspendu jusqu'au
+1. Bump `schema_version` on the affected schema file: **suspendu jusqu'au
    lancement.** Tous les `schema_version` ont été remis à 1 (ADR-115) et y
    restent pendant la phase pré-v1 : rien ne branche sur la valeur, et un
    compteur qui n'a jamais déclenché de migration se lisait comme une alerte
@@ -683,7 +683,7 @@ classifies each diff additive vs breaking. Depuis ADR-117 le contrat couvre
 aussi les **bornes** (`min`, `max`, `step`, `pattern`) : auparavant le type
 était verrouillé mais la borne ne l'était pas, si bien qu'un resserrement
 passait sans un mot. Regenerate it with
-`bun run compat:snapshot` and commit it in the same PR — so the contract change
+`bun run compat:snapshot` and commit it in the same PR, so the contract change
 shows up in review. The model evolves **expand → migrate → contract** (add the
 new, migrate data, mark old `deprecated`, remove later) so the SDK/API never
 breaks in a single step.
@@ -693,12 +693,12 @@ breaks in a single step.
 The schema files themselves are validated by **meta-schemas** living in
 `/packages/schema-engine/meta-schemas/`. The CI runs:
 
-1. `bun run schema:check` — meta-validate all schema files
-2. `bun run schema:generate` — generate Zod
-3. `bun run validate` — validate every entity JSON file
-4. `bun run check:references` — every reference resolves
-5. `bun run check:coherence` — cross-entity + schema coherence rules
-6. `bun run check:compat` — schema lockfile (ADR-042); breaking-change gate
+1. `bun run schema:check`: meta-validate all schema files
+2. `bun run schema:generate`: generate Zod
+3. `bun run validate`: validate every entity JSON file
+4. `bun run check:references`: every reference resolves
+5. `bun run check:coherence`: cross-entity + schema coherence rules
+6. `bun run check:compat`: schema lockfile (ADR-042); breaking-change gate
 7. `bun run typecheck`
 8. `bun run lint`
 9. `bun run test`
@@ -729,28 +729,28 @@ Any failure aborts the PR.
 Files in `/data/schemas/rules/<id>.json` (core) or
 `/data/universes/<u>/schemas/rules/` (universe-scoped). Advisory by
 default: `check:coherence` reports findings as `RULE_FINDING`
-warnings, the dashboard renders them amber — nothing blocks. A rule
+warnings, the dashboard renders them amber: nothing blocks. A rule
 with `enforcement: "blocking"` (ADR-088) inverts that: `RULE_FINDING`
 becomes an error (CI fails), the dashboard renders the finding red,
 and the save/create endpoints refuse the payload with
 `422 { code: "rule_blocked", findings }` carrying the rule's
 localized messages. Reserve `blocking` for structurally-always-wrong
-shapes — canon-knowledge rules stay advisory.
+shapes: canon-knowledge rules stay advisory.
 
-| Field                               | Type     | Required       | Description                                                            |
-| ----------------------------------- | -------- | -------------- | ---------------------------------------------------------------------- |
-| `id` / `schema_version`             |          | yes            | Standard schema identity                                               |
-| `universes`                         | string[] | no             | Omitted = core                                                         |
-| `severity`                          | enum     | yes            | `info` \| `warning` (display weight of the finding)                    |
-| `enforcement`                       | enum     | no             | `advisory` (default) \| `blocking` (ADR-088 — refuses saves, CI error) |
-| `labels` / `messages`               | object   | yes            | Localized name + editor-facing finding text (mention exceptions!)      |
-| `applies_to_entity_types`           | string[] | no             | Omitted/empty = all types                                              |
-| `scope`                             | enum     | no             | `entity` (default), `entry` or `relation` (ADR-090)                    |
-| `entry_property`                    | string   | scope=entry    | Property id, or `*` for every property                                 |
-| `relation_type`                     | string   | scope=relation | Relation-type id, or `*`/omitted for every edge                        |
-| `when` / `expect`                   | array    | entity         | Conditions (all hold) / expectations (each violation = finding)        |
-| `entry_when` / `entry_expect`       | array    | entry          | Entry-level conditions / expectations                                  |
-| `relation_when` / `relation_expect` | array    | relation       | Edge-level conditions / expectations                                   |
+| Field                               | Type     | Required       | Description                                                           |
+| ----------------------------------- | -------- | -------------- | --------------------------------------------------------------------- |
+| `id` / `schema_version`             |          | yes            | Standard schema identity                                              |
+| `universes`                         | string[] | no             | Omitted = core                                                        |
+| `severity`                          | enum     | yes            | `info` \| `warning` (display weight of the finding)                   |
+| `enforcement`                       | enum     | no             | `advisory` (default) \| `blocking` (ADR-088: refuses saves, CI error) |
+| `labels` / `messages`               | object   | yes            | Localized name + editor-facing finding text (mention exceptions!)     |
+| `applies_to_entity_types`           | string[] | no             | Omitted/empty = all types                                             |
+| `scope`                             | enum     | no             | `entity` (default), `entry` or `relation` (ADR-090)                   |
+| `entry_property`                    | string   | scope=entry    | Property id, or `*` for every property                                |
+| `relation_type`                     | string   | scope=relation | Relation-type id, or `*`/omitted for every edge                       |
+| `when` / `expect`                   | array    | entity         | Conditions (all hold) / expectations (each violation = finding)       |
+| `entry_when` / `entry_expect`       | array    | entry          | Entry-level conditions / expectations                                 |
+| `relation_when` / `relation_expect` | array    | relation       | Edge-level conditions / expectations                                  |
 
 Condition kinds: `property_latest_equals`, `has_active_relation`
 (active = no `until`; optional `target` / `target_type`),
@@ -760,12 +760,12 @@ Condition kinds: `property_latest_equals`, `has_active_relation`
 `until_not_before_since` (numeric same-type source comparison).
 Relation kinds (ADR-090): `qualifier_equals`, `target_type_is` →
 `qualifier_present`, `qualifier_present_one_of` (at least one of the
-listed qualifiers set — e.g. `available-on` needs `external_id` or
-`url`), `qualifier_absent` (ADR-098 — the qualifier must NOT be set
+listed qualifiers set: e.g. `available-on` needs `external_id` or
+`url`), `qualifier_absent` (ADR-098: the qualifier must NOT be set
 on the edge; the relation-scope mirror of `property_absent`).
 Relation-scope findings anchor via `relationType` /
 `relationIndex` instead of `property` / `entryIndex`.
 
-The engine is `packages/schema-engine/src/rules.ts` — browser-safe,
+The engine is `packages/schema-engine/src/rules.ts`: browser-safe,
 shared by CI and the dashboard so a finding on screen is exactly a
 finding in CI.

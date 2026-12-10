@@ -39,15 +39,15 @@ const STRINGS = {
   },
   notFoundTitle: { en: 'Lost at sea', fr: 'Perdu en mer' },
   notFoundBody: {
-    en: 'This page does not exist — or has not been logged yet.',
-    fr: 'Cette page n’existe pas — ou n’a pas encore été consignée.',
+    en: 'This page does not exist, or has not been logged yet.',
+    fr: 'Cette page n’existe pas, ou n’a pas encore été consignée.',
   },
   backHome: { en: 'Back to the wiki', fr: 'Retour au wiki' },
   footerNote: {
     en:
-      'Community-built, versioned by in-universe progression. One Piece © Eiichiro Oda / Shueisha.',
+      'Community-built, versioned by in-universe progression. One Piece © Eiichiro Oda / Shueisha, Toei Animation.',
     fr:
-      'Construit par la communauté, versionné par progression dans l’œuvre. One Piece © Eiichiro Oda / Shueisha.',
+      'Construit par la communauté, versionné par progression dans l’œuvre. One Piece © Eiichiro Oda / Shueisha, Toei Animation.',
   },
   languageLabel: { en: 'Language', fr: 'Langue' },
 
@@ -71,9 +71,9 @@ const STRINGS = {
   },
   homeNoProgressBody: {
     en:
-      'Tell this wiki where you are and every page, every search and every image stops there. Until you do, titles stay hidden — only what has been released is shown.',
+      'Tell this wiki where you are and every page, every search and every image stops there. Until you do, titles stay hidden: only what has been released is shown.',
     fr:
-      'Dis à ce wiki où tu en es : chaque page, chaque recherche et chaque image s’arrêteront là. En attendant, les titres restent masqués — seul ce qui est paru est affiché.',
+      'Dis à ce wiki où tu en es : chaque page, chaque recherche et chaque image s’arrêteront là. En attendant, les titres restent masqués : seul ce qui est paru est affiché.',
   },
   homeResumeTitle: { en: 'Pick up where you left off.', fr: 'Reprends là où tu t’es arrêté.' },
   homeResumeBody: {
@@ -84,8 +84,8 @@ const STRINGS = {
   },
   homeReleases: { en: 'Latest releases', fr: 'Dernières sorties' },
   homeReleasesNote: {
-    en: 'Release dates are public; titles are not — they tell the story.',
-    fr: 'Les dates de parution sont publiques ; les titres, non — ils racontent.',
+    en: 'Release dates are public; titles are not, because they tell the story.',
+    fr: 'Les dates de parution sont publiques ; les titres, non : ils racontent.',
   },
   homeTitleHidden: { en: 'Title hidden', fr: 'Titre masqué' },
   homeExplore: { en: 'Explore the universe', fr: 'Explorer l’univers' },
@@ -114,8 +114,8 @@ const STRINGS = {
   progressAxisManga: { en: 'Manga', fr: 'Manga' },
   progressAxisAnime: { en: 'Anime', fr: 'Anime' },
   progressNoScale: {
-    en: 'No arc carries a range on this axis yet — set the number directly.',
-    fr: 'Aucun arc ne porte encore d’intervalle sur cet axe — règle le numéro directement.',
+    en: 'No arc carries a range on this axis yet: set the number directly.',
+    fr: 'Aucun arc ne porte encore d’intervalle sur cet axe : règle le numéro directement.',
   },
   progressExact: { en: 'Exact number', fr: 'Numéro exact' },
   progressStarting: { en: 'Just starting', fr: 'Je débute' },
@@ -137,10 +137,9 @@ const STRINGS = {
     fr: 'Pas encore dans ta progression',
   },
   gatedBody: {
-    en:
-      'This entry only appears beyond your current progress. Keep reading — or raise your cursor.',
+    en: 'This entry only appears beyond your current progress. Keep reading, or raise your cursor.',
     fr:
-      'Cette entrée n’apparaît qu’au-delà de ta progression actuelle. Continue ta lecture — ou avance ton curseur.',
+      'Cette entrée n’apparaît qu’au-delà de ta progression actuelle. Continue ta lecture, ou avance ton curseur.',
   },
 
   // Per-type sections
@@ -160,11 +159,12 @@ const STRINGS = {
   rank: { en: 'Rank', fr: 'Grade' },
 
   // Contribute strip + footer
-  contributeLead: { en: 'This data is open —', fr: 'Ces données sont libres —' },
+  contributeLead: { en: 'This data is open.', fr: 'Ces données sont libres.' },
   contributeEdit: { en: 'View / edit the data', fr: 'Voir / modifier les données' },
   contributeHistory: { en: 'History', fr: 'Historique' },
   footerContribute: { en: 'Contribute', fr: 'Contribuer' },
   footerSupport: { en: 'Support', fr: 'Soutenir' },
+  footerLegal: { en: 'Legal notice', fr: 'Mentions légales' },
 
   // v6 "La Gazette" additions (append-only)
   members: { en: 'Members', fr: 'Membres' },
@@ -177,9 +177,9 @@ const STRINGS = {
   incompleteTitle: { en: 'This page is incomplete', fr: 'Cette page est incomplète' },
   incompleteBody: {
     en:
-      '# properties expected for a @ have no value here. They are named, not guessed — if the work does not say, mark it as such rather than leaving it empty.',
+      '# properties expected for a @ have no value here. They are named, not guessed: if the work does not say, mark it as such rather than leaving it empty.',
     fr:
-      '# propriétés attendues pour un @ n’ont pas de valeur ici. Elles sont nommées, pas devinées — si l’information n’existe pas dans l’œuvre, marque-la comme telle plutôt que de la laisser vide.',
+      '# propriétés attendues pour un @ n’ont pas de valeur ici. Elles sont nommées, pas devinées : si l’information n’existe pas dans l’œuvre, marque-la comme telle plutôt que de la laisser vide.',
   },
   /*
    * The singular is a SEPARATE sentence, not the plural with a
@@ -189,9 +189,9 @@ const STRINGS = {
    */
   incompleteBodyOne: {
     en:
-      'One property expected for a @ has no value here. It is named, not guessed — if the work does not say, mark it as such rather than leaving it empty.',
+      'One property expected for a @ has no value here. It is named, not guessed: if the work does not say, mark it as such rather than leaving it empty.',
     fr:
-      'Une propriété attendue pour un @ n’a pas de valeur ici. Elle est nommée, pas devinée — si l’information n’existe pas dans l’œuvre, marque-la comme telle plutôt que de la laisser vide.',
+      'Une propriété attendue pour un @ n’a pas de valeur ici. Elle est nommée, pas devinée : si l’information n’existe pas dans l’œuvre, marque-la comme telle plutôt que de la laisser vide.',
   },
   incompleteCta: { en: 'Complete this page', fr: 'Compléter cette page' },
   incompleteNote: {
@@ -213,8 +213,8 @@ const STRINGS = {
   // Search (ADR-108, append-only).
   searchLabel: { en: 'Search the wiki', fr: 'Rechercher dans le wiki' },
   searchPlaceholder: {
-    en: 'Search — characters, fruits, chapters, arcs, episodes…',
-    fr: 'Rechercher — personnages, fruits, chapitres, arcs, épisodes…',
+    en: 'Search characters, fruits, chapters, arcs, episodes…',
+    fr: 'Rechercher personnages, fruits, chapitres, arcs, épisodes…',
   },
   /** Short form for the narrow header, where the long one cannot fit. */
   searchPlaceholderShort: { en: 'Search…', fr: 'Rechercher…' },
@@ -231,8 +231,8 @@ const STRINGS = {
   searchSubmit: { en: 'Search', fr: 'Rechercher' },
   searchTitle: { en: 'Search', fr: 'Recherche' },
   searchLead: {
-    en: 'Names, epithets, titles — in English or in French, typos forgiven.',
-    fr: 'Noms, surnoms, titres — en français ou en anglais, fautes pardonnées.',
+    en: 'Names, epithets, titles, in English or in French, typos forgiven.',
+    fr: 'Noms, surnoms, titres, en français ou en anglais, fautes pardonnées.',
   },
   searchPrompt: {
     en: 'Type a name to search the wiki.',
@@ -257,19 +257,19 @@ const STRINGS = {
   // Said ONLY when a cursor is actually set: offered to a reader who
   // declared nothing, it would be a false explanation for a plain miss.
   paletteEmptyGated: {
-    en: 'Nothing found. Check the spelling — or it lies beyond your progression.',
-    fr: 'Aucun résultat. Vérifie l’orthographe — ou cela se trouve au-delà de ta progression.',
+    en: 'Nothing found. Check the spelling, or it lies beyond your progression.',
+    fr: 'Aucun résultat. Vérifie l’orthographe, ou cela se trouve au-delà de ta progression.',
   },
   paletteGated: { en: 'Limited to your progression', fr: 'Limité à ta progression' },
   searchResult: { en: 'result', fr: 'résultat' },
   searchApproximate: {
-    en: 'No exact match — showing the closest entries.',
-    fr: 'Aucune correspondance exacte — voici les entrées les plus proches.',
+    en: 'No exact match: showing the closest entries.',
+    fr: 'Aucune correspondance exacte : voici les entrées les plus proches.',
   },
   searchEmpty: {
-    en: 'Nothing found. Check the spelling — or it may lie beyond your progress.',
+    en: 'Nothing found. Check the spelling, or it may lie beyond your progress.',
     fr:
-      'Aucun résultat. Vérifie l’orthographe — ou cela se trouve peut-être au-delà de ta progression.',
+      'Aucun résultat. Vérifie l’orthographe, ou cela se trouve peut-être au-delà de ta progression.',
   },
 
   // Entity sub-pages (ADR-110, append-only).

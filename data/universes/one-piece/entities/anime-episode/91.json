@@ -15,6 +15,62 @@
     {
       "type": "part-of-arc",
       "target": "arc:drum-island"
+    },
+    {
+      "type": "features",
+      "target": "character:monkey-d-luffy"
+    },
+    {
+      "type": "features",
+      "target": "character:dalton"
+    },
+    {
+      "type": "features",
+      "target": "character:chess",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:chaka",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:daz-bonez"
+    },
+    {
+      "type": "features",
+      "target": "character:bentham"
+    },
+    {
+      "type": "features",
+      "target": "character:babe"
+    },
+    {
+      "type": "features",
+      "target": "character:mr-9",
+      "qualifiers": {
+        "appearance_type": "portrait"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:mr-11",
+      "qualifiers": {
+        "appearance_type": "portrait"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:mr-13"
+    },
+    {
+      "type": "features",
+      "target": "character:akumai"
     }
   ],
   "slug_history": [

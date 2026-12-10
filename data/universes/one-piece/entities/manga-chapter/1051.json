@@ -30,6 +30,34 @@
     {
       "type": "adapted-by",
       "target": "anime-episode:1078"
+    },
+    {
+      "type": "features",
+      "target": "character:monkey-d-luffy"
+    },
+    {
+      "type": "features",
+      "target": "character:bepo"
+    },
+    {
+      "type": "features",
+      "target": "character:babanuki"
+    },
+    {
+      "type": "features",
+      "target": "character:briscola"
+    },
+    {
+      "type": "features",
+      "target": "character:bean-washing-hag"
+    },
+    {
+      "type": "features",
+      "target": "character:chokyumei-no-chosuke"
+    },
+    {
+      "type": "features",
+      "target": "character:carrot"
     }
   ],
   "slug_history": [

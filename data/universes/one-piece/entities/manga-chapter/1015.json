@@ -34,6 +34,26 @@
     {
       "type": "adapted-by",
       "target": "anime-episode:1037"
+    },
+    {
+      "type": "features",
+      "target": "character:monkey-d-luffy"
+    },
+    {
+      "type": "features",
+      "target": "character:who-s-who"
+    },
+    {
+      "type": "features",
+      "target": "character:briscola"
+    },
+    {
+      "type": "features",
+      "target": "character:charlotte-perospero-charlotte-perosperaw"
+    },
+    {
+      "type": "features",
+      "target": "character:bb"
     }
   ],
   "slug_history": [

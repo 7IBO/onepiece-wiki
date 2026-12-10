@@ -30,6 +30,34 @@
     {
       "type": "adapted-by",
       "target": "anime-episode:736"
+    },
+    {
+      "type": "features",
+      "target": "character:monkey-d-luffy"
+    },
+    {
+      "type": "features",
+      "target": "character:basil-hawkins"
+    },
+    {
+      "type": "features",
+      "target": "character:capone-bege"
+    },
+    {
+      "type": "features",
+      "target": "character:bomba"
+    },
+    {
+      "type": "features",
+      "target": "character:bian"
+    },
+    {
+      "type": "features",
+      "target": "character:chao"
+    },
+    {
+      "type": "features",
+      "target": "character:ally"
     }
   ],
   "slug_history": [

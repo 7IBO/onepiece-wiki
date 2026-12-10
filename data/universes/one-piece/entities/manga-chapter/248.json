@@ -34,6 +34,13 @@
     {
       "type": "adapted-by",
       "target": "anime-episode:162"
+    },
+    {
+      "type": "features",
+      "target": "character:braham",
+      "qualifiers": {
+        "appearance_type": "silhouette"
+      }
     }
   ],
   "slug_history": [

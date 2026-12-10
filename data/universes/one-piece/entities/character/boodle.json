@@ -31,5 +31,10 @@
       "value": "F"
     }
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "resides-in",
+      "target": "location:orange-town"
+    }
+  ]
 }

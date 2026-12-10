@@ -42,5 +42,10 @@
       "value": "XF"
     }
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "ate-fruit",
+      "target": "devil-fruit:pika-pika-no-mi"
+    }
+  ]
 }

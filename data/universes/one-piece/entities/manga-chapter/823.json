@@ -34,6 +34,46 @@
     {
       "type": "adapted-by",
       "target": "anime-episode:778"
+    },
+    {
+      "type": "features",
+      "target": "character:monkey-d-luffy"
+    },
+    {
+      "type": "features",
+      "target": "character:carrot"
+    },
+    {
+      "type": "features",
+      "target": "character:chaka"
+    },
+    {
+      "type": "features",
+      "target": "character:dalton"
+    },
+    {
+      "type": "features",
+      "target": "character:cezar"
+    },
+    {
+      "type": "features",
+      "target": "character:beer-vi"
+    },
+    {
+      "type": "features",
+      "target": "character:chap"
+    },
+    {
+      "type": "features",
+      "target": "character:iwatobi"
+    },
+    {
+      "type": "features",
+      "target": "character:ban-dedessinee"
+    },
+    {
+      "type": "features",
+      "target": "character:fullbody"
     }
   ],
   "slug_history": [
