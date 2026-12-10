@@ -3,9 +3,13 @@ import {
   clientErrorAsError,
   clientErrorSchema,
   CONSOLE_ERRORS_URL,
+  CONSOLE_PING_URL,
+  consoleToken,
+  DailyPing,
   errorReport,
   OncePerMinute,
   PerMinuteBudget,
+  pingConsole,
   reportToConsole,
   routeOf,
   scrub,
@@ -21,6 +25,11 @@ const env = {
   CONSOLE_INGEST_TOKEN: 'secret',
   VERCEL_GIT_COMMIT_SHA: 'abc123',
   VERCEL_ENV: 'production',
+};
+
+/** Vercel's signature unavailable, as outside a Vercel function. */
+const sign = async (): Promise<string> => {
+  throw new Error('no request context');
 };
 
 type Call = { readonly url: string; readonly init: RequestInit; };
@@ -119,6 +128,7 @@ describe('reportToConsole', () => {
     const sent = await reportToConsole(new Error('x'), place, {
       env,
       send,
+      sign,
       limiter: new OncePerMinute(),
     });
     expect(sent).toBe(true);
@@ -137,11 +147,11 @@ describe('reportToConsole', () => {
     const { calls, send } = recorder();
     const limiter = new OncePerMinute();
     const now = (): Date => new Date(0);
-    await reportToConsole(new Error('page 12 failed'), place, { env, send, limiter, now });
-    await reportToConsole(new Error('page 13 failed'), place, { env, send, limiter, now });
+    await reportToConsole(new Error('page 12 failed'), place, { env, send, sign, limiter, now });
+    await reportToConsole(new Error('page 13 failed'), place, { env, send, sign, limiter, now });
     const once = new Error('other');
-    await reportToConsole(once, place, { env, send, limiter: new OncePerMinute(), now });
-    await reportToConsole(once, place, { env, send, limiter: new OncePerMinute(), now });
+    await reportToConsole(once, place, { env, send, sign, limiter: new OncePerMinute(), now });
+    await reportToConsole(once, place, { env, send, sign, limiter: new OncePerMinute(), now });
     expect(calls).toHaveLength(2);
   });
 
@@ -152,6 +162,7 @@ describe('reportToConsole', () => {
     expect(
       await reportToConsole(new Error('a'), place, {
         env,
+        sign,
         send: down,
         limiter: new OncePerMinute(),
       }),
@@ -160,8 +171,59 @@ describe('reportToConsole', () => {
     );
     const { send } = recorder(401);
     expect(
-      await reportToConsole(new Error('b'), place, { env, send, limiter: new OncePerMinute() }),
+      await reportToConsole(new Error('b'), place, {
+        env,
+        send,
+        sign,
+        limiter: new OncePerMinute(),
+      }),
     ).toBe(false);
+  });
+});
+
+describe('consoleToken', () => {
+  const signed = async (): Promise<string> => 'signed.jwt.token';
+
+  test('signs with Vercel in production, before the hand-set token', async () => {
+    expect(await consoleToken(env, signed)).toBe('signed.jwt.token');
+  });
+
+  test('falls back to the hand-set token when the signature fails', async () => {
+    expect(await consoleToken(env, sign)).toBe('secret');
+  });
+
+  test('never signs off production: the console refuses a preview', async () => {
+    let asked = false;
+    const watch = async (): Promise<string> => {
+      asked = true;
+      return 'x';
+    };
+    expect(await consoleToken({ VERCEL_ENV: 'preview' }, watch)).toBeNull();
+    expect(asked).toBe(false);
+  });
+
+  test('gives up on a signature that hangs', async () => {
+    const hangs = (): Promise<string> => new Promise(() => {});
+    expect(await consoleToken({ VERCEL_ENV: 'production' }, hangs)).toBeNull();
+  });
+});
+
+describe('pingConsole', () => {
+  test('posts a sign of life with the token, and nothing without one', async () => {
+    const { calls, send } = recorder(200);
+    expect(await pingConsole({ env, send, sign })).toBe(true);
+    expect(calls[0]?.url).toBe(CONSOLE_PING_URL);
+    expect(new Headers(calls[0]?.init.headers).get('authorization')).toBe('Bearer secret');
+    expect(await pingConsole({ env: {}, send, sign })).toBe(false);
+    expect(calls).toHaveLength(1);
+  });
+
+  test('a day passes between two pings of a process', () => {
+    const ping = new DailyPing();
+    const day = 24 * 60 * 60 * 1_000;
+    expect(ping.due(0)).toBe(true);
+    expect(ping.due(day - 1)).toBe(false);
+    expect(ping.due(day)).toBe(true);
   });
 });
 

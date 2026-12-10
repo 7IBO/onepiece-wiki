@@ -6,17 +6,28 @@
  *
  * Nothing that may name a visitor leaves: no address, no cookie, no IP;
  * the message and the stack are scrubbed of e-mails, query strings, long
- * tokens, long runs of digits and quoted values. Without
- * `CONSOLE_INGEST_TOKEN` nothing leaves at all, so a local run or a preview
- * without the variable sends nothing. See /docs/MONITORING.md.
+ * tokens, long runs of digits and quoted values. In production the send
+ * is signed by Vercel for the console (`consoleToken`); a preview or a
+ * local run has no signature the console accepts and sends nothing. Every
+ * send leaves after the answer, handed to `waitUntil`. See
+ * /docs/MONITORING.md.
  */
+import { waitUntil } from '@vercel/functions';
+import { getVercelOidcToken } from '@vercel/oidc';
 import { z } from 'zod';
 
 export const CONSOLE_ERRORS_URL = 'https://console.7ibo.dev/api/ingest/errors';
+export const CONSOLE_PING_URL = 'https://console.7ibo.dev/api/ingest/ping';
+/** The audience the console checks on a token Vercel signed for it. */
+export const CONSOLE_AUDIENCE = 'https://console.7ibo.dev';
 
 /** The console's rule: 2.5 seconds, no retry, a given error once a minute. */
 const TIMEOUT_MS = 2_500;
 const ONCE_PER_MS = 60_000;
+/** Vercel's exchange for a signed token gets part of the 2.5 seconds. */
+const SIGN_TIMEOUT_MS = 1_000;
+/** A sign of life at the first request, then once a day. */
+const PING_EVERY_MS = 24 * 60 * 60 * 1_000;
 /** Errors remembered for that minute, the oldest forgotten first. */
 const REMEMBERED = 200;
 const MAX_FRAMES = 30;
@@ -178,11 +189,61 @@ function keyOf(report: ErrorReport): string {
 /** Errors already sent by this process, so a second layer skips them. */
 const reported = new WeakSet<object>();
 
+/** Asks Vercel for a token signed for the console's audience. */
+export type Signer = () => Promise<string>;
+
+const signWithVercel: Signer = () => getVercelOidcToken({ audience: CONSOLE_AUDIENCE });
+
+function late(ms: number): Promise<never> {
+  return new Promise((_, reject) => {
+    setTimeout(() => reject(new Error('timeout')), ms).unref?.();
+  });
+}
+
+/**
+ * The Bearer the console accepts from this process. In Vercel's
+ * production, Vercel's signature for the console (the console lists both
+ * projects of the wiki under `vercel`, 7IBO/console `src/lib/apps.ts`);
+ * a preview's signature is refused there, so a preview signs nothing. If
+ * the signature fails, or off production, the hand-set
+ * `CONSOLE_INGEST_TOKEN`; with neither, null and nothing leaves.
+ */
+export async function consoleToken(
+  env: Env,
+  sign: Signer = signWithVercel,
+): Promise<string | null> {
+  if (env['VERCEL_ENV'] === 'production') {
+    try {
+      const signed = await Promise.race([sign(), late(SIGN_TIMEOUT_MS)]);
+      if (signed !== '') return signed;
+    } catch (failure) {
+      const why = failure instanceof Error ? failure.name : 'unknown';
+      process.stderr.write(`[console-errors] no signature: ${why}\n`);
+    }
+  }
+  const token = env['CONSOLE_INGEST_TOKEN']?.trim();
+  return token === undefined || token === '' ? null : token;
+}
+
+/**
+ * Hands a send to the platform so it leaves after the answer: on Vercel a
+ * function is frozen once it has answered, and a send nobody waits for
+ * may never leave. Off Vercel the promise simply runs on.
+ */
+export function inBackground(work: Promise<unknown>): void {
+  try {
+    waitUntil(work);
+  } catch {
+    // No request context: the promise runs on by itself.
+  }
+}
+
 export type ReportOptions = {
   readonly env?: Env;
   readonly send?: typeof fetch;
   readonly limiter?: OncePerMinute;
   readonly now?: () => Date;
+  readonly sign?: Signer;
 };
 
 /**
@@ -196,8 +257,8 @@ export async function reportToConsole(
   options: ReportOptions = {},
 ): Promise<boolean> {
   const env = options.env ?? process.env;
-  const token = env['CONSOLE_INGEST_TOKEN']?.trim();
-  if (token === undefined || token === '') return false;
+  // Marked before any wait, so a second layer that sees the same error
+  // while the first is still sending skips it.
   if (typeof error === 'object' && error !== null) {
     if (reported.has(error)) return false;
     reported.add(error);
@@ -206,6 +267,8 @@ export async function reportToConsole(
   const report = errorReport(error, place, env, now);
   const limiter = options.limiter ?? sharedLimiter;
   if (!limiter.first(keyOf(report), now.getTime())) return false;
+  const token = await consoleToken(env, options.sign);
+  if (token === null) return false;
   const send = options.send ?? fetch;
   try {
     const res = await send(CONSOLE_ERRORS_URL, {
@@ -224,6 +287,66 @@ export async function reportToConsole(
     process.stderr.write(`[console-errors] not sent: ${why}\n`);
     return false;
   }
+}
+
+/** Sends an error after the answer (`inBackground`); never throws. */
+export function reportInBackground(error: unknown, place: ErrorPlace): void {
+  inBackground(reportToConsole(error, place));
+}
+
+export type PingOptions = {
+  readonly env?: Env;
+  readonly send?: typeof fetch;
+  readonly sign?: Signer;
+};
+
+/**
+ * A sign of life to the console (`POST /api/ingest/ping`), with the
+ * token this process sends its errors with: the console then sees the
+ * tie working before any real error, and a tie gone silent for 26 hours
+ * in « À traiter ». Never throws; resolves to whether the console took it.
+ */
+export async function pingConsole(options: PingOptions = {}): Promise<boolean> {
+  const env = options.env ?? process.env;
+  const token = await consoleToken(env, options.sign);
+  if (token === null) return false;
+  const send = options.send ?? fetch;
+  try {
+    const res = await send(CONSOLE_PING_URL, {
+      method: 'POST',
+      headers: { authorization: `Bearer ${token}` },
+      signal: AbortSignal.timeout(TIMEOUT_MS),
+    });
+    if (!res.ok) process.stderr.write(`[console-errors] ping refused ${res.status}\n`);
+    return res.ok;
+  } catch (failure) {
+    const why = failure instanceof Error ? failure.name : 'unknown';
+    process.stderr.write(`[console-errors] ping not sent: ${why}\n`);
+    return false;
+  }
+}
+
+/** When this process last pinged, so it pings once a day at most. */
+export class DailyPing {
+  #lastAt: number | null = null;
+
+  /** True when a ping is due: never sent, or a day since the last. */
+  due(now: number): boolean {
+    if (this.#lastAt !== null && now - this.#lastAt < PING_EVERY_MS) return false;
+    this.#lastAt = now;
+    return true;
+  }
+}
+
+const sharedPing = new DailyPing();
+
+/**
+ * Called on each request: the first one of a process, then the first one
+ * of each day, sends a ping after the answer. A process with no token
+ * sends nothing.
+ */
+export function keepAlive(now: number = Date.now()): void {
+  if (sharedPing.due(now)) inBackground(pingConsole());
 }
 
 /**

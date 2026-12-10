@@ -93,16 +93,41 @@ A server function that fails under a page is sent twice: once by the
 server (`server-fn`) and once by the browser, whose router boundary
 caught it (`render`). Kept on purpose: the second says which page broke.
 
-### The token
+### The token: Vercel's signature
 
-`CONSOLE_INGEST_TOKEN`, in the Vercel projects `one-piece-wiki-v4-web`
-and `one-piece-wiki-v4-dashboard`, **Production only**: without it nothing
-leaves, so previews and local runs send nothing. The console holds the
-same value under its own variable for this app. Creating it is
-Thibault's gesture, never pasted in a thread or a ticket.
+In production, each send carries a token Vercel signs for the console
+(`getVercelOidcToken({ audience: 'https://console.7ibo.dev' })`, from
+`@vercel/oidc`), as the common rule asks of every app on Vercel
+(7IBO/socle `code/console.md`). The console checks the issuer, the
+audience, the team and that the subject is the production of one of the
+two projects it lists for the wiki (`one-piece-wiki-v4-web`,
+`one-piece-wiki-v4-dashboard`, 7IBO/console `src/lib/apps.ts`). Nobody
+makes or pastes a token. A preview's signature would be refused, so
+previews and local runs sign nothing and send nothing.
 
-To stop the sending: remove the variable from both projects and
-redeploy them, or take the console's variable out.
+`CONSOLE_INGEST_TOKEN`, if ever set in a project, is used only when the
+signature fails (1 s at most to get it). Once signed errors are seen
+arriving, the console's own `INGEST_TOKEN_ONEPIECE` can go.
+
+Every send is handed to Vercel's `waitUntil` (`inBackground`): it leaves
+after the answer, never delays a page, and is not lost when the function
+freezes.
+
+### Sign of life and test error
+
+Each server process pings `POST https://console.7ibo.dev/api/ingest/ping`
+at its first request, then at the first request of each day
+(`keepAlive`), signed the same way. Once the wiki has pinged, 26 hours
+with nothing from it is a line of the console's « À traiter ».
+
+The proof that the tie works is one test error seen in the console's
+Erreurs: an admin of the dashboard sends it with
+`POST https://dashboard.one-piece.wiki/api/admin/console-test` while
+signed in (it answers `{"sent":true}` when the console took it; a second
+try within the minute is held back).
+
+To stop the sending: take the wiki's projects out of `vercel` in the
+console's `src/lib/apps.ts`, or remove the package's calls.
 
 ## 4. Known gaps
 

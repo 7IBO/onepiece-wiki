@@ -44,10 +44,11 @@
  * Admin endpoints (require GitHub session in ADMIN_GITHUB_USERNAMES):
  *   POST /api/admin/promote {prNumber}
  *   POST /api/admin/reject  {prNumber}
+ *   POST /api/admin/console-test       one test error to the console
  *
  * Listens on 127.0.0.1:4101. Vite proxies /api/*.
  */
-import { reportToConsole } from '@onepiece-wiki/console-errors';
+import { keepAlive, reportInBackground, reportToConsole } from '@onepiece-wiki/console-errors';
 import {
   authorizeUrl,
   exchangeCode,
@@ -2375,6 +2376,7 @@ export async function handleApiRequest(req: Request): Promise<Response> {
       && isAdmin(config, session.login);
   }
 
+  keepAlive();
   try {
     // Probe « OnePiece.wiki · santé du dashboard » (/docs/MONITORING.md):
     // `ok` while the GitHub App config loaded, since without it no
@@ -2492,6 +2494,22 @@ export async function handleApiRequest(req: Request): Promise<Response> {
         process.stderr.write(`[admin-pulls] failed: ${message}\n`);
         return json({ error: message }, 500);
       }
+    }
+
+    // POST /api/admin/console-test — admin-only: sends one test error to
+    // the console, the proof that the errors tie works (/docs/MONITORING.md).
+    // Answers whether the console took it; a second try within the
+    // minute is held back by the once-a-minute rule.
+    if (req.method === 'POST' && path === '/api/admin/console-test') {
+      if (session === null) return unauthorized('Sign in first.');
+      if (!isAdminSession()) return json({ error: 'Admin only.' }, 403);
+      const sent = await reportToConsole(new Error('Console test error from the dashboard'), {
+        source: 'server',
+        route: path,
+        method: req.method,
+        routeType: 'api',
+      });
+      return json({ sent }, 200, { 'cache-control': 'no-store' });
     }
 
     // POST /api/admin/promote — approve a PR carrying staged
@@ -2681,7 +2699,7 @@ export async function handleApiRequest(req: Request): Promise<Response> {
   } catch (err) {
     const message = err instanceof Error ? err.message : String(err);
     process.stderr.write(`API error on ${req.method} ${path}: ${message}\n`);
-    await reportToConsole(err, {
+    reportInBackground(err, {
       source: 'server',
       route: path,
       method: req.method,

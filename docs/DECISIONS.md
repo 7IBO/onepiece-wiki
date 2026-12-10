@@ -8170,8 +8170,11 @@ deployment outage of 20 November stayed unseen for days, and since
 2 December the site's function hangs until Vercel's 300 s limit on 430
 requests, on every kind of path, with nobody told. Thibault's
 apps share two channels (7IBO/socle `ops/outils-communs.md`): Better
-Stack probes for what falls, the console 7ibo.dev for the errors, one
-token per app.
+Stack probes for what falls, the console 7ibo.dev for the errors. On
+10 December the common rule (7IBO/socle `code/console.md`) moved apps
+on Vercel to Vercel's signature instead of a hand-made token, asked
+for sends handed to `waitUntil`, a daily sign of life and an admin-only
+test error; this ADR follows it.
 
 **Options**:
 
@@ -8188,7 +8191,10 @@ a second tracker would be a third channel. The wiki and its dashboard are
 one app with one token, and the rule "logic lives in `/packages`" puts
 the shared code in a package rather than two copies. The body is the
 console's common format, as Koleko sends it, so the console needs no
-change. The package has no dependency but Zod.
+change. The package depends on Zod and on Vercel's own `@vercel/functions`
+(`waitUntil`) and `@vercel/oidc` (the signed token): a send nobody waits
+for may never leave a frozen function, and a signature removes the token
+Thibault would otherwise make and paste on two sides.
 
 **Consequences**:
 
@@ -8199,7 +8205,14 @@ change. The package has no dependency but Zod.
   listeners in the browser, and the dashboard's final 500. The browser
   posts to a relay, `POST /api/client-error`, which validates, scrubs and
   sends on; it always answers 204.
-- Nothing leaves without `CONSOLE_INGEST_TOKEN` (Thibault's gesture).
+- In production the Bearer is Vercel's OIDC token for the audience
+  `https://console.7ibo.dev`; the console already lists both Vercel
+  projects of the wiki. `CONSOLE_INGEST_TOKEN` stays a fallback only;
+  previews and local runs send nothing.
+- Sends leave after the answer (`waitUntil`); each process pings
+  `POST /api/ingest/ping` at its first request, then once a day.
+- `POST /api/admin/console-test` on the dashboard, admin only, sends one
+  test error: the proof the tie works.
 - A hang throws nothing: only the probes' 30 s timeout sees it.
 - Full detail in `/docs/MONITORING.md`.
 

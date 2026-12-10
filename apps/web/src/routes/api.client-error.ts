@@ -11,7 +11,7 @@ import {
   clientErrorAsError,
   clientErrorSchema,
   PerMinuteBudget,
-  reportToConsole,
+  reportInBackground,
 } from '@onepiece-wiki/console-errors';
 import { createFileRoute } from '@tanstack/react-router';
 
@@ -42,7 +42,7 @@ export const Route = createFileRoute('/api/client-error')({
         }
         const parsed = clientErrorSchema.safeParse(body);
         if (!parsed.success || !budget.take(Date.now())) return done();
-        await reportToConsole(clientErrorAsError(parsed.data), {
+        reportInBackground(clientErrorAsError(parsed.data), {
           source: 'client',
           route: parsed.data.route,
           method: 'GET',

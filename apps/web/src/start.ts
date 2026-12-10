@@ -8,9 +8,11 @@
  * sent again by the second. A server function that fails under a page
  * is also caught by the router's boundary in the browser and sent once
  * more as a client error: two entries for one failure, kept on purpose
- * since the second says which page the reader saw break.
+ * since the second says which page the reader saw break. Sends leave
+ * after the answer, and the first request of each day also sends the
+ * console a sign of life.
  */
-import { reportToConsole } from '@onepiece-wiki/console-errors';
+import { keepAlive, reportInBackground } from '@onepiece-wiki/console-errors';
 import { isNotFound, isRedirect } from '@tanstack/react-router';
 import { createCsrfMiddleware, createMiddleware, createStart } from '@tanstack/react-start';
 
@@ -21,11 +23,12 @@ function isFailure(error: unknown): boolean {
 
 const requestErrors = createMiddleware().server(
   async ({ next, request, pathname, handlerType }) => {
+    keepAlive();
     try {
       return await next();
     } catch (error) {
       if (isFailure(error)) {
-        await reportToConsole(error, {
+        reportInBackground(error, {
           source: 'server',
           route: pathname,
           method: request.method,
@@ -43,7 +46,7 @@ const functionErrors = createMiddleware({ type: 'function' }).server(
       return await next();
     } catch (error) {
       if (isFailure(error)) {
-        await reportToConsole(error, {
+        reportInBackground(error, {
           source: 'server',
           route: serverFnMeta.name,
           method: 'GET',
