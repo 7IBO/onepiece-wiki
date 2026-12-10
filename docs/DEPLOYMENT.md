@@ -145,7 +145,40 @@ Ces étapes ne sont pas scriptables depuis le dépôt :
 `ONEPIECE_DB_PATH` n'est **pas** nécessaire : le hook de build place
 l'artefact là où la résolution le cherche déjà.
 
-## 5. Contrainte de fond à garder en tête
+## 5. Fermé aux moteurs jusqu'au lancement
+
+Tranché le 10/12 (THI-2833), Thibault peut le rouvrir : un site pas fini
+n'est pas indexé. Les deux projets Vercel (`apps/web` et
+`apps/dashboard`) le disent de la même façon, dans le code :
+
+- un en-tête `X-Robots-Tag: noindex, nofollow` sur toutes les réponses,
+  posé par une `routeRules` de nitro dans `vite.config.ts`. Le preset
+  `vercel` en fait une route d'en-têtes dans
+  `.vercel/output/config.json` ; sur le serveur node, un middleware ;
+- un `public/robots.txt` en 200 qui laisse explorer (`Allow: /`, sans
+  sitemap). Un `Disallow` empêcherait Google de relire les pages et d'y
+  voir le `noindex` : l'accueil déjà indexé de `one-piece.wiki` y
+  resterait.
+
+Pas de `sitemap.xml` : l'adresse répond 404 (une adresse qui n'a pas la
+forme d'un slug est un 404, plus un 500).
+
+Le jour du lancement : retirer la `routeRules` et ce `robots.txt`, servir
+un vrai sitemap (ROADMAP, phase 6.5), ajouter la propriété Search Console.
+
+Vérifier après chaque déploiement :
+`curl -sI https://onepiece.wiki/ | grep -i x-robots` et
+`curl -s https://onepiece.wiki/robots.txt`.
+
+### Journal SEO
+
+Une ligne par variable changée, avec la date et la valeur avant et après.
+
+| Date  | Variable                  | Avant                   | Après                           |
+| ----- | ------------------------- | ----------------------- | ------------------------------- |
+| 10/12 | Indexation (deux projets) | ouverte, robots.txt 500 | `noindex, nofollow`, robots 200 |
+
+## 6. Contrainte de fond à garder en tête
 
 Le corpus est lu depuis un fichier SQLite embarqué dans le déploiement.
 C'est parfait pour de la donnée de référence qui ne change qu'au build,

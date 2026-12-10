@@ -769,6 +769,8 @@ screenshot.
 - Strict canonical URLs.
 - Hreflang cross-linking between EN ↔ FR.
 - `robots.txt` + `noindex` on utility routes.
+- Lift the pre-launch `noindex, nofollow` header and `robots.txt`
+  (`DEPLOYMENT.md` § 5, THI-2833).
 
 **Exit**: Google indexes correctly within a week of soft launch;
 sharing a URL on Twitter / Discord produces a beautiful preview.

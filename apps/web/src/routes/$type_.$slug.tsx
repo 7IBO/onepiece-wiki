@@ -44,6 +44,7 @@ import {
   type GatedEntityView,
   type ImageView,
   type InfoboxRelationRowView,
+  isSlug,
   type LabelledValue,
   type MemberRowView,
   type PropertyEntryView,
@@ -92,6 +93,7 @@ export const Route = createFileRoute('/$type_/$slug')({
   validateSearch: validateScopeSearch,
   loaderDeps: ({ search }) => ({ scope: search.scope ?? null }),
   loader: async ({ context, params, deps }) => {
+    if (!isSlug(params.type) || !isSlug(params.slug)) throw notFound();
     const view = await fetchEntity({
       data: {
         locale: context.locale,

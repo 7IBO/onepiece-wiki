@@ -29,7 +29,7 @@
  */
 import { createFileRoute, notFound } from '@tanstack/react-router';
 import type { ReactElement } from 'react';
-import { fetchEntity } from '../api';
+import { fetchEntity, isSlug } from '../api';
 import { ScopeContext } from '../components/EntityChip';
 import { t } from '../lib/chrome';
 import { sectionById } from '../lib/entity-sections';
@@ -40,6 +40,7 @@ export const Route = createFileRoute('/$type_/$slug_/$section')({
   validateSearch: validateScopeSearch,
   loaderDeps: ({ search }) => ({ scope: search.scope ?? null }),
   loader: async ({ context, params, deps }) => {
+    if (!isSlug(params.type) || !isSlug(params.slug)) throw notFound();
     const view = await fetchEntity({
       data: {
         locale: context.locale,

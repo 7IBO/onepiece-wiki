@@ -83,8 +83,17 @@ function asLocale(value: unknown): Locale {
   return value === 'fr' ? 'fr' : 'en';
 }
 
+/**
+ * Whether a URL segment can be a type or an entity slug at all. Route
+ * loaders check it first, so `/sitemap.xml` or `/favicon.ico` read as
+ * a 404 instead of failing the server function's validation (a 500).
+ */
+export function isSlug(value: string): boolean {
+  return SLUG_PATTERN.test(value);
+}
+
 function asSlug(value: unknown): string {
-  if (typeof value !== 'string' || !SLUG_PATTERN.test(value)) {
+  if (typeof value !== 'string' || !isSlug(value)) {
     throw new Error('Invalid slug parameter.');
   }
   return value;
