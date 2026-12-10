@@ -15,6 +15,25 @@
     {
       "type": "part-of-arc",
       "target": "arc:arlong-park"
+    },
+    {
+      "type": "features",
+      "target": "character:belle-mere",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:arlong"
+    },
+    {
+      "type": "features",
+      "target": "character:choo"
+    },
+    {
+      "type": "features",
+      "target": "character:monkey-d-luffy"
     }
   ],
   "slug_history": [

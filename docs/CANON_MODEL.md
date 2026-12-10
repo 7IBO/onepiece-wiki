@@ -104,13 +104,13 @@ canon. Modeling rules:
 ### Derived entity canonicity (ADR-068)
 
 An entity's canonicity is **derived, not hand-authored**. There is one canon
-axis — `canon_scope` (the `canon-scopes` vocabulary) — carried by sources and
+axis (`canon_scope` (the `canon-scopes` vocabulary)) carried by sources and
 inherited by values. `primary_canon_scope` is the strongest scope among an
 entity's values; a coarse "is this canon?" tier is read off that scope
 (`manga`/`anime`/`film_canon` → canon; `anime_filler`/`film_non_canon`/
 `video_game`/`stage`/`live_action` → non-canon; `sbs`/`databook`/`semi_canon` →
 semi-canon). The former hand-set `canonicity` property and `canonicity-tiers`
-vocabulary were removed — a manual tier duplicated (and could drift from) the
+vocabulary were removed: a manual tier duplicated (and could drift from) the
 scope it summarizes.
 
 Example: Shiki (the Lion) is a `film_canon` character. His entity has
@@ -139,8 +139,8 @@ property entry has `source: "sbs:volume-46"`.
 Both source families nest for precision (ADR-074): an individual
 question/answer is an `sbs-qa` entity (`qa-of` → its `sbs` column), a
 numbered card is a `databook-card` (`card-of` → its `databook`). Cite the
-atomic entry as `source` when known — `source: "sbs-qa:volume-46-luffy-blood-type"`
-— and the column/book as the coarser fallback; reachability is identical
+atomic entry as `source` when known: `source: "sbs-qa:volume-46-luffy-blood-type"`,
+and the column/book as the coarser fallback; reachability is identical
 (the entry inherits its parent's volume anchoring).
 
 When a user filters out SBS, these facts disappear from their view; the

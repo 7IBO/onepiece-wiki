@@ -27,5 +27,10 @@
       "value": "11-29"
     }
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "resides-in",
+      "target": "location:amazon-lily"
+    }
+  ]
 }

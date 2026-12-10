@@ -7,7 +7,7 @@ is in `/docs/SCHEMA_SPEC.md`; the deep dives on specific aspects are in
 ## The three primitives
 
 Everything in the data layer reduces to three primitives. Every concept in
-the wiki — characters, devil fruits, chapters, battles, locations — is
+the wiki (characters, devil fruits, chapters, battles, locations) is
 modeled with these three building blocks. There is no special case in the
 data layer.
 
@@ -24,16 +24,16 @@ Entity types live in `/data/schemas/entity-types/`.
 Every property declaration carries a three-level importance tier, in the
 spirit of Wikipedia's infobox guidance:
 
-- **`required: true`** — the entity is invalid without it. Enforced by the
+- **`required: true`**: the entity is invalid without it. Enforced by the
   generated Zod schemas at every boundary.
-- **`recommended: true`** — a _complete_ article of this type is expected to
+- **`recommended: true`**: a _complete_ article of this type is expected to
   carry it, but its absence is never a validation error. Example: a
   `manga-chapter` without `released_at` is valid (the Chapter Box on the
   source wiki has no date) but incomplete.
-- Neither flag — genuinely optional trivia (`blood_type`, `weight`).
+- Neither flag: genuinely optional trivia (`blood_type`, `weight`).
 
 `required` implies recommended; the two flags are never set together.
-Entity types may also declare **`recommended_relations`** — the subset of
+Entity types may also declare **`recommended_relations`**: the subset of
 `allowed_relations` a complete article is expected to carry (e.g. a
 `manga-chapter` should have `part-of-arc`, `part-of-volume` and at least one
 `features`). `schema:check` rejects a `recommended_relations` entry that is
@@ -41,16 +41,16 @@ not in `allowed_relations`.
 
 Consumers: the dashboard's completeness meter, the "recommended, still
 empty" field state, and per-row completeness in entity lists. The tier is
-advisory metadata — the validation pipeline never blocks on it.
+advisory metadata: the validation pipeline never blocks on it.
 
 #### Declarative coherence rules (ADR-085)
 
-Beyond per-field validity, the schema layer carries **rules** —
+Beyond per-field validity, the schema layer carries **rules**,
 declarative "this combination is usually wrong" knowledge, stored in
 `/data/schemas/rules/` (core) and `/data/universes/<u>/schemas/rules/`
 (universe-scoped):
 
-- an ACTIVE Marine with a `bounty` (exception: Cross Guild bounties —
+- an ACTIVE Marine with a `bounty` (exception: Cross Guild bounties,
   set `issued_by`; or end the membership with `until`);
 - two concurrent `ate-fruit` relations (exception: Blackbeard);
 - `believed_by_world` without `actual_value`, `believed_by_characters`
@@ -61,14 +61,14 @@ declarative "this combination is usually wrong" knowledge, stored in
 A rule declares conditions (`when`, all must hold) and expectations
 (`expect`, each violation is one finding) at entity scope, or
 qualifier-level checks at entry scope. Findings are **advisory by
-default** (`info`/`warning`) — One Piece canon is built on
+default** (`info`/`warning`): One Piece canon is built on
 exceptions, so a finding means "double-check or add the
 distinguishing qualifier", never "invalid". The same engine
 (`schema-engine/src/rules.ts`, browser-safe) runs in `check:coherence`
 (CI, `RULE_FINDING` warnings) and live in the dashboard form (amber
 advisory panel). Formal shape in `/docs/SCHEMA_SPEC.md` § Rules.
 
-A rule may opt into `enforcement: "blocking"` (ADR-088) — reserved
+A rule may opt into `enforcement: "blocking"` (ADR-088): reserved
 for **structural impossibilities** where no canon exception can exist
 (shipped example: `until` preceding `since` on the same numeric
 source axis). Blocking findings render red in the dashboard, the
@@ -126,7 +126,7 @@ Whether a property is historisable is declared in its property type definition
 
 `since` affirme « à partir de cette source ». L'œuvre ne le montre pas
 toujours : elle peut établir qu'une valeur **s'appliquait déjà** sans
-jamais montrer son début. L'équipage de Rocks en est le cas d'école — on
+jamais montrer son début. L'équipage de Rocks en est le cas d'école : on
 sait qui en faisait partie, jamais quand chacun l'a rejoint.
 
 Écrire `since` seul dans ce cas **affirme une date d'arrivée qui n'existe
@@ -150,7 +150,7 @@ pas dans l'œuvre**. Le qualificateur `since_precision` lève l'ambiguïté :
 Deux conséquences directes :
 
 - **L'absence vaut `exact`**, donc tout le corpus antérieur garde sa
-  lecture — la précision est additive, jamais rétroactive.
+  lecture : la précision est additive, jamais rétroactive.
 - **L'affichage doit distinguer les deux.** « À bord depuis le chapitre
   6 » et « présent au chapitre 130, arrivée inconnue » ne sont pas la
   même information, et les présenter pareil est une affirmation fausse.
@@ -164,7 +164,7 @@ Une propriété attendue peut n'avoir **jamais** de valeur : une date de
 naissance que l'auteur n'a pas donnée, une prime sur quelqu'un qui n'a
 jamais été recherché. Sans marqueur, une page incomplète réclame
 éternellement les mêmes champs, et un contributeur finit par en inventer
-un pour faire taire l'alerte — le pire résultat possible pour un wiki
+un pour faire taire l'alerte : le pire résultat possible pour un wiki
 dont la promesse est la traçabilité.
 
 `absent_properties` vit **à la racine de l'entité**, à côté de
@@ -185,13 +185,13 @@ dont la promesse est la traçabilité.
 Ce n'est **pas** un `epistemic_status` : celui-ci qualifie une valeur
 présente, pas son absence. Et ce n'est pas une entrée de propriété : une
 absence est une affirmation sur l'œuvre entière, pas sur un point du
-temps — elle n'a donc ni `since` ni historique.
+temps: elle n'a donc ni `since` ni historique.
 
 Deux invariants tenus par `check:coherence` :
 
-- **`ABSENT_PROPERTY_HAS_VALUE`** — on ne peut pas affirmer à la fois une
+- **`ABSENT_PROPERTY_HAS_VALUE`** : on ne peut pas affirmer à la fois une
   valeur et son absence ;
-- **`ABSENT_PROPERTY_UNKNOWN`** — on ne peut déclarer absente qu'une
+- **`ABSENT_PROPERTY_UNKNOWN`** : on ne peut déclarer absente qu'une
   propriété que le type déclare, sinon le marqueur devient un endroit où
   ranger n'importe quoi.
 
@@ -256,9 +256,9 @@ A secret alliance formed off-page and exposed much later:
 Because these are base qualifiers, a relation type MUST NOT declare them
 in its own `qualifiers` (mirroring the property rule); `check:coherence`
 flags a violation (`RELATION_DECLARES_BASE_QUALIFIER`). The build pipeline
-exposes them as first-class columns on the `relations` table — and
+exposes them as first-class columns on the `relations` table, and
 propagates them to the generated inverse edge, since a hidden link is
-equally hidden in both directions — so the read side can answer "who is
+equally hidden in both directions, so the read side can answer "who is
 secretly allied with whom, as known at chapter N" without re-parsing the
 qualifier blob. See `/docs/SCHEMA_SPEC.md` § "Relation base qualifiers".
 
@@ -270,7 +270,7 @@ not metadata.
 
 Sources can be **nested for precision**: an `sbs` column (one per tankōbon,
 linked to its `volume` via `part-of-volume`) contains atomic **`sbs-qa`**
-entries — one question/answer pair each (`question_key` / `answer_key`,
+entries: one question/answer pair each (`question_key` / `answer_key`,
 optional `asker_pen_name` and `page`), attached to their column via `qa-of`.
 An SBS-revealed fact (a birthday, a blood type) should cite the `sbs-qa`
 entry when known, or the `sbs` column as the coarser fallback; both carry
@@ -311,7 +311,7 @@ Events have:
 - Optional **phases**: a long event decomposes into sub-events via
   `part-of-event` (child → parent, ordered by the `phase_order`
   qualifier), each phase carrying its own participants/location/outcome
-  (ADR-076 — e.g. the Battle of Marineford's ordered phases)
+  (ADR-076: e.g. the Battle of Marineford's ordered phases)
 - Effects (caused_death_of, set_up_event, …)
 - An optional narrative key for prose summary
 
@@ -355,7 +355,7 @@ human editor. A growing share is generated by AI agents (Claude Code,
 scripts using the API, dashboard "Suggest" buttons) and reviewed
 afterwards. Two orthogonal qualifiers track this.
 
-**`assisted_by`** — optional string identifying the AI agent that
+**`assisted_by`**: optional string identifying the AI agent that
 generated or last edited the value. Absent means the value was entered
 by a human. When present, the format is
 `"<model-family>-<version>-via-<surface>"`, e.g.
@@ -364,7 +364,7 @@ by a human. When present, the format is
 the value, the `assisted_by` field is removed; subsequent provenance
 lives in git history via the reviewing commit.
 
-**`review_status`** — optional enum tracking human attention. Values
+**`review_status`**: optional enum tracking human attention. Values
 are defined in `/data/schemas/vocabulary/review-statuses.json`:
 
 | Value           | Meaning                                                    |
@@ -376,7 +376,7 @@ are defined in `/data/schemas/vocabulary/review-statuses.json`:
 
 These two qualifiers are **independent of `epistemic_status`**. A value
 can carry `epistemic_status: "confirmed"` and
-`review_status: "not_reviewed"` simultaneously — the data asserts an
+`review_status: "not_reviewed"` simultaneously: the data asserts an
 in-universe truth that no human has verified the assertion of. Spoiler
 filtering ignores both qualifiers; they exist for the contributor
 workflow, not the reader.
@@ -403,7 +403,7 @@ THAT holder's belief. This mirrors the `since` string-or-list
 authoring convenience. Consumers normalize through one shared helper
 (`entityRefItems`), and the coherence layer counts both the targets
 and the per-item sources. `attested_by` stays plain (its targets are
-references — per-item sourcing is meaningless there).
+references: per-item sourcing is meaningless there).
 
 ### External attestation references (ADR-093)
 
@@ -426,18 +426,18 @@ progression).
 
 ### In-universe documents (ADR-094)
 
-Objects that exist as documents INSIDE the world — wanted posters,
+Objects that exist as documents INSIDE the world: wanted posters,
 vivre cards, newspapers, letters, maps, photographs, flags,
-manuscripts — are first-class **`document` entities** (one-piece
+manuscripts: are first-class **`document` entities** (one-piece
 scope): `name`, `document_kind` (vocabulary `document-kinds`),
 optional `first_source` and `narrative_key`. Relations: `profiles`
-(what/whom the document is about — a wanted poster profiles its
+(what/whom the document is about: a wanted poster profiles its
 outlaw), `issued-by` (organization/crew/character that produced it),
-`held-by` (current holder — a vivre card in someone's pocket), and
+`held-by` (current holder: a vivre card in someone's pocket), and
 `depicted-by` (its image entities). The pre-existing images of such
 objects stay `image` entities; the document entity carries the
 in-universe identity and the images depict it (migration path per
-IDEAS — non-destructive, rewire `depicted-by` when the depiction is
+IDEAS: non-destructive, rewire `depicted-by` when the depiction is
 of the document rather than the person).
 
 ### Knowledge graph (deferred to phase 2+)
@@ -454,7 +454,7 @@ mode.
 ```
 
 Facts are entities themselves. The knowledge graph is **not implemented in
-phase 1** — `epistemic_status` is enough for now. It is documented here so
+phase 1**: `epistemic_status` is enough for now. It is documented here so
 the model is anticipated and nothing forecloses it.
 
 ### Narratives
@@ -479,7 +479,7 @@ and uses for cross-reference indexing and spoiler-on-prose filtering.
 /data/universes/<u>/narratives/<locale>/<entityType>/<fileBase>.md
 ```
 
-where `<fileBase>` is the entity id's slug part — i.e. exactly the
+where `<fileBase>` is the entity id's slug part: i.e. exactly the
 basename of the entity's JSON file (`character:portgas-d-ace` → `entities/
 character/portgas-d-ace.json` → `narratives/en/character/portgas-d-ace.md`). Narrative and
 entity files therefore always pair up, including when the display slug
@@ -488,12 +488,12 @@ other, so event narratives live at `narratives/<locale>/event/…` and
 arc narratives at `narratives/<locale>/arc/…`; entity-in-event
 narratives (level 3) have no file convention yet and will be specified
 when implemented. An absent file simply means "no narrative yet for
-this locale" — never commit empty `.md` files (the dashboard's
+this locale": never commit empty `.md` files (the dashboard's
 narrative editor deletes the file when the text is cleared).
 
 Narratives are **content, not structure**: editing one never touches
 entity JSON, and prose never lives inside entity files (see the
-anti-patterns list in `/CLAUDE.md`). Keep them SHORT — one to three
+anti-patterns list in `/CLAUDE.md`). Keep them SHORT: one to three
 paragraphs, far lighter than a Fandom article (maintainer guideline;
 the dashboard enforces a hard 10k-character cap per locale).
 
@@ -508,7 +508,7 @@ and tracked for licensing.
 Other entities link to images via the `depicted-by` relation; the
 build pipeline generates the inverse `depicts` direction automatically.
 Each `depicted-by` instance carries qualifiers describing the
-depiction — `role` (e.g. `primary_portrait`, `cover`,
+depiction: `role` (e.g. `primary_portrait`, `cover`,
 `ability_illustration`), `period` (free-form, e.g. `east_blue`),
 `context`, and an optional `since` source ref binding the depiction
 to a specific in-universe moment.
@@ -532,7 +532,7 @@ modelled as one `depicted-by` relation per poster, each with its own
 `since` source ref. The current poster at any progression is the
 latest `depicted-by` whose qualifier `since` is reachable.
 
-**Reuse.** A single image can be linked from multiple entities — a
+**Reuse.** A single image can be linked from multiple entities: a
 group photo of the Straw Hats depicts nine characters via nine
 separate `depicted-by` relations, all pointing at the same image
 entity.
@@ -542,8 +542,8 @@ property (a source ref) defining when the image itself becomes safe
 to display. Combined with the relation's optional `since`, this gives
 two filters:
 
-1. `image.spoiler_since` — "is this image safe to show at all?"
-2. relation `since` — "is this depiction contextually relevant?"
+1. `image.spoiler_since`: "is this image safe to show at all?"
+2. relation `since`: "is this depiction contextually relevant?"
 
 The read path applies both before rendering. A Gear 5 image
 (`spoiler_since: "manga-chapter:1044"`) is hidden from anyone before
@@ -556,14 +556,14 @@ preserves provenance for licensing review.
 
 **Storage.** Image files live in **Cloudflare R2** under a flat
 namespace: `images/<image-slug>.<format>`. The flat layout handles
-reuse cleanly — an image with multiple depicted-by targets has no
+reuse cleanly: an image with multiple depicted-by targets has no
 single "owner" entity. The key convention is detailed in
 `/docs/ARCHITECTURE.md` § "Deployment".
 
 **Licensing.** Every image carries a `license` property
 (`image-licenses` vocabulary) and a required `attribution` string. An
 optional `source_origin` records where the image was obtained beyond
-the canonical source — useful for permissioned fan art or licensor
+the canonical source: useful for permissioned fan art or licensor
 attribution.
 
 The full image-handling guide (upload workflow, accessibility,
@@ -575,7 +575,7 @@ eventually become their own entity type (`document`) with subtypes,
 enabling queries like "all wanted posters issued by the Marines" or
 "all vivre cards held by Luffy". In Phase 1 they are modelled as
 plain images (the wanted poster is an `image` entity, not a `document`
-entity). The migration path is non-destructive — existing images that
+entity). The migration path is non-destructive: existing images that
 depict such documents become `depicted-by` targets of the future
 `document` entities. See `/IDEAS.md` for the detailed thinking and
 ADR-011 for the deferral decision.
@@ -586,37 +586,37 @@ Source entities (`anime-episode`, `manga-chapter`, `volume`, `film`,
 `live-action-series`, `live-action-episode`, `anime-special`) link to
 where a real-world viewer can legally watch, read, or buy them via the
 **`available-on` relation** to a reusable **`streaming-platform`**
-entity (ADR-052 — the platform is a first-class node: "everything on
+entity (ADR-052, the platform is a first-class node: "everything on
 Crunchyroll" is a query). Despite its historical id,
 `streaming-platform` is the **generic provider type** (ADR-087): its
 labels are simply "Platform"/"Plateforme" and its `platform_kind`
 (`platform-kinds` vocabulary: `streaming` / `reader` / `store`) covers
-video streaming, online manga readers, and purchase storefronts alike —
+video streaming, online manga readers, and purchase storefronts alike,
 Amazon, Crunchyroll, MANGA Plus and Netflix are all the same shape.
 There is no separate "provider" entity type, and no new relation per
 access mode: watching an episode, reading a chapter online, and buying
 a volume are all `available-on` edges. This is **real-world presentation metadata,
-not in-universe data** — it is exempt from spoiler filtering (a
+not in-universe data**: it is exempt from spoiler filtering (a
 streaming link reveals nothing about the story), though the source
 page it lives on is still reachability-gated as usual.
 
 Availability is **id-first** (ADR-084). Each `available-on` edge
 preferably carries the platform's **stable external id** for the
-product — an Amazon ASIN, a Crunchyroll episode id, a MANGA Plus title
-id — via the `external_id` qualifier, plus the usual optional
+product: an Amazon ASIN, a Crunchyroll episode id, a MANGA Plus title
+id: via the `external_id` qualifier, plus the usual optional
 `region` / `requires_subscription` / `subtitle_langs` / `dub_langs` /
 `verified_at` qualifiers. The full URL is **generated, never stored
 per edge**: the `streaming-platform` entity carries a `link_template`
 property containing the literal placeholder `{id}` (e.g.
 `https://www.amazon.fr/dp/{id}`), and the build pipeline / public app
 produces the link with `template.replace('{id}', external_id)`.
-Platform URL formats can change without touching thousands of edges —
+Platform URL formats can change without touching thousands of edges,
 one template edit regenerates every link.
 
 The `url` qualifier remains for platforms without a usable template
 (no predictable URL scheme). An edge may carry `external_id`, `url`,
 or both (a stored `url` wins over generation when both are present);
-at least one is expected — enforcing that is a `check:coherence`
+at least one is expected: enforcing that is a `check:coherence`
 follow-up (see ADR-084).
 
 Distinct from `external_refs` (ADR-026), which holds stable
@@ -639,12 +639,12 @@ epistemic axis (ADR-037). See ADR-039 and `/docs/DATA_EXPANSION_PLAN.md` § 1.3.
 
 Devil fruits additionally carry a `zoan_model` (the open-ended model name, e.g.
 "Nika", revealed independently of `classification`) and a `canonicity`
-property (canon / anime-only / film-only / game-only / SBS / non-canon — a canon
+property (canon / anime-only / film-only / game-only / SBS / non-canon: a canon
 tier orthogonal to spoiler progression). Awakened forms live in the
 transformation model (a `transformation` entity with
 `transformation_kind: awakening`, linked `form-of` → the fruit); the
 former `awakening-of` relation was removed by ADR-099. The Nika reveal (ch.1044) flips a
-fruit's `classification`, true `name` and `zoan_model` together — see
+fruit's `classification`, true `name` and `zoan_model` together: see
 `/docs/EPISTEMIC_MODEL.md` § "Reclassification by reveal — the Nika case".
 
 ## Worked examples
@@ -937,7 +937,7 @@ edge, not by the relation name.**
 
 ### Granularity
 
-- **Unit sources** — `manga-chapter`, `anime-episode`,
+- **Unit sources**: `manga-chapter`, `anime-episode`,
   `live-action-episode`, `film`, `anime-special`, `live-performance`,
   `video-game`, `sbs`, `sbs-qa`, `databook`. The edge asserts that the
   entity is present in that exact unit. This is the atomic appearance, and
@@ -946,11 +946,11 @@ edge, not by the relation name.**
   `manga-chapter` entities, both cut at the reader's progression cursor.
   The full list of appearances on a character page is the same set, read
   through the generated inverse (ADR-086 materializes it).
-- **`arc`** — a narrative container, not a unit. An arc edge exists to
+- **`arc`**: a narrative container, not a unit. An arc edge exists to
   carry the character's narrative FUNCTION in that arc (`role`), not to
   assert presence: presence in an arc is implied by any unit appearance
   inside it (see _Arc-level presence is derivable_ below).
-- **`live-action-series`** — also a declared source (ADR-062), for
+- **`live-action-series`**: also a declared source (ADR-062), for
   statements that are genuinely series-wide. When the episode is known,
   record the edge on the `live-action-episode`.
 
@@ -960,13 +960,13 @@ not already record.
 
 ### Qualifiers
 
-| Qualifier         | Vocabulary         | Required | Meaning                                                                                                                                                                                                                        |
-| ----------------- | ------------------ | -------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| `appearance_type` | `appearance-types` | no       | HOW the entity appears in that unit (full, silhouette, mentioned, flashback…). Absent = "appears, manner not recorded" — an importer that only knows a chapter's character list must NOT invent `full`.                        |
-| `role`            | `narrative-roles`  | no       | The narrative function the character holds in that work (protagonist, antagonist, mentor…). An arc-level notion — and, for a self-contained work, a film/game-level one. It is meaningless per chapter: leave it absent there. |
+| Qualifier         | Vocabulary         | Required | Meaning                                                                                                                                                                                                                       |
+| ----------------- | ------------------ | -------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `appearance_type` | `appearance-types` | no       | HOW the entity appears in that unit (full, silhouette, mentioned, flashback…). Absent = "appears, manner not recorded": an importer that only knows a chapter's character list must NOT invent `full`.                        |
+| `role`            | `narrative-roles`  | no       | The narrative function the character holds in that work (protagonist, antagonist, mentor…). An arc-level notion, and, for a self-contained work, a film/game-level one. It is meaningless per chapter: leave it absent there. |
 
 Both qualifiers are optional, so a **bare** edge (type + target, no
-qualifier) is legal — and for a unit source it is exactly the datum we
+qualifier) is legal, and for a unit source it is exactly the datum we
 want: "appears in". A bare edge from an `arc`, on the other hand, says
 nothing its chapters do not already say; the advisory rule
 `arc-appearance-needs-role` flags it.
@@ -986,7 +986,7 @@ over the arc's units (`part-of-arc`). Only `role` is not derivable.
 Position recorded by ADR-105: once per-unit coverage is dense, arc-level
 presence belongs to the build inference engine (the ADR-034 backlog, same
 reasoning as ADR-099 §3 for first appearance), and the authored arc edge
-should be reserved for `role`. **Nothing is derived today** — no derivation
+should be reserved for `role`. **Nothing is derived today**: no derivation
 is implemented, no authored edge is deleted. Flipping presence to derived
 is a separate, maintainer-approved change.
 

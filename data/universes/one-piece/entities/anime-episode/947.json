@@ -11,7 +11,114 @@
       "value_key": "anime-episode.947.title"
     }
   },
-  "relations": [],
+  "relations": [
+    {
+      "type": "features",
+      "target": "character:charlotte-galette"
+    },
+    {
+      "type": "features",
+      "target": "character:charlotte-pudding"
+    },
+    {
+      "type": "features",
+      "target": "character:charlotte-smoothie"
+    },
+    {
+      "type": "features",
+      "target": "character:charlotte-perospero-charlotte-perosperaw"
+    },
+    {
+      "type": "features",
+      "target": "character:charlotte-daifuku"
+    },
+    {
+      "type": "features",
+      "target": "character:charlotte-flampe"
+    },
+    {
+      "type": "features",
+      "target": "character:charlotte-montd-or"
+    },
+    {
+      "type": "features",
+      "target": "ship:queen-mama-chanter",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:charlotte-bassquarte",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:charlotte-compote",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:charlotte-snack",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:charlotte-raisin",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:charlotte-tablet",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:kato",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:charlotte-custard",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:charlotte-angel",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:charlotte-cornstarch",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:babanuki"
+    },
+    {
+      "type": "features",
+      "target": "character:monkey-d-luffy"
+    }
+  ],
   "slug_history": [
     "episode-947"
   ]

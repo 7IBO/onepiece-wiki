@@ -19,5 +19,17 @@
       }
     ]
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "resides-in",
+      "target": "location:wano-country",
+      "qualifiers": {
+        "since": "manga-chapter:911"
+      }
+    },
+    {
+      "type": "ate-fruit",
+      "target": "devil-fruit:inu-inu-no-mi-model-tanuki"
+    }
+  ]
 }

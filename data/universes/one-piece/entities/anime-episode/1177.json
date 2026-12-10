@@ -11,5 +11,37 @@
       "value_key": "anime-episode.1177.title"
     }
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "features",
+      "target": "character:bent"
+    },
+    {
+      "type": "features",
+      "target": "character:bjorn"
+    },
+    {
+      "type": "features",
+      "target": "character:monkey-d-luffy",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:ange"
+    },
+    {
+      "type": "features",
+      "target": "character:brogy"
+    },
+    {
+      "type": "features",
+      "target": "character:collun"
+    },
+    {
+      "type": "features",
+      "target": "character:biblo"
+    }
+  ]
 }

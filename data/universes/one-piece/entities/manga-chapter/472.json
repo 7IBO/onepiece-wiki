@@ -30,6 +30,20 @@
     {
       "type": "adapted-by",
       "target": "anime-episode:367"
+    },
+    {
+      "type": "features",
+      "target": "character:absalom",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:cosmo",
+      "qualifiers": {
+        "appearance_type": "cover_story"
+      }
     }
   ],
   "slug_history": [

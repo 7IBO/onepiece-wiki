@@ -11,7 +11,44 @@
       "value_key": "anime-episode.690.title"
     }
   },
-  "relations": [],
+  "relations": [
+    {
+      "type": "features",
+      "target": "character:bellamy"
+    },
+    {
+      "type": "features",
+      "target": "character:qing-jiao-chin-jao"
+    },
+    {
+      "type": "features",
+      "target": "character:boo"
+    },
+    {
+      "type": "features",
+      "target": "character:baby-5"
+    },
+    {
+      "type": "features",
+      "target": "character:blue-gilly"
+    },
+    {
+      "type": "features",
+      "target": "character:chao"
+    },
+    {
+      "type": "features",
+      "target": "character:bian"
+    },
+    {
+      "type": "features",
+      "target": "character:cavendish"
+    },
+    {
+      "type": "features",
+      "target": "character:monkey-d-luffy"
+    }
+  ],
   "slug_history": [
     "episode-690"
   ]

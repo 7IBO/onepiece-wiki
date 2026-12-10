@@ -18,7 +18,28 @@
       "territory": "jp"
     }
   },
-  "relations": [],
+  "relations": [
+    {
+      "type": "features",
+      "target": "character:ragnir"
+    },
+    {
+      "type": "features",
+      "target": "character:ange"
+    },
+    {
+      "type": "features",
+      "target": "character:collun"
+    },
+    {
+      "type": "features",
+      "target": "character:bjorn"
+    },
+    {
+      "type": "features",
+      "target": "character:biblo"
+    }
+  ],
   "slug_history": [
     "chapter-1182"
   ]

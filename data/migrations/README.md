@@ -1,7 +1,7 @@
 # Data migrations
 
-During the **pre-freeze** schema regime (ADR-029) breaking changes —
-renaming a property, removing a relation type, renaming a qualifier —
+During the **pre-freeze** schema regime (ADR-029) breaking changes,
+renaming a property, removing a relation type, renaming a qualifier,
 are routine. Because the source of truth is JSON in `/data`, such a
 change means rewriting every entity file that used the old shape. A
 migration makes that a one-command operation instead of a manual
@@ -55,7 +55,7 @@ bun run migrate data/migrations/0001-bounty-to-reward.ts
 ```
 
 `applied.json` is the committed ledger of which migrations have run against the
-corpus. `migrate:all` skips applied ones and records the ones it applies — so an
+corpus. `migrate:all` skips applied ones and records the ones it applies, so an
 up-to-date checkout reports **0 pending**. (`migrate` writes nothing to the
 ledger; if you use it, add the ID to `applied.json` yourself.)
 
@@ -63,11 +63,11 @@ After a real run (either CLI):
 
 1. Bump the affected entity type's `schema_version` in
    `data/schemas/entity-types/`.
-2. `bun run schema:generate` — regenerate the Zod types.
-3. `bun run format` — dprint normalises the rewritten JSON.
-4. `bun run validate` — confirm the corpus still parses.
+2. `bun run schema:generate`: regenerate the Zod types.
+3. `bun run format`: dprint normalises the rewritten JSON.
+4. `bun run validate`: confirm the corpus still parses.
 5. Update the internal consumers (`packages/sdk`, `apps/dashboard`,
-   `apps/web`) in the **same PR** — see ADR-029.
+   `apps/web`) in the **same PR**: see ADR-029.
 
 Migrations are kept in the repo as a historical record. They are not
 re-run on every build; `migrate:all` replays only what the ledger says is
@@ -78,7 +78,7 @@ anyway). The runner + applied-state ledger is ADR-070; the per-applied
 ## Inspecting versions (ADR-059)
 
 The model is **migrate-forward**: one current schema, data rewritten to
-match it. `schema_version` is a tracking field, not a validation gate —
+match it. `schema_version` is a tracking field, not a validation gate,
 `validate` checks every entity against the _current_ type schema.
 
 ```bash
@@ -88,6 +88,6 @@ bun run schema:versions
 ```
 
 `check:coherence` additionally errors (`ENTITY_SCHEMA_VERSION_AHEAD`) if an
-entity declares a version _newer_ than its type has reached — corrupt data or a
+entity declares a version _newer_ than its type has reached: corrupt data or a
 forgotten type bump. Entities _behind_ the type are fine (the normal state after
 an additive bump) and are only reported, never failed.

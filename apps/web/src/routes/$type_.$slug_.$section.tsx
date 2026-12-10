@@ -29,17 +29,19 @@
  */
 import { createFileRoute, notFound } from '@tanstack/react-router';
 import type { ReactElement } from 'react';
-import { fetchEntity } from '../api';
+import { fetchEntity, isSlug } from '../api';
 import { ScopeContext } from '../components/EntityChip';
 import { t } from '../lib/chrome';
 import { sectionById } from '../lib/entity-sections';
 import { validateScopeSearch } from '../lib/scope';
+import { canonicalUrl, sectionDescription, seoHead } from '../lib/seo';
 import { EntityArticle, GatedScreen } from './$type_.$slug';
 
 export const Route = createFileRoute('/$type_/$slug_/$section')({
   validateSearch: validateScopeSearch,
   loaderDeps: ({ search }) => ({ scope: search.scope ?? null }),
   loader: async ({ context, params, deps }) => {
+    if (!isSlug(params.type) || !isSlug(params.slug)) throw notFound();
     const view = await fetchEntity({
       data: {
         locale: context.locale,
@@ -53,25 +55,38 @@ export const Route = createFileRoute('/$type_/$slug_/$section')({
     // only the view model knows (the URL segment could be an alias).
     const section = view.kind === 'gated' ? null : sectionById(view.type, params.section);
     if (view.kind !== 'gated' && section === null) throw notFound();
+    // Resolved here rather than in `head`, which has no locale: a
+    // sub-page that shares its `<title>` with the overview is a
+    // duplicate in an index, and being indexable is why sub-pages
+    // won over tabs in the first place (ADR-110).
+    const sectionLabel = section === null ? null : t(context.locale, section.labelKey);
+    const base = `/${view.urlSegment}/${view.slug}`;
     return {
       view,
       sectionId: section?.id ?? null,
-      // Resolved here rather than in `head`, which has no locale: a
-      // sub-page that shares its `<title>` with the overview is a
-      // duplicate in an index, and being indexable is why sub-pages
-      // won over tabs in the first place (ADR-110).
-      sectionLabel: section === null ? null : t(context.locale, section.labelKey),
+      sectionLabel,
+      seo: {
+        description: sectionDescription(view, sectionLabel, context.locale),
+        canonical: canonicalUrl(section === null ? base : `${base}/${section.id}`),
+        // Sub-pages repeat their overview's facts: out of the index for
+        // now (docs/SEO.md). Reopening them is an SEO change of its own.
+        indexable: false,
+      },
     };
   },
-  head: ({ loaderData }) => ({
-    meta: [{
-      title: [
-        loaderData?.view.name ?? 'Entry',
-        loaderData?.sectionLabel,
-        'One Piece Wiki',
-      ].filter((part) => part !== null && part !== undefined).join(' — '),
-    }],
-  }),
+  head: ({ loaderData }) => {
+    const seo = seoHead(loaderData?.seo);
+    return {
+      meta: [{
+        title: [
+          loaderData?.view.name ?? 'Entry',
+          loaderData?.sectionLabel,
+          'One Piece Wiki',
+        ].filter((part) => part !== null && part !== undefined).join(' · '),
+      }, ...seo.meta],
+      links: [...seo.links],
+    };
+  },
   component: EntitySectionPage,
 });
 

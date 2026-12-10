@@ -5,10 +5,10 @@ importers of ADR-079 and the sync registry of ADR-081. Two CLIs in
 `packages/importers` make "keeping up with Fandom" a scheduled,
 reviewable loop instead of ad-hoc re-imports:
 
-1. **`fandom:analyze`** — full-wiki STRUCTURAL sweep: what categories
+1. **`fandom:analyze`**, full-wiki STRUCTURAL sweep: what categories
    and infobox templates exist over there, which fields they carry,
    and how all of it maps onto our schema catalogue and mappers.
-2. **`fandom:updates`** — DATA delta detection: which already-imported
+2. **`fandom:updates`**, DATA delta detection: which already-imported
    pages changed, were renamed, or vanished since our last import.
 
 Neither CLI writes wiki content. Both emit reports into
@@ -58,7 +58,7 @@ bun run -F @onepiece-wiki/importers fandom:analyze \
 ```
 
 **Two depths, two purposes.** The default (5 samples) answers _does
-this field still exist_ — enough to diff run-to-run and catch
+this field still exist_: enough to diff run-to-run and catch
 Fandom-side drift. `--full` answers _what should the schema look like_:
 40 samples per infobox, no template cap, which is what makes the value
 profiles below statistically worth anything. Run `--full` once per
@@ -67,9 +67,9 @@ schema campaign, not on a schedule.
 What it does, all through the polite rate-limited `FandomClient`
 (1 req/s, UA-identified, response cache in `.cache/fandom/`):
 
-1. `list=allcategories&acprop=size` (with continuation) — every
+1. `list=allcategories&acprop=size` (with continuation): every
    category + member counts.
-2. `list=allpages&apnamespace=10` (with continuation) — the whole
+2. `list=allpages&apnamespace=10` (with continuation): the whole
    Template namespace, filtered by name to infoboxes. **Why not
    `apprefix=Infobox`:** this wiki names its infoboxes with the local
    "* Box" convention (`Char Box`, `Chapter Box`, …), not MediaWiki's
@@ -78,13 +78,13 @@ What it does, all through the polite rate-limited `FandomClient`
    subpages are skipped.
 3. Per infobox: one `list=embeddedin` batch (≤500 titles) as a capped
    popularity signal, then `action=parse` on the first N titles to
-   inventory the infobox's fields with the existing wikitext parser —
+   inventory the infobox's fields with the existing wikitext parser,
    both their NAMES and their **value shapes** (`src/fandom/
    field-shape.ts`): fill rate, cardinality, max length, whether values
    are lists, and up to five real examples. The inferred shape
    (`number` / `date` / `wikilink` / `wikilink_list` / `template` /
    `enum_like` / `prose` / `text`) is what decides whether a field
-   wants a property, a vocabulary or a relation — a name-only
+   wants a property, a vocabulary or a relation: a name-only
    inventory cannot tell those apart. **Structure is read from the raw
    wikitext**, because `cleanValue` strips exactly the three signals
    that matter: `[[links]]`, `{{templates}}` and `<br>` separators.
@@ -92,7 +92,7 @@ What it does, all through the polite rate-limited `FandomClient`
    infobox (`src/fandom/page-structure.ts`): section headings by
    frequency, **wikitable column signatures with row counts**, and
    `{{Qref}}` citation density. This is where most of the wiki's data
-   actually lives — chapter and episode lists, cast tables,
+   actually lives: chapter and episode lists, cast tables,
    anime/manga differences, and the per-source anchors that fill the
    `since` axis and the appearance edges. An infobox-only inventory
    reports none of it.
@@ -110,15 +110,15 @@ What it does, all through the polite rate-limited `FandomClient`
    Box.
 
 Output: `fandom-analyze.json` (machine-readable, diffable) and
-`fandom-analyze.md` (summary — overview, field inventory with shapes
+`fandom-analyze.md` (summary: overview, field inventory with shapes
 and examples, page structure, then gaps), each ending in an explicit
 **gaps** section:
 
 - unmapped infobox fields, sorted by occurrence (→ mapper backlog);
 - categories with no entity type (→ modelling backlog / noise);
 - entity types with no Fandom source found in this sweep (→ areas
-  Fandom cannot feed; note a type whose infobox wasn't swept — e.g. a
-  `--max-infoboxes` run — also lands here).
+  Fandom cannot feed; note a type whose infobox wasn't swept: e.g. a
+  `--max-infoboxes` run: also lands here).
 
 Exit codes: `0` on success, `1` on bad flags or any error (including
 "Fandom unreachable").
@@ -126,7 +126,7 @@ Exit codes: `0` on success, `1` on bad flags or any error (including
 ### Running it from CI (the report loop)
 
 The report is a gitignored build artifact, so a CI run would produce it
-and throw it away — and a cloud Claude session cannot reach Fandom at
+and throw it away, and a cloud Claude session cannot reach Fandom at
 all (the sandbox proxy answers 403 CONNECT; CI runners have normal
 egress). `.github/workflows/fandom-analyze.yml` closes that loop: on
 `workflow_dispatch` it runs the `--full` sweep, writes into
@@ -139,7 +139,7 @@ reports back. Nothing is merged, and the workflow never touches
 
 **Constat du premier passage live** (2026-08-27, catégorie `Devil Fruits`,
 60 pages). Le crawl a réussi en 75 secondes et les six mappers d'ADR-109
-ont produit des entités correctes — `name`, `classification`,
+ont produit des entités correctes : `name`, `classification`,
 `zoan_model`, chacune avec son ancre `since`. C'est `check:references`
 qui a arrêté le run : **138 erreurs de référence**, toutes de la même
 forme :
@@ -155,7 +155,7 @@ encore.
 
 **La règle qui en découle**, et qui n'était écrite nulle part :
 
-> Les **sources** — chapitres, épisodes, volumes, films — doivent être
+> Les **sources** (chapitres, épisodes, volumes, films) doivent être
 > importées **avant** les entités qui s'y ancrent. Tout l'axe `since`
 > repose sur elles ; importer un sujet avant ses sources produit un
 > corpus qui ne valide pas.
@@ -192,7 +192,7 @@ catégories réelles) fait autorité. Les noms utiles :
 catégories utiles ne contiennent **aucune page en direct** : tout est
 dans les sous-catégories. `One Piece Chapters` en a cinq, `Episodes`
 huit, `Locations` vingt et une. Sous la profondeur nécessaire, le crawl
-renvoie 0 sans rien dire — d'où `depth` par défaut à 3.
+renvoie 0 sans rien dire : d'où `depth` par défaut à 3.
 
 Trois types n'ont **aucune catégorie rattachée** dans le relevé :
 `saga`, `organization`, `technique`. Ils devront être peuplés autrement
@@ -200,8 +200,8 @@ Trois types n'ont **aucune catégorie rattachée** dans le relevé :
 
 ### Ordre recommandé
 
-1. `Chapters` — l'ancre de presque tout
-2. `Episodes` — pour les entités anime-only
+1. `Chapters`: l'ancre de presque tout
+2. `Episodes` : pour les entités anime-only
 3. `Volumes`, `Movies` si nécessaires
 4. puis les sujets : `Devil Fruits`, `Humans`, `Crews`, …
 
@@ -213,7 +213,7 @@ la PR d'import**.
 Jusqu'au 2026-08-27 ce registre était **lu et jamais écrit** : trois
 entrées face à 881 entités importées. `--skip-known` ne sautait donc
 rien, et chaque run borné refetchait les mêmes `limit` premières pages
-de la catégorie — la frontière était un no-op, et l'intention (« deux
+de la catégorie : la frontière était un no-op, et l'intention (« deux
 runs successifs avancent ») n'était vraie que dans le commentaire du
 code. Tout run qui **stage** réécrit désormais le registre
 (`recordImports`), avec le `revid` de la révision effectivement lue.
@@ -232,14 +232,14 @@ Deux conséquences opérationnelles :
   passent `skip_known` et avancent.
 
 Une entrée est écrite même quand le fichier d'entité a été **sauté
-parce qu'il existait déjà** : c'est exactement ce que ce saut veut dire
-— « cette page est importée » — et le registre est la seule mémoire de
+parce qu'il existait déjà** : c'est exactement ce que ce saut veut dire,
+« cette page est importée », et le registre est la seule mémoire de
 ce fait (aucun fichier d'entité ne porte sa provenance Fandom).
 
 ## Le pont arc → chapitres n'existe pas dans le wikitext
 
 Relevé du 2026-08-27 (`docs/audits/fandom-structure-2026-08-27.json`,
-25 pages échantillonnées par gabarit — la profondeur des formes, pas le
+25 pages échantillonnées par gabarit : la profondeur des formes, pas le
 nombre de transclusions).
 
 J'avais lancé l'import des arcs en annonçant qu'il débloquerait le
@@ -287,7 +287,7 @@ Les deux autres portes sont fermées aussi :
 
 ### La seule voie vers les plages : l'HTML rendu
 
-`action=parse&prop=text` renvoie le gabarit **expansé** — les plages y
+`action=parse&prop=text` renvoie le gabarit **expansé** : les plages y
 sont écrites. C'est faisable, mais ça change le substrat d'extraction
 (HTML rendu au lieu de wikitext) pour ce mapper. Tranché par ADR-119
 (arcs), puis étendu au chapitre par ADR-120.
@@ -324,7 +324,7 @@ workflow `fandom-chapter-render`, jamais sur 1193 pages d'un coup.
 
 `stageToLocal` fusionne les traductions en faisant gagner les clés
 existantes, y compris sous `--overwrite`. La règle protège une
-traduction humaine et elle a raison — mais elle ne distingue pas une
+traduction humaine et elle a raison, mais elle ne distingue pas une
 traduction humaine d'un **placeholder semé par le projet**.
 
 `isSeededChapterTitle` reconnaît cette forme-là et elle seule : le mot
@@ -351,7 +351,7 @@ quelqu'un et n'est pas touché.
 
 Counts are against the 2026-08-27 survey's field inventory
 (`docs/audits/fandom-structure-2026-08-27.json`). "ignored" means
-DELIBERATELY not mapped — Fandom presentation params (`colorscheme`,
+DELIBERATELY not mapped: Fandom presentation params (`colorscheme`,
 `backcolor`, `switchAM`, infobox header overrides) and image params,
 which ADR-107 forbids ingesting. A field the schema has no home for is
 neither mapped nor ignored in the entity: it is emitted as a **warning**
@@ -370,7 +370,7 @@ articles one or two levels down, hence `depth: 2`):
 | `weapon`                               | `Swords`, then `Weapons` | 47 + 1, 12 + 12 subcats          |
 | `arc`                                  | `Story Arcs`             | 34 + 1 subcat                    |
 
-**Islands are the remaining big gap** — Island Box, 414 pages. It needs
+**Islands are the remaining big gap**: Island Box, 414 pages. It needs
 a location-modelling ADR first (ADR-109 §scope) and is not a mapper
 task.
 
@@ -404,10 +404,10 @@ batches of 50 titles, and emits `fandom-updates.json`:
 
 Statuses: `unchanged` (live revid ≤ imported revid), `changed` (moved
 past it, or never imported), `redirected` (canonical title now
-redirects — `redirectTarget` carries the new title), `missing` (page
+redirects: `redirectTarget` carries the new title), `missing` (page
 gone). A human summary of every non-unchanged entry prints to stdout.
 
-Exit codes: this is a reporting tool — a **successful run exits 0
+Exit codes: this is a reporting tool, a **successful run exits 0
 regardless of the statuses found** (changed pages are work to queue,
 not a failure). Bad flags or errors (e.g. no egress) exit `1`.
 
@@ -417,7 +417,7 @@ Both CLIs need egress to `onepiece.fandom.com`. **The cloud Claude
 sandbox proxy denies it (CONNECT 403)**, so live runs happen locally
 or on a CI runner with egress (ADR-079 §6). Without egress the CLIs
 fail fast with a clear `Fandom unreachable: …` message instead of a
-stack trace. All tests run on recorded/hand-crafted fixtures — zero
+stack trace. All tests run on recorded/hand-crafted fixtures: zero
 network.
 
 ## Licensing rules (ADR-079 §5 recap)
@@ -425,7 +425,7 @@ network.
 Fandom text is CC-BY-SA. We ingest **facts** (not copyrightable) into
 structured JSON: infobox metadata, numbers, titles, source refs.
 We do **not** commit Fandom prose (narratives are written fresh) and
-we do **not** import Fandom image files (rights unclear — images go
+we do **not** import Fandom image files (rights unclear: images go
 through the upload flow with per-file licensing). The analyze/updates
 reports contain only structural metadata (template/field/category
 names, revision ids) and are gitignored build artifacts anyway.
@@ -440,10 +440,10 @@ names, revision ids) and are gitignored build artifacts anyway.
   mapper's `get(...)` calls. Shared "* Box" decoding (the `jname`/
   `rname` locale pair, `first` source refs, `<br>`/`;`/`----`
   splitting, vocabulary matching, wikilink → relation resolution)
-  lives in `src/fandom/box.ts` — reuse it rather than re-deriving it.
+  lives in `src/fandom/box.ts`: reuse it rather than re-deriving it.
 - **New category correspondence**: add a row to
   `CATEGORY_ENTITY_TYPES` in `src/fandom/analyze.ts` (data maintained
-  in code — the report tells you which categories need it).
+  in code: the report tells you which categories need it).
 
 ## Un crawl n'est jamais jeté
 
@@ -457,7 +457,7 @@ est écrit dans le résumé du run et dans le corps de la PR, mais il ne
 fait pas échouer le job.
 
 **Si la validation échoue, corrige le fichier fautif sur la branche
-d'import — ne relance pas le crawl.** Le relancer dépenserait dix
+d'import : ne relance pas le crawl.** Le relancer dépenserait dix
 minutes de plus pour retomber exactement sur le même fichier.
 
 Historique de la règle : le run 8 a mappé 398 chapitres et les a tous

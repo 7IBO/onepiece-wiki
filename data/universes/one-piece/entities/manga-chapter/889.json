@@ -34,6 +34,59 @@
     {
       "type": "adapted-by",
       "target": "anime-episode:863"
+    },
+    {
+      "type": "features",
+      "target": "character:charlotte-perospero-charlotte-perosperaw"
+    },
+    {
+      "type": "features",
+      "target": "character:charlotte-daifuku"
+    },
+    {
+      "type": "features",
+      "target": "character:charlotte-bavarois"
+    },
+    {
+      "type": "features",
+      "target": "character:charlotte-pudding"
+    },
+    {
+      "type": "features",
+      "target": "character:capone-bege"
+    },
+    {
+      "type": "features",
+      "target": "character:charlotte-chiffon"
+    },
+    {
+      "type": "features",
+      "target": "character:bomba",
+      "qualifiers": {
+        "appearance_type": "cover_story"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:bian",
+      "qualifiers": {
+        "appearance_type": "cover_story"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:chao",
+      "qualifiers": {
+        "appearance_type": "cover_story"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:carrot"
+    },
+    {
+      "type": "features",
+      "target": "organization:wci-31"
     }
   ],
   "slug_history": [

@@ -12,9 +12,8 @@
  *   GET  /api/entities/:type/:slug/narrative  { en: string|null, fr: string|null }
  *   GET  /api/entities/:type/:slug/history commits touching the entity file
  *                                          (503 without GitHub credentials)
- *   GET  /api/history                      recent commits across ALL data,
- *                                          with per-entity semantic changes
- *                                          (503 without GitHub credentials)
+ *   GET  /api/history                      recent commits across ALL data, with
+ *                                          per-entity changes (503 without GitHub)
  *
  * Auth (ADR-017 — stateless signed-cookie sessions):
  *   GET  /api/auth/login/github             302 to GitHub OAuth
@@ -29,26 +28,22 @@
  *   POST /api/entities/:type/:slug          opens a PR with the edit
  *     (both refuse with 422 `rule_blocked` when a BLOCKING coherence
  *      rule matches the payload — ADR-088)
- *   POST /api/entities/:type/:slug/narrative  {en?, fr?} → PR with the
- *                                           narrative .md files (empty
- *                                           text deletes the file)
+ *   POST /api/entities/:type/:slug/narrative  {en?, fr?} → PR with the narrative
+ *                                           .md files (empty text deletes the file)
  *   GET  /api/sources/:type/:slug/cast      reverse-scan apparitions on a source
  *   POST /api/sources/:type/:slug/cast      bulk add/remove cast → single PR
  *   GET  /api/entities/:type/:slug/incoming/:relationType
- *                                           reverse-scan incoming edges of one
- *                                           relation type (ADR-097)
+ *                                           reverse-scan one relation's incoming edges (ADR-097)
  *   POST /api/entities/:type/:slug/incoming/:relationType
- *                                           bulk add/update/remove those edges
- *                                           on the N storing entities → one PR
+ *                                           bulk-edit them on the storing entities → one PR
  *
  * Admin endpoints (require GitHub session in ADMIN_GITHUB_USERNAMES):
  *   POST /api/admin/promote {prNumber}
  *   POST /api/admin/reject  {prNumber}
- *   POST /api/admin/console-test       one test error to the console
+ * Monitoring (`monitoring.ts`): GET /api/health, POST /api/admin/console-test.
  *
  * Listens on 127.0.0.1:4101. Vite proxies /api/*.
  */
-import { keepAlive, reportInBackground, reportToConsole } from '@onepiece-wiki/console-errors';
 import {
   authorizeUrl,
   exchangeCode,
@@ -98,6 +93,7 @@ import {
   scanIncomingEdges,
 } from './incoming-edges.ts';
 import { computeEntityLinks } from './links.ts';
+import { monitoringResponse, reportApiError } from './monitoring.ts';
 import {
   NARRATIVE_LOCALES,
   narrativePath,
@@ -2355,13 +2351,9 @@ export async function handleApiRequest(req: Request): Promise<Response> {
   }
 
   /**
-   * Stable rate-limit bucket key. GitHub identity is the login
-   * (immutable across sign-outs); anonymous identity is the
-   * self-chosen nickname (changeable, but a contributor reusing
-   * the same nickname keeps the same bucket — which is the right
-   * UX for someone with a stable pseudo). Falls back to IP when
-   * no session at all (read-only traffic that shouldn't hit
-   * write paths anyway).
+   * Stable rate-limit bucket key: the GitHub login, else the
+   * self-chosen nickname (a stable pseudo keeps its bucket), else the
+   * IP for read-only traffic with no session.
    */
   function rateLimitKey(): string {
     if (session === null) return `ip:${ip}`;
@@ -2376,16 +2368,9 @@ export async function handleApiRequest(req: Request): Promise<Response> {
       && isAdmin(config, session.login);
   }
 
-  keepAlive();
   try {
-    // Probe « OnePiece.wiki · santé du dashboard » (/docs/MONITORING.md):
-    // `ok` while the GitHub App config loaded, since without it no
-    // contribution can be saved. Never cached.
-    if (req.method === 'GET' && path === '/api/health') {
-      return json({ ok: config !== null }, config === null ? 503 : 200, {
-        'cache-control': 'no-store',
-      });
-    }
+    const watched = await monitoringResponse(req, path, { config, session, isAdminSession });
+    if (watched !== null) return watched;
 
     // ── Auth (stateless signed cookies — ADR-017) ──
     if (req.method === 'GET' && path === '/api/auth/login/github') {
@@ -2494,22 +2479,6 @@ export async function handleApiRequest(req: Request): Promise<Response> {
         process.stderr.write(`[admin-pulls] failed: ${message}\n`);
         return json({ error: message }, 500);
       }
-    }
-
-    // POST /api/admin/console-test — admin-only: sends one test error to
-    // the console, the proof that the errors tie works (/docs/MONITORING.md).
-    // Answers whether the console took it; a second try within the
-    // minute is held back by the once-a-minute rule.
-    if (req.method === 'POST' && path === '/api/admin/console-test') {
-      if (session === null) return unauthorized('Sign in first.');
-      if (!isAdminSession()) return json({ error: 'Admin only.' }, 403);
-      const sent = await reportToConsole(new Error('Console test error from the dashboard'), {
-        source: 'server',
-        route: path,
-        method: req.method,
-        routeType: 'api',
-      });
-      return json({ sent }, 200, { 'cache-control': 'no-store' });
     }
 
     // POST /api/admin/promote — approve a PR carrying staged
@@ -2699,12 +2668,7 @@ export async function handleApiRequest(req: Request): Promise<Response> {
   } catch (err) {
     const message = err instanceof Error ? err.message : String(err);
     process.stderr.write(`API error on ${req.method} ${path}: ${message}\n`);
-    reportInBackground(err, {
-      source: 'server',
-      route: path,
-      method: req.method,
-      routeType: 'api',
-    });
+    reportApiError(err, path, req.method);
     return new Response(JSON.stringify({ error: message }), {
       status: 500,
       headers: { 'content-type': 'application/json' },

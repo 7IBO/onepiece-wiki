@@ -3,7 +3,7 @@
 Entry point for humans and agents. New sessions should read the core docs in
 the order below (also mandated by `/CLAUDE.md`). **Authoritative over any doc**:
 `/data/schemas/**` (the catalogue), `packages/schemas` (generated Zod), and the
-ADR log for decisions — docs describe; the schema files decide.
+ADR log for decisions: docs describe; the schema files decide.
 
 | Doc                                                    | Answers                                                                                                                                                                 |
 | ------------------------------------------------------ | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -11,7 +11,7 @@ ADR log for decisions — docs describe; the schema files decide.
 | [ARCHITECTURE.md](ARCHITECTURE.md)                     | High-level vision and stack.                                                                                                                                            |
 | [DATA_MODEL.md](DATA_MODEL.md)                         | Conceptual model: the three primitives, historisation, the epistemic axis (values **and** relations), sources/progression, canon, provenance, i18n, narratives, images. |
 | [SCHEMA_SPEC.md](SCHEMA_SPEC.md)                       | Formal schema-file spec (entity/property/relation/vocabulary), value types, base & declared qualifiers, universe scoping.                                               |
-| [INVENTORY.md](INVENTORY.md)                           | Reference list of every type / property / relation / vocabulary. Hand-maintained — verify against the catalogue.                                                        |
+| [INVENTORY.md](INVENTORY.md)                           | Reference list of every type / property / relation / vocabulary. Hand-maintained: verify against the catalogue.                                                         |
 | [CONVENTIONS.md](CONVENTIONS.md)                       | Naming, IDs vs slugs, JSON formatting, code style.                                                                                                                      |
 | [EPISTEMIC_MODEL.md](EPISTEMIC_MODEL.md)               | Epistemic statuses, false beliefs, hidden identities, reveals, retcons.                                                                                                 |
 | [CANON_MODEL.md](CANON_MODEL.md)                       | Canon scopes, filler, (planned) semi-canon.                                                                                                                             |
@@ -21,10 +21,11 @@ ADR log for decisions — docs describe; the schema files decide.
 | [GITHUB_INTEGRATION.md](GITHUB_INTEGRATION.md)         | PR automation, GitHub App, contribution flow.                                                                                                                           |
 | [IMAGES.md](IMAGES.md)                                 | Image entities, R2 storage, licensing, spoiler gating.                                                                                                                  |
 | [MONITORING.md](MONITORING.md)                         | Better Stack probes, health routes, errors sent to the console.                                                                                                         |
-| [DECISIONS.md](DECISIONS.md)                           | ADR log — architectural decisions (newest on top).                                                                                                                      |
+| [DECISIONS.md](DECISIONS.md)                           | ADR log: architectural decisions (newest on top).                                                                                                                       |
 | [ROADMAP.md](ROADMAP.md)                               | Phases and current state.                                                                                                                                               |
-| [STATE.md](STATE.md)                                   | Living handoff: where things stand, open threads — read to resume.                                                                                                      |
+| [STATE.md](STATE.md)                                   | Living handoff: where things stand, open threads, read to resume.                                                                                                       |
 | [DATA_EXPANSION_PLAN.md](DATA_EXPANSION_PLAN.md)       | Fandom-informed plan to expand the model (executing cluster by cluster).                                                                                                |
+| [REFONTE.md](REFONTE.md)                               | Public site redesign: direction and the quality conditions every `apps/web` PR meets.                                                                                   |
 
 ## Quick "where do I…?"
 
@@ -33,4 +34,5 @@ ADR log for decisions — docs describe; the schema files decide.
 - **Understand spoilers / false beliefs / reveals** → `EPISTEMIC_MODEL.md`.
 - **Understand the build artifact / SDK reads** → `BUILD_PIPELINE.md`.
 - **Resume mid-stream work** → `STATE.md`.
+- **Change a public page** → `REFONTE.md` (direction, quality conditions).
 - **See why a decision was made** → `DECISIONS.md` (search the ADR).

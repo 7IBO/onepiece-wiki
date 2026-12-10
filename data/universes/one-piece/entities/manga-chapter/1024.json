@@ -31,6 +31,14 @@
     {
       "type": "adapted-by",
       "target": "anime-episode:1048"
+    },
+    {
+      "type": "features",
+      "target": "character:bepo"
+    },
+    {
+      "type": "features",
+      "target": "character:ocho"
     }
   ],
   "slug_history": [

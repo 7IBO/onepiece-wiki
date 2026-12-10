@@ -39,7 +39,7 @@
  */
 import { createFileRoute, notFound } from '@tanstack/react-router';
 import { type ReactElement, useMemo, useState } from 'react';
-import { type EntityListItem, fetchTypeList } from '../api';
+import { type EntityListItem, fetchTypeList, isSlug } from '../api';
 import { CardGrid, EntityCard } from '../components/EntityCard';
 import { ScopeContext } from '../components/EntityChip';
 import { FacetSidebar } from '../components/list/FacetSidebar';
@@ -47,20 +47,33 @@ import { Chip, ListBand, type SortOption } from '../components/list/ListBand';
 import { ListTable } from '../components/list/ListTable';
 import { t } from '../lib/chrome';
 import { validateScopeSearch } from '../lib/scope';
+import { canonicalUrl, seoHead, typeListDescription } from '../lib/seo';
 import { useLocale } from './__root';
 
 export const Route = createFileRoute('/$type')({
   validateSearch: validateScopeSearch,
   loader: async ({ context, params }) => {
+    if (!isSlug(params.type)) throw notFound();
     const view = await fetchTypeList({
       data: { locale: context.locale, type: params.type },
     });
     if (view === null) throw notFound();
-    return view;
+    return {
+      ...view,
+      seo: {
+        description: typeListDescription(view, context.locale),
+        canonical: canonicalUrl(`/${view.urlSegment}`),
+        indexable: true,
+      },
+    };
   },
-  head: ({ loaderData }) => ({
-    meta: [{ title: `${loaderData?.label ?? 'Wiki'} — One Piece Wiki` }],
-  }),
+  head: ({ loaderData }) => {
+    const seo = seoHead(loaderData?.seo);
+    return {
+      meta: [{ title: `${loaderData?.label ?? 'Wiki'} · One Piece Wiki` }, ...seo.meta],
+      links: [...seo.links],
+    };
+  },
   component: TypeListPage,
 });
 

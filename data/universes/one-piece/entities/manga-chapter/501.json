@@ -30,6 +30,30 @@
     {
       "type": "adapted-by",
       "target": "anime-episode:395"
+    },
+    {
+      "type": "features",
+      "target": "character:monkey-d-luffy"
+    },
+    {
+      "type": "features",
+      "target": "character:capone-bege"
+    },
+    {
+      "type": "features",
+      "target": "character:basil-hawkins"
+    },
+    {
+      "type": "features",
+      "target": "character:byron"
+    },
+    {
+      "type": "features",
+      "target": "organization:coffee-monkeys"
+    },
+    {
+      "type": "features",
+      "target": "character:camie"
     }
   ],
   "slug_history": [

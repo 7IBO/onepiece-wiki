@@ -11,7 +11,91 @@
       "value_key": "anime-episode.873.title"
     }
   },
-  "relations": [],
+  "relations": [
+    {
+      "type": "features",
+      "target": "character:monkey-d-luffy"
+    },
+    {
+      "type": "features",
+      "target": "character:decuplets"
+    },
+    {
+      "type": "features",
+      "target": "character:charlotte-chiboust"
+    },
+    {
+      "type": "features",
+      "target": "character:charlotte-oven"
+    },
+    {
+      "type": "features",
+      "target": "character:charlotte-montd-or"
+    },
+    {
+      "type": "features",
+      "target": "character:charlotte-bassquarte"
+    },
+    {
+      "type": "features",
+      "target": "character:charlotte-dosmarche"
+    },
+    {
+      "type": "features",
+      "target": "character:charlotte-nusstorte"
+    },
+    {
+      "type": "features",
+      "target": "character:charlotte-brownie"
+    },
+    {
+      "type": "features",
+      "target": "character:charlotte-smoothie"
+    },
+    {
+      "type": "features",
+      "target": "character:charlotte-cinnamon"
+    },
+    {
+      "type": "features",
+      "target": "character:charlotte-citron"
+    },
+    {
+      "type": "features",
+      "target": "character:charlotte-daifuku"
+    },
+    {
+      "type": "features",
+      "target": "character:carrot"
+    },
+    {
+      "type": "features",
+      "target": "character:charlotte-brulee"
+    },
+    {
+      "type": "features",
+      "target": "character:charlotte-katakuri",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:charlotte-montb"
+    },
+    {
+      "type": "features",
+      "target": "character:charlotte-myukuru"
+    },
+    {
+      "type": "features",
+      "target": "character:charlotte-nougat"
+    },
+    {
+      "type": "features",
+      "target": "character:charlotte-yuen"
+    }
+  ],
   "slug_history": [
     "episode-873"
   ]

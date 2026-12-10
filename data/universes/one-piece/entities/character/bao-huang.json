@@ -19,5 +19,17 @@
       }
     ]
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "crew:beasts-pirates",
+      "qualifiers": {
+        "since": "manga-chapter:979"
+      }
+    },
+    {
+      "type": "ate-fruit",
+      "target": "devil-fruit:smile"
+    }
+  ]
 }

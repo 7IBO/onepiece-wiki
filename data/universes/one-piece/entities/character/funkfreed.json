@@ -27,5 +27,10 @@
       "value": "04-28"
     }
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "ate-fruit",
+      "target": "devil-fruit:zou-zou-no-mi"
+    }
+  ]
 }

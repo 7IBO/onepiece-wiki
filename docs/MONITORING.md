@@ -44,7 +44,7 @@ console; the probes see it as a timeout after 30 s, from four regions.
   from the SQLite artifact. `200 {"ok":true,"chapters":…,"episodes":…,"ms":…}`
   when the corpus answers with chapters, `503 {"ok":false,…}` otherwise.
   `cache-control: no-store`, so each probe reaches a function.
-- **Dashboard**, `GET /api/health` (`apps/dashboard/server/server.ts`):
+- **Dashboard**, `GET /api/health` (`apps/dashboard/server/monitoring.ts`):
   `ok` while the GitHub App config loaded, since without it no
   contribution can be saved. It does not call GitHub.
 

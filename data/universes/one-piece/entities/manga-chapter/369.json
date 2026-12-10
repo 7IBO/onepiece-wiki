@@ -34,6 +34,21 @@
     {
       "type": "adapted-by",
       "target": "anime-episode:258"
+    },
+    {
+      "type": "features",
+      "target": "character:monkey-d-luffy",
+      "qualifiers": {
+        "appearance_type": "cover_story"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:corgy"
+    },
+    {
+      "type": "features",
+      "target": "character:blueno"
     }
   ],
   "slug_history": [

@@ -38,6 +38,17 @@
     {
       "type": "adapted-by",
       "target": "anime-episode:169"
+    },
+    {
+      "type": "features",
+      "target": "character:braham"
+    },
+    {
+      "type": "features",
+      "target": "character:aisa",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
     }
   ],
   "slug_history": [

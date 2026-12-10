@@ -31,5 +31,13 @@
       "value": "X"
     }
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "resides-in",
+      "target": "location:skypiea",
+      "qualifiers": {
+        "since": "manga-chapter:238"
+      }
+    }
+  ]
 }

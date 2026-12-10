@@ -30,6 +30,14 @@
     {
       "type": "adapted-by",
       "target": "anime-episode:118"
+    },
+    {
+      "type": "features",
+      "target": "character:chaka"
+    },
+    {
+      "type": "features",
+      "target": "character:daz-bonez"
     }
   ],
   "slug_history": [

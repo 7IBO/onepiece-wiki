@@ -16,20 +16,31 @@
  * content. The reader's position is still always on screen and one
  * click away from being changed — it is the label of the control.
  */
-import { createRootRoute, HeadContent, Link, Outlet, Scripts } from '@tanstack/react-router';
+import {
+  createRootRoute,
+  HeadContent,
+  Link,
+  Outlet,
+  Scripts,
+  useRouter,
+} from '@tanstack/react-router';
 import { createServerFn } from '@tanstack/react-start';
 import { getCookie, getRequestHeader } from '@tanstack/react-start/server';
-import { type ReactElement, type ReactNode } from 'react';
+import { type ReactElement, type ReactNode, useEffect } from 'react';
 import { type ProgressCursor } from '../api';
 import { BANNER_COOKIE, FirstRunBanner } from '../components/FirstRunBanner';
 import { LocaleSwitcher } from '../components/LocaleSwitcher';
 import { ProgressControl } from '../components/ProgressControl';
 import { SearchBox } from '../components/SearchBox';
 import { type Locale, t } from '../lib/chrome';
+import { renderedForAnotherReader, resyncOnce } from '../lib/chrome-sync';
 // Plain (non bun:sqlite) server module — safe for a mixed import; the
 // server-fn compiler strips it from the browser bundle.
 import { parseProgressCookie } from '../../server/progress';
 import appCss from '../styles.css?url';
+// The same hashed file `styles.css` points at, so the preload is the
+// download the stylesheet would have started later, not a second one.
+import interLatin from '@fontsource-variable/inter/files/inter-latin-wght-normal.woff2?url';
 
 export const LOCALE_COOKIE = 'web_locale';
 const PROGRESS_COOKIE = 'web_progress';
@@ -84,12 +95,18 @@ const readServerChrome = createServerFn({ method: 'GET' }).handler(async (): Pro
 /**
  * Last extent seen from the server, kept for the CLIENT branch of
  * `resolveChrome`: a client-side navigation re-runs `beforeLoad` with
- * only cookies to read, and the corpus is not in a cookie. Seeded by
- * the first (server-rendered) pass, so it is present from the first
- * client navigation onwards; before that it is the empty cursor and
- * the gauge simply renders without its bar.
+ * only cookies to read, and the corpus is not in a cookie. Seeded
+ * after hydration from the server's render (`useResyncWithCookies`),
+ * so it is present from the first client pass onwards.
  */
 let lastExtent: ProgressCursor = { manga: null, anime: null };
+
+/**
+ * The language the server chose from Accept-Language, kept so a client
+ * pass without a language cookie keeps it rather than switching to
+ * what `navigator` says. Seeded with the extent after hydration.
+ */
+let lastLocale: Locale | null = null;
 
 function readClientCookie(name: string): string | undefined {
   return new RegExp(`(?:^|;\\s*)${name}=([^;]*)`).exec(document.cookie)?.[1];
@@ -100,6 +117,8 @@ async function resolveChrome(): Promise<Chrome> {
   const fromCookie = readClientCookie(LOCALE_COOKIE);
   const locale: Locale = fromCookie === 'en' || fromCookie === 'fr'
     ? fromCookie
+    : lastLocale !== null
+    ? lastLocale
     : navigator.language.toLowerCase().startsWith('fr')
     ? 'fr'
     : 'en';
@@ -128,6 +147,14 @@ export const Route = createRootRoute({
     ],
     links: [
       { rel: 'icon', href: '/favicon.svg', type: 'image/svg+xml' },
+      // The home subtitle, the LCP element, is set in Inter.
+      {
+        rel: 'preload',
+        href: interLatin,
+        as: 'font',
+        type: 'font/woff2',
+        crossOrigin: 'anonymous',
+      },
       { rel: 'stylesheet', href: appCss },
     ],
   }),
@@ -156,9 +183,38 @@ function RootDocument({ children }: { readonly children: ReactNode; }): ReactEle
   );
 }
 
+/**
+ * Reloads the route data once after hydration when the page was
+ * rendered for another reader: the home page the CDN shares was
+ * rendered without cookies (ADR-135). The shared copy is the
+ * protected state, so what changes on reload is only what this
+ * reader's own cookies unlock.
+ */
+function useResyncWithCookies(chrome: Chrome | undefined): void {
+  const router = useRouter();
+  useEffect(() => {
+    if (chrome === undefined) return;
+    const stale = renderedForAnotherReader(chrome, {
+      locale: readClientCookie(LOCALE_COOKIE),
+      progress: readClientCookie(PROGRESS_COOKIE),
+      banner: readClientCookie(BANNER_COOKIE),
+    });
+    if (stale) resyncOnce(() => router.invalidate());
+    // Once, against the first render: later renders come from cookies.
+  }, []);
+}
+
 function RootLayout(): ReactElement {
   const locale = useLocale();
   const chrome = Route.useLoaderData()?.chrome;
+  if (!import.meta.env.SSR && chrome !== undefined) {
+    // Hydration reuses the server's context without running
+    // `beforeLoad`, so the client branch must learn both values here,
+    // before any effect can ask the router to reload.
+    lastExtent = chrome.extent;
+    lastLocale = chrome.locale;
+  }
+  useResyncWithCookies(chrome);
   const progress: ProgressCursor = chrome?.progress ?? { manga: null, anime: null };
   const showBanner = chrome !== undefined && chrome.progressUnset && !chrome.bannerDismissed;
   // Remount the control when the cursor changes so its form fields
@@ -224,7 +280,7 @@ function RootLayout(): ReactElement {
             rel='noreferrer'
             className='font-medium text-muted transition-colors duration-150 hover:text-fg'
           >
-            GitHub — {t(locale, 'footerContribute')}
+            GitHub · {t(locale, 'footerContribute')}
           </a>
           <a
             href={SUPPORT_URL}
@@ -234,6 +290,12 @@ function RootLayout(): ReactElement {
           >
             {t(locale, 'footerSupport')}
           </a>
+          <Link
+            to='/legal'
+            className='font-medium text-muted transition-colors duration-150 hover:text-fg'
+          >
+            {t(locale, 'footerLegal')}
+          </Link>
           <span className='min-w-56 flex-1 text-faint sm:text-right'>
             {t(locale, 'footerNote')}
           </span>

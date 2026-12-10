@@ -37,22 +37,42 @@
  * its panel, its "Bientôt" chip and its footnote; only fabricated
  * rows are missing.
  */
-import { createFileRoute } from '@tanstack/react-router';
-import { type ReactElement } from 'react';
+import { createFileRoute, useRouter } from '@tanstack/react-router';
+import { type ReactElement, useEffect } from 'react';
 import { fetchHome } from '../api';
 import { Contribute } from '../components/home/Bottom';
 import { Crossed } from '../components/home/Crossed';
 import { Explore } from '../components/home/Explore';
 import { Hero } from '../components/home/Hero';
 import { Releases } from '../components/home/Releases';
+import { resyncOnce } from '../lib/chrome-sync';
+import { canonicalUrl, homeDescription, seoHead } from '../lib/seo';
 
 export const Route = createFileRoute('/')({
-  loader: ({ context }) => fetchHome({ data: { locale: context.locale } }),
+  // A document render may be shared by the CDN, so it can come back
+  // without counts (ADR-135); the browser's own fetch never does.
+  loader: async ({ context }) => ({
+    ...await fetchHome({ data: { locale: context.locale, forDocument: import.meta.env.SSR } }),
+    seo: {
+      description: homeDescription(context.locale),
+      canonical: canonicalUrl('/'),
+      indexable: true,
+    },
+  }),
+  head: ({ loaderData }) => {
+    const seo = seoHead(loaderData?.seo);
+    return { meta: [...seo.meta], links: [...seo.links] };
+  },
   component: HomePage,
 });
 
 function HomePage(): ReactElement {
   const view = Route.useLoaderData();
+  const router = useRouter();
+  const countsWithheld = view.totalEntities === null;
+  useEffect(() => {
+    if (countsWithheld) resyncOnce(() => router.invalidate());
+  }, [countsWithheld, router]);
   const reading = view.reading;
   return (
     <>
@@ -65,7 +85,7 @@ function HomePage(): ReactElement {
       <div className='mx-auto grid w-full max-w-[1440px] grid-cols-1 gap-3 px-5 pb-11 pt-6.5 lg:grid-cols-12 lg:px-10'>
         <Crossed items={view.crossed} span={view.crossedSpan} />
         <Releases items={view.releases} alone={view.crossed.length === 0} />
-        <Explore groups={view.groups} />
+        {view.groups.length > 0 ? <Explore groups={view.groups} /> : null}
         {
           /* Le panneau communaute est retire pour l'instant (demande du
             mainteneur). Un panneau qui disparait ELARGIT son voisin, il

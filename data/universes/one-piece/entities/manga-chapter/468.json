@@ -30,6 +30,13 @@
     {
       "type": "adapted-by",
       "target": "anime-episode:363"
+    },
+    {
+      "type": "features",
+      "target": "character:absalom",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
     }
   ],
   "slug_history": [

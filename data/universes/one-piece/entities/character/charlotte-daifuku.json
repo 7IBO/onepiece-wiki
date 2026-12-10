@@ -43,5 +43,24 @@
       "value": "X"
     }
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "organization:charlotte-family",
+      "qualifiers": {
+        "since": "manga-chapter:861"
+      }
+    },
+    {
+      "type": "member-of",
+      "target": "crew:big-mom-pirates",
+      "qualifiers": {
+        "since": "manga-chapter:861"
+      }
+    },
+    {
+      "type": "ate-fruit",
+      "target": "devil-fruit:hoya-hoya-no-mi"
+    }
+  ]
 }

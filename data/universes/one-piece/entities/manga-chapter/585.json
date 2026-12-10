@@ -42,6 +42,14 @@
     {
       "type": "adapted-by",
       "target": "anime-episode:500"
+    },
+    {
+      "type": "features",
+      "target": "character:bluejam"
+    },
+    {
+      "type": "features",
+      "target": "character:monkey-d-luffy"
     }
   ],
   "slug_history": [

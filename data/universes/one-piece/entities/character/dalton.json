@@ -36,5 +36,10 @@
       "value": "X"
     }
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "ate-fruit",
+      "target": "devil-fruit:ushi-ushi-no-mi-model-bison"
+    }
+  ]
 }

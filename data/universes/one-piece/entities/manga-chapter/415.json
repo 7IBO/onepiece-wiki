@@ -30,6 +30,13 @@
     {
       "type": "adapted-by",
       "target": "anime-episode:298"
+    },
+    {
+      "type": "features",
+      "target": "character:monkey-d-luffy",
+      "qualifiers": {
+        "appearance_type": "cover_story"
+      }
     }
   ],
   "slug_history": [

@@ -43,5 +43,14 @@
       "value": "05-10"
     }
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "resides-in",
+      "target": "location:waford"
+    },
+    {
+      "type": "ate-fruit",
+      "target": "devil-fruit:kote-kote-no-mi"
+    }
+  ]
 }

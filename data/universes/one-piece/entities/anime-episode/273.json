@@ -15,6 +15,18 @@
     {
       "type": "part-of-arc",
       "target": "arc:enies-lobby"
+    },
+    {
+      "type": "features",
+      "target": "character:baskerville"
+    },
+    {
+      "type": "features",
+      "target": "character:blueno"
+    },
+    {
+      "type": "features",
+      "target": "character:monkey-d-luffy"
     }
   ],
   "slug_history": [

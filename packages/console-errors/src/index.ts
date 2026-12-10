@@ -1,17 +1,14 @@
 /**
- * @onepiece-wiki/console-errors sends the wiki's errors to the console
- * of Thibault's apps (`POST https://console.7ibo.dev/api/ingest/errors`,
- * one token per app, the common format of 7IBO/console `src/lib/ingest.ts`,
- * as Koleko sends it). Shared by `apps/web` and `apps/dashboard`.
+ * Sends the wiki's errors to the console of Thibault's apps
+ * (`POST https://console.7ibo.dev/api/ingest/errors`, the common format of
+ * 7IBO/console `src/lib/ingest.ts`). Shared by `apps/web` and `apps/dashboard`.
  *
- * Nothing that may name a visitor leaves: no address, no cookie, no IP;
- * the message and the stack are scrubbed of e-mails, query strings, long
- * tokens, long runs of digits and quoted values. In production the send
- * is signed by Vercel for the console (`consoleToken`); a preview or a
- * local run does not sign and sends nothing unless `CONSOLE_INGEST_TOKEN`
- * is set. Every
- * send leaves after the answer, handed to `waitUntil`. See
- * /docs/MONITORING.md.
+ * Nothing that may name a visitor leaves: no address, cookie or IP, and the
+ * message and stack are scrubbed of e-mails, query strings, long tokens,
+ * long digit runs and quoted values. In production Vercel signs the send
+ * (`consoleToken`); a preview or local run sends nothing unless
+ * `CONSOLE_INGEST_TOKEN` is set. Each send leaves after the answer
+ * (`waitUntil`). See /docs/MONITORING.md.
  */
 import { waitUntil } from '@vercel/functions';
 import { getVercelOidcToken } from '@vercel/oidc';
