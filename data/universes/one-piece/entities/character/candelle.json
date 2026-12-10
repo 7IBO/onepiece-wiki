@@ -19,5 +19,13 @@
       }
     ]
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "resides-in",
+      "target": "location:esperia-kingdom",
+      "qualifiers": {
+        "since": "manga-chapter:1183"
+      }
+    }
+  ]
 }

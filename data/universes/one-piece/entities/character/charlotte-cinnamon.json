@@ -27,5 +27,20 @@
       "value": "10-12"
     }
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "organization:charlotte-family",
+      "qualifiers": {
+        "since": "manga-chapter:860"
+      }
+    },
+    {
+      "type": "member-of",
+      "target": "crew:big-mom-pirates",
+      "qualifiers": {
+        "since": "manga-chapter:860"
+      }
+    }
+  ]
 }

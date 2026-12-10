@@ -11,7 +11,27 @@
       "value_key": "anime-episode.1007.title"
     }
   },
-  "relations": [],
+  "relations": [
+    {
+      "type": "features",
+      "target": "character:monkey-d-luffy",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:ashura-doji"
+    },
+    {
+      "type": "features",
+      "target": "character:bisley"
+    },
+    {
+      "type": "features",
+      "target": "character:caucasus-man"
+    }
+  ],
   "slug_history": [
     "episode-1007"
   ]

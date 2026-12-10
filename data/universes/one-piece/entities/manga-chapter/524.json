@@ -38,6 +38,30 @@
     {
       "type": "adapted-by",
       "target": "anime-episode:419"
+    },
+    {
+      "type": "features",
+      "target": "character:monkey-d-luffy"
+    },
+    {
+      "type": "features",
+      "target": "character:borsalino"
+    },
+    {
+      "type": "features",
+      "target": "character:komille"
+    },
+    {
+      "type": "features",
+      "target": "character:cancer"
+    },
+    {
+      "type": "features",
+      "target": "character:fullbody"
+    },
+    {
+      "type": "features",
+      "target": "character:warden"
     }
   ],
   "slug_history": [

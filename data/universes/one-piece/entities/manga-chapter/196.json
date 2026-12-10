@@ -30,6 +30,42 @@
     {
       "type": "adapted-by",
       "target": "anime-episode:120"
+    },
+    {
+      "type": "features",
+      "target": "character:monkey-d-luffy",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:camie",
+      "qualifiers": {
+        "appearance_type": "cover_story"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:chaka"
+    },
+    {
+      "type": "features",
+      "target": "character:daz-bonez"
+    },
+    {
+      "type": "features",
+      "target": "character:cowboy",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:bourbon-jr",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
     }
   ],
   "slug_history": [

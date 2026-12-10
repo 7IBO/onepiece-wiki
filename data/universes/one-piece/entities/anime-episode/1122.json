@@ -11,7 +11,37 @@
       "value_key": "anime-episode.1122.title"
     }
   },
-  "relations": [],
+  "relations": [
+    {
+      "type": "features",
+      "target": "character:catarina-devon",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:aphelandra",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:avalo-pizarro"
+    },
+    {
+      "type": "features",
+      "target": "character:bogard",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:monkey-d-luffy"
+    }
+  ],
   "slug_history": [
     "episode-1122"
   ]

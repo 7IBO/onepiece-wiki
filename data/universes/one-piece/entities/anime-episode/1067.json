@@ -11,7 +11,44 @@
       "value_key": "anime-episode.1067.title"
     }
   },
-  "relations": [],
+  "relations": [
+    {
+      "type": "features",
+      "target": "character:comp"
+    },
+    {
+      "type": "features",
+      "target": "character:boogie"
+    },
+    {
+      "type": "features",
+      "target": "character:anjo",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:monkey-d-luffy",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:carmel",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:carrot",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    }
+  ],
   "slug_history": [
     "episode-1067"
   ]

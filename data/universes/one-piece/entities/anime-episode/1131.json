@@ -11,7 +11,16 @@
       "value_key": "anime-episode.1131.title"
     }
   },
-  "relations": [],
+  "relations": [
+    {
+      "type": "features",
+      "target": "character:bekori"
+    },
+    {
+      "type": "features",
+      "target": "character:belo-betty"
+    }
+  ],
   "slug_history": [
     "episode-1131"
   ]

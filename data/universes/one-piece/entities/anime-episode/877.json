@@ -11,7 +11,76 @@
       "value_key": "anime-episode.877.title"
     }
   },
-  "relations": [],
+  "relations": [
+    {
+      "type": "features",
+      "target": "character:carrot"
+    },
+    {
+      "type": "features",
+      "target": "character:monkey-d-luffy"
+    },
+    {
+      "type": "features",
+      "target": "character:charlotte-perospero-charlotte-perosperaw"
+    },
+    {
+      "type": "features",
+      "target": "character:charlotte-pudding"
+    },
+    {
+      "type": "features",
+      "target": "ship:queen-mama-chanter"
+    },
+    {
+      "type": "features",
+      "target": "character:charlotte-montd-or"
+    },
+    {
+      "type": "features",
+      "target": "character:charlotte-smoothie"
+    },
+    {
+      "type": "features",
+      "target": "character:charlotte-daifuku"
+    },
+    {
+      "type": "features",
+      "target": "character:charlotte-oven"
+    },
+    {
+      "type": "features",
+      "target": "character:decuplets"
+    },
+    {
+      "type": "features",
+      "target": "character:charlotte-brulee"
+    },
+    {
+      "type": "features",
+      "target": "character:charlotte-katakuri"
+    },
+    {
+      "type": "features",
+      "target": "character:aladdin"
+    },
+    {
+      "type": "features",
+      "target": "character:charlotte-brownie"
+    },
+    {
+      "type": "features",
+      "target": "character:charlotte-praline"
+    },
+    {
+      "type": "features",
+      "target": "character:patty"
+    },
+    {
+      "type": "features",
+      "target": "character:carne"
+    }
+  ],
   "slug_history": [
     "episode-877"
   ]

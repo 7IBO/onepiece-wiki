@@ -19,5 +19,14 @@
       }
     ]
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "resides-in",
+      "target": "location:elbaph"
+    },
+    {
+      "type": "ate-fruit",
+      "target": "devil-fruit:iku-iku-no-mi"
+    }
+  ]
 }

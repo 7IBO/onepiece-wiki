@@ -42,6 +42,17 @@
     {
       "type": "adapted-by",
       "target": "anime-episode:251"
+    },
+    {
+      "type": "features",
+      "target": "character:blueno"
+    },
+    {
+      "type": "features",
+      "target": "character:birdy",
+      "qualifiers": {
+        "appearance_type": "cover_story"
+      }
     }
   ],
   "slug_history": [

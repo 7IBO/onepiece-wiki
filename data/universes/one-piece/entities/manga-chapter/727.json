@@ -38,6 +38,20 @@
     {
       "type": "adapted-by",
       "target": "anime-episode:921"
+    },
+    {
+      "type": "features",
+      "target": "character:caribou",
+      "qualifiers": {
+        "appearance_type": "cover_story"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:baburu",
+      "qualifiers": {
+        "appearance_type": "cover_story"
+      }
     }
   ],
   "slug_history": [

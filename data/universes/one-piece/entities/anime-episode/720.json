@@ -11,7 +11,40 @@
       "value_key": "anime-episode.720.title"
     }
   },
-  "relations": [],
+  "relations": [
+    {
+      "type": "features",
+      "target": "character:baby-5"
+    },
+    {
+      "type": "features",
+      "target": "character:qing-jiao-chin-jao"
+    },
+    {
+      "type": "features",
+      "target": "character:bartolomeo"
+    },
+    {
+      "type": "features",
+      "target": "character:bomba"
+    },
+    {
+      "type": "features",
+      "target": "character:chao"
+    },
+    {
+      "type": "features",
+      "target": "character:cotton"
+    },
+    {
+      "type": "features",
+      "target": "character:bellamy"
+    },
+    {
+      "type": "features",
+      "target": "character:monkey-d-luffy"
+    }
+  ],
   "slug_history": [
     "episode-720"
   ]

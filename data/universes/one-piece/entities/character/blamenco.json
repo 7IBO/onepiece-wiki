@@ -30,5 +30,17 @@
       }
     ]
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "crew:whitebeard-pirates",
+      "qualifiers": {
+        "since": "manga-chapter:553"
+      }
+    },
+    {
+      "type": "ate-fruit",
+      "target": "devil-fruit:poke-poke-no-mi"
+    }
+  ]
 }

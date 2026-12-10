@@ -19,5 +19,20 @@
       }
     ]
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "organization:wci-31",
+      "qualifiers": {
+        "since": "manga-chapter:880"
+      }
+    },
+    {
+      "type": "member-of",
+      "target": "crew:big-mom-pirates",
+      "qualifiers": {
+        "since": "manga-chapter:880"
+      }
+    }
+  ]
 }

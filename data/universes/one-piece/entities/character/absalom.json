@@ -42,5 +42,17 @@
       "value": "F"
     }
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "crew:thriller-bark-pirates",
+      "qualifiers": {
+        "since": "manga-chapter:455"
+      }
+    },
+    {
+      "type": "ate-fruit",
+      "target": "devil-fruit:suke-suke-no-mi"
+    }
+  ]
 }

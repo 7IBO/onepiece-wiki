@@ -15,6 +15,10 @@
     {
       "type": "part-of-arc",
       "target": "arc:baratie"
+    },
+    {
+      "type": "features",
+      "target": "character:monkey-d-luffy"
     }
   ],
   "slug_history": [

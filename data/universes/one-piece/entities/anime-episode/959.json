@@ -11,7 +11,60 @@
       "value_key": "anime-episode.959.title"
     }
   },
-  "relations": [],
+  "relations": [
+    {
+      "type": "features",
+      "target": "character:bluemarine"
+    },
+    {
+      "type": "features",
+      "target": "character:cb-gallant"
+    },
+    {
+      "type": "features",
+      "target": "character:bancro"
+    },
+    {
+      "type": "features",
+      "target": "character:crocus"
+    },
+    {
+      "type": "features",
+      "target": "character:deigoro"
+    },
+    {
+      "type": "features",
+      "target": "character:ashura-doji"
+    },
+    {
+      "type": "features",
+      "target": "character:ocho",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:monkey-d-luffy",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:carrot",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:concelot",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    }
+  ],
   "slug_history": [
     "episode-959"
   ]

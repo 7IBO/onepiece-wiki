@@ -15,6 +15,32 @@
     {
       "type": "part-of-arc",
       "target": "arc:sabaody-archipelago"
+    },
+    {
+      "type": "features",
+      "target": "character:monkey-d-luffy"
+    },
+    {
+      "type": "features",
+      "target": "character:camie"
+    },
+    {
+      "type": "features",
+      "target": "character:crocus",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:anjo",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:borsalino"
     }
   ],
   "slug_history": [

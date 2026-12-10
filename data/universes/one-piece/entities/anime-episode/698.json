@@ -11,7 +11,39 @@
       "value_key": "anime-episode.698.title"
     }
   },
-  "relations": [],
+  "relations": [
+    {
+      "type": "features",
+      "target": "character:bartolomeo"
+    },
+    {
+      "type": "features",
+      "target": "character:cavendish"
+    },
+    {
+      "type": "features",
+      "target": "character:monkey-d-luffy"
+    },
+    {
+      "type": "features",
+      "target": "character:bellamy"
+    },
+    {
+      "type": "features",
+      "target": "character:bastille",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:qing-jiao-chin-jao"
+    },
+    {
+      "type": "features",
+      "target": "character:baby-5"
+    }
+  ],
   "slug_history": [
     "episode-698"
   ]

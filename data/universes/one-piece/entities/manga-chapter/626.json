@@ -34,6 +34,21 @@
     {
       "type": "adapted-by",
       "target": "anime-episode:14"
+    },
+    {
+      "type": "features",
+      "target": "character:aladdin"
+    },
+    {
+      "type": "features",
+      "target": "character:camie"
+    },
+    {
+      "type": "features",
+      "target": "character:patty",
+      "qualifiers": {
+        "appearance_type": "cover_story"
+      }
     }
   ],
   "slug_history": [

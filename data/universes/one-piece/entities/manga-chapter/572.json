@@ -30,6 +30,30 @@
     {
       "type": "adapted-by",
       "target": "anime-episode:481"
+    },
+    {
+      "type": "features",
+      "target": "character:blamenco"
+    },
+    {
+      "type": "features",
+      "target": "character:blenheim"
+    },
+    {
+      "type": "features",
+      "target": "character:atmos"
+    },
+    {
+      "type": "features",
+      "target": "character:andre"
+    },
+    {
+      "type": "features",
+      "target": "character:a-o"
+    },
+    {
+      "type": "features",
+      "target": "character:monkey-d-luffy"
     }
   ],
   "slug_history": [

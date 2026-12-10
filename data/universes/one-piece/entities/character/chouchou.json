@@ -38,5 +38,10 @@
       "value": "11-22"
     }
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "resides-in",
+      "target": "location:orange-town"
+    }
+  ]
 }

@@ -34,6 +34,104 @@
     {
       "type": "adapted-by",
       "target": "anime-episode:835"
+    },
+    {
+      "type": "features",
+      "target": "character:monkey-d-luffy"
+    },
+    {
+      "type": "features",
+      "target": "character:capone-bege"
+    },
+    {
+      "type": "features",
+      "target": "character:cavendish",
+      "qualifiers": {
+        "appearance_type": "cover_story"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:charlotte-katakuri"
+    },
+    {
+      "type": "features",
+      "target": "character:charlotte-smoothie"
+    },
+    {
+      "type": "features",
+      "target": "character:charlotte-perospero-charlotte-perosperaw"
+    },
+    {
+      "type": "features",
+      "target": "character:charlotte-daifuku"
+    },
+    {
+      "type": "features",
+      "target": "character:charlotte-bassquarte"
+    },
+    {
+      "type": "features",
+      "target": "character:charlotte-noisette"
+    },
+    {
+      "type": "features",
+      "target": "character:charlotte-laurin"
+    },
+    {
+      "type": "features",
+      "target": "character:charlotte-montd-or"
+    },
+    {
+      "type": "features",
+      "target": "character:charlotte-saintmarc"
+    },
+    {
+      "type": "features",
+      "target": "character:charlotte-dacquoise"
+    },
+    {
+      "type": "features",
+      "target": "character:charlotte-mobile"
+    },
+    {
+      "type": "features",
+      "target": "character:charlotte-effiler"
+    },
+    {
+      "type": "features",
+      "target": "character:charlotte-brulee"
+    },
+    {
+      "type": "features",
+      "target": "character:charlotte-mash"
+    },
+    {
+      "type": "features",
+      "target": "character:charlotte-cornstarch"
+    },
+    {
+      "type": "features",
+      "target": "character:charlotte-cinnamon"
+    },
+    {
+      "type": "features",
+      "target": "character:charlotte-galette"
+    },
+    {
+      "type": "features",
+      "target": "character:charlotte-basans"
+    },
+    {
+      "type": "features",
+      "target": "character:carrot"
+    },
+    {
+      "type": "features",
+      "target": "character:carmel",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
     }
   ],
   "slug_history": [

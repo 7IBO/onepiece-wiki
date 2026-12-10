@@ -11,7 +11,12 @@
       "value_key": "anime-episode.590.title"
     }
   },
-  "relations": [],
+  "relations": [
+    {
+      "type": "features",
+      "target": "character:monkey-d-luffy"
+    }
+  ],
   "slug_history": [
     "episode-590"
   ]

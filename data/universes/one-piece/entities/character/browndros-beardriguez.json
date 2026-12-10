@@ -48,5 +48,13 @@
       "value": "S"
     }
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "crew:brownbeard-pirates",
+      "qualifiers": {
+        "since": "manga-chapter:674"
+      }
+    }
+  ]
 }

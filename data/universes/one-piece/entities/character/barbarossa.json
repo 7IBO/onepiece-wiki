@@ -27,5 +27,13 @@
       }
     ]
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "crew:barbar-pirates",
+      "qualifiers": {
+        "since": "anime-episode:97"
+      }
+    }
+  ]
 }

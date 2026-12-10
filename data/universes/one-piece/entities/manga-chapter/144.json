@@ -30,6 +30,10 @@
     {
       "type": "adapted-by",
       "target": "anime-episode:86"
+    },
+    {
+      "type": "features",
+      "target": "character:dalton"
     }
   ],
   "slug_history": [

@@ -45,9 +45,9 @@ const STRINGS = {
   backHome: { en: 'Back to the wiki', fr: 'Retour au wiki' },
   footerNote: {
     en:
-      'Community-built, versioned by in-universe progression. One Piece © Eiichiro Oda / Shueisha.',
+      'Community-built, versioned by in-universe progression. One Piece © Eiichiro Oda / Shueisha, Toei Animation.',
     fr:
-      'Construit par la communauté, versionné par progression dans l’œuvre. One Piece © Eiichiro Oda / Shueisha.',
+      'Construit par la communauté, versionné par progression dans l’œuvre. One Piece © Eiichiro Oda / Shueisha, Toei Animation.',
   },
   languageLabel: { en: 'Language', fr: 'Langue' },
 
@@ -164,6 +164,7 @@ const STRINGS = {
   contributeHistory: { en: 'History', fr: 'Historique' },
   footerContribute: { en: 'Contribute', fr: 'Contribuer' },
   footerSupport: { en: 'Support', fr: 'Soutenir' },
+  footerLegal: { en: 'Legal notice', fr: 'Mentions légales' },
 
   // v6 "La Gazette" additions (append-only)
   members: { en: 'Members', fr: 'Membres' },

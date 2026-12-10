@@ -34,6 +34,21 @@
     {
       "type": "adapted-by",
       "target": "anime-episode:926"
+    },
+    {
+      "type": "features",
+      "target": "character:absalom",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:chome"
+    },
+    {
+      "type": "features",
+      "target": "character:bishamon"
     }
   ],
   "slug_history": [

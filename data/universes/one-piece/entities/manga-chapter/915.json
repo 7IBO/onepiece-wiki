@@ -38,6 +38,21 @@
     {
       "type": "adapted-by",
       "target": "anime-episode:902"
+    },
+    {
+      "type": "features",
+      "target": "character:monkey-d-luffy"
+    },
+    {
+      "type": "features",
+      "target": "character:atagoyama"
+    },
+    {
+      "type": "features",
+      "target": "character:bellamy",
+      "qualifiers": {
+        "appearance_type": "cover_story"
+      }
     }
   ],
   "slug_history": [

@@ -38,6 +38,22 @@
     {
       "type": "adapted-by",
       "target": "anime-episode:464"
+    },
+    {
+      "type": "features",
+      "target": "character:blamenco"
+    },
+    {
+      "type": "features",
+      "target": "character:borsalino"
+    },
+    {
+      "type": "features",
+      "target": "character:dalmation"
+    },
+    {
+      "type": "features",
+      "target": "character:brannew"
     }
   ],
   "slug_history": [

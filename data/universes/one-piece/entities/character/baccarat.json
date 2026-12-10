@@ -19,5 +19,10 @@
       }
     ]
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "ate-fruit",
+      "target": "devil-fruit:raki-raki-no-mi"
+    }
+  ]
 }

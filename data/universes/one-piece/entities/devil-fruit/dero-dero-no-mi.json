@@ -17,5 +17,10 @@
       }
     ]
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "held-by",
+      "target": "character:artur-bacca"
+    }
+  ]
 }

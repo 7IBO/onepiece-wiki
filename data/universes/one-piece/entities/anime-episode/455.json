@@ -11,7 +11,20 @@
       "value_key": "anime-episode.455.title"
     }
   },
-  "relations": [],
+  "relations": [
+    {
+      "type": "features",
+      "target": "character:warden"
+    },
+    {
+      "type": "features",
+      "target": "character:bunny-joe"
+    },
+    {
+      "type": "features",
+      "target": "character:monkey-d-luffy"
+    }
+  ],
   "slug_history": [
     "episode-455"
   ]

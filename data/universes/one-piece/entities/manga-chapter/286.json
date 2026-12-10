@@ -34,6 +34,18 @@
     {
       "type": "adapted-by",
       "target": "anime-episode:187"
+    },
+    {
+      "type": "features",
+      "target": "character:monkey-d-luffy"
+    },
+    {
+      "type": "features",
+      "target": "character:aisa"
+    },
+    {
+      "type": "features",
+      "target": "character:amazon"
     }
   ],
   "slug_history": [

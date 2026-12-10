@@ -11,7 +11,16 @@
       "value_key": "anime-episode.961.title"
     }
   },
-  "relations": [],
+  "relations": [
+    {
+      "type": "features",
+      "target": "character:banzaburo"
+    },
+    {
+      "type": "features",
+      "target": "character:ashura-doji"
+    }
+  ],
   "slug_history": [
     "episode-961"
   ]

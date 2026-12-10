@@ -494,11 +494,17 @@ describe.skipIf(!hasArtifact)('reader view models (real artifact)', () => {
     expect(ribbon.every((item) => item.image === null && item.context === null)).toBe(true);
   });
 
-  test('appearances stay empty until appearance edges exist', async () => {
-    // The corpus has no chapter/episode → character `features` edges
-    // yet (a known data gap): the module must simply not render.
+  test('appearances come from the features edges, cut at the cursor', async () => {
+    // Chapters and episodes carry `features` edges since the appearance
+    // harvest: a character lists where it appears, and a reader at
+    // chapter 95 sees no chapter past it.
     const luffy = await entity('character', 'monkey-d-luffy');
-    expect(luffy.appearances).toEqual([]);
+    const chapters = luffy.appearances.find((g) => g.type === 'manga-chapter');
+    expect(chapters?.count ?? 0).toBeGreaterThan(900);
+    const early = await entity('character', 'monkey-d-luffy', 'en', cursor(95));
+    const earlyChapters = early.appearances.find((g) => g.type === 'manga-chapter');
+    expect(earlyChapters?.count ?? 0).toBeGreaterThan(0);
+    expect(earlyChapters?.items.every((item) => (item.number ?? 0) <= 95)).toBe(true);
     // …and a container's contents are NOT mistaken for appearances.
     const volume = await entity('volume', '1');
     expect(volume.appearances).toEqual([]);

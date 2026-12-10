@@ -15,6 +15,18 @@
     {
       "type": "part-of-arc",
       "target": "arc:reverse-mountain"
+    },
+    {
+      "type": "features",
+      "target": "character:monkey-d-luffy"
+    },
+    {
+      "type": "features",
+      "target": "character:crocus"
+    },
+    {
+      "type": "features",
+      "target": "character:mr-9"
     }
   ],
   "slug_history": [
