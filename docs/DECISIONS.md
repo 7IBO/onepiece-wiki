@@ -8222,6 +8222,78 @@ publique, et le dashboard n'est pas touché.
   sont pas concernés : c'est ADR-123, et le masquage des sorties
   récentes, qui les couvrent.
 
+## ADR-135 : Le CDN garde l'accueil sans cookie, et rien d'autre
+
+**Date**: 2026-12-01, revue le 2026-12-09
+
+**Context**: Chaque page publique lit `web_locale`, `web_progress` et
+`web_progress_seen` dans `__root.tsx`. Vercel ne peut donc rien garder
+(`public, max-age=0`, `X-Vercel-Cache: MISS`) : l'accueil se rend à
+chaque visite, depuis `iad1`. Relevé du 27/11 : LCP 2,58 s
+sur téléphone pour un budget de 2,5 s (`code/perfs.md` du socle).
+
+Revue du 09/12 : depuis le 30/09/2026, le CDN de Vercel ne garde plus
+une réponse dont le `Vary` nomme `Cookie`, et sa clé de cache ignore
+les cookies (doc Vercel « CDN Cache », critères de mise en cache). La
+version du 01/12 (`Vary: Cookie, Accept-Language`) aurait répondu MISS
+à chaque visite.
+
+**Options**:
+
+- A : rendre toutes les pages sans cookie et calculer la partie
+  personnelle côté client. Rejetée pour les fiches : sans cookie, une
+  fiche n'est pas filtrée, et la copie partagée montrerait un spoiler
+  avant le rechargement. C'est une refonte, pas une correction.
+- B : partager toute page sans cookie. Rejetée pour la même raison.
+- C : partager l'accueil sans cookie, `Vary: Cookie, Accept-Language`.
+  Choix du 01/12, devenu impossible : Vercel ne la garde pas.
+- D : **partager l'accueil sans cookie, `Vary: Accept-Language`
+  seulement**. Un lecteur qui a des cookies peut recevoir cette copie ;
+  après l'hydratation, le navigateur compare ce que la page a reçu à
+  ses propres cookies et recharge les données de la route s'ils
+  diffèrent.
+- E : une règle de routage Vercel qui envoie les requêtes avec cookie
+  ailleurs. Rejetée : de la configuration de déploiement qui ne se
+  vérifie qu'en production, une prévisualisation protégée portant
+  toujours un cookie.
+
+**Choice**: D.
+
+**Rationale**: La copie partagée ne porte que ce que tout lecteur
+peut voir : titres des sorties masqués, aucun compte, aucune tuile de
+type (comptés sans curseur, ils diraient à un lecteur au chapitre 100
+qu'il en existe 1193). Un lecteur qui la reçoit voit donc moins que sa
+position, jamais plus, pendant les 200 ms du rechargement (mesure
+locale). C'est la page de tout nouveau visiteur, celle que mesurent
+Lighthouse et les moteurs : son contenu principal sort du cache, les
+comptes arrivent après l'hydratation.
+
+**Consequences**:
+
+- La règle vit dans `apps/web/server/cache-policy.ts`, appliquée par
+  le middleware de requête de `src/start.ts`. « Pas d'en-tête Cookie du
+  tout » plutôt que « aucun de nos trois cookies » : un cookie ajouté
+  plus tard ne peut pas s'y glisser par oubli. Une requête avec cookie
+  reste `private, no-cache` quand elle atteint la fonction.
+- Ce que la copie retire vit dans `apps/web/server/shared-home.ts` :
+  un rendu de document sans aucun cookie perd ses comptes et ses
+  types, et la page d'accueil les recharge après l'hydratation. Un
+  test vérifie que la copie ne montre à un lecteur au chapitre 1
+  aucune sortie que sa propre page cacherait.
+- La comparaison vit dans `src/lib/chrome-sync.ts`, appelée une fois
+  par `__root.tsx`. Elle ne compare que ce qu'un cookie décide : sans
+  cookie de langue, la langue du serveur reste.
+- Le lecteur qui a une position voit l'accueil protégé puis le sien :
+  un changement visible, dans le sens sûr. Thibault peut rouvrir ce
+  choix.
+- Le contenu ne change qu'au build, et Vercel jette le cache d'un
+  déploiement avec lui : un jour de `s-maxage` ne sert jamais une
+  donnée périmée d'un build à l'autre.
+- Le HIT ne se vérifie qu'en production : une prévisualisation
+  protégée envoie toujours le cookie de Vercel, donc toujours
+  `private` (`WEB_APP.md`, « Cache »).
+- Les fiches restent rendues à chaque visite.
+
 ## ADR-136: The shared checks of 7IBO/socle run in the one CI job
 
 **Date**: 2026-12-01
