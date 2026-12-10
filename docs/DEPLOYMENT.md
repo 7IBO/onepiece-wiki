@@ -147,7 +147,7 @@ l'artefact là où la résolution le cherche déjà.
 
 ## 5. Fermé aux moteurs jusqu'au lancement
 
-Tranché le 10/12 (THI-2833), Thibault peut le rouvrir : un site pas fini
+Tranché le 10/12, Thibault peut le rouvrir : un site pas fini
 n'est pas indexé. Les deux projets Vercel (`apps/web` et
 `apps/dashboard`) le disent de la même façon, dans le code :
 

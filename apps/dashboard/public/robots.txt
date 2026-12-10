@@ -1,4 +1,4 @@
-# Pre-launch (THI-2833): crawling stays open so robots can read the
+# Pre-launch: crawling stays open so robots can read the
 # X-Robots-Tag: noindex, nofollow header every response carries.
 # No sitemap until launch.
 User-agent: *
