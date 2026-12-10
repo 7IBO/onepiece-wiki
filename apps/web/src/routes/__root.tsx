@@ -234,6 +234,12 @@ function RootLayout(): ReactElement {
           >
             {t(locale, 'footerSupport')}
           </a>
+          <Link
+            to='/legal'
+            className='font-medium text-muted transition-colors duration-150 hover:text-fg'
+          >
+            {t(locale, 'footerLegal')}
+          </Link>
           <span className='min-w-56 flex-1 text-faint sm:text-right'>
             {t(locale, 'footerNote')}
           </span>

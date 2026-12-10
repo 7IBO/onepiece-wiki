@@ -619,6 +619,11 @@ against the catalogue server-side (unknown → not-found flow). The
 production domain (`one-piece.wiki`) is deploy configuration owned by
 the maintainer: the app only assumes root-relative paths.
 
+Two fixed pages sit beside them: `/search` (§ Search) and `/legal`, the
+legal notice (`src/routes/legal.tsx`, its text in both locales in
+`src/lib/legal.ts`), linked from every footer. A static segment wins
+over `$type`, so no entity type may be named `search` or `legal`.
+
 ## Image treatment (2026-08-09: "moins IA")
 
 One shared image component renders EVERY image in the app
