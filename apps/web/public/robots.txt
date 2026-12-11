@@ -1,0 +1,5 @@
+# Pre-launch: crawling stays open so robots can read the
+# X-Robots-Tag: noindex, nofollow header every response carries.
+# No sitemap until launch.
+User-agent: *
+Allow: /

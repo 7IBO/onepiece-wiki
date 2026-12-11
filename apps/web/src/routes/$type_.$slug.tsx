@@ -7,10 +7,8 @@
  * contents ledger, cast, gallery, appearances, leftover connections —
  * arranged by a per-type layout (`lib/entity-layout.ts`) into bands:
  * a lead module at full width, a wide main column beside a narrow
- * aside (on either edge), and a balanced masonry for everything small.
- * That masonry is the answer to the maintainer's complaint: a column
- * of one-item sections used to leave half the screen empty, and now
- * small modules pack side by side while big ones span.
+ * aside (on either edge), and a balanced masonry where small modules
+ * pack side by side while big ones span.
  *
  * Two rules hold whatever the type:
  * - **No data can be dropped** (ADR-091/105): `bandsFor()` appends a
@@ -44,6 +42,7 @@ import {
   type GatedEntityView,
   type ImageView,
   type InfoboxRelationRowView,
+  isSlug,
   type LabelledValue,
   type MemberRowView,
   type PropertyEntryView,
@@ -92,6 +91,7 @@ export const Route = createFileRoute('/$type_/$slug')({
   validateSearch: validateScopeSearch,
   loaderDeps: ({ search }) => ({ scope: search.scope ?? null }),
   loader: async ({ context, params, deps }) => {
+    if (!isSlug(params.type) || !isSlug(params.slug)) throw notFound();
     const view = await fetchEntity({
       data: {
         locale: context.locale,
