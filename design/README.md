@@ -5,12 +5,12 @@ Chaque `*.dc.html` est une **planche** autonome : même page (personnage
 `character:luffy`), mêmes données réelles du corpus, même police
 (Archivo). Seules la couleur et la mise en page changent.
 
-| Planche               | Direction       | Fond      | Accent                 |
-| --------------------- | --------------- | --------- | ---------------------- |
-| `Main.dc.html`        | A — Dossier     | `#0e1013` | vermillon `#e0553f`    |
-| `Galerie.dc.html`     | B — Galerie     | `#08090b` | issu de l'illustration |
-| `Chronologie.dc.html` | C — Chronologie | `#0b1622` | paille `#e8c15a`       |
-| `Console.dc.html`     | D — Console     | `#08090c` | cyan + vermillon       |
+| Planche               | Direction      | Fond      | Accent                 |
+| --------------------- | -------------- | --------- | ---------------------- |
+| `Main.dc.html`        | A: Dossier     | `#0e1013` | vermillon `#e0553f`    |
+| `Galerie.dc.html`     | B: Galerie     | `#08090b` | issu de l'illustration |
+| `Chronologie.dc.html` | C: Chronologie | `#0b1622` | paille `#e8c15a`       |
+| `Console.dc.html`     | D: Console     | `#08090c` | cyan + vermillon       |
 
 `canvas.json` place les quatre planches en 2×2 et porte les notes
 (motivation et risque de chaque direction).
@@ -24,10 +24,10 @@ par `apps/web`. Elles servent à trancher une direction avant de
 l'implémenter proprement, avec les règles habituelles (couleurs en
 custom properties, aucun nom de propriété codé en dur).
 
-## `v2/` — la direction retenue, sur quatre types d'entités
+## `v2/` : la direction retenue, sur quatre types d'entités
 
 Arbitrage du mainteneur sur le premier canevas : **châssis D** (grille de
-panneaux), **idée de C** conservée, **onglets** validés, et une exigence —
+panneaux), **idée de C** conservée, **onglets** validés, et une exigence,
 « page entière à chaque fois », avec des layouts adaptés par type
 d'entité.
 
@@ -35,7 +35,7 @@ La fusion tient en trois décisions :
 
 1. **La chronologie devient un type de panneau, pas une page.** Si elle
    est une page, elle sert un type d'entité. Si elle est un panneau,
-   elle apparaît partout où une propriété a un historique — et le
+   elle apparaît partout où une propriété a un historique, et le
    différenciateur du projet est visible sur toutes les pages.
 2. **Le bandeau de B est conservé à hauteur réduite** (258 px) : une
    zone chaude par page, le reste sobre.
@@ -52,7 +52,7 @@ La fusion tient en trois décisions :
 | `Mineur.dc.html`   | entité pauvre   | le vrai test de « page entière à chaque fois »           |
 | `Mobile.dc.html`   | mobile 390 px   | même grammaire, une colonne                              |
 
-### Rôles de couleur — trois, jamais mélangés
+### Rôles de couleur : trois, jamais mélangés
 
 | Rôle                          | Valeur    | Usage                |
 | ----------------------------- | --------- | -------------------- |
@@ -67,7 +67,7 @@ Fond `#0a0b0e`, panneaux `#101217`, bordures `#1e222a`.
 Ce qui remplit une page, ce sont des vues **dérivées** des mêmes
 données : densité d'apparitions, arêtes entrantes, chronologies,
 adaptations manga↔anime, et le décompte de ce qui est masqué par la
-progression. Un panneau sans données **disparaît** — il ne s'affiche
+progression. Un panneau sans données **disparaît** : il ne s'affiche
 jamais vide. C'est ce qui avait tué les v5 à v7.
 
 ### Compter ce qui est caché est un spoiler
@@ -82,7 +82,7 @@ graphique de densité trahit de la même façon le nombre d'arcs restants.
 
 **Règle : l'absence doit être invisible, jamais dénombrée.** On peut dire
 _que_ la page est celle qui existait à la position de lecture. On ne dit
-jamais _combien_ il y a derrière — ni en compteur, ni en tuile
+jamais _combien_ il y a derrière : ni en compteur, ni en tuile
 pointillée, ni en barre grisée.
 
 Elle vaut pour toute la surface publique : compteurs d'onglets, totaux de
@@ -106,7 +106,7 @@ entière à chaque fois » n'est pas Luffy, c'est un personnage à quatre
 apparitions. Réponse : **moins de données ne veut pas dire plus de
 panneaux, mais des panneaux plus grands**. Les quatre apparitions passent
 en grandes cartes au lieu d'être résumées, les arêtes entrantes portent
-la page — une entité peu documentée est presque toujours bien reliée — et
+la page (une entité peu documentée est presque toujours bien reliée) et
 contribuer devient l'objet principal, avec les champs manquants
 **nommés** plutôt que devinés. Les onglets suivent le contenu : trois
 ici, sept sur la page personnage.
@@ -128,7 +128,7 @@ Analyse faite en lisant les schémas, pas de mémoire. La conclusion tient
 en une phrase : **presque tout existe déjà**, et les deux manques réels
 sont petits mais nets.
 
-### Déjà supporté — rien à faire
+### Déjà supporté : rien à faire
 
 | Ce que la maquette montre                            | Ce qui le porte                                                                          |
 | ---------------------------------------------------- | ---------------------------------------------------------------------------------------- |
@@ -150,7 +150,7 @@ Ce qui reste à faire pour ces lignes est **du build, pas du schéma** :
 - **Adaptation manga ↔ anime** : arête `adapted-by`, déjà là ; il faut
   la remonter dans la vue.
 
-### Manque n° 1 — la précision de `since` (le cas Rocks)
+### Manque n° 1 : la précision de `since` (le cas Rocks)
 
 `member-of.since` est **obligatoire** et vaut un `source_ref`. Quand on
 sait seulement qu'un personnage **était présent** au chapitre N sans
@@ -167,16 +167,16 @@ temporelle.
 Piste : un qualificateur de précision sur `since` (`exact` par défaut,
 `at_latest` sinon) plutôt qu'un second champ, pour que toutes les
 propriétés historisées en profitent d'un coup et pas seulement
-`member-of`. **Demande un ADR** — c'est le contrat des quatre axes qui
+`member-of`. **Demande un ADR** : c'est le contrat des quatre axes qui
 bouge.
 
-### Manque n° 2 — « cette information n'existe pas dans l'œuvre »
+### Manque n° 2: « cette information n'existe pas dans l'œuvre »
 
 Le panneau de contribution de la page pauvre nomme les propriétés
 attendues qui n'ont pas de valeur. Sans marqueur d'absence délibérée, il
 réclamera éternellement la date de naissance d'un bandit qu'Oda n'a
 jamais datée, et un contributeur finira par inventer une valeur pour
-faire taire l'alerte — le pire résultat possible pour un wiki.
+faire taire l'alerte : le pire résultat possible pour un wiki.
 
 Il faut pouvoir écrire « connu comme inexistant », distinct de « pas
 encore renseigné ». Ce n'est pas un `epistemic_status` : celui-ci
@@ -195,20 +195,20 @@ au vermillon les valeurs courantes.
 
 Corrigé, et dans le sens de la préférence du mainteneur :
 
-| Rôle                     | Couleur             | Où                                                  |
-| ------------------------ | ------------------- | --------------------------------------------------- |
-| Vrai pour toi maintenant | or `#e8c15a`        | valeur actuelle, onglet actif, position de lecture  |
-| Rupture                  | vermillon `#e0553f` | retcon, mort, contradiction — rare par construction |
-| Identité de l'entité     | teinte par entité   | ambiance du bandeau, déjà en place                  |
-| Liens                    | `#9fb8d0`           | partout, donc calmes                                |
+| Rôle                     | Couleur             | Où                                                 |
+| ------------------------ | ------------------- | -------------------------------------------------- |
+| Vrai pour toi maintenant | or `#e8c15a`        | valeur actuelle, onglet actif, position de lecture |
+| Rupture                  | vermillon `#e0553f` | retcon, mort, contradiction: rare par construction |
+| Identité de l'entité     | teinte par entité   | ambiance du bandeau, déjà en place                 |
+| Liens                    | `#9fb8d0`           | partout, donc calmes                               |
 
 L'or est désormais la couleur la plus vue, ce qui est cohérent : c'est
 celle qui a été validée.
 
 ### Les ratios, alignés sur le code
 
-`apps/web/src/lib/image-ratio.ts` définit cinq classes — portrait 3:4,
-cover 2:3, square 1:1, plate 16:9, banner 21:9 — dérivées **d'abord des
+`apps/web/src/lib/image-ratio.ts` définit cinq classes : portrait 3:4,
+cover 2:3, square 1:1, plate 16:9, banner 21:9 : dérivées **d'abord des
 pixels de l'image**, ensuite du rôle de l'arête `depicted-by`. Le
 canevas inventait des hauteurs arbitraires (92, 84, 82, 148, 76 px).
 
@@ -219,7 +219,7 @@ en hauteur fixe.
 
 Corollaire visible sur la page pauvre : ses quatre apparitions mélangent
 deux chapitres en 2:3 et deux épisodes en 16:9, alignés en haut, de
-hauteurs différentes. C'est volontaire — recadrer un plan 16:9 en
+hauteurs différentes. C'est volontaire : recadrer un plan 16:9 en
 portrait n'en fait pas un portrait, ça en fait un plan mutilé, ce que le
 commentaire d'en-tête de `image-ratio.ts` dit déjà mot pour mot.
 
@@ -234,7 +234,7 @@ et voir la liste renseigne sur ce qui reste. Chercher par personnage ou
 par événement est pire encore.
 
 La réponse retenue est une **recherche dichotomique sur des nombres
-nus** : « As-tu déjà lu le chapitre 512 ? » — Oui / Non / Je ne sais
+nus** : « As-tu déjà lu le chapitre 512 ? », Oui / Non / Je ne sais
 plus. Chaque réponse divise l'intervalle par deux ; une dizaine de
 questions couvrent les 1 145 chapitres. **Aucune question ne peut rien
 révéler**, puisque rien n'y est nommé : ni titre, ni image, ni
@@ -243,7 +243,7 @@ de bloquer.
 
 Le dialogue garde trois entrées, de la plus rapide à la plus sûre :
 
-1. **Le curseur direct**, pour qui connaît son numéro — champ + réglette
+1. **Le curseur direct**, pour qui connaît son numéro : champ + réglette
    sur toute la série.
 2. **Les questions guidées**, pour qui ne le connaît pas.
 3. **Les préréglages en un clic** : « Je débute », « J'ai fini l'anime
@@ -257,24 +257,24 @@ sache où on en est sans avoir à faire confiance à l'algorithme.
 
 Ce dialogue remplace le panneau à deux champs numériques actuel
 (`apps/web/src/components/ProgressControl.tsx`), qui suppose que le
-lecteur connaît son numéro — c'est-à-dire précisément l'hypothèse que
+lecteur connaît son numéro : c'est-à-dire précisément l'hypothèse que
 cette demande invalide.
 
 ### Deux versions abandonnées avant celle-ci
 
-**La recherche dichotomique sur des numéros** — « As-tu lu le chapitre
-512 ? », dix fois — était spoiler-proof et inutilisable. Deux défauts
+**La recherche dichotomique sur des numéros** : « As-tu lu le chapitre
+512 ? », dix fois : était spoiler-proof et inutilisable. Deux défauts
 rédhibitoires : une dizaine de clics **au moment le plus critique du
 parcours**, celui où un visiteur décide de rester ou de partir ; et
 surtout une question **à laquelle personne ne sait répondre**. On ne
 retient pas un numéro de chapitre. On retient un arc : « j'ai fini
 Marineford », « je suis dans Wano ».
 
-Elle optimisait donc la sûreté anti-spoil au prix de l'utilisabilité —
+Elle optimisait donc la sûreté anti-spoil au prix de l'utilisabilité,
 un mauvais échange, puisqu'un réglage que personne ne termine ne protège
 personne.
 
-**La version en boîtes imbriquées** — cinq défauts cumulés : quatre
+**La version en boîtes imbriquées**, cinq défauts cumulés : quatre
 conteneurs empilés dans un conteneur ; deux surfaces accentuées en
 concurrence (fond jaune + bordure dorée contre le bouton doré) ; cinq
 formes de contrôle pour un seul dialogue ; des marges toutes
@@ -288,8 +288,8 @@ groupée par saga, chacun avec sa plage de chapitres. **Un clic.** Puis
 une réglette facultative à l'intérieur de l'arc choisi, pour qui veut
 être précis au chapitre près.
 
-Les **noms d'arcs ne sont pas des spoilers** : ce sont des noms de lieux
-— Alabasta, Dressrosa, Wano — imprimés sur les jaquettes de volumes et
+Les **noms d'arcs ne sont pas des spoilers** : ce sont des noms de lieux,
+Alabasta, Dressrosa, Wano : imprimés sur les jaquettes de volumes et
 listés dans les menus de toutes les plateformes de diffusion. C'est de
 la métadonnée de publication, au même titre que « 1 145 chapitres
 parus », pas du contenu narratif. Les **titres de chapitres**, eux, en
@@ -298,7 +298,7 @@ dialogue.
 
 Réserve assumée : quelques arcs portent le nom d'un lieu devenu célèbre
 pour ce qui s'y passe. Le regroupement par saga limite naturellement
-l'exposition — on parcourt sa propre saga, pas la liste entière — et
+l'exposition (on parcourt sa propre saga, pas la liste entière) et
 aucun résumé d'arc n'est affiché, seulement des noms et des plages.
 
 Côté forme : **un seul cadre**, des filets horizontaux au lieu de boîtes
@@ -320,11 +320,11 @@ forme qui tienne 342 chapitres **et** 1 062 épisodes sur la même page.
 repos, or plein `#e8c15a` au survol.
 
 **Le vermillon ne subsiste que sur la rétroactivité.** Les valeurs qui
-basculent dans un chapitre — « Gear Fifth · débloquée » — ne sont pas
+basculent dans un chapitre (« Gear Fifth · débloquée ») ne sont pas
 des alertes : ce sont les nouvelles valeurs vraies à cette position.
 Elles passent en or comme partout ailleurs. Il ne reste **trois
 occurrences de vermillon dans tout le canevas**, toutes sur la page du
-fruit, là où un nom a été corrigé rétroactivement — le seul cas où une
+fruit, là où un nom a été corrigé rétroactivement : le seul cas où une
 donnée contredit ce qu'elle affirmait avant.
 
 **Les portraits d'équipage rétrécissent** à 158 px de large. La grille
@@ -332,7 +332,7 @@ en cinq colonnes pleine largeur donnait des cartes de 256 px, hors de
 proportion avec le reste de la page.
 
 **Les apparitions passent en liste.** En grille, un chapitre en 2:3 et
-un épisode en 16:9 ne peuvent pas avoir la même taille — c'était visible
+un épisode en 16:9 ne peuvent pas avoir la même taille : c'était visible
 et désagréable. En liste, la vignette **garde son ratio d'origine mais
 toutes ont la même hauteur** : un chapitre fait 27 px de large, un
 épisode 78 px, et les lignes s'alignent quand même. Rien n'est déformé,
@@ -348,17 +348,17 @@ style wiki mais bien style page d'accueil de l'univers One Piece ».
 
 La différence tient à ce sur quoi la page **ouvre**. Un wiki ouvre sur
 une barre de recherche : il attend une question. Une page d'univers
-ouvre sur **ta position** — « Reprends là où tu t'es arrêté », le
+ouvre sur **ta position** : « Reprends là où tu t'es arrêté », le
 chapitre suivant, l'état de ta lecture. Le site sait déjà où tu en es ;
 s'en servir est ce qui le distingue d'un index.
 
 Trois modules sont personnalisés par la progression, et **aucun ne prend
 de risque** :
 
-- **Ce que tu viens de croiser** — les entités des cinq derniers
+- **Ce que tu viens de croiser** : les entités des cinq derniers
   chapitres lus. Entièrement personnalisé, entièrement dans le passé.
-- **Ta lecture** — manga, anime, arc en cours.
-- **La reprise** — un bouton vers le chapitre suivant.
+- **Ta lecture**: manga, anime, arc en cours.
+- **La reprise** : un bouton vers le chapitre suivant.
 
 Puis l'exploration par type (huit tuiles avec leurs comptes), la
 communauté, et la contribution.
@@ -376,11 +376,11 @@ est explicite, local, et jamais par défaut.
 ## Les listes à facettes
 
 `Liste.dc.html`. Bandeau plus bas et sans illustration : c'est une
-liste, pas une entité — la hiérarchie visuelle doit le dire avant qu'on
+liste, pas une entité : la hiérarchie visuelle doit le dire avant qu'on
 lise le titre.
 
 **Les filtres viennent du schéma.** Une facette par propriété énumérée
-du type — équipage, statut, fruit du démon, arc de première apparition —
+du type : équipage, statut, fruit du démon, arc de première apparition,
 jamais une liste écrite à la main. Un nouveau type de donnée crée donc
 ses filtres tout seul, ce qui est la contrepartie directe de la règle
 « aucun nom de propriété codé en dur » (`CLAUDE.md`).
@@ -403,7 +403,7 @@ personne.
 inutile. On ouvre pour taper.
 
 **Les résultats sont groupés par type**, chacun avec sa vignette au bon
-ratio et **une donnée qui le distingue** — le capitaine pour un
+ratio et **une donnée qui le distingue** : le capitaine pour un
 personnage, le porteur pour un fruit, l'arc pour un chapitre. Un nom
 seul ne permet pas de choisir entre deux homonymes, et One Piece en est
 plein.
@@ -411,18 +411,18 @@ plein.
 Les trois cartes du bas montrent ce que la recherche sait faire **en
 situation plutôt qu'en promesse** :
 
-- **faute de frappe** — « gomo gmu » n'a aucune correspondance exacte,
+- **faute de frappe**: « gomo gmu » n'a aucune correspondance exacte,
   on propose « gomu gomu » ;
-- **multilingue** — « ゴムゴム » trouve le fruit, parce que les noms
+- **multilingue** : « ゴムゴム » trouve le fruit, parce que les noms
   japonais et romanisés sont indexés (ADR-095) alors que l'affichage
   reste dans la langue du lecteur ;
-- **échec honnête** — « joyboy » ne renvoie rien, et la page dit les
+- **échec honnête** : « joyboy » ne renvoie rien, et la page dit les
   deux raisons possibles sans trancher : orthographe, ou au-delà de la
   progression.
 
 Cette dernière formulation est délibérée. Dire « 3 résultats masqués »
 révélerait qu'il y a quelque chose à trouver. Dire « ou cela se trouve
-au-delà de ta progression » couvre le cas sans rien confirmer — c'est
+au-delà de ta progression » couvre le cas sans rien confirmer : c'est
 d'ailleurs déjà la chaîne présente dans `lib/chrome.ts`.
 
 Le pied de la palette rappelle « Limité à ta progression », **sans

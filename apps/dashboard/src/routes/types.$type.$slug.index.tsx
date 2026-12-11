@@ -297,7 +297,7 @@ function EntityEditComponent(): ReactElement {
           if (result.pr.noOp) {
             // Resolved content matched on disk — server didn't open
             // a PR / didn't push a commit. Without this branch the
-            // toast would say "PR #0 opened" which is misleading.
+            // toast would announce a pull request numbered zero.
             toast.info(t('toastNoOp'));
             return;
           }

@@ -7,7 +7,7 @@ this file is the current status + the open threads.
 
 > **DIRECTIVE MAINTENEUR (2026-08-08, valable jusqu'à révocation
 > explicite)** : le projet est en BÊTA avec 0 utilisateur. Aucune
-> dépendance externe à préserver — la priorité absolue est la base la
+> dépendance externe à préserver : la priorité absolue est la base la
 > plus solide possible, même au prix de très grosses migrations,
 > refontes ou refactors complets. Ne pas ajouter de couches de
 > compatibilité/dépréciation pour protéger des usages inexistants ;
@@ -16,25 +16,25 @@ this file is the current status + the open threads.
 > coup est le mode normal.
 
 **Last updated**: 2026-09-10 (apparitions lisibles, 336 lieux, titres
-japonais complets — corpus 4 049 ; puis import de masse 2 557 → 3 696 ;
+japonais complets: corpus 4 049 ; puis import de masse 2 557 → 3 696 ;
 ADR-131 sources citées matérialisées, ADR-132 contraintes fausses
 retirées, ADR-133 progression par arc groupé par saga)
 
-## 2026-09-10 — Qui apparaît dans une source, et 336 lieux
+## 2026-09-10 : Qui apparaît dans une source, et 336 lieux
 
 ### Les apparitions se lisent, elles ne se devinent pas
 
 Les arêtes `features` étaient à **zéro**. La donnée n'est pas dans
 l'infobox : `<table class="CharTable">` sur une page de chapitre (39/40),
 une liste ordonnée sur une page d'épisode (40/40). Le **film n'est pas
-couvert** — 4 pages sur 28, et son « Cast » liste des comédiens.
+couvert** : 4 pages sur 28, et son « Cast » liste des comédiens.
 
 `appearances.ts` lit les deux formes ; la passe CLI ne fond que des
 arêtes (`addToEntity` → `mergeEntity`). Ce qu'elle refuse : fabriquer
 un id depuis un titre non résolu (ce serait une référence pendante),
 mapper le groupement par faction sur `role` (`narrative-roles` porte
 protagoniste/antagoniste, pas une faction), et garder le rang
-d'apparition en silence — il n'a pas de qualificatif, et c'est dit.
+d'apparition en silence : il n'a pas de qualificatif, et c'est dit.
 
 ### Les lieux, et la mesure qui les a mis en tête
 
@@ -57,7 +57,7 @@ seules, à faire tourner.
 
 Avant : `0/0` et `1/1`.
 
-## 2026-09-10 — L'import de masse : 2 557 → 3 696 entités
+## 2026-09-10, L'import de masse : 2 557 → 3 696 entités
 
 Six runs `fandom-import` + un `fandom-render`, repris ici.
 
@@ -72,8 +72,8 @@ Six runs `fandom-import` + un `fandom-render`, repris ici.
 | `databook-card` |     0 |    77 |
 | `sbs`           |     0 |    16 |
 
-Le goulot que `DESIGN_PLAN.md` nommait — « les planches décrivent des
-types à 10, 1 et 1 entités » — est levé pour cinq types sur six.
+Le goulot que `DESIGN_PLAN.md` nommait : « les planches décrivent des
+types à 10, 1 et 1 entités » : est levé pour cinq types sur six.
 
 ### Ce que l'import a fait sortir
 
@@ -86,7 +86,7 @@ Quatre défauts, quatre familles, tous corrigés à la source :
 2. **Deux contraintes du schéma affirmaient du faux sur l'œuvre**
    (`bounty.step`, `height.step`). ADR-132 : ce sont les contraintes
    qui se trompaient, pas les quatre valeurs canon.
-3. **Un champ pour trois valeurs.** « Bas: X And: XF Kerville: F » —
+3. **Un champ pour trois valeurs.** « Bas: X And: XF Kerville: F »,
    Baskerville a trois têtes. Le mapper refuse et avertit plutôt que de
    choisir.
 4. **Une assertion épinglée au corpus.** Un test de recherche exigeait
@@ -97,7 +97,7 @@ Quatre défauts, quatre familles, tous corrigés à la source :
 
 ### Les sagas, et ce qu'elles débloquent
 
-Le `Saga Box` ne porte pas `saga_number` — il porte `prev`/`next`. Le
+Le `Saga Box` ne porte pas `saga_number` : il porte `prev`/`next`. Le
 rang vient donc de la CHAÎNE, calculée après le crawl quand l'ensemble
 mappé est connu (`rankSagas` → `orderSagas`). Les 11 sagas sont sorties
 dans l'ordre canonique 1–11 du premier coup.
@@ -122,17 +122,17 @@ erreur console.
   `ja` et `ja-latn`.
 - **Les mappers manquants** : Island (414 pages), Song (207), Game
   (87), Race (41), Album (31), Movie (28), Event (26).
-- **`buildTypeListView` / `buildHomeView` ne filtrent toujours pas** —
+- **`buildTypeListView` / `buildHomeView` ne filtrent toujours pas**,
   l'arbitrage (a)/(b)/(c) ci-dessous n'est pas tranché, et il porte
   maintenant sur 3 696 entités au lieu de 2 557.
 
-## 2026-08-28 — `east-blue` était une SAGA déguisée en arc — RÉGLÉ
+## 2026-08-28 (`east-blue` était une SAGA déguisée en arc) RÉGLÉ
 
 Migration 0013. Mesuré avant d'y toucher : les six vrais arcs couvrent
 les chapitres **1 à 100 sans le moindre trou** (romance-dawn 1-7,
 orange-town 8-21, syrup-village 22-41, baratie 42-68, arlong-park
 69-95, loguetown 96-100), tandis que `arc:east-blue` n'en portait que
-**deux** — 1 et 96 — tous deux **déjà** dans leur vrai arc. Ses arêtes
+**deux** (1 et 96) tous deux **déjà** dans leur vrai arc. Ses arêtes
 étaient des doublons purs.
 
 Même défaut que `arc:wano` (migration 0011) : un stub semé à la main
@@ -143,17 +143,17 @@ est qu'ici le stub nommait la bonne chose au mauvais NIVEAU.
 ce que la planche Progression réclame : « le dernier arc terminé,
 **groupé par saga** ». Les neuf autres sagas restent à écrire.
 
-Au passage, un test épinglait `arc:east-blue` — la quatrième assertion
+Au passage, un test épinglait `arc:east-blue` : la quatrième assertion
 de la semaine à tomber sur une migration plutôt que sur un défaut. Il
 CHERCHE maintenant un arc non numéroté au lieu d'en nommer un.
 
-## 2026-08-28 — L'axe de curseur vide — RÉGLÉ (ADR-123)
+## 2026-08-28 (L'axe de curseur vide) RÉGLÉ (ADR-123)
 
 Un axe non renseigné vaut désormais **zéro dès qu'un autre est réglé**,
 et l'absence totale de curseur ne filtre toujours rien. Mesuré : à
 `{manga: 100}`, l'accueil passe de **1176 épisodes à 0**.
 
-La dérivation manga↔anime via `adapted-by` — le vrai différenciateur —
+La dérivation manga↔anime via `adapted-by` : le vrai différenciateur,
 reste hors de portée tant que 134 chapitres sur 1145 portent un
 ensemble d'épisodes aberrant.
 
@@ -176,9 +176,9 @@ et les ch. 1180-1192, pas encore reliés ; les 48 sans adaptation sont
 le ch. 0 et les ch. 1146+, pas encore animés. Réimporter ne les
 remplirait pas.
 
-## 2026-08-28 — Le canevas design analysé, et le plan par entité
+## 2026-08-28 : Le canevas design analysé, et le plan par entité
 
-`docs/DESIGN_PLAN.md` — écrit après avoir **rendu** les planches et
+`docs/DESIGN_PLAN.md` : écrit après avoir **rendu** les planches et
 **compté** le corpus. Deux constats à retenir avant de toucher à l'UI :
 
 1. **`design/` (v1) n'est pas une spec.** Son propre `canvas.json`
@@ -189,8 +189,8 @@ remplirait pas.
 2. **Le corpus est le goulot, pas le layout.** Les planches qui
    montrent le mieux le design décrivent des types à **10** entités
    (`character`), **1** (`crew`) et **1** (`devil-fruit`). Les types
-   qui ont de la masse sont les types ORDINAUX — 1193 chapitres, 1174
-   épisodes, 115 volumes, 50 arcs — et ce sont eux qui viennent d'être
+   qui ont de la masse sont les types ORDINAUX : 1193 chapitres, 1174
+   épisodes, 115 volumes, 50 arcs, et ce sont eux qui viennent d'être
    faits. 39 types sont déclarés au schéma ; 12 existent.
 
 Donc « faire les autres entités » se scinde en (A) du layout, petit,
@@ -200,12 +200,12 @@ est dans `DESIGN_PLAN.md`.
 ### Fait : les apparitions en LISTE (plan A, point 1)
 
 `components/SourceRow.tsx`. Conséquence non prévue : la liste ne tient
-pas dans un aside — le créneau `appearances` était en `span 4`, la
+pas dans un aside : le créneau `appearances` était en `span 4`, la
 colonne de l'HISTOGRAMME de la planche, alors que la LISTE y est en
 `span 8`. Huit gabarits corrigés, et `anime-episode` a reçu la grille
 miroir de celle du chapitre.
 
-## 2026-08-28 — Audit anti-spoil des compteurs — UN ARBITRAGE DE PLUS
+## 2026-08-28 (Audit anti-spoil des compteurs) UN ARBITRAGE DE PLUS
 
 Plan A point 6, mesuré sur l'artefact courant.
 
@@ -234,7 +234,7 @@ exactement ce que la règle nomme.
 **Ce n'est pas un bug à corriger seul, c'est un choix produit**, et il
 attend un arbitrage comme les trois autres :
 
-- **(a)** la liste s'arrête au curseur — le plus fidèle à la règle,
+- **(a)** la liste s'arrête au curseur : le plus fidèle à la règle,
   mais un lecteur au ch. 100 ne peut plus atteindre une page qu'il
   connaît déjà par ailleurs ;
 - **(b)** la liste garde tout, sans compteur ni tuiles au-delà ;
@@ -242,7 +242,7 @@ attend un arbitrage comme les trois autres :
   d'édition, pas un spoiler d'intrigue, et seuls les titres comptent.
   C'est ce qui est implémenté aujourd'hui, sans avoir été décidé.
 
-## 2026-08-28 — Les adaptations : DIAGNOSTIQUÉES, et je m'étais trompé
+## 2026-08-28, Les adaptations : DIAGNOSTIQUÉES, et je m'étais trompé
 
 Le champ brut, obtenu en CI (run 33193011980) pour le chapitre 1 :
 
@@ -271,7 +271,7 @@ donne, puis la page affiche les six à égalité.
 
 Et ça rouvre une porte que j'avais fermée : pour ADR-123 j'ai écarté la
 dérivation manga→anime en disant `adapted-by` sale. **Elle ne l'est
-pas.** L'adaptation principale est identifiable — c'est celle dont la
+pas.** L'adaptation principale est identifiable : c'est celle dont la
 plage de pages est la plus large (`Episode 4`, pp. 6-47, contre 48-53
 pour la 504). Ajouter un qualificatif à une relation demande un ADR et
 un passage par `DATA_MODEL.md` d'abord.
@@ -280,12 +280,12 @@ un passage par `DATA_MODEL.md` d'abord.
 
 `manga-chapter:598` porte `anime-episode:1` dans le corpus, mais un
 re-crawl des chapitres 594-600 (run 33193310199) n'a produit **aucun**
-avertissement — alors qu'un écart de 517 en aurait déclenché un. La
+avertissement : alors qu'un écart de 517 en aurait déclenché un. La
 page d'aujourd'hui ne donne donc plus l'épisode 1 : notre valeur est un
 **reliquat**, pas une lecture actuelle. À confirmer par un run
 `overwrite` ciblé avant de la corriger.
 
-## 2026-08-28 — (mesure initiale, corrigée ci-dessus) 134 chapitres sur 1145
+## 2026-08-28 : (mesure initiale, corrigée ci-dessus) 134 chapitres sur 1145
 
 **Correction d'une mesure trop stricte.** J'avais d'abord compté « 194
 chapitres sur 700 ont des adaptations NON CONTIGUËS ». C'était le
@@ -294,26 +294,26 @@ et intercale du filler.
 
 Mesuré correctement sur les 1145 chapitres portant `adapted-by` :
 
-- **écart médian entre le premier et le dernier épisode : 1** — le cas
+- **écart médian entre le premier et le dernier épisode : 1**, le cas
   normal est serré, et c'est ce qui rend les autres lisibles ;
 - **134 chapitres (11,7 %)** ont un écart supérieur à 20, et ce sont
   eux les suspects.
 
 Deux familles distinctes, qu'il ne faut pas confondre :
 
-- **des récapitulatifs légitimes** — les chapitres 35 à 66 portent
+- **des récapitulatifs légitimes** : les chapitres 35 à 66 portent
   tous un `anime-episode:46` ou `:47` en plus de leur épisode réel, et
   les épisodes 46/47 SONT des récapitulatifs de East Blue. `adapted-by`
   sans qualificatif ne distingue pas « adapte » de « récapitule », et
   la page les affiche à égalité ;
-- **des valeurs manifestement fausses** — `manga-chapter:598` (« Two
+- **des valeurs manifestement fausses**: `manga-chapter:598` (« Two
   Years Later », adapté par les ép. 517-518) porte aussi
   `anime-episode:1`, et `manga-chapter:1` porte `[4, 504, 878]`.
 
 `parseAdaptedEpisodes` balaie tout le champ `anime` avec
 `/\bEpisode\s+(\d+)\b/gi` : il ramasse toute mention numérotée où
-qu'elle soit. **Impossible de trancher sans l'HTML rendu** — Fandom est
-refusé par la politique réseau de cette session — donc il faut passer
+qu'elle soit. **Impossible de trancher sans l'HTML rendu**: Fandom est
+refusé par la politique réseau de cette session, donc il faut passer
 par le workflow CI et journaliser le champ brut AVANT de corriger la
 règle. Ne pas deviner.
 
@@ -330,7 +330,7 @@ dépunaisé de #157 n'est pas sur `main`.
 Il reste **11 tranches** d'enrichissement à lancer (chapitres 101 à
 1131), une requête rendue par chapitre.
 
-## 2026-08-28 — Les arcs sont anti-spoilés — RÉGLÉ (ADR-122)
+## 2026-08-28 (Les arcs sont anti-spoilés) RÉGLÉ (ADR-122)
 
 L'ancre d'un conteneur est maintenant DÉRIVÉE de son contenu, à la
 construction. **44 arcs sur 50 sont ancrés** (contre 4), les 6 restants
@@ -338,7 +338,7 @@ n'ayant encore aucune source connue.
 
 Deux pièges rencontrés en chemin, tous deux silencieux :
 
-1. la première règle excluait les types « ordinaux » — et un arc
+1. la première règle excluait les types « ordinaux », et un arc
    DÉCLARE `arc_number`, donc les 50 arcs étaient sautés sans un mot.
    Le bon test est celui de `isSourceVisible` : un identifiant à
    suffixe NUMÉRIQUE se compare au curseur, un identifiant à slug non ;
@@ -350,7 +350,7 @@ Limite assumée et parquée dans `IDEAS.md` : 26 conteneurs sur 44 sont
 alimentés par deux médias, et une ancre unique ne peut pas dire
 « chapitre 155 ET épisode 92 ».
 
-## 2026-08-27 — 46 arcs sur 50 ne sont pas anti-spoilés — RÉGLÉ, voir ci-dessus
+## 2026-08-27 (46 arcs sur 50 ne sont pas anti-spoilés) RÉGLÉ, voir ci-dessus
 
 **C'est la promesse centrale du produit qui fuit, et je ne l'ai pas
 corrigé dans la PR qui l'a révélée.**
@@ -379,7 +379,7 @@ couvrait « ce stub-là a un `since` ».
 Les 4 arcs ancrés sont les rescapés du semis manuel. Les 46 autres
 viennent de Fandom, qui ne fournit rien de tel.
 
-**Ce qui est maintenant calculable** — et ne l'était pas avant la passe
+**Ce qui est maintenant calculable**, et ne l'était pas avant la passe
 d'arêtes (ADR-119) : l'ancre d'un conteneur est le minimum ordinal de
 ce qu'il contient. 44 arcs sur 50 ont des chapitres ; Wano tomberait
 sur 909, East Blue sur 1.
@@ -394,8 +394,8 @@ glissement sans ADR.
 
 44 arcs sur 50 ont des membres numérotés, donc une ouverture
 dérivable ; 6 resteraient sans ancre (`caesar-retrieval`,
-`cidre-guild`, `elbaph`, `marine-rookie`, `silver-mine`, `uta-s-past`
-— les mêmes orphelins que la passe d'arêtes n'a pas atteints).
+`cidre-guild`, `elbaph`, `marine-rookie`, `silver-mine`, `uta-s-past`,
+les mêmes orphelins que la passe d'arêtes n'a pas atteints).
 
 Mais **3 des 4 ancres existantes contredisent la dérivation**, et
 toujours dans le même sens :
@@ -419,7 +419,7 @@ réécrit celle qui existe.
 
 Reste la question de fond, qui est produit et pas technique : sur quoi
 une page d'arc doit-elle se fermer ? Un lecteur au chapitre 500 est _au
-milieu_ de Marineford — se fermer sur 550 lui cacherait un arc qu'il
+milieu_ de Marineford: se fermer sur 550 lui cacherait un arc qu'il
 est en train de lire. Se fermer sur 457 est juste pour « puis-je voir
 cette page », et le _nom_ de l'arc garde son propre `since` pour le
 reste. C'est l'option que je proposerais, mais elle n'est pas à moi.
@@ -431,7 +431,7 @@ conteneur ?
 En attendant, la fuite est là, antérieure à la migration, et élargie
 d'exactement un arc par elle.
 
-## 2026-08-27 — doublon `arc:wano` / `arc:wano-country` (migration 0011)
+## 2026-08-27: doublon `arc:wano` / `arc:wano-country` (migration 0011)
 
 Deux entités décrivaient un seul arc : un stub semé à la main (3
 relations) et la page Fandom (`arc_number: 31`, 149 chapitres après
@@ -440,7 +440,7 @@ ADR-119). Rien ne l'a détecté jusqu'à ce qu'une page chapitre soit
 au-dessus d'un ruban de deux cases, parce qu'il portait les deux
 arêtes.
 
-`mergeEntity` avait raison de les unir — il ne peut pas savoir que deux
+`mergeEntity` avait raison de les unir : il ne peut pas savoir que deux
 ids nomment la même chose. Résolu dans les données
 (`data/migrations/0011-merge-duplicate-wano-arc.ts`, `--allow-lossy` :
 le `since: manga-chapter:1043` du stub était écrit à la main et faux).
@@ -449,15 +449,15 @@ Deux leçons opérationnelles :
 
 1. **Quatre séries d'assertions étaient épinglées au corpus**
    (`views.test.ts` : `[1043, 1044, 1053]` en dur). Réécrites pour
-   affirmer le contrat — le chapitre courant est dans son ruban une
-   seule fois, marqué courant, parmi des frères ordonnés — plutôt que
+   affirmer le contrat : le chapitre courant est dans son ruban une
+   seule fois, marqué courant, parmi des frères ordonnés : plutôt que
    la population.
 2. **Le serveur web bundle sa copie de `dist/onepiece.db` au build.**
    Un serveur laissé tourner sert l'ancien artefact et ment. Première
    relecture de la page après migration : ruban à 3 cases. Après
    redémarrage : 149. Toujours redémarrer avant de conclure.
 
-## 2026-08-28 — `arc:east-blue` est une SAGA, pas un arc — À DÉCIDER
+## 2026-08-28 (`arc:east-blue` est une SAGA, pas un arc) À DÉCIDER
 
 Après l'enrichissement, **3 chapitres sur 1193** portent deux
 `part-of-arc`. Ce sont les trois chapitres semés à la main avant
@@ -466,9 +466,9 @@ Fandom. Mais les deux cas ne sont pas de même nature :
 
 | chapitre | arête semée  | arête Fandom   | nature                                        |
 | -------- | ------------ | -------------- | --------------------------------------------- |
-| 585      | `marineford` | `post-war`     | **contradiction** — corrigée (migration 0012) |
-| 1        | `east-blue`  | `romance-dawn` | **granularité** — ouvert                      |
-| 96       | `east-blue`  | `loguetown`    | **granularité** — ouvert                      |
+| 585      | `marineford` | `post-war`     | **contradiction** : corrigée (migration 0012) |
+| 1        | `east-blue`  | `romance-dawn` | **granularité** : ouvert                      |
+| 96       | `east-blue`  | `loguetown`    | **granularité** : ouvert                      |
 
 Pour 585, la source tranche : la passe d'arêtes planifie les plages
 FERMÉES par chapitre d'ouverture, donc si la plage Marineford avait
@@ -483,7 +483,7 @@ arc:romance-dawn 10 membres   arc_number 1    ← Fandom
 arc:loguetown    11 membres   arc_number 6    ← Fandom
 ```
 
-East Blue n'est pas un arc, c'est une **saga** — elle contient Romance
+East Blue n'est pas un arc, c'est une **saga** : elle contient Romance
 Dawn, Orange Town, Syrup Village, Baratie, Arlong Park et Loguetown.
 Elle n'a ni `arc_number` ni membres au-delà des 2 semés, parce que
 Fandom ne la publie pas comme un arc.
@@ -499,14 +499,14 @@ chapitre 1 affiche « East Blue » là où la planche afficherait
 C'est la troisième fois ce soir que la même famille de défaut sort :
 une donnée semée à la main avant l'importeur qui survit et contredit
 la source (`arc:wano`, les 9 titres placeholders, ceci). `mergeEntity`
-a raison de ne pas trancher — il ne peut pas savoir que deux ids
+a raison de ne pas trancher : il ne peut pas savoir que deux ids
 nomment la même chose, ni qu'un est plus grossier que l'autre.
 
-## 2026-08-27 — la limitation v1 du curseur a un coût, et le voici
+## 2026-08-27 : la limitation v1 du curseur a un coût, et le voici
 
 `progress.ts` le dit depuis le début, noir sur blanc :
 
-> « Anchors with no cursor on their axis […] stay visible — **a
+> « Anchors with no cursor on their axis […] stay visible: **a
 > documented v1 limitation, not an accident**. »
 
 Ce n'est donc pas un défaut découvert, c'est une décision déjà prise.
@@ -516,7 +516,7 @@ l'import des épisodes 595-1176 :
 Un lecteur qui déclare **manga : chapitre 100** et **rien sur l'anime**
 cherche « nika ». La recherche lui rend :
 
-> **anime-episode:1152 — « Her Father and Mother's Legacy! Bonney's
+> **anime-episode:1152: « Her Father and Mother's Legacy! Bonney's
 > Nika Punch »**
 
 Soit, en une ligne : que Nika existe, et que Bonney a un pouvoir lié à
@@ -534,16 +534,16 @@ la changer touche toutes les pages, pas seulement la recherche.
 **Question** : un axe laissé vide alors qu'un autre est renseigné
 devrait-il valoir 0 plutôt que ∞ ?
 
-Le test qui l'a révélé affirmait « le résultat est vide » — vrai
+Le test qui l'a révélé affirmait « le résultat est vide » : vrai
 seulement tant qu'aucune autre entité ne pouvait matcher « nika ». Il
 affirme maintenant ce qu'il voulait dire : `event:nika-reveal` est
 introuvable. Même correction, même fichier, que celle déjà appliquée
 au test des chapitres.
 
-## 2026-08-27 — l'arc EN COURS ne pouvait structurellement pas être placé
+## 2026-08-27 : l'arc EN COURS ne pouvait structurellement pas être placé
 
 Trouvé en cherchant pourquoi 6 arcs n'avaient aucune arête. Cinq sont
-`arc_subtype: filler` — anime-only, donc pas de chapitres, c'est
+`arc_subtype: filler`: anime-only, donc pas de chapitres, c'est
 correct. **Elbaph était la seule anomalie**, et c'est l'arc manga en
 cours : les chapitres 1126 à 1131 n'avaient aucun arc.
 
@@ -556,7 +556,7 @@ Capture de la page rendue avant d'écrire une ligne :
 
 Elbaph est en cours de sérialisation : pas de dernier chapitre, donc
 plage ouverte. `parseOrdinalRange` la rejetait sous ma propre règle
-« jamais une plage fabriquée » — juste pour `-, chapters`, fausse ici.
+« jamais une plage fabriquée »: juste pour `-, chapters`, fausse ici.
 
 **Le coût était exact et invisible : l'arc que le lecteur est en train
 de lire était le seul que le wiki ne pouvait jamais placer**, et il le
@@ -565,22 +565,22 @@ serait resté à chaque nouvel arc. Corrigé par ADR-121.
 Le piège du correctif, qui vaut d'être retenu : une plage ouverte
 réclame tout à partir de son début, donc si elle passe avant un arc
 fermé elle avale ses chapitres sur la règle « le premier arc gagne ».
-Les plages fermées sont désormais planifiées d'abord — une
+Les plages fermées sont désormais planifiées d'abord : une
 réclamation bornée est plus spécifique qu'une non bornée.
 
-## 2026-08-27 — 9 titres de chapitre sont restés des placeholders
+## 2026-08-27 : 9 titres de chapitre sont restés des placeholders
 
 Même famille que le stub `arc:wano` : de la donnée semée à la main que
 l'import ne peut pas corriger.
 
 `stageToLocal` fusionne les traductions avec « les clés existantes
-gagnent », **y compris sous `--overwrite`** — la règle protège une
+gagnent », **y compris sous `--overwrite`** : la règle protège une
 traduction humaine d'un écrasement machine, et elle a raison. Mais elle
 ne distingue pas une traduction humaine d'un **placeholder semé**.
 Résultat, 9 chapitres sur 1193 gardent `"Chapter N"` comme titre
 pendant que les 1184 autres ont le vrai :
 
-`96, 432, 550, 574, 585, 731, 1043, 1044, 1053` — exactement les
+`96, 432, 550, 574, 585, 731, 1043, 1044, 1053`: exactement les
 chapitres semés à la main avant l'importeur.
 
 Visible sur la page : `manga-chapter/chapter-1044` affiche
@@ -592,7 +592,7 @@ correction de données à une correction d'UI. Fandom n'est pas
 joignable depuis cette session (proxy 403), donc ça passe forcément
 par le workflow.
 
-## 2026-08-27 — pourquoi l'import des arcs n'a rien donné
+## 2026-08-27 : pourquoi l'import des arcs n'a rien donné
 
 **Décision en attente du mainteneur**, en bas de section.
 
@@ -603,7 +603,7 @@ dit pourquoi, et ce n'est pas un défaut du mapper.
 
 `Arc Box` porte `chapter`, `episode` et `vol`. Mais sur 25 pages
 d'arcs, ces champs prennent **3 ou 4 valeurs distinctes** en tout, dont
-`auto` — alors que `Volume Box.chapters` en prend **25 sur 25**
+`auto` : alors que `Volume Box.chapters` en prend **25 sur 25**
 (`100 - 108`, `109 - 117`). La comparaison tranche : quand une plage
 est vraiment écrite dans le wikitext, chaque page a la sienne. Les
 plages d'arcs sont **calculées par un module Lua à l'expansion**, donc
@@ -624,7 +624,7 @@ anime→manga que tu as choisie. Détail complet dans `FANDOM_SYNC.md`.
   chaîne côté anime, filler compris. De quoi remplir `arc_number`.
 - **Le pont volume → chapitres**, littéral et complet à 100 %
   (`Volume Box.chapters`, 115 volumes).
-- `Episode Box.chapter` (`Chapter 432 (p. 2-19)`) — le pont
+- `Episode Box.chapter` (`Chapter 432 (p. 2-19)`): le pont
   épisode → chapitre, mais rempli à 0,16 seulement.
 
 ### La décision
@@ -632,7 +632,7 @@ anime→manga que tu as choisie. Détail complet dans `FANDOM_SYNC.md`.
 `action=parse&prop=text` renvoie le gabarit **expansé** : les plages y
 sont. Techniquement direct. Mais ça fait lire de l'**HTML rendu** là où
 tout l'importeur lit du wikitext, et ADR-079 a bâti l'extraction sur ce
-substrat-là. Je ne l'ouvre pas sans toi — c'est un changement de
+substrat-là. Je ne l'ouvre pas sans toi : c'est un changement de
 contrat d'extraction, pas un réglage.
 
 Trois options, si tu veux trancher :
@@ -646,7 +646,7 @@ Trois options, si tu veux trancher :
    volume → chapitres est acquis. Reste à relier volume → arc, ce que
    le relevé ne montre nulle part.
 
-## 2026-08-27 — la palette de recherche (ADR-118)
+## 2026-08-27: la palette de recherche (ADR-118)
 
 La planche `Recherche.dc.html` du canevas v2 est implémentée. ADR-108
 avait pourtant écrit « No autocomplete popover » ; le mainteneur a
@@ -661,7 +661,7 @@ Ctrl-K, ou le focus sur le champ) et interroge la même `fetchSearch`.
 Deux règles anti-spoil portées par le code et ses tests
 (`lib/search-groups.ts`) :
 
-- **les compteurs de puces comptent l'écran, jamais le corpus** — la
+- **les compteurs de puces comptent l'écran, jamais le corpus** : la
   barrière tourne en SQL, un résultat non atteint n'arrive jamais au
   composant, et le compter reviendrait à imprimer un décompte de ce
   qu'on cache ;
@@ -670,17 +670,17 @@ Deux règles anti-spoil portées par le code et ses tests
 
 La palette n'invente rien : la maquette montrait « résultats pour
 _gomu gomu_ » sur une faute de frappe, mais `buildSearchView` renvoie
-`approximate: boolean` sans terme corrigé — on affiche la mention
+`approximate: boolean` sans terme corrigé : on affiche la mention
 existante, pas une correction fabriquée.
 
-## 2026-08-27 — la frontière d'import était un no-op
+## 2026-08-27 : la frontière d'import était un no-op
 
 Le plan « sources d'abord, sujets ensuite » (chapitres 398→1145,
 épisodes 401→1122, puis les 117 fruits qui les référencent) butait sur
 un défaut simple et invisible : `data/import/fandom-pages.json` était
 **lu et jamais écrit**. Trois entrées au registre face à 881 entités
 importées. `--skip-known` sautait donc une page sur 881, et chaque run
-borné repartait de « Chapter 0 » — le commentaire du code affirmait
+borné repartait de « Chapter 0 » : le commentaire du code affirmait
 depuis le run 5 que « successive bounded runs should ADVANCE », et
 c'était faux.
 
@@ -690,20 +690,20 @@ Réparé : tout run qui **stage** replie ses résultats dans le registre
 - **Les alias s'accumulent.** Un crawl n'atteint une page que par UN
   redirect au plus ; un remplacement en bloc effacerait le reste du jeu
   d'alias appris par les runs précédents. `mergeImport` fusionne, et
-  garde l'ancien titre d'une page renommée comme alias — les wikiliens
+  garde l'ancien titre d'une page renommée comme alias : les wikiliens
   entrants l'utilisent encore.
 - **`check-updates` écrit enfin ce qu'il lit.** Il demandait déjà
   `prop=info|redirects` par paquets de cinquante et **jetait les
-  alias**, ne gardant que `lastRevId` — d'où 1 redirection pour 2485
+  alias**, ne gardant que `lastRevId` : d'où 1 redirection pour 2485
   pages suivies, alors que l'appel qui les rapporte tourne sur les 2485
   à chaque sync. Ce qui manquait n'était pas la donnée, c'était
   l'écriture. `recordRedirects` la fait, et **ne touche ni `lastRevId`
   ni `lastImportedAt`** : observer une page n'est pas l'importer, et
   écrire la révision vive ici marquerait à jour une entité dont le
-  contenu n'a pas été relu — précisément ce que `staleEntries` empêche.
+  contenu n'a pas été relu : précisément ce que `staleEntries` empêche.
 - **Le doublon d'entité se signale.** Avec les redirections écrites,
   `findTitleClashes` nomme les pages revendiquées par plus d'une
-  entité — le cas qu'un renommage Fandom fabrique (deux imports à
+  entité : le cas qu'un renommage Fandom fabrique (deux imports à
   quelques mois d'écart, l'un sous le nouveau titre, l'autre sous
   l'ancien devenu alias). `buildTitleIndex` le résolvait en silence
   parce que sa mission est de résoudre un lien, pas d'auditer.
@@ -728,13 +728,13 @@ l'écraser et l'inscrit au registre avec de vraies `pageId`/`revid`) ;
 les suivants passent `skip_known` et avancent. Une PR d'import mergée
 avant de lancer la suivante, sinon deux runs repartent du même point.
 
-## 2026-08-27 — refonte design v12, et le vrai goulot d'étranglement
+## 2026-08-27 : refonte design v12, et le vrai goulot d'étranglement
 
 Après **onze rejets** du design, la méthode a changé : plus de v12
 livrée à l'aveugle, mais un **canevas de maquettes** validé avant
 d'écrire du code (`design/v2`, dix planches, PR #127). Le mainteneur a
-tranché — châssis en grille de panneaux, chronologie en type de
-panneau, onglets à vraies URLs — puis a dit « tu peux commencer à
+tranché : châssis en grille de panneaux, chronologie en type de
+panneau, onglets à vraies URLs, puis a dit « tu peux commencer à
 implémenter ».
 
 **Quatre tranches livrées**, chacune avec typecheck + lint + 158 tests
@@ -749,7 +749,7 @@ implémenter ».
 | `faef5ed` | Un onglet par type de source dans les apparitions       |
 
 **ADR-112** consigne la cause des onze rejets : ADR-111 avait retravaillé
-la palette sans toucher à la sémantique, or le défaut était là — une
+la palette sans toucher à la sémantique, or le défaut était là : une
 même couleur disait trois choses et changeait de valeur d'une page à
 l'autre.
 
@@ -779,7 +779,7 @@ corpus réel fait apparaître.
 
 **Prochaine action recommandée** : lancer le premier import Fandom
 **réel** sur une seule catégorie. Les six mappers d'ADR-109 n'ont
-jamais tourné que sur des fixtures synthétiques — le premier passage
+jamais tourné que sur des fixtures synthétiques : le premier passage
 live est leur véritable test. Le workflow `fandom-import`
 (`workflow_dispatch`, entrée `category`) ouvre une PR de données, donc
 l'opération est relisible et réversible.
@@ -797,24 +797,24 @@ d'absence nulle part. Rien à corriger.
 1. **Balayage `JSX.Element`.** react-doctor remonte 39 erreurs sur ce
    seul motif, préexistant et répandu (~200 occurrences sur les deux
    apps). Attention : **le correctif proposé par l'outil est mauvais
-   ici** — il suggère `ReactNode`, qui est _plus large_ et ferait
+   ici** : il suggère `ReactNode`, qui est _plus large_ et ferait
    perdre la garantie de type de retour exigée par `CLAUDE.md`. Le bon
    balayage est `ReactElement`.
-2. **Précision de `since`** (le cas Rocks) — parqué dans `IDEAS.md`,
+2. **Précision de `since`** (le cas Rocks) : parqué dans `IDEAS.md`,
    demande un ADR.
-3. **Marqueur « cette information n'existe pas dans l'œuvre »** — parqué
+3. **Marqueur « cette information n'existe pas dans l'œuvre »** : parqué
    dans `IDEAS.md`, demande un ADR.
 
-**2026-08-27 — remontée et tri de toutes les PR ouvertes.**
+**2026-08-27 : remontée et tri de toutes les PR ouvertes.**
 `main` = `f0101b7`.
 
-- **#121 mergée** — design v7→v9, ADR-102..107, `docs/VISION.md`, lot
+- **#121 mergée** : design v7→v9, ADR-102..107, `docs/VISION.md`, lot
   licence + correctifs d'import + instrumentation de l'analyseur.
-- **#94 mergée** (chapitres Fandom) — vérifiée titre par titre avant
+- **#94 mergée** (chapitres Fandom) : vérifiée titre par titre avant
   merge (« Incident at the Tavern », « Dog », « Gong »… sont les vrais
   titres). Corpus **37 → 61 entités**, `validate` / `schema:check` /
   `check:references` verts après merge.
-- **#96 fermée sans merge** (épisodes Fandom, run 31224649430) —
+- **#96 fermée sans merge** (épisodes Fandom, run 31224649430),
   **données fausses, pas incomplètes** : les 25 premières pages de la
   catégorie `Episodes` sont les « Special Edited Version », et huit
   récapitulatifs post-ellipse avaient été écrits sous
@@ -823,31 +823,31 @@ d'absence nulle part. Rien à corriger.
   étant parfaite, `validate` ne pouvait pas le voir. Le correctif
   (`ordinal-title.ts` + `orderCrawlQueue`) est sur `main` ; **relancer
   `fandom-import` sur la catégorie Episodes** produira les bons.
-- **#90 fermée** (bande d'images dashboard, ADR-070/072) — la
+- **#90 fermée** (bande d'images dashboard, ADR-070/072) : la
   fonctionnalité reste souhaitable mais la branche n'est pas
   rattrapable : ses numéros d'ADR sont **déjà pris sur `main`** par
   d'autres décisions (070 = runner de migrations, 071 = entité
   `volume`), plus 4 conflits dont `url.json` (qui a gagné `factual`).
   À réimplémenter sur base actuelle. Sans urgence : le corpus n'a
   aucune image réelle.
-- **#1 et #2 fermées** — tests de bout en bout du dashboard de mai.
+- **#1 et #2 fermées** : tests de bout en bout du dashboard de mai.
   #1 fusionnait nom et épithète (« Baggy le clown ») là où `main` les
   sépare correctement ; #2 réintroduisait `caused-death-of`,
   supprimée par ADR-098, et aurait cassé `validate`.
 
-**Livré (2026-08-27) — six mappers Fandom** (ADR-109), écrits contre
+**Livré (2026-08-27) : six mappers Fandom** (ADR-109), écrits contre
 le relevé structurel `docs/audits/fandom-structure-2026-08-27.*` :
 `devil-fruit` (211 pages), `crew` (149), `ship` (141), `organization`
 (114), `weapon` (112), `arc` (70). **4 infobox mappées sur 39 → 10.**
 Couverture des champs relevés : **71 mappés / 18 ignorés / 0 non
 mappé**. Les shapes du relevé décident de la destination : `wikilink*`
-→ relation (dans le seul sens canonique — ADR-033/098), `first` → axe
+→ relation (dans le seul sens canonique : ADR-033/098), `first` → axe
 `since` + warning nommant l'arête `features` à poser côté chapitre,
 `jname`/`rname` → locales de données `ja`/`ja-latn` (ADR-095, `emit.ts`
 écrit les deux sidecars), `enum_like` → vocabulaire existant,
 `colorscheme`/`image` → ignorés explicitement (ADR-107 pour les
 images). 4 valeurs de vocabulaire **additives** (`ship-types.unknown`,
-`weapon-types.unknown`, `org-types.unknown`, `arc-subtypes.filler`) —
+`weapon-types.unknown`, `org-types.unknown`, `arc-subtypes.filler`),
 `check:compat` : 4 additifs, 0 breaking, snapshot régénéré.
 
 - **À faire en premier après merge** : lancer `fandom-import` sur les
@@ -866,11 +866,11 @@ images). 4 valeurs de vocabulaire **additives** (`ship-types.unknown`,
   trou et demande un ADR de modélisation des lieux.
 
 **Lancé** : `fandom-analyze` (workflow_dispatch sur `main`, preset
-complet) — le relevé structurel est l'entrée obligée de la refonte de
+complet) : le relevé structurel est l'entrée obligée de la refonte de
 schéma, et le runner GitHub a l'egress que la sandbox n'a pas. Le
 rapport est commité sur une branche `audit/`.
 
-**Livré (2026-08-27) — v11 « Deep Water » : la palette re-fondée**
+**Livré (2026-08-27), v11 « Deep Water » : la palette re-fondée**
 (ADR-111, supersede ADR-104). Verdict mainteneur sur la v10 :
 « l'ui du site me convient pas du tout. j'ai bien le font du texte mais
 c'est tout » + « analyse les couleurs de One Piece, différents
@@ -881,7 +881,7 @@ la couleur a changé.
 _Le diagnostic_ : « j'aime bien le gold » avait été transformé par
 ADR-104 en contrainte sur TOUTE la palette (dix accords dans la bande
 12°–100°, plus un fond brun chaud, plus un test bloquant). L'or devait
-être un **accent d'identité** ; il est devenu le spectre entier — et
+être un **accent d'identité** ; il est devenu le spectre entier, et
 or/parchemin/trésor est précisément le cliché pirate kitsch, pas le
 langage chromatique de l'œuvre.
 
@@ -892,11 +892,11 @@ _Ce qui remplace_ :
   pied) descend d'un cran, `--color-abyss`, pour ne pas être un
   n-ième panneau plat sombre.
 - **Deux accents, parcimonieux** : `--color-gold` ré-écrit en **jaune
-  chapeau de paille** (wordmark, primes, focus, sélection — rien
+  chapeau de paille** (wordmark, primes, focus, sélection : rien
   d'autre) et `--color-accent` en **vermillon du gilet de Luffy**
   (couleur interactive du chrome neutre).
 - **Douze accords qui parcourent la roue une fois**, dans l'ordre du
-  spectre — la logique réelle d'une étagère de tankôbon. Ce n'est pas
+  spectre : la logique réelle d'une étagère de tankôbon. Ce n'est pas
   une roue libre : liste d'ancres fermée, ≤ 40° d'écart interne par
   accord, et surtout **tous les fonds d'illustration dans la même
   famille sombre peu chromatique**. C'est ce fond partagé qui empêche
@@ -911,7 +911,7 @@ _Ce qui remplace_ :
   par un test.
 - **Héros calmé** (0.62 / 0.30 + scrims des deux côtés) : à douze
   teintes, un fond de héros à l'opacité v8 transformait tout le
-  viewport en cette teinte — le même échec que la palette chaude, dans
+  viewport en cette teinte : le même échec que la palette chaude, dans
   une autre couleur.
 - **Zéro poids ajouté** : édition de palette + deux opacités. Aucune
   dépendance, aucun script, aucun calcul couleur au runtime.
@@ -921,11 +921,11 @@ remplacent (ancres fermées, cohérence interne d'un accord, famille de
 fonds) plus un quatrième qui épingle `styles.css` sur un accord
 authentifié. 667 tests verts.
 
-**Livré (2026-08-27) — quatre chantiers UI du wiki public**
+**Livré (2026-08-27) : quatre chantiers UI du wiki public**
 (`apps/web` + `docs/`). Détail complet dans `docs/WEB_APP.md` ;
 la décision tabs/sous-pages est **ADR-110**.
 
-1. **Fuite de spoiler sur les noms — corrigée.** `resolveEntityName`
+1. **Fuite de spoiler sur les noms : corrigée.** `resolveEntityName`
    ne lit plus `canonical_name_key` : elle exécute `DISPLAY_NAME_SQL`
    (`server/search-sql.ts`), **la même requête et la même barrière
    `search_gates`** que le libellé d'un résultat de recherche. Titre de
@@ -933,7 +933,7 @@ la décision tabs/sous-pages est **ADR-110**.
    et résultats de recherche partagent désormais UNE résolution :
    ils ne peuvent plus se contredire. Repli 1 : entité dont la clé
    canonique n'est portée par aucune propriété localisable (les
-   entités `image`) — sans ancre, donc résolue directement. Repli 2 :
+   entités `image`) : sans ancre, donc résolue directement. Repli 2 :
    entité dont **tous** les noms sont au-delà du curseur → le slug,
    jamais la clé brute. Le corpus réel ne pouvait pas exhiber le bug
    (toutes les entités multi-nommées déclarent leur nom le PLUS ANCIEN
@@ -943,13 +943,13 @@ la décision tabs/sous-pages est **ADR-110**.
    postérieure). 4 de ses 7 tests échouent sans le correctif.
 2. **Hover card desktop** sur les liens sans image (puces en ligne,
    numéros de chapitre, listes de contenu). Filtrée par le curseur
-   côté serveur (`buildEntityPreview`) — un aperçu est une
+   côté serveur (`buildEntityPreview`) : un aperçu est une
    _surfaçation_, comme un résultat de recherche. `(hover: hover) and
    (pointer: fine)` uniquement, focus clavier, Échap, reduced-motion.
    Chargement : intention de survol 170 ms + mémo module clé
    `locale/type/slug/scope` + une seule promesse en vol par clé.
-3. **Ratios d'image fixés par type d'image** (`src/lib/image-ratio.ts`)
-   — dérivés de ce que l'image EST : `image_width`/`image_height` du
+3. **Ratios d'image fixés par type d'image** (`src/lib/image-ratio.ts`),
+   dérivés de ce que l'image EST : `image_width`/`image_height` du
    schéma d'abord, sinon le rôle `depicted-by` (vocabulaire
    `depiction-roles`), sinon rien et le cadre appelant reste (ADR-091).
    Cinq classes documentées ; une image dont le ratio s'écarte du cadre
@@ -957,32 +957,32 @@ la décision tabs/sous-pages est **ADR-110**.
 4. **Sous-pages plutôt qu'onglets** (ADR-110) :
    `/{type}/{slug}/{section}`, registre `src/lib/entity-sections.ts`
    qui **découpe** les bandes d'ADR-106 au lieu de les dupliquer.
-   Aujourd'hui les Chapeaux de Paille s'affichent en une seule page —
+   Aujourd'hui les Chapeaux de Paille s'affichent en une seule page,
    leur équipage est le seul module peuplé du corpus, donc l'invariant
    « jamais de sous-page vide » supprime la navigation. C'est le
    mécanisme qui fonctionne, pas un manque.
 
-**Livré (2026-08-27) — recherche du wiki public** (ADR-108). `apps/web`
+**Livré (2026-08-27) : recherche du wiki public** (ADR-108). `apps/web`
 n'en avait **aucune** ; il y a maintenant un index FTS5 + trigrammes
 construit DANS `dist/onepiece.db` par `packages/db-builder`, une route
 `/search` et un champ dans la barre du haut.
 
 - **Plein texte** : FTS5 `unicode61 remove_diacritics 2` (préfixes,
-  multi-mots, insensible aux accents — « equipage » trouve « Équipage
+  multi-mots, insensible aux accents: « equipage » trouve « Équipage
   du Chapeau de Paille »), classé par `bm25`.
 - **Fautes** : recouvrement de trigrammes (Sørensen–Dice) par MOT du
-  document, en **repli strict** — il ne se déclenche que si la passe
+  document, en **repli strict** : il ne se déclenche que si la passe
   lexicale n'a rien trouvé. « zorro » → Roronoa Zoro, « nammi » → Nami,
   « marinford » → Marineford.
 - **Multilingue** : une ligne par locale d'INTERFACE (`en`, `fr`) ;
   `ja` / `ja-latn` restent des locales de DONNÉES (ADR-095) et ne sont
-  **pas** indexées — un résultat de recherche est une exposition. Le
+  **pas** indexées : un résultat de recherche est une exposition. Le
   match est inter-locale, l'affichage est dans la locale du lecteur.
 - **Anti-spoil** : chaque chaîne indexée porte ses ancres de
   progression (`search_gates`) ; le curseur filtre **en SQL, avant le
   LIMIT**. Les deux cas sont couverts et testés : une entité dont
   l'_existence_ est un spoiler (`event:nika-reveal`, ch. 1044) ne
-  renvoie **rien** — jamais une ligne « résultat masqué », qui serait
+  renvoie **rien** : jamais une ligne « résultat masqué », qui serait
   elle-même un spoiler ; et une entité qui existe mais dont le _nom
   tardif_ est un spoiler reste trouvable sous le nom qu'elle porte au
   curseur (Luffy au ch. 50 : « Luffy » oui, « Straw Hat » non).
@@ -990,7 +990,7 @@ construit DANS `dist/onepiece.db` par `packages/db-builder`, une route
   de résultats. Les narratifs ne sont pas indexés tant que les marqueurs
   `:::spoiler:::` ne sont pas analysés (voir ADR-108).
 
-**Note de dette repérée en passant — CORRIGÉE le 2026-08-27** (voir
+**Note de dette repérée en passant : CORRIGÉE le 2026-08-27** (voir
 l'entrée « chantiers UI » ci-dessous) : `resolveEntityName`
 (`server/views.ts`) résolvait `canonical_name_key` **sans** le curseur,
 si bien qu'une page d'entité pouvait afficher un nom postérieur au
@@ -999,32 +999,32 @@ curseur là où la recherche, elle, filtrait.
 > **LIRE `/docs/VISION.md` AVANT TOUT TRAVAIL SUR `apps/web`, LES
 > IMPORTEURS OU L'ACQUISITION.** Il porte l'intention produit, les publics
 > visés, la lecture du concurrent (onenoobiece.fr), la **calibration du
-> goût du mainteneur** (9 itérations de design, 7 rejetées — références
+> goût du mainteneur** (9 itérations de design, 7 rejetées : références
 > aimées et rejetées, registres qui échouent et pourquoi), les acquis à ne
 > pas défaire, et la tension de licence CC-BY-SA à trancher avant tout
 > import massif depuis Fandom.
 
-**2026-08-27 — ADR-107 (licence) + le pipeline d'import débloqué et
+**2026-08-27 : ADR-107 (licence) + le pipeline d'import débloqué et
 instrumenté.** Brief mainteneur : données d'abord, comptes plus tard,
 refonte complète du schéma pilotée par une analyse Fandom réelle,
 images « TMDB + visuels tiers avec politique de retrait ».
 
-_Ce que l'inspection a trouvé_ — le récit « 37 entités parce que
+_Ce que l'inspection a trouvé_ : le récit « 37 entités parce que
 l'egress est bloqué » était faux. Le pipeline existe, tourne en CI (les
 runners ont l'egress), et il échouait pour trois raisons opérationnelles,
 toutes visibles dans le log du run 5 de `fandom-import` (2026-08-07) :
-(a) `gh pr create` interdit — _GitHub Actions is not permitted to create
+(a) `gh pr create` interdit: _GitHub Actions is not permitted to create
 or approve pull requests_ ; la branche `import/fandom-31224649430` était
 poussée avec 8 épisodes, seule la PR manquait, et le job mourait en
 exit 1 (3 runs sur 5 morts là) ; (b) le crawl prenait les 25 premières
 pages retournées par l'API sur une catégorie de 1231, soit les
-« Episode N (Special Edited Version) » — des remontages récapitulatifs
+« Episode N (Special Edited Version) » : des remontages récapitulatifs
 dont l'Episode Box porte `#=N`, donc écrits comme `anime-episode:1..8` :
 **des données fausses aux bons identifiants**, que la validation ne peut
 pas voir puisque la forme est parfaite ; (c) 17 échecs sur 25 sans
 aucune raison affichée, alors que `crawl()` les collectait déjà.
 
-_Livré._ **ADR-107** — faits structurés seulement, jamais de prose (y
+_Livré._ **ADR-107** : faits structurés seulement, jamais de prose (y
 compris paraphrasée par IA : le modèle n'est pas une étape de
 blanchiment), les trois couches juridiques distinguées (droit d'auteur /
 droit sui generis des bases art. L341-1 CPI / CGU), corpus en
@@ -1039,14 +1039,14 @@ plus l'ordre de file déterministe (`orderCrawlQueue`) qui fait que
 `--skip-known` saute les pages déjà au registre, pour que deux runs
 successifs avancent. **Échecs imprimés** groupés par raison.
 **`fandom:analyze` devient un instrument de conception** : profil de
-valeurs par champ (`field-shape.ts` — taux de remplissage, cardinalité,
+valeurs par champ (`field-shape.ts` : taux de remplissage, cardinalité,
 exemples réels, forme inférée number/date/wikilink/template/enum_like/
 prose) lu sur le wikitext BRUT, car `cleanValue` détruit précisément les
 trois signaux utiles ; et surtout **survol hors infobox**
 (`page-structure.ts`) : titres de section, **signatures de colonnes des
 wikitables avec compte de lignes**, densité de `{{Qref}}`. C'est là que
-vit le gros de la donnée — listes de chapitres et d'épisodes, tableaux de
-casting, apparitions par source — et un inventaire limité aux infobox
+vit le gros de la donnée : listes de chapitres et d'épisodes, tableaux de
+casting, apparitions par source, et un inventaire limité aux infobox
 n'en voyait rien. Preset `--full` (40 échantillons, sans plafond).
 **Workflow `fandom-analyze.yml`** qui lance le relevé et **commite le
 rapport** sur une branche `audit/` : le CI voit Fandom, la session le lit
@@ -1057,23 +1057,23 @@ Actions → General → Workflow permissions → _Allow GitHub Actions to
 create and approve pull requests_. Sans lui l'import pousse des branches
 sans jamais ouvrir de PR (le workflow ne meurt plus, il imprime l'URL de
 comparaison, et accepte un secret `IMPORT_PR_TOKEN` en contournement).
-(2) **Décision de déploiement d'`apps/web`** — voir le fil ouvert
+(2) **Décision de déploiement d'`apps/web`** : voir le fil ouvert
 ci-dessous. (3) Lancer `fandom-analyze` une fois le lot mergé : c'est
 l'entrée obligée de la refonte de schéma.
 
-**2026-08-09 — v9 : layouts par type + apparitions au grain unité.**
+**2026-08-09, v9 : layouts par type + apparitions au grain unité.**
 Demande mainteneur : trous à droite sur la page personnage, layouts
 distincts par type, toutes les données avec leur historique,
 apparitions sur total de chapitres/épisodes, hero « version large
 faible opacité en pleine largeur + rectangle arrondi format affiche
 par-dessus », prev/next dans le hero pour les entités numérotées.
-(a) **ADR-105** : `features-characters` fusionnée dans `features` —
+(a) **ADR-105** : `features-characters` fusionnée dans `features`,
 le grain (arc / chapitre / épisode) est porté par le type de la
 source, pas par le nom de la relation ; `arc-roles` →
 `narrative-roles` ; `role` et `appearance_type` deviennent
 optionnels ; 63 relations, 10 règles ; 3 changements cassants
 assumés, aucune migration (0 arête concernée). (b) **ADR-106** :
-registre de layouts par type — 12 modules, bandes `full`/`split`/
+registre de layouts par type: 12 modules, bandes `full`/`split`/
 `pack`, 16 types écrits, dégradation imposée par le _renderer_
 (`bandsFor` ajoute une bande finale contenant tout slot omis, type
 inconnu → `GENERIC_LAYOUT`), testée sur les 16 types + 3 inconnus.
@@ -1084,11 +1084,11 @@ apparitions livré mais invisible : 0 arête `features` unité→personnage
 dans le corpus, il s'allumera sans changement de code. 520 tests.
 **Ne pas merger avant validation du rendu par le mainteneur.**
 
-**2026-08-09 — v8.1, révision ciblée du v8.** Retour mainteneur :
+**2026-08-09 : v8.1, révision ciblée du v8.** Retour mainteneur :
 « j'aime pas le header au niveau de la progress bar et les couleurs
 un peu aléatoires vertes et bleu. j'aime bien le gold par contre. »
 Direction v8 conservée, deux corrections. (a) **ADR-104** : la teinte
-par entité ne parcourt plus les 360° — elle indexe une liste de dix
+par entité ne parcourt plus les 360° : elle indexe une liste de dix
 accords écrits à la main dans la bande chaude 12–100° (or, laiton,
 ocre, cuivre, safran, orange brûlé, vermillon, sang-de-bœuf, terre,
 ambre). Plus aucun vert/cyan/bleu/violet, y compris dans les tokens
@@ -1103,7 +1103,7 @@ compact. Sémantique du cookie `web_progress`, filtrage anti-spoil et
 `isDepartureVisible` inchangés. 511 tests verts. **Ne pas merger
 avant validation explicite du rendu.**
 
-**2026-08-09 — design v8 « Grand Line ».** v7 rejeté (« hyper IA,
+**2026-08-09 : design v8 « Grand Line ».** v7 rejeté (« hyper IA,
 même les couleurs vont pas »). Premier retour de goût exploitable du
 mainteneur sur des sites de référence : **aime** starwars.com/databank
 et la page champions de League of Legends ; **tiède** letterboxd
@@ -1111,12 +1111,12 @@ et la page champions de League of Legends ; **tiède** letterboxd
 criterion (« bof »). Motif extrait : l'image EST l'interface, sombre
 atmosphérique mais la couleur vient de l'œuvre, typo display brandée,
 grilles filtrables par facette, mouvement au survol, sensation de
-produit officiel de franchise — l'inverse du minimalisme arty et de
+produit officiel de franchise : l'inverse du minimalisme arty et de
 l'éditorial imprimé, ce qui explique rétrospectivement l'échec de v6
 et v7 qui visaient précisément ce registre. Livré : héros plein cadre
 pour toutes les entités (art génératif poussé à l'échelle 1440×560,
 passes d'atmosphère), rosters filtrés par facettes dérivées du schéma,
-**teinte par entité** (ADR-103) — le hash de l'id donne une teinte qui
+**teinte par entité** (ADR-103) : le hash de l'id donne une teinte qui
 repointe les tokens de thème, donc chaque page a sa couleur sans rien
 à saisir, contraste WCAG garanti par boucle de remontée de luminance
 et testé sur les 360 teintes. Bug corrigé au passage : `Math.hypot`
@@ -1125,10 +1125,10 @@ d'hydratation sur toute page portant de l'art ; routé via `Math.sqrt`.
 507 tests verts. **Ne pas merger avant validation explicite du rendu
 par le mainteneur.**
 
-**2026-08-09 — art génératif d'entité (ADR-102).** Le corpus n'a
+**2026-08-09 : art génératif d'entité (ADR-102).** Le corpus n'a
 aucune image utilisable (3 entités `image`, domaine factice, 0
-fichier) : la tuile monogramme « lettre dans un carré gris » — le
-tell « maquette IA » le plus visible — est remplacée par une
+fichier) : la tuile monogramme « lettre dans un carré gris », le
+tell « maquette IA » le plus visible : est remplacée par une
 composition abstraite déterministe par entité
 (`apps/web/src/lib/entity-art.ts` + `components/EntityArt.tsx`).
 Hash FNV-1a de l'id → PRNG mulberry32 → mêmes paramètres pour
@@ -1136,7 +1136,7 @@ toujours, SSR/client identiques, aucun JS client. **Grammaire par
 type** : character→figure, crew→ensign, arc→horizon, event→impact,
 devil-fruit→spiral, manga-chapter→panels, volume→stack,
 document/reference→folio ; **tout type non mappé dégrade vers la
-famille générique `field`** (variante dérivée du hash du TYPE) —
+famille générique `field`** (variante dérivée du hash du TYPE),
 règle ADR-091. **Zéro littéral de couleur** : le générateur n'émet
 que `var(--art-*)`, les 9 tokens vivent dans `src/styles.css`
 (`--art-bg/ink/glow` + `--art-1..6`, des RÔLES pas des teintes) →
@@ -1144,7 +1144,7 @@ le re-skin v8 = éditer ces 9 valeurs. Planche de contrôle :
 `bun run -F @onepiece-wiki/web art:preview`. 489 tests verts,
 lint/typecheck/knip/build OK.
 
-**2026-08-09 — design v7 « Vignette » (7e itération, remplace v6).**
+**2026-08-09 : design v7 « Vignette » (7e itération, remplace v6).**
 v6 rejeté (« unique mais dégueulasse, ça fait pas moderne du
 tout »). Lecture du pendule : v2–v5 modernes-mais-génériques, v6
 unique-mais-daté → la cible est les deux (finition Letterboxd/A24,
@@ -1155,19 +1155,19 @@ image + nom + sous-label groupés par type avec compteurs et
 repli « Voir les N autres » (`ShowMoreList`), ordre d'importance
 ADR-091 avec dégradation. Nouveautés fonctionnelles demandées :
 **anciens membres visibles** (grille « Anciens membres » atténuée,
-période affichée) avec règle anti-spoil testée — un départ au-delà
+période affichée) avec règle anti-spoil testée : un départ au-delà
 du curseur rend le membre ACTUEL (`isDepartureVisible` dans
 `server/progress.ts`, 5 tests) ; **design prévu pour beaucoup de
 relations** (budgets de repli 8/12/28 par type de groupe). 472
 tests verts. NB : le corpus n'a aucune arête `until` → pas
 d'ancien membre visible en captures ; chemin testé unitairement.
 
-**2026-08-09 — design v6 « La Gazette » (après merge PR #120).** Le
+**2026-08-09 : design v6 « La Gazette » (après merge PR #120).** Le
 v5 « Le Log » a été rejeté par le mainteneur (« trop IA », 6e rejet).
 Diagnostic : les 5 itérations partageaient l'ADN « web app moderne à
 composants » (cards arrondies, pills, grilles uniformes, accents
-lumineux) — c'est cet ADN qui lit « IA ». v6 l'abandonne : **objet
-imprimé sombre** (almanach/gazette) — Fraunces (display) +
+lumineux), c'est cet ADN qui lit « IA ». v6 l'abandonne : **objet
+imprimé sombre** (almanach/gazette) : Fraunces (display) +
 Newsreader (texte) auto-hébergées, encre chaude
 `oklch(0.168 0.009 65)` + texte os, filets hairline 1px + doubles
 filets + points de conduite, zéro border-radius/ombre/dégradé/pill,
@@ -1179,18 +1179,18 @@ verts, lint/typecheck/build OK, fonctionnel inchangé
 validation explicite du rendu par le mainteneur** (engagement pris
 après le 6e rejet).
 
-**2026-08-09 — lot PR #120 livré.** (a) **ADR-099** implémenté :
+**2026-08-09 : lot PR #120 livré.** (a) **ADR-099** implémenté :
 `led-by`/`captains`/`introduces-character`/`awakening-of`/`total_bounty`
 supprimés (dérivations en présentation : leader/prime totale depuis
 les arêtes member-of entrantes), vocabulaires fusionnés, DSL
 arêtes-entrantes avec `CorpusContext` (check:coherence uniquement)
 
-- règle fruit-mangé≠détenu — 64 relations / 104 propriétés / 9
+- règle fruit-mangé≠détenu : 64 relations / 104 propriétés / 9
   règles. (b) **ADR-100** : flag `factual` posé sur 51 propriétés de
-  production — le formulaire n'y offre plus le sac épistémique.
+  production : le formulaire n'y offre plus le sac épistémique.
   (c) **ADR-101** : importeur api-onepiece complet (9 ressources,
   fusion EN/FR, match-diff, images en URL seule avec licence
-  `unverified-external`) — 103 tests fixtures ; endpoint bloqué ici,
+  `unverified-external`) : 103 tests fixtures ; endpoint bloqué ici,
   run mainteneur : `bun run -F @onepiece-wiki/importers
 onepiece-api:import`. (d) **Design v5 « Le Log »** : rail de
   progression signature (frise manga, remplissage or jusqu'au
@@ -1199,9 +1199,9 @@ onepiece-api:import`. (d) **Design v5 « Le Log »** : rail de
   plaque BOUNTY, palette abysse/os/or-paille/vermillon, cartes riches
   (épithète/rôle/prime) taillées au contenu. 467 tests.
 
-**2026-08-09 — arbitrage mainteneur sur l'audit + directives UI.**
+**2026-08-09: arbitrage mainteneur sur l'audit + directives UI.**
 Principe posé par le mainteneur : « une seule propriété/relation
-pour gérer une donnée — pas 2x capitaine, pas 2x l'enregistrement ».
+pour gérer une donnée, pas 2x capitaine, pas 2x l'enregistrement ».
 **ADR-099** tranche TOUTES les questions de goût de l'audit :
 `led-by`/`captains`/`introduces-character`/`awakening-of` supprimées
 (leadership = `member-of{role: leader}`, crew-roles gagne `leader`,
@@ -1212,7 +1212,7 @@ seul `membership-statuses`, DSL étendu aux arêtes entrantes
 évalué avec contexte corpus dans check:coherence uniquement) + règle
 fruit-mangé≠détenu. Relations 68→64. **ADR-100** : flag
 `factual: true` sur les propriétés de production (numéros, titres de
-sources, dates, runtime, métadonnées d'images…) — le formulaire n'y
+sources, dates, runtime, métadonnées d'images…) : le formulaire n'y
 offre plus le sac épistémique (cru par, attesté par…), uniquement
 les qualifiers déclarés ; `name` des personnages garde tout
 (identités cachées). Côté wiki : cartes entités enrichies (image +
@@ -1221,13 +1221,13 @@ membres/cast/utilisateurs/listings, prime totale d'équipage dérivée.
 PR #119 (design v4 sombre dense + unification liens + ADR-098)
 mergée sur main juste avant.
 
-**2026-08-09 — lot PR #119 : design wiki v3, unification dashboard,
+**2026-08-09, lot PR #119 : design wiki v3, unification dashboard,
 audit de redondance.** (a) Le wiki public a été redessiné DEUX fois
 sur verdicts mainteneur : v2 sombre (Bricolage/ambre) jugée « trop
 IA » → **v3 registre ouvrage de référence** : blanc papier, encre,
 filets pleine largeur au lieu de boîtes, infobox liste de
 définitions à la Wikipedia, un seul bleu éditorial (liens), zéro
-pastille/ornement, Bricolage 700 + Inter, chiffres tabulaires —
+pastille/ornement, Bricolage 700 + Inter, chiffres tabulaires,
 look unique clair assumé (spec WEB_APP.md §Identity/Style). (b) Les
 relations inverses du dashboard rendent au design des propriétés
 (lignes cliquables, détail lecture seule, Gérer ADR-097 au niveau
@@ -1247,11 +1247,11 @@ devenir de `led-by` et `captains`, dérivation
 extension DSL `has_active_incoming_relation` pour les règles
 inter-entités (held-vs-eaten…).
 
-**2026-08-09 — ADR-096 livré sur main (PR #117) ; chantier ADR-097 +
+**2026-08-09 : ADR-096 livré sur main (PR #117) ; chantier ADR-097 +
 web v2.1 en cours.** Provenance par item sur
 `believed_by`/`known_truth_by` livrée (forme union, normaliseur
 `entityRefItems`, 375 tests). Nouveau lot sur directive mainteneur :
-(1) **ADR-097** — gestionnaire d'arêtes entrantes généralisé
+(1) **ADR-097** : gestionnaire d'arêtes entrantes généralisé
 (GET/POST `/api/entities/:type/:slug/incoming/:R`, bouton « Gérer »
 sur chaque groupe inverse autorisé par le schéma, deltas en un
 commit/une PR, gate ADR-088, généralisation du flow cast ADR-021) ;
@@ -1259,16 +1259,16 @@ commit/une PR, gate ADR-088, généralisation du flow cast ADR-021) ;
 `/e`/`/t`, domaine one-piece.wiki = config déploiement côté
 mainteneur) + refonte du traitement d'images (« moins IA » : aucun
 cadre cassé, tuiles monogramme éditoriales, ratios réservés,
-fade-in) — spec dans WEB_APP.md §URLs / §Image treatment.
+fade-in): spec dans WEB_APP.md §URLs / §Image treatment.
 
-**2026-08-08 — ADR-095 livré sur main (PR #116) ; ADR-096 en
+**2026-08-08 : ADR-095 livré sur main (PR #116) ; ADR-096 en
 cours.** Les locales de données `ja`/`ja-latn` sont éditables au
 dashboard (popover de traductions : 日本語 partout, Rōmaji gated par
 `romanizable` sur name/epithet/title_key ; `translationLocalesFor`
 est l'unique siège de la règle), seed Luffy en kana/rōmaji, 353
 tests. **ADR-096** (dernier item noté→code) : items de
 `believed_by`/`known_truth_by` en `EntityId | { target, source? }`
-(pas de migration — la chaîne nue reste canonique sans provenance),
+(pas de migration : la chaîne nue reste canonique sans provenance),
 normaliseur unique `entityRefItems`, coherence compte cibles + sources
 par item, diff d'historique rend « Cible (since …) », affordance
 source par item dans le formulaire ; démo sur l'entrée
@@ -1277,25 +1277,25 @@ le code » est SOLDÉ : tout est livré, fixé par ADR (affiliation
 089), ou explicitement gated (knowledge graph → filtre spoiler ;
 runs Fandom live → egress mainteneur).
 
-**2026-08-08 — One Piece Wiki v1 + sync Fandom livrés sur main (PR
+**2026-08-08 : One Piece Wiki v1 + sync Fandom livrés sur main (PR
 #115, ADR-091/092/093/094).** `apps/web` est devenu le wiki public
 (layout wiki, curseur anti-spoil SSR `web_progress`, layouts par type
 avec dégradation générique, contexte `?scope=`, strip contribution →
-dashboard, footer GitHub + Buy Me a Coffee) — 31 tests + 35 checks
+dashboard, footer GitHub + Buy Me a Coffee): 31 tests + 35 checks
 Playwright ; captures envoyées au mainteneur. `packages/importers` a
 gagné `fandom:analyze` (sweep structurel complet, rapport
 JSON+MD + GAPS) et `fandom:updates` (file de deltas par révisions vs
-registre ADR-081) — 68 tests fixtures ; l'egress Fandom reste bloqué
+registre ADR-081) : 68 tests fixtures ; l'egress Fandom reste bloqué
 ici (CONNECT 403), exécution live côté mainteneur. Références
 externes + documents in-universe promus d'IDEAS (voir entrée
 précédente). **ADR-095 en cours** : locales de données `ja` +
 `ja-latn` éditables au dashboard uniquement (Rōmaji restreint aux
-propriétés `romanizable: true` — name/epithet/title_key), jamais en
+propriétés `romanizable: true` : name/epithet/title_key), jamais en
 UI ni sur le wiki v1, narratifs en/fr inchangés. **Wave 3 toujours en
 file** : provenance par item sur `believed_by` (séquencée après
-ADR-095 — même surface EntityForm).
+ADR-095 : même surface EntityForm).
 
-**2026-08-08 — promotions IDEAS : références externes (ADR-093) +
+**2026-08-08, promotions IDEAS : références externes (ADR-093) +
 documents in-universe (ADR-094).** Both parked entries promoted per
 the IDEAS contract (ROADMAP follow-up 6 + ADRs + DATA_MODEL sections
 first). ADR-093: core `reference` entity type (`url` required,
@@ -1309,21 +1309,21 @@ ADR-094: one-piece `document` entity type (`document_kind` vocab,
 `profiles`/`held-by`/`depicted-by` extended to document; seeded
 `document:luffy-first-wanted-poster` (profiles character:monkey-d-luffy since
 manga-chapter:96). 37 entities, all additive (compat snapshot
-updated). Wave 3 (per-item provenance on `believed_by`) stays queued
-— big cross-cutting migration, own ADR needed.
+updated). Wave 3 (per-item provenance on `believed_by`) stays queued,
+big cross-cutting migration, own ADR needed.
 
-**2026-08-08 — inventaire "tout ce qui est noté mais pas dans le
+**2026-08-08 : inventaire "tout ce qui est noté mais pas dans le
 code", vague 1 (ADR-089 + ADR-090).** Sweep of every deferred note
 (IDEAS.md, ADR-087 leftovers, ADR-009 follow-ups): (a) **ADR-089**
 fixes the affiliate-links architecture (canonical URLs only in
 `/data`, render-time decoration from deploy config, `rel="sponsored
-nofollow"` + mandatory disclosure) — design-only, implementation
+nofollow"` + mandatory disclosure): design-only, implementation
 gated on a real signed program; the IDEAS.md bullet now points at
 it. (b) **ADR-090**: the rule DSL gains `scope: 'relation'`
 (`relation_type` selector, edge conditions `qualifier_equals` /
 `target_type_is`, expectations `qualifier_present` /
 `qualifier_present_one_of`; findings anchor `relationType` /
-`relationIndex`) — shipped rule
+`relationIndex`): shipped rule
 `available-on-needs-target-anchor` (advisory: an `available-on`
 edge needs `external_id` OR `url`); and `link_template` became
 multi-entry with a `region` qualifier per the `publications`
@@ -1339,7 +1339,7 @@ parked deliberately**: knowledge graph (gated on the spoiler
 filter, per IDEAS.md), public-app feature parking lot (ADR-027
 list), AI ingest / schema admin / Yjs / mobile-app entries.
 
-**2026-08-08 — public reader app skeleton (`apps/web`, Phase 6.0
+**2026-08-08: public reader app skeleton (`apps/web`, Phase 6.0
 foundation).** New workspace `@onepiece-wiki/web` (TanStack Start +
 Base UI + Tailwind v4, dev port 4200): the read-only public site over
 the SQLite artifact, first consumer of the ADR-086 additions
@@ -1347,7 +1347,7 @@ the SQLite artifact, first consumer of the ADR-086 additions
 `translations` / `narratives` tables). Structure: `server/db.ts`
 (prepared `bun:sqlite` statements, lazy singleton, walk-up artifact
 discovery + `ONEPIECE_DB_PATH` override), `server/catalogue.ts`
-(schema-engine catalogue, fs in dev / glob bundle in prod — dashboard
+(schema-engine catalogue, fs in dev / glob bundle in prod: dashboard
 recipe), `server/views.ts` (display-ready view models: localized
 names, schema/vocab labels, epistemic badges + `actual_value`, both
 relation directions from `source_entity_id` alone), `src/api.ts`
@@ -1360,19 +1360,19 @@ renderer (no new render dep). Turbo: `web#build` depends on
 characters / Luffy (properties, both relation directions, FR toggle,
 404), `vite build` + `.output` smoke test under Bun, 9 new bun tests
 (markdown parser + real-artifact view models incl. Sabo epistemic
-history — suite skips when the artifact is absent). Gotcha logged in
+history: suite skips when the artifact is absent). Gotcha logged in
 `server/views.ts`: a mixed `import { type X, fn }` from the
 bun:sqlite-backed module lost its value specifiers in the dev SSR
-transform — namespace import instead. Not yet (later 6.x): spoiler
+transform, namespace import instead. Not yet (later 6.x): spoiler
 cursor, search, per-type templates, SEO/SSG, locale routes, images.
 Vercel deploy config for this app is intentionally untouched
 (dashboard-only `vercel.json`; deploy wiring is a flagged follow-up
 per CLAUDE.md §7).
 
-**2026-08-08 — rules gain opt-in `enforcement: 'blocking'`
+**2026-08-08: rules gain opt-in `enforcement: 'blocking'`
 (ADR-088).** Maintainer's "custom rules between entities in the Zod
 verification": `RuleSchema` grew an optional
-`enforcement: 'advisory' | 'blocking'` (default advisory — the
+`enforcement: 'advisory' | 'blocking'` (default advisory: the
 ADR-085 principle is untouched, all five canon-knowledge rules stay
 advisory). Blocking = the dashboard save/create endpoints re-run
 `evaluateRules` on the save payload and refuse with
@@ -1391,8 +1391,8 @@ so no canon false-positive is possible). Tests: rules.test.ts
 server rule-block.test.ts (422 payload). Docs: DATA_MODEL /
 SCHEMA_SPEC § Rules + ADR-088.
 
-**2026-08-08 — providers generalised (ADR-087).** Maintainer's
-"structure providers" (Amazon/Crunchyroll/…): NO new entity type —
+**2026-08-08: providers generalised (ADR-087).** Maintainer's
+"structure providers" (Amazon/Crunchyroll/…): NO new entity type,
 `streaming-platform` is already the generic provider node (generic
 labels + `platform-kinds` streaming/reader/store). Additive widening
 only: `available-on` v3 (`valid_from_types` += `volume`), `volume` v2
@@ -1404,16 +1404,16 @@ only: `available-on` v3 (`valid_from_types` += `volume`), `volume` v2
 `external_id` 1000486, + factual `part-of-volume`). Qualifier registry
 completed for `available-on` (ADR-078 follow-up: `external_id`,
 `verified_at`, `url`, `region`, `requires_subscription`,
-`subtitle_langs`, `dub_langs` — 27 qualifier types; the edge editor no
+`subtitle_langs`, `dub_langs`: 27 qualifier types; the edge editor no
 longer shows humanized English ids in FR). Compat snapshot
 regenerated (purely additive). Crunchyroll/netflix are seed-only for
-now (advisory UNREFERENCED warnings) — they get edges when
+now (advisory UNREFERENCED warnings): they get edges when
 anime-episode availability data lands. Per-region templates +
 "external_id-or-url" coherence rule still parked (ADR-084/087).
 
-**2026-08-08 — build pipeline: materialized inverses + translations/
+**2026-08-08, build pipeline: materialized inverses + translations/
 narratives in the artifact (ADR-086).** `packages/db-builder` extended
-(NOT a new package — BUILD_PIPELINE/ARCHITECTURE already name it as the
+(NOT a new package: BUILD_PIPELINE/ARCHITECTURE already name it as the
 pipeline): every stored edge now gets its inverse row materialized
 (`is_inferred=1`, `<type>.inverse`, new `label` column carrying the
 direction's localized labels; ADR-037 axes mirrored), deduplicated
@@ -1429,14 +1429,14 @@ against the 3 known double-stored `family-of` pairs; new `translations`
   §10 rewritten, SCHEMA_SPEC `inverse_inferred` reinterpreted as
   editorial-only.
 
-**2026-08-08 — history quiet lines + explore entry links + property
+**2026-08-08: history quiet lines + explore entry links + property
 info (maintainer feedback batch).** (1) History pages toned down: the
 change-line wire format went from `string` to
-`{ text, details? }` (`server/history-diff.ts` `HistoryChangeLine` —
+`{ text, details? }` (`server/history-diff.ts` `HistoryChangeLine`,
 `text` = value · compact since, `details` = the other qualifiers
 `Label : Valeur`-joined); the shared renderer shows only `text` in the
 normal foreground with the −/+ sign alone tinted (emerald/red at 70%),
-and `details` unfolds behind a per-line "voir plus" — nothing open by
+and `details` unfolds behind a per-line "voir plus": nothing open by
 default. (2) /explore stays read-only but every value line (both
 modes) is now a discreet link to the entity page with
 `?edit=<propertyId>.<entryIndex>`, opening that entry's editor there
@@ -1451,14 +1451,14 @@ Verified: 258 bun tests (history-diff tests adapted), typecheck, lint,
 format, dashboard build, Playwright pass (mocked history API,
 explore→editor deep link, Âge info line + filter).
 
-**2026-08-08 — Narrative editor v1 (the missing content brick).**
+**2026-08-08: Narrative editor v1 (the missing content brick).**
 Path convention settled and documented in DATA_MODEL § Narratives:
 `data/universes/<u>/narratives/<locale>/<entityType>/<fileBase>.md`,
 `<fileBase>` = the entity JSON's basename (pairs 1:1 with the entity
 file). Server: `GET/POST /api/entities/:type/:slug/narrative`
 (server/narrative.ts pure helpers, unit-tested; POST reuses the
 entity-save PR flow via the new `submitNarrativeEdit` in
-github-client — resume-PR routing included; emptied text deletes the
+github-client: resume-PR routing included; emptied text deletes the
 file, `commitMultipleFiles` now supports `content: null` deletions).
 Dashboard: collapsed "Narratif" section on the entity page
 (`NarrativeEditor.tsx`, EN/FR tabs + word counter + concision hint,
@@ -1467,7 +1467,7 @@ read-only until signed in). Prod data source now bundles
 trade-off). Open thread: `[[type:slug]]` link validation + build
 pipeline parsing of narratives still unimplemented (phase later).
 
-**2026-06-14 (evening) — C8 closed + C9/C5 additive waves.** Catalogue **36
+**2026-06-14 (evening): C8 closed + C9/C5 additive waves.** Catalogue **36
 entities / 101 properties / 70 relations / 63 vocabularies**. ADR-073
 (contract phase: legacy `volume` string dropped; migration `0005`, no-op on
 corpus), ADR-074 (`sbs-qa` + `qa-of`), ADR-075 (`is_color_spread` +
@@ -1476,22 +1476,22 @@ corpus), ADR-074 (`sbs-qa` + `qa-of`), ADR-075 (`is_color_spread` +
 ship `figurehead`, bounty `reason`), ADR-077 (C5 wave: fruit
 `weakness`/`awakening_outcome`/`interacts-with-fruit`/`held-by`, technique
 `is_secret`/`requires_haki`/`variant-of`). `adapted-by` was already the
-non-linear many-to-many — no change needed. **C8 complete; C9/C5 additive
+non-linear many-to-many: no change needed. **C8 complete; C9/C5 additive
 halves complete.** All shipped on PR #91. **The rest of the data campaign is
 blocked on the maintainer `[D]` calls** (DATA_EXPANSION_PLAN §4): #1 C1
 edition-variant qualifier, #3 era/temporal value, #5 fighting-style
 modelling, #6 ancient-weapon/artifact, #7 event breaking changes. **Also on
 PR #91**: W-F closed (shared `useApiResource` + `LoadFailed`, ADR-032) and
-W-A closed (qualifier-type registry, ADR-078 — catalogue is now 36 / 101 /
+W-A closed (qualifier-type registry, ADR-078: catalogue is now 36 / 101 /
 70 / 63 / **15 qualifier types**). NB: **ADR-072 is reserved by PR #90**
-(dashboard image display, open at the time of writing — disjoint files,
+(dashboard image display, open at the time of writing: disjoint files,
 merge order safe either way).
 
-**2026-06-14 (late) — maintainer vision drop, recorded.** Direction
+**2026-06-14 (late): maintainer vision drop, recorded.** Direction
 received in the maintainer's own words: (1) **Fandom-assisted ingestion**
 via the MediaWiki content API → **ADR-079** (importers v1 programme;
 BLOCKER for cloud runs: `onepiece.fandom.com` is denied by the session
-network policy — allowlist it in the Claude environment settings, or run
+network policy: allowlist it in the Claude environment settings, or run
 imports locally/CI); (2) **public-API additions** → **ADR-080**
 (field-lifecycle registry generated from compat snapshots, official npm
 SDK, per-entity history endpoint; Stripe-style pinning confirmed as the
@@ -1499,22 +1499,22 @@ existing URL-MAJOR + `X-API-Version` design; all still design-only,
 pre-freeze gate ADR-029 unchanged); (3) **dashboard UX coherence pass 2** and the SEO / partnerships /
 "incontournable" polish → parked in IDEAS.md pending their own ADRs
 (affiliate links explicitly need the dedicated ADR). **Importers v1 foundation
-shipped (same evening, PR #91)**: `packages/importers/src/fandom/` —
+shipped (same evening, PR #91)**: `packages/importers/src/fandom/`,
 `FandomClient` (action=parse, injectable fetch, response cache, rate
 limit), the wikitext utilities (nesting-aware template parser,
 `findTemplate`, `cleanValue`, `parseQrefs` → source ids,
 loose number/date parsing) and the first deterministic mapper
 (`mapChapter`: Chapter Box → corpus-shaped `manga-chapter` JSON +
 EN-title sidecar + warnings; validated against the generated Zod in
-tests — 10 tests, fixtures only). **Sync registry shipped
+tests: 10 tests, fixtures only). **Sync registry shipped
 (ADR-081)**: `data/import/fandom-pages.json` ledger + registry module
 (title normalization, redirect aliases, `detectEntityLinks`,
 `staleEntries`) + client `queryInfo`/`recentChangesSince` + real
 redirect fixture. Real fixtures from the maintainer replaced the
 hand-written ones (Qref params are `chap`/`ep`/`sbs`/`vol`; Chapter Box
-has no number/date params — ordinal from the page title; Episode Box
+has no number/date params: ordinal from the page title; Episode Box
 ordinal is `#`). **Character mapper shipped** (real Hyougoro Char Box fixture):
-deterministic scalars with per-value provenance — Qref parsing is now
+deterministic scalars with per-value provenance: Qref parsing is now
 recursive with named-backref resolution (`{{Qref|name=vivre card}}` →
 `databook-card:1329`), `{{Nihongo}}` alias/epithet parsing, MM-DD
 birthdays; affiliation/occupation/VAs surface as warnings for the AI
@@ -1525,8 +1525,8 @@ existing keys win; entity files conflict-safe unless `--overwrite`),
 `bun run import:fandom <chapter|episode|character> <page…> [--stage]`
 end-to-end CLI (dry-run default; response cache under `.cache/fandom`),
 `import:fandom check-updates` (ledger vs live revisions, exit 2 =
-stale), and `.github/workflows/fandom-sync.yml` — **manual-only**
-(`workflow_dispatch`; the daily cron line is committed commented-out —
+stale), and `.github/workflows/fandom-sync.yml`: **manual-only**
+(`workflow_dispatch`; the daily cron line is committed commented-out,
 enabling unattended runs is the maintainer's call). First live run
 needs only: local/CI execution (CI runners have egress) or the sandbox
 allowlist (ADR-079 §6). **Full-auto crawl shipped**:
@@ -1540,17 +1540,17 @@ admin queue), and `.github/workflows/fandom-import.yml` (**manual
 dispatch** with category/depth/limit inputs: crawl → stage → gauntlet →
 draft PR via `gh`; nothing merges without a human). Live lesson from
 runs 1–2 (2026-08-07): Fandom's chapter/episode categories hold **no
-direct articles** — only subcategories (One Piece Chapters → Chapters
-by Volume → Volume N) — so `categoryMembers` now descends `depth`
+direct articles**: only subcategories (One Piece Chapters → Chapters
+by Volume → Volume N), so `categoryMembers` now descends `depth`
 subcategory levels (default 2, dedup + 300-category cap) and **throws
 on MediaWiki error envelopes** instead of returning an empty list.
 Run 3 then hit the required-`released_at` gate (Chapter Box has no
 date → ADR-082 made it optional, v7); run 4 crawled/validated/pushed
-**24 chapters** but `gh pr create` died on the missing `import` label —
+**24 chapters** but `gh pr create` died on the missing `import` label,
 PR #94 (Chapters 2–25) was opened + labelled manually, and the
 workflow now creates both labels idempotently before opening the PR.
 **First live import PRs: #94 (24 chapters) and #96 (8 episodes,
-run 5 — data+labels green).** One admin toggle still blocks full
+run 5: data+labels green).** One admin toggle still blocks full
 autonomy: the repo setting **"Allow GitHub Actions to create and
 approve pull requests"** (Settings → Actions → General → Workflow
 permissions) is off, so the workflow's final `gh pr create` is denied
@@ -1560,7 +1560,7 @@ volume/databook-card + remaining infobox mappers (the crawl report
 ranks them by frequency), the AI prose-extraction pass. Next:
 W-B detail view, W-F2 UX conventions.
 
-**2026-08-08 — dashboard redesign (UX audit → ADR-083 → W-F2 layout
+**2026-08-08: dashboard redesign (UX audit → ADR-083 → W-F2 layout
 system → read-first form).** Grounded in a 9-agent code audit (124
 file-anchored findings) + real Playwright screenshots (9 routes × 3
 viewports, before/after). Shipped: **ADR-083** `recommended` property
@@ -1570,10 +1570,10 @@ character/manga-chapter/anime-episode); **layout tokens** `--header-h`
 bleed>`); unified radii/focus/invalid recipes; ≥16px mobile form
 controls (no iOS focus-zoom); single mobile nav (hamburger removed,
 BottomNav Rules-of-Hooks crash fixed); **read-first entity form**
-(filled rows collapse to value+provenance+×N summaries — Luffy mobile
+(filled rows collapse to value+provenance+×N summaries: Luffy mobile
 page 3100px → ~1500px; recommended-empty rows visible with amber tag;
-**live client Zod** via the browser-safe `entity-schema.ts` extraction
-— same validator at form/server/CLI); **completeness meters**
+**live client Zod** via the browser-safe `entity-schema.ts` extraction,
+same validator at form/server/CLI); **completeness meters**
 (PropertyNav "x/y of a complete article", per-row list meters via
 `server/completeness.ts`, content-based fill semantics); richer lists
 (two-line rows + meters, grouped home with empty types collapsed,
@@ -1586,9 +1586,9 @@ responsive + §field-states conventions in CONVENTIONS.md. Follow-ups
 tracked in ROADMAP §4 task 5 (narratives editor, cross-field rules
 ADR, microcopy sweep, external-images licensing decision).
 
-**2026-08-08 (b) — UX v2 feedback batch (live mobile test) + ADR-084.**
+**2026-08-08 (b): UX v2 feedback batch (live mobile test) + ADR-084.**
 All 20 tester points fixed on main: draft-tier hold-back (incomplete
-entries stay out of diff/PR, amber "brouillon" badge — no more instant
+entries stay out of diff/PR, amber "brouillon" badge: no more instant
 red errors), humanized validation lines ("Entrée 2 · Depuis : valeur
 manquante"), stacked per-entry summaries with C/E provenance, vocab
 labels resolved everywhere (no raw "scientist"), multi-enum as a
@@ -1600,16 +1600,16 @@ hydration bug fixed (SSR mismatch) + switcher is a Select, popups
 full-width on mobile, drawer padding/footer responsive, save bar
 responsive, sections-sheet reveal+scroll fixed, entity header History
 link → GitHub file history. **ADR-084**: availability by stable
-`external_id` + platform `link_template` (url now optional) — product
+`external_id` + platform `link_template` (url now optional): product
 ids (ASIN, episode ids) stored once, links generated later.
 
-**2026-08-08 (c) — ADR-085 rules + links panel + explorer + fix batch.**
-Sixth catalogue group `rules` (declarative, ADVISORY — never blocking):
+**2026-08-08 (c): ADR-085 rules + links panel + explorer + fix batch.**
+Sixth catalogue group `rules` (declarative, ADVISORY: never blocking):
 engine `schema-engine/src/rules.ts` (browser-safe, 6 tests) shared by
 `check:coherence` (`RULE_FINDING`) and the form's amber advisory panel;
 6 v1 rules (marine+bounty w/ Cross-Guild escape, single concurrent
 devil fruit, 2 epistemic anti-patterns, unanchored death, until<since);
-builtin `SYMMETRIC_RELATION_STORED_TWICE` — which found 3 REAL
+builtin `SYMMETRIC_RELATION_STORED_TWICE`, which found 3 REAL
 double-stored family-of edges in the corpus (ace↔luffy, ace↔sabo,
 luffy↔sabo), matching the dashboard's new conflicts detection.
 **Links panel** (`GET /api/entities/:type/:slug/links` + panel on the
@@ -1629,7 +1629,7 @@ autocomplete everywhere), empty-target relation entries render an
 inline target picker. Per-item provenance on believed_by parked in
 IDEAS.
 
-**2026-08-08 (d) — UX v3 batch (17-point mobile test).** **/explore v2**:
+**2026-08-08 (d): UX v3 batch (17-point mobile test).** **/explore v2**:
 type filter as the shared stay-open multi-select (no ids, harmonized
 heights), rows always expanded without entity ids or edit buttons,
 maintainer-chosen property columns with INLINE editing (no extra
@@ -1640,7 +1640,7 @@ history page** `/types/:type/:slug/history` (Octokit commit list per
 file path; the entity-header History link is now internal). **Form
 fixes**: schema-details badges moved to their own row (they overlapped
 the value summary on mobile), sections sheet reveal+scroll fixed (the
-Dialog scroll-lock was undoing the scroll — the retry now waits for
+Dialog scroll-lock was undoing the scroll: the retry now waits for
 lock release), remove-✕ on the last entry deletes the property key
 (phantom `{}` entry made it look dead), login autofocus removed
 (mobile keyboard hid the GitHub button). **Links panel v2**: qualifier
@@ -1649,26 +1649,26 @@ vocabularies (`side: whitebeard_allies` → « Camp : Alliés de Barbe
 Blanche »), per-row edit affordance (outgoing → scrolls to the
 relation editor; incoming → jumps to the storing entity), and
 **double-stored symmetric edges reframed as an INFO note** (maintainer
-call: both-sides storage is informative, never an error — the pipeline
+call: both-sides storage is informative, never an error, the pipeline
 generates inverses, so a missing opposite is by design). Registry
 gained `role`/`side`/`outcome` (20 qualifier types). Popovers/selects
 switched to `positionMethod='fixed'` (bottom-anchored popups grew the
-document — phantom gap + stray scroll). Combobox chrome i18n'd.
+document: phantom gap + stray scroll). Combobox chrome i18n'd.
 Follow-up (same day): the UI locale now persists in a COOKIE
 (`dashboard_locale`) read by the root loader during SSR (with
 Accept-Language fallback for first visits), so the first paint is
-already in the user's language — no EN→FR flash, `<html lang>` correct
+already in the user's language: no EN→FR flash, `<html lang>` correct
 server-side, and locale-dependent fetches (`/api/audit?locale=`) fire
 once instead of EN-then-FR. localStorage kept as legacy fallback,
 reconciled post-hydration. Also: /explore filters no longer sticky
 (maintainer call), inline editing extended to the DEFAULT explore mode
-(tap a value in the always-expanded rows — same CellEditor as columns
+(tap a value in the always-expanded rows: same CellEditor as columns
 mode, booleans toggle in place), and the history page shows each
 commit's changed lines inline (server fetches per-commit patches for
 the newest 25 commits, `+`/`-` lines capped at 30 with a truncation
-count — what changed is visible without clicking through to GitHub).
+count: what changed is visible without clicking through to GitHub).
 
-## 2026-08-08 (e) — Fandom character mapper v2
+## 2026-08-08 (e): Fandom character mapper v2
 
 Two real defects fixed and two deterministic-resolution passes added
 (`packages/importers/src/fandom/character.ts`, 224 tests green):
@@ -1697,7 +1697,7 @@ The CLI + crawl orchestrator thread the context (registry title index
 - occupations index) automatically; calling the mapper without a
   context degrades to v1 warnings-only behaviour.
 
-## 2026-08-08 (f) — entity form: value list + per-entry side sheet
+## 2026-08-08 (f), entity form: value list + per-entry side sheet
 
 Maintainer-requested rework of the property rows: the inline accordion
 (EntryCards expanding in place) is gone. Each property now shows its
@@ -1711,22 +1711,22 @@ sheet immediately. `QualifierSheet.tsx` was split into reusable
 `SideSheet` (controlled panel) + `QualifierRowList` (list-all body) +
 the original trigger-owned `QualifierSheet` (still used by the
 relations editor). Hotfix (same day): the SSR locale read broke
-in the PRODUCTION bundle only — Rollup rewrote the loader's dynamic
+in the PRODUCTION bundle only: Rollup rewrote the loader's dynamic
 `import('@tanstack/react-start/server')` into a self-import of the
 SSR chunk, whose exports don't carry the h3 helpers ("getCookie is
 not a function" on Vercel; dev was fine). Fixed by moving the read
-into a `createServerFn` with static imports — the server-fn compiler
+into a `createServerFn` with static imports: the server-fn compiler
 extracts the handler cleanly from both bundles. Verified on the built
 nitro server (curl: cookie→fr, Accept-Language→fr, default→en) plus a
 full Playwright pass against the prod build (form sheet, links panel,
 explore locale=fr single fetch, history banner).
 
-## 2026-08-08 (g) — history page: semantic property/value changes
+## 2026-08-08 (g), history page: semantic property/value changes
 
 Maintainer feedback: "afficher sous forme de changements de propriétés
 et valeurs, pas en mode json". The per-commit raw `+`/`-` patch lines
 are gone. `server/history-diff.ts` diffs the entity JSON at each
-commit against its predecessor (file contents fetched per version —
+commit against its predecessor (file contents fetched per version,
 listCommits is path-filtered so consecutive rows are consecutive
 versions; the oldest commit of a complete history diffs against
 nothing = creation) and reports grouped changes per property /
@@ -1738,18 +1738,18 @@ page renders label + red `−` / green `+` lines, groups kept whole
 under a 20-line per-commit budget with a truncation note. 6 new
 tests (230 total).
 
-## 2026-08-08 (h) — quiet-by-default sweep + relations redesigned
+## 2026-08-08 (h): quiet-by-default sweep + relations redesigned
 
-Maintainer feedback batch: (1) /explore is READ-ONLY again — inline
+Maintainer feedback batch: (1) /explore is READ-ONLY again, inline
 editing (both modes), the drafts store and the bulk save bar are
 deleted (−540 lines); the amber chip walls collapsed to ONE muted
 gap line per row, the completeness meter is the only visual signal.
 (2) The prod "phantom popups on reload" bug (draft auto-apply
 tripping every PropertyRow's open-on-count-grow adjust) is structurally
-fixed by the lifted single-editor state — verified by seeding an
+fixed by the lifted single-editor state: verified by seeding an
 IndexedDB draft (3 grown properties → 0 editors open after reload).
 (3) "Par défaut, rien d'ouvert": the links panel no longer auto-opens
-at ≥sm. (4) RelationsEditor rewritten to the property pattern —
+at ≥sm. (4) RelationsEditor rewritten to the property pattern,
 full-width edge lines per relation type (target name + resolved
 qualifier summary + C96 since), click → SideSheet (mobile) / inline
 sticky panel (desktop), all qualifiers via QualifierRowList, remove in
@@ -1760,29 +1760,29 @@ section (incoming edges from the links API, grouped by inverse label,
 every qualifier ("Mort · C574 · Statut épistémique : Confirmé") and a
 GLOBAL /history page lists recent data commits with per-entity change
 groups (sidebar link under Explorer). Follow-up: the open entry editor
-mirrors into `?edit=<propertyId>.<index>` on the entity route —
+mirrors into `?edit=<propertyId>.<index>` on the entity route,
 opening pushes a history entry, browser Back CLOSES the editor (and
 still discards never-filled entries) instead of leaving the page;
 explicit close pops the pushed entry so the stack stays balanced;
 deep-linked `?edit` restores the editor. Drawer/new-entity forms keep
 local-only state (`syncEditorToUrl` opt-in).
 
-## 2026-08-08 (i) — Fandom volume mapper
+## 2026-08-08 (i): Fandom volume mapper
 
 `mapVolume` (`packages/importers/src/fandom/volume.ts`): Volume Box →
 `volume` entity (number from the "Volume N" page title, EN title →
 `volume.<n>.title` sidecar, JP release → `released_at` territory jp).
 Schema gaps stay warnings: isbn/pages (no property), EN release
 (`released_at` single-valued), chapters range (belongs on the chapter
-side as `part-of-volume` — the warning lists the ordinal range).
+side as `part-of-volume`: the warning lists the ordinal range).
 Wired into `detectKind`/crawl + the CLI (`import:fandom volume …`).
 **Fixture `volume-12.json` is SYNTHETIC** (network policy still denies
-onepiece.fandom.com) — validate against a live capture on the first
+onepiece.fandom.com): validate against a live capture on the first
 CI run and replace, like chapter-1044/episode-1071 were. **Arc mapper
 deliberately NOT built**: corpus arc ids are editorial shorthand
 (`arc:wano` ↔ "Wano Country Arc"), so deterministic slugify would mint
 diverging duplicates, and the required historical `name` needs a
-human-chosen `since` anchor — arc pages keep ranking via
+human-chosen `since` anchor: arc pages keep ranking via
 `unknownBoxes` until a live Arc Box capture proves a clean path.
 
 **Current phase**: 4.3 (see ROADMAP). **Post-4.3 order re-sequenced by
@@ -1790,7 +1790,7 @@ ADR-032** (tooling-before-ingest): W-F → W-A → W-B → W-C → W-E → W-D,
 then resume 3.5 → 6 → 7 → 8 → 9+. Workstream breakdown below
 (§ "Active plan").
 
-**2026-06-14 — schema expansion + consolidation campaign (ADR-060…069), all
+**2026-06-14: schema expansion + consolidation campaign (ADR-060…069), all
 merged.** Catalogue **34 entities / 89 properties / 62 relations / 59
 vocabularies**. New media/production entities: `album`+`contains-track`
 (ADR-060), `video-game` (ADR-061), `live-action-series`+`live-action-episode`
@@ -1799,22 +1799,22 @@ vocabularies**. New media/production entities: `album`+`contains-track`
 (all breaking, migrate-forward): relation dedup pass 3 (ADR-066), unified
 release dates `released_at`+`territory` (ADR-067), dropped `canonicity` →
 derive from `canon_scope` (ADR-068), and merged `references` into `features`
-(ADR-069). **Migration system now exercised**: `0001`–`0004` under
+(ADR-069). **Migration system now exercised**: `0001` to `0004` under
 `/data/migrations` (mostly no-ops on the current corpus; `0002` rewrote 10
 chapter files); import via **relative path** to the engine, not the package
 specifier (README fixed). The full **apply-all-pending migration runner** now
-exists — `bun run migrate:all` (+ `--dry-run`/`--check`) with a committed
+exists: `bun run migrate:all` (+ `--dry-run`/`--check`) with a committed
 `applied.json` ledger (ADR-070). Remaining schema lag: §1 tree + §2
 allowed-relations in INVENTORY only.
 
-## Open / blocked threads — resume here
+## Open / blocked threads: resume here
 
-### 0. `apps/web` n'est déployé nulle part — DÉCISION MAINTENEUR REQUISE
+### 0. `apps/web` n'est déployé nulle part : DÉCISION MAINTENEUR REQUISE
 
 Le wiki public **n'est en ligne sur aucun domaine**. `vercel.json`
 construit le _dashboard_ (`apps/dashboard/.output`) ; rien ne construit
 `apps/web`. Conséquence directe sur le brief : les chantiers UI (§5.1)
-et SEO (§5.4 / priorité 4) ne valent rien tant que ça dure — on ne peut
+et SEO (§5.4 / priorité 4) ne valent rien tant que ça dure : on ne peut
 pas acquérir de visiteurs Google sur un site qui n'existe pas.
 
 Ce n'est pas un oubli de configuration, c'est un choix d'exécution que
@@ -1831,14 +1831,14 @@ Bun. Or **Vercel exécute du Node**. Et la dépendance n'est pas locale à
 
 Deux issues réelles :
 
-- **A — héberger sous Bun** (Fly.io, Railway, un conteneur). Zéro
+- **A : héberger sous Bun** (Fly.io, Railway, un conteneur). Zéro
   changement de code : `bun run start` exécute déjà `.output/server/
   index.mjs`, le preset nitro `node-server` est le défaut hors Vercel.
   Coût : une plateforme de plus à opérer, et on quitte Vercel pour le
   wiki alors que le dashboard y reste.
-- **B — rester sur Vercel** et introduire une couche d'accès SQLite
+- **B : rester sur Vercel** et introduire une couche d'accès SQLite
   choisie au runtime (`bun:sqlite` en dev sous Bun, `better-sqlite3`
-  sous Node) — ce qu'ADR-012 avait explicitement anticipé (« read-side
+  sous Node) : ce qu'ADR-012 avait explicitement anticipé (« read-side
   under Node if/when a serverless target requires it »). Coût : la
   couche touche `apps/web` ET `packages/sdk`, et l'artefact `.db` doit
   être embarqué dans la fonction selon le motif ADR-019. Ça mérite son
@@ -1847,14 +1847,14 @@ Deux issues réelles :
 Ma recommandation : **B**, parce que garder une seule plateforme vaut
 la couche d'abstraction, que l'ADR-012 la prévoit déjà, et que le
 motif d'embarquement de l'artefact est éprouvé sur le dashboard. Mais
-c'est un arbitrage d'infrastructure — dis-moi lequel et j'écris l'ADR
+c'est un arbitrage d'infrastructure : dis-moi lequel et j'écris l'ADR
 et le code. Rien ne part sur `main` avant.
 
-### 1. Production dashboard `/api/*` 404 — ROOT CAUSE FOUND + FIXED (code)
+### 1. Production dashboard `/api/*` 404: ROOT CAUSE FOUND + FIXED (code)
 
 - Symptom: `https://dashboard.one-piece.wiki/api/schemas` → Vercel edge
   `NOT_FOUND`, while SSR routes (`/`, `/types/character`, `/login`) work
-  fine via the function. So the function deploys and runs — only
+  fine via the function. So the function deploys and runs: only
   `/api/*` is intercepted **before** reaching it.
 - **Real root cause (proven 2026-06-13 by probing prod):** Vercel's
   legacy **zero-config Serverless Functions** convention treats a
@@ -1866,18 +1866,18 @@ et le code. Rien ne part sur `main` avant.
   filenames) returned **500 FUNCTION_INVOCATION_FAILED** (Vercel built
   them as broken functions), while `/api/schemas` + any non-file path
   returned **404 NOT_FOUND**. The earlier "Vite preset / stale deploy /
-  operational" theory was **wrong** — the deploy was current and the
+  operational" theory was **wrong**: the deploy was current and the
   function was live; `/api/*` never reached it.
 - **Fix (this PR):** renamed `apps/dashboard/api/` →
   `apps/dashboard/server/` so there is no root-level `api/` dir for
-  Vercel to claim. The public URL `/api/*` is unchanged — it is the
+  Vercel to claim. The public URL `/api/*` is unchanged: it is the
   TanStack route path `src/routes/api/$.ts` (splat → `handleApiRequest`),
   independent of the server-lib dir name. Updated the 4 references:
   route import, dashboard `tsconfig.json` include, `package.json`
   `dev:api-legacy` script, `knip.json` entry. Typecheck + lint + vercel-
   preset build all green; only `__server.func` is emitted; catch-all
   config intact.
-- **Verify after deploy** (routing effect can't be checked locally —
+- **Verify after deploy** (routing effect can't be checked locally,
   DoD #7): `curl -s -o /dev/null -w "%{http_code}\n"
   https://dashboard.one-piece.wiki/api/schemas` → expect **200** (was
   404). Also confirm `/api/server` no longer 500s (should be handled by
@@ -1896,14 +1896,14 @@ et le code. Rien ne part sur `main` avant.
   **compiling `apps/dashboard/api/*.ts` as zero-config serverless
   functions** in its own context without our `@types/bun`/`@types/node`.
   Proof: every erroring file is in the `api/*.ts` import graph (api/ +
-  the packages it imports) — **zero errors come from `src/**`** (the
+  the packages it imports): **zero errors come from `src/**`** (the
   2302-module tree nitro actually bundles). It is **non-fatal** (deploy
   exits 0) AND it disappears entirely once `api/` is renamed (PR #32):
   no `api/` dir → Vercel compiles nothing there → no tsc pass → no
   flood. The "genuine-looking" errors pass our CI typecheck and are
   artifacts of the degraded (types-missing) context, not real bugs.
 
-### 2. Admin schema editor (Phase 5) — proposed, not started
+### 2. Admin schema editor (Phase 5): proposed, not started
 
 - Goal: control fields / values / enums from the dashboard.
 - Plan: **same dashboard app**, an admin-gated `/schema` section (not a
@@ -1921,31 +1921,31 @@ From the 2026-06-13 audit. **Done this run**: db-builder derived fields
 (is_first, primary_canon_scope), display-name dedup, github-client
 save-flow tests, the migration helper. **Pending**:
 
-- ~~**qualifiers schema-driven**~~ — **DONE (ADR-078):** the
+- ~~**qualifiers schema-driven**~~: **DONE (ADR-078):** the
   qualifier-type registry (`/data/schemas/qualifier-types/**`, 7 base +
   8 common) feeds loader → catalogue → `/api/schemas` →
   `resolveQualifiers(registry, locale, …)`. Follow-ups tracked in the
   ADR (relation-qualifier labels, UI_STRINGS overrides, coherence
   check on `default_qualifiers` ids).
-- **db-builder inference engine** — public events reveal facts to
+- **db-builder inference engine**: public events reveal facts to
   participants; death events update status transitively. Needs Phase
   3.5 data to be useful.
-- **multi-medium spoiler progression** — `packages/sdk/src/progression.ts`
+- **multi-medium spoiler progression**: `packages/sdk/src/progression.ts`
   only models `manga_chapter`; add anime/film axes + cross-medium
   reachability (reaching an episode implies its adapted chapter).
 - **Playwright e2e** for the entity-create → PR flow (none exists yet).
-- **decompose god-modules** — `EntityForm.tsx` (~1876 L) and
+- **decompose god-modules**: `EntityForm.tsx` (~1876 L) and
   `server/server.ts` (~1776 L). **ADR-first**. Also burns down
   react-doctor's ~254 advisory findings (mostly react-hooks deps here).
-- ~~**schema-driven display name**~~ — **DONE (ADR-031):** entity types
+- ~~**schema-driven display name**~~: **DONE (ADR-031):** entity types
   declare an ordered `display_name_properties`; resolver defaults to
   `['name','title_key']` only when a type omits it. No data migration.
   **Follow-up the feature now unlocks:** `image` (→ `caption_key`) and
-  `sbs` currently fall back to slug (no `name`/`title_key`) — give them
+  `sbs` currently fall back to slug (no `name`/`title_key`): give them
   real display names by declaring `display_name_properties` (own PR;
   it's a display behaviour change, left out of ADR-031 to keep it
   behaviour-preserving).
-- ~~**relation epistemic axis**~~ — **DONE (ADR-037):** `epistemic_status`
+- ~~**relation epistemic axis**~~: **DONE (ADR-037):** `epistemic_status`
   / `believed_by` / `known_truth_by` / `revealed_since` are now base
   qualifiers on every relation (engine-provided, guarded by
   `RELATION_DECLARES_BASE_QUALIFIER`), typed in both validators
@@ -1954,7 +1954,7 @@ save-flow tests, the migration helper. **Pending**:
   `RelationRecord`. Unblocks disguise-of / same-identity-as (G-series) and
   secret-alliance / double-agent modelling. No data migration.
 
-### 4. Data-model expansion (clusters) — in progress
+### 4. Data-model expansion (clusters): in progress
 
 Driven by `/docs/DATA_EXPANSION_PLAN.md` (Fandom-survey synthesis → clusters
 C1–C9, each = one ADR + PR). **Shipped:** ADR-037 (relation epistemic axis),
@@ -1966,32 +1966,32 @@ nations), ADR-044 (C7-core: `person` entity + `voiced-by`/`portrayed-by` +
 `location_status` + crew territorial control), ADR-046 (materials: `material`
 entity + `made-of` + Seastone's `nullifies_devil_fruits`), ADR-047 (C8a:
 `semi_canon` tier + `wanted_poster`/`eyecatcher` + `arc_number`). **Remaining
-(committed order — user said "tout"):** ~~C8-rest~~ **done 2026-06-14 evening**
-(ADR-071/073 volume, ADR-074 sbs-qa, ADR-075 chapter enrichment — see the
+(committed order: user said "tout"):** ~~C8-rest~~ **done 2026-06-14 evening**
+(ADR-071/073 volume, ADR-074 sbs-qa, ADR-075 chapter enrichment: see the
 dated entry at the top), C9-rest (race/concept additions,
 ancient-weapon/artifact, event enrichment, `era` entity + the `[D]` structured
-in-universe temporal value — biggest), C5 (fighting-styles/Haki/techniques), C1
-(naming/i18n editions — invasive, deliberately last; note `name-types` already
+in-universe temporal value: biggest), C5 (fighting-styles/Haki/techniques), C1
+(naming/i18n editions: invasive, deliberately last; note `name-types` already
 carries `native_script`/`romanized`/`literal_meaning`). All clusters touch
 DECISIONS.md +
 INVENTORY.md, so **merge sequentially**: pull main, branch, `compat:snapshot`
 per cluster. **INVENTORY refresh** (per-item sub-sections lag the true catalogue
-counts) is tracked in `DATA_EXPANSION_PLAN.md` §5 — a catalogue-generated
+counts) is tracked in `DATA_EXPANSION_PLAN.md` §5: a catalogue-generated
 rewrite, its own PR.
 
-### 5. Universe scoping / G6 relocation — DONE
+### 5. Universe scoping / G6 relocation: DONE
 
 **Decision 2026-06-14** (user: avoid letting the debt grow): G6 done in two PRs,
 both behaviour- and contract-preserving (loader re-merges `core ∪ one-piece`;
 `forUniverse` is test-only; `compat.ts` ignores `universes`; merged catalogue
 identical at 22/79/58/48).
 
-- **PR1 — guard fix (ADR-048)** [merged #63]: `checkUniverseScopes` no longer
+- **PR1, guard fix (ADR-048)** [merged #63]: `checkUniverseScopes` no longer
   treats the _applicability_ lists (`relation.valid_from_types`/`valid_to_types`,
   `property.applies_to_entity_types`) as dependencies; `forUniverse` filters them
   per universe. Kept: entity→properties, entity→allowed_relations,
   entity→display_name_properties, property→enum_ref, relation→qualifier-enum.
-- **PR2 — relocation (ADR-049)**: moved the One-Piece closure into
+- **PR2, relocation (ADR-049)**: moved the One-Piece closure into
   `data/universes/one-piece/schemas/`. **Core** (9 entities): `image`,
   `manga-chapter`, `anime-episode`, `film`, `arc`, `saga`, `event`, `person`,
   `databook` + 36 generic props + 17 universal relations + 24 meta/generic
@@ -2002,7 +2002,7 @@ identical at 22/79/58/48).
   schemas under `data/universes/one-piece/schemas/`, universal ones under
   `data/schemas/`.
 
-### 6. Production & credits + availability programme — in progress
+### 6. Production & credits + availability programme: in progress
 
 User asked (2026-06-14) for full anime/film production data + platform links.
 A Fandom audit (Episode Box / Song Box / Movie Box) confirmed: per-episode staff
@@ -2011,20 +2011,20 @@ Box), per-dub cast, film credits + regional releases. **All universal → core.*
 Slices (each ADR + PR):
 
 1. **`staffed-by`** episode/film → person (role qualifier) + person-roles
-   (storyboard/art_director/lyricist/arranger/producer) + dub-studios+=netflix —
+   (storyboard/art_director/lyricist/arranger/producer) + dub-studios+=netflix,
    **ADR-050 [done, #65]**.
 2. **`theme-song`** entity + `theme-of` (→ anime-episode/film/arc; usage/sequence/
    episode_from/to/broadcast_version) + `theme-song-usage` vocab; credits reuse
    `staffed-by` (widened +=theme-song); `record_label`/`track_length` props; titles
-   via `name` `name_type` — **ADR-051 [done, this PR]**.
-3. Episode/film props: `tv_rating`, `anime_original`, `film_number` — **ADR-053
+   via `name` `name_type`: **ADR-051 [done, this PR]**.
+3. Episode/film props: `tv_rating`, `anime_original`, `film_number`, **ADR-053
    [done, this PR]**. (Eyecatcher = `features` + `appearance_type: eyecatcher`,
    no new field. Per-dub titles/dates fold into C1 i18n.)
 4. **Platform availability** (W-E): `streaming-platform` entity (name,
    `platform_kind` → `platform-kinds` streaming/reader/store, `homepage_url`) +
    `available-on` relation (anime-episode/manga-chapter/film → streaming-platform;
    qualifiers url/region/requires_subscription/subtitle_langs/dub_langs/
-   verified_at/since) — **ADR-052 [done, this PR]**. **Amends ADR-028** —
+   verified_at/since): **ADR-052 [done, this PR]**. **Amends ADR-028**,
    relation-to-entity, NOT the `object` value-type ADR-028 assumed (unbuilt;
    value-types are string/number/boolean/enum/multi_enum/date/entity_ref/
    source_ref/i18n_key/markdown). Live-action availability now works:
@@ -2032,15 +2032,15 @@ Slices (each ADR + PR):
    (ADR-062).
 
 **New-domain clusters** (user: "tout tout tout"; from a 4-agent Fandom audit).
-**STATUS 2026-06-14 — all delivered** (see the dated summary at the top): `company`
+**STATUS 2026-06-14, all delivered** (see the dated summary at the top): `company`
 (prior), `databook-card` (prior), `album` (ADR-060), `video-game` (ADR-061),
 `live-action-series`+`live-action-episode` (ADR-062), `merchandise` (ADR-065),
 plus stage shows as `live-performance` (ADR-064). **OVAs/specials changed approach**:
 modelled as a dedicated **`anime-special`** entity with a `special_kind`
-(ova/tv_special/ona) **format** axis (ADR-063), _not_ a new `ova` canon-scope value
-— format is orthogonal to canonicity. Original (now-superseded) plan below:
+(ova/tv_special/ona) **format** axis (ADR-063), _not_ a new `ova` canon-scope value,
+format is orthogonal to canonicity. Original (now-superseded) plan below:
 
-- **Real-world `company` entity** (core) — devs/publishers/labels/studios/
+- **Real-world `company` entity** (core): devs/publishers/labels/studios/
   manufacturers; + `produced-by` relation (media → company, `role` qualifier).
   Foundational; unblocks games/merch/music/live-action. (Note: in-universe
   `organization` is OP-scoped; real-world companies are distinct + universal.)
@@ -2052,7 +2052,7 @@ modelled as a dedicated **`anime-special`** entity with a `special_kind`
 - **`databook-card`** entity (Vivre Card / Visual Dictionary): `card_number`,
   `card_kind` vocab (character/extra/skill/ship), measured-fact snapshot props
   (historised), `profiles` → character/df/ship, `sourced-from` → databook. NB the
-  audit found **no six-axis stat hexagon** — cards are descriptive/measured.
+  audit found **no six-axis stat hexagon**: cards are descriptive/measured.
 - **`album`** entity + `contains-track` (album → theme-song, many-to-many,
   qualifiers disc/track_number/version_note); `album_kind` vocab; reuse
   `staffed-by` (widen += album). theme-song doubles as the track entity.
@@ -2062,7 +2062,7 @@ modelled as a dedicated **`anime-special`** entity with a `special_kind`
 - **`merchandise`** entity (+ `product-line`, `product-type` vocabs);
   manufacturer/collab via `produced-by` → company.
 
-## Active plan (ADR-032) — tooling before ingest
+## Active plan (ADR-032): tooling before ingest
 
 Six workstreams, built in this order; each ships as independent PR(s).
 No runtime DB: live PR/contributor data is read from the GitHub API on
@@ -2070,12 +2070,12 @@ demand (module-level cache like `api.ts`); derived aggregates are
 computed server-side or emitted as generated TS manifests under
 `packages/` (cf. `packages/schemas/generated`); image bytes stay on R2.
 
-- **W-F — UI-coherence foundation** — **DONE 2026-06-14 evening.** The
+- **W-F (UI-coherence foundation**) **DONE 2026-06-14 evening.** The
   `<Banner>`/`<Button>` halves had already shipped with the #85
-  overhaul; the last piece — the shared **`useApiResource`** hook
+  overhaul; the last piece: the shared **`useApiResource`** hook
   (`src/hooks/use-api-resource.ts`, no new dependency; note TanStack
   Query is NOT actually in the dep tree despite the earlier note) +
-  the shared `<LoadFailed>` error banner — landed on PR #91, replacing
+  the shared `<LoadFailed>` error banner: landed on PR #91, replacing
   the duplicated `useEffect`+`useState`+`.catch(setError)`+`Failed:`
   blocks in the 7 fetching routes (index, type list/table/new,
   entity edit, apparitions, source cast). Route-local derived state
@@ -2084,11 +2084,11 @@ computed server-side or emitted as generated TS manifests under
   1876 L, `inputs.tsx` 1103 L, `server/server.ts` 1776 L) remains a
   later **ADR-first** slice, done opportunistically as W-B/C/D touch
   those files.
-- **W-A — DONE 2026-06-14 evening.** The `check:coherence` linter half
-  had already shipped earlier; the last piece — the schema-driven
-  qualifier registry (ADR-078, `/data/schemas/qualifier-types/**`) —
+- **W-A: DONE 2026-06-14 evening.** The `check:coherence` linter half
+  had already shipped earlier; the last piece: the schema-driven
+  qualifier registry (ADR-078, `/data/schemas/qualifier-types/**`),
   landed on PR #91.
-- **W-B — admin queue + contributors** — **slice 1 DONE 2026-06-14
+- **W-B (admin queue + contributors**) **slice 1 DONE 2026-06-14
   evening** (PR #91): `GET /api/admin/pulls` (github-client
   `listAdminQueue` + contributor parsed from the Contributors bullet),
   gated `/admin/queue` route (list, Approve-merge → promote, Reject →
@@ -2101,19 +2101,19 @@ computed server-side or emitted as generated TS manifests under
   **parsing the PR-body Contributors bullet** (bot owns commits, so
   GitHub's author APIs don't reflect humans). `packages/contribution-
   stats` util; optional build-time `contributors.generated.ts`.
-- **W-C — schema/enum/value editor** (pulls Phase 5 fwd). Vocabulary
+- **W-C: schema/enum/value editor** (pulls Phase 5 fwd). Vocabulary
   (enum) editor first (additive, PR label `vocabulary`) → property-type
   editor (+ impact analysis, reuse `bun run migrate`) → entity-type
   editor (admin-only, ≥2 reviews, incl. `display_name_properties`), PR
   label `schema-breaking`. Reuse the form generator + github-client.
-- **W-E — availability links** (ADR-028, already designed). `availability`
+- **W-E: availability links** (ADR-028, already designed). `availability`
   object property (`{platform,url,kind,region?,subtitle_langs?,
   dub_langs?,requires_subscription?,verified_at?}`, `allow_multiple`) on
   anime-episode/manga-chapter/film; `streaming-platforms` vocabulary.
   Prereq: `SCHEMA_SPEC` `object` value-type section (ADR-026) + a
   repeating-object-row form input. **Affiliate links = separate net-new
   ADR** (FTC disclosure, `rel="sponsored nofollow"`, program/tag model).
-- **W-D — media library + image UX.** `/media` gallery (filter by
+- **W-D: media library + image UX.** `/media` gallery (filter by
   license/format/spoiler/usage, search, "where used"); image **reuse
   picker** in the form (widen `depicted-by.valid_from_types` first);
   **display images** on entity detail/list/cards, spoiler-gated by
@@ -2164,7 +2164,7 @@ computed server-side or emitted as generated TS manifests under
 - **Un crawl Fandom n'est jamais jeté** (ADR-116). L'ordre du workflow
   est stage → push → validate → PR ; la validation ne fait pas échouer
   le job. Si elle échoue, **corrige le fichier sur la branche d'import,
-  ne relance pas le crawl** — dix minutes throttlées pour retomber sur
+  ne relance pas le crawl** : dix minutes throttlées pour retomber sur
   le même fichier.
 - **`workflow_dispatch` lit le workflow de la branche par défaut.** Un
   correctif de workflow qui vit sur une branche n'agit pas tant que la
@@ -2173,7 +2173,7 @@ computed server-side or emitted as generated TS manifests under
   silence.** `Chapters` n'existe pas ; MediaWiki renvoie une liste vide
   pour une catégorie inexistante, donc le run réussit en affichant
   `0 page(s)`. Le vrai nom est `One Piece Chapters`, 0 page en direct et
-  5 sous-catégories — d'où `depth: 3`. Liste complète :
+  5 sous-catégories : d'où `depth: 3`. Liste complète :
   `docs/audits/fandom-structure-*.json` (2641 catégories).
 - **Les sources avant les sujets.** Importer `Devil Fruits` avant les
   chapitres a produit 138 `ENTITY_REFERENCE_NOT_FOUND` : chaque `since`
@@ -2184,16 +2184,16 @@ computed server-side or emitted as generated TS manifests under
   d'avant le reset arrivé après.
 
 - **Build before committing**, and **deploy config can't be verified
-  locally** — CLAUDE.md Definition of done #7. CI now builds the
+  locally**: CLAUDE.md Definition of done #7. CI now builds the
   dashboard, but `vercel.json` / nitro preset changes only prove out on
   Vercel.
 - commitlint allowed types: `feat fix refactor docs test chore data
   schema perf style` — **no `ci`** (use `chore` for tooling/CI).
 - `react-doctor install` overwrites `.git/hooks/pre-commit` (hijacks
-  lefthook) — restore with `bunx lefthook install`.
-- dprint markdown turns a line starting with `+` into a list marker —
+  lefthook): restore with `bunx lefthook install`.
+- dprint markdown turns a line starting with `+` into a list marker,
   don't start prose lines with `+`.
-- Unit tests run on `bun test` (not Vitest — ADR-030).
+- Unit tests run on `bun test` (not Vitest: ADR-030).
 - On Windows the working tree can drift to CRLF; `.gitattributes`
   enforces LF. Stage intentionally (the tree may show phantom CRLF
   diffs).

@@ -20,5 +20,7 @@ commit-msg:
   commands:
     commitlint:
       run: bun x commitlint --edit {1}
-    attribution:
-      run: bun scripts/check-attribution.ts {1}
+    # No credit to an AI assistant, no dash used as a pause, a blank line
+    # after the header (7IBO/socle, outils/scripts/commit-message.ts).
+    conventions:
+      run: bun scripts/commit-message.ts {1}
