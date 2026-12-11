@@ -23,16 +23,17 @@ image store, never into its files (511 files per version).
 
 ## Last recapture
 
-Last recapture: `c2ba690` (09/12/2026)
+Last recapture: `89b4354` (11/12/2026)
 Interface folders: `apps/web/src/`, `apps/web/server/`
 
 The script `reference.mjs` of the skill reads these two lines: keep their
 words.
 
-`c2ba690` is the commit Vercel deployed to production on 02/12/2026. The
-cloud container cannot reach the live site, so the capture runs a
-production build of that commit, with the SQLite artifact built from the
-same commit's `/data`: same code, same data.
+`89b4354` is the head of `main` after the merges of 11/12/2026 (#180 to
+#192), which Vercel deployed to production. The previous capture was
+`c2ba690` (09/12/2026). The cloud container cannot reach the live site,
+so the capture runs a production build of that commit, with the SQLite
+artifact built from the same commit's `/data`: same code, same data.
 
 ## How to recapture
 
@@ -50,7 +51,9 @@ first-visit banner closed except on its own view. Long pages are cut at
 full height, and the canvas frame says where a page was cut.
 
 A recapture uploads the new images, points each frame to its new
-address, deletes the old images, then updates the commit above.
+address, then updates the commit above. The old images stay: the
+canvas's earlier versions still show them, and they are the « before »
+of the redesign (settled on 11/12, Thibault can reopen it).
 
 ## This app's own rule
 
@@ -105,6 +108,7 @@ dark only, so every capture is dark.
 | Arc, saga, volume                                               | Histoire    | n/a               | yes         | n/a         | n/a        | n/a     | n/a             | no               | yes | yes  |
 | Chapter, episode                                                | Histoire    | n/a               | yes         | n/a         | n/a        | n/a     | n/a             | no               | yes | yes  |
 | SBS, databook card                                              | Histoire    | n/a               | yes         | n/a         | n/a        | n/a     | n/a             | no               | yes | yes  |
+| Legal notice (French, English)                                  | Accueil     | n/a               | n/a         | n/a         | n/a        | n/a     | n/a             | n/a              | yes | yes  |
 | Search results                                                  | Recherche   | yes (empty query) | no          | yes         | n/a        | n/a     | yes (no result) | no               | yes | yes  |
 | Not found (type, entity)                                        | Recherche   | n/a               | n/a         | n/a         | n/a        | n/a     | yes             | n/a              | yes | yes  |
 
@@ -113,8 +117,8 @@ Why « n/a »:
 - Loading: pages are rendered on the server and arrive whole; the site
   shows no waiting state. The redesign adds one (REFONTE part 2,
   « Vitesse »), drawn on its boards.
-- Server error: no view triggers one without breaking the code. Seen on
-  09/12: `/sitemap.xml` answers 500; the robots and sitemap fix is open.
+- Server error: no view triggers one without breaking the code.
+  `/sitemap.xml` answers 404 until launch on purpose (#189, #192).
 - Empty list: no entity type is empty in the data.
 - Both 404 views render the same page.
 
