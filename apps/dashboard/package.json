@@ -16,6 +16,7 @@
     "@base-ui-components/react": "^1.0.0-rc.0",
     "@base-ui/react": "1.4.1",
     "@fontsource-variable/geist": "5.2.8",
+    "@onepiece-wiki/console-errors": "workspace:*",
     "@onepiece-wiki/github-client": "workspace:*",
     "@onepiece-wiki/schema-engine": "workspace:*",
     "@onepiece-wiki/schemas": "workspace:*",

@@ -16,6 +16,8 @@ import { Route as RobotsDottxtRouteImport } from './routes/robots[.]txt'
 import { Route as SearchRouteImport } from './routes/search'
 import { Route as SitemapDotxmlRouteImport } from './routes/sitemap[.]xml'
 import { Route as TypeSlugRouteImport } from './routes/$type_.$slug'
+import { Route as ApiClientErrorRouteImport } from './routes/api.client-error'
+import { Route as ApiHealthRouteImport } from './routes/api.health'
 import { Route as TTypeRouteImport } from './routes/t.$type'
 import { Route as TypeSlugSectionRouteImport } from './routes/$type_.$slug_.$section'
 import { Route as ETypeSlugRouteImport } from './routes/e.$type.$slug'
@@ -55,6 +57,16 @@ const TypeSlugRoute = TypeSlugRouteImport.update({
   path: '/$type/$slug',
   getParentRoute: () => rootRouteImport,
 } as any)
+const ApiClientErrorRoute = ApiClientErrorRouteImport.update({
+  id: '/api/client-error',
+  path: '/api/client-error',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ApiHealthRoute = ApiHealthRouteImport.update({
+  id: '/api/health',
+  path: '/api/health',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const TTypeRoute = TTypeRouteImport.update({
   id: '/t/$type',
   path: '/t/$type',
@@ -79,6 +91,8 @@ export interface FileRoutesByFullPath {
   '/search': typeof SearchRoute
   '/sitemap.xml': typeof SitemapDotxmlRoute
   '/$type/$slug': typeof TypeSlugRoute
+  '/api/client-error': typeof ApiClientErrorRoute
+  '/api/health': typeof ApiHealthRoute
   '/t/$type': typeof TTypeRoute
   '/$type/$slug/$section': typeof TypeSlugSectionRoute
   '/e/$type/$slug': typeof ETypeSlugRoute
@@ -91,6 +105,8 @@ export interface FileRoutesByTo {
   '/search': typeof SearchRoute
   '/sitemap.xml': typeof SitemapDotxmlRoute
   '/$type/$slug': typeof TypeSlugRoute
+  '/api/client-error': typeof ApiClientErrorRoute
+  '/api/health': typeof ApiHealthRoute
   '/t/$type': typeof TTypeRoute
   '/$type/$slug/$section': typeof TypeSlugSectionRoute
   '/e/$type/$slug': typeof ETypeSlugRoute
@@ -104,6 +120,8 @@ export interface FileRoutesById {
   '/search': typeof SearchRoute
   '/sitemap.xml': typeof SitemapDotxmlRoute
   '/$type_/$slug': typeof TypeSlugRoute
+  '/api/client-error': typeof ApiClientErrorRoute
+  '/api/health': typeof ApiHealthRoute
   '/t/$type': typeof TTypeRoute
   '/$type_/$slug_/$section': typeof TypeSlugSectionRoute
   '/e/$type/$slug': typeof ETypeSlugRoute
@@ -118,6 +136,8 @@ export interface FileRouteTypes {
     | '/search'
     | '/sitemap.xml'
     | '/$type/$slug'
+    | '/api/client-error'
+    | '/api/health'
     | '/t/$type'
     | '/$type/$slug/$section'
     | '/e/$type/$slug'
@@ -130,6 +150,8 @@ export interface FileRouteTypes {
     | '/search'
     | '/sitemap.xml'
     | '/$type/$slug'
+    | '/api/client-error'
+    | '/api/health'
     | '/t/$type'
     | '/$type/$slug/$section'
     | '/e/$type/$slug'
@@ -142,6 +164,8 @@ export interface FileRouteTypes {
     | '/search'
     | '/sitemap.xml'
     | '/$type_/$slug'
+    | '/api/client-error'
+    | '/api/health'
     | '/t/$type'
     | '/$type_/$slug_/$section'
     | '/e/$type/$slug'
@@ -155,6 +179,8 @@ export interface RootRouteChildren {
   SearchRoute: typeof SearchRoute
   SitemapDotxmlRoute: typeof SitemapDotxmlRoute
   TypeSlugRoute: typeof TypeSlugRoute
+  ApiClientErrorRoute: typeof ApiClientErrorRoute
+  ApiHealthRoute: typeof ApiHealthRoute
   TTypeRoute: typeof TTypeRoute
   TypeSlugSectionRoute: typeof TypeSlugSectionRoute
   ETypeSlugRoute: typeof ETypeSlugRoute
@@ -211,6 +237,20 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof TypeSlugRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/api/client-error': {
+      id: '/api/client-error'
+      path: '/api/client-error'
+      fullPath: '/api/client-error'
+      preLoaderRoute: typeof ApiClientErrorRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/api/health': {
+      id: '/api/health'
+      path: '/api/health'
+      fullPath: '/api/health'
+      preLoaderRoute: typeof ApiHealthRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/t/$type': {
       id: '/t/$type'
       path: '/t/$type'
@@ -243,6 +283,8 @@ const rootRouteChildren: RootRouteChildren = {
   SearchRoute: SearchRoute,
   SitemapDotxmlRoute: SitemapDotxmlRoute,
   TypeSlugRoute: TypeSlugRoute,
+  ApiClientErrorRoute: ApiClientErrorRoute,
+  ApiHealthRoute: ApiHealthRoute,
   TTypeRoute: TTypeRoute,
   TypeSlugSectionRoute: TypeSlugSectionRoute,
   ETypeSlugRoute: ETypeSlugRoute,
