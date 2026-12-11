@@ -47,6 +47,7 @@ import { Chip, ListBand, type SortOption } from '../components/list/ListBand';
 import { ListTable } from '../components/list/ListTable';
 import { t } from '../lib/chrome';
 import { validateScopeSearch } from '../lib/scope';
+import { canonicalUrl, seoHead, typeListDescription } from '../lib/seo';
 import { useLocale } from './__root';
 
 export const Route = createFileRoute('/$type')({
@@ -57,11 +58,22 @@ export const Route = createFileRoute('/$type')({
       data: { locale: context.locale, type: params.type },
     });
     if (view === null) throw notFound();
-    return view;
+    return {
+      ...view,
+      seo: {
+        description: typeListDescription(view, context.locale),
+        canonical: canonicalUrl(`/${view.urlSegment}`),
+        indexable: true,
+      },
+    };
   },
-  head: ({ loaderData }) => ({
-    meta: [{ title: `${loaderData?.label ?? 'Wiki'} · One Piece Wiki` }],
-  }),
+  head: ({ loaderData }) => {
+    const seo = seoHead(loaderData?.seo);
+    return {
+      meta: [{ title: `${loaderData?.label ?? 'Wiki'} · One Piece Wiki` }, ...seo.meta],
+      links: [...seo.links],
+    };
+  },
   component: TypeListPage,
 });
 

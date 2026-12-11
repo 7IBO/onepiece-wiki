@@ -8337,6 +8337,58 @@ work.
   was advisory there anyway and never failed a PR.
 - jscpd joins the dev dependencies, for the copied-block check.
 
+## ADR-138 : Ce que lisent les moteurs : canonique sur le segment du schéma, fiches ouvertes par paliers, descriptions sans fait
+
+**Date**: 2026-12-09
+
+**Context**: `/robots.txt` et `/sitemap.xml` répondaient 500 : aucune
+route ne les servait, et `/$type` passait `robots.txt` au validateur de
+slug du serveur, qui lève une erreur au lieu de répondre « introuvable ».
+Aucune page n'avait de description ni d'adresse canonique, alors que
+chaque fiche répond sous deux adresses (`/character/…` et
+`/characters/…`, l'id du type et son `url_segment`).
+
+**Options**:
+
+- Canonique : A, l'id du type (ce que disait WEB_APP.md) ; B, le
+  `url_segment` du schéma, celui de tous les liens internes.
+- Ouverture : C, toutes les fiches d'un coup (environ 4 000, plus cinq
+  sous-pages chacune) ; D, des paliers datés qui tiennent à la fois le
+  sitemap et un `noindex, follow` sur les fiches pas encore ouvertes.
+- Description : E, les faits de l'infobox ; F, le nom, le type et ce
+  que la page contient, sans aucun fait.
+- Origine : G, l'origine de la requête ; H, une constante de production.
+
+**Choice**: B, D, F, H.
+
+**Rationale**: B, parce que les liens, la recherche et les cartes
+pointent déjà sur le segment. D, par la règle du socle (`code/seo.md`) :
+un sitemap limité ne limite rien si les pages restent indexables par
+leurs liens ; Koleko a poussé 52 000 pages le 10/11/2026 et ses
+impressions sont tombées de 3 000 à 40 par jour à partir du 12/11. F,
+parce qu'un résultat de recherche est lu par quelqu'un qui n'a réglé
+aucune progression : la première version, relue, affichait « Status:
+Dead » pour Ace et le vrai nom du fruit du chapitre 1044. La fiche
+filtre ses faits, l'extrait ne le peut pas. H, parce qu'une
+prévisualisation doit désigner la production comme canonique, et que
+`onepiece.wiki` la sert.
+
+**Consequences**: `server/sitemap.ts` porte `SITEMAP_OPENING` (début le
+2026-12-15, 250 fiches par jour) et l'ordre d'ouverture : par palier de
+type (personnages, fruits, équipages, organisations, arcs… puis
+chapitres et épisodes ; un type absent de la liste passe en dernier),
+puis par arêtes entrantes écrites. Un import qui ajoute des arêtes peut
+échanger deux fiches d'un même type autour de la limite du jour : c'est
+accepté. Changer une valeur est une variable SEO, notée au journal de
+`docs/SEO.md`. Le 10/12, le site est fermé aux moteurs jusqu'au
+lancement (`docs/DEPLOYMENT.md` § 5) : `SITEMAP_OPENING.start` passe à
+`null`, le sitemap répond 404 et `robots.txt` n'en nomme aucun ; le
+jour du lancement, il prend la date du jour. Les sous-pages (ADR-110) sont `noindex, follow` pour
+l'instant. Pas de `hreflang` : une adresse sert les deux langues selon
+le cookie, donc le français n'est pas indexé ; un écart daté dans
+`docs/SEO.md`. Pas de `lastmod` : le corpus ne date pas la dernière
+modification d'une fiche.
+
 ## Template for new entries
 
 ```

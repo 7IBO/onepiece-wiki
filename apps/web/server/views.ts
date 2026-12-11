@@ -527,6 +527,7 @@ export type EntityView = {
 export type GatedEntityView = {
   readonly kind: 'gated';
   readonly type: string;
+  readonly urlSegment: string;
   readonly typeLabel: string;
   readonly slug: string;
   readonly name: string;
@@ -2924,12 +2925,11 @@ export async function buildEntityView(
   const typeLabel = entityTypeLabel(cat, row.type, locale);
   const name = resolveEntityName(row, cat, locale, cursor);
 
-  // Progression gate (WEB_APP.md rule 3): when every appearance anchor
-  // sits beyond the cursor — or the entity IS a beyond-cursor source
-  // (a chapter you have not reached) — show the name and withhold
-  // everything else.
+  // Progression gate (WEB_APP.md rule 3): every appearance anchor, or
+  // the entity itself as a source, sits beyond the cursor.
   if (!isEntityVisible(row, cursor)) {
-    return { kind: 'gated', type: row.type, typeLabel, slug: row.slug, name };
+    const urlSegment = urlSegmentOf(cat, row.type);
+    return { kind: 'gated', type: row.type, urlSegment, typeLabel, slug: row.slug, name };
   }
 
   const edges = db.listRelationsFrom(row.id).filter((edge) => isEdgeVisible(edge, cursor));

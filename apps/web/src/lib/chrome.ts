@@ -278,6 +278,32 @@ const STRINGS = {
     en: 'Nothing under this section yet.',
     fr: 'Rien dans cette section pour le moment.',
   },
+
+  // Search-engine descriptions (docs/SEO.md). `{label}` and `{count}`
+  // are filled by `lib/seo.ts`. None names a fact of the corpus: a
+  // search result is read before any progress is set.
+  seoHome: {
+    en:
+      'A One Piece encyclopedia that hides what comes after the chapter or episode you have reached: characters, crews, Devil Fruits, arcs, episodes.',
+    fr:
+      'Une encyclopédie One Piece qui cache la suite du chapitre ou de l’épisode où tu en es : personnages, équipages, fruits du démon, arcs, épisodes.',
+  },
+  seoTypeList: {
+    en:
+      'The {count} One Piece {label} pages, browsable without spoilers past the chapter or episode you have reached.',
+    fr:
+      'Les {count} fiches {label} de One Piece, à parcourir sans spoiler au-delà du chapitre ou de l’épisode où tu en es.',
+  },
+  seoEntity: {
+    en:
+      'facts, connections and appearances, shown only up to the chapter or episode you have reached.',
+    fr:
+      'fiche, liens et apparitions, montrés seulement jusqu’au chapitre ou à l’épisode où tu en es.',
+  },
+  seoGated: {
+    en: 'shown once your progress reaches this page.',
+    fr: 'affichée quand ta progression atteint cette fiche.',
+  },
 } as const;
 
 export type ChromeKey = keyof typeof STRINGS;

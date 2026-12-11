@@ -139,8 +139,10 @@ Ces étapes ne sont pas scriptables depuis le dépôt :
    pas neutre : Vercel l'interprète comme « la sortie est la Root
    Directory » et a publié `apps/web/` **en statique**, servant le code
    source et renvoyant 404 sur toutes les routes.
-4. Brancher le domaine (`one-piece.wiki` est le nom retenu dans
-   `WEB_APP.md`) sur ce projet, **pas** sur celui du dashboard.
+4. Brancher le domaine sur ce projet, **pas** sur celui du dashboard.
+   ✅ fait : `onepiece.wiki` sert la production (`www` et l'adresse
+   `vercel.app` y redirigent en 301, constaté le 09/12/2026) ; c'est
+   l'origine des adresses canoniques et du sitemap (`docs/SEO.md`).
 
 `ONEPIECE_DB_PATH` n'est **pas** nécessaire : le hook de build place
 l'artefact là où la résolution le cherche déjà.
@@ -155,16 +157,20 @@ n'est pas indexé. Les deux projets Vercel (`apps/web` et
   posé par une `routeRules` de nitro dans `vite.config.ts`. Le preset
   `vercel` en fait une route d'en-têtes dans
   `.vercel/output/config.json` ; sur le serveur node, un middleware ;
-- un `public/robots.txt` en 200 qui laisse explorer (`Allow: /`, sans
-  sitemap). Un `Disallow` empêcherait Google de relire les pages et d'y
-  voir le `noindex` : l'accueil déjà indexé de `one-piece.wiki` y
-  resterait.
+- un `robots.txt` en 200 qui laisse explorer (`Allow: /`, sans
+  sitemap) : `public/robots.txt` pour le dashboard, la route
+  `robots[.]txt.ts` pour le site (`docs/SEO.md`). Un `Disallow`
+  empêcherait Google de relire les pages et d'y voir le `noindex` :
+  l'accueil déjà indexé de `one-piece.wiki` y resterait.
 
-Pas de `sitemap.xml` : l'adresse répond 404 (une adresse qui n'a pas la
-forme d'un slug est un 404, plus un 500).
+Pas de `sitemap.xml` sur le site : tant que `SITEMAP_OPENING.start`
+(`apps/web/server/sitemap.ts`) vaut `null`, l'adresse répond 404 et
+`robots.txt` ne nomme aucun sitemap.
 
-Le jour du lancement : retirer la `routeRules` et ce `robots.txt`, servir
-un vrai sitemap (ROADMAP, phase 6.5), ajouter la propriété Search Console.
+Le jour du lancement : retirer la `routeRules` du site, donner à
+`SITEMAP_OPENING.start` la date du jour (les fiches s'ouvrent alors par
+paliers, `docs/SEO.md`), ajouter la propriété Search Console et y
+envoyer le sitemap.
 
 Vérifier après chaque déploiement :
 `curl -sI https://onepiece.wiki/ | grep -i x-robots` et

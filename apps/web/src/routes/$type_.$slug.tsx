@@ -85,6 +85,7 @@ import { entityTint } from '../lib/entity-tint';
 import { heroStatRows } from '../lib/hero-stats';
 import { Markdown } from '../lib/markdown';
 import { validateScopeSearch } from '../lib/scope';
+import { entitySeo, pageHead } from '../lib/seo';
 import { useLocale } from './__root';
 
 export const Route = createFileRoute('/$type_/$slug')({
@@ -101,11 +102,10 @@ export const Route = createFileRoute('/$type_/$slug')({
       },
     });
     if (view === null) throw notFound();
-    return view;
+    return { ...view, seo: entitySeo(view, context.locale) };
   },
-  head: ({ loaderData }) => ({
-    meta: [{ title: `${loaderData?.name ?? 'Entry'} · One Piece Wiki` }],
-  }),
+  head: ({ loaderData }) =>
+    pageHead(`${loaderData?.name ?? 'Entry'} · One Piece Wiki`, loaderData?.seo),
   component: EntityPage,
 });
 

@@ -645,16 +645,19 @@ defaulting to the production dashboard.
 
 ## URLs (2026-08-09)
 
-Canonical page URLs are **`/{type}/{slug}`** with the ENTITY TYPE ID
-as segment: `/character/monkey-d-luffy`, `/crew/straw-hat-pirates`,
-`/manga-chapter/chapter-1044`: type listings at `/{type}`, and entity
-sub-pages at **`/{type}/{slug}/{section}`** (ADR-110), whose segment is
-a kebab-case English id from `src/lib/entity-sections.ts`.
+Page URLs are **`/{segment}/{slug}`**, where the segment is the type's
+`url_segment` from its schema (`/characters/monkey-d-luffy`,
+`/chapters/1044`), type listings at `/{segment}`, and entity sub-pages
+at **`/{segment}/{slug}/{section}`** (ADR-110), whose segment is a
+kebab-case English id from `src/lib/entity-sections.ts`. The entity
+TYPE ID is still accepted in place of the segment (`/character/…`),
+and the page's `<link rel="canonical">` names the segment form
+(ADR-138, `docs/SEO.md`).
 The historical `/e/{type}/{slug}` and `/t/{type}` paths 301-redirect
 to the canonical form, preserving `?scope=`. `$type` is validated
-against the catalogue server-side (unknown → not-found flow). The
-production domain (`one-piece.wiki`) is deploy configuration owned by
-the maintainer: the app only assumes root-relative paths.
+against the catalogue server-side (unknown → not-found flow). Links are
+root-relative; only the canonical address and the sitemap name the
+production origin, `https://onepiece.wiki` (`src/lib/seo.ts`).
 
 Two fixed pages sit beside them: `/search` (§ Search) and `/legal`, the
 legal notice (`src/routes/legal.tsx`, its text in both locales in
@@ -816,6 +819,6 @@ URLs stay locale-free (slugs are English, CLAUDE.md).
 
 ## Out of scope for v1 (parked, see ROADMAP Phase 6.x)
 
-SEO/SSG pass, OG images, comparison view, relation graphs, per-arc
+OG images and JSON-LD (the rest of the SEO pass is `docs/SEO.md`), comparison view, relation graphs, per-arc
 easter eggs, PWA/offline. (**Search shipped**: ADR-108, § Search
 above. The ⌘K palette and result facets stay parked.)

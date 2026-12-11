@@ -12,7 +12,9 @@ import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
 import { Route as TypeRouteImport } from './routes/$type'
 import { Route as LegalRouteImport } from './routes/legal'
+import { Route as RobotsDottxtRouteImport } from './routes/robots[.]txt'
 import { Route as SearchRouteImport } from './routes/search'
+import { Route as SitemapDotxmlRouteImport } from './routes/sitemap[.]xml'
 import { Route as TypeSlugRouteImport } from './routes/$type_.$slug'
 import { Route as TTypeRouteImport } from './routes/t.$type'
 import { Route as TypeSlugSectionRouteImport } from './routes/$type_.$slug_.$section'
@@ -33,9 +35,19 @@ const LegalRoute = LegalRouteImport.update({
   path: '/legal',
   getParentRoute: () => rootRouteImport,
 } as any)
+const RobotsDottxtRoute = RobotsDottxtRouteImport.update({
+  id: '/robots.txt',
+  path: '/robots.txt',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const SearchRoute = SearchRouteImport.update({
   id: '/search',
   path: '/search',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const SitemapDotxmlRoute = SitemapDotxmlRouteImport.update({
+  id: '/sitemap.xml',
+  path: '/sitemap.xml',
   getParentRoute: () => rootRouteImport,
 } as any)
 const TypeSlugRoute = TypeSlugRouteImport.update({
@@ -63,7 +75,9 @@ export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
   '/$type': typeof TypeRoute
   '/legal': typeof LegalRoute
+  '/robots.txt': typeof RobotsDottxtRoute
   '/search': typeof SearchRoute
+  '/sitemap.xml': typeof SitemapDotxmlRoute
   '/$type/$slug': typeof TypeSlugRoute
   '/t/$type': typeof TTypeRoute
   '/$type/$slug/$section': typeof TypeSlugSectionRoute
@@ -73,7 +87,9 @@ export interface FileRoutesByTo {
   '/': typeof IndexRoute
   '/$type': typeof TypeRoute
   '/legal': typeof LegalRoute
+  '/robots.txt': typeof RobotsDottxtRoute
   '/search': typeof SearchRoute
+  '/sitemap.xml': typeof SitemapDotxmlRoute
   '/$type/$slug': typeof TypeSlugRoute
   '/t/$type': typeof TTypeRoute
   '/$type/$slug/$section': typeof TypeSlugSectionRoute
@@ -84,7 +100,9 @@ export interface FileRoutesById {
   '/': typeof IndexRoute
   '/$type': typeof TypeRoute
   '/legal': typeof LegalRoute
+  '/robots.txt': typeof RobotsDottxtRoute
   '/search': typeof SearchRoute
+  '/sitemap.xml': typeof SitemapDotxmlRoute
   '/$type_/$slug': typeof TypeSlugRoute
   '/t/$type': typeof TTypeRoute
   '/$type_/$slug_/$section': typeof TypeSlugSectionRoute
@@ -96,7 +114,9 @@ export interface FileRouteTypes {
     | '/'
     | '/$type'
     | '/legal'
+    | '/robots.txt'
     | '/search'
+    | '/sitemap.xml'
     | '/$type/$slug'
     | '/t/$type'
     | '/$type/$slug/$section'
@@ -106,7 +126,9 @@ export interface FileRouteTypes {
     | '/'
     | '/$type'
     | '/legal'
+    | '/robots.txt'
     | '/search'
+    | '/sitemap.xml'
     | '/$type/$slug'
     | '/t/$type'
     | '/$type/$slug/$section'
@@ -116,7 +138,9 @@ export interface FileRouteTypes {
     | '/'
     | '/$type'
     | '/legal'
+    | '/robots.txt'
     | '/search'
+    | '/sitemap.xml'
     | '/$type_/$slug'
     | '/t/$type'
     | '/$type_/$slug_/$section'
@@ -127,7 +151,9 @@ export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
   TypeRoute: typeof TypeRoute
   LegalRoute: typeof LegalRoute
+  RobotsDottxtRoute: typeof RobotsDottxtRoute
   SearchRoute: typeof SearchRoute
+  SitemapDotxmlRoute: typeof SitemapDotxmlRoute
   TypeSlugRoute: typeof TypeSlugRoute
   TTypeRoute: typeof TTypeRoute
   TypeSlugSectionRoute: typeof TypeSlugSectionRoute
@@ -157,11 +183,25 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof LegalRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/robots.txt': {
+      id: '/robots.txt'
+      path: '/robots.txt'
+      fullPath: '/robots.txt'
+      preLoaderRoute: typeof RobotsDottxtRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/search': {
       id: '/search'
       path: '/search'
       fullPath: '/search'
       preLoaderRoute: typeof SearchRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/sitemap.xml': {
+      id: '/sitemap.xml'
+      path: '/sitemap.xml'
+      fullPath: '/sitemap.xml'
+      preLoaderRoute: typeof SitemapDotxmlRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/$type_/$slug': {
@@ -199,7 +239,9 @@ const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
   TypeRoute: TypeRoute,
   LegalRoute: LegalRoute,
+  RobotsDottxtRoute: RobotsDottxtRoute,
   SearchRoute: SearchRoute,
+  SitemapDotxmlRoute: SitemapDotxmlRoute,
   TypeSlugRoute: TypeSlugRoute,
   TTypeRoute: TTypeRoute,
   TypeSlugSectionRoute: TypeSlugSectionRoute,

@@ -761,6 +761,11 @@ screenshot.
 
 #### Phase 6.5: SEO, social, JSON-LD
 
+Started 2026-12-09 (ADR-138, `docs/SEO.md`): `robots.txt`,
+one `sitemap.xml` and entity pages opened in steps, a description and
+a canonical per page, `noindex` on search and sub-pages. Still open below: JSON-LD, OG images,
+hreflang (needs an address per language first).
+
 - `sitemap.xml` partitioned by entity type.
 - JSON-LD per page (`Person`, `TVEpisode`, `BookSeries`,
   `ImageObject` as appropriate).

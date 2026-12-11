@@ -46,12 +46,23 @@ import { Explore } from '../components/home/Explore';
 import { Hero } from '../components/home/Hero';
 import { Releases } from '../components/home/Releases';
 import { resyncOnce } from '../lib/chrome-sync';
+import { canonicalUrl, homeDescription, seoHead } from '../lib/seo';
 
 export const Route = createFileRoute('/')({
   // A document render may be shared by the CDN, so it can come back
   // without counts (ADR-135); the browser's own fetch never does.
-  loader: ({ context }) =>
-    fetchHome({ data: { locale: context.locale, forDocument: import.meta.env.SSR } }),
+  loader: async ({ context }) => ({
+    ...await fetchHome({ data: { locale: context.locale, forDocument: import.meta.env.SSR } }),
+    seo: {
+      description: homeDescription(context.locale),
+      canonical: canonicalUrl('/'),
+      indexable: true,
+    },
+  }),
+  head: ({ loaderData }) => {
+    const seo = seoHead(loaderData?.seo);
+    return { meta: [...seo.meta], links: [...seo.links] };
+  },
   component: HomePage,
 });
 

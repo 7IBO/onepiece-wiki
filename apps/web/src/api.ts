@@ -16,6 +16,7 @@ import { getCookie, getRequestHeader } from '@tanstack/react-start/server';
 import { parseProgressCookie, type ProgressCursor } from '../server/progress';
 import { buildSearchView } from '../server/search';
 import { isShareableHomeRender, withholdCorpusCounts } from '../server/shared-home';
+import { isEntityOpened } from '../server/sitemap';
 import {
   buildEntityPreview,
   buildEntityView,
@@ -189,6 +190,17 @@ export const fetchEntity = createServerFn({ method: 'GET' })
     slug: asSlug(input.slug),
     scope: asScope(input.scope),
   }))
-  .handler(({ data }) =>
-    buildEntityView(data.type, data.slug, data.locale, readProgress(), data.scope)
-  );
+  .handler(async ({ data }) => {
+    const view = await buildEntityView(
+      data.type,
+      data.slug,
+      data.locale,
+      readProgress(),
+      data.scope,
+    );
+    if (view === null) return null;
+    // Whether search engines may index the overview yet (docs/SEO.md,
+    // opening in steps). Read here so the view model stays about the
+    // corpus and the route only renders the answer.
+    return { ...view, indexable: await isEntityOpened(view.type, view.slug) };
+  });
