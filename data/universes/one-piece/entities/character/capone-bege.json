@@ -51,5 +51,10 @@
       "value": "S"
     }
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "ate-fruit",
+      "target": "devil-fruit:shiro-shiro-no-mi"
+    }
+  ]
 }

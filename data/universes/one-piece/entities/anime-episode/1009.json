@@ -11,7 +11,23 @@
       "value_key": "anime-episode.1009.title"
     }
   },
-  "relations": [],
+  "relations": [
+    {
+      "type": "features",
+      "target": "character:charlotte-perospero-charlotte-perosperaw"
+    },
+    {
+      "type": "features",
+      "target": "character:carrot"
+    },
+    {
+      "type": "features",
+      "target": "character:monkey-d-luffy",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    }
+  ],
   "slug_history": [
     "episode-1009"
   ]

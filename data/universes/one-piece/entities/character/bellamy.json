@@ -47,5 +47,10 @@
       "value": "F"
     }
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "ate-fruit",
+      "target": "devil-fruit:bane-bane-no-mi"
+    }
+  ]
 }

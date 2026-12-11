@@ -30,6 +30,18 @@
     {
       "type": "adapted-by",
       "target": "anime-episode:1130"
+    },
+    {
+      "type": "features",
+      "target": "character:buckingham-stussy"
+    },
+    {
+      "type": "features",
+      "target": "character:barbell"
+    },
+    {
+      "type": "features",
+      "target": "character:bogard"
     }
   ],
   "slug_history": [

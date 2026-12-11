@@ -58,5 +58,13 @@
       "value": "XF"
     }
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "crew:beautiful-pirates",
+      "qualifiers": {
+        "since": "manga-chapter:704"
+      }
+    }
+  ]
 }

@@ -34,6 +34,55 @@
     {
       "type": "adapted-by",
       "target": "anime-episode:854"
+    },
+    {
+      "type": "features",
+      "target": "character:monkey-d-luffy"
+    },
+    {
+      "type": "features",
+      "target": "character:baby-5",
+      "qualifiers": {
+        "appearance_type": "cover_story"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:boo",
+      "qualifiers": {
+        "appearance_type": "cover_story"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:qing-jiao-chin-jao",
+      "qualifiers": {
+        "appearance_type": "cover_story"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:charlotte-katakuri"
+    },
+    {
+      "type": "features",
+      "target": "character:charlotte-perospero-charlotte-perosperaw"
+    },
+    {
+      "type": "features",
+      "target": "character:charlotte-mascarpone"
+    },
+    {
+      "type": "features",
+      "target": "character:charlotte-brulee"
+    },
+    {
+      "type": "features",
+      "target": "character:charlotte-joscarpone"
+    },
+    {
+      "type": "features",
+      "target": "character:carrot"
     }
   ],
   "slug_history": [

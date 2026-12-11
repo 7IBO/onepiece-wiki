@@ -11,7 +11,32 @@
       "value_key": "anime-episode.1168.title"
     }
   },
-  "relations": [],
+  "relations": [
+    {
+      "type": "features",
+      "target": "character:cerberus"
+    },
+    {
+      "type": "features",
+      "target": "character:monkey-d-luffy"
+    },
+    {
+      "type": "features",
+      "target": "character:ange"
+    },
+    {
+      "type": "features",
+      "target": "character:biblo"
+    },
+    {
+      "type": "features",
+      "target": "character:brogy"
+    },
+    {
+      "type": "features",
+      "target": "character:collun"
+    }
+  ],
   "slug_history": [
     "episode-1168"
   ]

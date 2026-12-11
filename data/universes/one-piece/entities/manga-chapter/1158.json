@@ -22,6 +22,25 @@
     {
       "type": "part-of-volume",
       "target": "volume:114"
+    },
+    {
+      "type": "features",
+      "target": "character:cb-gallant"
+    },
+    {
+      "type": "features",
+      "target": "character:bancro"
+    },
+    {
+      "type": "features",
+      "target": "character:buckingham-stussy"
+    },
+    {
+      "type": "features",
+      "target": "character:ocho",
+      "qualifiers": {
+        "appearance_type": "cover_story"
+      }
     }
   ],
   "slug_history": [

@@ -18,7 +18,24 @@
       "territory": "jp"
     }
   },
-  "relations": [],
+  "relations": [
+    {
+      "type": "features",
+      "target": "character:monkey-d-luffy"
+    },
+    {
+      "type": "features",
+      "target": "character:brogy"
+    },
+    {
+      "type": "features",
+      "target": "character:collun"
+    },
+    {
+      "type": "features",
+      "target": "character:ragnir"
+    }
+  ],
   "slug_history": [
     "chapter-1186"
   ]

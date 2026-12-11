@@ -34,5 +34,20 @@
       "value": "01-22"
     }
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "crew:fire-tank-pirates",
+      "qualifiers": {
+        "since": "manga-chapter:834"
+      }
+    },
+    {
+      "type": "member-of",
+      "target": "organization:charlotte-family",
+      "qualifiers": {
+        "since": "manga-chapter:834"
+      }
+    }
+  ]
 }

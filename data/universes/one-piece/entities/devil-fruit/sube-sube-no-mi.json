@@ -24,5 +24,13 @@
       }
     ]
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "held-by",
+      "target": "character:alvida",
+      "qualifiers": {
+        "since": "manga-chapter:51"
+      }
+    }
+  ]
 }

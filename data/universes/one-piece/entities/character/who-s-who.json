@@ -49,5 +49,10 @@
       "value": "F"
     }
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "ate-fruit",
+      "target": "devil-fruit:neko-neko-no-mi-model-saber-tiger"
+    }
+  ]
 }

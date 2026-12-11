@@ -38,6 +38,25 @@
     {
       "type": "adapted-by",
       "target": "anime-episode:19"
+    },
+    {
+      "type": "features",
+      "target": "character:monkey-d-luffy",
+      "qualifiers": {
+        "appearance_type": "cover_story"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:ikaros-much"
+    },
+    {
+      "type": "features",
+      "target": "character:camie"
+    },
+    {
+      "type": "features",
+      "target": "character:den"
     }
   ],
   "slug_history": [

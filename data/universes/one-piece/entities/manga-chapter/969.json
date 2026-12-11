@@ -34,6 +34,14 @@
     {
       "type": "adapted-by",
       "target": "anime-episode:971"
+    },
+    {
+      "type": "features",
+      "target": "character:ashura-doji"
+    },
+    {
+      "type": "features",
+      "target": "character:anba"
     }
   ],
   "slug_history": [

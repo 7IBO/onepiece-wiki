@@ -27,5 +27,13 @@
       }
     ]
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "crew:tontatta-pirates",
+      "qualifiers": {
+        "since": "sbs:volume-73"
+      }
+    }
+  ]
 }

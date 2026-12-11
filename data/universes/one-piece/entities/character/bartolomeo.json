@@ -53,5 +53,10 @@
       "value": "X"
     }
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "ate-fruit",
+      "target": "devil-fruit:bari-bari-no-mi"
+    }
+  ]
 }

@@ -11,7 +11,12 @@
       "value_key": "anime-episode.1132.title"
     }
   },
-  "relations": [],
+  "relations": [
+    {
+      "type": "features",
+      "target": "character:bunny-joe"
+    }
+  ],
   "slug_history": [
     "episode-1132"
   ]

@@ -10,9 +10,9 @@
  *
  * Deterministic mapping only — but "deterministic" includes two
  * resolution passes fed by COMMITTED project state (never guessed):
- *  - `[[wikilink]]` targets in affiliation/origin/residence/devil
+ *  - `[[wikilink]]` targets in affiliation/residence/devil
  *    fruit params resolve against the Fandom sync registry
- *    (data/import/fandom-pages.json) → member-of / originates-from /
+ *    (data/import/fandom-pages.json) → member-of /
  *    resides-in / ate-fruit relations when the target entity exists;
  *  - occupation strings match EXACTLY (case-insensitive) against the
  *    `occupations` vocabulary labels → the multi_enum value.
@@ -461,6 +461,7 @@ export function mapCharacter(
     param: string,
     relationType: string,
     targetTypes: readonly string[],
+    sinceRequired = false,
   ): void => {
     if (raw === undefined) return;
     if (ctx.titleIndex === undefined) {
@@ -488,6 +489,14 @@ export function mapCharacter(
           );
           continue;
         }
+        // `member-of` requires `since` (relation schema): without a
+        // cited source the edge would fail the coherence check.
+        if (sinceRequired && segmentSource === null) {
+          warnings.push(
+            `${param}: "[[${target}]]" has no cited source, ${relationType} needs since`,
+          );
+          continue;
+        }
         relations.push({
           type: relationType,
           target: link.entityId,
@@ -496,11 +505,20 @@ export function mapCharacter(
       }
     }
   };
-  resolveRelationParam(get('affiliation'), 'affiliation', 'member-of', [
-    'crew',
-    'organization',
-  ]);
-  resolveRelationParam(get('origin'), 'origin', 'originates-from', ['location']);
+  resolveRelationParam(
+    get('affiliation'),
+    'affiliation',
+    'member-of',
+    ['crew', 'organization'],
+    true,
+  );
+  // `origin` has no relation yet: `originates-from` starts from a
+  // race, and `born-in` is a birthplace, which an origin is not
+  // always. Kept as a warning until the schema says what it is.
+  const origin = get('origin');
+  if (origin !== undefined) {
+    warnings.push(`origin: "${cleanValue(origin)}": no character relation for an origin yet`);
+  }
   resolveRelationParam(get('residence'), 'residence', 'resides-in', ['location']);
   resolveRelationParam(get('dfname', 'dfename'), 'devil fruit', 'ate-fruit', ['devil-fruit']);
 

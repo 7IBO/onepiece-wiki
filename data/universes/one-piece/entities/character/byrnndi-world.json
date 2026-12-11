@@ -30,5 +30,10 @@
       }
     ]
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "ate-fruit",
+      "target": "devil-fruit:moa-moa-no-mi"
+    }
+  ]
 }

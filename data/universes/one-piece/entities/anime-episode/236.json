@@ -15,6 +15,10 @@
     {
       "type": "part-of-arc",
       "target": "arc:water-7"
+    },
+    {
+      "type": "features",
+      "target": "character:monkey-d-luffy"
     }
   ],
   "slug_history": [

@@ -37,5 +37,10 @@
       "value": "XF"
     }
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "resides-in",
+      "target": "location:sorbet-kingdom"
+    }
+  ]
 }

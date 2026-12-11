@@ -22,6 +22,13 @@
     {
       "type": "part-of-volume",
       "target": "volume:115"
+    },
+    {
+      "type": "features",
+      "target": "character:collun",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
     }
   ],
   "slug_history": [
