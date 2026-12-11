@@ -134,6 +134,43 @@ presentation-layer contract is ADR-091, and the spoiler semantics are
 - No business logic in components: view-models are computed in
   `apps/web/server/views.ts` (server), components render them.
 
+## Cache (ADR-135)
+
+Every page is rendered from cookies (`web_locale`, `web_progress`,
+`web_progress_seen`), so the CDN keeps none of them, with one
+exception: **the home page requested without any cookie** goes out as
+`public, max-age=0, s-maxage=86400, stale-while-revalidate=604800`,
+`Vary: Accept-Language`. That render is the protected state (titles
+withheld) and carries no count and no type tile, which counted without
+a cursor would be a spoiler (`server/shared-home.ts`); the home page
+fetches them after hydration.
+A home page rendered from a cookie is `private, no-cache`. Entity pages
+are never shared: without a cookie they are unfiltered.
+
+Vercel neither caches a response that varies on `Cookie` nor puts
+cookies in its cache key, so a reader with cookies can receive the
+shared copy. After hydration, `src/lib/chrome-sync.ts` compares what
+the page was rendered with to the browser's own cookies, and the root
+layout reloads the route data once when they differ. The reader sees
+the protected home, then their own, never the reverse.
+
+The policy is `server/cache-policy.ts`; `src/start.ts` applies it.
+
+Check in production, never assumed from a local run. A protected
+preview always sends Vercel's own cookie, so it always answers
+`private`:
+
+```sh
+curl -s -o /dev/null -D - https://onepiece.wiki/ | grep -iE "cache-control|x-vercel-cache|age|vary"
+# twice: the second answer must say HIT
+curl -s -o /dev/null -D - -H 'cookie: web_progress={"manga":100}' https://onepiece.wiki/ | grep -iE "cache-control|x-vercel-cache"
+# HIT is expected here too: the copy is the protected one, and the browser reloads
+```
+
+Fonts: Inter's latin file is preloaded from `__root.tsx` (the home
+subtitle, the LCP element, is set in Inter), and `Inter Fallback`
+(Arial sized to Inter's metrics) holds the same box until it arrives.
+
 ## Spoiler gating (the "non-spoil" part)
 
 The user's progression is a multi-dimensional cursor
