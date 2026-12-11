@@ -15,10 +15,33 @@ this file is the current status + the open threads.
 > consciemment, pas à les interdire. Casser + migrer le corpus d'un
 > coup est le mode normal.
 
-**Last updated**: 2026-09-10 (apparitions lisibles, 336 lieux, titres
-japonais complets: corpus 4 049 ; puis import de masse 2 557 → 3 696 ;
-ADR-131 sources citées matérialisées, ADR-132 contraintes fausses
-retirées, ADR-133 progression par arc groupé par saga)
+**Last updated**: 2026-12-01 (audit du site et des données, direction de
+la refonte et conditions de qualité : `REFONTE.md`, ADR-134)
+
+## 2026-12-01 : Audit, direction de la refonte, et l'app reprend
+
+L'app reprend (décision du 01/12). Audit du 29/11 : site parcouru au
+navigateur, données comparées à Fandom en direct. Ce qui compte pour
+reprendre :
+
+- **Le déploiement du site est en échec depuis le 20/11** : la
+  production tourne sur le build du 10/09.
+- **Fuites anti-spoil** à une position déclarée au ch. 50 : les fiches
+  de Sabo et d'Ace s'ouvrent, la prime d'Ace s'affiche, et les données
+  d'hydratation portent des noms que l'écran cache. 14 noms sont datés
+  du ch. 1 (dont Sabo, Ace et Sanji, à tort), 83 personnages n'ont pas
+  de date.
+- **Données** : 455 personnages sur les 2 539 pages de Fandom (l'import
+  n'a tourné qu'une fois, le 10/09, avec une limite de pages) ; 5 liens
+  d'équipage et 1 lien de fruit en tout, parce que la passe `edges`
+  n'a aucun workflow ; la récolte des apparitions des ch. 1 à 100 dort
+  sur `import/appearances-34503377009` ; 9 chapitres et 2 épisodes de
+  retard ; 37 fichiers de traduction française.
+- **Site** : `sitemap.xml` et `robots.txt` en 500, aucune page n'a de
+  description ni d'adresse canonique.
+
+La direction et les conditions de qualité sont dans `REFONTE.md`,
+l'ordre des travaux dans sa partie 4.
 
 ## 2026-09-10 : Qui apparaît dans une source, et 336 lieux
 
