@@ -3,5 +3,6 @@
   "buildCommand": "bun install && bun run -F @onepiece-wiki/dashboard build",
   "outputDirectory": "apps/dashboard/.output",
   "framework": null,
-  "installCommand": "bun install"
+  "installCommand": "bun install",
+  "fluid": true
 }
