@@ -2,7 +2,7 @@
 
 What tells us the wiki is down, slow or failing, before a reader does.
 Two channels, as for every app of Thibault's (7IBO/socle,
-`ops/outils-communs.md`): **Better Stack** for what falls or goes silent,
+`ops/shared-tools.md`): **Better Stack** for what falls or goes silent,
 **the console** (console.7ibo.dev) for the errors. ADR-137.
 
 ## 1. Probes (Better Stack)
