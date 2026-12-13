@@ -87,7 +87,7 @@ jobs:
       - name: Dead-code check (knip)
         run: bun run knip
 
-      # The shared checks (7IBO/socle, outils/scripts): no Linear id in a
+      # The shared checks (7IBO/socle, tools/scripts): no Linear id in a
       # file, no dash used as a pause in the docs, no hype in the public
       # wiki's texts, no file or comment block past its length.
       - name: Shared checks

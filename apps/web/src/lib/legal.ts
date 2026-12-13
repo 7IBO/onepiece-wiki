@@ -1,6 +1,6 @@
 /**
  * The legal notice, in both locales. The publisher's details come from
- * 7IBO/socle (`entreprise/identite.md`): every app of the maintainer is
+ * 7IBO/socle (`company/identity.md`): every app of the maintainer is
  * published by his sole proprietorship, free or not (decision of
  * 2026-11-24). The French text is the one the law asks for; the English
  * one says the same.
