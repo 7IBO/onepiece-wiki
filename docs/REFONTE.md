@@ -96,7 +96,7 @@ avant, la relecture la vérifie à la main.
 
 ### Vitesse
 
-Budgets du socle (`code/perfs.md`), mesurés par Lighthouse en mobile sur
+Budgets du socle (`socle:rules`, performance), mesurés par Lighthouse en mobile sur
 4G lente, sur la prévisualisation de la PR : l'accueil, une liste et une
 fiche.
 
