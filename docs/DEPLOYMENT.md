@@ -161,8 +161,8 @@ n'est pas indexé. Les deux projets Vercel (`apps/web` et
   sans sitemap), par la route `robots[.]txt.ts` (`docs/SEO.md`). Un
   `Disallow` empêcherait Google de relire les pages et d'y voir le
   `noindex` : l'accueil déjà indexé de `one-piece.wiki` y resterait ;
-- sur le dashboard, `public/robots.txt` répond `Disallow: /` (THI-2914,
-  tranché le 13/12, Thibault peut le rouvrir) : un outil
+- sur le dashboard, `public/robots.txt` répond `Disallow: /` (tranché
+  le 13/12, Thibault peut le rouvrir) : un outil
   d'administration n'a rien à indexer, et les robots y faisaient 98 %
   des appels de fonction du 4 au 13/12.
 
@@ -205,7 +205,7 @@ part entière, à consigner en ADR.
 
 ## 7. Fluid compute, région, base
 
-Tranché le 13/12 (THI-2914), Thibault peut le rouvrir :
+Tranché le 13/12, Thibault peut le rouvrir :
 
 - les deux `vercel.json` déclarent `"fluid": true` : Fluid compute
   facture le CPU actif et partage une instance entre requêtes ;
