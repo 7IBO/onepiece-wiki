@@ -74,6 +74,8 @@ const VIEWS: readonly View[] = [
   { id: 'search-results', path: '/search?q=luffy' },
   { id: 'search-empty-query', path: '/search?q=' },
   { id: 'search-no-result', path: '/search?q=zzqx' },
+  { id: 'legal', path: '/legal' },
+  { id: 'legal-en', path: '/legal', locale: 'en' },
   { id: 'not-found-type', path: '/nope', status: 404 },
   { id: 'not-found-entity', path: '/character/nope', status: 404 },
 ];
