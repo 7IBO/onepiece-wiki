@@ -2,7 +2,7 @@
 /**
  * Captures the reference of the public site: every view of
  * docs/design.md's pages × states grid, at 390 and 1280 px, in French
- * and dark mode, for the « OnePiece.wiki, design » canvas (how to run
+ * (the home and the legal notice also in English) and dark mode, for the « OnePiece.wiki, design » canvas (how to run
  * it: docs/design.md).
  *
  * Capture a production build, never `vite dev`: the dev server injects
@@ -35,6 +35,8 @@ const VIEWS: readonly View[] = [
   { id: 'home-ch50', path: '/', chapter: 50 },
   { id: 'progress-dialog', path: '/', open: 'progress' },
   { id: 'search-palette', path: '/', open: 'search' },
+  { id: 'legal', path: '/legal' },
+  { id: 'legal-en', path: '/legal', locale: 'en' },
   { id: 'list-character', path: '/character' },
   { id: 'list-character-ch50', path: '/character', chapter: 50 },
   { id: 'list-devil-fruit', path: '/devil-fruit' },
@@ -74,8 +76,6 @@ const VIEWS: readonly View[] = [
   { id: 'search-results', path: '/search?q=luffy' },
   { id: 'search-empty-query', path: '/search?q=' },
   { id: 'search-no-result', path: '/search?q=zzqx' },
-  { id: 'legal', path: '/legal' },
-  { id: 'legal-en', path: '/legal', locale: 'en' },
   { id: 'not-found-type', path: '/nope', status: 404 },
   { id: 'not-found-entity', path: '/character/nope', status: 404 },
 ];

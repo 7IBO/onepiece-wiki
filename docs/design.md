@@ -29,8 +29,10 @@ Interface folders: `apps/web/src/`, `apps/web/server/`
 The script `reference.mjs` of the skill reads these two lines: keep their
 words.
 
-`89b4354` is the head of `main` after the merges of 11/12/2026 (#180 to
-#192), which Vercel deployed to production. The previous capture was
+`89b4354` is the head of `main` after the merges of 11/12/2026 (#180,
+#182 to #185 and #188 to #192), which Vercel deployed to production.
+Since then, #194 changed only a comment in `apps/web/src/lib/legal.ts`:
+the pages it renders are the same. The previous capture was
 `c2ba690` (09/12/2026). The cloud container cannot reach the live site,
 so the capture runs a production build of that commit, with the SQLite
 artifact built from the same commit's `/data`: same code, same data.
@@ -45,7 +47,8 @@ bun run -F @onepiece-wiki/web reference:capture http://localhost:3100 dist/refer
 ```
 
 `apps/web/scripts/capture-reference.ts` holds the list of views, in the
-order of the grid below. It captures in French, dark mode, with the
+order of the grid below. It captures in French (the home and the legal notice also in
+English), dark mode, with the
 first-visit banner closed except on its own view. Long pages are cut at
 7000 px tall at 390 px and 5000 px at 1280 px; `meta.json` keeps each
 full height, and the canvas frame says where a page was cut.
@@ -99,6 +102,7 @@ dark only, so every capture is dark.
 | Home, first visit                                               | Accueil     | n/a               | n/a         | yes         | n/a        | n/a     | n/a             | n/a              | yes | yes  |
 | Position dialog                                                 | Accueil     | yes               | n/a         | n/a         | n/a        | n/a     | n/a             | no               | yes | yes  |
 | Search palette                                                  | Accueil     | no                | yes         | no          | n/a        | no      | n/a             | no               | yes | yes  |
+| Legal notice (French, English)                                  | Accueil     | n/a               | n/a         | n/a         | n/a        | n/a     | n/a             | n/a              | yes | yes  |
 | Type list (10 types)                                            | Listes      | n/a               | yes (sagas) | yes         | n/a        | n/a     | n/a             | yes (characters) | yes | yes  |
 | Character sheet                                                 | Fiches      | n/a               | yes (Bit)   | yes (Luffy) | yes        | n/a     | n/a             | yes              | yes | yes  |
 | Character sub-pages                                             | Fiches      | no                | yes         | no          | n/a        | n/a     | n/a             | no               | yes | yes  |
@@ -108,7 +112,6 @@ dark only, so every capture is dark.
 | Arc, saga, volume                                               | Histoire    | n/a               | yes         | n/a         | n/a        | n/a     | n/a             | no               | yes | yes  |
 | Chapter, episode                                                | Histoire    | n/a               | yes         | n/a         | n/a        | n/a     | n/a             | no               | yes | yes  |
 | SBS, databook card                                              | Histoire    | n/a               | yes         | n/a         | n/a        | n/a     | n/a             | no               | yes | yes  |
-| Legal notice (French, English)                                  | Accueil     | n/a               | n/a         | n/a         | n/a        | n/a     | n/a             | n/a              | yes | yes  |
 | Search results                                                  | Recherche   | yes (empty query) | no          | yes         | n/a        | n/a     | yes (no result) | no               | yes | yes  |
 | Not found (type, entity)                                        | Recherche   | n/a               | n/a         | n/a         | n/a        | n/a     | yes             | n/a              | yes | yes  |
 
@@ -121,6 +124,8 @@ Why « n/a »:
   `/sitemap.xml` answers 404 until launch on purpose (#189, #192).
 - Empty list: no entity type is empty in the data.
 - Both 404 views render the same page.
+- Legal notice: static text, the same for every reader, whatever their
+  position.
 
 Seen in the reference, already planned elsewhere: with a position at
 chapter 50, Sabo's sheet still opens and says « Première apparition ·
