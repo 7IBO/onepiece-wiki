@@ -6,7 +6,7 @@
 # clean pull request costs no minute (a body that only quotes a credit
 # still starts it); it runs on drafts too. A fork's pull request is left
 # alone (its token cannot edit the body). Model kept in 7IBO/socle,
-# modeles/workflows/.
+# templates/workflows/.
 name: Strip assistant credit
 
 on:

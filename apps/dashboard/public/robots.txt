@@ -1,5 +1,4 @@
-# Pre-launch: crawling stays open so robots can read the
-# X-Robots-Tag: noindex, nofollow header every response carries.
-# No sitemap until launch.
+# The dashboard is an admin tool: nothing here is for crawlers.
+# Every response also says noindex, nofollow (docs/DEPLOYMENT.md §5).
 User-agent: *
-Allow: /
+Disallow: /

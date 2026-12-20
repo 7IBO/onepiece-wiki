@@ -157,11 +157,14 @@ n'est pas indexé. Les deux projets Vercel (`apps/web` et
   posé par une `routeRules` de nitro dans `vite.config.ts`. Le preset
   `vercel` en fait une route d'en-têtes dans
   `.vercel/output/config.json` ; sur le serveur node, un middleware ;
-- un `robots.txt` en 200 qui laisse explorer (`Allow: /`, sans
-  sitemap) : `public/robots.txt` pour le dashboard, la route
-  `robots[.]txt.ts` pour le site (`docs/SEO.md`). Un `Disallow`
-  empêcherait Google de relire les pages et d'y voir le `noindex` :
-  l'accueil déjà indexé de `one-piece.wiki` y resterait.
+- sur le site, un `robots.txt` en 200 qui laisse explorer (`Allow: /`,
+  sans sitemap), par la route `robots[.]txt.ts` (`docs/SEO.md`). Un
+  `Disallow` empêcherait Google de relire les pages et d'y voir le
+  `noindex` : l'accueil déjà indexé de `one-piece.wiki` y resterait ;
+- sur le dashboard, `public/robots.txt` répond `Disallow: /` (tranché
+  le 13/12, Thibault peut le rouvrir) : un outil
+  d'administration n'a rien à indexer, et les robots y faisaient 98 %
+  des appels de fonction du 4 au 13/12.
 
 Pas de `sitemap.xml` sur le site : tant que `SITEMAP_OPENING.start`
 (`apps/web/server/sitemap.ts`) vaut `null`, l'adresse répond 404 et
@@ -183,6 +186,7 @@ Une ligne par variable changée, avec la date et la valeur avant et après.
 | Date  | Variable                  | Avant                   | Après                           |
 | ----- | ------------------------- | ----------------------- | ------------------------------- |
 | 10/12 | Indexation (deux projets) | ouverte, robots.txt 500 | `noindex, nofollow`, robots 200 |
+| 13/12 | robots.txt du dashboard   | `Allow: /`              | `Disallow: /`                   |
 
 ## 6. Contrainte de fond à garder en tête
 
@@ -198,3 +202,15 @@ sera _mutable et par utilisateur_. Elle ne peut pas vivre dans un
 artefact de build en lecture seule, ni dans `/data`. Il faudra un
 véritable stockage d'exécution, et ce sera une décision d'architecture à
 part entière, à consigner en ADR.
+
+## 7. Fluid compute, région, base
+
+Tranché le 13/12, Thibault peut le rouvrir :
+
+- les deux `vercel.json` déclarent `"fluid": true` : Fluid compute
+  facture le CPU actif et partage une instance entre requêtes ;
+- les fonctions restent à `iad1`, et il n'y a pas de pool de connexions
+  à borner : aucune base de données n'est derrière. Le site lit le
+  SQLite embarqué dans son bundle (une seule ouverture en lecture par
+  instance, `apps/web/server/db.ts`), le dashboard lit et écrit par
+  l'API de GitHub, servie depuis les États-Unis.
