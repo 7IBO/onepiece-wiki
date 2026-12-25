@@ -1,0 +1,6 @@
+{
+  "GHSA-mrhx-c7xc-m3w5": {
+    "why": "The fix, only in Zod 4, stops at an array, set or map longer than its upper bound (.max, .length, .size). None of our schemas sets one on a collection, so it would change nothing here. The move to Zod 4 is a major and has its own pull request.",
+    "until": "2027-03-19"
+  }
+}
