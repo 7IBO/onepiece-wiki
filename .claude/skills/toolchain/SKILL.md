@@ -91,5 +91,13 @@ local check but broke the Vercel deployment; reverted in #25.)
 
 - CI installs with `bun install --frozen-lockfile`: keep `bun.lock` in
   sync whenever you change a dependency.
+- **A new version waits seven days** (`minimumReleaseAge` in
+  `bunfig.toml`). Update packages by name: a bare `bun update` can put a
+  vulnerable version back.
+- **Security advisories**: `bun audit fix`, or a judgement with its
+  reason and end date in `/advisories.json`. The fix needs Bun 1.4 or
+  later: 1.3, pinned here, only prints the list and changes nothing.
+  Read the `git diff` of `bun.lock`. Before adding `.max()`,
+  `.length()` or `.size()` to a Zod collection, read the one on Zod there.
 - `/data` rewrites for schema renames: `bun run migrate <file>`
   (`--dry-run` first). See the `data-model` skill.
