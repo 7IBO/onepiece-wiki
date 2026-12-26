@@ -71,29 +71,29 @@ it.
 
 Where errors are caught:
 
-| Where                                        | What                                                               |
-| -------------------------------------------- | ------------------------------------------------------------------ |
-| `apps/web/src/start.ts`, function middleware | every server function that throws, in SSR and on client navigation |
-| `apps/web/src/start.ts`, request middleware  | what escapes a whole request                                       |
-| `apps/web/src/router.tsx`, `defaultOnCatch`  | a render error caught by the router's boundary, in the browser     |
-| `apps/web/src/lib/client-errors.ts`          | uncaught errors and rejections of the site's own scripts           |
-| `apps/dashboard/server/server.ts`            | an `/api/*` request that ends in the final 500                     |
+| Where                                            | What                                                                            |
+| ------------------------------------------------ | ------------------------------------------------------------------------------- |
+| `apps/web/src/instrumentation.ts`                | Next's `onRequestError`: a page, a route handler or a server action that throws |
+| `apps/web/src/app/error.tsx`, `global-error.tsx` | a render error caught by a boundary, in the browser                             |
+| `apps/web/src/lib/client-errors.ts`              | uncaught errors and rejections of the site's own scripts                        |
+| `apps/dashboard/server/server.ts`                | an `/api/*` request that ends in the final 500                                  |
 
 A thrown `redirect()` or `notFound()` is routing, not a failure, and is
 not sent. The browser holds no token: it posts to `POST /api/client-error`
 on the site, which checks the body (`clientErrorSchema`: four fields,
 size-capped, nothing else), scrubs it and sends it on with
 `source: "client"`. The relay always answers 204. It takes only JSON,
-only from the site's own pages (Start's same-origin check, put back in
-`src/start.ts`, since a start instance replaces Start's default check
-on server functions), and passes ten reports a minute per server copy,
+only from the site's own pages (`sec-fetch-site: same-origin`, or an
+`Origin` equal to the site's, in `src/app/api/client-error/route.ts`),
+and passes ten reports a minute per server copy,
 far under the console's 60 a minute per app, so the server's errors
 always find room. A page sends at most five reports; errors from browser
 extensions are ignored.
 
-A server function that fails under a page is sent twice: once by the
-server (`server-fn`) and once by the browser, whose router boundary
-caught it (`render`). Kept on purpose: the second says which page broke.
+A page that fails on the server is sent once by `onRequestError`; the
+browser's boundary only sees Next's digest of it and sends that too
+(`render`). Kept on purpose: the second says which page the reader saw
+break.
 
 ### The token: Vercel's signature
 

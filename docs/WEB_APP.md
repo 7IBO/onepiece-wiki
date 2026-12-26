@@ -58,7 +58,10 @@ The user's progression is a multi-dimensional cursor
 `anime_episode` (number). Stored in the `web_progress` cookie as JSON;
 absent cookie = **no filtering** on the home page, the lists and the
 search; an entity page without a cookie is drawn as at its first
-appearance, with a bar inviting the reader to say where they are
+sight (`firstSightOf`: the page itself for a chapter or an episode,
+else its first appearance, else the earliest chapter or episode it is
+dated by or linked to, else only its undated facts), with a bar that
+says up to where and invites the reader to say where they are
 (§ Pages and tabs).
 
 Semantics (v1):
@@ -68,10 +71,12 @@ Semantics (v1):
    always visible. Entries anchored to a non-numeric / non-axis source
    (film, sbs) are visible by default in v1 (documented limitation).
 2. Cross-medium reachability: a reader who gives only an episode has
-   also reached the furthest chapter adapted (`adapted-by`) by that
-   episode or any before it, and facts are gated by both
-   (`gateCursor`, `server/progress.ts`; settled on 26/12, Thibault can
-   reopen it). Without it, every name dated by a chapter fell back to
+   also reached, on the manga, the lower median of the chapters each
+   episode up to theirs adapts (`adapted-by`), never going back, and
+   facts are gated by both (`gateCursor`, `mangaReachedAt`,
+   `server/progress.ts`; settled on 26/12, Thibault can reopen it). The
+   median, not the furthest chapter, so that one stray link cannot open
+   hundreds of chapters. Without it, every name dated by a chapter fell back to
    its slug for an anime watcher. The header still shows the episode
    the reader gave. A manga reader keeps an empty anime axis: an
    episode adds facts the chapters do not hold.
@@ -86,7 +91,14 @@ Semantics (v1):
    until the revealing source (the entry carrying the revealed state)
    is within the cursor. Handled naturally by (1) since reveals are
    later entries.
-5. Relation edges carry `since` too: same rule as (1).
+5. Relation edges carry `since` too: same rule as (1). An edge to a
+   page the reader has not met (its first appearance is beyond the
+   cursor) is withheld as well, whatever its own date.
+   A page its data does not date on an axis (a volume, a saga, an SBS,
+   a character first seen in a databook) is dated by what it is linked
+   to: the earliest linked chapter or episode, else the earliest first
+   appearance of its linked pages (`entryFor`, `server/entry.ts`). The
+   search applies it after its SQL gate, before its limit.
 6. Images: an image whose `spoiler_since` is beyond the cursor is not
    rendered (alt slot hidden entirely).
 7. **Names are gated like values.** See § Display names below: the one
@@ -146,9 +158,15 @@ mirrors the two search cases: a later NAME, and a later EXISTENCE.
 
 Navigation carries an optional `scope` search param (e.g.
 `?scope=live_action`, values from the `canon-scopes` vocabulary).
-Set automatically when the reader navigates FROM an entity whose
-`canon_scope` latest value (or type: `live-action-series` /
-`live-action-episode`) implies a scope.
+A page opened with it is drawn in that scope, and a redirect (old
+address, renamed tab) keeps it. Since the Next.js rebuild (26/12,
+ADR-141) the page's links do not carry it on yet: the view model still
+computes `propagateScope` (the scope an entity whose `canon_scope`
+latest value, or type `live-action-series` / `live-action-episode`,
+implies), and the links take it with step 2 of the rebuild. Settled on
+26/12, Thibault can reopen it: work images are hidden on the site
+(`WORK_IMAGES_SHOWN`), so only the flagged values below change with the
+scope, on a handful of live-action pages.
 
 Effect on an entity page (v1 = images + flagged values):
 

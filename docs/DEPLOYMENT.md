@@ -39,7 +39,10 @@ accessible à personne (cf. `VISION.md` §1).
 Depuis ADR-141 (26/12), le site est une application Next.js : Next se
 construit et se sert sous Node, et `apps/web/vercel.json` ne déclare plus
 `bunVersion` (la clé reste celle du dashboard). La base se lit avec
-`node:sqlite`, intégré à Node depuis la 22.5, sans dépendance native ;
+`node:sqlite`, sans option depuis Node 22.13, sans dépendance native ;
+le projet Vercel tourne en Node 24.x, épinglé dans le code par
+`engines.node` de `apps/web/package.json` (un réglage du tableau de bord
+ne le change donc plus en silence) ;
 sous Bun (tests, scripts), `bun:sqlite` prend le relais
 (`apps/web/server/sqlite.ts`). Le build de la base (`packages/db-builder`)
 reste sous Bun. La contingence `better-sqlite3` d'ADR-012 reste au

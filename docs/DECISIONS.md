@@ -8597,11 +8597,32 @@ the spoiler rules live, and replaces only what draws them.
   the cookieless home (ADR-135) goes with `cache-policy.ts` and
   `shared-home.ts`: it saved one call per anonymous visit and cost a
   reload after hydration for every reader with a position.
-- Without a position, an entity page is drawn as at its first
-  appearance, with a bar to set one; the home, lists and search show
-  everything until then.
+- Without a position, an entity page is drawn as at its first sight,
+  with a bar to set one: itself for a chapter or an episode, else its
+  first appearance on the manga or the anime, else the earliest chapter
+  or episode it is dated by or linked to (a databook card, a volume, a
+  saga); with none, only its undated facts (`firstSightOf`). The home,
+  lists and search show everything until a position is set.
+- A link to a page the reader has not met yet (its first appearance is
+  past the position) is withheld with that page: « took part in the
+  Nika reveal » is the spoiler, whatever the link's own date.
+- A page its data does not date on the manga or the anime (115
+  volumes, 10 sagas, the SBS, a character first seen in a databook) is
+  dated by what it is linked to: the earliest linked chapter or episode,
+  else the earliest first appearance of its linked pages (a saga by its
+  arcs, an SBS by its volume's chapters), the medium with the most links
+  winning as in ADR-122 (`entryFor`, `server/entry.ts`). Pages, lists,
+  links and the search follow it; the search applies it after its SQL
+  gate, before its limit. The build's anchors (ADR-122) stay as they
+  are: it knows no reading axis, and a volume, numbered, is skipped
+  there like a chapter.
 - Tabs replace ADR-110's sub-pages: one address each, in English,
-  never carrying the position (`src/lib/fiche-tabs.ts`).
+  never carrying the position (`src/lib/fiche-tabs.ts`). The old
+  `former-members` and `former-users` answer under `members` and
+  `users` (308); a tab the page does not show at the reader's position
+  opens the overview (307), so a link shared by a reader further on
+  never ends on a 404. The canon `?scope=` survives a redirect; links
+  do not carry it on until step 2 (`WEB_APP.md`).
 - Entity types gain an optional `plural_labels` (additive; `check:compat`
   passes), for the rail, the lists and the home.
 - No image of the work is shown in v0 (`src/lib/images.ts`) until the
@@ -8616,15 +8637,22 @@ the spoiler rules live, and replaces only what draws them.
 - The tokens and components are `docs/design-system.md`; the direction
   of ADR-111 and ADR-112 (ocean ground, vermillion, Archivo) is
   replaced.
-- A reader who gives only an episode is also gated at the furthest
-  chapter that episode adapts (`adapted-by`): before, every name dated
-  by a chapter fell back to its slug for an anime watcher
-  (`WEB_APP.md`, spoiler gating, rule 2).
+- A reader who gives only an episode is also gated on the manga: at
+  the lower median of the chapters each episode up to theirs adapts
+  (`adapted-by`), never going back (`mangaReachedAt`). Before, every
+  name dated by a chapter fell back to its slug for an anime watcher
+  (`WEB_APP.md`, spoiler gating, rule 2). The median keeps one stray
+  link from opening hundreds of chapters: 59 such links, read from
+  Fandom's numbering of a re-cut edition, tied chapters 598 to 653 to
+  episodes 1 to 21; they are gone, and the importer skips an episode
+  number followed by an edition in parentheses.
 - The dashboard stays on TanStack Start until the atelier moves into
   this app (step 3 of the redesign).
-- Deploy configuration (`vercel.json`, the framework preset) cannot be
-  verified locally: production is checked right after the merge, with
-  the revert ready.
+- The site runs on Node 24.x, the Vercel project's version, pinned in
+  the code by `engines.node` in `apps/web/package.json`.
+- Deploy configuration (`vercel.json`, the framework preset, the Node
+  version) cannot be verified locally: production is checked right after
+  the merge, with the revert ready.
 
 ## Template for new entries
 

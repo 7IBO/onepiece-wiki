@@ -246,6 +246,9 @@ Data path (all reads, zero writes):
   traces them into the function.
 - **`server/views.ts`**, **`server/search.ts`**: display-ready view
   models, gated at the reader's position. Components render only.
+- **`server/entry.ts`**: where each entity enters the story and whether
+  the reader has met it, the one answer pages, lists, links and the
+  search share.
 - **`src/app/`**: the routes (server components and route handlers);
   `src/lib/reader.ts` reads the locale and the position from the
   cookies once per request.
