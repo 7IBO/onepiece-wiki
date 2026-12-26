@@ -13,7 +13,7 @@ site on its own domain. The home page probe can be created before this
 monitoring reaches production; the two health probes come after the
 merge, once their routes answer, or they would start red. None of the
 three exists yet: the site is behind Vercel Authentication since
-2026-12-13, so a probe from outside would stay red (THI-2539).
+2026-12-13, so a probe from outside would stay red until the site opens again.
 
 Settings of every probe: every 180 s, four regions (eu, us, as, au),
 confirmation 60 s, recovery 180 s, **timeout 30 s**, alert by e-mail.
