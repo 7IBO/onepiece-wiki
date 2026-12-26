@@ -19,8 +19,8 @@
 # Runs on `pull_request`, not `pull_request_target`: GitHub blocks the
 # latter by default in public repositories since 2026-12-02, which left
 # every run of this workflow in `startup_failure`. A same-repository
-# pull request gets a token that can write labels and titles; a fork's
-# gets a read-only one, so forks are skipped.
+# pull request gets a token that can write labels and titles; a fork's,
+# or Dependabot's, gets a read-only one, so both are skipped.
 
 name: PR area label
 
@@ -39,7 +39,9 @@ concurrency:
 jobs:
   label:
     name: Classify and label PR
-    if: github.event.pull_request.head.repo.full_name == github.repository
+    if: >-
+      github.event.pull_request.head.repo.full_name == github.repository &&
+      github.actor != 'dependabot[bot]'
     runs-on: ubuntu-latest
     timeout-minutes: 3
     steps:

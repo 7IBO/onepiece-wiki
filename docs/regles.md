@@ -42,8 +42,9 @@ publication, a spend, a bulk deletion), still waits.
   deployment. The pull request says so; the thread checks both sites in
   production right after the merge, and reverts at once if one fails.
 - **Pull requests labelled `via-dashboard` or `import`** keep their own
-  path: `auto-merge-dashboard.yml`, or an admin in the moderation queue
-  (ADR-079). A thread does not merge them. The queue lists
+  path: an admin in the moderation queue (ADR-079);
+  `auto-merge-dashboard.yml` enables nothing on them today
+  (`GITHUB_INTEGRATION.md`). A thread does not merge them. The queue lists
   `via-dashboard` only, so an import opened by hand carries both labels;
   a thread never puts `via-dashboard` on anything else.
 

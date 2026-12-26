@@ -1,19 +1,19 @@
 # Auto-merge dashboard-submitted PRs from trusted admins.
 #
-# When the dashboard opens a PR (label `via-dashboard`), the commit is
-# authored by the GitHub App bot and the human contributor is recorded
-# as `Co-authored-by`. For a friction-free editing experience, this
-# workflow:
+# On a `via-dashboard` PR, this workflow:
 #
-#   1. Reads the Co-authored-by trailer from the PR's commits.
-#   2. Checks the co-author against the AUTO_MERGE_ADMINS repo secret
+#   1. Reads the Co-authored-by trailers of the PR's commits.
+#   2. Checks them against the AUTO_MERGE_ADMINS repo secret
 #      (comma-separated GitHub usernames).
-#   3. If matched AND the CI workflow succeeded, enables GitHub's
+#   3. If one matches AND the CI workflow succeeded, enables GitHub's
 #      native auto-merge (squash) on the PR.
 #
-# Result: admin dashboard edits land on `main` within seconds of CI
-# turning green, without anyone clicking "Merge". Untrusted users'
-# edits still require a manual review.
+# Since ADR-016 the dashboard's save flow writes no Co-authored-by
+# trailer: the bot is the sole author and the human is named in the PR
+# body. The one commit that carries a trailer is the admin queue's image
+# promotion, and that flow merges the PR itself. So today this workflow
+# enables nothing on a dashboard PR; those are merged from the
+# moderation queue. It stays as the place a trust signal plugs back in.
 #
 # Configuration:
 #   - Repo Settings → Secrets → Actions → AUTO_MERGE_ADMINS
@@ -47,6 +47,7 @@ jobs:
   auto-merge:
     name: Enable auto-merge for trusted dashboard PRs
     runs-on: ubuntu-latest
+    timeout-minutes: 5
     if: |
       (github.event_name == 'pull_request' &&
        github.event.pull_request.head.repo.full_name == github.repository &&
