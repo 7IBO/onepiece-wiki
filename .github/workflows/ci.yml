@@ -119,6 +119,12 @@ jobs:
       - name: Reference check
         run: bun run check:references
 
+      # Decisions, review queue and external sources (ADR-140): a malformed
+      # file, an unknown id or a URL off the list fails; queue candidates
+      # are only counted.
+      - name: Review files check
+        run: bun run check:review
+
       - name: Coherence check
         run: bun run check:coherence
 

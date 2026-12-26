@@ -29,7 +29,13 @@
  */
 import { join } from 'node:path';
 import { REPO_ROOT } from '../../../schema-engine/src/paths.ts';
-import { buildEmitFiles, type MapperEmit, mergeEntity, stageToLocal } from '../emit.ts';
+import {
+  buildEmitFiles,
+  decisionsFor,
+  type MapperEmit,
+  mergeEntity,
+  stageToLocal,
+} from '../emit.ts';
 import {
   FEATURES_TARGET_TYPES,
   parseChapterAppearances,
@@ -136,21 +142,15 @@ async function ordinalsOnDisk(type: string): Promise<ReadonlySet<number>> {
 async function addToEntity(entityId: string, fragment: unknown): Promise<boolean> {
   const [type, base] = entityId.split(':');
   if (type === undefined || base === undefined) return false;
-  const path = join(
-    REPO_ROOT,
-    'data',
-    'universes',
-    'one-piece',
-    'entities',
-    type,
-    `${base}.json`,
-  );
+  const relative = `data/universes/one-piece/entities/${type}/${base}.json`;
+  const path = join(REPO_ROOT, relative);
   const file = Bun.file(path);
   if (!(await file.exists())) return false;
   const before = await file.text();
+  const decisions = await decisionsFor(REPO_ROOT, relative);
   // eslint-disable-next-line @typescript-eslint/no-explicit-any -- the
   // shape is the corpus entity file; mergeEntity is what types it.
-  const after = mergeEntity(JSON.parse(before) as any, fragment as any);
+  const after = mergeEntity(JSON.parse(before) as any, fragment as any, decisions);
   if (after === before) return false;
   await Bun.write(path, after);
   return true;

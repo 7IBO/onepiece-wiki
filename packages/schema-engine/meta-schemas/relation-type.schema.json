@@ -145,6 +145,10 @@
       "type": "boolean",
       "default": false
     },
+    "marks_appearance": {
+      "type": "boolean",
+      "default": false
+    },
     "ui_hint": {
       "type": "object",
       "properties": {

@@ -14,5 +14,6 @@
   },
   "value_type": "entity_ref",
   "entity_type_filter": ["reference"],
-  "multi": true
+  "multi": true,
+  "external_attestation": true
 }

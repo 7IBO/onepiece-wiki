@@ -1087,18 +1087,93 @@ creating a schema file; no code changes.
 Each type's properties and relations are declared in its
 `/data/schemas/entity-types/<type>.json` file. See `/docs/SCHEMA_SPEC.md`.
 
+## Review queue, decisions and external sources (ADR-140)
+
+Three kinds of files sit beside the entities of a universe. None of them
+is an entity: they hold the contributor workflow, never a fact a reader
+sees.
+
+### External sources
+
+`/data/universes/<u>/external-sources.json` lists the sites the project
+reads, each with its `url_prefixes`, its `licence` and its `use`:
+
+- `provenance`: a value may rest on it (Fandom in English and French,
+  Wikidata, the official sites).
+- `comparison`: read to find a disagreement, never kept (the two
+  community APIs). Its evidence may enter the review queue; nothing of it
+  enters an entity.
+
+A URL belongs to the source with the longest matching prefix (Fandom's
+English and French wikis share one host). The URLs of an entity cited
+by an `external_attestation` qualifier (`attested_by` → `reference`)
+must belong to a `provenance` source; a URL on no source, or on a
+comparison source, fails CI. `derived_from` names the source a site
+copies (onepieceapi.com copies Fandom): two sources where one derives
+from the other never confirm each other.
+
+### Decisions
+
+`/data/universes/<u>/decisions/<type>/<slug>.json` records what a human
+settled about one entity, once:
+
+| `verdict`  | Subject                                   | What an import does                                                |
+| ---------- | ----------------------------------------- | ------------------------------------------------------------------ |
+| `keep`     | a property value, optionally at a `since` | keeps the stored entry; an incoming one at that `since` is dropped |
+| `reject`   | a property value, or a relation target    | never writes it                                                    |
+| `distinct` | another entity                            | never proposes merging the two                                     |
+
+Each decision carries `decided_on` (a date) and a `reason`. An import,
+the daily sync and the review queue read the file before writing: a
+decision is never undone by a machine, only by another decision.
+
+### Review queue
+
+`/data/universes/<u>/review-queue/<type>/<slug>.json` holds what waits for
+a human about one entity. One item per subject (a property, a relation
+type and target, or the entity itself): a newer item on the same subject
+replaces the older. Each item has:
+
+- a `level`: `flagged` (a contradiction, a recent spoiler, a rename,
+  something that waits for a decision) or `proposed` (a correction, a
+  merge, a new link);
+- a `kind`, the `current` and `proposed` values, the `since` it is about;
+- its `evidence`: for each external source, the `url`, the `revision`
+  read, the short `quote` that shows the fact, and `read_at`.
+
+The queue is read in this order: flagged before proposed, then items
+about a recent spoiler, then entities with the most appearances, then the
+oldest. Accepting an item writes the value and, when it settles a
+disagreement, a decision; rejecting it writes a `reject` decision.
+
+### What enters the queue without blocking CI
+
+`bun run check:review` blocks on a malformed file, an unknown id and a
+provenance outside the list. It reports, without blocking, the
+candidates the daily sync turns into queue items:
+
+- possible duplicates: two entities of one type with the same normalized
+  English name, unless a `distinct` decision separates them;
+- names with a parenthesised part (an edition or a disambiguator, ADR-124)
+  in a name-like property (`romanizable`);
+- values dated before the entity's first appearance, the earliest unit of
+  a relation type marked `marks_appearance`.
+
 ## What lives where
 
-| Content                        | Location                                            |
-| ------------------------------ | --------------------------------------------------- |
-| Entity definitions             | `/data/universes/<u>/entities/<type>/<id>.json`     |
-| Property values, dates, status | Inside entity files                                 |
-| Localized names, descriptions  | `/data/universes/<u>/translations/<locale>/...json` |
-| Prose summaries                | `/data/universes/<u>/narratives/<locale>/...md`     |
-| What types exist               | `/data/schemas/entity-types/`                       |
-| What properties exist          | `/data/schemas/property-types/`                     |
-| What relations exist           | `/data/schemas/relation-types/`                     |
-| Enum values (haki types, etc.) | `/data/schemas/vocabulary/`                         |
+| Content                        | Location                                              |
+| ------------------------------ | ----------------------------------------------------- |
+| Entity definitions             | `/data/universes/<u>/entities/<type>/<id>.json`       |
+| Property values, dates, status | Inside entity files                                   |
+| Localized names, descriptions  | `/data/universes/<u>/translations/<locale>/...json`   |
+| Prose summaries                | `/data/universes/<u>/narratives/<locale>/...md`       |
+| What types exist               | `/data/schemas/entity-types/`                         |
+| What properties exist          | `/data/schemas/property-types/`                       |
+| What relations exist           | `/data/schemas/relation-types/`                       |
+| Enum values (haki types, etc.) | `/data/schemas/vocabulary/`                           |
+| External sources, allow-list   | `/data/universes/<u>/external-sources.json`           |
+| Human decisions                | `/data/universes/<u>/decisions/<type>/<slug>.json`    |
+| Review queue                   | `/data/universes/<u>/review-queue/<type>/<slug>.json` |
 
 ## What the data model intentionally does not capture
 

@@ -8481,6 +8481,60 @@ bad deploy config too, once production is checked right after the merge
 - `via-dashboard` and `import` pull requests keep their own path (the
   auto-merge workflow for trusted admins, the moderation queue otherwise).
 
+## ADR-140: Human decisions and the review queue live as JSON beside the entities
+
+**Date**: 2026-12-26
+
+**Context**: the redesign (refonte of 2026-12-16, counter-analysis of
+2026-12-26) has a daily sync read Fandom and write what it finds. Three
+things were missing for that to run without Thibault watching: a place
+where a human choice is written once so that no later import undoes it,
+a queue of what waits for a human that stays bounded, and a list of the
+sites a value may rest on. ADR-107 already forbids copying a third-party
+base; a `claims/` folder holding what each API says would do exactly
+that.
+
+**Options**:
+
+- A: A database table (queue and decisions) beside the dashboard.
+- B: JSON files in `/data`, one per entity, validated in CI like the
+  entities.
+- C: B, plus a copy of every source's claims, compared in CI.
+
+**Choice**: B.
+
+**Rationale**: `/data` is the source of truth and has no runtime
+database (hard rule); a table would be one, and its history would leave
+Git. One file per entity keeps two syncs from conflicting on a single
+file, and a review is a diff. C republishes the community APIs' bases
+(directive 96/9, art. 7) and doubles the corpus for facts we never keep:
+only a disagreement enters the queue, with its link.
+
+**Consequences**:
+
+- `external-sources.json` is the allow-list: `provenance` sources (Fandom
+  EN and FR, Wikidata, official sites), `comparison` sources (the two
+  APIs), each with its hosts, licence and `derived_from`.
+- `decisions/<type>/<slug>.json`: `keep`, `reject` and `distinct`
+  verdicts, each dated with a reason. `mergeEntity` in
+  `@onepiece-wiki/importers` applies them: an import never writes a
+  rejected value nor replaces a kept one.
+- `review-queue/<type>/<slug>.json`: one item per subject, the newest
+  replacing the older, ranked flagged first, then recent spoiler, then
+  appearances, then age.
+- `bun run check:review` runs in CI. It blocks a malformed file, an
+  unknown id or property, and a host outside the list. Duplicates, names
+  with a parenthesis and values dated before the first appearance are
+  reported as queue candidates without blocking: on 2026-12-26 the
+  corpus had 69 such names and 19 such values, and appearances covered
+  only 336 entities, so a blocking check would fail `main` on data that
+  is right.
+- Relation types gain `marks_appearance` (set on `features`), so the
+  first appearance is found from the schema, never from a relation id
+  in code. Qualifier types gain `external_attestation` (set on
+  `attested_by`): the entities it points at are the ones whose URLs the
+  provenance check reads.
+
 ## Template for new entries
 
 ```

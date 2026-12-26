@@ -103,6 +103,10 @@
       "type": "boolean",
       "default": false
     },
+    "external_attestation": {
+      "type": "boolean",
+      "default": false
+    },
     "order": {
       "type": "integer"
     }

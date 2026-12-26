@@ -151,6 +151,7 @@
       "version": "0.0.0",
       "dependencies": {
         "@onepiece-wiki/github-client": "workspace:*",
+        "@onepiece-wiki/schemas": "workspace:*",
         "zod": "^3.23.8",
       },
       "devDependencies": {

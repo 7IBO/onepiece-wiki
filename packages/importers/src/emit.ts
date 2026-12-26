@@ -16,6 +16,8 @@
  * updates belong to the diff/re-import path, not blind writes.
  */
 
+import { applyDecisions, type Decision, DecisionFile } from '@onepiece-wiki/schemas';
+
 /**
  * Data locales a mapper may emit (ADR-095): `en` always, plus the two
  * Japanese tiers when the source carries the original name (`jname`)
@@ -81,9 +83,9 @@ export function buildEmitFiles(
 
 /** The parts of an entity file this module reasons about. */
 type EntityShape = {
-  properties?: Record<string, unknown>;
-  relations?: readonly { readonly type: string; readonly target: string; }[];
-  [key: string]: unknown;
+  readonly properties?: Readonly<Record<string, unknown>>;
+  readonly relations?: readonly { readonly type: string; readonly target: string; }[];
+  readonly [key: string]: unknown;
 };
 
 /**
@@ -103,7 +105,14 @@ type EntityShape = {
  *   infobox are different facts about the same chapter, and neither
  *   is evidence against the other.
  */
-export function mergeEntity(stored: EntityShape, incoming: EntityShape): string {
+export function mergeEntity(
+  stored: EntityShape,
+  fresh: EntityShape,
+  decisions: readonly Decision[] = [],
+): string {
+  // A human decision outranks the mapper (ADR-140): a rejected value is
+  // never written back, a kept one never replaced.
+  const incoming = applyDecisions(fresh, stored, decisions);
   const seen = new Set<string>();
   const relations = [...(stored.relations ?? []), ...(incoming.relations ?? [])]
     .filter((r) => {
@@ -119,6 +128,22 @@ export function mergeEntity(stored: EntityShape, incoming: EntityShape): string 
     ...(relations.length > 0 ? { relations } : {}),
   };
   return `${JSON.stringify(merged, null, 2)}\n`;
+}
+
+/** The decisions registry entry of an entity file, if any. A malformed
+ *  registry stops the import: writing past it could undo a decision. */
+export async function decisionsFor(
+  repoRoot: string,
+  entityPath: string,
+): Promise<readonly Decision[]> {
+  const path = entityPath.replace('/entities/', '/decisions/');
+  const file = Bun.file(`${repoRoot}/${path}`);
+  if (!(await file.exists())) return [];
+  const parsed = DecisionFile.safeParse(await file.json());
+  if (!parsed.success) {
+    throw new Error(`${path} is not a valid decisions file: ${parsed.error.message}`);
+  }
+  return parsed.data.decisions;
 }
 
 export type StageResult = {
@@ -151,6 +176,11 @@ export async function stageToLocal(
     }
 
     let content = file.content;
+    const decisions = file.kind === 'entity' ? await decisionsFor(options.repoRoot, file.path) : [];
+    if (file.kind === 'entity' && !exists && decisions.length > 0) {
+      const decided = applyDecisions(JSON.parse(file.content) as EntityShape, undefined, decisions);
+      content = `${JSON.stringify(decided, null, 2)}\n`;
+    }
     if (file.kind === 'translation' && exists) {
       const current = (await existing.json()) as Record<string, string>;
       const incoming = JSON.parse(file.content) as Record<string, string>;
@@ -169,6 +199,7 @@ export async function stageToLocal(
       content = mergeEntity(
         (await existing.json()) as EntityShape,
         JSON.parse(file.content) as EntityShape,
+        decisions,
       );
     }
     await Bun.write(absolute, content);
