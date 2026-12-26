@@ -10,6 +10,7 @@ import {
   OncePerMinute,
   PerMinuteBudget,
   pingConsole,
+  rememberOidcToken,
   reportToConsole,
   routeOf,
   scrub,
@@ -222,6 +223,30 @@ describe('consoleToken', () => {
     expect(lines.join('')).toBe(
       '[console-errors] no signature: Error Failed to exchange token: audience not allowed for [jwt]\n',
     );
+  });
+
+  test('signs with the token of the last request when the runtime gives no context', async () => {
+    const asked: Array<{ url: string; body: unknown; }> = [];
+    const realFetch = globalThis.fetch;
+    globalThis.fetch = (async (url: string | URL | Request, init?: RequestInit) => {
+      asked.push({ url: String(url), body: JSON.parse(String(init?.body)) });
+      return Response.json({ token: 'exchanged.jwt.token' });
+    }) as typeof fetch;
+    const before = process.env['VERCEL_OIDC_TOKEN'];
+    delete process.env['VERCEL_OIDC_TOKEN'];
+    try {
+      rememberOidcToken(new Headers({ 'x-vercel-oidc-token': 'request.jwt.token' }));
+      expect(await consoleToken({ VERCEL_ENV: 'production' })).toBe('exchanged.jwt.token');
+    } finally {
+      globalThis.fetch = realFetch;
+      if (before !== undefined) process.env['VERCEL_OIDC_TOKEN'] = before;
+    }
+    expect(asked).toEqual([
+      {
+        url: 'https://oidc.vercel.com/~token',
+        body: { token: 'request.jwt.token', aud: 'https://console.7ibo.dev' },
+      },
+    ]);
   });
 
   test('gives up on a signature that hangs', async () => {

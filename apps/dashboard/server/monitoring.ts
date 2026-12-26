@@ -4,7 +4,12 @@
  * report of an API error to the console. Kept out of `server.ts`, which
  * is past its size.
  */
-import { keepAlive, reportInBackground, reportToConsole } from '@onepiece-wiki/console-errors';
+import {
+  keepAlive,
+  rememberOidcToken,
+  reportInBackground,
+  reportToConsole,
+} from '@onepiece-wiki/console-errors';
 
 type MonitoringContext = {
   /** The GitHub App config, null when it did not load: then no contribution can be saved. */
@@ -26,6 +31,7 @@ export async function monitoringResponse(
   path: string,
   ctx: MonitoringContext,
 ): Promise<Response | null> {
+  rememberOidcToken(req.headers);
   keepAlive();
   if (req.method === 'GET' && path === '/api/health') {
     const ok = ctx.config !== null;
