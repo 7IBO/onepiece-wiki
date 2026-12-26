@@ -9,7 +9,7 @@
  * boundary, on purpose: it says which page the reader saw break. Sends
  * leave after the answer; the first request of each day is a sign of life.
  */
-import { keepAlive, reportInBackground } from '@onepiece-wiki/console-errors';
+import { keepAlive, rememberOidcToken, reportInBackground } from '@onepiece-wiki/console-errors';
 import { isNotFound, isRedirect } from '@tanstack/react-router';
 import { createCsrfMiddleware, createMiddleware, createStart } from '@tanstack/react-start';
 import { documentCacheHeaders } from '../server/cache-policy';
@@ -21,6 +21,7 @@ function isFailure(error: unknown): boolean {
 
 const requestErrors = createMiddleware().server(
   async ({ next, request, pathname, handlerType }) => {
+    rememberOidcToken(request.headers);
     keepAlive();
     try {
       return await next();
