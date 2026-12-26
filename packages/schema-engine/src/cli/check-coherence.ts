@@ -4,30 +4,16 @@
  * build; warnings are printed but non-fatal.
  */
 import { checkCoherence, checkEntityVersions, checkSchemaCoherence } from '../coherence.ts';
-import { loadEntities } from '../entity-loader.ts';
-import { loadSchemas } from '../loader.ts';
-import { validateCatalogue } from '../meta-validator.ts';
 import { checkUniverseScopes } from '../universe.ts';
+import { loadCorpusOrExit } from './load-corpus.ts';
 
-const catalogue = await loadSchemas();
-const validated = validateCatalogue(catalogue);
-
-if (catalogue.errors.length > 0 || validated.errors.length > 0) {
-  process.stderr.write('Schema catalogue has errors. Run bun run schema:check.\n');
-  process.exit(1);
-}
-
-const loaded = await loadEntities(validated);
-if (loaded.errors.length > 0) {
-  process.stderr.write('Entity files have errors. Run bun run validate.\n');
-  process.exit(1);
-}
+const { validated, entities } = await loadCorpusOrExit();
 
 const findings = [
   ...checkSchemaCoherence(validated),
   ...checkUniverseScopes(validated),
-  ...checkCoherence(loaded.entities, validated),
-  ...checkEntityVersions(loaded.entities, validated),
+  ...checkCoherence(entities, validated),
+  ...checkEntityVersions(entities, validated),
 ];
 const errors = findings.filter((f) => f.severity === 'error');
 const warnings = findings.filter((f) => f.severity === 'warning');
@@ -47,6 +33,6 @@ if (errors.length > 0) {
 }
 
 process.stdout.write(
-  `OK: ${loaded.entities.size} entities coherent`
+  `OK: ${entities.size} entities coherent`
     + (warnings.length > 0 ? ` (${warnings.length} warning(s)).\n` : '.\n'),
 );

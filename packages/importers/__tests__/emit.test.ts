@@ -2,11 +2,12 @@
  * Emit adapter (ADR-079): corpus file building + local staging with
  * translation merge and entity-conflict safety.
  */
+import { DecisionFile } from '@onepiece-wiki/schemas';
 import { describe, expect, it } from 'bun:test';
 import { mkdtempSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
-import { buildEmitFiles, mergeEntity, stageToLocal } from '../src/emit.ts';
+import { buildEmitFiles, checkDecisionFiles, mergeEntity, stageToLocal } from '../src/emit.ts';
 
 const output = {
   entity: {
@@ -136,5 +137,114 @@ describe('mergeEntity — `--overwrite` folds, it does not replace (2026-08-27)'
     ));
     expect(merged).not.toHaveProperty('relations');
     expect(merged.properties).toEqual({ a: 1, b: 2 });
+  });
+});
+
+describe('a decision is never undone by an import (ADR-140)', () => {
+  const settled = { decided_on: '2026-12-26', reason: 'read in the chapter' };
+  const stored = {
+    id: 'manga-chapter:1044',
+    type: 'manga-chapter',
+    slug: '1044',
+    properties: { released_at: { value: '2022-03-07', territory: 'jp' } },
+    relations: [{ type: 'part-of-arc', target: 'arc:wano' }],
+  };
+
+  it('keeps a kept value and never writes a rejected one', () => {
+    const merged = JSON.parse(mergeEntity(
+      stored,
+      {
+        properties: { released_at: { value: '2022-03-08', territory: 'jp' } },
+        relations: [{ type: 'part-of-volume', target: 'volume:999' }],
+      },
+      DecisionFile.parse({
+        entity: 'manga-chapter:1044',
+        decisions: [
+          { verdict: 'keep', property: 'released_at', value: '2022-03-07', ...settled },
+          { verdict: 'reject', relation: 'part-of-volume', target: 'volume:999', ...settled },
+        ],
+      }).decisions,
+    ));
+    expect(merged.properties.released_at).toEqual({ value: '2022-03-07', territory: 'jp' });
+    expect(merged.relations).toEqual([{ type: 'part-of-arc', target: 'arc:wano' }]);
+  });
+
+  it('reads the registry when it stages a file, and stops on a malformed one', async () => {
+    const repoRoot = mkdtempSync(join(tmpdir(), 'emit-decisions-'));
+    const entityPath = 'data/universes/one-piece/entities/manga-chapter/1044.json';
+    const decisionsPath = 'data/universes/one-piece/decisions/manga-chapter/1044.json';
+    await Bun.write(join(repoRoot, entityPath), `${JSON.stringify(stored, null, 2)}\n`);
+    await Bun.write(
+      join(repoRoot, decisionsPath),
+      JSON.stringify({
+        entity: 'manga-chapter:1044',
+        decisions: [{
+          verdict: 'reject',
+          property: 'released_at',
+          value: '2022-03-08',
+          ...settled,
+        }],
+      }),
+    );
+    const files = buildEmitFiles({
+      entity: { ...stored, properties: { released_at: { value: '2022-03-08', territory: 'jp' } } },
+      translations: { en: {} },
+    });
+
+    await stageToLocal(files, { repoRoot, overwrite: true });
+    const written = (await Bun.file(join(repoRoot, entityPath)).json()) as typeof stored;
+    expect(written.properties.released_at.value).toBe('2022-03-07');
+
+    await Bun.write(
+      join(repoRoot, decisionsPath),
+      '{"entity":"manga-chapter:1044","decisions":[]}',
+    );
+    await expect(stageToLocal(files, { repoRoot, overwrite: true })).rejects.toThrow(
+      'not a valid decisions file',
+    );
+  });
+
+  it('checks every registry file before a run, naming a broken one', async () => {
+    const repoRoot = mkdtempSync(join(tmpdir(), 'emit-decisions-'));
+    const good = 'data/universes/one-piece/decisions/manga-chapter/1.json';
+    const broken = 'data/universes/one-piece/decisions/manga-chapter/2.json';
+    await Bun.write(
+      join(repoRoot, good),
+      JSON.stringify({
+        entity: 'manga-chapter:1',
+        decisions: [{ verdict: 'keep', property: 'released_at', value: '1997-07-22', ...settled }],
+      }),
+    );
+    expect(await checkDecisionFiles(repoRoot)).toBe(1);
+    await Bun.write(join(repoRoot, broken), '{ not json');
+    await expect(checkDecisionFiles(repoRoot)).rejects.toThrow(`${broken} is not a valid`);
+  });
+
+  it('keeps the siblings of a kept entry', () => {
+    const names = {
+      id: 'character:anne',
+      type: 'character',
+      slug: 'anne',
+      properties: {
+        name: [
+          { value_key: 'character.anne.name.anne', name_type: 'common' },
+          { value_key: 'character.anne.name.ann', name_type: 'alias' },
+        ],
+      },
+    };
+    const merged = JSON.parse(mergeEntity(
+      names,
+      { properties: names.properties },
+      DecisionFile.parse({
+        entity: 'character:anne',
+        decisions: [{
+          verdict: 'keep',
+          property: 'name',
+          value: 'character.anne.name.ann',
+          ...settled,
+        }],
+      }).decisions,
+    ));
+    expect(merged.properties.name).toEqual(names.properties.name);
   });
 });

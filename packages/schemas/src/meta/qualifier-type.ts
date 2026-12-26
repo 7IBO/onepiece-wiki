@@ -45,6 +45,12 @@ export const QualifierTypeSchema = z.object({
    * entry type is unknown.
    */
   mirrors_entry_value: z.boolean().default(false),
+  /**
+   * The qualifier cites a page outside the work (`attested_by`): the URLs
+   * of the entities it points at must sit on a provenance source of the
+   * universe's `external-sources.json` (ADR-140).
+   */
+  external_attestation: z.boolean().default(false),
   /** Display order among qualifiers of the same kind (ascending). */
   order: z.number().int().optional(),
 });

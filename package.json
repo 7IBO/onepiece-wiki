@@ -23,6 +23,7 @@
     "check:references": "bun packages/schema-engine/src/cli/check-references.ts",
     "check:coherence": "bun packages/schema-engine/src/cli/check-coherence.ts",
     "check:compat": "bun packages/schema-engine/src/cli/check-compat.ts",
+    "check:review": "bun packages/schema-engine/src/cli/check-review.ts",
     "compat:snapshot": "bun packages/schema-engine/src/cli/check-compat.ts --write",
     "format:data": "bun packages/schema-engine/src/cli/format-data.ts",
     "migrate": "bun packages/schema-engine/src/cli/migrate.ts",

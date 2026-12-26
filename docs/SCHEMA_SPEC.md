@@ -243,7 +243,11 @@ Both flavors are declared in the **qualifier-type registry**
 `qualifier-type.schema.json`: ADR-078). Each entry carries `kind`
 (`base` | `common`), localized `labels`/`descriptions`, `value_type`,
 optional `enum_ref` / `entity_type_filter` / `multi` /
-`mirrors_entry_value`, and a display `order`. The registry is loaded
+`mirrors_entry_value` / `external_attestation`, and a display `order`.
+`external_attestation` (set on `attested_by` only) says the qualifier
+cites a page outside the work: `check:review` requires the URLs of the
+entities it points at to start with a provenance source of the
+universe's `external-sources.json` (ADR-140). The registry is loaded
 into the schema catalogue (exposed to the dashboard via `/api/schemas`
 as `qualifierTypes`) and is the single source the form generator
 derives qualifier UI from: application code must not hardcode
@@ -367,6 +371,7 @@ A file in `/data/schemas/relation-types/<id>.json`.
 | `allow_multiple_concurrent` | boolean  | no       | If true, multiple active relations of this type are allowed                                                           |
 | `inverse_inferred`          | boolean  | yes      | Editorial: editors store one direction only. The artifact materializes the inverse of EVERY edge regardless (ADR-086) |
 | `historical`                | boolean  | no       | If true, relations themselves carry `since`/`until`                                                                   |
+| `marks_appearance`          | boolean  | no       | If true, the source unit shows the target: its earliest unit is the target's first appearance (ADR-140)               |
 | `ui_hint`                   | object   | no       | Display hints                                                                                                         |
 
 ### Relation base qualifiers
@@ -697,11 +702,13 @@ The schema files themselves are validated by **meta-schemas** living in
 2. `bun run schema:generate`: generate Zod
 3. `bun run validate`: validate every entity JSON file
 4. `bun run check:references`: every reference resolves
-5. `bun run check:coherence`: cross-entity + schema coherence rules
-6. `bun run check:compat`: schema lockfile (ADR-042); breaking-change gate
-7. `bun run typecheck`
-8. `bun run lint`
-9. `bun run test`
+5. `bun run check:review`: decisions, review queue and external
+   sources (ADR-140); counts the queue candidates without failing
+6. `bun run check:coherence`: cross-entity + schema coherence rules
+7. `bun run check:compat`: schema lockfile (ADR-042); breaking-change gate
+8. `bun run typecheck`
+9. `bun run lint`
+10. `bun run test`
 
 Any failure aborts the PR.
 

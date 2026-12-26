@@ -24,12 +24,19 @@ import {
 /** See `apps/dashboard/server/data-source.ts` for the full rationale
  *  of the glob form (relative pattern, literal call sites, raw text). */
 function buildBundleSource(): DataSource {
+  // The decisions registry and the review queue are the atelier's
+  // (ADR-140): the public site never reads them, so they stay out of
+  // its bundle.
   const rawJson = (import.meta as {
     glob: <T>(
-      pattern: string,
+      pattern: string | readonly string[],
       opts: { eager: true; query: '?raw'; import: 'default'; },
     ) => Record<string, T>;
-  }).glob<string>('../../../data/**/*.json', {
+  }).glob<string>([
+    '../../../data/**/*.json',
+    '!../../../data/universes/*/decisions/**',
+    '!../../../data/universes/*/review-queue/**',
+  ], {
     eager: true,
     query: '?raw',
     import: 'default',

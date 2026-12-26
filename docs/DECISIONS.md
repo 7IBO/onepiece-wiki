@@ -8481,6 +8481,81 @@ bad deploy config too, once production is checked right after the merge
 - `via-dashboard` and `import` pull requests keep their own path (the
   auto-merge workflow for trusted admins, the moderation queue otherwise).
 
+## ADR-140: Human decisions and the review queue live as JSON beside the entities
+
+**Date**: 2026-12-26
+
+**Context**: the redesign (refonte of 2026-12-16, counter-analysis of
+2026-12-26) has a daily sync read Fandom and write what it finds. Three
+things were missing for that to run without Thibault watching: a place
+where a human choice is written once so that no later import undoes it,
+a queue of what waits for a human that stays bounded, and a list of the
+sites a value may rest on. ADR-107 already forbids copying a third-party
+base; a `claims/` folder holding what each API says would do exactly
+that.
+
+**Options**:
+
+- A: A database table (queue and decisions) beside the dashboard.
+- B: JSON files in `/data`, one per entity, validated in CI like the
+  entities.
+- C: B, plus a copy of every source's claims, compared in CI.
+
+**Choice**: B.
+
+**Rationale**: `/data` is the source of truth and has no runtime
+database (hard rule); a table would be one, and its history would leave
+Git. One file per entity keeps two syncs from conflicting on a single
+file, and a review is a diff. C republishes the community APIs' bases
+(directive 96/9, art. 7) and doubles the corpus for facts we never keep:
+only a disagreement enters the queue, with its link.
+
+**Consequences**:
+
+- `external-sources.json` is the allow-list: `provenance` sources (Fandom
+  EN and FR, Wikidata, the official sites, publishers and studio),
+  `comparison` sources (the two APIs), each with its page prefixes,
+  licence and `derived_from`. The longest prefix wins.
+- api-onepiece is a `comparison` source. This replaces, for it alone,
+  ADR-107 rule 3, which counted it among the primary sources that win:
+  it publishes no licence ([B]: the counter-analysis of 2026-12-26 found
+  none on its site or in its documentation), so nothing
+  of it is kept. `import-onepiece-api` writes to a candidates folder,
+  never to `/data`, and stays as it is.
+- `decisions/<type>/<slug>.json`: `keep`, `reject` and `distinct`
+  verdicts, each dated with a reason. `mergeEntity` in
+  `@onepiece-wiki/importers` applies them: an import never writes a
+  rejected value or link, and writes a kept one as stored. A `keep`
+  never drops a sibling entry: a contradiction is settled by a `keep`
+  and a `reject`. An import reads every decisions file before its first
+  fetch.
+- `review-queue/<type>/<slug>.json`: one item per subject, the newest
+  replacing the older, ranked flagged first, then recent spoiler, then
+  appearances, then age. Evidence keeps a page, its revision and what it
+  states as a value of its property, never a source's words: ADR-107
+  rules 1 and 2 hold for the queue too. A comparison source gives its page alone.
+- `bun run check:review` runs in CI. It blocks a malformed or misplaced
+  file, an id, property or `since` that resolves to nothing, a value of
+  the wrong type, a `keep` that matches nothing stored, an entry both
+  kept and rejected, content kept from a comparison source, and a
+  reference URL outside the list. Duplicates, names with a parenthesis and values
+  dated before the first appearance are reported as queue candidates
+  without blocking: on 2026-12-26 the corpus had 66 such names and 19
+  such values, and appearances covered only 336 entities, so a blocking
+  check would fail `main` on data that is right.
+- Relation types gain `marks_appearance` (set on `features`), so the
+  first appearance is found from the schema, never from a relation id
+  in code. Qualifier types gain `external_attestation` (set on
+  `attested_by`): the entities it points at are the ones whose URLs the
+  provenance check reads.
+- The public site's bundle leaves out the decisions and the queue.
+- Known limits, for the steps that follow: a migration that renames an
+  id or a vocabulary value must rewrite the decisions naming it (the
+  runner walks only the entities today; the migration of the redesign
+  does it for its renames). A deleted entity loses its decisions file,
+  so nothing yet stops a crawl from creating it again; the daily sync
+  needs a record of deleted ids before it creates entities on its own.
+
 ## Template for new entries
 
 ```

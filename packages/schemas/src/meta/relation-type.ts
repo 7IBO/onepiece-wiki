@@ -35,6 +35,9 @@ export const RelationTypeSchema = z.object({
   allow_multiple_concurrent: z.boolean().default(false),
   inverse_inferred: z.boolean(),
   historical: z.boolean().default(false),
+  /** An edge of this type says its source unit shows the target, so the
+   *  earliest such unit is the target's first appearance (ADR-140). */
+  marks_appearance: z.boolean().default(false),
   ui_hint: RelationTypeUiHint.optional(),
 });
 export type RelationTypeSchema = z.infer<typeof RelationTypeSchema>;

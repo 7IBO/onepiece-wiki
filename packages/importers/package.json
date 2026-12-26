@@ -15,8 +15,9 @@
     "onepiece-api:import": "bun src/cli/import-onepiece-api.ts"
   },
   "dependencies": {
-    "zod": "^3.23.8",
-    "@onepiece-wiki/github-client": "workspace:*"
+    "@onepiece-wiki/github-client": "workspace:*",
+    "@onepiece-wiki/schemas": "workspace:*",
+    "zod": "^3.23.8"
   },
   "devDependencies": {
     "@onepiece-wiki/tsconfig": "workspace:*",
