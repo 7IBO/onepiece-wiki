@@ -1,183 +1,65 @@
-# Public wiki app (`apps/web`): "One Piece Wiki"
+# Public wiki app (`apps/web`): onepiece.wiki
 
 The public, read-only wiki over the SQLite artifact (`dist/onepiece.db`,
-ADR-086). This doc is the architecture + presentation spec; the strategic
-rationale is ADR-027, the skeleton decision is in STATE (2026-08-08), the
+ADR-086). This doc is the architecture and presentation spec of the app
+as rebuilt on Next.js (ADR-141); the strategic rationale is ADR-027, the
 presentation-layer contract is ADR-091, and the spoiler semantics are
 `/docs/DATA_MODEL.md` § progression cursor + `/docs/EPISTEMIC_MODEL.md`.
+The look (tokens, components, motion) is `docs/design-system.md`; the
+direction and what Thibault refused are `docs/VISION.md` and
+`docs/design.md`.
 
 ## Identity
 
-- **Name**: One Piece Wiki (header wordmark; `<title>` suffix).
-- **Style** (v11 "Deep Water", 2026-08-27: an official franchise
-  universe database: immersive, cinematic, branded. The reference
-  register is `starwars.com/databank` and the LoL champions page, NOT
-  a neutral reference work, an editorial layout, an arty minimal
-  page: nor a parchment-and-treasure pirate prop. All four were
-  explicitly rejected.)
-  - **The ground is the ocean** (ADR-111). One Piece is a story at
-    sea: across the anime, the colour spreads and the games the
-    environmental constant is deep navy through bright cyan. The
-    canvas is `oklch(0.165 0.03 250)`, an oceanic night, sober at
-    rest; the chrome sits one step deeper (`--color-abyss`) so the
-    sticky bar reads as the surface above the page instead of one more
-    flat dark panel. v8's warm-brown ground is gone: it made the
-    whole site one colour, and that colour was the kitsch one.
-  - **Two accents, sparingly.** `--color-gold` is **straw-hat
-    yellow** (a sunny yellow, not a metallic gold) and appears only at
-    identity moments: wordmark, headline figures (bounty), focus ring,
-    selection. `--color-accent` is **Luffy-vest vermillion**, the
-    interactive colour of the untinted chrome. « Quelques touches par
-    ci par là » : neither is ever a surface or a wash.
-  - **The artwork is the interface.** Every entity carries a
-    deterministic generated composition (ADR-102). Entity pages open
-    on a **full-bleed hero** built at the wide `hero` frame and a
-    raised detail level, stacked three deep: a blurred over-scaled
-    copy for atmosphere at 0.62 opacity, the composition itself barely
-    defocused at 0.30 so its hard tile-scale edges melt instead of
-    reading as seams at 1440 px, then two scrims that dissolve the
-    stage into the canvas at BOTH ends (vertical) and weight only the
-    type side (horizontal). Those opacities are v11's: with a
-    twelve-chord wheel, a backdrop at v8's strength turned the whole
-    viewport into that chord: the same failure as the warm palette, in
-    a new hue. EVERY entity gets a hero, picture or not. Listings are
-    walls of full-tile art with the name over the composition.
-  - **Colour comes from the entity, not the chrome** (ADR-103), out of
-    a **curated shelf of twelve chords** (ADR-111, superseding
-    ADR-104). `lib/entity-tint.ts` hashes the id into one of
-    `paille` · `mandarine` · `vermillon` · `grenat` · `rose` ·
-    `prune` · `indigo` · `outremer` · `azur` · `lagon` · `jade` ·
-    `feuille`: a walk round the wheel in spectral order, the way a
-    shelf of tankōbon spines is a rainbow, and emits them as CSS
-    custom properties; `.tinted` re-points the theme tokens so every
-    Tailwind utility inside an entity page is already that entity's
-    colour, and the `--art-*` tokens are re-pointed on every tile so a
-    grid is individually coloured.
-
-    **Why twelve hues do not read as random**, which is the trap an
-    earlier free-wheel version fell into: (1) every chord's artwork
-    GROUND is a dark, low-chroma slate (`GROUND`), so the saturation
-    lives in the paints and the twelve share one deep-water field;
-    (2) every colour of a chord sits within 40° of that chord's hue, so
-    a chord is one colour with its shades; (3) the chord hue must come
-    from a CLOSED list of anchors, each used exactly once. Three tests
-    hold the fence, and a fourth pins the neutral `--art-*` tokens of
-    `styles.css` to the `outremer` chord value by value.
-
-    Variety still comes from VALUE as well as hue: grounds run
-    0.152 → 0.272 in lightness, so `grenat` and `indigo` are near-black
-    under a bone highlight while `mandarine` and `feuille` are light
-    grounds with dark forms cut into them. The accent's lightness is
-    raised until its measured WCAG contrast against the canvas clears
-    4.5, which matters more than it did under a warm band, since a
-    blue at the same lightness as a yellow is far darker. Chrome,
-    footer and listings keep the neutral oceanic tokens so navigation
-    never wobbles.
-  - **Facet-filtered collections.** Type listings derive their filters
-    from the SCHEMA (`buildFacets`, `server/views.ts`): any declared
-    enum property that actually splits the population becomes a facet,
-    labelled through its vocabulary, counted server-side against the
-    reader's cursor. No facet list exists to maintain; a type with no
-    enum property renders no filter bar (ADR-091 degradation).
-  - **v9 (2026-08-09): each type is its own page.** The chrome and
-    the layout described here survived v11's re-grounding untouched
-    (ADR-111 changed colour values, not structure); what v9 changed is
-    the entity page's LAYOUT: a per-type band registry
-    (ADR-106), a backdrop + poster hero, prev/next for sequential
-    entities, and every property's history inline in the data sheet.
-    See § Per-type layouts below.
-  - **The connection is still the core unit**: every reference is an
-    image-led link module: thumb + name + precise sub-label (role,
-    period, type): grouped by relation type with counts and
-    **ordered by importance** (well-known-id priority list, ADR-091:
-    crew → fruit → techniques/weapons → family → …; unknown ids fall
-    to the end but always render). **Designed for scale**: each group
-    shows a collapsed budget (8 rows / 12 tiles / 28 numbers) and
-    folds the tail behind a "Show N more" toggle.
-  - **Former members stay VISIBLE**: shown with a "Former" tag, their
-    period and a subdued tile, and the spoiler rule holds, a
-    departure anchored beyond the reader's cursor renders as CURRENT
-    (`isDepartureVisible`, `server/progress.ts`).
-  - **Motion is part of the finish**: tiles lift and their art scales
-    on hover, the ring takes the entity's colour. Nothing informative
-    hides behind hover (touch readers never hover), and `.motion-lift`
-    is cancelled wholesale under `prefers-reduced-motion`.
-  - Typography: Archivo Variable, expanded (font-stretch 115%) and
-    heavy, is the branded display voice: wordmark, entity names set
-    uppercase at hero scale, section titles, figures; Inter carries
-    data/UI; tabular numerals throughout.
-  - Chrome: ONE slim sticky top bar, wordmark, the **search field**
-    (ADR-108), the compact progression control, the locale switcher.
-    Nothing else. Below `sm` the field wraps onto its own full-width
-    line inside the same bar rather than opening a second register. The
-    graduated manga-axis rail that used to span the header (the "Log
-    scrubber", v5–v8) was **removed in v8.1**: a permanent full-width
-    chart of the whole series above every page was chrome shouting
-    over content, and it was never liked. The reader's position stays
-    permanently visible: it is the label of the progression control,
-    in gold ("Ch. 600 · Ép. 1071") behind a gold hairline, and one
-    click opens the same form. Spoiler semantics are untouched
-    (`web_progress` cookie, SSR-filtered first paint).
-    `main` is full-bleed; every page opts into `.page-column` for its
-    reading column, so a hero spans the viewport without a `100vw`
-    breakout (which would overflow by the scrollbar width).
-- **Footer (every page)**: GitHub repository link
-  (`https://github.com/7IBO/one-piece-wiki-v4`) and a support link
-  (`https://buymeacoffee.com/7ibo`), plus locale switcher.
+- **Name**: onepiece.wiki (header wordmark; `<title>` suffix).
+- **What it is**: a wiki read like an article, structured like
+  Wikipédia in the dark, navigated like a docs site: a rail of sections
+  on the left, the page in the middle, its box of dated facts on the
+  right. Every fact says the chapter (and, when the data has it, the
+  episode) it comes from, and nothing past the reader's position is
+  sent.
+- **What it is not**: a database dump (types listed raw, no text), a
+  franchise "databank" with a generated hero per page, a SaaS app. The
+  previous directions (v11 « Deep Water », ADR-111) were refused on
+  2026-12-16.
 
 ## Non-negotiables inherited from the repo
 
 - Read-only: the app NEVER mutates data. All contribution flows link out
   to the dashboard.
 - Every page must degrade gracefully when data is missing (no image → no
-  broken slot; unknown entity type → generic template).
+  slot; no text → the box and the lists carry the page; unknown entity
+  type → generic template).
 - No business logic in components: view-models are computed in
-  `apps/web/server/views.ts` (server), components render them.
+  `apps/web/server/views.ts` (server) and `src/lib/` (pure), components
+  render them.
 
-## Cache (ADR-135)
+## Rendering and cache (ADR-141)
 
-Every page is rendered from cookies (`web_locale`, `web_progress`,
-`web_progress_seen`), so the CDN keeps none of them, with one
-exception: **the home page requested without any cookie** goes out as
-`public, max-age=0, s-maxage=86400, stale-while-revalidate=604800`,
-`Vary: Accept-Language`. That render is the protected state (titles
-withheld) and carries no count and no type tile, which counted without
-a cursor would be a spoiler (`server/shared-home.ts`); the home page
-fetches them after hydration.
-A home page rendered from a cookie is `private, no-cache`. Entity pages
-are never shared: without a cookie they are unfiltered.
+Next.js 16, App Router, on Node (Vercel Functions). Every page is
+rendered on the server for the reader who asks, from their cookies
+(`web_locale`, `web_progress`), so every page is dynamic and private:
+no shared copy, no client-side refilter, no flash of spoilers. The
+database is read with `node:sqlite` under Node and `bun:sqlite` under
+Bun (`server/sqlite.ts`); `next.config.ts` traces it, and the schema
+files, into the function.
 
-Vercel neither caches a response that varies on `Cookie` nor puts
-cookies in its cache key, so a reader with cookies can receive the
-shared copy. After hydration, `src/lib/chrome-sync.ts` compares what
-the page was rendered with to the browser's own cookies, and the root
-layout reloads the route data once when they differ. The reader sees
-the protected home, then their own, never the reverse.
+The shared copy of the cookieless home (ADR-135) is gone with the old
+app: it saved one function call per anonymous visit and cost a reload
+after hydration for every reader with a position.
 
-The policy is `server/cache-policy.ts`; `src/start.ts` applies it.
-
-Check in production, never assumed from a local run. A protected
-preview always sends Vercel's own cookie, so it always answers
-`private`:
-
-```sh
-curl -s -o /dev/null -D - https://onepiece.wiki/ | grep -iE "cache-control|x-vercel-cache|age|vary"
-# twice: the second answer must say HIT
-curl -s -o /dev/null -D - -H 'cookie: web_progress={"manga":100}' https://onepiece.wiki/ | grep -iE "cache-control|x-vercel-cache"
-# HIT is expected here too: the copy is the protected one, and the browser reloads
-```
-
-Fonts: Inter's latin file is preloaded from `__root.tsx` (the home
-subtitle, the LCP element, is set in Inter), and `Inter Fallback`
-(Arial sized to Inter's metrics) holds the same box until it arrives.
+Fonts: Instrument Sans, self-hosted from `public/fonts/` (SIL OFL), two
+files cut by script; the Latin file is preloaded from the root layout.
 
 ## Spoiler gating (the "non-spoil" part)
 
 The user's progression is a multi-dimensional cursor
 (`DATA_MODEL.md`): v1 axes are `manga_chapter` (number) and
 `anime_episode` (number). Stored in the `web_progress` cookie as JSON;
-absent cookie = **no filtering** (wiki default) with a prominent
-first-run banner inviting the reader to set their progression.
+absent cookie = **no filtering** on the home page, the lists and the
+search; an entity page without a cookie is drawn as at its first
+appearance, with a bar inviting the reader to say where they are
+(§ Pages and tabs).
 
 Semantics (v1):
 
@@ -185,10 +67,14 @@ Semantics (v1):
    axis is VISIBLE iff `n <= cursor[axis]`. Entries with no `since` are
    always visible. Entries anchored to a non-numeric / non-axis source
    (film, sbs) are visible by default in v1 (documented limitation).
-2. Cross-medium reachability: reaching an anime episode implicitly
-   reaches the chapters it adapts (and vice versa) via `adapted-by`
-   when present; v1 approximates with the per-axis cursors only,
-   the reader sets both.
+2. Cross-medium reachability: a reader who gives only an episode has
+   also reached the furthest chapter adapted (`adapted-by`) by that
+   episode or any before it, and facts are gated by both
+   (`gateCursor`, `server/progress.ts`; settled on 26/12, Thibault can
+   reopen it). Without it, every name dated by a chapter fell back to
+   its slug for an anime watcher. The header still shows the episode
+   the reader gave. A manga reader keeps an empty anime axis: an
+   episode adds facts the chapters do not hold.
 3. An entity page whose every `appears-in`/`first_source` anchor is
    beyond the cursor renders as a "not yet in your progression" screen
    (data withheld) rather than a 404: the reader chose the URL; we
@@ -206,10 +92,13 @@ Semantics (v1):
 7. **Names are gated like values.** See § Display names below: the one
    rule that used to have an exception, and no longer does.
 
-The cursor UI: header button "📍 Ch. 1044 · Ép. 1071" (or "Définir ma
-progression") opening a small panel with the two numeric inputs +
-"tout afficher" reset. Server functions read the cookie so SSR output
-is already filtered: no client-side flash of spoilers.
+The cursor UI: the header button names the position the way a reader
+says it (« Ch. 1043 · Wano Country »), or « Dire où j'en suis » when
+there is none. It opens a sheet (`PositionSheet`): manga or anime, a
+number, the arc it falls in, « Je suis à jour » and « Oublier ma
+position ». The cookie is written in the browser and the page is
+rendered again on the server (`router.refresh()`), so nothing past the
+position ever reaches the browser.
 
 ## Display names: one resolution, one gate
 
@@ -274,245 +163,45 @@ Effect on an entity page (v1 = images + flagged values):
 - Without the param, default behaviour: unqualified + `manga`/`anime`
   scoped values, and non-live-action image origins preferred.
 
-## Per-type layouts (ADR-091, ADR-106)
+## Pages and tabs
 
-`apps/web` may bind to WELL-KNOWN type/relation/property ids as a
-presentation concern (contra the dashboard, which stays 100%
-schema-driven). Binding rules: every binding must degrade to the
-generic template when the id is absent from the catalogue or the data,
-so the app keeps working for other universes later.
+| Address                   | Page                                                                                                                                                 |
+| ------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `/`                       | home: the reader's position, the road of sagas up to it, what they just crossed, the latest releases (titles past the position hidden), the sections |
+| `/{segment}`              | a type's list: name filter, the schema's facets, 100 rows a page                                                                                     |
+| `/{segment}/{slug}`       | an entity page: title, original name, tabs, the overview with its box                                                                                |
+| `/{segment}/{slug}/{tab}` | one tab of it                                                                                                                                        |
+| `/search?q=`              | search results                                                                                                                                       |
+| `/legal`                  | the legal notice (`src/lib/legal.ts`)                                                                                                                |
 
-### The layout registry (v9, ADR-106)
+**Without a position**, an entity page opens as at its first
+appearance (the cursor set to that chapter or episode, or to the page's
+own number for a chapter or an episode), with a bar that says so and
+offers to set one. The home, the lists and the search show everything
+until a position is set.
 
-An entity page is a fixed vocabulary of **modules** (slots):
+**Tabs** (`src/lib/fiche-tabs.ts`, settled on 20/12): Présentation
+first and Sources last; between them a tab exists only when it shows
+more than the overview (a crew's members past eight or with former
+members, a fruit's users, relations, appearances, a container's
+lists). A count goes on a tab that lists pages, never on a text. One
+address per tab, in English, that never carries the position.
 
-| slot                 | what it renders                                                                  |
-| -------------------- | -------------------------------------------------------------------------------- |
-| `sheet`              | every property, each with its own history INLINE, plus the infobox relation rows |
-| `narrative`          | the narrative markdown                                                           |
-| `affiliations`       | a character's crews, each with its other members                                 |
-| `members` / `former` | a crew's roster / a fruit's users, current and ended                             |
-| `contents`           | what a container holds (an arc's chapters, a volume's chapters, a saga's arcs)   |
-| `position`           | a source's place inside its arc, as a sibling ribbon                             |
-| `cast`               | who/what a source features                                                       |
-| `availability`       | where to read / watch                                                            |
-| `gallery`            | every OTHER visible depiction (episode stills, covers, plates)                   |
-| `appearances`        | the ordered sources this entity appears in, with a ratio                         |
-| `connections`        | **every relation group no other module consumed**                                |
+**Rows**: a list row holds two lines, the name, then its role or
+identity line, with the chapter or episode on the right (under the name
+on a phone). A strip of numbers (an arc's chapters) shows a window of
+24 around the page's own (`src/lib/nums.ts`).
 
-`src/lib/entity-layout.ts` maps an entity type id to an ordered list of
-**bands**: `full` (a lead module at the reading width), `split` (a wide
-main column beside a 19 rem aside, on the `start` or `end` edge) and
-`pack` (a balanced masonry). That is what makes each type its own page,
-a crew opens on its roster, an arc on its chapter ledger, a chapter
-on its position in the arc, a devil fruit on its classification
-history, a volume on its contents with the sheet as a left rail.
+**Values**: a value still to verify (`review_status` other than
+`reviewed`, an absent status included) is underlined in dashes; its
+detail (source, since, until, why) opens on hover or tap
+(`ValueDetail`).
 
-**Degradation is enforced by the renderer** (ADR-106): `bandsFor(type)`
-appends a trailing masonry band with every slot the authored layout did
-not mention, and an unauthored type gets `GENERIC_LAYOUT`, which names
-all twelve. A layout may reorder and re-weight a page; it can never
-hide data. `src/lib/__tests__/entity-layout.test.ts` asserts it.
-
-**Packing is content-derived**: a band that renders a single module
-gives it the full width and lets it use its own columns; a row list
-derives its column count from its item count (one row spans; two rows
-make two columns). No fixed N-column grid ever holds a single item,
-that was the "trou à droite" the maintainer rejected in v8.
-
-### Sub-pages, not tabs (ADR-110, 2026-08-27)
-
-An entity that outgrows one screen splits into **sub-pages at real
-URLs**: `/crew/straw-hat-pirates/appearances`,
-`/character/monkey-d-luffy/relations`, not client-side tabs. The
-decisive criterion is VISION.md § 3: « Visiteur Google » is a named
-audience, and a tab is not a destination (it cannot be indexed,
-linked, shared, or opened in a new tab). ADR-110 has the full
-reasoning and the options weighed.
-
-`src/lib/entity-sections.ts` is the registry, and it does **not** fork
-the layout registry above: a section is a SUBSET OF SLOT NAMES. The
-type's authored bands are computed exactly as before (`bandsFor`) and
-then sliced down to the slots the current page owns (`restrictBands`),
-so a crew's roster still leads at full width and an aside is still an
-aside. `src/routes/$type_.$slug_.$section.tsx` is thirty lines: it
-resolves the section and renders the SAME article component.
-
-Authored sections (well-known type ids, ADR-091):
-
-| type                   | sub-pages                                    |
-| ---------------------- | -------------------------------------------- |
-| `crew`, `organization` | `former-members` · `gallery` · `appearances` |
-| `character`            | `relations` · `gallery` · `appearances`      |
-
-What earns a sub-page: a module that grows without bound with the
-corpus (a roster's alumni, an appearance ledger over a thousand
-chapters, a gallery of stills), or one that answers a different
-question from the one the page opened on. What stays on the overview:
-the identity of the thing: its data sheet, its prose, and the one
-module the type is really about (a crew IS its roster).
-
-Three invariants, each with a test
-(`src/lib/__tests__/entity-sections.test.ts`):
-
-- **Nothing is dropped.** `overviewSlots` is a SET DIFFERENCE, not a
-  list: every slot belongs to exactly one page, and a slot added to
-  `ALL_SLOTS` tomorrow lands on the overview by default rather than
-  falling off the site.
-- **No empty sub-page is ever offered.** `slotHasContent` is the single
-  judgement of "does this module have anything", used both to skip a
-  module and to decide whether to LINK a section, so a tab can never
-  promise a blank page. An entity with nothing to split shows no
-  navigation at all (a lone tab is not navigation), which is why the
-  Straw Hat Pirates render as one page today: their roster is the only
-  populated module in the corpus.
-- **Unauthored types are untouched.** No sections, one page, every
-  module on it: the ADR-106 behaviour, unchanged.
-
-A declared section whose modules are empty for one entity still
-RESOLVES (it is part of the page, not a claim about what exists) and
-says so; a section id the type does not declare is a genuine 404. Each
-sub-page carries its own `<title>`, `Name, Section, One Piece
-Wiki`: because a duplicate title in an index is exactly the problem
-sub-pages were chosen to avoid.
-
-### Hover preview on desktop (2026-08-27)
-
-« Hover card sur desktop sur genre des liens ou on a pas d'image »
-(VISION.md § 5.1). Dwell on a link that carries no picture: an inline
-chip, a chapter number in a ledger, a title in a contents list, and a
-small plate opens beside it: the entity's artwork or photo, its name,
-its identity line, two or three facts, its first appearance.
-`src/components/HoverPreview.tsx` wraps the link; `buildEntityPreview`
-(`server/views.ts`) builds the model.
-
-- **A preview is a SURFACING**, exactly like a search hit: built
-  server-side at the reader's cursor, and an entity beyond the cursor
-  returns null: the card never opens, and no placeholder admits that
-  something exists later (ADR-108's third hazard).
-- **Desktop only.** Everything is behind
-  `(hover: hover) and (pointer: fine)`, evaluated after mount, so SSR
-  emits no card and a phone never renders one. Nothing informative is
-  hidden behind hover: every fact on the card is also on the page it
-  links to.
-- **Keyboard**: focusing the link opens the same card, Escape and
-  scrolling close it. The card is `aria-hidden` and
-  `pointer-events: none`: a sighted-user affordance holding nothing to
-  interact with and nothing a reader could not get by following the
-  link, so announcing it would only make the link read twice.
-- **`prefers-reduced-motion`** cancels the entrance animation outright
-  (`.hover-card`, `styles.css`).
-- **Register**: squared off (3 px), hairlined, opaque, artwork-led and
-  in the entity's own chord (ADR-103): a plate lifted off the page,
-  not the floating rounded SaaS popover VISION.md § 4 rejects.
-
-**Loading strategy**: three compounding guards, so this is never an
-N+1 storm:
-
-1. **Hover intent.** Nothing is requested until the pointer has rested
-   on the link for 170 ms. Sweeping a cursor across a roster of forty
-   links fires zero requests.
-2. **A module-level memo keyed `locale/type/slug/scope`.** A preview is
-   fetched at most ONCE per entity per page session, whatever the
-   number of links pointing at it. The artifact is immutable at runtime
-   (CLAUDE.md), so a cached preview cannot go stale; changing the
-   cursor reloads the page, which is also what discards the memo.
-3. **One in-flight promise per key**, so two links hovered in quick
-   succession share a single request instead of racing.
-
-### Hero (v9): backdrop + figure
-
-Two planes, per the maintainer's brief (« une version large opacité
-faible sur full width, et sur le côté au-dessus, un rectangle de la
-taille de l'image avec rounded »):
-
-1. **Backdrop**: the entity's artwork (or photo) at the full width of
-   the viewport, low opacity, defocused twice and dissolved into the
-   canvas by two scrims. Atmosphere.
-2. **Figure**: the same subject CRISP, in a rounded frame with a
-   hairline ring, on the side. `layout.figure` picks its shape per
-   type: a 3:4 `poster` for people, crews, volumes, chapters; a 16:9
-   `plate` for episodes, arcs, events and images, whose subject is a
-   scene rather than a person.
-
-### Sequential entities: prev/next (ADR-091 degradation)
-
-Types carrying an ordinal get previous/next controls at the left and
-right of the hero. The ordinal property is **discovered from the
-schema**, never listed per type: the first property an entity type
-declares whose id is `number` or ends in `_number` AND whose
-`value_type` is numeric (`manga-chapter` → `number`, `arc` →
-`arc_number`, `film` → `film_number`, `saga` → `saga_number`,
-`live-action-episode` → `season_number` if it declares no `number`…).
-Siblings come from a per-type `ordinal → entity` index built once per
-process from the immutable artifact. A type that declares no such
-property, or an entity carrying no value for it, simply gets no
-navigation.
-
-Ordinals are read WITHOUT the cursor (chapter 1044 is 1044 for every
-reader), but **a neighbour beyond the reader's progression is not
-announced at all**: its title alone would be a spoiler, so the button
-disappears rather than rendering a teaser.
-
-### Appearances (UI shipped, data pending ADR-105)
-
-The appearances module counts incoming edges whose SOURCE is an entity
-of an **ordered** type (one declaring an ordinal), shows them as
-`count` out of the cursor-visible population of that type, and lists
-them. The derivation is generic: the day `features` edges exist from
-`manga-chapter` / `anime-episode` to characters (ADR-105), the module
-lights up with no code change. Until then there are no such edges and
-it renders nothing: no placeholder, no fabricated data.
-
-Container contents are excluded by construction: a volume's chapters
-are consumed by the `contents` module before appearances are computed,
-so they are never miscounted as appearances.
-
-### Episode stills
-
-`gallery` renders every visible depiction beyond the display image, at
-16:9. Attaching image entities to an episode is all that is needed; no
-importer is shipped (a TMDB import needs an API key and a licensing
-decision: out of scope, see IDEAS.md).
-
-Templates (v1):
-
-- **character**: infobox (portrait image, name(s), epithet, bounty,
-  status incl. epistemic badge, birthday, age, height, haki) ·
-  affiliation section (crew/organization via `member-of` with `role` /
-  `held_rank`, showing the OTHER members of the crew with portrait
-  thumbnails) · devil fruit (`ate-fruit`) · techniques
-  (`uses-technique`) · weapons (`wields-weapon`) · relations
-  (family/allies/rivals) · apparitions summary · narrative prose.
-- **crew** (and `organization`): infobox (flag image, name, ship,
-  leader DERIVED from the active incoming `member-of{role:
-  leader|captain}` edges — `led-by` was removed by ADR-099: plus,
-  for crews, a derived "Total bounty" stat summing the active
-  members' latest cursor-visible bounties) · **member list with portrait
-  thumbnails, roles and ranks** (inverse of `member-of`, grouped
-  current/former via `until`) · territory/ship sections when present.
-- **manga-chapter / anime-episode** (source types): header with the
-  ordinal · **prev/next buttons** in the hero (schema-discovered
-  ordinal, see above) · arc banner (via `part-of-arc` /
-  `occurs-during-arc`) linking to the **arc's episode/chapter list** ·
-  **cast** ("personnages présents": `features`, grouped by entity type
-  with thumbnails) · availability (`available-on`, region-aware
-  `link_template` resolution, ADR-090) · release/publication data.
-  Cast, availability, gallery and the ordinal sequence are **page-level
-  modules computed for every type**, not source-only: a volume gets its
-  availability and an image entity its gallery through the same code.
-- **arc / saga / volume / live-action-series** (container types): every
-  incoming `part-of-*` edge, bucketed by the type of the thing
-  contained and ordered by that type's own ordinal: an arc yields its
-  chapters AND its episodes, a saga its arcs, a volume its chapters,
-  and a containment relation added later needs no code change. Short
-  runs render as titled rows (columned so they fill their band), long
-  ones as a numbered ledger.
-- **devil-fruit**: infobox (type/classification, image) · current +
-  former users (inverse `ate-fruit` with `since`/`until`) ·
-  awakening/techniques when present.
-- **Everything else**: generic template (current skeleton), which is
-  also the fallback whenever a specific template's data is missing.
+**Sections**: the rail groups the types by their schema's
+`ui_hint.group`: « Univers », « Histoire » (sources, narrative,
+events) and « Le wiki » (meta, then the legal notice), with the
+language switch at its foot. The labels are the schema's
+`plural_labels` (`docs/SCHEMA_SPEC.md`).
 
 ## Search (ADR-108)
 
@@ -525,13 +214,13 @@ artifact by `packages/db-builder` at `bun run build:db` time
 (BUILD_PIPELINE.md § 9) and is never touched at runtime. `apps/web`
 only queries it:
 
-| file                           | role                                                                                                                                                                                                                                          |
-| ------------------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| `server/search-sql.ts`         | the SQL of both passes + the spoiler gate + the FTS5 MATCH expression + `DISPLAY_NAME_SQL`, which the WHOLE app uses to resolve names (§ Display names). Pure strings and parameter arrays, so the gate is unit-testable without an artifact. |
-| `server/db.ts`                 | the prepared statements (lexical, fuzzy, display name, has-display-name), created once per process.                                                                                                                                           |
-| `server/search.ts`             | the policy layer: how the passes combine, how a hit becomes a rank, how a result becomes a card.                                                                                                                                              |
-| `src/routes/search.tsx`        | `/search?q=…`: SSR, cursor-filtered first paint.                                                                                                                                                                                              |
-| `src/components/SearchBox.tsx` | the header field.                                                                                                                                                                                                                             |
+| file                          | role                                                                                                                                                                                                                                          |
+| ----------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `server/search-sql.ts`        | the SQL of both passes + the spoiler gate + the FTS5 MATCH expression + `DISPLAY_NAME_SQL`, which the WHOLE app uses to resolve names (§ Display names). Pure strings and parameter arrays, so the gate is unit-testable without an artifact. |
+| `server/db.ts`                | the prepared statements (lexical, fuzzy, display name, has-display-name), created once per process.                                                                                                                                           |
+| `server/search.ts`            | the policy layer: how the passes combine, how a hit becomes a rank, how a result becomes a card.                                                                                                                                              |
+| `src/app/search/page.tsx`     | `/search?q=…`: rendered on the server at the reader's position.                                                                                                                                                                               |
+| `src/app/api/search/route.ts` | the palette's answer (`src/lib/palette.ts`): the same search, gated the same way, cut to twelve hits.                                                                                                                                         |
 
 **Two passes.**
 
@@ -619,206 +308,51 @@ in the WHERE, before the LIMIT), `packages/db-builder/__tests__/search.test.ts`
 `packages/schemas/__tests__/search-text.test.ts` (folding + typo
 similarity).
 
-### The page
+### The palette (⌘K)
 
-`/search?q=…`, server-rendered against the cursor. Results reuse the
-collection wall (`CardGrid` + `EntityCard`) rather than a bespoke
-result-row language: a search result IS an entity and should look
-exactly like the same entity on its type listing: artwork-led tile,
-name over the composition, its own colour chord, the type as the corner
-tag. The only search-specific addition is the card's `meta` line, which
-names WHICH string matched when it was not the displayed name
-("Epithet · Straw Hat"), so a hit on an alias explains itself.
+⌘K, Ctrl+K or « / » opens the palette over any page (`SearchPalette`,
+Base UI Dialog): results as you type, grouped by type in the ranking's
+order, arrows to move, Enter to open, « Tous les résultats » for the
+page. It asks `/api/search`, which runs the same search at the
+position of the request's cookie: a hit past it is never sent.
 
-No autocomplete popover: results are a page. A floating suggestion card
-is exactly the "modern web app" register § Identity rejects. The header
-field is a plain `<form role="search">`: Tab reaches it, Enter
-submits, the field mirrors `?q=` so Back refills it.
+## Contribute
 
-## Contribute strip (bottom of every entity page)
+The box and the « missing » block of every entity page link
+« Proposer une correction » to the dashboard
+(`NEXT_PUBLIC_DASHBOARD_URL`, default the production dashboard,
+`src/lib/dashboard.ts`).
 
-A quiet full-width strip: "Ces données sont libres —" with buttons
-**Voir / modifier les données** → `<DASHBOARD_URL>/types/<type>/<slug>`
-and **Historique** → `<DASHBOARD_URL>/types/<type>/<slug>/history`.
-`DASHBOARD_URL` comes from `VITE_DASHBOARD_URL` (build-time env),
-defaulting to the production dashboard.
+## URLs
 
-## URLs (2026-08-09)
+Page URLs are **`/{segment}/{slug}`**, where the segment is the
+type's `url_segment` from its schema (`/characters/monkey-d-luffy`,
+`/chapters/1044`), type listings at `/{segment}`, tabs at
+`/{segment}/{slug}/{tab}`. The entity TYPE ID is still accepted in
+place of the segment (`/character/…`) and redirects to it; the
+canonical address names the segment form (ADR-138, `docs/SEO.md`). The
+historical `/e/{type}/{slug}` and `/t/{type}` paths redirect
+permanently (308, `next.config.ts`). A static segment wins over a type
+segment, so no entity type may be named `search`, `legal` or `api`.
 
-Page URLs are **`/{segment}/{slug}`**, where the segment is the type's
-`url_segment` from its schema (`/characters/monkey-d-luffy`,
-`/chapters/1044`), type listings at `/{segment}`, and entity sub-pages
-at **`/{segment}/{slug}/{section}`** (ADR-110), whose segment is a
-kebab-case English id from `src/lib/entity-sections.ts`. The entity
-TYPE ID is still accepted in place of the segment (`/character/…`),
-and the page's `<link rel="canonical">` names the segment form
-(ADR-138, `docs/SEO.md`).
-The historical `/e/{type}/{slug}` and `/t/{type}` paths 301-redirect
-to the canonical form, preserving `?scope=`. `$type` is validated
-against the catalogue server-side (unknown → not-found flow). Links are
-root-relative; only the canonical address and the sitemap name the
-production origin, `https://onepiece.wiki` (`src/lib/seo.ts`).
+## Images
 
-Two fixed pages sit beside them: `/search` (§ Search) and `/legal`, the
-legal notice (`src/routes/legal.tsx`, its text in both locales in
-`src/lib/legal.ts`), linked from every footer. A static segment wins
-over `$type`, so no entity type may be named `search` or `legal`.
-
-## Image treatment (2026-08-09: "moins IA")
-
-One shared image component renders EVERY image in the app
-(`components/EntityImage.tsx`). Rules:
-
-- A broken or still-loading image is NEVER shown raw: load state is
-  tracked and the designed ground renders until a real image
-  confirms; when an entity has no image at all, the infobox has no
-  image block (no empty frame pretending to be a photo).
-- That ground is **generated artwork**, not a monogram tile (see
-  below). No AI-ish stock gradients, no glassmorphism, no emoji.
-- Aspect ratios are reserved up front so layout never jumps between art
-  and photo, `loading="lazy"`, and a subtle (~200 ms) fade-in when a
-  real image lands. WHICH ratio is the subject of the next section.
-
-## Image ratios: fixed per kind of image (2026-08-27)
-
-The maintainer's requirement: « Les images affichées doivent respecter
-un ratio précis analysé pour chaque type d'image ». The decisive word
-is _type of image_: **a ratio is a property of what the picture IS, not
-of the slot it lands in.** A 16:9 episode still cropped into a 3:4
-poster frame is not a portrait, it is a mutilated still.
-
-`src/lib/image-ratio.ts` owns the whole rule; `EntityImage` applies it,
-which means `EntityCard`, `EntityHero`, the gallery and every
-connection thumb apply it too, since they all render through that one
-component. `EntityArt` follows: when a frame takes an image's own
-ratio, the artwork ground underneath is composed for the nearest
-generator frame (`artFrameFor`).
-
-### The five ratio classes
-
-| class      | ratio | what it holds                                             |
-| ---------- | ----- | --------------------------------------------------------- |
-| `portrait` | 3:4   | people, crews, posters: the databank portrait             |
-| `cover`    | 2:3   | volume / book / databook covers (the tankōbon proportion) |
-| `square`   | 1:1   | emblems, jolly rogers, icons, connection thumbs           |
-| `plate`    | 16:9  | episode stills, scenes, location views: the screen        |
-| `banner`   | 21:9  | colour spreads and headers: wider than a screen           |
-
-### How an image gets one: schema first, never a hardcoded map alone
-
-1. **Its own pixels.** The `image` entity type already declares
-   `image_width` / `image_height` (`data/schemas/entity-types/image.json`).
-   When both are present that IS the ratio, exactly, with nothing to
-   maintain. This is why no new data mechanism was invented.
-2. **Its depiction role.** Failing intrinsic dimensions, the `role`
-   qualifier of the `depicted-by` edge says what the picture is, and
-   its values come from the schema vocabulary `depiction-roles`, so
-   the table below is keyed on authored values, not invented ones:
-
-   | role                                                    | class      |
-   | ------------------------------------------------------- | ---------- |
-   | `primary_portrait`, `secondary_portrait`, `silhouette`  | `portrait` |
-   | `cover`                                                 | `cover`    |
-   | `scene`, `emotional_moment`, `location_view`            | `plate`    |
-   | `color_spread`                                          | `banner`   |
-   | `group_photo`, `ability_illustration`, `equipment_view` | `square`   |
-
-3. **Nothing.** An unclassified role, or a role the corpus invents
-   tomorrow: yields no ratio, and the caller keeps its own frame.
-   That is the ADR-091 degradation: an unknown image type still renders
-   sanely, it simply is not special-cased.
-
-### Frame vs picture
-
-Two decisions, deliberately separate:
-
-- **The frame.** `ratio` names the SLOT's shape and is what a grid
-  needs: a wall of cards stays a wall of cards whatever pictures land
-  in it. `fit="native"` hands the frame over to the image's own ratio
-  instead, and is used where the picture IS the subject: the hero
-  figure and the gallery plates.
-- **The picture inside.** It fills the frame (`object-fit: cover`)
-  only while its own ratio is within `CROP_TOLERANCE` (1.15) of the
-  frame's: a 3:4 portrait in a 1:1 thumb is a legitimate crop of a
-  portrait. Beyond that it is `contain`ed over the artwork ground
-  instead, letterboxed rather than butchered. An image whose ratio
-  nothing declares keeps the historical `cover`.
-
-`src/lib/__tests__/image-ratio.test.ts` pins the derivation order, the
-crop rule and the degradation.
-
-## Generative entity art (2026-08-09, ADR-102)
-
-The corpus has essentially no pictures, so the placeholder is the
-artwork on screen, on every card, thumb and portrait. `lib/entity-art.ts`
-turns an entity id into an abstract composition; `components/EntityArt.tsx`
-renders it as inline SVG.
-
-- **Deterministic**: the id is hashed (FNV-1a) and every parameter is
-  drawn from a seeded PRNG (mulberry32). Same id → byte-identical
-  markup, forever, on server and client. No `Math.random`, no `Date`,
-  no requests, no client JS, no layout shift.
-  **Cross-engine determinism is part of that contract**: the scene is
-  emitted by Bun (JavaScriptCore) during SSR and recomputed by V8 at
-  hydration, so no implementation-defined operation may feed a
-  threshold. `Math.hypot` did (the engines disagree on ~11% of inputs,
-  and the screentone tests distance against a radius), which cost a
-  React hydration mismatch on every page carrying art; distance goes
-  through `Math.sqrt` (correctly rounded by IEEE-754) and coordinate
-  rounding biases ties consistently. A source-level test guards it,
-  since one engine can never observe the divergence.
-- **Per-type grammar**: each entity type maps to a visual family,
-  `character → figure` (eclipse / cropped profile / column, and
-  deliberately no head-and-shoulders silhouette, which is the avatar
-  icon we are running away from), `crew → ensign` (mast, flag,
-  emblem), `arc → horizon` (strata, sun, sail), `event → impact`
-  (shards from an off-frame focal point), `devil-fruit → spiral`,
-  `manga-chapter → panels` (a comic page), `volume → stack` (a cover
-  over a stack of leaves), `document`/`reference` → `folio`. **Any
-  unmapped type degrades to the generic `field` family**, whose
-  variant is picked from the TYPE hash so a new type is instantly
-  self-consistent without touching code (ADR-091 degradation rule).
-- **Re-skinning is a stylesheet edit**: the generator emits only
-  `var(--art-*)` references. The nine tokens live in `src/styles.css`
-  (`--art-bg`, `--art-ink`, `--art-glow`, `--art-1..6`) and are roles,
-  not hues: ink is the dark mass, glow the light one, 1..6 an
-  interchangeable wheel compositions draw a chord from. Changing the
-  site palette means changing those nine values, nothing else: v11's
-  re-grounding (ADR-111) touched no generator code at all.
-- **Frames**: `portrait` (3:4), `square`, `wide`, and `hero`
-  (1440x560, the page stage): composed for the frame (the ratio joins
-  the seed), never stretched. `hero` also raises the **detail level**:
-  grammars scale their repeated elements by it, and two generic passes
-  wrap the grammar: `atmosphereBack` sweeps large masses UNDER it
-  (they read through the translucent ground as depth) and
-  `atmosphereFront` lays dust, rays and a glint OVER it. Tiles are
-  unaffected: detail is 1 for every other frame.
-- **Per-entity colour** (ADR-103/111): `lib/entity-tint.ts` re-points
-  all nine `--art-*` tokens per tile from the entity's own chord, so
-  the values in `styles.css` are only the neutral chrome default,
-  and those defaults are not hand-typed: they ARE the `outremer`
-  chord, compared value by value against `chromeArtTokens()` by a unit
-  test, so an untinted surface can never become an unauthored
-  thirteenth colour.
-- **Review**: `bun run -F @onepiece-wiki/web art:preview [out.html]`
-  writes a contact sheet of the whole corpus at every frame, plus an
-  unknown-type degradation strip and a 40 px thumb wall. Every tile
-  carries its own chord (and names it in the caption). It answers the
-  two questions a palette change has to answer honestly, and they pull
-  against each other: is the wall VARIED (the failure ADR-111 fixed),
-  and does it still obviously belong to ONE SITE (the failure a free
-  hue wheel produced before ADR-104)? Judge both there, at 40 px,
-  before judging any single page.
+None of the work in v0 (`src/lib/images.ts`, settled on 26/12 after
+the counter-analysis): the data keeps its images, the site shows them
+once their rights are decided (`docs/IMAGES.md`). The pieces are
+drawn for them: the box's image with its credit (i), a 44 px thumbnail
+in a row, the gallery tab.
 
 ## i18n
 
-UI strings FR/EN mirrored from the reader locale (`web_locale` cookie,
-SSR-correct). Data translations come from the artifact's
-`translations` table; missing locale falls back to EN then to the key.
-URLs stay locale-free (slugs are English, CLAUDE.md).
+UI strings FR/EN (`src/lib/chrome.ts`) from the reader's locale (the
+`web_locale` cookie set by the rail's switch, else Accept-Language).
+Data translations come from the artifact's `translations` table;
+missing locale falls back to EN then to the key. URLs stay locale-free
+(slugs are English, CLAUDE.md).
 
-## Out of scope for v1 (parked, see ROADMAP Phase 6.x)
+## Out of scope for this step (ROADMAP Phase 6.x)
 
-OG images and JSON-LD (the rest of the SEO pass is `docs/SEO.md`), comparison view, relation graphs, per-arc
-easter eggs, PWA/offline. (**Search shipped**: ADR-108, § Search
-above. The ⌘K palette and result facets stay parked.)
+The chronology and the graph of links (step 2 of the redesign), OG
+images and JSON-LD (`docs/SEO.md`), the atelier in this app (step 3),
+PWA/offline.

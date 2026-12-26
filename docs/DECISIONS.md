@@ -8556,6 +8556,76 @@ only a disagreement enters the queue, with its link.
   so nothing yet stops a crawl from creating it again; the daily sync
   needs a record of deleted ids before it creates entities on its own.
 
+## ADR-141: The public site moves to Next.js, on the redesign's design system
+
+**Date**: 2026-12-26
+
+**Context**: the redesign (16/12 to 26/12, canvas « OnePiece.wiki,
+refonte ») set a new direction for the public site: a wiki read like an
+article, a rail of sections, a box of dated facts, graphite with one
+straw accent for the reader's position. The survey of every page online
+(26/12) found the TanStack app reads as a database (types listed raw, no
+text), keeps what Thibault refused (a generated image and a colour per
+page, halos, tracked capitals), sets 65 to 85 % of its text under 14 px
+on a phone, and contradicts its own spoiler rule (without a position,
+Luffy's fruit showed Nika). Thibault's brief of 16/12 asked for « un
+wiki unique en React/Next.js »; on 26/12 he asked for the whole visible
+redesign before the invisible steps.
+
+**Options**:
+
+- A: Keep TanStack Start and restyle the existing components.
+- B: Rebuild `apps/web` on Next.js (App Router) in one pull request, on
+  a new design system, with every page of the old app.
+- C: A new Next.js app beside the old one, switched over later.
+
+**Choice**: B.
+
+**Rationale**: nearly every component changes, so A rewrites them all
+inside a framework the brief named out. C runs two public sites and two
+deploy configurations for weeks. B keeps the server layer
+(`server/views.ts`, `server/search.ts`, the SQL gates), which is where
+the spoiler rules live, and replaces only what draws them.
+
+**Consequences**:
+
+- Next.js 16 on Node. The database is read with `node:sqlite` under Node
+  and `bun:sqlite` under Bun (`server/sqlite.ts`), traced into the
+  function by `next.config.ts`; `apps/web/vercel.json` drops
+  `bunVersion`. This replaces ADR-012's `better-sqlite3` contingency.
+- Every page is dynamic and private to its reader. The shared copy of
+  the cookieless home (ADR-135) goes with `cache-policy.ts` and
+  `shared-home.ts`: it saved one call per anonymous visit and cost a
+  reload after hydration for every reader with a position.
+- Without a position, an entity page is drawn as at its first
+  appearance, with a bar to set one; the home, lists and search show
+  everything until then.
+- Tabs replace ADR-110's sub-pages: one address each, in English,
+  never carrying the position (`src/lib/fiche-tabs.ts`).
+- Entity types gain an optional `plural_labels` (additive; `check:compat`
+  passes), for the rail, the lists and the home.
+- No image of the work is shown in v0 (`src/lib/images.ts`) until the
+  rights are decided; the pieces that show them stay.
+- The hover previews (`buildEntityPreview`) and the generated entity
+  art (ADR-102) are gone. Old `/e/` and `/t/` addresses redirect with
+  308, Next's permanent redirect, in place of 301.
+- A value whose `review_status` is not `reviewed` (an absent one
+  included) is underlined in dashes on the site, with its detail on
+  hover or tap.
+- `robots.txt` closes `/api/` in place of `/_serverFn/`.
+- The tokens and components are `docs/design-system.md`; the direction
+  of ADR-111 and ADR-112 (ocean ground, vermillion, Archivo) is
+  replaced.
+- A reader who gives only an episode is also gated at the furthest
+  chapter that episode adapts (`adapted-by`): before, every name dated
+  by a chapter fell back to its slug for an anime watcher
+  (`WEB_APP.md`, spoiler gating, rule 2).
+- The dashboard stays on TanStack Start until the atelier moves into
+  this app (step 3 of the redesign).
+- Deploy configuration (`vercel.json`, the framework preset) cannot be
+  verified locally: production is checked right after the merge, with
+  the revert ready.
+
 ## Template for new entries
 
 ```

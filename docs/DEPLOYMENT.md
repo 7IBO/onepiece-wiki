@@ -13,10 +13,10 @@ vérifier que sur la plateforme.
 
 ## 1. État actuel
 
-| Application      | Déployée ? | Runtime | Notes                               |
-| ---------------- | ---------- | ------- | ----------------------------------- |
-| `apps/dashboard` | oui        | Node    | seule cible du `vercel.json` racine |
-| `apps/web`       | oui        | Bun     | projet `one-piece-wiki-v4-web`      |
+| Application      | Déployée ? | Runtime | Notes                                             |
+| ---------------- | ---------- | ------- | ------------------------------------------------- |
+| `apps/dashboard` | oui        | Node    | seule cible du `vercel.json` racine               |
+| `apps/web`       | oui        | Node    | projet `one-piece-wiki-v4-web`, Next.js (ADR-141) |
 
 `vercel.json` à la racine :
 
@@ -34,27 +34,16 @@ demande donc **un second projet Vercel** sur le même dépôt.
 recherche, le SEO et l'acquisition ne valent rien tant que le site n'est
 accessible à personne (cf. `VISION.md` §1).
 
-## 2. Le runtime : Bun est désormais supporté nativement
+## 2. Le runtime : Node, depuis Next.js
 
-`apps/web/server/db.ts` importe `bun:sqlite`, qui n'existe que sous Bun.
-C'était historiquement l'obstacle : les fonctions Vercel tournaient sous
-Node, et ADR-012 avait anticipé une contingence « `better-sqlite3`
-côté lecture sous Node si une cible serverless l'exige ».
-
-**Cette contingence n'est plus nécessaire.** Vercel supporte
-officiellement le runtime Bun sur ses fonctions (documentation mise à
-jour le 2026-08-24). Il s'active par une clé de `vercel.json` :
-
-```json
-{ "bunVersion": "1.x" }
-```
-
-Seules `1.4.x` et `1.x` sont acceptées. Le dépôt tourne en Bun 1.3.11 en
-local : `1.x` évite d'épingler une mineure que la plateforme n'aurait
-pas.
-
-Conséquence : **on garde un seul driver SQLite** pour le build et pour la
-lecture, et l'abstraction Node envisagée par ADR-012 reste au placard.
+Depuis ADR-141 (26/12), le site est une application Next.js : Next se
+construit et se sert sous Node, et `apps/web/vercel.json` ne déclare plus
+`bunVersion` (la clé reste celle du dashboard). La base se lit avec
+`node:sqlite`, intégré à Node depuis la 22.5, sans dépendance native ;
+sous Bun (tests, scripts), `bun:sqlite` prend le relais
+(`apps/web/server/sqlite.ts`). Le build de la base (`packages/db-builder`)
+reste sous Bun. La contingence `better-sqlite3` d'ADR-012 reste au
+placard.
 
 ## 3. Embarquer la base dans le bundle : résolu
 
@@ -90,12 +79,12 @@ et le serveur mourait sur :
 SQLite artifact not found at /var/task/dist/onepiece.db
 ```
 
-`apps/web/scripts/bundle-db.ts`, branché en fin de `build`, copie
-l'artefact **à côté de l'entrée serveur** : dans
-`.vercel/output/functions/__server.func/dist/` sur Vercel, dans
-`.output/server/dist/` sinon. C'est exactement là que la remontée
-existante aboutit : aucune variable d'environnement n'est nécessaire,
-`ONEPIECE_DB_PATH` reste une échappatoire optionnelle.
+Depuis ADR-141, `next.config.ts` le déclare à Next
+(`outputFileTracingIncludes`, avec les fichiers de schéma), qui le copie
+dans la fonction à la même place sous la racine du dépôt : la remontée
+existante le trouve, aucune variable d'environnement n'est nécessaire,
+`ONEPIECE_DB_PATH` reste une échappatoire optionnelle. (Avant, sous
+nitro, `scripts/bundle-db.ts` le copiait à côté de l'entrée serveur.)
 
 ### 3.2 L'artefact n'était pas autonome
 
@@ -161,7 +150,7 @@ Ces étapes ne sont pas scriptables depuis le dépôt :
    et redéployer ; l'ancienne URL de rappel reste enregistrée dans
    l'application GitHub tant que les anciennes adresses sont branchées.
 
-`ONEPIECE_DB_PATH` n'est **pas** nécessaire : le hook de build place
+`ONEPIECE_DB_PATH` n'est **pas** nécessaire : le traçage de Next place
 l'artefact là où la résolution le cherche déjà.
 
 ## 5. Fermé aux moteurs jusqu'au lancement
@@ -170,12 +159,11 @@ Tranché le 10/12, Thibault peut le rouvrir : un site pas fini
 n'est pas indexé. Les deux projets Vercel (`apps/web` et
 `apps/dashboard`) le disent de la même façon, dans le code :
 
-- un en-tête `X-Robots-Tag: noindex, nofollow` sur toutes les réponses,
-  posé par une `routeRules` de nitro dans `vite.config.ts`. Le preset
-  `vercel` en fait une route d'en-têtes dans
-  `.vercel/output/config.json` ; sur le serveur node, un middleware ;
+- un en-tête `X-Robots-Tag: noindex, nofollow` sur toutes les réponses :
+  sur le site, par `headers()` dans `apps/web/next.config.ts` ; sur le
+  dashboard, par une `routeRules` de nitro dans `vite.config.ts` ;
 - sur le site, un `robots.txt` en 200 qui laisse explorer (`Allow: /`,
-  sans sitemap), par la route `robots[.]txt.ts` (`docs/SEO.md`). Un
+  sans sitemap), par la route `src/app/robots.txt/route.ts` (`docs/SEO.md`). Un
   `Disallow` empêcherait Google de relire les pages et d'y voir le
   `noindex` : l'accueil déjà indexé de `one-piece.wiki` y resterait ;
 - sur le dashboard, `public/robots.txt` répond `Disallow: /` (tranché
