@@ -133,19 +133,28 @@ export function isSourceVisible(
 
 /**
  * The chapter a reader who gave only an episode has reached: the
- * furthest chapter adapted by that episode or any before it. Without
- * it, every fact dated by a chapter (names first) would stay hidden from
- * an anime watcher. `rows` is in episode order; null when no episode up
- * to `episode` adapts a chapter.
+ * furthest of the chapters that episode and the ones before it mostly
+ * adapt. Each episode counts for the middle of its chapters (the lower
+ * one of an even count), not their end, so one stray link (a flashback, an import error) cannot carry an
+ * anime watcher hundreds of chapters ahead; the cost is that the last
+ * chapter or two seen may still be hidden. `rows` is in episode order;
+ * null when no episode up to `episode` adapts a chapter.
  */
 export function mangaReachedAt(
   episode: number,
   rows: readonly { readonly episode: number; readonly chapter: number; }[],
 ): number | null {
   let reached: number | null = null;
-  for (const row of rows) {
-    if (row.episode > episode) break;
-    if (reached === null || row.chapter > reached) reached = row.chapter;
+  let start = 0;
+  while (start < rows.length) {
+    const at = rows[start]?.episode ?? Number.POSITIVE_INFINITY;
+    if (at > episode) break;
+    let end = start;
+    while (end < rows.length && rows[end]?.episode === at) end++;
+    const chapters = rows.slice(start, end).map((row) => row.chapter).sort((a, b) => a - b);
+    const middle = chapters[Math.floor((chapters.length - 1) / 2)];
+    if (middle !== undefined && (reached === null || middle > reached)) reached = middle;
+    start = end;
   }
   return reached;
 }
@@ -162,4 +171,40 @@ export function gateCursor(
 ): ProgressCursor {
   if (cursor.manga !== null || cursor.anime === null) return cursor;
   return { manga: mangaReachedAt(cursor.anime, rows), anime: cursor.anime };
+}
+
+/** A place on one axis: chapter 977, episode 12. */
+export type AxisPoint = { readonly axis: keyof ProgressCursor; readonly n: number; };
+
+/** The axis point a source id names (`manga-chapter:977`), or null for any other source. */
+export function axisPointOf(sourceId: string | null | undefined): AxisPoint | null {
+  if (sourceId === null || sourceId === undefined) return null;
+  const colon = sourceId.indexOf(':');
+  if (colon === -1) return null;
+  const axis = AXIS_BY_SOURCE_TYPE[sourceId.slice(0, colon)];
+  const rest = sourceId.slice(colon + 1);
+  if (axis === undefined || !/^\d+$/.test(rest)) return null;
+  return { axis, n: Number(rest) };
+}
+
+/** The earliest of these points, a chapter before an episode: the manga is the reference. */
+export function earliestPoint(points: readonly (AxisPoint | null)[]): AxisPoint | null {
+  let best: AxisPoint | null = null;
+  for (const point of points) {
+    if (point === null) continue;
+    if (
+      best === null
+      || (point.axis === 'manga' && best.axis !== 'manga')
+      || (point.axis === best.axis && point.n < best.n)
+    ) best = point;
+  }
+  return best;
+}
+
+/** The cursor that stands exactly at a point. */
+export function cursorAtPoint(point: AxisPoint): ProgressCursor {
+  return {
+    manga: point.axis === 'manga' ? point.n : null,
+    anime: point.axis === 'anime' ? point.n : null,
+  };
 }

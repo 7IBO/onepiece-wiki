@@ -53,6 +53,7 @@ import { getCatalogue } from './catalogue.ts';
 // bun:sqlite-backed module.
 import * as db from './db.ts';
 import type { SearchHitRow } from './db.ts';
+import { isEntityIdVisible } from './entry.ts';
 import { EMPTY_CURSOR, type ProgressCursor } from './progress.ts';
 import { ftsMatchExpression } from './search-sql.ts';
 import { buildEntityCardView, type ImageView, type Locale, propertyLabel } from './views.ts';
@@ -302,7 +303,11 @@ export async function buildSearchView(
     }
   }
 
+  // The SQL gate knows a page's own dates; a volume, a saga or an SBS is
+  // dated by what it holds, which only the view layer reads
+  // (`isEntityIdVisible`). Filtered before the limit, so the count holds.
   const ranked = [...best.values()]
+    .filter(({ scored }) => isEntityIdVisible(scored.hit.entity_id, cursor))
     .sort((a, b) =>
       b.score - a.score || a.scored.hit.entity_id.localeCompare(b.scored.hit.entity_id)
     )

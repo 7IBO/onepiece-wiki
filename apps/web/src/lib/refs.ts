@@ -19,12 +19,3 @@ export function refLabel(chip: EntityChip, locale: Locale): string {
   }
   return chip.name;
 }
-
-/** « ch. 598 », or the position as a long phrase for a sentence (« chapitre 598 »). */
-export function refPhrase(chip: EntityChip, locale: Locale): string {
-  if (/^\d+$/.test(chip.slug)) {
-    if (chip.type === 'manga-chapter') return tf(locale, 'chapterLong', { n: chip.slug });
-    if (chip.type === 'anime-episode') return tf(locale, 'episodeLong', { n: chip.slug });
-  }
-  return chip.name;
-}

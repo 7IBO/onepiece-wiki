@@ -209,6 +209,7 @@ export function SiteChrome(
       </div>
       <SearchPalette
         locale={locale}
+        positioned={position !== null}
         open={search.open}
         initialQuery={search.query}
         onOpenChange={(open) => setSearch((state) => ({ ...state, open }))}

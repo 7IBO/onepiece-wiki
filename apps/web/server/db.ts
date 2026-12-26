@@ -125,6 +125,7 @@ type Statements = {
   readonly gateKeys: ReadStatement;
   readonly axisMax: ReadStatement;
   readonly adaptations: ReadStatement;
+  readonly anchorLinks: ReadStatement;
   readonly entitiesByType: ReadStatement;
   readonly entityBySlug: ReadStatement;
   readonly entityById: ReadStatement;
@@ -196,19 +197,25 @@ function getStatements(): Statements {
     // corpus rather than hardcoded, so the bar tells the truth about
     // what this wiki actually has rather than about the real-world
     // publication, which it does not know.
-    // Per episode, the furthest chapter it adapts (`adapted-by`): what
-    // a reader who gave only an episode has seen of the manga.
+    // Every chapter an episode adapts (`adapted-by`): what a reader who
+    // gave only an episode has seen of the manga.
     adaptations: db.prepare(
       `SELECT CAST(json_extract(pe.value, '$.value') AS INTEGER) AS episode,
-              MAX(CAST(json_extract(pc.value, '$.value') AS INTEGER)) AS chapter
+              CAST(json_extract(pc.value, '$.value') AS INTEGER) AS chapter
          FROM relations r
          JOIN entities c ON c.id = r.source_entity_id AND c.type = 'manga-chapter'
          JOIN entities e ON e.id = r.target_entity_id AND e.type = 'anime-episode'
          JOIN properties pc ON pc.entity_id = c.id AND pc.property_id = 'number'
          JOIN properties pe ON pe.entity_id = e.id AND pe.property_id = 'number'
         WHERE r.relation_type = 'adapted-by'
-        GROUP BY episode
-        ORDER BY episode`,
+        ORDER BY episode, chapter`,
+    ),
+    // Every link, with where its other end first appears: what an
+    // entity with no first appearance of its own is dated by.
+    anchorLinks: db.prepare(
+      `SELECT r.target_entity_id AS target, r.source_entity_id AS source,
+              e.first_appearance_source AS source_first
+         FROM relations r JOIN entities e ON e.id = r.source_entity_id`,
     ),
     axisMax: db.prepare(
       `SELECT MAX(CAST(json_extract(p.value, '$.value') AS INTEGER)) AS n
@@ -290,12 +297,24 @@ export function maxOrdinal(type: string): number | null {
   return row?.n ?? null;
 }
 
-/** One episode and the furthest chapter it adapts. */
+/** One chapter an episode adapts. */
 export type AdaptationRow = { readonly episode: number; readonly chapter: number; };
 
-/** Every episode that adapts a chapter, in episode order. */
+/** Every chapter adapted by an episode, by episode then chapter. */
 export function listAdaptations(): readonly AdaptationRow[] {
   return getStatements().adaptations.all() as AdaptationRow[];
+}
+
+/** One link, and where its source first appears. */
+export type AnchorLinkRow = {
+  readonly target: string;
+  readonly source: string;
+  readonly source_first: string | null;
+};
+
+/** Every link of the base (stored and inverse rows alike). */
+export function listAnchorLinks(): readonly AnchorLinkRow[] {
+  return getStatements().anchorLinks.all() as AnchorLinkRow[];
 }
 
 /** One entity as the sitemap ranks it. */

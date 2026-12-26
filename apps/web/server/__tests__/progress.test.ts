@@ -179,16 +179,31 @@ describe('resolveAvailabilityUrl', () => {
 
 describe('an episode reaches the chapters it adapts', () => {
   const rows = [
+    { episode: 1, chapter: 1 },
     { episode: 1, chapter: 2 },
     { episode: 4, chapter: 1 },
+    { episode: 4, chapter: 3 },
+    { episode: 4, chapter: 4 },
+    { episode: 5, chapter: 5 },
+    { episode: 5, chapter: 6 },
     { episode: 5, chapter: 7 },
     { episode: 504, chapter: 1 },
   ];
 
-  test('the furthest chapter adapted up to the episode', () => {
-    expect(mangaReachedAt(4, rows)).toBe(2);
-    expect(mangaReachedAt(5, rows)).toBe(7);
-    expect(mangaReachedAt(1000, rows)).toBe(7);
+  test('the furthest middle chapter up to the episode', () => {
+    expect(mangaReachedAt(1, rows)).toBe(1);
+    expect(mangaReachedAt(4, rows)).toBe(3);
+    expect(mangaReachedAt(5, rows)).toBe(6);
+    expect(mangaReachedAt(1000, rows)).toBe(6);
+  });
+
+  test('one stray link does not carry the reader ahead', () => {
+    expect(mangaReachedAt(1, [{ episode: 1, chapter: 2 }, { episode: 1, chapter: 598 }])).toBe(2);
+    const three = [{ episode: 1, chapter: 2 }, { episode: 1, chapter: 3 }, {
+      episode: 1,
+      chapter: 598,
+    }];
+    expect(mangaReachedAt(1, three)).toBe(3);
   });
 
   test('null before the first adapting episode', () => {
@@ -197,7 +212,7 @@ describe('an episode reaches the chapters it adapts', () => {
   });
 
   test('an anime-only reader is gated by the chapters seen', () => {
-    expect(gateCursor({ manga: null, anime: 5 }, rows)).toEqual({ manga: 7, anime: 5 });
+    expect(gateCursor({ manga: null, anime: 5 }, rows)).toEqual({ manga: 6, anime: 5 });
   });
 
   test('a manga reader, a reader on both axes and no reader are left alone', () => {

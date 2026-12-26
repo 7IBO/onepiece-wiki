@@ -582,8 +582,10 @@ describe.skipIf(!hasArtifact)('reader view models (real artifact)', () => {
 
   test('listing tags/epithets respect the cursor and never leak the truth', async () => {
     const { buildTypeListView } = await import('../views.ts');
-    // Ace dies @574 — before that, no tag.
-    const early = await buildTypeListView('character', 'en', cursor(100));
+    // Ace enters @154 and dies @574: absent before, listed with no tag between.
+    const before = await buildTypeListView('character', 'en', cursor(100));
+    expect(before?.items.some((i) => i.slug === 'portgas-d-ace')).toBe(false);
+    const early = await buildTypeListView('character', 'en', cursor(200));
     expect(early?.items.find((i) => i.slug === 'portgas-d-ace')?.tag).toBeNull();
     // Sabo @600 is BELIEVED dead: the tag shows the believed value,
     // never the concealed actual_value ("alive").
@@ -806,5 +808,117 @@ describe.if(hasArtifact)('progress picker (real artifact)', () => {
     for (const [index, saga] of en.sagas.entries()) {
       expect(fr.sagas[index]?.id).toBe(saga.id);
     }
+  });
+});
+
+describe.skipIf(!hasArtifact)('an anime-only reader on the real adaptations', () => {
+  async function reachedAt(episode: number): Promise<number | null> {
+    const { listAdaptations } = await import('../db.ts');
+    const { gateCursor } = await import('../progress.ts');
+    return gateCursor(cursor(null, episode), listAdaptations()).manga;
+  }
+
+  test('stays at the chapters the episode adapts', async () => {
+    expect(await reachedAt(1)).toBeLessThanOrEqual(2);
+    expect(await reachedAt(21)).toBeLessThanOrEqual(50);
+    const at100 = await reachedAt(100);
+    expect(at100).toBeGreaterThanOrEqual(150);
+    expect(at100).toBeLessThanOrEqual(170);
+  });
+
+  test('never runs ahead of what the next episodes adapt', async () => {
+    const { listAdaptations } = await import('../db.ts');
+    const { mangaReachedAt } = await import('../progress.ts');
+    const rows = listAdaptations();
+    const episodes = [...new Set(rows.map((row) => row.episode))];
+    for (const [index, episode] of episodes.entries()) {
+      const reached = mangaReachedAt(episode, rows) ?? 0;
+      const ahead = episodes.slice(index + 1, index + 30);
+      if (ahead.length === 0) continue;
+      const furthestAhead = Math.max(
+        ...rows.filter((row) => ahead.includes(row.episode)).map((row) => row.chapter),
+      );
+      expect({ episode, reached: reached <= furthestAhead }).toEqual({ episode, reached: true });
+    }
+  });
+});
+
+describe.skipIf(!hasArtifact)(
+  'what a page shows before the reader has met what it links to',
+  () => {
+    const targetsOf = (view: EntityView): string[] =>
+      view.relations.flatMap((group) => group.items.map((item) => item.target.id));
+
+    test('a link to an event the reader has not reached is withheld', async () => {
+      const early = await entity('character', 'monkey-d-luffy', 'en', cursor(10));
+      expect(targetsOf(early)).not.toContain('event:nika-reveal');
+      expect(targetsOf(early)).not.toContain('event:battle-of-marineford');
+      const late = await entity('character', 'monkey-d-luffy', 'en', cursor(1100));
+      expect(targetsOf(late)).toContain('event:nika-reveal');
+    });
+
+    test('with no position every link shows', async () => {
+      const open = await entity('character', 'monkey-d-luffy', 'en', cursor());
+      expect(targetsOf(open)).toContain('event:nika-reveal');
+    });
+  },
+);
+
+describe.skipIf(!hasArtifact)('where a page is drawn for a reader with no position', () => {
+  test('a chapter or an episode is drawn at itself', async () => {
+    const { firstSightOf } = await import('../views.ts');
+    expect(await firstSightOf('chapters', '1044')).toEqual({ axis: 'manga', n: 1044 });
+    expect(await firstSightOf('episodes', '12')).toEqual({ axis: 'anime', n: 12 });
+  });
+
+  test('a character is drawn at its first appearance', async () => {
+    const { firstSightOf } = await import('../views.ts');
+    expect(await firstSightOf('characters', 'monkey-d-luffy')).toEqual({ axis: 'manga', n: 1 });
+  });
+
+  test('a page first seen outside the manga and the anime is still drawn at a chapter or an episode', async () => {
+    const { firstSightOf } = await import('../views.ts');
+    const sight = await firstSightOf('characters', 'who-s-who');
+    expect(sight).not.toBe('undated');
+    expect(sight).not.toBeNull();
+  });
+
+  test('an unknown page has no first sight', async () => {
+    const { firstSightOf } = await import('../views.ts');
+    expect(await firstSightOf('characters', 'nobody-at-all')).toBeNull();
+  });
+});
+
+describe.skipIf(!hasArtifact)('a page dated by what it holds', () => {
+  test('a volume opens at its first chapter', async () => {
+    const { buildEntityView } = await import('../views.ts');
+    expect((await buildEntityView('volume', '50', 'en', cursor(100), null))?.kind).toBe('gated');
+    expect((await buildEntityView('volume', '50', 'en', cursor(500), null))?.kind).toBe('entity');
+  });
+
+  test('a saga opens with its first arc', async () => {
+    const { buildEntityView } = await import('../views.ts');
+    expect((await buildEntityView('saga', 'wano-country', 'en', cursor(100), null))?.kind).toBe(
+      'gated',
+    );
+    expect((await buildEntityView('saga', 'wano-country', 'en', cursor(1100), null))?.kind).toBe(
+      'entity',
+    );
+  });
+
+  test('an SBS opens with the chapters of its volume', async () => {
+    const { buildEntityView } = await import('../views.ts');
+    expect((await buildEntityView('sbs', 'volume-24', 'en', cursor(10), null))?.kind).toBe('gated');
+    expect((await buildEntityView('sbs', 'volume-24', 'en', cursor(1100), null))?.kind).toBe(
+      'entity',
+    );
+  });
+
+  test('the search does not list a saga the reader has not reached', async () => {
+    const { buildSearchView } = await import('../search.ts');
+    const early = await buildSearchView('wano', 'en', cursor(10));
+    expect(early.results.some((result) => result.id === 'saga:wano-country')).toBe(false);
+    const late = await buildSearchView('wano', 'en', cursor(1100));
+    expect(late.results.some((result) => result.id === 'saga:wano-country')).toBe(true);
   });
 });

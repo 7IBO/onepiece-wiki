@@ -1,6 +1,6 @@
 import type { Metadata } from 'next';
 import type { ReactElement } from 'react';
-import { buildSearchView } from '../../../server/search';
+import { buildSearchView, SEARCH_RESULT_LIMIT } from '../../../server/search';
 import { SearchIcon } from '../../components/site/icons';
 import { Row, RowList } from '../../components/wiki/Rows';
 import { formatCount, t, tf } from '../../lib/chrome';
@@ -53,9 +53,15 @@ export default async function SearchPage({ searchParams }: Props): Promise<React
         </form>
       </div>
       <section className='sec lsec'>
-        {view === null ? <p className='note'>{t(locale, 'searchHint')}</p> : null}
+        {view === null
+          ? <p className='note'>{t(locale, reader.positioned ? 'searchHint' : 'searchHintAll')}</p>
+          : null}
         {view !== null && view.results.length === 0
-          ? <p className='empty'>{t(locale, 'searchNoResult')}</p>
+          ? (
+            <p className='empty'>
+              {t(locale, reader.positioned ? 'searchNoResult' : 'searchNoResultAll')}
+            </p>
+          )
           : null}
         {view !== null && view.results.length > 0
           ? (
@@ -63,7 +69,9 @@ export default async function SearchPage({ searchParams }: Props): Promise<React
               <p className='note'>
                 {tf(
                   locale,
-                  reader.positioned
+                  view.results.length >= SEARCH_RESULT_LIMIT
+                    ? (reader.positioned ? 'searchCountTop' : 'searchCountTopAll')
+                    : reader.positioned
                     ? (view.approximate ? 'searchCountApprox' : 'searchCount')
                     : (view.approximate ? 'searchCountApproxAll' : 'searchCountAll'),
                   { n: formatCount(locale, view.results.length) },

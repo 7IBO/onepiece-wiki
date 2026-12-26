@@ -71,3 +71,42 @@ export function ficheTabs(view: EntityView, locale: Locale): readonly FicheTab[]
 export function findTab(tabs: readonly FicheTab[], id: string): FicheTab | null {
   return tabs.find((tab) => tab.id === id) ?? null;
 }
+
+/** Tabs of the site's first version, under their names since 26/12. */
+const RENAMED_TABS: Readonly<Record<string, string>> = {
+  'former-members': 'members',
+  'former-users': 'users',
+};
+
+/** Tabs some page can have, whatever its type. */
+const KNOWN_TABS: ReadonlySet<string> = new Set([
+  'members',
+  'users',
+  'relations',
+  'appearances',
+  'gallery',
+  'sources',
+]);
+
+export type TabFallback = { readonly to: string; readonly permanent: boolean; };
+
+/**
+ * Where the address of a tab this page does not show goes. A renamed tab
+ * answers under its new name, for good. A tab some page can have goes to
+ * the overview for now: tabs come and go with the reader's position, so a
+ * link shared by a reader further on must not end on a 404. Anything else
+ * (null) is a 404. `typeSegments` are the address segments of the types,
+ * which name an arc's or a saga's own tabs.
+ */
+export function tabFallback(
+  tabs: readonly FicheTab[],
+  id: string,
+  typeSegments: ReadonlySet<string>,
+): TabFallback | null {
+  const renamed = RENAMED_TABS[id];
+  if (renamed !== undefined) {
+    return { to: findTab(tabs, renamed) === null ? '' : renamed, permanent: true };
+  }
+  if (KNOWN_TABS.has(id) || typeSegments.has(id)) return { to: '', permanent: false };
+  return null;
+}

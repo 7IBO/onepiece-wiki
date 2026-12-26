@@ -24,6 +24,8 @@ import { CloseIcon, SearchIcon } from './icons';
 
 type Props = {
   readonly locale: Locale;
+  /** Whether the reader has given a position: the hints say « up to your position » only then. */
+  readonly positioned: boolean;
   readonly open: boolean;
   readonly initialQuery: string;
   readonly onOpenChange: (open: boolean) => void;
@@ -43,7 +45,9 @@ function Highlighted(
   );
 }
 
-export function SearchPalette({ locale, open, initialQuery, onOpenChange }: Props): ReactElement {
+export function SearchPalette(
+  { locale, positioned, open, initialQuery, onOpenChange }: Props,
+): ReactElement {
   const router = useRouter();
   const listId = useId();
   const inputRef = useRef<HTMLInputElement>(null);
@@ -150,10 +154,16 @@ export function SearchPalette({ locale, open, initialQuery, onOpenChange }: Prop
           </div>
           {loading ? <div className='lline' aria-hidden='true' /> : null}
           <div className='res' id={listId} role='listbox' aria-label={t(locale, 'searchResults')}>
-            {q === '' ? <p className='hint'>{t(locale, 'searchHint')}</p> : null}
+            {q === ''
+              ? <p className='hint'>{t(locale, positioned ? 'searchHint' : 'searchHintAll')}</p>
+              : null}
             {q !== '' && failed ? <p className='hint'>{t(locale, 'errorTitle')}</p> : null}
             {q !== '' && !failed && answer !== null && flat.length === 0
-              ? <p className='hint'>{t(locale, 'searchNoResult')}</p>
+              ? (
+                <p className='hint'>
+                  {t(locale, positioned ? 'searchNoResult' : 'searchNoResultAll')}
+                </p>
+              )
               : null}
             {groups.map((group) => (
               <div key={group.label} role='group' aria-label={group.label}>

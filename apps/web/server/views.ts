@@ -24,10 +24,14 @@ import { getCatalogue } from './catalogue.ts';
 // form is transform-proof; keep type imports separate.
 import * as db from './db.ts';
 import type { EntityRow, PropertyRow, RelationRow } from './db.ts';
+import { entryFor, entryOf, isEntityVisible } from './entry.ts';
 import { type LinkTemplateEntry, resolveAvailabilityUrl } from './links.ts';
 import {
+  type AxisPoint,
+  axisPointOf,
   CURSOR_AXES,
   cursorActive,
+  earliestPoint,
   EMPTY_CURSOR,
   isDepartureVisible,
   isSourceVisible,
@@ -1294,7 +1298,8 @@ function latestForInfobox(
  */
 function isEdgeVisible(edge: RelationRow, cursor: ProgressCursor): boolean {
   return isSourceVisible(edge.since_source, cursor)
-    && isSourceVisible(edge.target_entity_id, cursor);
+    && isSourceVisible(edge.target_entity_id, cursor)
+    && (!cursorActive(cursor) || isSourceVisible(entryOf(edge.target_entity_id), cursor));
 }
 
 /**
@@ -1606,31 +1611,6 @@ function buildReleases(
     if (out.length === before) break; // every bucket exhausted
   }
   return out;
-}
-
-/**
- * Can the reader see this entity AT ALL?
- *
- * Two anchors, and they are different questions: the entity may BE a
- * source beyond the cursor (a chapter you have not reached), or it may
- * only EXIST from a source beyond it (a character introduced later).
- * Either one hides it.
- *
- * Extracted because three surfaces have to agree — the entity page,
- * the type listing and the home counts. They did not: the page gated
- * correctly while the listing rendered 1093 neutral tiles past the
- * reader's position and the home page announced how many chapters
- * exist. `design/v2` forbids exactly that (« aucun compteur d'absence,
- * aucune tuile pointillée, aucune barre grisée au-delà de la
- * position »), so the rule is now written ONCE.
- */
-function isEntityVisible(
-  row: { readonly id: string; readonly first_appearance_source: string | null; },
-  cursor: ProgressCursor,
-): boolean {
-  if (!isSourceVisible(row.id, cursor)) return false;
-  return row.first_appearance_source === null
-    || isSourceVisible(row.first_appearance_source, cursor);
 }
 
 /** The listed types the reader can browse, by `ui_hint.group`, with their counts at the cursor. */
@@ -2886,6 +2866,27 @@ function buildMissingProperties(
     out.push({ label: pickLabel(schema.labels, locale), value: declaration.id });
   }
   return out;
+}
+
+/**
+ * Where a page is drawn for a reader who has given no position: the
+ * page itself when it is a chapter or an episode; else where it enters
+ * the story (`entryFor`: its first appearance, or what it is linked
+ * to); else the earliest chapter or episode one of its values is dated
+ * by; else 'undated', and only its undated facts are shown. Null when
+ * no such page exists.
+ */
+export async function firstSightOf(
+  type: string,
+  slug: string,
+): Promise<AxisPoint | 'undated' | null> {
+  const cat = await getCatalogue();
+  const row = db.getEntityBySlug(resolveTypeSegment(cat, type), slug);
+  if (row === null) return null;
+  const own = axisPointOf(row.id) ?? axisPointOf(entryFor(row.id, row.first_appearance_source));
+  if (own !== null) return own;
+  const dated = db.listProperties(row.id).map((property) => axisPointOf(property.since_source));
+  return earliestPoint(dated) ?? 'undated';
 }
 
 export async function buildEntityView(

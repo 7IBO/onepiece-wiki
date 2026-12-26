@@ -22,6 +22,11 @@ const STRINGS = {
     en: 'Names, epithets, chapter titles. Nothing past your position is searched.',
     fr: 'Noms, surnoms, titres de chapitre. Rien après ta position n’est cherché.',
   },
+  searchHintAll: {
+    en: 'Names, epithets, chapter titles.',
+    fr: 'Noms, surnoms, titres de chapitre.',
+  },
+  searchNoResultAll: { en: 'Nothing matches.', fr: 'Rien ne correspond.' },
   searchAll: { en: 'All results', fr: 'Tous les résultats' },
   searchResults: { en: 'Results', fr: 'Résultats' },
   searchTitle: { en: 'Search', fr: 'Recherche' },
@@ -31,6 +36,11 @@ const STRINGS = {
     fr: '{n} résultats proches jusqu’à ta position',
   },
   searchCountAll: { en: '{n} results', fr: '{n} résultats' },
+  searchCountTop: {
+    en: 'The {n} best results up to your position',
+    fr: 'Les {n} meilleurs résultats jusqu’à ta position',
+  },
+  searchCountTopAll: { en: 'The {n} best results', fr: 'Les {n} meilleurs résultats' },
   searchCountApproxAll: { en: '{n} close results', fr: '{n} résultats proches' },
   paletteKeys: {
     en: '↑ ↓ to move · Enter to open · Esc to close',
@@ -71,16 +81,22 @@ const STRINGS = {
   arcHint: { en: '{arc} arc, {unit} {from} to {to}', fr: 'Arc {arc}, {unit} {from} à {to}' },
   unitChapter: { en: 'ch.', fr: 'ch.' },
   unitEpisode: { en: 'ep.', fr: 'ép.' },
-  firstSight: {
-    en: 'You see {name} as at {where}.',
-    fr: 'Tu vois {name} tel qu’au {where}.',
+  firstSightChapter: {
+    en: 'This page is shown as of chapter {n}.',
+    fr: 'Fiche montrée telle qu’au chapitre {n}.',
+  },
+  firstSightEpisode: {
+    en: 'This page is shown as of episode {n}.',
+    fr: 'Fiche montrée telle qu’à l’épisode {n}.',
+  },
+  firstSightUndated: {
+    en: 'This page shows none of its dated facts.',
+    fr: 'Fiche montrée sans ses faits datés.',
   },
   firstSightMore: {
     en: 'Say where you are: the page will show everything up to there, nothing after.',
     fr: 'Dis où tu en es : la fiche montrera tout jusque-là, rien après.',
   },
-  chapterLong: { en: 'chapter {n}', fr: 'chapitre {n}' },
-  episodeLong: { en: 'episode {n}', fr: 'épisode {n}' },
   // References
   chapterShort: { en: 'ch. {n}', fr: 'ch. {n}' },
   episodeShort: { en: 'ep. {n}', fr: 'ép. {n}' },

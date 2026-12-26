@@ -7,16 +7,16 @@
  */
 import type { Metadata } from 'next';
 import Link from 'next/link';
-import { notFound, permanentRedirect } from 'next/navigation';
+import { notFound, permanentRedirect, redirect } from 'next/navigation';
 import { cache, type ReactElement } from 'react';
+import type { AxisPoint } from '../../../server/progress';
 import { isEntityOpened } from '../../../server/sitemap';
 import type { EntityView } from '../../../server/views';
 import { type Locale, t, tf } from '../../lib/chrome';
 import { loadFiche } from '../../lib/fiche';
-import { type FicheTab, ficheTabs, findTab } from '../../lib/fiche-tabs';
+import { type FicheTab, ficheTabs, findTab, tabFallback } from '../../lib/fiche-tabs';
 import { buildNav } from '../../lib/nav';
 import { readReader } from '../../lib/reader';
-import { refPhrase } from '../../lib/refs';
 import { SCOPE_PATTERN } from '../../lib/scope';
 import { canonicalUrl, pageMetadata, sectionDescription } from '../../lib/seo';
 import { isSlug } from '../../lib/slug';
@@ -39,13 +39,16 @@ const load = cache(async (type: string, slug: string, scope: string | null) => {
   return loaded === null ? null : { reader, ...loaded };
 });
 
+/** A page's address; a redirect keeps the canon scope the reader asked for. */
 function pathOf(
   view: { readonly urlSegment: string; readonly slug: string; },
   section: string,
+  scope: string | null = null,
 ): string {
-  return section === ''
+  const path = section === ''
     ? `/${view.urlSegment}/${view.slug}`
     : `/${view.urlSegment}/${view.slug}/${section}`;
+  return scope === null ? path : `${path}?scope=${encodeURIComponent(scope)}`;
 }
 
 export async function ficheMetadata(
@@ -89,18 +92,28 @@ function Tabs({ view, tabs, current, locale }: {
   );
 }
 
+/** Up to where a page is shown to a reader who has given no position. */
+function drawnLead(drawnAt: AxisPoint | 'undated' | null, locale: Locale): string | null {
+  if (drawnAt === null) return null;
+  if (drawnAt === 'undated') return t(locale, 'firstSightUndated');
+  return tf(locale, drawnAt.axis === 'manga' ? 'firstSightChapter' : 'firstSightEpisode', {
+    n: drawnAt.n,
+  });
+}
+
 export async function Fiche({ params, section, search }: {
   readonly params: FicheParams;
   readonly section: string;
   readonly search: SearchParams;
 }): Promise<ReactElement> {
-  const loaded = await load(params.type, params.slug, scopeOf(search));
+  const scope = scopeOf(search);
+  const loaded = await load(params.type, params.slug, scope);
   if (loaded === null) notFound();
-  const { view, reader, firstSight, unpositioned } = loaded;
+  const { view, reader, drawnAt, unpositioned } = loaded;
   const { locale } = reader;
   // A type named by its id (`/character/…`) or an old slug answers at its canonical address.
   if (params.type !== view.urlSegment || params.slug !== view.slug) {
-    permanentRedirect(pathOf(view, section));
+    permanentRedirect(pathOf(view, section, scope));
   }
 
   const nav = await buildNav(reader);
@@ -124,8 +137,15 @@ export async function Fiche({ params, section, search }: {
     </header>
   );
 
+  const typeSegments = new Set(
+    nav.flatMap((group) => group.items).map((item) => item.href.slice(1)),
+  );
   if (view.kind === 'gated') {
-    if (section !== '') notFound();
+    // The reader has not met this page: every tab of it opens the overview, which says so.
+    if (section !== '') {
+      if (tabFallback([], section, typeSegments) === null) notFound();
+      redirect(pathOf(view, '', scope));
+    }
     return (
       <>
         {head}
@@ -141,7 +161,13 @@ export async function Fiche({ params, section, search }: {
 
   const tabs = ficheTabs(view, locale);
   const tab = findTab(tabs, section);
-  if (tab === null) notFound();
+  if (tab === null) {
+    const fallback = tabFallback(tabs, section, typeSegments);
+    if (fallback === null) notFound();
+    const to = pathOf(view, fallback.to, scope);
+    if (fallback.permanent) permanentRedirect(to);
+    redirect(to);
+  }
   const overview = section === '';
   return (
     <>
@@ -150,9 +176,7 @@ export async function Fiche({ params, section, search }: {
         ? (
           <PosBar
             locale={locale}
-            lead={firstSight === null
-              ? null
-              : tf(locale, 'firstSight', { name: view.name, where: refPhrase(firstSight, locale) })}
+            lead={drawnLead(drawnAt, locale)}
             more={t(locale, 'firstSightMore')}
             extent={reader.extent}
           />
