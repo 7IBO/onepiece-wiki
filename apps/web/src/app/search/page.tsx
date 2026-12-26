@@ -1,9 +1,9 @@
 import type { Metadata } from 'next';
 import type { ReactElement } from 'react';
-import { buildSearchView, SEARCH_RESULT_LIMIT } from '../../../server/search';
+import { buildSearchView, type SearchView } from '../../../server/search';
 import { SearchIcon } from '../../components/site/icons';
 import { Row, RowList } from '../../components/wiki/Rows';
-import { formatCount, t, tf } from '../../lib/chrome';
+import { type ChromeKey, formatCount, t, tf } from '../../lib/chrome';
 import { readReader } from '../../lib/reader';
 import { canonicalUrl, pageMetadata } from '../../lib/seo';
 
@@ -28,6 +28,17 @@ export async function generateMetadata({ searchParams }: Props): Promise<Metadat
       indexable: false,
     },
   );
+}
+
+/** The line above the results: how many, how close, and up to where. */
+function countKey(view: SearchView, positioned: boolean): ChromeKey {
+  if (view.truncated) return positioned ? 'searchCountTop' : 'searchCountTopAll';
+  if (view.results.length === 1) {
+    if (view.approximate) return positioned ? 'searchCountOneApprox' : 'searchCountOneApproxAll';
+    return positioned ? 'searchCountOne' : 'searchCountOneAll';
+  }
+  if (view.approximate) return positioned ? 'searchCountApprox' : 'searchCountApproxAll';
+  return positioned ? 'searchCount' : 'searchCountAll';
 }
 
 export default async function SearchPage({ searchParams }: Props): Promise<ReactElement> {
@@ -67,15 +78,9 @@ export default async function SearchPage({ searchParams }: Props): Promise<React
           ? (
             <>
               <p className='note'>
-                {tf(
-                  locale,
-                  view.results.length >= SEARCH_RESULT_LIMIT
-                    ? (reader.positioned ? 'searchCountTop' : 'searchCountTopAll')
-                    : reader.positioned
-                    ? (view.approximate ? 'searchCountApprox' : 'searchCount')
-                    : (view.approximate ? 'searchCountApproxAll' : 'searchCountAll'),
-                  { n: formatCount(locale, view.results.length) },
-                )}
+                {tf(locale, countKey(view, reader.positioned), {
+                  n: formatCount(locale, view.results.length),
+                })}
               </p>
               <RowList>
                 {view.results.map((result) => (

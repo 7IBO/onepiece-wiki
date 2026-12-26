@@ -9,9 +9,9 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import { notFound, permanentRedirect, redirect } from 'next/navigation';
 import { cache, type ReactElement } from 'react';
-import type { AxisPoint } from '../../../server/progress';
+import { type AxisPoint, EMPTY_CURSOR } from '../../../server/progress';
 import { isEntityOpened } from '../../../server/sitemap';
-import type { EntityView } from '../../../server/views';
+import { buildTypeGroups, type EntityView } from '../../../server/views';
 import { type Locale, t, tf } from '../../lib/chrome';
 import { loadFiche } from '../../lib/fiche';
 import { type FicheTab, ficheTabs, findTab, tabFallback } from '../../lib/fiche-tabs';
@@ -39,6 +39,15 @@ const load = cache(async (type: string, slug: string, scope: string | null) => {
   return loaded === null ? null : { reader, ...loaded };
 });
 
+/**
+ * The address segment of every listed type, whatever the position: an
+ * arc's tab named after a type the reader has not reached is still a tab
+ * of that page, never a 404.
+ */
+async function typeSegments(locale: Locale): Promise<ReadonlySet<string>> {
+  const { groups } = await buildTypeGroups(locale, EMPTY_CURSOR);
+  return new Set(groups.flatMap((group) => group.types.map((type) => type.urlSegment)));
+}
 /** A page's address; a redirect keeps the canon scope the reader asked for. */
 function pathOf(
   view: { readonly urlSegment: string; readonly slug: string; },
@@ -93,9 +102,7 @@ function Tabs({ view, tabs, current, locale }: {
 }
 
 /** Up to where a page is shown to a reader who has given no position. */
-function drawnLead(drawnAt: AxisPoint | 'undated' | null, locale: Locale): string | null {
-  if (drawnAt === null) return null;
-  if (drawnAt === 'undated') return t(locale, 'firstSightUndated');
+function drawnLead(drawnAt: AxisPoint, locale: Locale): string {
   return tf(locale, drawnAt.axis === 'manga' ? 'firstSightChapter' : 'firstSightEpisode', {
     n: drawnAt.n,
   });
@@ -137,13 +144,10 @@ export async function Fiche({ params, section, search }: {
     </header>
   );
 
-  const typeSegments = new Set(
-    nav.flatMap((group) => group.items).map((item) => item.href.slice(1)),
-  );
   if (view.kind === 'gated') {
     // The reader has not met this page: every tab of it opens the overview, which says so.
     if (section !== '') {
-      if (tabFallback([], section, typeSegments) === null) notFound();
+      if (tabFallback(section, await typeSegments(locale)) === null) notFound();
       redirect(pathOf(view, '', scope));
     }
     return (
@@ -162,7 +166,7 @@ export async function Fiche({ params, section, search }: {
   const tabs = ficheTabs(view, locale);
   const tab = findTab(tabs, section);
   if (tab === null) {
-    const fallback = tabFallback(tabs, section, typeSegments);
+    const fallback = tabFallback(section, await typeSegments(locale));
     if (fallback === null) notFound();
     const to = pathOf(view, fallback.to, scope);
     if (fallback.permanent) permanentRedirect(to);
@@ -172,7 +176,8 @@ export async function Fiche({ params, section, search }: {
   return (
     <>
       {head}
-      {unpositioned
+      {/* A page nothing dates reads the same at every position: no bar. */}
+      {unpositioned && drawnAt !== null && drawnAt !== 'undated'
         ? (
           <PosBar
             locale={locale}

@@ -353,7 +353,7 @@ a[aria-current] .cnt { color: var(--color-fg); }
 @media (max-width: 860px) {
   :root { --hdr: 56px; }
   .hdr { gap: 4px; padding: 0 8px 0 0; }
-  .brand { padding-left: 16px; }
+  .brand { min-height: 44px; padding-left: 16px; }
   .desk { display: none !important; }
   .mob { display: inline-grid !important; }
   .pos, .ibtn { height: 44px; }
@@ -378,6 +378,16 @@ a[aria-current] .cnt { color: var(--color-fg); }
      the other, so a tap on the value opens its detail, never the chapter. */
   .ibox dd > .ln::after, .ibox dd > .val::after { content: ''; position: absolute; left: 50%; width: max(100%, 44px); top: -10px; bottom: 0; transform: translateX(-50%); }
   .ibox dd .when a::after { content: ''; position: absolute; left: 50%; width: max(100%, 44px); top: 0; bottom: -12px; transform: translateX(-50%); }
+  /* Alone in its row, a value or a link takes the whole row's height. */
+  .ibox dd > .ln:only-child::after, .ibox dd > .val:only-child::after { bottom: -10px; }
+  /* A link over a line of plain text (the first appearance and its title): the whole row. */
+  .ibox dd:not(:has(.val, .when a, .multi)) > .ln:not(:only-child) { position: static; }
+  .ibox dd:not(:has(.val, .when a, .multi)) > .ln:not(:only-child)::after { inset: 0; width: auto; transform: none; }
+  /* Several links one above the other: each grows into the gap it shares. */
+  .ibox dd .multi { gap: 8px; }
+  .ibox dd .multi > .ln::after { content: ''; position: absolute; left: 50%; width: max(100%, 44px); top: -4px; bottom: -4px; transform: translateX(-50%); }
+  .ibox dd .multi > .ln:first-child::after { top: -10px; }
+  .ibox dd .multi > .ln:last-child::after { bottom: -10px; }
   .sech a { min-height: 44px; }
   .it { grid-template-areas: "n n" "d m"; align-items: baseline; min-height: 64px; column-gap: 12px; }
   .it.av { grid-template-areas: "im n n" "im d m"; }
@@ -395,6 +405,9 @@ a[aria-current] .cnt { color: var(--color-fg); }
   .credit { width: 36px; height: 36px; }
   .credit::after { content: ''; position: absolute; inset: -4px; }
   .ibox .ft a { min-height: 44px; }
+  .tbl td { padding-block: 12px; }
+  .tbl td > .val, .tbl td > .ch { position: relative; }
+  .tbl td > .val::after, .tbl td > .ch::after { content: ''; position: absolute; left: 50%; top: 50%; width: max(100%, 44px); height: 44px; transform: translate(-50%, -50%); }
   .tbl th, .pager small, .nums a, .side a.ri .n, .msheet a.ri .n, .msheet .sg, .gallery figcaption { font-size: 14px; }
   .dpop { width: auto; max-width: calc(100vw - 32px); font-size: 14px; }
   .dpop .acts2 a { min-height: 44px; }

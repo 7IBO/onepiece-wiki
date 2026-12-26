@@ -36,6 +36,13 @@ const STRINGS = {
     fr: '{n} résultats proches jusqu’à ta position',
   },
   searchCountAll: { en: '{n} results', fr: '{n} résultats' },
+  searchCountOne: { en: 'One result up to your position', fr: 'Un résultat jusqu’à ta position' },
+  searchCountOneAll: { en: 'One result', fr: 'Un résultat' },
+  searchCountOneApprox: {
+    en: 'One close result up to your position',
+    fr: 'Un résultat proche jusqu’à ta position',
+  },
+  searchCountOneApproxAll: { en: 'One close result', fr: 'Un résultat proche' },
   searchCountTop: {
     en: 'The {n} best results up to your position',
     fr: 'Les {n} meilleurs résultats jusqu’à ta position',
@@ -82,16 +89,12 @@ const STRINGS = {
   unitChapter: { en: 'ch.', fr: 'ch.' },
   unitEpisode: { en: 'ep.', fr: 'ép.' },
   firstSightChapter: {
-    en: 'This page is shown as of chapter {n}.',
-    fr: 'Fiche montrée telle qu’au chapitre {n}.',
+    en: 'This page stops at chapter {n}.',
+    fr: 'Cette fiche s’arrête au chapitre {n}.',
   },
   firstSightEpisode: {
-    en: 'This page is shown as of episode {n}.',
-    fr: 'Fiche montrée telle qu’à l’épisode {n}.',
-  },
-  firstSightUndated: {
-    en: 'This page shows none of its dated facts.',
-    fr: 'Fiche montrée sans ses faits datés.',
+    en: 'This page stops at episode {n}.',
+    fr: 'Cette fiche s’arrête à l’épisode {n}.',
   },
   firstSightMore: {
     en: 'Say where you are: the page will show everything up to there, nothing after.',

@@ -92,21 +92,17 @@ export type TabFallback = { readonly to: string; readonly permanent: boolean; };
 
 /**
  * Where the address of a tab this page does not show goes. A renamed tab
- * answers under its new name, for good. A tab some page can have goes to
+ * answers under its new name, for good: the new address then falls back
+ * like any other when the position hides it. A tab some page can have goes to
  * the overview for now: tabs come and go with the reader's position, so a
  * link shared by a reader further on must not end on a 404. Anything else
  * (null) is a 404. `typeSegments` are the address segments of the types,
  * which name an arc's or a saga's own tabs.
  */
-export function tabFallback(
-  tabs: readonly FicheTab[],
-  id: string,
-  typeSegments: ReadonlySet<string>,
-): TabFallback | null {
+export function tabFallback(id: string, typeSegments: ReadonlySet<string>): TabFallback | null {
+  // For good, whatever the position: the new address falls back on its own when absent.
   const renamed = RENAMED_TABS[id];
-  if (renamed !== undefined) {
-    return { to: findTab(tabs, renamed) === null ? '' : renamed, permanent: true };
-  }
+  if (renamed !== undefined) return { to: renamed, permanent: true };
   if (KNOWN_TABS.has(id) || typeSegments.has(id)) return { to: '', permanent: false };
   return null;
 }
