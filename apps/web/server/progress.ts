@@ -130,3 +130,36 @@ export function isSourceVisible(
   if (!/^\d+$/.test(rest)) return true;
   return Number(rest) <= limit;
 }
+
+/**
+ * The chapter a reader who gave only an episode has reached: the
+ * furthest chapter adapted by that episode or any before it. Without
+ * it, every fact dated by a chapter (names first) would stay hidden from
+ * an anime watcher. `rows` is in episode order; null when no episode up
+ * to `episode` adapts a chapter.
+ */
+export function mangaReachedAt(
+  episode: number,
+  rows: readonly { readonly episode: number; readonly chapter: number; }[],
+): number | null {
+  let reached: number | null = null;
+  for (const row of rows) {
+    if (row.episode > episode) break;
+    if (reached === null || row.chapter > reached) reached = row.chapter;
+  }
+  return reached;
+}
+
+/**
+ * The cursor facts are gated by: the reader's own, with the manga axis
+ * filled from the anime when only the anime was given. A manga reader
+ * keeps an empty anime axis: an episode adds facts the chapters do not
+ * hold, so none is assumed seen.
+ */
+export function gateCursor(
+  cursor: ProgressCursor,
+  rows: readonly { readonly episode: number; readonly chapter: number; }[],
+): ProgressCursor {
+  if (cursor.manga !== null || cursor.anime === null) return cursor;
+  return { manga: mangaReachedAt(cursor.anime, rows), anime: cursor.anime };
+}

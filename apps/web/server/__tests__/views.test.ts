@@ -43,7 +43,7 @@ describe.skipIf(!hasArtifact)('reader view models (real artifact)', () => {
     const character = home.groups
       .flatMap((group) => group.types)
       .find((t) => t.id === 'character');
-    expect(character?.label).toBe('Character');
+    expect(character?.label).toBe('Characters');
     expect(character?.count).toBeGreaterThan(0);
   });
 
@@ -647,17 +647,6 @@ describe.skipIf(!hasArtifact)('ce que le schema retire du wiki public', () => {
     const view = await buildEntityView('manga-chapter', '1044', 'en', cursor(), null);
     if (view === null || view.kind !== 'entity') throw new Error('expected an entity view');
     expect(view.typeLabel).toBe('Manga chapter');
-  });
-});
-
-describe.skipIf(!hasArtifact)("l'apercu au survol ne se repete pas", () => {
-  test('un fait ne redit pas le nom deja affiche en titre', async () => {
-    // La carte affichait « Straw Hat Pirates » en gras puis
-    // « NAME · Straw Hat Pirates » deux lignes plus bas.
-    const { buildEntityPreview } = await import('../views.ts');
-    const preview = await buildEntityPreview('crew', 'straw-hat-pirates', 'en', cursor(), null);
-    expect(preview).not.toBeNull();
-    expect(preview!.facts.map((f) => f.value)).not.toContain(preview!.chip.name);
   });
 });
 

@@ -3,15 +3,15 @@
  * description, built from the view model the page itself renders.
  */
 import { describe, expect, it } from 'bun:test';
-import type { EntityPageView, InfoboxRowView, TypeListView } from '../../api';
+import type { EntityPageView, InfoboxRowView, TypeListView } from '../../../server/views';
 import {
   canonicalUrl,
   clipDescription,
   DESCRIPTION_MAX,
   entityDescription,
   homeDescription,
+  pageMetadata,
   sectionDescription,
-  seoHead,
   SITE_ORIGIN,
   typeListDescription,
 } from '../seo';
@@ -28,7 +28,7 @@ const row = (label: string, display: string): InfoboxRowView => ({
     actualDisplay: null,
     event: null,
     qualifiers: [],
-    autoImported: false,
+    reviewStatus: 'reviewed',
   },
 });
 
@@ -83,7 +83,7 @@ describe('entityDescription', () => {
 
   it('follows French punctuation', () => {
     expect(entityDescription(luffy, 'fr')).toStartWith(
-      'Monkey D. Luffy (Character, One Piece) : fiche',
+      'Monkey D. Luffy (Character, One Piece) : faits',
     );
   });
 
@@ -104,15 +104,21 @@ describe('entityDescription', () => {
   });
 });
 
-describe('seoHead', () => {
+describe('pageMetadata', () => {
   const seo = { description: 'd', canonical: `${SITE_ORIGIN}/x` };
 
   it('keeps a page not yet opened out of the index, links still followed', () => {
-    expect(seoHead({ ...seo, indexable: false }).meta).toContainEqual({
-      name: 'robots',
-      content: 'noindex, follow',
+    expect(pageMetadata('t', { ...seo, indexable: false }).robots).toEqual({
+      index: false,
+      follow: true,
     });
-    expect(seoHead({ ...seo, indexable: true }).meta.some((m) => m.name === 'robots')).toBe(false);
+    expect(pageMetadata('t', { ...seo, indexable: true }).robots).toBeUndefined();
+  });
+
+  it('names the canonical address', () => {
+    expect(pageMetadata('t', { ...seo, indexable: true }).alternates?.canonical).toBe(
+      seo.canonical,
+    );
   });
 });
 
@@ -123,10 +129,10 @@ describe('listing and home', () => {
   } as unknown as TypeListView;
 
   it('counts the entries in the reader’s locale', () => {
-    expect(typeListDescription(list, 'en')).toStartWith('The 1,234 One Piece Character pages');
+    expect(typeListDescription(list, 'en')).toStartWith('One Piece Character: 1,234 pages');
     // The thousands separator is a narrow or a plain no-break space,
     // depending on the ICU data the runtime ships.
-    expect(typeListDescription(list, 'fr')).toMatch(/^Les 1\s234 fiches Character de One Piece/);
+    expect(typeListDescription(list, 'fr')).toMatch(/^Character de One Piece : 1\s234 fiches/);
   });
 
   it('stays under the limit in both languages', () => {

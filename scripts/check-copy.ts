@@ -21,7 +21,7 @@ import { hasPause, QUOTED } from './pause-dash';
 // later, once their filler adverbs are cut.
 export const MARKDOWN = /^apps\/web\/.*\.mdx?$/;
 export const INTERFACE = [
-  /^apps\/web\/src\/(components|routes)\/(?!.*__tests__\/).*\.tsx$/,
+  /^apps\/web\/src\/(components|app)\/(?!.*__tests__\/).*\.tsx$/,
   /^apps\/web\/src\/lib\/(chrome|legal)\.ts$/, // the interface's strings, both locales
 ];
 export const EXEMPT = [

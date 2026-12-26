@@ -5,7 +5,7 @@
  * (the home and the legal notice also in English) and dark mode, for the « OnePiece.wiki, design » canvas (how to run
  * it: docs/design.md).
  *
- * Capture a production build, never `vite dev`: the dev server injects
+ * Capture a production build, never `next dev`: the dev server injects
  * scripts that move the page as it opens. Long pages are cut at
  * MAX_HEIGHT; the full height is written beside each file in meta.json.
  * The position cookie is set per view and never shared between views.
@@ -20,16 +20,13 @@ interface View {
   /** Reader position in manga chapters, or none declared. */
   readonly chapter?: number;
   readonly locale?: 'fr' | 'en';
-  /** Keep the first-visit banner open. */
-  readonly banner?: boolean;
   /** Open an overlay before the capture; captures the first screen only. */
-  readonly open?: 'progress' | 'search';
+  readonly open?: 'progress' | 'search' | 'menu';
   /** HTTP status the view must answer; 200 when absent. */
   readonly status?: number;
 }
 
 const VIEWS: readonly View[] = [
-  { id: 'home-first-visit', path: '/', banner: true },
   { id: 'home', path: '/' },
   { id: 'home-en', path: '/', locale: 'en' },
   { id: 'home-ch50', path: '/', chapter: 50 },
@@ -52,12 +49,12 @@ const VIEWS: readonly View[] = [
   { id: 'character-full-ch50', path: '/character/monkey-d-luffy', chapter: 50 },
   { id: 'character-sabo-ch50', path: '/character/sabo', chapter: 50 },
   { id: 'character-sparse', path: '/character/bit' },
-  { id: 'character-gallery', path: '/character/monkey-d-luffy/gallery' },
+  { id: 'character-relations', path: '/character/monkey-d-luffy/relations' },
   { id: 'character-appearances', path: '/character/monkey-d-luffy/appearances' },
   { id: 'devil-fruit', path: '/devil-fruit/gomu-gomu-no-mi' },
   { id: 'devil-fruit-sparse', path: '/devil-fruit/nibi-nibi-no-mi' },
   { id: 'crew', path: '/crew/straw-hat-pirates' },
-  { id: 'crew-former-members', path: '/crew/straw-hat-pirates/former-members' },
+  { id: 'menu', path: '/', open: 'menu' },
   { id: 'location', path: '/location/karai-bari-island' },
   { id: 'organization', path: '/organization/international-philanthropy-federation' },
   { id: 'ship', path: '/ship/sleeping-white-horse-of-the-forest' },
@@ -115,9 +112,6 @@ async function main(): Promise<void> {
         const cookies: { name: string; value: string; url: string; }[] = [
           { name: 'web_locale', value: view.locale ?? 'fr', url: base },
         ];
-        if (view.banner !== true) {
-          cookies.push({ name: 'web_progress_seen', value: '1', url: base });
-        }
         if (view.chapter !== undefined) {
           cookies.push({
             name: 'web_progress',
@@ -132,7 +126,11 @@ async function main(): Promise<void> {
           await document.fonts.ready;
         });
         if (view.open === 'progress') {
-          await page.locator('button[aria-haspopup="dialog"]').first().click();
+          await page.locator('button.pos').click();
+        } else if (view.open === 'menu') {
+          // The rail folds into the menu under 1200 px; at 1280 it is on the page.
+          const toggle = page.locator('button.railbtn');
+          if (await toggle.isVisible()) await toggle.click();
         } else if (view.open === 'search') {
           await page.keyboard.press('Control+k');
           await page.keyboard.type('luf', { delay: 50 });

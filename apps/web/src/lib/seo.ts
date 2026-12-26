@@ -1,12 +1,11 @@
 /**
  * What search engines read on a public page (docs/SEO.md): the
  * canonical address, the meta description and the robots directive.
- * Pure functions over the view models the routes already load.
- *
- * The routes call these in their loaders (where the locale is known)
- * and hand the result to `head`.
+ * Pure functions over the view models the pages already build; each
+ * page hands the result to Next as its `generateMetadata`.
  */
-import type { EntityPageView, TypeListView } from '../api';
+import type { Metadata } from 'next';
+import type { EntityPageView, TypeListView } from '../../server/views';
 import { type Locale, t } from './chrome';
 
 /**
@@ -93,26 +92,13 @@ export function homeDescription(locale: Locale): string {
   return clipDescription(t(locale, 'seoHome'));
 }
 
-/** The `head` entries for a page's description, robots directive and canonical address. */
-export function seoHead(seo: PageSeo | undefined): {
-  readonly meta: readonly { readonly name: string; readonly content: string; }[];
-  readonly links: readonly { readonly rel: string; readonly href: string; }[];
-} {
-  if (seo === undefined) return { meta: [], links: [] };
+/** A page's metadata for Next: its title, description, canonical address and robots directive. */
+export function pageMetadata(title: string, seo: PageSeo | undefined): Metadata {
+  if (seo === undefined) return { title };
   return {
-    meta: [
-      { name: 'description', content: seo.description },
-      ...(seo.indexable ? [] : [{ name: 'robots', content: 'noindex, follow' }]),
-    ],
-    links: [{ rel: 'canonical', href: seo.canonical }],
+    title,
+    description: seo.description,
+    alternates: { canonical: seo.canonical },
+    ...(seo.indexable ? {} : { robots: { index: false, follow: true } }),
   };
-}
-
-/** A page's whole `head`: its title, then `seoHead`. */
-export function pageHead(title: string, seo: PageSeo | undefined): {
-  meta: ({ title: string; } | { name: string; content: string; })[];
-  links: { rel: string; href: string; }[];
-} {
-  const { meta, links } = seoHead(seo);
-  return { meta: [{ title }, ...meta], links: [...links] };
 }
