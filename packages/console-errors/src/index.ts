@@ -222,7 +222,7 @@ export async function consoleToken(
       const signed = await Promise.race([sign(), late(SIGN_TIMEOUT_MS)]);
       if (signed !== '') return signed;
     } catch (failure) {
-      const why = failure instanceof Error ? failure.name : 'unknown';
+      const why = failure instanceof Error ? `${failure.name} ${failure.message}` : 'unknown';
       process.stderr.write(`[console-errors] no signature: ${why}\n`);
     }
   }
