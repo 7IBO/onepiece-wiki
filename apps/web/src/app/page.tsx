@@ -114,7 +114,7 @@ export default async function HomePage(): Promise<ReactElement> {
                 {tf(locale, axis === 'manga' ? 'homeAtChapter' : 'homeAtEpisode', { n: at })}
               </h1>
               <p className='lead'>
-                {arc === null ? null : <>{tf(locale, 'homeArc', { arc: arc.name })}</>}
+                {arc === null ? null : <>{tf(locale, 'homeArc', { arc: arc.name })}{' '}</>}
                 {t(locale, 'homeStops')}
               </p>
             </>

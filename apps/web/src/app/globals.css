@@ -92,7 +92,7 @@ a.ch:hover { color: var(--color-fg); }
 
 /* ---------- Type ---------- */
 .h1 { font-stretch: 75%; font-weight: 700; font-size: 40px; line-height: 1.04; letter-spacing: -0.01em; text-wrap: balance; }
-.h2 { font-size: 22px; font-weight: 600; line-height: 1.3; letter-spacing: -0.01em; }
+.h2 { font-size: 22px; font-weight: 600; line-height: 1.3; letter-spacing: -0.01em; text-wrap: pretty; }
 .h3 { font-size: 17px; font-weight: 600; line-height: 1.35; }
 .lead { font-size: 17px; line-height: 1.6; color: var(--color-fg-2); max-width: 68ch; text-wrap: pretty; }
 .orig { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 12px; margin-top: 10px; font-size: 15px; color: var(--color-fg-3); }
@@ -153,7 +153,7 @@ a.ch:hover { color: var(--color-fg); }
 .sec:first-child { margin-top: 0; }
 .sech { display: flex; align-items: baseline; justify-content: space-between; gap: 8px 16px; flex-wrap: wrap; margin-bottom: 16px; }
 .sech p { font-size: 14px; color: var(--color-fg-3); }
-.sech a { display: inline-flex; align-items: center; min-height: 32px; font-size: 14px; color: var(--color-fg-2); }
+.sech a { display: inline-flex; align-items: center; min-height: 32px; font-size: 14px; color: var(--color-fg-2); transition: color var(--t1) var(--ease-out); }
 .sech a:hover { color: var(--color-fg); }
 .note { font-size: 14px; color: var(--color-fg-3); }
 .empty { padding: 24px 0; border-top: 1px solid var(--color-line); font-size: 15px; color: var(--color-fg-2); }
@@ -164,7 +164,7 @@ a.ch:hover { color: var(--color-fg); }
 .it.av { grid-template-columns: 44px minmax(0, 1fr) auto; grid-template-areas: "im n m" "im d m"; }
 .it > .th { grid-area: im; width: 44px; height: 44px; border-radius: var(--radius-md); overflow: hidden; background: var(--color-bg-3); }
 .it > .th img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 20%; }
-.it > .n { grid-area: n; min-width: 0; font-weight: 500; line-height: 22px; }
+.it > .n { grid-area: n; min-width: 0; font-weight: 500; line-height: 22px; text-wrap: pretty; }
 .it > .n a { text-decoration: underline; text-decoration-color: transparent; text-underline-offset: 3px; transition: text-decoration-color var(--t1) var(--ease-out); }
 .it > .n a::after { content: ''; position: absolute; inset: 0; }
 .it:hover > .n a { text-decoration-color: var(--ul); }
@@ -218,12 +218,12 @@ a[aria-current] .cnt { color: var(--color-fg); }
 .ibox dl > div:first-child { border-top: 0; }
 .ibox .pcap + dl > div:first-child { border-top: 0; }
 .ibox dt { font-size: 13px; line-height: 24px; color: var(--color-fg-3); }
-.ibox dd { min-width: 0; display: flex; flex-direction: column; align-items: flex-start; font-size: 15px; font-weight: 600; line-height: 24px; overflow-wrap: anywhere; }
+.ibox dd { min-width: 0; display: flex; flex-direction: column; align-items: flex-start; font-size: 15px; font-weight: 600; line-height: 24px; overflow-wrap: anywhere; text-wrap: pretty; }
 .ibox dd .when { font-size: 13px; font-weight: 400; line-height: 1.4; color: var(--color-fg-2); }
 .ibox dd .when .ch { color: inherit; }
 .ibox dd .multi { display: flex; flex-direction: column; }
 .ibox .ft { display: flex; align-items: center; gap: 4px 12px; flex-wrap: wrap; padding: 8px 14px; border-top: 1px solid var(--color-line); font-size: 13px; color: var(--color-fg-3); }
-.ibox .ft a { display: inline-flex; align-items: center; min-height: 32px; color: var(--color-fg-2); }
+.ibox .ft a { display: inline-flex; align-items: center; min-height: 32px; color: var(--color-fg-2); transition: color var(--t1) var(--ease-out); }
 .ibox .ft a:hover { color: var(--color-fg); }
 
 /* A value carries its record: dashed while it is still to verify; its details open on hover, focus or tap. */
@@ -285,7 +285,7 @@ a[aria-current] .cnt { color: var(--color-fg); }
 
 /* A reader with no position: one line that says so, with the way out */
 .posbar { display: flex; align-items: center; flex-wrap: wrap; gap: 12px 16px; margin-top: 24px; padding: 12px 12px 12px 16px; border-radius: var(--radius-xl); background: var(--color-bg-2); }
-.posbar p { flex: 1 1 320px; font-size: 14px; color: var(--color-fg-2); }
+.posbar p { flex: 1 1 320px; font-size: 14px; color: var(--color-fg-2); text-wrap: pretty; }
 .posbar p b { color: var(--color-fg); font-weight: 500; }
 .posbar .acts { display: flex; gap: 8px; }
 
@@ -356,7 +356,8 @@ a[aria-current] .cnt { color: var(--color-fg); }
   .brand { padding-left: 16px; }
   .desk { display: none !important; }
   .mob { display: inline-grid !important; }
-  .pos { height: 40px; }
+  .pos, .ibtn { height: 44px; }
+  .ibtn { width: 44px; }
   .main { padding: 24px 16px 64px; }
   .h1 { font-size: 32px; line-height: 1.08; }
   .h1.xl { font-size: 40px; line-height: 1.04; }
@@ -372,7 +373,11 @@ a[aria-current] .cnt { color: var(--color-fg); }
   .ibox dd { font-size: 16px; }
   .ibox dd a, .ibox dd .val, .crumb a, .sech a { position: relative; }
   .it > .m a::after { content: ''; position: absolute; left: -8px; right: -8px; top: 50%; height: 44px; transform: translateY(-50%); }
-  .ibox dd a::after, .ibox dd .val::after, .crumb a::after { content: ''; position: absolute; left: 0; right: 0; top: 50%; height: 44px; transform: translateY(-50%); }
+  .crumb a::after { content: ''; position: absolute; left: 0; right: 0; top: 50%; height: 44px; transform: translateY(-50%); }
+  /* A value and its date sit one above the other: each grows away from
+     the other, so a tap on the value opens its detail, never the chapter. */
+  .ibox dd > .ln::after, .ibox dd > .val::after { content: ''; position: absolute; left: 50%; width: max(100%, 44px); top: -10px; bottom: 0; transform: translateX(-50%); }
+  .ibox dd .when a::after { content: ''; position: absolute; left: 50%; width: max(100%, 44px); top: 0; bottom: -12px; transform: translateX(-50%); }
   .sech a { min-height: 44px; }
   .it { grid-template-areas: "n n" "d m"; align-items: baseline; min-height: 64px; column-gap: 12px; }
   .it.av { grid-template-areas: "im n n" "im d m"; }
@@ -388,6 +393,9 @@ a[aria-current] .cnt { color: var(--color-fg); }
   .posbar .btn { flex: 1; }
   .route .lab, .note, .tbl, .dpop, .crumb, .orig { font-size: 14px; }
   .credit { width: 36px; height: 36px; }
+  .credit::after { content: ''; position: absolute; inset: -4px; }
+  .ibox .ft a { min-height: 44px; }
+  .tbl th, .pager small, .nums a, .side a.ri .n, .msheet a.ri .n, .msheet .sg, .gallery figcaption { font-size: 14px; }
   .dpop { width: auto; max-width: calc(100vw - 32px); font-size: 14px; }
   .dpop .acts2 a { min-height: 44px; }
   .nums a { min-width: 48px; height: 44px; }
@@ -396,7 +404,7 @@ a[aria-current] .cnt { color: var(--color-fg); }
   .seg button, .inp { height: 44px; }
   .palette { top: 0; width: 100vw; max-height: 100vh; height: 100vh; border-radius: 0; border: 0; }
   .palette .opt { min-height: 56px; }
-  .palette .opt .d, .palette .opt .m, .palette .grp { font-size: 14px; }
+  .palette .opt .d, .palette .opt .m, .palette .grp, .palette .foot { font-size: 14px; }
 }
 @media (max-width: 359px) {
   .brand { padding-left: 12px; font-size: 19px; }
@@ -425,7 +433,7 @@ a[aria-current] .cnt { color: var(--color-fg); }
 .dd:hover { background: var(--color-hover); color: var(--color-fg); }
 .dd.on { background: var(--color-active); color: var(--color-fg); }
 .ddm { position: absolute; top: calc(100% + 6px); left: 0; z-index: 20; min-width: 220px; max-height: 360px; overflow-y: auto; padding: 4px; border-radius: var(--radius-lg); background: var(--color-bg-2); border: 1px solid var(--color-line-2); box-shadow: 0 8px 24px rgba(0, 0, 0, 0.5); }
-.ddm a { display: flex; justify-content: space-between; gap: 16px; align-items: center; min-height: 36px; padding: 0 10px; border-radius: var(--radius-md); font-size: 14px; color: var(--color-fg-2); }
+.ddm a { display: flex; justify-content: space-between; gap: 16px; align-items: center; min-height: 36px; padding: 0 10px; border-radius: var(--radius-md); font-size: 14px; color: var(--color-fg-2); transition: background-color var(--t1) var(--ease-out), color var(--t1) var(--ease-out); }
 .ddm a:hover { background: var(--color-hover); color: var(--color-fg); }
 .ddm a[aria-current] { color: var(--color-fg); background: var(--color-active); }
 .lsec { margin-top: 24px; }
