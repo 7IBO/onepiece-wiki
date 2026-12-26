@@ -43,7 +43,8 @@ budgets, backups, the values the kit marks `LOCAL`, dated gaps):
   and again at every push after. Reviewers are in `.claude/agents/`;
   `review-product` is still the socle's model, not yet rewritten with this
   app's criteria. The dashboard's `via-dashboard` pull requests merge by
-  their own workflow (`auto-merge-dashboard.yml`), not by a thread.
+  their own path (the moderation queue; `auto-merge-dashboard.yml`
+  enables nothing today, `docs/GITHUB_INTEGRATION.md`), not by a thread.
 - Marketing lives in 7IBO/marketing.
 
 ## Project mission

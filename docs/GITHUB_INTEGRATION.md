@@ -272,19 +272,25 @@ This keeps the inner loop fast.
 ## Auto-merge for trusted dashboard PRs
 
 The dashboard opens every edit as a labelled PR (`edit` + `via-dashboard`)
-authored by the GitHub App bot. The human contributor is recorded as
-`Co-authored-by` on every commit (see `packages/github-client/src/save-flow.ts`).
-
-To eliminate the "open dashboard → save → wait for someone to click
-Merge" friction for trusted maintainers, the workflow at
+authored by the GitHub App bot. The workflow at
 `.github/workflows/auto-merge-dashboard.yml` enables GitHub's native
-auto-merge (squash) on any dashboard PR whose co-author appears in the
-`AUTO_MERGE_ADMINS` repo secret.
+auto-merge (squash) on a dashboard PR when one of its commits carries a
+`Co-authored-by:` trailer whose login is in the `AUTO_MERGE_ADMINS` repo
+secret. GitHub then merges the PR the moment CI passes.
 
-Once auto-merge is enabled, GitHub merges the PR automatically the
-moment CI passes, so the maintainer's edit lands on `main` within ~30
-seconds of clicking Save in the dashboard, without ever leaving the
-dashboard.
+Today it enables nothing. Since ADR-016 the save flow
+(`packages/github-client/src/save-flow.ts`) writes no trailer: the human
+is named in the PR body only. The one commit that carries a trailer is
+the admin queue's image promotion (`apps/dashboard/server/admin-promote.ts`),
+and that flow merges the PR itself. Dashboard PRs are therefore merged
+from the moderation queue. Bringing auto-merge back needs a trust signal
+that the bot writes and a contributor cannot forge.
+
+The workflow, like `pr-area-label.yml`, listens to `pull_request` and
+skips forks. GitHub blocks `pull_request_target` by default in public
+repositories since 2026-12-02: from 2026-12-09 to 2026-12-26 the pull
+request events of both workflows failed at startup, while this one's
+`check_suite` and `workflow_run` events kept running.
 
 ### Setup
 
