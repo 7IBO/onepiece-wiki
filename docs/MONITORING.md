@@ -11,16 +11,18 @@ Two probes for the public site (home page and health), as for every
 public site of Thibault's, and one for the dashboard, which is a second
 site on its own domain. The home page probe can be created before this
 monitoring reaches production; the two health probes come after the
-merge, once their routes answer, or they would start red.
+merge, once their routes answer, or they would start red. None of the
+three exists today (the home page probe was deleted): the site is behind Vercel Authentication since
+2026-12-13, so a probe from outside would stay red until the site opens again.
 
 Settings of every probe: every 180 s, four regions (eu, us, as, au),
 confirmation 60 s, recovery 180 s, **timeout 30 s**, alert by e-mail.
 
-| Probe                                    | URL                                           | Passes when                      |
-| ---------------------------------------- | --------------------------------------------- | -------------------------------- |
-| OnePiece.wiki · page d'accueil (5382056) | `https://onepiece.wiki/`                      | the page holds `Latest releases` |
-| OnePiece.wiki · santé (site et base)     | `https://onepiece.wiki/api/health`            | the body holds `"ok":true`       |
-| OnePiece.wiki · dashboard                | `https://dashboard.one-piece.wiki/api/health` | the body holds `"ok":true`       |
+| Probe                                | URL                                          | Passes when                      |
+| ------------------------------------ | -------------------------------------------- | -------------------------------- |
+| OnePiece.wiki · page d'accueil       | `https://onepiece.wiki/`                     | the page holds `Latest releases` |
+| OnePiece.wiki · santé (site et base) | `https://onepiece.wiki/api/health`           | the body holds `"ok":true`       |
+| OnePiece.wiki · dashboard            | `https://dashboard.onepiece.wiki/api/health` | the body holds `"ok":true`       |
 
 The home page's keyword is `Latest releases`, not the title: the title is
 in the document shell and survives an error page, while the releases are
@@ -133,7 +135,7 @@ with nothing from it is a line of the console's « À traiter ».
 
 The proof that the tie works is one test error seen in the console's
 Erreurs: an admin of the dashboard sends it with
-`POST https://dashboard.one-piece.wiki/api/admin/console-test` while
+`POST https://dashboard.onepiece.wiki/api/admin/console-test` while
 signed in (it answers `{"sent":true}` when the console took it; a second
 try within the minute is held back).
 
