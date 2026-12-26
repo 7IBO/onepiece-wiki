@@ -139,6 +139,15 @@ describe('parseAdaptedEpisodes', () => {
       ),
     ).toEqual([517, 518]);
   });
+
+  it('keeps a series episode whatever page range or note follows it', () => {
+    expect(parseAdaptedEpisodes('Episode 12 (pp. 1-3) Episode 13 ( p. 4) Episode 14 (recap)'))
+      .toEqual([
+        12,
+        13,
+        14,
+      ]);
+  });
 });
 
 describe('stripFurigana', () => {
