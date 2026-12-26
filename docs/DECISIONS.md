@@ -8444,6 +8444,43 @@ Thibault would otherwise make and paste on two sides.
 - A hang throws nothing: only the probes' 30 s timeout sees it.
 - Full detail in `/docs/MONITORING.md`.
 
+## ADR-139: Only a merge with a migration waits for Thibault
+
+**Date**: 2026-12-26
+
+**Context**: `CLAUDE.md` held every merge for Thibault's written word,
+since Vercel deploys `main` at each push. On 2026-12-18 he gave all his
+apps a standing go for merges without a migration, and this project's
+instructions say the same. The repository still said otherwise, and it
+wins over the shared rules, so reviewed, green pull requests kept waiting.
+
+**Options**:
+
+- A: Keep every merge waiting.
+- B: Only a merge with a migration waits.
+- C: B, plus a merge that touches the deploy config.
+
+**Choice**: B, by Thibault (2026-12-26).
+
+**Rationale**: a revert undoes a merge without a migration. A migration
+rewrites the corpus in bulk, and later edits build on the new shape, so
+undoing it is a second migration. C was not asked for: a revert undoes a
+bad deploy config too, once production is checked right after the merge
+(pull requests get no preview deployment).
+
+**Consequences**:
+
+- A thread merges on its own once CI is green on the last commit and two
+  independent reviews are answered in the pull request.
+- The wiki has no production database, so `docs/regles.md` says what a
+  migration is here: a script of `/data/migrations/`, a breaking schema
+  change, an id rename or an import that overwrites. This reading is
+  Claude's; Thibault can reopen it.
+- The go covers the deploy alone. A bulk deletion, a spend, a publication,
+  accounts and keys still wait, even inside a merge.
+- `via-dashboard` and `import` pull requests keep their own path (the
+  auto-merge workflow for trusted admins, the moderation queue otherwise).
+
 ## Template for new entries
 
 ```

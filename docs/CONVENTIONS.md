@@ -404,10 +404,11 @@ description.
 
 ### Review
 
-- ≥1 approver for regular PRs
-- ≥2 approvers for `schema-breaking` PRs
-- Every merge to `main` is deployed by Vercel, so a thread merges only on
-  Thibault's written word, docs included (CLAUDE.md, « Working here »)
+- Two independent reviews, answered in the PR's Reviews section
+- Every merge to `main` is deployed by Vercel, docs included. A thread
+  merges on its own once CI is green on the last commit and the reviews
+  are answered; a merge with a migration, breaking schema changes included,
+  waits for Thibault's written word (`docs/regles.md`)
 
 ## Linting
 

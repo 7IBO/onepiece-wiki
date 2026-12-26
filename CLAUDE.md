@@ -15,15 +15,19 @@ them is copied here; this file wins where it says more. What stays
 specific is below, and in `docs/regles.md` (what waits for Thibault,
 budgets, backups, the values the kit marks `LOCAL`, dated gaps):
 
-- **A merge is a production release.** Vercel builds `main` at every push,
-  so merging waits for Thibault's written word in the thread. Deploy config
-  (`vercel.json`, the nitro preset) cannot be verified locally: say so in
-  the PR.
+- **A merge is a production release.** Vercel builds `main` at every push.
+  A thread merges on its own once CI is green on the last commit and two
+  independent reviews are answered in the PR; **a merge with a migration
+  waits for Thibault's written word in the thread** (ADR-139). This covers
+  the deploy alone: anything else in the PR that waits for him still does.
+  `docs/regles.md` says what counts as a migration, and which pull
+  requests a thread leaves to the dashboard. Deploy config (`vercel.json`,
+  the nitro preset) cannot be verified locally: say so in the PR.
 - **Decide what can be undone, and keep going.** A choice that can be
   undone (a plan, a reading of the task, an architectural option, a
   refactor) is settled by Claude, logged as an ADR in `/docs/DECISIONS.md`
   when it is architectural, and carried out, with no question. These wait
-  for Thibault's written word: the merge, a bulk deletion, a spend,
+  for Thibault's written word: a merge with a migration, a bulk deletion, a spend,
   accounts and keys, anything published or sent outside the project,
   archiving or folding, and the board of a new page or a new design
   direction, approved before it is coded (`docs/VISION.md`,
@@ -191,7 +195,8 @@ A task is done when all of the following are true:
    CI now runs this too. **Deploy config (`vercel.json`, nitro preset,
    `NITRO_PRESET`) cannot be verified locally**: those changes only
    prove out on the platform, so say so in the PR and never
-   merge them blind (lesson from #23: a `vercel.json` `buildCommand`
+   merge them blind: check production right after the merge, with the
+   revert ready (`docs/regles.md`; lesson from #23: a `vercel.json` `buildCommand`
    change passed every local check but broke the Vercel deployment).
 8. Documentation updated (relevant `/docs/*.md` files)
 9. CHANGELOG or DECISIONS.md updated if architectural

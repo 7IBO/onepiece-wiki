@@ -222,7 +222,7 @@ Claude Code, when used to maintain the data repo, opens PRs the same way:
 - Through the GitHub App credentials (when running in CI)
 - Or through a separate Personal Access Token (when running locally)
 - Always with the `bot:claude-code` label
-- Always with a human reviewer required before merge
+- Merged under the rule of `docs/regles.md`
 
 ## Webhook handling
 

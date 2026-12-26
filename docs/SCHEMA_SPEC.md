@@ -673,7 +673,7 @@ All breaking changes:
    permanente (54 entités sur 61 « en retard »). Le vrai garde-fou d'un
    changement cassant est l'étape 2 + `check:compat`, pas l'entier.
 2. Provide a migration script in `/data/migrations/`
-3. Are reviewed by ≥2 admins
+3. Wait for Thibault's written word before the merge (`docs/regles.md`)
 4. Are labeled `schema-breaking` on the PR
 
 This is enforced by the **`check:compat` schema lockfile** (ADR-042):

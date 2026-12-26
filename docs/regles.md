@@ -1,6 +1,6 @@
 # Rules memo: what is OnePiece.wiki's own
 
-Written on 2026-12-09, gaps read again on 2026-12-10. The rules shared by all of Thibault's
+Written on 2026-12-09, gaps read again on 2026-12-10, merges on 2026-12-26. The rules shared by all of Thibault's
 apps are not copied here: they come with the common kit, a plugin of his
 Claude account (its floor at the start of each thread, `socle:rules` for a
 topic, `socle:traps` for the tools; without the kit, 7IBO/socle `code/`).
@@ -10,12 +10,16 @@ here.
 
 ## What waits for Thibault here
 
-- **A merge to `main`**: Vercel builds `main` at every push, so a merge is
-  a production release. Exception: the dashboard's `via-dashboard` pull
-  requests, merged by `auto-merge-dashboard.yml`.
-- **Deploy config** (`vercel.json`, the nitro preset, `NITRO_PRESET`):
-  cannot be verified locally, said in the pull request, never merged
-  blind.
+- **A merge with a migration**. There is no production database: a
+  migration here rewrites the JSON of `/data`, and the merge puts the
+  result online. It is a pull request that does one of these, with a
+  script or by hand (settled on 2026-12-26, Thibault can reopen it):
+  - adds or changes a script in `/data/migrations/`, or its
+    `applied.json`;
+  - makes a schema change that `bun run check:compat` reports as
+    breaking (examples in `docs/SCHEMA_SPEC.md`, « Breaking changes »);
+  - renames entity ids, or runs an import with `overwrite`. This holds
+    whatever label the pull request carries.
 - **The R2 bucket** (images, `docs/IMAGES.md`): it is production storage.
   `bun run setup:r2-cors`, a bulk upload or a deletion there waits.
 - **Turning on a scheduled workflow**: `fandom-sync.yml` keeps its
@@ -24,11 +28,29 @@ here.
 - **The board of a new page or a new design direction**, approved before
   it is coded (`docs/VISION.md`, `docs/DESIGN_PLAN.md`).
 
+## Merges that do not wait
+
+Vercel builds `main` at every push, so every merge is a production
+release. Without a migration, a thread merges on its own (ADR-139) once
+CI is green on the last commit and two independent reviews are answered
+in the pull request. That covers the deploy alone: whatever else the
+merge carries from the list above, or from the kit's (a legal text, a
+publication, a spend, a bulk deletion), still waits.
+
+- **Deploy config** (`vercel.json`, the nitro preset, `NITRO_PRESET`)
+  cannot be verified locally, and pull requests get no preview
+  deployment. The pull request says so; the thread checks both sites in
+  production right after the merge, and reverts at once if one fails.
+- **Pull requests labelled `via-dashboard` or `import`** keep their own
+  path: `auto-merge-dashboard.yml`, or an admin in the moderation queue
+  (ADR-079). A thread does not merge them. The queue lists
+  `via-dashboard` only, so an import opened by hand carries both labels;
+  a thread never puts `via-dashboard` on anything else.
+
 ## Budgets and quotas
 
 - **GitHub Actions**: the repository is public, its minutes are free. CI
-  runs on ready pull requests only (`ci.yml`), React Doctor in a second
-  job (`react-doctor.yml`).
+  runs on ready pull requests only (`ci.yml`).
 - **Vercel**: Thibault's Pro plan is shared by every app, with **100
   deployments per rolling 24 hours for the whole account**. Each push to
   `main` counts as one.
