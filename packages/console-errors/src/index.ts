@@ -11,7 +11,7 @@
  * (`waitUntil`). See /docs/MONITORING.md.
  */
 import { waitUntil } from '@vercel/functions';
-import { getVercelOidcToken } from '@vercel/oidc';
+import { exchangeVercelOidcToken, getContext, getVercelOidcToken } from '@vercel/oidc';
 import { z } from 'zod';
 
 export const CONSOLE_ERRORS_URL = 'https://console.7ibo.dev/api/ingest/errors';
@@ -22,8 +22,11 @@ export const CONSOLE_AUDIENCE = 'https://console.7ibo.dev';
 /** The console's rule: 2.5 seconds, no retry, a given error once a minute. */
 const TIMEOUT_MS = 2_500;
 const ONCE_PER_MS = 60_000;
-/** Vercel's exchange for a signed token takes at most this part of the 2.5 seconds. */
-const SIGN_TIMEOUT_MS = 1_000;
+/**
+ * Vercel's exchange for a signed token takes at most this part of the 2.5
+ * seconds: a cold function needed more than one second in production.
+ */
+const SIGN_TIMEOUT_MS = 2_000;
 /** A failed ping is tried again an hour later, not a day. */
 const PING_RETRY_MS = 60 * 60 * 1_000;
 /** A sign of life at the first request, then once a day. */
@@ -191,13 +194,41 @@ const reported = new WeakSet<object>();
 
 /** What is left of the 2.5 seconds once the token is known. */
 function remaining(startedAt: number): number {
-  return Math.max(1, TIMEOUT_MS - (performance.now() - startedAt));
+  // Node's AbortSignal.timeout takes whole milliseconds only.
+  return Math.max(1, Math.floor(TIMEOUT_MS - (performance.now() - startedAt)));
 }
 
 /** Asks Vercel for a token signed for the console's audience. */
 export type Signer = () => Promise<string>;
 
-const signWithVercel: Signer = () => getVercelOidcToken({ audience: CONSOLE_AUDIENCE });
+/** The OIDC token Vercel put on the last request this process served. */
+let requestToken: string | null = null;
+
+/**
+ * Keeps the `x-vercel-oidc-token` header of a request. Under the Bun
+ * runtime Vercel gives no request context, so `@vercel/oidc` cannot find
+ * the header on its own; the app hands it over on each request.
+ */
+export function rememberOidcToken(headers: Headers): void {
+  const token = headers.get('x-vercel-oidc-token');
+  if (token !== null && token !== '') requestToken = token;
+}
+
+const signWithVercel: Signer = () => {
+  const own = getContext().headers?.['x-vercel-oidc-token'] ?? process.env['VERCEL_OIDC_TOKEN'];
+  if ((own === undefined || own === '') && requestToken !== null) {
+    return exchangeVercelOidcToken({ token: requestToken, audience: CONSOLE_AUDIENCE });
+  }
+  return getVercelOidcToken({ audience: CONSOLE_AUDIENCE });
+};
+
+/**
+ * A failure's message on one log line, capped, with anything shaped like
+ * a JWT masked: off Vercel the CLI's answer can land in it.
+ */
+function oneLine(message: string): string {
+  return message.replace(/eyJ[\w-]+\.[\w-]+\.[\w-]*/g, '[jwt]').replace(/\s+/g, ' ').slice(0, 300);
+}
 
 function late(ms: number): Promise<never> {
   return new Promise((_, reject) => {
@@ -222,7 +253,9 @@ export async function consoleToken(
       const signed = await Promise.race([sign(), late(SIGN_TIMEOUT_MS)]);
       if (signed !== '') return signed;
     } catch (failure) {
-      const why = failure instanceof Error ? failure.name : 'unknown';
+      const why = failure instanceof Error
+        ? `${failure.name} ${oneLine(failure.message)}`
+        : 'unknown';
       process.stderr.write(`[console-errors] no signature: ${why}\n`);
     }
   }
