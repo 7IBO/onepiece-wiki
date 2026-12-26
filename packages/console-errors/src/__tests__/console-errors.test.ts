@@ -204,10 +204,12 @@ describe('consoleToken', () => {
 
   test('logs why the signature failed, not only its kind', async () => {
     const refused = async (): Promise<string> => {
-      throw new Error('Failed to exchange token: audience not allowed');
+      throw new Error(
+        'Failed to exchange token: audience not allowed\n  for eyJhbGc.eyJzdWIi.c2ln',
+      );
     };
     const lines: string[] = [];
-    const write = process.stderr.write.bind(process.stderr);
+    const write = process.stderr.write;
     process.stderr.write = ((line: string): boolean => {
       lines.push(line);
       return true;
@@ -217,8 +219,8 @@ describe('consoleToken', () => {
     } finally {
       process.stderr.write = write;
     }
-    expect(lines.join('')).toContain(
-      'no signature: Error Failed to exchange token: audience not allowed',
+    expect(lines.join('')).toBe(
+      '[console-errors] no signature: Error Failed to exchange token: audience not allowed for [jwt]\n',
     );
   });
 

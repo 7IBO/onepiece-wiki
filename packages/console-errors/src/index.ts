@@ -199,6 +199,14 @@ export type Signer = () => Promise<string>;
 
 const signWithVercel: Signer = () => getVercelOidcToken({ audience: CONSOLE_AUDIENCE });
 
+/**
+ * A failure's message on one log line, capped, with anything shaped like
+ * a JWT masked: off Vercel the CLI's answer can land in it.
+ */
+function oneLine(message: string): string {
+  return message.replace(/eyJ[\w-]+\.[\w-]+\.[\w-]*/g, '[jwt]').replace(/\s+/g, ' ').slice(0, 300);
+}
+
 function late(ms: number): Promise<never> {
   return new Promise((_, reject) => {
     setTimeout(() => reject(new Error('timeout')), ms).unref?.();
@@ -222,7 +230,9 @@ export async function consoleToken(
       const signed = await Promise.race([sign(), late(SIGN_TIMEOUT_MS)]);
       if (signed !== '') return signed;
     } catch (failure) {
-      const why = failure instanceof Error ? `${failure.name} ${failure.message}` : 'unknown';
+      const why = failure instanceof Error
+        ? `${failure.name} ${oneLine(failure.message)}`
+        : 'unknown';
       process.stderr.write(`[console-errors] no signature: ${why}\n`);
     }
   }
