@@ -267,6 +267,32 @@ describe('decisions', () => {
     });
   });
 
+  it('writes a kept entry once, as stored, when the import brings it back changed', () => {
+    const stored = {
+      properties: {
+        bounty: [{ value: 16000000, since: 'manga-chapter:432', epistemic_status: 'false' }],
+        name: [{ value_key: 'character.anne.name.ann', name_type: 'alias' }],
+      },
+    };
+    const incoming = {
+      properties: {
+        bounty: [
+          { value: 16000000, since: ['manga-chapter:432'], epistemic_status: 'confirmed' },
+          { value: 66000000, since: 'manga-chapter:1053' },
+        ],
+        name: [{ value_key: 'character.anne.name.ann', name_type: 'common' }],
+      },
+    };
+    const kept = decide([
+      { verdict: 'keep', property: 'bounty', value: 16000000, since: 'manga-chapter:432' },
+      { verdict: 'keep', property: 'name', value: 'character.anne.name.ann' },
+    ]);
+    expect(applyDecisions(incoming, stored, kept).properties).toEqual({
+      bounty: [stored.properties.bounty[0], incoming.properties.bounty[1]],
+      name: stored.properties.name,
+    });
+  });
+
   it('keeps a single kept value as stored, whatever comes in', () => {
     const one = { properties: { status: { value: 'alive', since: 'manga-chapter:1' } } };
     const kept = decide([{ verdict: 'keep', property: 'status', value: 'alive' }]);

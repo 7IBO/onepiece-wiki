@@ -75,11 +75,21 @@ function asEntry(value: unknown): Entry {
   return isEntry(value) ? value : { value };
 }
 
+/** An entry's value and `since`, a `since` of one source written either
+ *  as a string or as a list: what makes two entries the same entry. */
+function slot(value: unknown): string {
+  const entry = asEntry(value);
+  const since = entry['since'];
+  const sources = Array.isArray(since) ? [...since].sort() : since === undefined ? [] : [since];
+  return `${canonicalJson(entryValue(entry))}@${canonicalJson(sources)}`;
+}
+
 /**
  * One property's incoming value under its decisions. A `reject` drops
  * the entries it names. A `keep` drops nothing: in a list, the kept
- * stored entry is put back if the incoming list lost it; a single value
- * kept stays as stored. A list keeps each sibling entry, whatever its
+ * stored entry replaces the incoming entry with its value and `since`,
+ * or is put back if the incoming list lost it; a single value kept
+ * stays as stored. A list keeps each sibling entry, whatever its
  * `since`: a keep protects one entry, it never decides the others (a
  * contradiction is settled by a keep on one side and a reject on the
  * other). `undefined` means: write nothing for it.
@@ -101,11 +111,20 @@ function decideProperty(
     if (stored !== undefined && !Array.isArray(stored) && kept(stored)) return stored;
     return rejected(incoming) ? undefined : incoming;
   }
-  const result = incoming.filter((value) => !rejected(value));
+  let result = incoming.filter((value) => !rejected(value));
   const storedValues = Array.isArray(stored) ? stored : [];
-  for (const value of storedValues) {
-    if (!kept(value)) continue;
-    if (!result.some((v) => canonicalJson(v) === canonicalJson(value))) result.push(value);
+  for (const keptValue of storedValues) {
+    if (!kept(keptValue)) continue;
+    // The incoming entry with the kept value at the kept `since` is the
+    // same entry, perhaps with other qualifiers: the stored one replaces
+    // it, so the list never holds the entry twice.
+    const same = slot(keptValue);
+    const at = result.findIndex((v) => slot(v) === same);
+    if (at === -1) result.push(keptValue);
+    else {
+      result = [...result.slice(0, at), keptValue, ...result.slice(at + 1)]
+        .filter((v, i) => i <= at || slot(v) !== same);
+    }
   }
   return result.length === 0 ? undefined : result;
 }

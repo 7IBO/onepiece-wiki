@@ -1120,15 +1120,17 @@ as two confirmations.
 `/data/universes/<u>/decisions/<type>/<slug>.json` records what a human
 settled about one entity, once:
 
-| `verdict`  | Subject                                                   | What an import does                                     |
-| ---------- | --------------------------------------------------------- | ------------------------------------------------------- |
-| `keep`     | a property value (optionally at a `since`), or a relation | puts the stored entry back if the incoming file lost it |
-| `reject`   | a property value (optionally at a `since`), or a relation | never writes it                                         |
-| `distinct` | another entity                                            | never proposes merging the two                          |
+| `verdict`  | Subject                                                   | What an import does                                       |
+| ---------- | --------------------------------------------------------- | --------------------------------------------------------- |
+| `keep`     | a property value (optionally at a `since`), or a relation | writes the stored entry, whatever the incoming file holds |
+| `reject`   | a property value (optionally at a `since`), or a relation | never writes it                                           |
+| `distinct` | another entity                                            | never proposes merging the two                            |
 
 A `keep` protects one entry and decides nothing about its siblings: the
-other entries of a list stay, whatever their `since`. A single value
-that is kept stays as stored. A contradiction is settled by two
+other entries of a list stay, whatever their `since`. The kept entry is
+written as stored: it replaces an incoming entry with the same value and
+`since` (the same entry with other qualifiers), and is put back if the
+incoming list lost it. A single value that is kept stays as stored. A contradiction is settled by two
 decisions, a `keep` on the side chosen and a `reject` on the other. A
 value is matched by its `value_key` when translated, else its `value`.
 
@@ -1136,9 +1138,11 @@ Each decision carries `decided_on` (a date) and a `reason`. An import,
 the daily sync and the review queue read the file before writing: a
 decision is never undone by a machine, only by another decision. An
 import checks every decisions file before it fetches anything.
-`check:review` refuses a decision whose ids resolve to nothing, a
-`keep` that matches nothing the entity holds, and an entity declared
-distinct from itself. A migration that renames an id or a vocabulary
+`check:review` refuses a decision whose ids resolve to nothing, a value
+that is not of its property's type (a number written as text, a name
+instead of its key), a `keep` that matches nothing the entity holds, an
+entry or link both kept and rejected, and an entity declared distinct
+from itself. A migration that renames an id or a vocabulary
 value rewrites the decisions that name it, like the entities.
 
 ### Review queue
@@ -1152,12 +1156,13 @@ replaces the older. Each item has:
   something that waits for a decision) or `proposed` (a correction, a
   merge, a new link);
 - a `kind`, the `current` and `proposed` values, the `since` it is about
-  (for a merge, `proposed` is the other entity's id);
+  (for a merge, `proposed` is the other entity's id; for a recent spoiler
+  or an unreleased unit, `since` may name a unit not imported yet);
 - its `evidence`: for each external source, the `url`, the `revision`
   read, what the source `says` as a value of ours, and `read_at`.
 
 No words of a source are kept (ADR-107): evidence points at the page,
-it never quotes it. A comparison source gives its page alone, without
+it never quotes it, and `says` must be a value of the item's property. A comparison source gives its page alone, without
 `says`, and an item that only a comparison source supports proposes no
 value: it tells the human where to look.
 
@@ -1169,9 +1174,10 @@ disagreement, the decisions that settle it; rejecting it writes a
 
 ### What enters the queue without blocking CI
 
-`bun run check:review` blocks on a malformed file, an unknown id, a
-decision that matches nothing, content kept from a comparison source and
-a provenance outside the list. It reports, without blocking, the
+`bun run check:review` blocks on a malformed or misplaced file, an
+unknown id, a value of the wrong type, a decision that matches nothing
+or contradicts another, content kept from a comparison source and a
+provenance outside the list. It reports, without blocking, the
 candidates the daily sync turns into queue items:
 
 - possible duplicates: two entities of one type with the same normalized

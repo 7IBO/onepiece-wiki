@@ -8525,19 +8525,20 @@ only a disagreement enters the queue, with its link.
 - `decisions/<type>/<slug>.json`: `keep`, `reject` and `distinct`
   verdicts, each dated with a reason. `mergeEntity` in
   `@onepiece-wiki/importers` applies them: an import never writes a
-  rejected value or link, and puts back a kept one it lost. A `keep`
+  rejected value or link, and writes a kept one as stored. A `keep`
   never drops a sibling entry: a contradiction is settled by a `keep`
   and a `reject`. An import reads every decisions file before its first
   fetch.
 - `review-queue/<type>/<slug>.json`: one item per subject, the newest
   replacing the older, ranked flagged first, then recent spoiler, then
   appearances, then age. Evidence keeps a page, its revision and what it
-  states as a value of ours, never a source's words: ADR-107 rules 1 and
-  2 hold for the queue too. A comparison source gives its page alone.
-- `bun run check:review` runs in CI. It blocks a malformed file, an id,
-  property or `since` that resolves to nothing, a `keep` that matches
-  nothing stored, content kept from a comparison source, and a reference
-  URL outside the list. Duplicates, names with a parenthesis and values
+  states as a value of its property, never a source's words: ADR-107
+  rules 1 and 2 hold for the queue too. A comparison source gives its page alone.
+- `bun run check:review` runs in CI. It blocks a malformed or misplaced
+  file, an id, property or `since` that resolves to nothing, a value of
+  the wrong type, a `keep` that matches nothing stored, an entry both
+  kept and rejected, content kept from a comparison source, and a
+  reference URL outside the list. Duplicates, names with a parenthesis and values
   dated before the first appearance are reported as queue candidates
   without blocking: on 2026-12-26 the corpus had 66 such names and 19
   such values, and appearances covered only 336 entities, so a blocking

@@ -17,11 +17,13 @@ import {
   type QueueItem,
   type ReviewSubject,
   sourceOfUrl,
+  SPOILER_QUEUE_KINDS,
 } from '@onepiece-wiki/schemas';
 import { join } from 'node:path';
 import type { z } from 'zod';
 import { type DataSource, fsDataSource } from './data-source.ts';
 import type { LoadedEntity } from './entity-loader.ts';
+import { I18nKeyString, valueSchemaFor } from './entity-schema.ts';
 import type { ValidatedCatalogue } from './meta-validator.ts';
 import { UNIVERSES_DIR } from './paths.ts';
 
@@ -36,6 +38,8 @@ export type ReviewFinding = {
     | 'REVIEW_EVIDENCE_SOURCE'
     | 'REVIEW_COMPARISON_CONTENT'
     | 'REVIEW_DECISION_UNMATCHED'
+    | 'REVIEW_DECISION_CONFLICT'
+    | 'REVIEW_VALUE_INVALID'
     | 'PROVENANCE_NOT_ALLOWED';
   readonly path: string;
   readonly message: string;
@@ -81,7 +85,15 @@ async function loadPerEntity<T extends { readonly entity: string; }>(
   findings: ReviewFinding[],
 ): Promise<Map<string, T & { readonly path: string; }>> {
   const result = new Map<string, T & { readonly path: string; }>();
+  // A file anywhere else would protect nothing, and say nothing.
+  const misplaced = (path: string): void => {
+    findings.push({ code: 'REVIEW_FILE_MISPLACED', path, message: 'not at <type>/<slug>.json' });
+  };
+  for (const path of await source.listJsonFiles(dir)) misplaced(path);
   for (const type of await source.listSubdirectories(dir)) {
+    for (const nested of await source.listSubdirectories(join(dir, type))) {
+      misplaced(join(dir, type, nested));
+    }
     for (const path of await source.listJsonFiles(join(dir, type))) {
       const raw = await readJson(source, path, findings);
       if (raw === undefined) continue;
@@ -242,12 +254,67 @@ function keptIsStored(entity: LoadedEntity | undefined, d: Decision): boolean {
   return entries.some((entry) => entryIsKept(d.property, entry, [d]));
 }
 
+/** What a value of `property` must be: its key when translated. */
+function valueSchema(ctx: Context, property: string): z.ZodTypeAny | undefined {
+  const type = ctx.catalogue.propertyTypes.get(property);
+  if (type === undefined) return undefined;
+  if (type.localizable) return I18nKeyString;
+  return valueSchemaFor(type.value_type, type.value_constraints, ctx.catalogue.vocabularies);
+}
+
+/** A value written for `property` has its type: a number written as
+ *  text, or a displayed name instead of its key, would match nothing. */
+function checkValue(
+  ctx: Context,
+  path: string,
+  property: string,
+  value: unknown,
+  what: string,
+): void {
+  if (value === undefined) return;
+  const schema = valueSchema(ctx, property);
+  if (schema === undefined || schema.safeParse(value).success) return;
+  ctx.findings.push({
+    code: 'REVIEW_VALUE_INVALID',
+    path,
+    message: `${what} ${JSON.stringify(value)} is not a value of ${property}`,
+  });
+}
+
+/** The same entry, or the same link, kept and rejected at once. */
+function checkConflicts(ctx: Context, file: DecisionFile & { readonly path: string; }): void {
+  const subject = (d: Decision): string | undefined => {
+    if ('property' in d) return `${d.property} ${JSON.stringify(d.value)} ${d.since ?? ''}`;
+    if ('relation' in d) return `${d.relation} ${d.target}`;
+    return undefined;
+  };
+  const verdicts = new Map<string, Set<string>>();
+  for (const d of file.decisions) {
+    const key = subject(d);
+    if (key === undefined) continue;
+    const seen = verdicts.get(key) ?? new Set<string>();
+    seen.add(d.verdict);
+    verdicts.set(key, seen);
+  }
+  for (const [key, seen] of verdicts) {
+    if (seen.size < 2) continue;
+    ctx.findings.push({
+      code: 'REVIEW_DECISION_CONFLICT',
+      path: file.path,
+      message: `${key.trim()} is both kept and rejected`,
+    });
+  }
+}
+
 function checkDecision(
   ctx: Context,
   file: DecisionFile & { readonly path: string; },
   d: Decision,
 ): void {
-  if ('property' in d) checkProperty(ctx, file.path, d.property);
+  if ('property' in d) {
+    checkProperty(ctx, file.path, d.property);
+    checkValue(ctx, file.path, d.property, d.value, `${d.verdict} value`);
+  }
   if ('relation' in d) checkSubject(ctx, file.path, { relation: d.relation, target: d.target });
   if ('since' in d && d.since !== undefined) checkEntity(ctx, file.path, d.since);
   if ('other' in d) {
@@ -279,7 +346,10 @@ function checkEvidence(
   sources: readonly ExternalSource[],
 ): void {
   let provenance = 0;
+  let comparison = 0;
+  const property = 'property' in item.subject ? item.subject.property : undefined;
   for (const evidence of item.evidence) {
+    if (property !== undefined) checkValue(ctx, path, property, evidence.says, 'evidence says');
     const listed = sourceOfUrl(evidence.url, sources);
     if (listed?.id !== evidence.source) {
       ctx.findings.push({
@@ -291,7 +361,8 @@ function checkEvidence(
       continue;
     }
     if (listed.use === 'provenance') provenance += 1;
-    else if (evidence.says !== undefined) {
+    else comparison += 1;
+    if (listed.use === 'comparison' && evidence.says !== undefined) {
       ctx.findings.push({
         code: 'REVIEW_COMPARISON_CONTENT',
         path,
@@ -299,7 +370,7 @@ function checkEvidence(
       });
     }
   }
-  if (provenance === 0 && item.proposed !== undefined && item.kind !== 'merge') {
+  if (provenance === 0 && comparison > 0 && item.proposed !== undefined && item.kind !== 'merge') {
     ctx.findings.push({
       code: 'REVIEW_COMPARISON_CONTENT',
       path,
@@ -315,7 +386,15 @@ function checkItem(
   sources: readonly ExternalSource[],
 ): void {
   checkSubject(ctx, path, item.subject);
-  if (item.since !== undefined) checkEntity(ctx, path, item.since);
+  // A recent spoiler or an unreleased unit is about a unit the corpus
+  // does not hold yet: its `since` names what is coming.
+  if (item.since !== undefined && !SPOILER_QUEUE_KINDS.includes(item.kind)) {
+    checkEntity(ctx, path, item.since);
+  }
+  if ('property' in item.subject) {
+    checkValue(ctx, path, item.subject.property, item.current, 'current value');
+    checkValue(ctx, path, item.subject.property, item.proposed, 'proposed value');
+  }
   if (item.kind === 'merge') {
     if (typeof item.proposed === 'string') checkEntity(ctx, path, item.proposed);
     else {
@@ -342,6 +421,7 @@ export function checkReviewFiles(
   for (const file of files.decisions.values()) {
     checkEntity(ctx, file.path, file.entity);
     for (const d of file.decisions) checkDecision(ctx, file, d);
+    checkConflicts(ctx, file);
   }
   for (const file of files.queue.values()) {
     checkEntity(ctx, file.path, file.entity);

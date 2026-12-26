@@ -245,6 +245,7 @@ describe('check:review, blocking', () => {
       `${f.code} ${f.path.startsWith(root) ? f.path.slice(root.length + 1) : f.path} ${f.message}`
     );
     expect(found).toEqual([
+      'REVIEW_VALUE_INVALID decisions/character/nami.json keep value "16000000" is not a value of bounty',
       'REVIEW_DECISION_UNMATCHED decisions/character/nami.json keep on bounty matches nothing the entity holds',
       'REVIEW_UNKNOWN_ENTITY decisions/character/nami.json no entity "manga-chapter:99999"',
       'REVIEW_DECISION_UNMATCHED decisions/character/nami.json "character:nami" is declared distinct from itself',
@@ -279,7 +280,7 @@ describe('check:review, blocking', () => {
           entity: 'character:nami',
           items: [
             queueItem({ property: 'bounty' }, 66000000, [{ ...fandom, says: 66000000 }, copy]),
-            queueItem({ property: 'name' }, undefined, [{ ...copy, says: 'Nami' }]),
+            queueItem({ property: 'name' }, undefined, [{ ...copy, says: 'character.nami.name' }]),
             queueItem({ relation: 'member-of', target: 'crew:straw-hats' }, 1, [copy]),
           ],
         },
@@ -293,6 +294,68 @@ describe('check:review, blocking', () => {
       'REVIEW_COMPARISON_CONTENT evidence of "onepieceapi" carries what it says: keep the page alone',
       'REVIEW_COMPARISON_CONTENT a contradiction item proposes a value no provenance source states',
     ]);
+  });
+
+  it('refuses a value of the wrong type, a conflict and a file out of place', async () => {
+    const settled = { decided_on: '2026-12-26', reason: 'r' };
+    const at = { read_at: '2026-12-26T06:17:00Z', created_at: '2026-12-26T06:20:00Z' };
+    const { files, findings } = await loadReviewFiles(
+      'test-universe',
+      memory({
+        [`${root}/external-sources.json`]: sources,
+        [`${root}/decisions/nami.json`]: { entity: 'character:nami', decisions: [] },
+        [`${root}/decisions/character/old/nami.json`]: { entity: 'character:nami', decisions: [] },
+        [`${root}/decisions/character/nami.json`]: {
+          entity: 'character:nami',
+          decisions: [
+            { verdict: 'reject', property: 'bounty', value: '3000000000', ...settled },
+            { verdict: 'reject', property: 'name', value: 'Straw Hat Luffy', ...settled },
+            { verdict: 'keep', relation: 'member-of', target: 'crew:straw-hats', ...settled },
+            { verdict: 'reject', relation: 'member-of', target: 'crew:straw-hats', ...settled },
+          ],
+        },
+        [`${root}/review-queue/character/nami.json`]: {
+          entity: 'character:nami',
+          items: [
+            {
+              subject: { property: 'bounty' },
+              level: 'flagged',
+              kind: 'recent_spoiler',
+              proposed: 3000000000,
+              since: 'manga-chapter:1200',
+              evidence: [{
+                source: 'fandom-en',
+                url: 'https://onepiece.fandom.com/wiki/Nami',
+                says: 'Her bounty rose to three billion.',
+                read_at: at.read_at,
+              }],
+              created_at: at.created_at,
+            },
+            {
+              subject: { property: 'name' },
+              level: 'proposed',
+              kind: 'name',
+              proposed: 'character.nami.name',
+              evidence: [],
+              created_at: at.created_at,
+            },
+          ],
+        },
+      }),
+    );
+    expect(findings.map((f) => `${f.code} ${f.path.slice(root.length + 1)}`)).toEqual([
+      'REVIEW_FILE_MISPLACED decisions/nami.json',
+      'REVIEW_FILE_MISPLACED decisions/character/old',
+    ]);
+    // The spoiler's chapter is not in the corpus yet, and an item drawn
+    // from the corpus itself may propose a value with no evidence.
+    expect(checkReviewFiles(files, entities, catalogue, 'test-universe').map((f) => f.message))
+      .toEqual([
+        'reject value "3000000000" is not a value of bounty',
+        'reject value "Straw Hat Luffy" is not a value of name',
+        'member-of crew:straw-hats is both kept and rejected',
+        'evidence says "Her bounty rose to three billion." is not a value of bounty',
+      ]);
   });
 
   it('refuses a malformed allow-list', async () => {
