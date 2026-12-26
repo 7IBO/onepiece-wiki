@@ -83,7 +83,8 @@ touch it. CI runs it too.
 `vercel.json`, the nitro preset, `NITRO_PRESET`, etc. only prove out on
 the platform: a local `VERCEL=1` build does NOT match Vercel's real
 build env. Never commit/merge a deploy-config change blind: prefer the
-standard setup, flag it for human review, and confirm on a real deploy.
+standard setup, say it in the PR, check the PR's preview deployment, and
+confirm on production after the merge (`docs/regles.md`).
 (Lesson from #23: a `vercel.json` `buildCommand` change passed every
 local check but broke the Vercel deployment; reverted in #25.)
 
