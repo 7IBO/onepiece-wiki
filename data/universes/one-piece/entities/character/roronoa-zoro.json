@@ -30,7 +30,7 @@
     {
       "type": "member-of",
       "target": "crew:straw-hat-pirates",
-      "qualifiers": { "role": "first_mate", "since": "manga-chapter:1" }
+      "qualifiers": { "role": "first_mate", "since": "manga-chapter:6" }
     },
     {
       "type": "depicted-by",
