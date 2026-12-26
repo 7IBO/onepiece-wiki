@@ -63,8 +63,9 @@ publication, a spend, a bulk deletion), still waits.
   not apply here.
 - The source of truth is the JSON under `/data`, versioned in Git and
   kept by GitHub; SQLite is rebuilt at each build. Images live in R2 only.
-- Only the home page has an uptime probe; the health routes and the
-  error reports to the console come with their own pull request.
+- No uptime probe today: the site is behind Vercel Authentication, so a
+  probe from outside would stay red (`docs/MONITORING.md`). The health
+  routes answer and errors reach the console signed by Vercel.
 
 ## For the kit's LOCAL marks
 

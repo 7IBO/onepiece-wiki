@@ -145,11 +145,21 @@ Ces étapes ne sont pas scriptables depuis le dépôt :
    `vercel.app` y redirigent en 301, constaté le 09/12/2026) ; c'est
    l'origine des adresses canoniques et du sitemap (`docs/SEO.md`).
    L'ancien domaine `one-piece.wiki` et son `www` redirigent en 301
-   vers `onepiece.wiki`.
-5. Le dashboard répond sur `dashboard.onepiece.wiki`
-   (`DASHBOARD_PUBLIC_URL`, d'où l'URL de rappel OAuth GitHub et
-   l'origine CORS du bucket R2) ; `dashboard.one-piece.wiki` y redirige
-   en 301.
+   vers `onepiece.wiki` (réglage des domaines Vercel, constaté le
+   26/12/2026).
+5. Le dashboard répond sur `dashboard.onepiece.wiki` depuis le
+   26/12/2026. `DASHBOARD_PUBLIC_URL` du projet dashboard donne l'URL de
+   rappel OAuth GitHub et l'adresse où l'on revient après la connexion ;
+   il est lu au démarrage, donc un changement ne vaut qu'au déploiement
+   suivant. L'origine CORS du bucket R2 ne suit pas cette variable :
+   elle est posée à part (`bun run setup:r2-cors`, qui remplace toute la
+   liste) et compte aujourd'hui les deux adresses du dashboard.
+   `dashboard.one-piece.wiki` et `one-piece-wiki-v4-dashboard.vercel.app`
+   servent encore le dashboard sans redirection ; le cookie de session
+   ne vaut que pour l'adresse où il a été posé.
+   Retour arrière : remettre l'ancienne valeur de `DASHBOARD_PUBLIC_URL`
+   et redéployer ; l'ancienne URL de rappel reste enregistrée dans
+   l'application GitHub tant que les anciennes adresses sont branchées.
 
 `ONEPIECE_DB_PATH` n'est **pas** nécessaire : le hook de build place
 l'artefact là où la résolution le cherche déjà.
