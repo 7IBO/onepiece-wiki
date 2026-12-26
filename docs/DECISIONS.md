@@ -8478,8 +8478,8 @@ bad deploy config too, once production is checked right after the merge
   Claude's; Thibault can reopen it.
 - The go covers the deploy alone. A bulk deletion, a spend, a publication,
   accounts and keys still wait, even inside a merge.
-- `via-dashboard` and `import` pull requests keep their own path, with a
-  human (ADR-079).
+- `via-dashboard` and `import` pull requests keep their own path (the
+  auto-merge workflow for trusted admins, the moderation queue otherwise).
 
 ## Template for new entries
 

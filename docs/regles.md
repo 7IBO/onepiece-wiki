@@ -16,9 +16,10 @@ here.
   script or by hand (settled on 2026-12-26, Thibault can reopen it):
   - adds or changes a script in `/data/migrations/`, or its
     `applied.json`;
-  - makes a breaking schema change (the list is in
-    `docs/SCHEMA_SPEC.md`, « Breaking changes »);
-  - renames entity ids, or runs an import with `overwrite`.
+  - makes a schema change that `bun run check:compat` reports as
+    breaking (examples in `docs/SCHEMA_SPEC.md`, « Breaking changes »);
+  - renames entity ids, or runs an import with `overwrite`. This holds
+    whatever label the pull request carries.
 - **The R2 bucket** (images, `docs/IMAGES.md`): it is production storage.
   `bun run setup:r2-cors`, a bulk upload or a deletion there waits.
 - **Turning on a scheduled workflow**: `fandom-sync.yml` keeps its
@@ -42,8 +43,9 @@ publication, a spend, a bulk deletion), still waits.
   production right after the merge, and reverts at once if one fails.
 - **Pull requests labelled `via-dashboard` or `import`** keep their own
   path: `auto-merge-dashboard.yml`, or an admin in the moderation queue
-  (ADR-079). A thread does not merge them, and never adds the
-  `via-dashboard` label by hand.
+  (ADR-079). A thread does not merge them. The queue lists
+  `via-dashboard` only, so an import opened by hand carries both labels;
+  a thread never puts `via-dashboard` on anything else.
 
 ## Budgets and quotas
 
