@@ -130,6 +130,21 @@ export function mergeEntity(
   return `${JSON.stringify(merged, null, 2)}\n`;
 }
 
+async function readDecisionFile(repoRoot: string, path: string): Promise<readonly Decision[]> {
+  let raw: unknown;
+  try {
+    raw = await Bun.file(`${repoRoot}/${path}`).json();
+  } catch (error) {
+    const why = error instanceof Error ? error.message : String(error);
+    throw new Error(`${path} is not a valid decisions file: ${why}`);
+  }
+  const parsed = DecisionFile.safeParse(raw);
+  if (!parsed.success) {
+    throw new Error(`${path} is not a valid decisions file: ${parsed.error.message}`);
+  }
+  return parsed.data.decisions;
+}
+
 /** The decisions registry entry of an entity file, if any. A malformed
  *  registry stops the import: writing past it could undo a decision. */
 export async function decisionsFor(
@@ -137,13 +152,20 @@ export async function decisionsFor(
   entityPath: string,
 ): Promise<readonly Decision[]> {
   const path = entityPath.replace('/entities/', '/decisions/');
-  const file = Bun.file(`${repoRoot}/${path}`);
-  if (!(await file.exists())) return [];
-  const parsed = DecisionFile.safeParse(await file.json());
-  if (!parsed.success) {
-    throw new Error(`${path} is not a valid decisions file: ${parsed.error.message}`);
+  if (!(await Bun.file(`${repoRoot}/${path}`).exists())) return [];
+  return readDecisionFile(repoRoot, path);
+}
+
+/** Reads every decisions file once, before an import fetches anything:
+ *  a malformed one stops the run at its start, not after the crawl. */
+export async function checkDecisionFiles(repoRoot: string): Promise<number> {
+  const glob = new Bun.Glob('data/universes/*/decisions/*/*.json');
+  let count = 0;
+  for await (const path of glob.scan({ cwd: repoRoot })) {
+    await readDecisionFile(repoRoot, path);
+    count += 1;
   }
-  return parsed.data.decisions;
+  return count;
 }
 
 export type StageResult = {

@@ -2,9 +2,9 @@
  * Applying the decisions registry (ADR-140) to what a machine is about
  * to write. Pure, so the importers, the daily sync and the review
  * queue read a decision the same way: a `reject` is never written
- * again, a `keep` is never replaced.
+ * again, a `keep` is never lost.
  */
-import type { Decision, QueueItem, RelationDecision, ValueDecision } from './review.ts';
+import type { Decision, QueueItem, ValueDecision } from './review.ts';
 
 type Entry = Readonly<Record<string, unknown>>;
 
@@ -70,8 +70,20 @@ function isEntry(value: unknown): value is Entry {
   return value !== null && typeof value === 'object' && !Array.isArray(value);
 }
 
-/** One property's incoming value, with rejected entries dropped and kept
- *  stored entries restored. `undefined` means: write nothing for it. */
+/** A bare value is decided as an entry holding only that value. */
+function asEntry(value: unknown): Entry {
+  return isEntry(value) ? value : { value };
+}
+
+/**
+ * One property's incoming value under its decisions. A `reject` drops
+ * the entries it names. A `keep` drops nothing: in a list, the kept
+ * stored entry is put back if the incoming list lost it; a single value
+ * kept stays as stored. A list keeps each sibling entry, whatever its
+ * `since`: a keep protects one entry, it never decides the others (a
+ * contradiction is settled by a keep on one side and a reject on the
+ * other). `undefined` means: write nothing for it.
+ */
 function decideProperty(
   property: string,
   incoming: unknown,
@@ -81,26 +93,28 @@ function decideProperty(
   const rejects = valueDecisions(decisions, 'reject', property);
   const keeps = valueDecisions(decisions, 'keep', property);
   if (rejects.length === 0 && keeps.length === 0) return incoming;
+  const rejected = (value: unknown): boolean =>
+    rejects.some((r) => decisionMatches(r, asEntry(value)));
+  const kept = (value: unknown): boolean => keeps.some((k) => decisionMatches(k, asEntry(value)));
 
-  const single = !Array.isArray(incoming);
-  const incomingEntries = (single ? [incoming] : incoming as unknown[]).filter(isEntry);
-  const storedEntries = (Array.isArray(stored) ? stored : [stored]).filter(isEntry);
-
-  const keptStored = storedEntries.filter((entry) => keeps.some((k) => decisionMatches(k, entry)));
-  const keptSince = new Set(keptStored.map((entry) => canonicalJson(entry['since'])));
-
-  const result = incomingEntries.filter((entry) => {
-    if (rejects.some((r) => decisionMatches(r, entry))) return false;
-    const replacesKept = keptSince.has(canonicalJson(entry['since']))
-      && !keptStored.some((kept) => canonicalJson(kept) === canonicalJson(entry));
-    return !replacesKept;
-  });
-  for (const kept of keptStored) {
-    if (!result.some((entry) => canonicalJson(entry) === canonicalJson(kept))) result.push(kept);
+  if (!Array.isArray(incoming)) {
+    if (stored !== undefined && !Array.isArray(stored) && kept(stored)) return stored;
+    return rejected(incoming) ? undefined : incoming;
   }
+  const result = incoming.filter((value) => !rejected(value));
+  const storedValues = Array.isArray(stored) ? stored : [];
+  for (const value of storedValues) {
+    if (!kept(value)) continue;
+    if (!result.some((v) => canonicalJson(v) === canonicalJson(value))) result.push(value);
+  }
+  return result.length === 0 ? undefined : result;
+}
 
-  if (result.length === 0) return undefined;
-  return single ? result[0] : result;
+type Link = { readonly type: string; readonly target: string; };
+
+function linkDecided(d: Decision, verdict: 'keep' | 'reject', link: Link): boolean {
+  return 'relation' in d && d.verdict === verdict && d.relation === link.type
+    && d.target === link.target;
 }
 
 /**
@@ -119,10 +133,15 @@ export function applyDecisions<T extends DecidableEntity>(
     const decided = decideProperty(property, value, stored?.properties?.[property], decisions);
     if (decided !== undefined) properties[property] = decided;
   }
-  const rejectedLinks = decisions.filter((d): d is RelationDecision => 'relation' in d);
   const relations = (incoming.relations ?? []).filter((r) =>
-    !rejectedLinks.some((d) => d.relation === r.type && d.target === r.target)
+    !decisions.some((d) => linkDecided(d, 'reject', r))
   );
+  for (const link of stored?.relations ?? []) {
+    if (!decisions.some((d) => linkDecided(d, 'keep', link))) continue;
+    if (!relations.some((r) => r.type === link.type && r.target === link.target)) {
+      relations.push(link);
+    }
+  }
   return {
     ...incoming,
     ...(incoming.properties === undefined ? {} : { properties }),
@@ -130,17 +149,32 @@ export function applyDecisions<T extends DecidableEntity>(
   };
 }
 
-/** A queue item a decision already answered: it never re-enters. */
-export function itemIsSettled(item: QueueItem, decisions: readonly Decision[]): boolean {
+/**
+ * A queue item a decision already answered: it never re-enters. A value
+ * is answered when its proposal was rejected, or when the value the item
+ * is about (the proposal, else the current value) was kept. A link is
+ * answered by any decision on it. A merge is answered by a `distinct`
+ * on either side: pass both entities' decisions, and `entity`, the id
+ * the item's file is about.
+ */
+export function itemIsSettled(
+  item: QueueItem,
+  decisions: readonly Decision[],
+  entity?: string,
+): boolean {
   const subject = item.subject;
   if ('property' in subject) {
-    if (item.proposed === undefined) return false;
-    const proposed = canonicalJson(item.proposed);
-    return decisions.some((d) =>
-      'property' in d && d.verdict === 'reject' && d.property === subject.property
-      && canonicalJson(d.value) === proposed
-      && (d.since === undefined || d.since === item.since)
-    );
+    const about = (d: Decision, verdict: 'keep' | 'reject'): d is ValueDecision =>
+      'property' in d && d.verdict === verdict && d.property === subject.property
+      && (d.since === undefined || d.since === item.since);
+    const same = (d: ValueDecision, value: unknown): boolean =>
+      canonicalJson(d.value) === canonicalJson(value);
+    const proposed = item.proposed;
+    if (proposed !== undefined && decisions.some((d) => about(d, 'reject') && same(d, proposed))) {
+      return true;
+    }
+    const value = proposed ?? item.current;
+    return value !== undefined && decisions.some((d) => about(d, 'keep') && same(d, value));
   }
   if ('relation' in subject) {
     return decisions.some((d) =>
@@ -148,5 +182,7 @@ export function itemIsSettled(item: QueueItem, decisions: readonly Decision[]): 
     );
   }
   return item.kind === 'merge'
-    && decisions.some((d) => 'other' in d && d.other === item.proposed);
+    && decisions.some((d) =>
+      'other' in d && (d.other === item.proposed || (entity !== undefined && d.other === entity))
+    );
 }

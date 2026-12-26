@@ -30,7 +30,12 @@ function memory(files: Record<string, unknown>): DataSource {
         ),
       ]
         .sort(),
-    readTextFile: async (path) => (path in files ? JSON.stringify(files[path]) : null),
+    // a string is the file's raw text, so a test can hold broken JSON
+    readTextFile: async (path) => {
+      if (!(path in files)) return null;
+      const content = files[path];
+      return typeof content === 'string' ? content : JSON.stringify(content);
+    },
   };
 }
 
@@ -109,6 +114,7 @@ const entities = new Map<string, LoadedEntity>([
   entity('crew:straw-hats'),
   entity('manga-chapter:8', { relations: [{ type: 'features', target: 'character:nami' }] }),
   entity('manga-chapter:9', { relations: [{ type: 'features', target: 'character:nami' }] }),
+  entity('manga-chapter:432'),
   entity('reference:official', {
     properties: { url: [{ value: 'https://one-piece.com/log/character/' }] },
   }),
@@ -186,6 +192,107 @@ describe('check:review, blocking', () => {
       'reference:copy.json',
     ]);
     expect(provenance[1]?.message).toContain('comparison source');
+  });
+
+  it('refuses an id that names nothing, and a decision that matches nothing', async () => {
+    const settled = { decided_on: '2026-12-26', reason: 'r' };
+    const { files, findings } = await loadReviewFiles(
+      'test-universe',
+      memory({
+        [`${root}/external-sources.json`]: sources,
+        [`${root}/decisions/character/robin.json`]: {
+          entity: 'character:robin',
+          decisions: [{ verdict: 'distinct', other: 'character:nami', ...settled }],
+        },
+        [`${root}/decisions/character/nami.json`]: {
+          entity: 'character:nami',
+          decisions: [
+            {
+              verdict: 'keep',
+              property: 'bounty',
+              value: 16000000,
+              since: 'manga-chapter:432',
+              ...settled,
+            },
+            { verdict: 'keep', property: 'bounty', value: '16000000', ...settled },
+            {
+              verdict: 'reject',
+              property: 'bounty',
+              value: 2,
+              since: 'manga-chapter:99999',
+              ...settled,
+            },
+            { verdict: 'keep', relation: 'member-of', target: 'crew:straw-hats', ...settled },
+            { verdict: 'distinct', other: 'character:nami', ...settled },
+          ],
+        },
+        [`${root}/review-queue/character/nami.json`]: {
+          entity: 'character:nami',
+          items: [{
+            subject: { entity: true },
+            level: 'proposed',
+            kind: 'merge',
+            proposed: 'character:nobody',
+            evidence: [],
+            created_at: '2026-12-26T06:20:00Z',
+          }],
+        },
+        [`${root}/review-queue/character/namie.json`]: '{ not json',
+      }),
+    );
+    expect(findings.map((f) => f.code)).toEqual(['REVIEW_FILE_UNREADABLE']);
+    const found = checkReviewFiles(files, entities, catalogue).map((f) =>
+      `${f.code} ${f.path.startsWith(root) ? f.path.slice(root.length + 1) : f.path} ${f.message}`
+    );
+    expect(found).toEqual([
+      'REVIEW_DECISION_UNMATCHED decisions/character/nami.json keep on bounty matches nothing the entity holds',
+      'REVIEW_UNKNOWN_ENTITY decisions/character/nami.json no entity "manga-chapter:99999"',
+      'REVIEW_DECISION_UNMATCHED decisions/character/nami.json "character:nami" is declared distinct from itself',
+      'REVIEW_UNKNOWN_ENTITY decisions/character/robin.json no entity "character:robin"',
+      'REVIEW_UNKNOWN_ENTITY review-queue/character/nami.json no entity "character:nobody"',
+      'PROVENANCE_NOT_ALLOWED reference:official.json https://one-piece.com/log/character/ is on no source of external-sources.json',
+      'PROVENANCE_NOT_ALLOWED reference:copy.json https://www.onepieceapi.com/characters/1 belongs to "onepieceapi", a comparison source: nothing of it is kept',
+    ]);
+  });
+
+  it('keeps nothing of a comparison source but its page', async () => {
+    const at = { read_at: '2026-12-26T06:17:00Z' };
+    const fandom = { source: 'fandom-en', url: 'https://onepiece.fandom.com/wiki/Nami', ...at };
+    const copy = { source: 'onepieceapi', url: 'https://www.onepieceapi.com/characters/7', ...at };
+    const queueItem = (
+      subject: object,
+      proposed: number | undefined,
+      evidence: object[],
+    ): object => ({
+      subject,
+      level: 'flagged',
+      kind: 'contradiction',
+      ...(proposed === undefined ? {} : { proposed }),
+      evidence,
+      created_at: '2026-12-26T06:20:00Z',
+    });
+    const { files } = await loadReviewFiles(
+      'test-universe',
+      memory({
+        [`${root}/external-sources.json`]: sources,
+        [`${root}/review-queue/character/nami.json`]: {
+          entity: 'character:nami',
+          items: [
+            queueItem({ property: 'bounty' }, 66000000, [{ ...fandom, says: 66000000 }, copy]),
+            queueItem({ property: 'name' }, undefined, [{ ...copy, says: 'Nami' }]),
+            queueItem({ relation: 'member-of', target: 'crew:straw-hats' }, 1, [copy]),
+          ],
+        },
+      }),
+    );
+    // Given its universe, the check reads only that universe's references:
+    // this test's two references sit outside it, so they are not reported.
+    const found = checkReviewFiles(files, entities, catalogue, 'test-universe')
+      .map((f) => `${f.code} ${f.message}`);
+    expect(found).toEqual([
+      'REVIEW_COMPARISON_CONTENT evidence of "onepieceapi" carries what it says: keep the page alone',
+      'REVIEW_COMPARISON_CONTENT a contradiction item proposes a value no provenance source states',
+    ]);
   });
 
   it('refuses a malformed allow-list', async () => {

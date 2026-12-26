@@ -6,12 +6,15 @@
  * would reach `main` unnoticed otherwise.
  */
 import {
+  type Decision,
   type DecisionFile,
   DecisionFile as DecisionFileSchema,
+  entryIsKept,
   type ExternalSource,
   ExternalSourcesFile,
   type QueueFile,
   QueueFile as QueueFileSchema,
+  type QueueItem,
   type ReviewSubject,
   sourceOfUrl,
 } from '@onepiece-wiki/schemas';
@@ -31,6 +34,8 @@ export type ReviewFinding = {
     | 'REVIEW_UNKNOWN_PROPERTY'
     | 'REVIEW_UNKNOWN_RELATION'
     | 'REVIEW_EVIDENCE_SOURCE'
+    | 'REVIEW_COMPARISON_CONTENT'
+    | 'REVIEW_DECISION_UNMATCHED'
     | 'PROVENANCE_NOT_ALLOWED';
   readonly path: string;
   readonly message: string;
@@ -191,10 +196,15 @@ function urlsIn(value: unknown, out: string[]): void {
   }
 }
 
-function checkProvenance(ctx: Context, sources: readonly ExternalSource[]): void {
+function checkProvenance(
+  ctx: Context,
+  sources: readonly ExternalSource[],
+  universe: string | undefined,
+): void {
   const types = attestationTypes(ctx.catalogue);
   for (const entity of ctx.entities.values()) {
     if (!types.has(entity.type)) continue;
+    if (universe !== undefined && !entity.path.includes(`/universes/${universe}/`)) continue;
     const urls: string[] = [];
     urlsIn(entity.data['properties'], urls);
     for (const url of urls) {
@@ -211,38 +221,132 @@ function checkProvenance(ctx: Context, sources: readonly ExternalSource[]): void
   }
 }
 
-/** Every reference of the review files resolves, and every URL sits on
- *  a listed source. */
+/** A `keep` names what the entity holds: one that matches nothing (a
+ *  typo, a number written as text) would protect nothing. */
+function keptIsStored(entity: LoadedEntity | undefined, d: Decision): boolean {
+  if (entity === undefined || d.verdict !== 'keep') return true;
+  if ('relation' in d) {
+    const relations = (entity.data['relations'] ?? []) as readonly {
+      type: string;
+      target: string;
+    }[];
+    return relations.some((r) => r.type === d.relation && r.target === d.target);
+  }
+  if (!('property' in d)) return true;
+  const value = (entity.data['properties'] as Record<string, unknown> | undefined)?.[d.property];
+  const entries = (Array.isArray(value) ? value : value === undefined ? [] : [value]).map((v) =>
+    v !== null && typeof v === 'object' && !Array.isArray(v)
+      ? v as Record<string, unknown>
+      : { value: v }
+  );
+  return entries.some((entry) => entryIsKept(d.property, entry, [d]));
+}
+
+function checkDecision(
+  ctx: Context,
+  file: DecisionFile & { readonly path: string; },
+  d: Decision,
+): void {
+  if ('property' in d) checkProperty(ctx, file.path, d.property);
+  if ('relation' in d) checkSubject(ctx, file.path, { relation: d.relation, target: d.target });
+  if ('since' in d && d.since !== undefined) checkEntity(ctx, file.path, d.since);
+  if ('other' in d) {
+    checkEntity(ctx, file.path, d.other);
+    if (d.other === file.entity) {
+      ctx.findings.push({
+        code: 'REVIEW_DECISION_UNMATCHED',
+        path: file.path,
+        message: `"${file.entity}" is declared distinct from itself`,
+      });
+    }
+  }
+  if (!keptIsStored(ctx.entities.get(file.entity), d)) {
+    ctx.findings.push({
+      code: 'REVIEW_DECISION_UNMATCHED',
+      path: file.path,
+      message: `keep on ${'property' in d ? d.property : 'relation' in d ? d.relation : ''}`
+        + ' matches nothing the entity holds',
+    });
+  }
+}
+
+/** Evidence of a listed source, and nothing but the page of a
+ *  comparison source: its content is read, never kept (ADR-140). */
+function checkEvidence(
+  ctx: Context,
+  path: string,
+  item: QueueItem,
+  sources: readonly ExternalSource[],
+): void {
+  let provenance = 0;
+  for (const evidence of item.evidence) {
+    const listed = sourceOfUrl(evidence.url, sources);
+    if (listed?.id !== evidence.source) {
+      ctx.findings.push({
+        code: 'REVIEW_EVIDENCE_SOURCE',
+        path,
+        message: `${evidence.url} is not a page of "${evidence.source}"`
+          + (listed === undefined ? ' nor of any listed source' : ` but of "${listed.id}"`),
+      });
+      continue;
+    }
+    if (listed.use === 'provenance') provenance += 1;
+    else if (evidence.says !== undefined) {
+      ctx.findings.push({
+        code: 'REVIEW_COMPARISON_CONTENT',
+        path,
+        message: `evidence of "${listed.id}" carries what it says: keep the page alone`,
+      });
+    }
+  }
+  if (provenance === 0 && item.proposed !== undefined && item.kind !== 'merge') {
+    ctx.findings.push({
+      code: 'REVIEW_COMPARISON_CONTENT',
+      path,
+      message: `a ${item.kind} item proposes a value no provenance source states`,
+    });
+  }
+}
+
+function checkItem(
+  ctx: Context,
+  path: string,
+  item: QueueItem,
+  sources: readonly ExternalSource[],
+): void {
+  checkSubject(ctx, path, item.subject);
+  if (item.since !== undefined) checkEntity(ctx, path, item.since);
+  if (item.kind === 'merge') {
+    if (typeof item.proposed === 'string') checkEntity(ctx, path, item.proposed);
+    else {
+      ctx.findings.push({
+        code: 'REVIEW_UNKNOWN_ENTITY',
+        path,
+        message: 'a merge item proposes no entity id',
+      });
+    }
+  }
+  checkEvidence(ctx, path, item, sources);
+}
+
+/** Every reference of the review files resolves, every decision matches
+ *  what it decides, and every URL sits on a listed source. `universe`
+ *  limits the provenance check to that universe's entities. */
 export function checkReviewFiles(
   files: ReviewFiles,
   entities: ReadonlyMap<string, LoadedEntity>,
   catalogue: ValidatedCatalogue,
+  universe?: string,
 ): readonly ReviewFinding[] {
   const ctx: Context = { entities, catalogue, findings: [] };
   for (const file of files.decisions.values()) {
     checkEntity(ctx, file.path, file.entity);
-    for (const d of file.decisions) {
-      if ('property' in d) checkProperty(ctx, file.path, d.property);
-      if ('relation' in d) checkSubject(ctx, file.path, { relation: d.relation, target: d.target });
-      if ('other' in d) checkEntity(ctx, file.path, d.other);
-    }
+    for (const d of file.decisions) checkDecision(ctx, file, d);
   }
   for (const file of files.queue.values()) {
     checkEntity(ctx, file.path, file.entity);
-    for (const item of file.items) {
-      checkSubject(ctx, file.path, item.subject);
-      for (const evidence of item.evidence) {
-        const listed = sourceOfUrl(evidence.url, files.sources);
-        if (listed?.id === evidence.source) continue;
-        ctx.findings.push({
-          code: 'REVIEW_EVIDENCE_SOURCE',
-          path: file.path,
-          message: `${evidence.url} is not a page of "${evidence.source}"`
-            + (listed === undefined ? ' nor of any listed source' : ` but of "${listed.id}"`),
-        });
-      }
-    }
+    for (const item of file.items) checkItem(ctx, file.path, item, files.sources);
   }
-  checkProvenance(ctx, files.sources);
+  checkProvenance(ctx, files.sources, universe);
   return ctx.findings;
 }

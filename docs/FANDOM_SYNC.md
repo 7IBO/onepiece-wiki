@@ -46,6 +46,12 @@ admin-queue path (ADR-079 §4).
   new canonical title + alias. `missing` entries are human calls
   (page deleted? renamed outside redirects?). **Nothing merges
   automatically.**
+- **Decisions** (ADR-140): `import:fandom` reads every file of
+  `data/universes/<u>/decisions/` before its first fetch and stops on a
+  malformed one, then applies each entity's decisions when it writes:
+  a rejected value or link is never written back, a kept one is put back
+  if the page lost it. A value a human settled changes only by another
+  decision.
 
 ## `fandom:analyze`
 
@@ -428,7 +434,9 @@ We do **not** commit Fandom prose (narratives are written fresh) and
 we do **not** import Fandom image files (rights unclear: images go
 through the upload flow with per-file licensing). The analyze/updates
 reports contain only structural metadata (template/field/category
-names, revision ids) and are gitignored build artifacts anyway.
+names, revision ids) and are gitignored build artifacts anyway. The
+review queue holds the same kind of pointer: a page, a revision and the
+value it states, never its words (ADR-140).
 
 ## Extending
 

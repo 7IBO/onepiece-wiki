@@ -126,7 +126,7 @@ const ValueDecision = z
 
 const RelationDecision = z
   .object({
-    verdict: z.literal('reject'),
+    verdict: z.enum(['keep', 'reject']),
     relation: Slug,
     target: EntityId,
     ...Settled,
@@ -179,14 +179,15 @@ export type QueueKind = z.infer<typeof QueueKind>;
 /** Kinds that touch what a reader may not have reached yet. */
 export const SPOILER_QUEUE_KINDS: readonly QueueKind[] = ['recent_spoiler', 'unreleased'];
 
-/** The proof of one source. The quote stays short: it shows where the
- *  fact is, it never becomes text of ours (ADR-107). */
+/** Where one source states the fact: a page, its revision, and what it
+ *  says as a value of ours. Never its words (ADR-107: no prose of a
+ *  source is committed), and nothing at all of a comparison source but
+ *  the page (`check:review`). */
 export const Evidence = z
   .object({
     source: Slug,
     url: z.string().url(),
     revision: z.number().int().positive().optional(),
-    quote: z.string().min(1).max(200).optional(),
     says: JsonValue.optional(),
     read_at: z.string().datetime(),
   })

@@ -3,49 +3,91 @@
     {
       "id": "fandom-en",
       "name": "One Piece Wiki (Fandom, English)",
-      "url_prefixes": ["https://onepiece.fandom.com/wiki/"],
+      "url_prefixes": [
+        "https://onepiece.fandom.com/wiki/"
+      ],
       "licence": "CC BY-SA 3.0 for text; each file has its own rights",
       "use": "provenance"
     },
     {
       "id": "fandom-fr",
       "name": "One Piece Wiki (Fandom, French)",
-      "url_prefixes": ["https://onepiece.fandom.com/fr/wiki/"],
+      "url_prefixes": [
+        "https://onepiece.fandom.com/fr/wiki/"
+      ],
       "licence": "CC BY-SA 3.0 for text; each file has its own rights",
       "use": "provenance"
     },
     {
       "id": "wikidata",
       "name": "Wikidata",
-      "url_prefixes": ["https://www.wikidata.org/wiki/"],
+      "url_prefixes": [
+        "https://www.wikidata.org/wiki/",
+        "https://www.wikidata.org/entity/"
+      ],
       "licence": "CC0 1.0",
       "use": "provenance"
     },
     {
       "id": "one-piece-com",
       "name": "ONE PIECE.com (official site)",
-      "url_prefixes": ["https://one-piece.com/"],
+      "url_prefixes": [
+        "https://one-piece.com/"
+      ],
       "licence": "All rights reserved: a fact is cited and linked, nothing is copied",
       "use": "provenance"
     },
     {
       "id": "manga-plus",
       "name": "MANGA Plus by Shueisha",
-      "url_prefixes": ["https://mangaplus.shueisha.co.jp/"],
+      "url_prefixes": [
+        "https://mangaplus.shueisha.co.jp/"
+      ],
       "licence": "All rights reserved: titles and dates are cited and linked",
       "use": "provenance"
     },
     {
       "id": "crunchyroll",
       "name": "Crunchyroll",
-      "url_prefixes": ["https://www.crunchyroll.com/"],
+      "url_prefixes": [
+        "https://www.crunchyroll.com/"
+      ],
+      "licence": "All rights reserved: titles and dates are cited and linked",
+      "use": "provenance"
+    },
+    {
+      "id": "shueisha",
+      "name": "Shueisha (publisher)",
+      "url_prefixes": [
+        "https://www.shueisha.co.jp/"
+      ],
+      "licence": "All rights reserved: titles and dates are cited and linked",
+      "use": "provenance"
+    },
+    {
+      "id": "viz",
+      "name": "VIZ Media (English publisher)",
+      "url_prefixes": [
+        "https://www.viz.com/"
+      ],
+      "licence": "All rights reserved: titles and dates are cited and linked",
+      "use": "provenance"
+    },
+    {
+      "id": "toei-animation",
+      "name": "Toei Animation (studio)",
+      "url_prefixes": [
+        "https://www.toei-anim.co.jp/"
+      ],
       "licence": "All rights reserved: titles and dates are cited and linked",
       "use": "provenance"
     },
     {
       "id": "onepieceapi",
       "name": "One Piece API (onepieceapi.com)",
-      "url_prefixes": ["https://www.onepieceapi.com/"],
+      "url_prefixes": [
+        "https://www.onepieceapi.com/"
+      ],
       "licence": "Code under MIT; its About page says educational, non-commercial use",
       "use": "comparison",
       "derived_from": "fandom-en"
@@ -53,7 +95,9 @@
     {
       "id": "api-onepiece",
       "name": "API One Piece (api-onepiece.com)",
-      "url_prefixes": ["https://api.api-onepiece.com/"],
+      "url_prefixes": [
+        "https://api.api-onepiece.com/"
+      ],
       "licence": "No licence published",
       "use": "comparison",
       "derived_from": "fandom-fr"

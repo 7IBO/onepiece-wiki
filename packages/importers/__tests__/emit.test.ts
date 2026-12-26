@@ -7,7 +7,7 @@ import { describe, expect, it } from 'bun:test';
 import { mkdtempSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
-import { buildEmitFiles, mergeEntity, stageToLocal } from '../src/emit.ts';
+import { buildEmitFiles, checkDecisionFiles, mergeEntity, stageToLocal } from '../src/emit.ts';
 
 const output = {
   entity: {
@@ -202,5 +202,49 @@ describe('a decision is never undone by an import (ADR-140)', () => {
     await expect(stageToLocal(files, { repoRoot, overwrite: true })).rejects.toThrow(
       'not a valid decisions file',
     );
+  });
+
+  it('checks every registry file before a run, naming a broken one', async () => {
+    const repoRoot = mkdtempSync(join(tmpdir(), 'emit-decisions-'));
+    const good = 'data/universes/one-piece/decisions/manga-chapter/1.json';
+    const broken = 'data/universes/one-piece/decisions/manga-chapter/2.json';
+    await Bun.write(
+      join(repoRoot, good),
+      JSON.stringify({
+        entity: 'manga-chapter:1',
+        decisions: [{ verdict: 'keep', property: 'released_at', value: '1997-07-22', ...settled }],
+      }),
+    );
+    expect(await checkDecisionFiles(repoRoot)).toBe(1);
+    await Bun.write(join(repoRoot, broken), '{ not json');
+    await expect(checkDecisionFiles(repoRoot)).rejects.toThrow(`${broken} is not a valid`);
+  });
+
+  it('keeps the siblings of a kept entry', () => {
+    const names = {
+      id: 'character:anne',
+      type: 'character',
+      slug: 'anne',
+      properties: {
+        name: [
+          { value_key: 'character.anne.name.anne', name_type: 'common' },
+          { value_key: 'character.anne.name.ann', name_type: 'alias' },
+        ],
+      },
+    };
+    const merged = JSON.parse(mergeEntity(
+      names,
+      { properties: names.properties },
+      DecisionFile.parse({
+        entity: 'character:anne',
+        decisions: [{
+          verdict: 'keep',
+          property: 'name',
+          value: 'character.anne.name.ann',
+          ...settled,
+        }],
+      }).decisions,
+    ));
+    expect(merged.properties.name).toEqual(names.properties.name);
   });
 });

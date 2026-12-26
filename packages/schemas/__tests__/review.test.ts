@@ -96,20 +96,19 @@ describe('file formats', () => {
     expect(parsed.success).toBe(false);
   });
 
-  it('keeps a quote short', () => {
-    const parsed = QueueFile.safeParse({
-      entity: 'character:nami',
-      items: [{
-        ...item(),
-        evidence: [{
-          source: 'fandom-en',
-          url: 'https://onepiece.fandom.com/wiki/Nami',
-          quote: 'x'.repeat(201),
-          read_at: '2026-12-26T06:17:00Z',
-        }],
-      }],
-    });
-    expect(parsed.success).toBe(false);
+  it('keeps no words of a source, only the page and what it states', () => {
+    const evidence = {
+      source: 'fandom-en',
+      url: 'https://onepiece.fandom.com/wiki/Nami',
+      revision: 123,
+      says: 66000000,
+      read_at: '2026-12-26T06:17:00Z',
+    };
+    const file = (e: object): boolean =>
+      QueueFile.safeParse({ entity: 'character:nami', items: [{ ...item(), evidence: [e] }] })
+        .success;
+    expect(file(evidence)).toBe(true);
+    expect(file({ ...evidence, quote: 'Nami is the navigator' })).toBe(false);
   });
 
   it('accepts the three verdicts and refuses a decision without a reason', () => {
@@ -153,6 +152,19 @@ describe('the queue', () => {
     expect(stale.items).toEqual([newer]);
   });
 
+  it('compares times as times, not as text', () => {
+    const early = item({ proposed: 1, created_at: '2026-12-26T06:20:00.500Z' });
+    const late = item({ proposed: 2, created_at: '2026-12-26T06:20:01Z' });
+    const once = upsertQueueItem(
+      undefined,
+      QueueFile.parse({ entity: 'character:nami', items: [early] }).entity,
+      early,
+    );
+    expect(upsertQueueItem(once, once.entity, late).items).toEqual([late]);
+    expect(upsertQueueItem(upsertQueueItem(once, once.entity, late), once.entity, early).items)
+      .toEqual([late]);
+  });
+
   it('reads flagged first, then spoilers, then appearances, then age', () => {
     const entries = [
       { entity: 'character:a', item: item({ created_at: '2026-12-01T00:00:00Z' }) },
@@ -186,10 +198,22 @@ describe('decisions', () => {
         since: 'manga-chapter:432',
         ...settled,
       },
+      {
+        verdict: 'reject',
+        property: 'bounty',
+        value: 17000000,
+        since: 'manga-chapter:432',
+        ...settled,
+      },
       { verdict: 'reject', relation: 'member-of', target: 'crew:arlong-pirates', ...settled },
       { verdict: 'distinct', other: 'character:nami-2', ...settled },
     ],
   }).decisions;
+  const decide = (raw: object[]): Decision[] =>
+    DecisionFile.parse({
+      entity: 'character:anne',
+      decisions: raw.map((d) => ({ ...d, ...settled })),
+    }).decisions;
   const stored = {
     properties: {
       bounty: [{ value: 16000000, since: 'manga-chapter:432' }],
@@ -218,6 +242,61 @@ describe('decisions', () => {
     expect(decided.relations).toEqual([{ type: 'member-of', target: 'crew:straw-hat-pirates' }]);
   });
 
+  it('never drops a sibling of a kept entry, with or without a since', () => {
+    const names = {
+      properties: {
+        name: [
+          { value_key: 'character.anne.name.anne', name_type: 'common' },
+          { value_key: 'character.anne.name.ann', name_type: 'alias' },
+        ],
+        release: [
+          { value: '1999-10-20', territory: 'jp', since: 'anime-episode:1' },
+          { value: '2004-09-18', territory: 'us', since: 'anime-episode:1' },
+        ],
+      },
+    };
+    const kept = decide([
+      { verdict: 'keep', property: 'name', value: 'character.anne.name.ann' },
+      { verdict: 'keep', property: 'release', value: '1999-10-20', since: 'anime-episode:1' },
+    ]);
+    expect(applyDecisions(names, names, kept)).toEqual(names);
+    const lost = { properties: { name: [names.properties.name[0]], release: [] } };
+    expect(applyDecisions(lost, names, kept).properties).toEqual({
+      name: names.properties.name,
+      release: [names.properties.release[0]],
+    });
+  });
+
+  it('keeps a single kept value as stored, whatever comes in', () => {
+    const one = { properties: { status: { value: 'alive', since: 'manga-chapter:1' } } };
+    const kept = decide([{ verdict: 'keep', property: 'status', value: 'alive' }]);
+    const incoming = { properties: { status: { value: 'dead', since: 'manga-chapter:2' } } };
+    expect(applyDecisions(incoming, one, kept).properties.status).toEqual(one.properties.status);
+  });
+
+  it('decides a bare value like an entry holding it', () => {
+    const decisions = decide([
+      { verdict: 'reject', property: 'tags', value: 'wrong' },
+      { verdict: 'keep', property: 'tags', value: 'right' },
+    ]);
+    const decided = applyDecisions(
+      { properties: { tags: ['wrong', 'new'], kind: 'wrong' } },
+      { properties: { tags: ['right'], kind: 'right' } },
+      [...decisions, ...decide([{ verdict: 'reject', property: 'kind', value: 'wrong' }])],
+    );
+    expect(decided.properties).toEqual({ tags: ['new', 'right'] });
+  });
+
+  it('puts back a kept link the incoming file lost', () => {
+    const link = { type: 'member-of', target: 'crew:straw-hat-pirates' };
+    const decided = applyDecisions(
+      { relations: [] },
+      { relations: [link] },
+      decide([{ verdict: 'keep', relation: 'member-of', target: 'crew:straw-hat-pirates' }]),
+    );
+    expect(decided.relations).toEqual([link]);
+  });
+
   it('leaves an entity without decisions untouched', () => {
     const incoming = { properties: { bounty: [{ value: 99 }] } };
     expect(applyDecisions(incoming, stored, [] as Decision[])).toBe(incoming);
@@ -226,6 +305,15 @@ describe('decisions', () => {
   it('settles queue items a decision already answered', () => {
     expect(itemIsSettled(item({ proposed: 99, since: 'manga-chapter:600' }), decisions)).toBe(true);
     expect(itemIsSettled(item({ proposed: 66000000 }), decisions)).toBe(false);
+    // keeping the proposal, or the current value of an item with none
+    expect(itemIsSettled(
+      item({ proposed: 16000000, since: 'manga-chapter:432' }),
+      decisions,
+    )).toBe(true);
+    expect(itemIsSettled(
+      item({ proposed: undefined, current: 16000000, since: 'manga-chapter:432' }),
+      decisions,
+    )).toBe(true);
     expect(itemIsSettled(
       item(
         { subject: { relation: 'member-of', target: 'crew:arlong-pirates' } } as Partial<QueueItem>,
@@ -239,6 +327,16 @@ describe('decisions', () => {
         >,
       ),
       decisions,
+    )).toBe(true);
+    // a distinct written on the other side of the merge
+    expect(itemIsSettled(
+      item(
+        { subject: { entity: true }, kind: 'merge', proposed: 'character:nami-3' } as Partial<
+          QueueItem
+        >,
+      ),
+      decide([{ verdict: 'distinct', other: 'character:nami' }]),
+      'character:nami',
     )).toBe(true);
   });
 });

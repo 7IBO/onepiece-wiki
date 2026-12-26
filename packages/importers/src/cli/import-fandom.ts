@@ -31,6 +31,7 @@ import { join } from 'node:path';
 import { REPO_ROOT } from '../../../schema-engine/src/paths.ts';
 import {
   buildEmitFiles,
+  checkDecisionFiles,
   decisionsFor,
   type MapperEmit,
   mergeEntity,
@@ -260,9 +261,8 @@ const positional = args.filter((a, i) =>
 );
 const [kind, ...pages] = positional;
 
-const client = new FandomClient({
-  cacheDir: join(REPO_ROOT, '.cache', 'fandom'),
-});
+await checkDecisionFiles(REPO_ROOT);
+const client = new FandomClient({ cacheDir: join(REPO_ROOT, '.cache', 'fandom') });
 
 if (kind === 'crawl') {
   // bun run import:fandom crawl --category "One Piece Chapters" --depth 2

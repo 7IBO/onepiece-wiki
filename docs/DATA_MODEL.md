@@ -1105,27 +1105,41 @@ reads, each with its `url_prefixes`, its `licence` and its `use`:
   enters an entity.
 
 A URL belongs to the source with the longest matching prefix (Fandom's
-English and French wikis share one host). The URLs of an entity cited
-by an `external_attestation` qualifier (`attested_by` → `reference`)
-must belong to a `provenance` source; a URL on no source, or on a
-comparison source, fails CI. `derived_from` names the source a site
-copies (onepieceapi.com copies Fandom): two sources where one derives
-from the other never confirm each other.
+English and French wikis share one host). The URLs of `reference`
+entities, the type an `external_attestation` qualifier (`attested_by`)
+points at, must belong to a `provenance` source of their universe; a URL
+on no source, or on a comparison source, fails CI. A list entry is a
+page prefix, not a host: Fandom revisions are cited as a `/wiki/` URL
+plus a `revision`, never as an `index.php?oldid=` link. `derived_from`
+names the source a site copies (onepieceapi.com copies Fandom): the
+daily sync will not count two sources where one derives from the other
+as two confirmations.
 
 ### Decisions
 
 `/data/universes/<u>/decisions/<type>/<slug>.json` records what a human
 settled about one entity, once:
 
-| `verdict`  | Subject                                   | What an import does                                                |
-| ---------- | ----------------------------------------- | ------------------------------------------------------------------ |
-| `keep`     | a property value, optionally at a `since` | keeps the stored entry; an incoming one at that `since` is dropped |
-| `reject`   | a property value, or a relation target    | never writes it                                                    |
-| `distinct` | another entity                            | never proposes merging the two                                     |
+| `verdict`  | Subject                                                   | What an import does                                     |
+| ---------- | --------------------------------------------------------- | ------------------------------------------------------- |
+| `keep`     | a property value (optionally at a `since`), or a relation | puts the stored entry back if the incoming file lost it |
+| `reject`   | a property value (optionally at a `since`), or a relation | never writes it                                         |
+| `distinct` | another entity                                            | never proposes merging the two                          |
+
+A `keep` protects one entry and decides nothing about its siblings: the
+other entries of a list stay, whatever their `since`. A single value
+that is kept stays as stored. A contradiction is settled by two
+decisions, a `keep` on the side chosen and a `reject` on the other. A
+value is matched by its `value_key` when translated, else its `value`.
 
 Each decision carries `decided_on` (a date) and a `reason`. An import,
 the daily sync and the review queue read the file before writing: a
-decision is never undone by a machine, only by another decision.
+decision is never undone by a machine, only by another decision. An
+import checks every decisions file before it fetches anything.
+`check:review` refuses a decision whose ids resolve to nothing, a
+`keep` that matches nothing the entity holds, and an entity declared
+distinct from itself. A migration that renames an id or a vocabulary
+value rewrites the decisions that name it, like the entities.
 
 ### Review queue
 
@@ -1137,27 +1151,39 @@ replaces the older. Each item has:
 - a `level`: `flagged` (a contradiction, a recent spoiler, a rename,
   something that waits for a decision) or `proposed` (a correction, a
   merge, a new link);
-- a `kind`, the `current` and `proposed` values, the `since` it is about;
+- a `kind`, the `current` and `proposed` values, the `since` it is about
+  (for a merge, `proposed` is the other entity's id);
 - its `evidence`: for each external source, the `url`, the `revision`
-  read, the short `quote` that shows the fact, and `read_at`.
+  read, what the source `says` as a value of ours, and `read_at`.
+
+No words of a source are kept (ADR-107): evidence points at the page,
+it never quotes it. A comparison source gives its page alone, without
+`says`, and an item that only a comparison source supports proposes no
+value: it tells the human where to look.
 
 The queue is read in this order: flagged before proposed, then items
 about a recent spoiler, then entities with the most appearances, then the
 oldest. Accepting an item writes the value and, when it settles a
-disagreement, a decision; rejecting it writes a `reject` decision.
+disagreement, the decisions that settle it; rejecting it writes a
+`reject` decision. An item a decision already answered never re-enters.
 
 ### What enters the queue without blocking CI
 
-`bun run check:review` blocks on a malformed file, an unknown id and a
-provenance outside the list. It reports, without blocking, the
+`bun run check:review` blocks on a malformed file, an unknown id, a
+decision that matches nothing, content kept from a comparison source and
+a provenance outside the list. It reports, without blocking, the
 candidates the daily sync turns into queue items:
 
 - possible duplicates: two entities of one type with the same normalized
   English name, unless a `distinct` decision separates them;
 - names with a parenthesised part (an edition or a disambiguator, ADR-124)
-  in a name-like property (`romanizable`);
-- values dated before the entity's first appearance, the earliest unit of
-  a relation type marked `marks_appearance`.
+  in a name-like property (`romanizable`), unless kept;
+- values and links dated before the entity's first appearance, the
+  earliest unit of a relation type marked `marks_appearance`, unless a
+  decision answers them.
+
+The public site never reads the decisions or the queue: they stay out of
+its bundle.
 
 ## What lives where
 

@@ -2,7 +2,7 @@
  * What the corpus itself puts in the review queue (ADR-140): possible
  * duplicates, names with a parenthesised part (ADR-124) and values dated
  * before the entity's first appearance. None of them blocks CI: on
- * 2026-12-26 the corpus held 69 such names and 19 such values, most of
+ * 2026-12-26 the corpus held 66 such names and 19 such values, most of
  * them right, because appearances cover only part of the corpus. The
  * daily sync turns these into queue items; a decision silences one.
  */
@@ -191,6 +191,10 @@ function beforeFirstAppearance(
     for (const relation of relations) {
       const found = early(entity.id, relation.qualifiers?.['since']);
       if (found === undefined) continue;
+      const decided = decisionsOf(decisions, entity.id).some((d) =>
+        'relation' in d && d.relation === relation.type && d.target === relation.target
+      );
+      if (decided) continue;
       out.push({
         entity: entity.id,
         kind: 'before_first_appearance',

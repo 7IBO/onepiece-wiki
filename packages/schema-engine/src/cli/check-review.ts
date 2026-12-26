@@ -32,7 +32,7 @@ async function englishTexts(universe: string): Promise<Map<string, string>> {
 let errors = 0;
 for (const universe of await fsDataSource.listSubdirectories(UNIVERSES_DIR)) {
   const { files, findings: loadFindings } = await loadReviewFiles(universe);
-  const findings = [...loadFindings, ...checkReviewFiles(files, entities, validated)];
+  const findings = [...loadFindings, ...checkReviewFiles(files, entities, validated, universe)];
   for (const f of findings) {
     process.stderr.write(`[error] [${f.code}] ${f.path}\n  ${f.message}\n`);
   }

@@ -14,7 +14,7 @@ export function upsertQueueItem(
   const items = file?.items ?? [];
   const key = subjectKey(item.subject);
   const existing = items.find((i) => subjectKey(i.subject) === key);
-  if (existing !== undefined && existing.created_at > item.created_at) {
+  if (existing !== undefined && Date.parse(existing.created_at) > Date.parse(item.created_at)) {
     return file ?? { entity, items: [existing] };
   }
   return {
@@ -41,7 +41,7 @@ export function rankQueue(
     level(a) - level(b)
     || spoiler(a) - spoiler(b)
     || appearances(b.entity) - appearances(a.entity)
-    || a.item.created_at.localeCompare(b.item.created_at)
+    || Date.parse(a.item.created_at) - Date.parse(b.item.created_at)
     || a.entity.localeCompare(b.entity)
   );
 }
