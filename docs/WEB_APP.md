@@ -62,7 +62,9 @@ sight (`firstSightOf`: the page itself for a chapter or an episode,
 else its first appearance, else the earliest chapter or episode it is
 dated by or linked to, else only its undated facts), with a bar that
 says up to where and invites the reader to say where they are
-(§ Pages and tabs).
+(§ Pages and tabs). A page nothing dates (359 of 4050 on 26/12, one
+of which hides a link at that point) reads the same at every position
+and has no bar.
 
 Semantics (v1):
 
@@ -96,9 +98,14 @@ Semantics (v1):
    cursor) is withheld as well, whatever its own date.
    A page its data does not date on an axis (a volume, a saga, an SBS,
    a character first seen in a databook) is dated by what it is linked
-   to: the earliest linked chapter or episode, else the earliest first
-   appearance of its linked pages (`entryFor`, `server/entry.ts`). The
-   search applies it after its SQL gate, before its limit.
+   to, from the surest clue to the loosest: the earliest linked chapter
+   or episode; the date of the page it first appears in (an SBS, by its
+   volume's chapters); the earliest first appearance of its linked pages
+   (a saga by its arcs). The manga wins whenever a chapter is linked: a
+   manga reader never reaches an episode, so a page dated by one would
+   stay hidden from them (`entryFor`, `server/entry.ts`). The sequence
+   (previous, next, « of 115 »), the lists, the links and the search
+   follow it; the search after its SQL gate, before its limit.
 6. Images: an image whose `spoiler_since` is beyond the cursor is not
    rendered (alt slot hidden entirely).
 7. **Names are gated like values.** See § Display names below: the one

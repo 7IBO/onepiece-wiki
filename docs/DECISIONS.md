@@ -8601,27 +8601,32 @@ the spoiler rules live, and replaces only what draws them.
   with a bar to set one: itself for a chapter or an episode, else its
   first appearance on the manga or the anime, else the earliest chapter
   or episode it is dated by or linked to (a databook card, a volume, a
-  saga); with none, only its undated facts (`firstSightOf`). The home,
-  lists and search show everything until a position is set.
+  saga); with none, only its undated facts (`firstSightOf`), and no
+  bar: such a page reads the same at every position. The home, lists
+  and search show everything until a position is set.
 - A link to a page the reader has not met yet (its first appearance is
   past the position) is withheld with that page: « took part in the
   Nika reveal » is the spoiler, whatever the link's own date.
 - A page its data does not date on the manga or the anime (115
   volumes, 10 sagas, the SBS, a character first seen in a databook) is
   dated by what it is linked to: the earliest linked chapter or episode,
-  else the earliest first appearance of its linked pages (a saga by its
-  arcs, an SBS by its volume's chapters), the medium with the most links
-  winning as in ADR-122 (`entryFor`, `server/entry.ts`). Pages, lists,
-  links and the search follow it; the search applies it after its SQL
-  gate, before its limit. The build's anchors (ADR-122) stay as they
-  are: it knows no reading axis, and a volume, numbered, is skipped
-  there like a chapter.
+  else the date of the page it first appears in (an SBS by its volume's
+  chapters), else the earliest first appearance of its linked pages (a
+  saga by its arcs) (`entryFor`, `server/entry.ts`). The manga wins
+  whenever a chapter is linked, unlike ADR-122's « most links »: a
+  manga reader never reaches an episode, and 12 characters linked to
+  more episodes than chapters (Bepo, Black Maria…) were hidden from
+  every manga reader. Pages, the sequence, lists, links and the search
+  follow it; the search applies it after its SQL gate, before its
+  limit. The build's anchors (ADR-122) stay as they are: it knows no
+  reading axis, and a volume, numbered, is skipped there like a chapter.
 - Tabs replace ADR-110's sub-pages: one address each, in English,
   never carrying the position (`src/lib/fiche-tabs.ts`). The old
   `former-members` and `former-users` answer under `members` and
-  `users` (308); a tab the page does not show at the reader's position
-  opens the overview (307), so a link shared by a reader further on
-  never ends on a 404. The canon `?scope=` survives a redirect; links
+  `users` (308, whatever the position); a tab the page does not show at
+  the reader's position opens the overview (307), so a link shared by a
+  reader further on never ends on a 404. An arc's tabs named after a
+  type are known whatever the position. The canon `?scope=` survives a redirect; links
   do not carry it on until step 2 (`WEB_APP.md`).
 - Entity types gain an optional `plural_labels` (additive; `check:compat`
   passes), for the rail, the lists and the home.
