@@ -286,6 +286,11 @@ moment CI passes, so the maintainer's edit lands on `main` within ~30
 seconds of clicking Save in the dashboard, without ever leaving the
 dashboard.
 
+The workflow, like `pr-area-label.yml`, listens to `pull_request` and
+skips forks. GitHub blocks `pull_request_target` by default in public
+repositories since 2026-12-02; both workflows used it and failed at
+startup on every pull request from 2026-12-09 to 2026-12-26 (THI-3193).
+
 ### Setup
 
 1. **Repo Settings → Secrets and variables → Actions → New repository
