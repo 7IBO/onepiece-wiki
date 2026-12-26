@@ -32,10 +32,6 @@
       "target": "anime-episode:527"
     },
     {
-      "type": "adapted-by",
-      "target": "anime-episode:6"
-    },
-    {
       "type": "features",
       "target": "character:monkey-d-luffy"
     },

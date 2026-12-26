@@ -32,10 +32,6 @@
       "target": "anime-episode:550"
     },
     {
-      "type": "adapted-by",
-      "target": "anime-episode:15"
-    },
-    {
       "type": "features",
       "target": "character:ikaros-much"
     }
