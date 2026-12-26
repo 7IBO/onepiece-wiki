@@ -10,10 +10,15 @@ here.
 
 ## What waits for Thibault here
 
-- **A merge with a migration**: a pull request that adds or changes a
-  script in `/data/migrations/`, or its `applied.json`. There is no
-  production database: these scripts rewrite the JSON of `/data`, and the
-  merge puts the result online.
+- **A merge with a migration**. There is no production database: a
+  migration here rewrites the JSON of `/data`, and the merge puts the
+  result online. It is a pull request that does one of these, with a
+  script or by hand (settled on 2026-12-26, Thibault can reopen it):
+  - adds or changes a script in `/data/migrations/`, or its
+    `applied.json`;
+  - makes a breaking schema change (the list is in
+    `docs/SCHEMA_SPEC.md`, « Breaking changes »);
+  - renames entity ids, or runs an import with `overwrite`.
 - **The R2 bucket** (images, `docs/IMAGES.md`): it is production storage.
   `bun run setup:r2-cors`, a bulk upload or a deletion there waits.
 - **Turning on a scheduled workflow**: `fandom-sync.yml` keeps its
@@ -32,17 +37,18 @@ merge carries from the list above, or from the kit's (a legal text, a
 publication, a spend, a bulk deletion), still waits.
 
 - **Deploy config** (`vercel.json`, the nitro preset, `NITRO_PRESET`)
-  cannot be verified locally: the pull request says so, its preview
-  deployment is checked before the merge and production right after.
-- **The dashboard's `via-dashboard` pull requests** keep their own path:
-  `auto-merge-dashboard.yml`, or an admin in the moderation queue. A
-  thread does not merge them.
+  cannot be verified locally, and pull requests get no preview
+  deployment. The pull request says so; the thread checks both sites in
+  production right after the merge, and reverts at once if one fails.
+- **Pull requests labelled `via-dashboard` or `import`** keep their own
+  path: `auto-merge-dashboard.yml`, or an admin in the moderation queue
+  (ADR-079). A thread does not merge them, and never adds the
+  `via-dashboard` label by hand.
 
 ## Budgets and quotas
 
 - **GitHub Actions**: the repository is public, its minutes are free. CI
-  runs on ready pull requests only (`ci.yml`), React Doctor in a second
-  job (`react-doctor.yml`).
+  runs on ready pull requests only (`ci.yml`).
 - **Vercel**: Thibault's Pro plan is shared by every app, with **100
   deployments per rolling 24 hours for the whole account**. Each push to
   `main` counts as one.

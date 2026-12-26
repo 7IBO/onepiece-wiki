@@ -6,7 +6,8 @@ vérifier que sur la plateforme.
 > **Règle du projet** (`/CLAUDE.md`, définition du « done », point 7) : la
 > configuration de déploiement : `vercel.json`, preset nitro,
 > `NITRO_PRESET` : **ne peut pas être vérifiée en local**. Elle ne se
-> prouve que sur la plateforme. Ne jamais la merger à l'aveugle. Rappel
+> prouve que sur la plateforme. Ne jamais la merger à l'aveugle : la
+> production se vérifie juste après le merge (`docs/regles.md`). Rappel
 > de l'incident #23 : un changement de `buildCommand` passait tous les
 > checks locaux et cassait le déploiement Vercel.
 

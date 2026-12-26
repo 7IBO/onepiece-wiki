@@ -8464,18 +8464,22 @@ wins over the shared rules, so reviewed, green pull requests kept waiting.
 
 **Rationale**: a revert undoes a merge without a migration. A migration
 rewrites the corpus in bulk, and later edits build on the new shape, so
-undoing it is a second migration. C was not asked for: the deploy config
-is checked on the preview deployment, then on production.
+undoing it is a second migration. C was not asked for: a revert undoes a
+bad deploy config too, once production is checked right after the merge
+(pull requests get no preview deployment).
 
 **Consequences**:
 
-- A thread merges on its own once CI is green and two independent reviews
-  are answered in the pull request.
-- Here a migration is a script of `/data/migrations/`, or a change to its
-  `applied.json`: the wiki has no production database.
+- A thread merges on its own once CI is green on the last commit and two
+  independent reviews are answered in the pull request.
+- The wiki has no production database, so `docs/regles.md` says what a
+  migration is here: a script of `/data/migrations/`, a breaking schema
+  change, an id rename or an import that overwrites. This reading is
+  Claude's; Thibault can reopen it.
 - The go covers the deploy alone. A bulk deletion, a spend, a publication,
   accounts and keys still wait, even inside a merge.
-- `via-dashboard` pull requests keep their own workflow.
+- `via-dashboard` and `import` pull requests keep their own path, with a
+  human (ADR-079).
 
 ## Template for new entries
 
