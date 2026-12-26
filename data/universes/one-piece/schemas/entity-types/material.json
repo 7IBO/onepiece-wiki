@@ -3,6 +3,10 @@
   "id": "material",
   "schema_version": 1,
   "labels": { "en": "Material", "fr": "Matériau" },
+  "plural_labels": {
+    "en": "Materials",
+    "fr": "Matériaux"
+  },
   "url_segment": "materials",
   "properties": [
     { "id": "name", "required": true, "historical": true, "localizable": true },

@@ -3,6 +3,10 @@
   "id": "saga",
   "schema_version": 1,
   "labels": { "en": "Saga", "fr": "Saga" },
+  "plural_labels": {
+    "en": "Sagas",
+    "fr": "Sagas"
+  },
   "url_segment": "sagas",
   "properties": [
     { "id": "name", "required": true, "historical": true, "localizable": true },

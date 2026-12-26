@@ -6,6 +6,10 @@
     "en": "Location",
     "fr": "Lieu"
   },
+  "plural_labels": {
+    "en": "Locations",
+    "fr": "Lieux"
+  },
   "url_segment": "locations",
   "properties": [
     {

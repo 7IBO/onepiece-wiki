@@ -3,6 +3,10 @@
   "id": "concept",
   "schema_version": 1,
   "labels": { "en": "Concept", "fr": "Concept" },
+  "plural_labels": {
+    "en": "Concepts",
+    "fr": "Concepts"
+  },
   "url_segment": "concepts",
   "properties": [
     { "id": "name", "required": true, "historical": true, "localizable": true },

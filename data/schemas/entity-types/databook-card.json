@@ -6,6 +6,10 @@
     "en": "Databook card",
     "fr": "Fiche de databook"
   },
+  "plural_labels": {
+    "en": "Databook cards",
+    "fr": "Fiches de databook"
+  },
   "url_segment": "databook-cards",
   "properties": [
     {

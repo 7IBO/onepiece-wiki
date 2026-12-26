@@ -6,6 +6,10 @@
     "en": "Event",
     "fr": "Évènement"
   },
+  "plural_labels": {
+    "en": "Events",
+    "fr": "Évènements"
+  },
   "url_segment": "events",
   "properties": [
     {

@@ -6,6 +6,10 @@
     "en": "Volume",
     "fr": "Tome"
   },
+  "plural_labels": {
+    "en": "Volumes",
+    "fr": "Tomes"
+  },
   "short_labels": {
     "en": "Volume",
     "fr": "Tome"

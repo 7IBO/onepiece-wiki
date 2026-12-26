@@ -6,6 +6,10 @@
     "en": "Devil Fruit",
     "fr": "Fruit du Démon"
   },
+  "plural_labels": {
+    "en": "Devil Fruits",
+    "fr": "Fruits du démon"
+  },
   "url_segment": "devil-fruits",
   "properties": [
     {

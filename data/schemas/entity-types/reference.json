@@ -3,6 +3,10 @@
   "id": "reference",
   "schema_version": 1,
   "labels": { "en": "External reference", "fr": "Référence externe" },
+  "plural_labels": {
+    "en": "External references",
+    "fr": "Références externes"
+  },
   "url_segment": "references",
   "properties": [
     {

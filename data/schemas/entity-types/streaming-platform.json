@@ -6,6 +6,10 @@
     "en": "Platform",
     "fr": "Plateforme"
   },
+  "plural_labels": {
+    "en": "Platforms",
+    "fr": "Plateformes"
+  },
   "public_listing": false,
   "url_segment": "platforms",
   "properties": [

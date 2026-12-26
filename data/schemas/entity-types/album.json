@@ -3,6 +3,10 @@
   "id": "album",
   "schema_version": 1,
   "labels": { "en": "Album", "fr": "Album" },
+  "plural_labels": {
+    "en": "Albums",
+    "fr": "Albums"
+  },
   "url_segment": "albums",
   "properties": [
     { "id": "name", "required": true, "historical": true, "localizable": true },

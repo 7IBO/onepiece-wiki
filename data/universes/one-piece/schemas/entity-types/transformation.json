@@ -3,6 +3,10 @@
   "id": "transformation",
   "schema_version": 1,
   "labels": { "en": "Transformation", "fr": "Transformation" },
+  "plural_labels": {
+    "en": "Transformations",
+    "fr": "Transformations"
+  },
   "url_segment": "transformations",
   "properties": [
     { "id": "name", "required": true, "historical": true, "localizable": true },
