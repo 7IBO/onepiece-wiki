@@ -3,6 +3,10 @@
   "id": "company",
   "schema_version": 1,
   "labels": { "en": "Company", "fr": "Société" },
+  "plural_labels": {
+    "en": "Companies",
+    "fr": "Sociétés"
+  },
   "url_segment": "companies",
   "properties": [
     { "id": "name", "required": true, "historical": true, "localizable": true },

@@ -70,15 +70,15 @@ export function renderSitemap(paths: readonly string[], origin: string = SITE_OR
 }
 
 /**
- * Closed to robots: the server functions the pages call. The search
- * results stay open so robots read their `noindex`; the legacy `/e/`
- * and `/t/` prefixes stay open so robots follow their 301.
+ * Closed to robots: the data routes the pages call (`/api/`). The
+ * search results stay open so robots read their `noindex`; the legacy
+ * `/e/` and `/t/` prefixes stay open so robots follow their redirect.
  */
 export function renderRobots(
   origin: string = SITE_ORIGIN,
   opening: SitemapOpening = SITEMAP_OPENING,
 ): string {
-  const lines = ['User-agent: *', 'Allow: /', 'Disallow: /_serverFn/', ''];
+  const lines = ['User-agent: *', 'Allow: /', 'Disallow: /api/', ''];
   if (isSitemapOpen(opening)) lines.push(`Sitemap: ${origin}/sitemap.xml`, '');
   return lines.join('\n');
 }

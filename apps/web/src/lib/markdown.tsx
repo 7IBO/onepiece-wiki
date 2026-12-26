@@ -21,7 +21,7 @@ function renderInline(text: string): ReactNode {
     }
     if (part.startsWith('`') && part.endsWith('`') && part.length > 2) {
       return (
-        <code key={i} className='rounded-sm bg-surface-2 px-1 py-0.5 font-mono text-[0.85em]'>
+        <code key={i}>
           {part.slice(1, -1)}
         </code>
       );
@@ -33,7 +33,6 @@ function renderInline(text: string): ReactNode {
           key={i}
           href={link[2]}
           rel='noreferrer'
-          className='text-link underline decoration-link/40 underline-offset-2 hover:decoration-link-hover'
         >
           {link[1]}
         </a>
@@ -118,53 +117,32 @@ export function parseBlocks(markdown: string): Block[] {
 export function Markdown({ markdown }: { readonly markdown: string; }): ReactElement {
   const blocks = parseBlocks(markdown);
   return (
-    <div className='max-w-[68ch] space-y-4 text-[14.5px] leading-[1.7] text-fg/90'>
+    <div className='prose'>
       {blocks.map((block, i) => {
         switch (block.kind) {
-          case 'heading': {
-            const sizes = [
-              'text-xl',
-              'text-lg',
-              'text-base',
-              'text-base',
-              'text-base',
-              'text-base',
-            ];
-            return (
-              <h3
-                key={i}
-                className={`display mt-7 font-bold text-fg ${
-                  sizes[block.level - 1] ?? 'text-base'
-                }`}
-              >
-                {renderInline(block.text)}
-              </h3>
-            );
-          }
+          case 'heading':
+            return <h3 key={i} className='h3'>{renderInline(block.text)}</h3>;
           case 'quote':
             return (
-              <blockquote key={i} className='border-l-2 border-line-strong pl-4 text-muted italic'>
+              <blockquote key={i}>
                 {renderInline(block.text)}
               </blockquote>
             );
           case 'code':
             return (
-              <pre
-                key={i}
-                className='overflow-x-auto rounded-md bg-surface-2 p-4 font-mono text-sm'
-              >
+              <pre key={i}>
                 {block.text}
               </pre>
             );
           case 'list':
             return block.ordered
               ? (
-                <ol key={i} className='list-decimal space-y-1 pl-6 marker:text-faint'>
+                <ol key={i}>
                   {block.items.map((item, j) => <li key={j}>{renderInline(item)}</li>)}
                 </ol>
               )
               : (
-                <ul key={i} className='list-disc space-y-1 pl-6 marker:text-faint'>
+                <ul key={i}>
                   {block.items.map((item, j) => <li key={j}>{renderInline(item)}</li>)}
                 </ul>
               );

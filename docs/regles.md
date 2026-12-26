@@ -37,8 +37,9 @@ in the pull request. That covers the deploy alone: whatever else the
 merge carries from the list above, or from the kit's (a legal text, a
 publication, a spend, a bulk deletion), still waits.
 
-- **Deploy config** (`vercel.json`, the nitro preset, `NITRO_PRESET`)
-  cannot be verified locally, and pull requests get no preview
+- **Deploy config** (`vercel.json`, `apps/web/next.config.ts`, the Node
+  version of `apps/web/package.json`'s `engines`, the dashboard's nitro
+  preset and `NITRO_PRESET`) cannot be verified locally, and pull requests get no preview
   deployment. The pull request says so; the thread checks both sites in
   production right after the merge, and reverts at once if one fails.
 - **Pull requests labelled `via-dashboard` or `import`** keep their own
@@ -73,7 +74,7 @@ publication, a spend, a bulk deletion), still waits.
   `bun test`, `bun run format`, `bun run validate`; build:
   `bun run -F @onepiece-wiki/dashboard build`. The `toolchain` skill
   gives the full sequence before a push.
-- **Interface**: tokens in `apps/web/src/styles.css` (`@theme`), the
+- **Interface**: tokens in `apps/web/src/app/globals.css` (`@theme`), the
   public site in `docs/WEB_APP.md`, taste and rejected directions in
   `docs/VISION.md`. UI in French and English (`web_locale` cookie); slugs
   and URLs in English.

@@ -7,19 +7,19 @@ journal of SEO changes.
 
 ## Where each item is written
 
-| Item                                              | Where                                                                                                                                   |
-| ------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------- |
-| Title                                             | each route's `head` in `apps/web/src/routes/`                                                                                           |
-| Description                                       | `apps/web/src/lib/seo.ts`, called in the route's loader; texts in `lib/chrome.ts` (`seo*` keys)                                         |
-| Canonical                                         | `apps/web/src/lib/seo.ts` (`SITE_ORIGIN`, `canonicalUrl`)                                                                               |
-| noindex                                           | `seoHead` in `lib/seo.ts`; which entity is open comes from `isEntityOpened` (`server/sitemap.ts`), read in `fetchEntity` (`src/api.ts`) |
-| hreflang                                          | none (gap below)                                                                                                                        |
-| Structured data (JSON-LD)                         | none yet (ROADMAP Phase 6.5)                                                                                                            |
-| Sitemap                                           | `apps/web/server/sitemap.ts`, served by `src/routes/sitemap[.]xml.ts`                                                                   |
-| robots.txt                                        | `renderRobots` in `server/sitemap.ts`, served by `src/routes/robots[.]txt.ts`                                                           |
-| Share card (1200 × 630)                           | none yet (ROADMAP Phase 6.5)                                                                                                            |
-| Redirects of old addresses                        | `src/routes/e.$type.$slug.tsx`, `src/routes/t.$type.tsx` (301)                                                                          |
-| The check that every public address still answers | none yet                                                                                                                                |
+| Item                                              | Where                                                                                                                           |
+| ------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------- |
+| Title                                             | each page's `generateMetadata` in `apps/web/src/app/`, through `pageMetadata` (`src/lib/seo.ts`)                                |
+| Description                                       | `apps/web/src/lib/seo.ts`, called in `generateMetadata`; texts in `lib/chrome.ts` (`seo*` keys)                                 |
+| Canonical                                         | `apps/web/src/lib/seo.ts` (`SITE_ORIGIN`, `canonicalUrl`)                                                                       |
+| noindex                                           | `pageMetadata` in `lib/seo.ts`; which entity is open comes from `isEntityOpened` (`server/sitemap.ts`), read in `ficheMetadata` |
+| hreflang                                          | none (gap below)                                                                                                                |
+| Structured data (JSON-LD)                         | none yet (ROADMAP Phase 6.5)                                                                                                    |
+| Sitemap                                           | `apps/web/server/sitemap.ts`, served by `src/app/sitemap.xml/route.ts`                                                          |
+| robots.txt                                        | `renderRobots` in `server/sitemap.ts`, served by `src/app/robots.txt/route.ts`                                                  |
+| Share card (1200 × 630)                           | none yet (ROADMAP Phase 6.5)                                                                                                    |
+| Redirects of old addresses                        | `redirects()` in `apps/web/next.config.ts` (308, permanent)                                                                     |
+| The check that every public address still answers | none yet                                                                                                                        |
 
 ## What a page carries
 
@@ -39,7 +39,7 @@ journal of SEO changes.
 | Address                                          | How                                                           | Why                                            |
 | ------------------------------------------------ | ------------------------------------------------------------- | ---------------------------------------------- |
 | `/search`                                        | `noindex, follow` (left open in robots.txt so robots read it) | a results page is a variant of the corpus      |
-| `/_serverFn/`                                    | `Disallow`                                                    | the data calls of the pages, not pages         |
+| `/api/`                                          | `Disallow`                                                    | the data calls of the pages, not pages         |
 | entity sub-pages (`/{segment}/{slug}/{section}`) | `noindex, follow`, out of the sitemap                         | they repeat their overview's facts             |
 | an entity not yet opened                         | `noindex, follow`, out of the sitemap                         | opening in steps, below                        |
 | types with `public_listing: false`               | out of the sitemap, never opened                              | not shown on the home page or in search either |

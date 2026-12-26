@@ -1,5 +1,11 @@
 # Refonte du site public : direction et conditions de qualité
 
+> **26/12/2026.** La direction visuelle de ce fichier (palette, typo,
+> jetons de `styles.css`) est remplacée par celle que Thibault a suivie
+> du 16 au 26/12 : `docs/design-system.md` et `apps/web/src/app/globals.css`
+> (ADR-141). Ses conditions de qualité d'une PR restent valables. Là où
+> il parle de couleur, de typo ou de `styles.css`, `design-system.md` gagne.
+
 Tranché le 01/12/2026, d'après l'audit du site et des données du 29/11
 (`docs/audits/2026-11-29-audit-site-et-refonte.md`). La décision de fond
 est ADR-134.

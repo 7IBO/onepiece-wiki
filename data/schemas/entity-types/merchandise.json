@@ -3,6 +3,10 @@
   "id": "merchandise",
   "schema_version": 1,
   "labels": { "en": "Merchandise", "fr": "Produit dérivé" },
+  "plural_labels": {
+    "en": "Merchandise",
+    "fr": "Produits dérivés"
+  },
   "url_segment": "merchandise",
   "properties": [
     { "id": "title_key", "required": true, "historical": false, "localizable": true },

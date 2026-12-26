@@ -3,6 +3,10 @@
   "id": "sbs-qa",
   "schema_version": 1,
   "labels": { "en": "SBS Q&A", "fr": "Q&R SBS" },
+  "plural_labels": {
+    "en": "SBS questions",
+    "fr": "Questions des SBS"
+  },
   "url_segment": "sbs-qa",
   "properties": [
     { "id": "question_key", "required": true, "historical": false, "localizable": true },

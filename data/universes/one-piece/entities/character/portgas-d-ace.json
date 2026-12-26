@@ -8,21 +8,21 @@
     "name": [
       {
         "value_key": "character.portgas-d-ace.name.common",
-        "since": "manga-chapter:1",
+        "since": "manga-chapter:154",
         "name_type": "common"
       }
     ],
     "epithet": [
       {
         "value_key": "character.portgas-d-ace.epithet.fire-fist",
-        "since": "manga-chapter:1"
+        "since": "manga-chapter:159"
       }
     ],
     "bounty": [
-      { "value": 550000000, "since": "manga-chapter:1" }
+      { "value": 550000000 }
     ],
     "status": [
-      { "value": "alive", "since": "manga-chapter:1" },
+      { "value": "alive", "since": "manga-chapter:154" },
       {
         "value": "dead",
         "since": "manga-chapter:574",

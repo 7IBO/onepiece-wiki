@@ -15,7 +15,7 @@
     },
     "@onepiece-wiki/web#build": {
       "dependsOn": ["^build", "@onepiece-wiki/db-builder#build:db"],
-      "outputs": [".output/**", ".vercel/output/**"]
+      "outputs": [".next/**", "!.next/cache/**"]
     },
     "typecheck": {
       "dependsOn": ["^typecheck"],

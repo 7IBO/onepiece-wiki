@@ -53,6 +53,7 @@ import { getCatalogue } from './catalogue.ts';
 // bun:sqlite-backed module.
 import * as db from './db.ts';
 import type { SearchHitRow } from './db.ts';
+import { isEntityIdVisible } from './entry.ts';
 import { EMPTY_CURSOR, type ProgressCursor } from './progress.ts';
 import { ftsMatchExpression } from './search-sql.ts';
 import { buildEntityCardView, type ImageView, type Locale, propertyLabel } from './views.ts';
@@ -81,6 +82,8 @@ export type SearchView = {
   readonly results: readonly SearchResultView[];
   /** True when the fuzzy pass contributed — the UI says "approximate". */
   readonly approximate: boolean;
+  /** True when more pages matched than the list shows. */
+  readonly truncated: boolean;
 };
 
 // ---------------------------------------------------------------------------
@@ -268,7 +271,7 @@ export async function buildSearchView(
   const cat = await getCatalogue();
   const normalizedQuery = normalizeSearchText(query);
   const match = ftsMatchExpression(query);
-  if (match === null) return { query, results: [], approximate: false };
+  if (match === null) return { query, results: [], approximate: false, truncated: false };
 
   const lexical = db.searchLexical(match, cursor, LEXICAL_FETCH);
   const distinctLexicalEntities = new Set(lexical.map((hit) => hit.entity_id)).size;
@@ -302,7 +305,18 @@ export async function buildSearchView(
     }
   }
 
-  const ranked = [...best.values()]
+  // The SQL gate knows a page's own dates; a volume, a saga or an SBS is
+  // dated by what it holds, which only the view layer reads
+  // (`isEntityIdVisible`). A type the schema keeps off the public
+  // listings (`public_listing: false`, a streaming service) is left out
+  // too: its page stays served at its address. Both before the limit, so
+  // the count holds.
+  const shown = [...best.values()]
+    .filter(({ scored }) =>
+      cat.entityTypes.get(scored.hit.entity_type)?.public_listing !== false
+      && isEntityIdVisible(scored.hit.entity_id, cursor)
+    );
+  const ranked = shown
     .sort((a, b) =>
       b.score - a.score || a.scored.hit.entity_id.localeCompare(b.scored.hit.entity_id)
     )
@@ -312,11 +326,6 @@ export async function buildSearchView(
   let approximate = false;
   for (const { scored: candidate } of ranked) {
     const hit = candidate.hit;
-    // Un type que le schema retire des rubriques publiques
-    // (`public_listing: false`) ne remonte pas non plus dans la
-    // recherche : proposer « Crunchyroll » a qui cherche un nom de
-    // personnage n'aide personne. Sa page reste servie a son URL.
-    if (cat.entityTypes.get(hit.entity_type)?.public_listing === false) continue;
     const card = buildEntityCardView(hit.entity_id, cat, locale, cursor);
     if (card === null) continue;
     // The label is resolved through the SAME gate as the match — and
@@ -345,5 +354,5 @@ export async function buildSearchView(
     });
   }
 
-  return { query, results, approximate };
+  return { query, results, approximate, truncated: shown.length > SEARCH_RESULT_LIMIT };
 }

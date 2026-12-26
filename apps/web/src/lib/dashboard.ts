@@ -1,22 +1,14 @@
 /**
- * L'adresse du dashboard, en un seul endroit.
- *
- * `VITE_DASHBOARD_URL` est une surcharge de build ; par defaut c'est le
- * dashboard de production. La constante vivait dans `ContributeStrip`,
- * ou elle etait juste — et `IncompletePanel`, qui a exactement le meme
- * besoin (« va editer cette entite »), pointait a cote : il envoyait
- * sur `/e/<type>/<slug>`, une route du wiki qui redirige en 301 vers la
- * page d'ou l'on vient. Le bouton « Complete this page » rechargeait
- * donc la meme page. Une seule source, et les deux boutons vont au
- * meme endroit.
+ * The dashboard's address, in one place. `NEXT_PUBLIC_DASHBOARD_URL`
+ * overrides it at build time; by default it is the production dashboard.
  */
-const envUrl: unknown = import.meta.env['VITE_DASHBOARD_URL'];
+const envUrl = process.env['NEXT_PUBLIC_DASHBOARD_URL'];
 
 export const DASHBOARD_URL: string = typeof envUrl === 'string' && envUrl !== ''
   ? envUrl.replace(/\/$/, '')
   : 'https://dashboard.onepiece.wiki';
 
-/** Le formulaire d'edition du dashboard pour une entite. */
+/** The dashboard's edit form for an entity. */
 export function dashboardEntityUrl(type: string, slug: string): string {
   return `${DASHBOARD_URL}/types/${type}/${slug}`;
 }

@@ -1,313 +1,302 @@
 /**
- * Chrome microcopy for the public wiki app — the ONLY strings the
- * app hardcodes (navigation labels, section headings, empty states).
- * All content labels (entity types, properties, vocabularies,
- * relation directions) come from the schema catalogue / the SQLite
- * artifact, resolved server-side in `server/views.ts`.
+ * Chrome microcopy for the public wiki app: the ONLY strings the app
+ * hardcodes (navigation, headings, states). Every content label
+ * (entity types, properties, vocabularies, relation directions) comes
+ * from the schema catalogue or the SQLite artifact, resolved
+ * server-side in `server/views.ts`. Writing rules: docs/REFONTE.md.
  */
 export type Locale = 'en' | 'fr';
 
-export const SUPPORTED_LOCALES: readonly Locale[] = ['en', 'fr'] as const;
-
 const STRINGS = {
-  siteName: { en: 'One Piece Wiki', fr: 'One Piece Wiki' },
-  tagline: {
-    en: 'A spoiler-aware One Piece encyclopedia',
-    fr: 'Une encyclopédie One Piece sans spoilers',
+  siteName: { en: 'onepiece.wiki', fr: 'onepiece.wiki' },
+  searchPlaceholder: {
+    en: 'Search a character, a place, a chapter',
+    fr: 'Rechercher un personnage, un lieu, un chapitre',
   },
-  browseByType: { en: 'Browse the wiki', fr: 'Parcourir le wiki' },
-  entitiesIndexed: { en: 'entries indexed', fr: 'entrées indexées' },
-  entries: { en: 'entries', fr: 'entrées' },
-  entry: { en: 'entry', fr: 'entrée' },
-  properties: { en: 'Facts', fr: 'Fiche' },
-  history: { en: 'History', fr: 'Historique' },
-  connections: { en: 'Connections', fr: 'Connexions' },
-  referencedBy: { en: 'Referenced by', fr: 'Référencé par' },
-  about: { en: 'About', fr: 'À propos' },
-  firstAppearance: { en: 'First appearance', fr: 'Première apparition' },
-  since: { en: 'since', fr: 'depuis' },
-  until: { en: 'until', fr: 'jusqu’à' },
-  during: { en: 'during', fr: 'pendant' },
-  actually: { en: 'In truth', fr: 'En vérité' },
-  autoImported: {
-    en: 'Not yet reviewed by a human',
-    fr: 'Pas encore relu par un humain',
+  search: { en: 'Search', fr: 'Rechercher' },
+  searchNoResult: {
+    en: 'Nothing matches up to your position.',
+    fr: 'Rien ne correspond jusqu’à ta position.',
   },
-  emptyType: {
-    en: 'Nothing catalogued under this type yet.',
-    fr: 'Rien de catalogué sous ce type pour le moment.',
+  searchHint: {
+    en: 'Names, epithets, chapter titles. Nothing past your position is searched.',
+    fr: 'Noms, surnoms, titres de chapitre. Rien après ta position n’est cherché.',
   },
-  notFoundTitle: { en: 'Lost at sea', fr: 'Perdu en mer' },
-  notFoundBody: {
-    en: 'This page does not exist, or has not been logged yet.',
-    fr: 'Cette page n’existe pas, ou n’a pas encore été consignée.',
+  searchHintAll: {
+    en: 'Names, epithets, chapter titles.',
+    fr: 'Noms, surnoms, titres de chapitre.',
   },
-  backHome: { en: 'Back to the wiki', fr: 'Retour au wiki' },
-  footerNote: {
+  searchNoResultAll: { en: 'Nothing matches.', fr: 'Rien ne correspond.' },
+  searchAll: { en: 'All results', fr: 'Tous les résultats' },
+  searchResults: { en: 'Results', fr: 'Résultats' },
+  searchTitle: { en: 'Search', fr: 'Recherche' },
+  searchCount: { en: '{n} results up to your position', fr: '{n} résultats jusqu’à ta position' },
+  searchCountApprox: {
+    en: '{n} close results up to your position',
+    fr: '{n} résultats proches jusqu’à ta position',
+  },
+  searchCountAll: { en: '{n} results', fr: '{n} résultats' },
+  searchCountOne: { en: 'One result up to your position', fr: 'Un résultat jusqu’à ta position' },
+  searchCountOneAll: { en: 'One result', fr: 'Un résultat' },
+  searchCountOneApprox: {
+    en: 'One close result up to your position',
+    fr: 'Un résultat proche jusqu’à ta position',
+  },
+  searchCountOneApproxAll: { en: 'One close result', fr: 'Un résultat proche' },
+  searchCountTop: {
+    en: 'The {n} best results up to your position',
+    fr: 'Les {n} meilleurs résultats jusqu’à ta position',
+  },
+  searchCountTopAll: { en: 'The {n} best results', fr: 'Les {n} meilleurs résultats' },
+  searchCountApproxAll: { en: '{n} close results', fr: '{n} résultats proches' },
+  paletteKeys: {
+    en: '↑ ↓ to move · Enter to open · Esc to close',
+    fr: '↑ ↓ pour choisir · Entrée pour ouvrir · Échap pour fermer',
+  },
+  skip: { en: 'Skip to content', fr: 'Aller au contenu' },
+  close: { en: 'Close', fr: 'Fermer' },
+  menuOpen: { en: 'Wiki sections', fr: 'Sections du wiki' },
+  menuClose: { en: 'Close the sections', fr: 'Fermer les sections' },
+  railLabel: { en: 'The wiki', fr: 'Le wiki' },
+  home: { en: 'Home', fr: 'Accueil' },
+  groupWorld: { en: 'World', fr: 'Univers' },
+  groupStory: { en: 'Story', fr: 'Histoire' },
+  groupWiki: { en: 'The wiki', fr: 'Le wiki' },
+  legal: { en: 'Legal notice', fr: 'Mentions légales' },
+  design: { en: 'Design system', fr: 'Design system' },
+  // The reader's position
+  positionNone: { en: 'Set my position', fr: 'Dire où j’en suis' },
+  positionNoneShort: { en: 'My position', fr: 'Où j’en suis' },
+  positionChapter: { en: 'Ch. {n}', fr: 'Ch. {n}' },
+  positionEpisode: { en: 'Ep. {n}', fr: 'Ép. {n}' },
+  positionAria: { en: 'Your position: {where}. Change', fr: 'Ta position : {where}. Changer' },
+  positionTitle: { en: 'Where are you?', fr: 'Où en es-tu ?' },
+  positionAxis: { en: 'I follow', fr: 'Je suis' },
+  manga: { en: 'Manga', fr: 'Manga' },
+  anime: { en: 'Anime', fr: 'Animé' },
+  lastChapter: { en: 'Last chapter read', fr: 'Dernier chapitre lu' },
+  lastEpisode: { en: 'Last episode watched', fr: 'Dernier épisode vu' },
+  positionApply: { en: 'Read the wiki up to there', fr: 'Lire le wiki jusque-là' },
+  positionLatest: { en: 'I am up to date, hide nothing', fr: 'Je suis à jour, ne rien cacher' },
+  positionClear: { en: 'Forget my position', fr: 'Oublier ma position' },
+  positionLatestShort: { en: 'I am up to date', fr: 'Je suis à jour' },
+  positionNote: {
+    en: 'Kept on this device. A shared link never carries your position.',
+    fr: 'Gardé sur cet appareil. Un lien partagé n’emporte jamais ta position.',
+  },
+  positionOutOf: { en: 'of {n}', fr: 'sur {n}' },
+  arcHint: { en: '{arc} arc, {unit} {from} to {to}', fr: 'Arc {arc}, {unit} {from} à {to}' },
+  unitChapter: { en: 'ch.', fr: 'ch.' },
+  unitEpisode: { en: 'ep.', fr: 'ép.' },
+  firstSightChapter: {
+    en: 'This page stops at chapter {n}.',
+    fr: 'Cette fiche s’arrête au chapitre {n}.',
+  },
+  firstSightEpisode: {
+    en: 'This page stops at episode {n}.',
+    fr: 'Cette fiche s’arrête à l’épisode {n}.',
+  },
+  firstSightMore: {
+    en: 'Say where you are: the page will show everything up to there, nothing after.',
+    fr: 'Dis où tu en es : la fiche montrera tout jusque-là, rien après.',
+  },
+  // References
+  chapterShort: { en: 'ch. {n}', fr: 'ch. {n}' },
+  episodeShort: { en: 'ep. {n}', fr: 'ép. {n}' },
+  since: { en: 'since {ref}', fr: 'depuis le {ref}' },
+  until: { en: 'until {ref}', fr: 'jusqu’au {ref}' },
+  fromTo: { en: '{from} to {to}', fr: 'du {from} au {to}' },
+  // Home
+  homeTitle: { en: 'The One Piece wiki that waits for you', fr: 'Le wiki One Piece qui t’attend' },
+  homeLead: {
     en:
-      'Community-built, versioned by in-universe progression. One Piece © Eiichiro Oda / Shueisha, Toei Animation.',
+      'Every fact is dated by the chapter or episode it comes from. Say where you are, and nothing past it shows.',
     fr:
-      'Construit par la communauté, versionné par progression dans l’œuvre. One Piece © Eiichiro Oda / Shueisha, Toei Animation.',
+      'Chaque fait est daté par le chapitre ou l’épisode d’où il vient. Dis où tu en es, et rien après ne s’affiche.',
   },
-  languageLabel: { en: 'Language', fr: 'Langue' },
-
-  // Spoiler cursor
-  setProgress: { en: 'Set my progress', fr: 'Définir ma progression' },
-  // Listings
-  listProgressNote: {
-    en:
-      'These counts are yours. Anything that appears later than your position is neither listed nor counted.',
+  homeResume: { en: 'Where you are', fr: 'Où tu en es' },
+  language: { en: 'Language', fr: 'Langue' },
+  homeTitlesPast: {
+    en: 'Titles past your position stay hidden: a title can tell what happens.',
+    fr: 'Les titres après ta position restent cachés : un titre peut raconter ce qui arrive.',
+  },
+  homeTitlesHidden: {
+    en: 'Titles stay hidden until you say where you are: a title can tell what happens.',
     fr:
-      'Les comptes sont ceux de ta progression. Ce qui apparaît plus tard n’est ni listé, ni compté.',
+      'Les titres restent cachés tant que tu n’as pas dit où tu en es : un titre peut raconter ce qui arrive.',
   },
-  listLoadMore: { en: 'Load more', fr: 'Afficher la suite' },
-  listReset: { en: 'Reset', fr: 'Réinitialiser' },
-  listSortOrdinal: { en: 'In order', fr: 'Dans l’ordre' },
-  listSortName: { en: 'A–Z', fr: 'A–Z' },
-  // Home — the two states of the entry page.
-  homeNoProgressTitle: {
-    en: 'Read without being spoiled.',
-    fr: 'Lis sans te faire spoiler.',
+  homeAtChapter: { en: 'You are at chapter {n}', fr: 'Tu en es au chapitre {n}' },
+  homeAtEpisode: { en: 'You are at episode {n}', fr: 'Tu en es à l’épisode {n}' },
+  homeArc: { en: '{arc} arc.', fr: 'Arc {arc}.' },
+  homeStops: {
+    en: 'The whole wiki stops there: nothing that follows is sent to your browser.',
+    fr: 'Tout le wiki s’arrête là : rien de ce qui suit n’est envoyé à ton navigateur.',
   },
-  homeNoProgressBody: {
-    en:
-      'Tell this wiki where you are and every page, every search and every image stops there. Until you do, titles stay hidden: only what has been released is shown.',
-    fr:
-      'Dis à ce wiki où tu en es : chaque page, chaque recherche et chaque image s’arrêteront là. En attendant, les titres restent masqués : seul ce qui est paru est affiché.',
+  homeNextChapter: { en: 'I read the next chapter', fr: 'J’ai lu le chapitre suivant' },
+  homeNextEpisode: { en: 'I saw the next episode', fr: 'J’ai vu l’épisode suivant' },
+  homeChange: { en: 'Change my position', fr: 'Changer de position' },
+  roadAria: {
+    en: 'Your road: {unit} {n}. What follows is not shown.',
+    fr: 'Ta route : {unit} {n}. La suite n’est pas affichée.',
   },
-  homeResumeTitle: { en: 'Pick up where you left off.', fr: 'Reprends là où tu t’es arrêté.' },
-  homeResumeBody: {
-    en:
-      'Everything you read here stops at your position. No page, no search, no illustration will show you what comes next.',
-    fr:
-      'Tout ce que tu lis ici s’arrête à ta position. Aucune page, aucune recherche, aucune illustration ne te montrera la suite.',
-  },
+  roadTo: { en: 'to', fr: 'à' },
+  homeNext: { en: 'Next: {title}', fr: 'Ensuite : {title}' },
+  homeCrossed: { en: 'Just behind you', fr: 'Juste derrière toi' },
   homeReleases: { en: 'Latest releases', fr: 'Dernières sorties' },
-  homeReleasesNote: {
-    en: 'Release dates are public; titles are not, because they tell the story.',
-    fr: 'Les dates de parution sont publiques ; les titres, non : ils racontent.',
+  homeBrowse: { en: 'Browse the wiki', fr: 'Parcourir le wiki' },
+  withheld: { en: 'Title hidden until you get there', fr: 'Titre caché jusqu’à ce que tu y sois' },
+  pages: { en: '{n} pages', fr: '{n} fiches' },
+  page: { en: '1 page', fr: '1 fiche' },
+  // Lists
+  listCount: { en: '{n} pages up to your position', fr: '{n} fiches jusqu’à ta position' },
+  listCountAll: { en: '{n} pages', fr: '{n} fiches' },
+  listEmpty: {
+    en: 'Nothing here yet up to your position.',
+    fr: 'Rien ici jusqu’à ta position.',
   },
-  homeTitleHidden: { en: 'Title hidden', fr: 'Titre masqué' },
-  homeExplore: { en: 'Explore the universe', fr: 'Explorer l’univers' },
-  facetSearch: { en: 'Filter…', fr: 'Filtrer…' },
-  facetNoMatch: { en: 'No match', fr: 'Aucun résultat' },
-  homeContinue: { en: 'Continue', fr: 'Continuer' },
-  progressTitle: { en: 'My progress', fr: 'Ma progression' },
-  progressHint: {
-    en: 'Everything beyond these points is hidden across the wiki.',
-    fr: 'Tout ce qui dépasse ces repères est masqué sur tout le wiki.',
-  },
-  progressManga: { en: 'Manga chapter', fr: 'Chapitre (manga)' },
-  progressAnime: { en: 'Anime episode', fr: 'Épisode (anime)' },
-  progressSave: { en: 'Save', fr: 'Enregistrer' },
-  progressCancel: { en: 'Cancel', fr: 'Annuler' },
-  progressWhere: { en: 'Where are you?', fr: 'Où en es-tu ?' },
-  progressLastArc: {
-    en: 'Which arc did you finish last?',
-    fr: 'Quel est le dernier arc que tu as terminé ?',
-  },
-  progressWithinArc: { en: 'Where in {arc}?', fr: 'Où dans {arc} ?' },
-  progressEditable: {
-    en: 'Changeable at any time from the header.',
-    fr: 'Modifiable à tout moment depuis l’en-tête.',
-  },
-  progressAxisManga: { en: 'Manga', fr: 'Manga' },
-  progressAxisAnime: { en: 'Anime', fr: 'Anime' },
-  progressNoScale: {
-    en: 'No arc carries a range on this axis yet: set the number directly.',
-    fr: 'Aucun arc ne porte encore d’intervalle sur cet axe : règle le numéro directement.',
-  },
-  progressExact: { en: 'Exact number', fr: 'Numéro exact' },
-  progressStarting: { en: 'Just starting', fr: 'Je débute' },
-  progressUpToDate: { en: 'Fully caught up', fr: 'Je suis à jour' },
-  progressLoading: { en: 'Loading the arcs…', fr: 'Chargement des arcs…' },
-  progressReset: { en: 'Show everything', fr: 'Tout afficher' },
-  chapterShort: { en: 'Ch.', fr: 'Ch.' },
-  episodeShort: { en: 'Ep.', fr: 'Ép.' },
-  bannerTitle: { en: 'Dodge the spoilers', fr: 'Éviter les spoilers' },
-  bannerBody: {
-    en:
-      'Tell the wiki where you are in the manga or the anime and every page hides what happens later.',
-    fr:
-      'Indique au wiki où tu en es dans le manga ou l’anime : chaque page masquera ce qui arrive ensuite.',
-  },
-  bannerDismiss: { en: 'Later', fr: 'Plus tard' },
-  gatedTitle: {
-    en: 'Not yet in your progress',
-    fr: 'Pas encore dans ta progression',
-  },
-  gatedBody: {
-    en: 'This entry only appears beyond your current progress. Keep reading, or raise your cursor.',
-    fr:
-      'Cette entrée n’apparaît qu’au-delà de ta progression actuelle. Continue ta lecture, ou avance ton curseur.',
-  },
-
-  // Per-type sections
-  affiliations: { en: 'Affiliations', fr: 'Affiliations' },
-  otherMembers: { en: 'Other members', fr: 'Autres membres' },
+  filterAll: { en: 'All', fr: 'Tous' },
+  filterReset: { en: 'Clear the filters', fr: 'Effacer les filtres' },
+  filterLabel: { en: 'Filter', fr: 'Filtrer' },
+  filterName: { en: 'Filter by name', fr: 'Filtrer par nom' },
+  pagination: { en: 'Pages of the list', fr: 'Pages de la liste' },
+  pageOf: { en: 'Page {n} of {total}', fr: 'Page {n} sur {total}' },
+  sortName: { en: 'By name', fr: 'Par nom' },
+  sortOrder: { en: 'In order', fr: 'Dans l’ordre' },
+  showMore: { en: 'Show {n} more', fr: 'Afficher {n} de plus' },
+  // Fiche
+  tabOverview: { en: 'Overview', fr: 'Présentation' },
+  tabRelations: { en: 'Relations', fr: 'Relations' },
+  tabAppearances: { en: 'Appearances', fr: 'Apparitions' },
+  tabGallery: { en: 'Gallery', fr: 'Galerie' },
+  tabSources: { en: 'Sources', fr: 'Sources' },
+  seeAll: { en: 'See all {n}', fr: 'Voir les {n}' },
+  labelled: { en: '{label}: {value}', fr: '{label} : {value}' },
+  dataTitle: { en: 'Every value on this page', fr: 'Toutes les valeurs de la fiche' },
+  colProperty: { en: 'Field', fr: 'Champ' },
+  colValue: { en: 'Value', fr: 'Valeur' },
+  colSince: { en: 'Since', fr: 'Depuis' },
+  colUntil: { en: 'Until', fr: 'Jusqu’au' },
+  colStatus: { en: 'Checked', fr: 'Vérification' },
+  statusShortReviewed: { en: 'Checked', fr: 'Vérifié' },
+  statusShortToVerify: { en: 'To verify', fr: 'À vérifier' },
+  statusShortFlagged: { en: 'Flagged', fr: 'Signalé' },
+  sourcesAll: { en: 'All the sources', fr: 'Toutes les sources' },
+  tabFormerMembers: { en: 'Former members', fr: 'Anciens membres' },
+  tabFormerUsers: { en: 'Former users', fr: 'Anciens détenteurs' },
+  tabsLabel: { en: 'Parts of the page', fr: 'Parties de la fiche' },
+  infobox: { en: 'At a glance', fr: 'En bref' },
+  firstAppearance: { en: 'First appearance', fr: 'Première apparition' },
+  inTruth: { en: 'In truth: {value}', fr: 'En vérité : {value}' },
+  members: { en: 'Members', fr: 'Membres' },
   formerMembers: { en: 'Former members', fr: 'Anciens membres' },
-  currentUsers: { en: 'Current users', fr: 'Utilisateurs actuels' },
-  formerUsers: { en: 'Former users', fr: 'Anciens utilisateurs' },
-  cast: { en: 'Appearing in this source', fr: 'Présents dans cette source' },
-  availability: { en: 'Where to read / watch', fr: 'Où lire / regarder' },
+  users: { en: 'Users', fr: 'Détenteurs' },
+  formerUsers: { en: 'Former users', fr: 'Anciens détenteurs' },
+  crewOthers: { en: '{n} other members at your position', fr: '{n} autres membres à ta position' },
+  inArc: { en: 'In the arc', fr: 'Dans l’arc' },
+  inVolume: { en: 'In the volume', fr: 'Dans le tome' },
+  adaptedIn: { en: 'Adapted in', fr: 'Adapté dans' },
+  cast: { en: 'Who appears', fr: 'Qui apparaît' },
+  availableOn: { en: 'Where to read or watch', fr: 'Où le lire ou le voir' },
+  appearsIn: {
+    en: '{count} of {total} up to your position',
+    fr: '{count} sur {total} jusqu’à ta position',
+  },
   previous: { en: 'Previous', fr: 'Précédent' },
   next: { en: 'Next', fr: 'Suivant' },
-  chapters: { en: 'Chapters', fr: 'Chapitres' },
-  episodes: { en: 'Episodes', fr: 'Épisodes' },
-  arcs: { en: 'Arcs', fr: 'Arcs' },
-  role: { en: 'Role', fr: 'Rôle' },
-  rank: { en: 'Rank', fr: 'Grade' },
-
-  // Contribute strip + footer
-  contributeLead: { en: 'This data is open.', fr: 'Ces données sont libres.' },
-  contributeEdit: { en: 'View / edit the data', fr: 'Voir / modifier les données' },
-  contributeHistory: { en: 'History', fr: 'Historique' },
-  footerContribute: { en: 'Contribute', fr: 'Contribuer' },
-  footerSupport: { en: 'Support', fr: 'Soutenir' },
-  footerLegal: { en: 'Legal notice', fr: 'Mentions légales' },
-
-  // v6 "La Gazette" additions (append-only)
-  members: { en: 'Members', fr: 'Membres' },
-
-  // v7 "Vignette" additions (append-only). `#` is replaced by a count.
-  formerTag: { en: 'Former', fr: 'Ancien' },
-  showNMore: { en: 'Show # more', fr: 'Voir les # autres' },
-  // `design/v2` Mineur.dc.html — the panel that saves a thin page by
-  // NAMING what is missing instead of leaving holes.
-  incompleteTitle: { en: 'This page is incomplete', fr: 'Cette page est incomplète' },
-  incompleteBody: {
+  missingTitle: { en: 'Missing from this page', fr: 'Ce qui manque à cette fiche' },
+  missingLead: {
+    en: 'The sources we imported say nothing yet about:',
+    fr: 'Les sources importées ne disent encore rien de :',
+  },
+  suggestFix: { en: 'Suggest a fix', fr: 'Proposer une correction' },
+  sourcesLine: {
     en:
-      '# properties expected for a @ have no value here. They are named, not guessed: if the work does not say, mark it as such rather than leaving it empty.',
+      'Facts drawn from the One Piece Wiki on Fandom (CC BY-SA) and checked against One Piece API.',
+    fr: 'Faits repris du Wiki One Piece sur Fandom (CC BY-SA) et confrontés à One Piece API.',
+  },
+  emptySection: { en: 'Nothing here up to your position.', fr: 'Rien ici jusqu’à ta position.' },
+  gatedTitle: { en: 'Not yet in your story', fr: 'Pas encore dans ton histoire' },
+  gatedLead: {
+    en: '{name} comes later than where you are. Move your position forward to open this page.',
+    fr: '{name} arrive plus loin que ta position. Avance ta position pour ouvrir cette fiche.',
+  },
+  // A value's record
+  valueDetail: { en: 'About this value: {label}', fr: 'Détails de la valeur : {label}' },
+  statusReviewed: { en: 'Checked by a person', fr: 'Vérifié par une personne' },
+  statusToVerify: {
+    en: 'To verify: imported, not checked yet',
+    fr: 'À vérifier : importé, pas encore relu',
+  },
+  statusNotReviewed: {
+    en: 'To verify: proposed, not checked yet',
+    fr: 'À vérifier : proposé, pas encore relu',
+  },
+  statusFlagged: { en: 'Flagged: a person doubts it', fr: 'Signalé : une personne en doute' },
+  detailSince: { en: 'Since', fr: 'Depuis' },
+  detailUntil: { en: 'Until', fr: 'Jusqu’au' },
+  detailEvent: { en: 'Event', fr: 'Événement' },
+  detailCanon: { en: 'Canon', fr: 'Canon' },
+  detailStatus: { en: 'Status', fr: 'Statut' },
+  imageCredit: { en: 'Image credits', fr: 'Crédits de l’image' },
+  // Errors
+  notFoundTitle: { en: 'This page does not exist', fr: 'Cette page n’existe pas' },
+  notFoundLead: {
+    en: 'The address may be wrong, or the page may have moved. Search the wiki or go back home.',
     fr:
-      '# propriétés attendues pour un @ n’ont pas de valeur ici. Elles sont nommées, pas devinées : si l’information n’existe pas dans l’œuvre, marque-la comme telle plutôt que de la laisser vide.',
+      'L’adresse est peut-être fausse, ou la page a changé de place. Cherche dans le wiki ou reviens à l’accueil.',
   },
-  /*
-   * The singular is a SEPARATE sentence, not the plural with a
-   * swapped noun: French agrees the participle and the verb too
-   * (« attendue … n'a »), so a `s`-appending helper would have got it
-   * wrong. One missing property is the common case on a rich page.
-   */
-  incompleteBodyOne: {
-    en:
-      'One property expected for a @ has no value here. It is named, not guessed: if the work does not say, mark it as such rather than leaving it empty.',
-    fr:
-      'Une propriété attendue pour un @ n’a pas de valeur ici. Elle est nommée, pas devinée : si l’information n’existe pas dans l’œuvre, marque-la comme telle plutôt que de la laisser vide.',
+  errorTitle: { en: 'This page did not load', fr: 'Cette page ne s’est pas chargée' },
+  errorLead: {
+    en: 'The error has been reported. Try again in a moment.',
+    fr: 'L’erreur a été signalée. Réessaie dans un instant.',
   },
-  incompleteCta: { en: 'Complete this page', fr: 'Compléter cette page' },
-  incompleteNote: {
-    en: 'Your contribution goes out as a pull request, reviewed before publication.',
-    fr: 'Ta contribution part en pull request, relue avant publication.',
-  },
-  // `design/v2` hero chip: « 342 apparitions lues sur 1044 ».
-  appearancesRead: { en: '# of @ appearances read', fr: '# apparitions lues sur @' },
-  showLess: { en: 'Show less', fr: 'Réduire' },
-
-  // v9 per-type layouts (append-only).
-  dataSheet: { en: 'Data', fr: 'Fiche' },
-  appearances: { en: 'Appearances', fr: 'Apparitions' },
-  gallery: { en: 'Gallery', fr: 'Galerie' },
-  outOf: { en: 'of', fr: 'sur' },
-  contents: { en: 'Contents', fr: 'Contenu' },
-  adaptations: { en: 'Anime adaptation', fr: 'Adaptation anime' },
-
-  // Search (ADR-108, append-only).
-  searchLabel: { en: 'Search the wiki', fr: 'Rechercher dans le wiki' },
-  searchPlaceholder: {
-    en: 'Search characters, fruits, chapters, arcs, episodes…',
-    fr: 'Rechercher personnages, fruits, chapitres, arcs, épisodes…',
-  },
-  /** Short form for the narrow header, where the long one cannot fit. */
-  searchPlaceholderShort: { en: 'Search…', fr: 'Rechercher…' },
-  myProgress: { en: 'My progress', fr: 'Ma progression' },
-  listFilter: { en: 'Filter', fr: 'Filtrer' },
-  listMoreOptions: { en: 'others', fr: 'autres' },
-  listEntityType: { en: 'Entity type', fr: 'Type d’entité' },
-  listViewGrid: { en: 'Grid', fr: 'Grille' },
-  listViewTable: { en: 'Table', fr: 'Tableau' },
-  listResults: { en: 'results', fr: 'résultats' },
-  listResult: { en: 'result', fr: 'résultat' },
-  progressChange: { en: 'Change my progress', fr: 'Changer ma progression' },
-  progressSet: { en: 'Set my progress', fr: 'Définir ma progression' },
-  searchSubmit: { en: 'Search', fr: 'Rechercher' },
-  searchTitle: { en: 'Search', fr: 'Recherche' },
-  searchLead: {
-    en: 'Names, epithets, titles, in English or in French, typos forgiven.',
-    fr: 'Noms, surnoms, titres, en français ou en anglais, fautes pardonnées.',
-  },
-  searchPrompt: {
-    en: 'Type a name to search the wiki.',
-    fr: 'Tape un nom pour chercher dans le wiki.',
-  },
-  searchResults: { en: 'results', fr: 'résultats' },
-  homeAt: { en: 'You are at', fr: 'Tu en es au' },
-  homeReading: { en: 'Your reading', fr: 'Ta lecture' },
-  homeCrossed: { en: 'What you just crossed', fr: 'Ce que tu viens de croiser' },
-  homeContribute: { en: 'This wiki is built with you', fr: 'Ce wiki se construit avec toi' },
-  homeContributeBody: {
-    en:
-      'Every fact carries the chapter where it becomes true, its status and its source. A contribution goes out as a pull request and is reviewed before publication.',
-    fr:
-      'Chaque donnée porte le chapitre où elle devient vraie, son statut et sa source. Une contribution part en pull request et passe en relecture avant publication.',
-  },
-  paletteAll: { en: 'All', fr: 'Tout' },
-  paletteEsc: { en: 'Esc', fr: 'Échap' },
-  paletteBrowse: { en: 'browse', fr: 'parcourir' },
-  paletteOpen: { en: 'open', fr: 'ouvrir' },
-  paletteSearching: { en: 'Searching…', fr: 'Recherche…' },
-  // Said ONLY when a cursor is actually set: offered to a reader who
-  // declared nothing, it would be a false explanation for a plain miss.
-  paletteEmptyGated: {
-    en: 'Nothing found. Check the spelling, or it lies beyond your progression.',
-    fr: 'Aucun résultat. Vérifie l’orthographe, ou cela se trouve au-delà de ta progression.',
-  },
-  paletteGated: { en: 'Limited to your progression', fr: 'Limité à ta progression' },
-  searchResult: { en: 'result', fr: 'résultat' },
-  searchApproximate: {
-    en: 'No exact match: showing the closest entries.',
-    fr: 'Aucune correspondance exacte : voici les entrées les plus proches.',
-  },
-  searchEmpty: {
-    en: 'Nothing found. Check the spelling, or it may lie beyond your progress.',
-    fr:
-      'Aucun résultat. Vérifie l’orthographe, ou cela se trouve peut-être au-delà de ta progression.',
-  },
-
-  // Entity sub-pages (ADR-110, append-only).
-  sectionOverview: { en: 'Overview', fr: 'Vue d’ensemble' },
-  emptySection: {
-    en: 'Nothing under this section yet.',
-    fr: 'Rien dans cette section pour le moment.',
-  },
-
-  // Search-engine descriptions (docs/SEO.md). `{label}` and `{count}`
-  // are filled by `lib/seo.ts`. None names a fact of the corpus: a
-  // search result is read before any progress is set.
+  retry: { en: 'Try again', fr: 'Réessayer' },
+  backHome: { en: 'Back home', fr: 'Retour à l’accueil' },
+  // SEO
   seoHome: {
     en:
       'A One Piece encyclopedia that hides what comes after the chapter or episode you have reached: characters, crews, Devil Fruits, arcs, episodes.',
     fr:
-      'Une encyclopédie One Piece qui cache la suite du chapitre ou de l’épisode où tu en es : personnages, équipages, fruits du démon, arcs, épisodes.',
+      'Une encyclopédie One Piece qui cache ce qui vient après le chapitre ou l’épisode où tu en es : personnages, équipages, fruits du démon, arcs, épisodes.',
   },
   seoTypeList: {
     en:
-      'The {count} One Piece {label} pages, browsable without spoilers past the chapter or episode you have reached.',
+      'One Piece {label}: {count} pages to browse without spoilers past the chapter or episode you have reached.',
     fr:
-      'Les {count} fiches {label} de One Piece, à parcourir sans spoiler au-delà du chapitre ou de l’épisode où tu en es.',
+      '{label} de One Piece : {count} fiches à parcourir sans spoiler au-delà du chapitre ou de l’épisode où tu en es.',
   },
   seoEntity: {
     en:
       'facts, connections and appearances, shown only up to the chapter or episode you have reached.',
     fr:
-      'fiche, liens et apparitions, montrés seulement jusqu’au chapitre ou à l’épisode où tu en es.',
+      'faits, liens et apparitions, montrés seulement jusqu’au chapitre ou à l’épisode où tu en es.',
   },
   seoGated: {
     en: 'shown once your progress reaches this page.',
     fr: 'affichée quand ta progression atteint cette fiche.',
   },
-} as const;
+  seoSearch: { en: 'Search the One Piece wiki', fr: 'Chercher dans le wiki One Piece' },
+} as const satisfies Record<string, Record<Locale, string>>;
 
 export type ChromeKey = keyof typeof STRINGS;
 
 export function t(locale: Locale, key: ChromeKey): string {
   return STRINGS[key][locale];
+}
+
+/** A string with `{name}` slots filled in. */
+export function tf(
+  locale: Locale,
+  key: ChromeKey,
+  values: Readonly<Record<string, string | number>>,
+): string {
+  return STRINGS[key][locale].replace(/\{(\w+)\}/g, (whole, name: string) => {
+    const value = values[name];
+    return value === undefined ? whole : String(value);
+  });
+}
+
+/** Figures in the reader's language (narrow spaces in French). */
+export function formatCount(locale: Locale, n: number): string {
+  return new Intl.NumberFormat(locale === 'fr' ? 'fr-FR' : 'en-US').format(n);
 }

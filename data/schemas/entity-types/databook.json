@@ -3,6 +3,10 @@
   "id": "databook",
   "schema_version": 1,
   "labels": { "en": "Databook", "fr": "Databook" },
+  "plural_labels": {
+    "en": "Databooks",
+    "fr": "Databooks"
+  },
   "url_segment": "databooks",
   "properties": [
     { "id": "name", "required": true, "historical": true, "localizable": true },

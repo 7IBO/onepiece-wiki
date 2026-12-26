@@ -1,0 +1,495 @@
+/**
+ * The blocks of a page's article and of its tabs, drawn from the view
+ * model alone: a block shows only when its data exists at the reader's
+ * position, and nothing names a fact the reader has not reached.
+ */
+import Link from 'next/link';
+import type { ReactElement, ReactNode } from 'react';
+import type {
+  EntityView,
+  MemberRowView,
+  MemberThumbView,
+  PropertyView,
+  ReviewStatusView,
+  SourceItemView,
+} from '../../../server/views';
+import { type ChromeKey, formatCount, type Locale, t, tf } from '../../lib/chrome';
+import { dashboardEntityUrl } from '../../lib/dashboard';
+import { type FicheTab, LIST_PREVIEW } from '../../lib/fiche-tabs';
+import { Markdown } from '../../lib/markdown';
+import { around, NUMS_WINDOW } from '../../lib/nums';
+import { hrefOf, refLabel } from '../../lib/refs';
+import { Credit } from './Credit';
+import { Dated, Value } from './Infobox';
+import { Ref } from './Ref';
+import { Nums, Row, RowList, Section } from './Rows';
+
+type Props = { readonly view: EntityView; readonly locale: Locale; };
+
+const STATUS_SHORT: Readonly<Record<ReviewStatusView, ChromeKey>> = {
+  reviewed: 'statusShortReviewed',
+  auto_imported: 'statusShortToVerify',
+  not_reviewed: 'statusShortToVerify',
+  flagged: 'statusShortFlagged',
+};
+
+function tabHref(view: EntityView, id: string): string {
+  return id === '' ? `/${view.urlSegment}/${view.slug}` : `/${view.urlSegment}/${view.slug}/${id}`;
+}
+
+/** The link to a tab, shown only when the section holds less than the tab. */
+function SeeAll(
+  { view, tab, shown, locale }: {
+    readonly view: EntityView;
+    readonly tab: FicheTab | null;
+    readonly shown: number;
+    readonly locale: Locale;
+  },
+): ReactNode {
+  if (tab === null || (tab.count ?? 0) <= shown) return null;
+  return (
+    <Link href={tabHref(view, tab.id)}>
+      {tf(locale, 'seeAll', { n: formatCount(locale, tab.count ?? 0) })}
+    </Link>
+  );
+}
+
+function MemberRows({ members, locale, limit }: {
+  readonly members: readonly MemberRowView[];
+  readonly locale: Locale;
+  readonly limit?: number;
+}): ReactElement {
+  const shown = limit === undefined ? members : members.slice(0, limit);
+  return (
+    <RowList>
+      {shown.map((member) => (
+        <Row
+          key={member.chip.id}
+          href={hrefOf(member.chip)}
+          name={member.chip.name}
+          image={member.image}
+          detail={[member.role, member.rank, member.stat].filter((part) => part !== null).join(
+            ' · ',
+          ) || member.secondary}
+          meta={member.until !== null
+            ? <Dated locale={locale} keyName='until' chip={member.until} />
+            : member.since === null
+            ? null
+            : <Ref chip={member.since} locale={locale} />}
+        />
+      ))}
+    </RowList>
+  );
+}
+
+function ThumbRows({ members }: { readonly members: readonly MemberThumbView[]; }): ReactElement {
+  return (
+    <RowList>
+      {members.map((member) => (
+        <Row
+          key={member.chip.id}
+          href={hrefOf(member.chip)}
+          name={member.chip.name}
+          image={member.image}
+          detail={member.note ?? member.secondary}
+        />
+      ))}
+    </RowList>
+  );
+}
+
+function SourceRows(
+  { items, locale }: { readonly items: readonly SourceItemView[]; readonly locale: Locale; },
+): ReactElement {
+  return (
+    <RowList>
+      {items.map((item) => (
+        <Row
+          key={item.chip.id}
+          href={hrefOf(item.chip)}
+          name={item.chip.name}
+          image={item.image}
+          here={item.current}
+          detail={item.context?.name ?? null}
+          meta={refLabel(item.chip, locale) === item.chip.name ? null : refLabel(item.chip, locale)}
+        />
+      ))}
+    </RowList>
+  );
+}
+
+/** A value that changed over the story (a bounty, a status) gets its whole dated history as a table. */
+function History(
+  { view, property, locale }: {
+    readonly view: EntityView;
+    readonly property: PropertyView;
+    readonly locale: Locale;
+  },
+): ReactElement {
+  const ends = property.entries.some((entry) => entry.until !== null);
+  return (
+    <Section title={property.label}>
+      <table className='tbl'>
+        <thead>
+          <tr>
+            <th scope='col'>{t(locale, 'colValue')}</th>
+            <th scope='col'>{t(locale, 'colSince')}</th>
+            {ends ? <th scope='col'>{t(locale, 'colUntil')}</th> : null}
+          </tr>
+        </thead>
+        <tbody>
+          {property.entries.map((entry, index) => (
+            <tr key={`${entry.display}:${entry.since?.id ?? index}`}>
+              <td>
+                <Value view={view} label={property.label} entry={entry} locale={locale} />
+              </td>
+              <td>{entry.since === null ? null : <Ref chip={entry.since} locale={locale} />}</td>
+              {ends
+                ? (
+                  <td>
+                    {entry.until === null ? null : <Ref chip={entry.until} locale={locale} />}
+                  </td>
+                )
+                : null}
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </Section>
+  );
+}
+
+function SourcesLine(
+  { view, locale, withLink }: Props & { readonly withLink: boolean; },
+): ReactElement {
+  return (
+    <p className='src'>
+      {t(locale, 'sourcesLine')} {withLink
+        ? <Link className='ln' href={tabHref(view, 'sources')}>{t(locale, 'sourcesAll')}</Link>
+        : null}
+    </p>
+  );
+}
+
+export function Overview(
+  { view, locale, tabs }: Props & { readonly tabs: readonly FicheTab[]; },
+): ReactElement {
+  const tab = (id: string): FicheTab | null =>
+    tabs.find((candidate) => candidate.id === id) ?? null;
+  const template = view.template;
+  return (
+    <>
+      {view.narrative === null ? null : (
+        <section className='sec'>
+          <Markdown markdown={view.narrative} />
+        </section>
+      )}
+
+      {template.kind === 'crew' && template.members.length > 0
+        ? (
+          <Section
+            title={t(locale, 'members')}
+            aside={<SeeAll view={view} tab={tab('members')} shown={LIST_PREVIEW} locale={locale} />}
+          >
+            <MemberRows members={template.members} locale={locale} limit={LIST_PREVIEW} />
+          </Section>
+        )
+        : null}
+      {template.kind === 'devil-fruit' && template.users.length > 0
+        ? (
+          <Section
+            title={t(locale, 'users')}
+            aside={<SeeAll view={view} tab={tab('users')} shown={LIST_PREVIEW} locale={locale} />}
+          >
+            <MemberRows members={template.users} locale={locale} limit={LIST_PREVIEW} />
+          </Section>
+        )
+        : null}
+      {template.kind === 'source'
+        ? (
+          <>
+            {[template.arc, template.volume].map((position) =>
+              position === null ? null : (
+                <Section
+                  key={position.chip.id}
+                  title={tf(locale, 'labelled', {
+                    label: position.label,
+                    value: position.chip.name,
+                  })}
+                  aside={position.items.length > NUMS_WINDOW
+                    ? (
+                      <Link href={hrefOf(position.chip)}>
+                        {tf(locale, 'seeAll', { n: formatCount(locale, position.items.length) })}
+                      </Link>
+                    )
+                    : undefined}
+                >
+                  <Nums items={around(position.items)} label={position.chip.name} />
+                </Section>
+              )
+            )}
+            {template.adaptations.length === 0 ? null : (
+              <Section title={t(locale, 'adaptedIn')}>
+                <SourceRows items={template.adaptations} locale={locale} />
+              </Section>
+            )}
+          </>
+        )
+        : null}
+      {template.kind === 'container'
+        ? template.groups.map((group) => {
+          const first = group.items[0];
+          if (first === undefined) return null;
+          // A few items read better by name (a saga's arcs, a volume's
+          // chapters); a long run of numbers becomes a strip.
+          const numbered = group.items.length > LIST_PREVIEW
+            && group.items.every((item) => item.number !== null);
+          return (
+            <Section
+              key={group.relationKey}
+              title={group.label}
+              aside={
+                <SeeAll
+                  view={view}
+                  tab={tab(first.chip.urlSegment)}
+                  shown={numbered ? NUMS_WINDOW : LIST_PREVIEW}
+                  locale={locale}
+                />
+              }
+            >
+              {numbered
+                ? <Nums items={around(group.items)} label={group.label} />
+                : <SourceRows items={group.items.slice(0, LIST_PREVIEW)} locale={locale} />}
+            </Section>
+          );
+        })
+        : null}
+
+      {view.cast.map((group) => (
+        <Section
+          key={group.type}
+          title={tf(locale, 'labelled', { label: t(locale, 'cast'), value: group.typeLabel })}
+        >
+          <ThumbRows members={group.items} />
+        </Section>
+      ))}
+
+      {view.properties.filter((property) => property.entries.length > 1).map((property) => (
+        <History key={property.id} view={view} property={property} locale={locale} />
+      ))}
+
+      {view.availability.length === 0 ? null : (
+        <Section title={t(locale, 'availableOn')}>
+          <RowList>
+            {view.availability.map((item) => (
+              <Row
+                key={item.platform.id}
+                href={item.url ?? hrefOf(item.platform)}
+                name={item.platform.name}
+              />
+            ))}
+          </RowList>
+        </Section>
+      )}
+
+      {view.sequence === null || (view.sequence.prev === null && view.sequence.next === null)
+        ? null
+        : (
+          <nav className='pager' aria-label={view.sequence.label}>
+            {view.sequence.prev === null ? null : (
+              <Link href={hrefOf(view.sequence.prev.chip)}>
+                <small>{t(locale, 'previous')}</small>
+                <span>{view.sequence.prev.chip.name}</span>
+              </Link>
+            )}
+            {view.sequence.next === null
+              ? null
+              : (
+                <Link className='next' href={hrefOf(view.sequence.next.chip)}>
+                  <small>{t(locale, 'next')}</small>
+                  <span>{view.sequence.next.chip.name}</span>
+                </Link>
+              )}
+          </nav>
+        )}
+
+      {template.kind === 'character'
+        ? template.crews.map((crew) => (
+          <Section
+            key={crew.crew.id}
+            title={crew.crew.name}
+            aside={<Link href={hrefOf(crew.crew)}>{crew.role ?? crew.label}</Link>}
+          >
+            {crew.members.length === 0 ? null : <ThumbRows members={crew.members} />}
+          </Section>
+        ))
+        : null}
+
+      {view.missingProperties.length === 0 ? null : (
+        <div className='missing'>
+          <p>{t(locale, 'missingLead')}</p>
+          <ul>{view.missingProperties.map((item) => <li key={item.value}>{item.label}</li>)}</ul>
+          <a className='btn btn-2' href={dashboardEntityUrl(view.type, view.slug)} rel='noreferrer'>
+            {t(locale, 'suggestFix')}
+          </a>
+        </div>
+      )}
+
+      <SourcesLine view={view} locale={locale} withLink />
+    </>
+  );
+}
+
+export function TabBody({ view, locale, tab }: Props & { readonly tab: FicheTab; }): ReactElement {
+  const template = view.template;
+  switch (tab.id) {
+    case 'members':
+    case 'users': {
+      const current = template.kind === 'crew'
+        ? template.members
+        : template.kind === 'devil-fruit'
+        ? template.users
+        : [];
+      const former = template.kind === 'crew' || template.kind === 'devil-fruit'
+        ? template.former
+        : [];
+      return (
+        <>
+          {current.length === 0 ? null : (
+            <Section title={tab.label}>
+              <MemberRows members={current} locale={locale} />
+            </Section>
+          )}
+          {former.length === 0
+            ? null
+            : (
+              <Section title={t(locale, tab.id === 'members' ? 'formerMembers' : 'formerUsers')}>
+                <MemberRows members={former} locale={locale} />
+              </Section>
+            )}
+        </>
+      );
+    }
+    case 'relations':
+      return (
+        <>
+          {view.relations.map((group) => (
+            <Section key={group.key} title={group.label}>
+              <RowList>
+                {group.items.map((item) => (
+                  <Row
+                    key={item.target.id}
+                    href={hrefOf(item.target)}
+                    name={item.target.name}
+                    image={item.image}
+                    detail={item.epistemic?.label ?? item.secondary}
+                    meta={item.since === null ? null : <Ref chip={item.since} locale={locale} />}
+                  />
+                ))}
+              </RowList>
+            </Section>
+          ))}
+        </>
+      );
+    case 'appearances':
+      return (
+        <>
+          {view.appearances.map((group) => (
+            <Section
+              key={group.key}
+              title={group.label}
+              aside={
+                <p>
+                  {tf(locale, 'appearsIn', {
+                    count: formatCount(locale, group.count),
+                    total: formatCount(locale, group.total),
+                  })}
+                </p>
+              }
+            >
+              <Nums items={group.items} label={group.label} />
+            </Section>
+          ))}
+        </>
+      );
+    case 'gallery':
+      return (
+        <section className='sec'>
+          <div className='gallery'>
+            {view.gallery.map((image) => (
+              <figure key={image.url}>
+                <img
+                  src={image.url}
+                  alt={image.alt}
+                  loading='lazy'
+                  decoding='async'
+                  width={image.width ?? undefined}
+                  height={image.height ?? undefined}
+                />
+                {image.attribution === null
+                  ? null
+                  : <Credit locale={locale} text={image.attribution} />}
+              </figure>
+            ))}
+          </div>
+        </section>
+      );
+    case 'sources':
+      return <SourcesTab view={view} locale={locale} />;
+    default: {
+      if (template.kind !== 'container') return <></>;
+      const group = template.groups.find((candidate) =>
+        candidate.items[0]?.chip.urlSegment === tab.id
+      );
+      if (group === undefined) return <></>;
+      return (
+        <Section title={group.label}>
+          <SourceRows items={group.items} locale={locale} />
+        </Section>
+      );
+    }
+  }
+}
+
+/** Every value of the page with its record: when it starts, when it ends, and how far it was checked. */
+function SourcesTab({ view, locale }: Props): ReactElement {
+  return (
+    <>
+      <Section title={t(locale, 'dataTitle')}>
+        {view.properties.length === 0
+          ? <p className='empty'>{t(locale, 'emptySection')}</p>
+          : (
+            <div className='scroll-x'>
+              <table className='tbl'>
+                <thead>
+                  <tr>
+                    <th scope='col'>{t(locale, 'colProperty')}</th>
+                    <th scope='col'>{t(locale, 'colValue')}</th>
+                    <th scope='col'>{t(locale, 'colSince')}</th>
+                    <th scope='col'>{t(locale, 'colStatus')}</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  {view.properties.flatMap((property) =>
+                    property.entries.map((entry, index) => (
+                      <tr key={`${property.id}:${index}`}>
+                        <td>{index === 0 ? property.label : ''}</td>
+                        <td>
+                          <Value view={view} label={property.label} entry={entry} locale={locale} />
+                        </td>
+                        <td>
+                          {entry.since === null ? null : <Ref chip={entry.since} locale={locale} />}
+                        </td>
+                        <td>{t(locale, STATUS_SHORT[entry.reviewStatus])}</td>
+                      </tr>
+                    ))
+                  )}
+                </tbody>
+              </table>
+            </div>
+          )}
+      </Section>
+      <SourcesLine view={view} locale={locale} withLink={false} />
+    </>
+  );
+}

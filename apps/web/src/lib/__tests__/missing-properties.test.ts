@@ -9,7 +9,6 @@
 import { describe, expect, test } from 'bun:test';
 import { existsSync } from 'node:fs';
 import { resolve } from 'node:path';
-import { t } from '../chrome';
 
 const DB_PATH = resolve(import.meta.dirname, '..', '..', '..', '..', '..', 'dist', 'onepiece.db');
 const hasArtifact = existsSync(DB_PATH);
@@ -37,24 +36,6 @@ describe.skipIf(!hasArtifact)('missingProperties (real artifact)', () => {
     const present = new Set(view.properties.map((p) => p.id));
     for (const item of view.missingProperties) {
       expect(present.has(item.value)).toBe(false);
-    }
-  });
-});
-
-describe('the incomplete sentence agrees in number', () => {
-  test('one missing property does not read "1 properties"', () => {
-    for (const locale of ['en', 'fr'] as const) {
-      const one = t(locale, 'incompleteBodyOne');
-      expect(one).not.toContain('#');
-      // The plural form is the one that carries the counter.
-      expect(t(locale, 'incompleteBody')).toContain('#');
-    }
-  });
-
-  test('both forms name the entity type', () => {
-    for (const locale of ['en', 'fr'] as const) {
-      expect(t(locale, 'incompleteBody')).toContain('@');
-      expect(t(locale, 'incompleteBodyOne')).toContain('@');
     }
   });
 });

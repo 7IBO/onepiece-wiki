@@ -3,6 +3,10 @@
   "id": "video-game",
   "schema_version": 1,
   "labels": { "en": "Video game", "fr": "Jeu vidéo" },
+  "plural_labels": {
+    "en": "Video games",
+    "fr": "Jeux vidéo"
+  },
   "url_segment": "games",
   "properties": [
     { "id": "title_key", "required": true, "historical": false, "localizable": true },

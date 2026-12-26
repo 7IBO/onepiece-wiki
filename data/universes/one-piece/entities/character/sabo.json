@@ -8,14 +8,14 @@
     "name": [
       {
         "value_key": "character.sabo.name.common",
-        "since": "manga-chapter:1",
+        "since": "manga-chapter:583",
         "name_type": "common"
       }
     ],
     "status": [
       {
         "value": "alive",
-        "since": "manga-chapter:1"
+        "since": "manga-chapter:583"
       },
       {
         "value": "presumed_dead",

@@ -6,6 +6,10 @@
     "en": "Ship",
     "fr": "Navire"
   },
+  "plural_labels": {
+    "en": "Ships",
+    "fr": "Navires"
+  },
   "url_segment": "ships",
   "properties": [
     {

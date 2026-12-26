@@ -3,6 +3,10 @@
   "id": "title",
   "schema_version": 1,
   "labels": { "en": "Title", "fr": "Titre" },
+  "plural_labels": {
+    "en": "Titles",
+    "fr": "Titres"
+  },
   "url_segment": "titles",
   "properties": [
     { "id": "name", "required": true, "historical": true, "localizable": true },

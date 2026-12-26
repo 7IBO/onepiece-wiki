@@ -374,6 +374,10 @@ are defined in `/data/schemas/vocabulary/review-statuses.json`:
 | `flagged`       | A human marked this as suspect; needs attention.           |
 | `auto_imported` | Bulk-imported; not yet reviewed even cursorily.            |
 
+An entry with no `review_status` is read as `auto_imported` by the
+public site (settled on 26/12, Thibault can reopen it): its value is
+underlined as still to verify, never shown as checked.
+
 These two qualifiers are **independent of `epistemic_status`**. A value
 can carry `epistemic_status: "confirmed"` and
 `review_status: "not_reviewed"` simultaneously: the data asserts an

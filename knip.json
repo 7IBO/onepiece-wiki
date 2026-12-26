@@ -15,7 +15,11 @@
   ],
   "workspaces": {
     ".": {
-      "entry": ["scripts/*.ts", "commitlint.config.ts", "data/migrations/*.ts"]
+      "entry": [
+        "scripts/*.ts",
+        "commitlint.config.ts",
+        "data/migrations/*.ts"
+      ]
     },
     "apps/dashboard": {
       "entry": [
@@ -25,20 +29,22 @@
         "src/routeTree.gen.ts",
         "src/routes/**/*.{ts,tsx}"
       ],
-      "ignore": ["src/components/ui/**"]
+      "ignore": [
+        "src/components/ui/**"
+      ]
     },
     "apps/web": {
       "entry": [
-        "vite.config.ts",
         "scripts/*.ts",
-        "src/router.tsx",
-        "src/start.ts",
-        "src/routeTree.gen.ts",
-        "src/routes/**/*.{ts,tsx}"
+        "src/app/**/{page,layout,not-found,error,global-error,route}.{ts,tsx}"
       ]
     },
     "packages/*": {
-      "entry": ["src/index.ts", "src/cli/*.ts", "src/*.css"]
+      "entry": [
+        "src/index.ts",
+        "src/cli/*.ts",
+        "src/*.css"
+      ]
     }
   },
   "rules": {

@@ -6,6 +6,10 @@
     "en": "Technique",
     "fr": "Technique"
   },
+  "plural_labels": {
+    "en": "Techniques",
+    "fr": "Techniques"
+  },
   "url_segment": "techniques",
   "properties": [
     {
