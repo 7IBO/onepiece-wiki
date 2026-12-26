@@ -106,7 +106,8 @@ function findUpwards(start: string): string | null {
   }
 }
 
-function resolveDbPath(): string {
+/** The artifact this process reads: memos derived from it are keyed on it. */
+export function resolveDbPath(): string {
   const fromEnv = process.env['ONEPIECE_DB_PATH'];
   if (fromEnv !== undefined && fromEnv !== '') return fromEnv;
   // Walk up from the working directory towards the filesystem root

@@ -878,9 +878,12 @@ describe.skipIf(!hasArtifact)('where a page is drawn for a reader with no positi
 
   test('a page first seen outside the manga and the anime is still drawn at a chapter or an episode', async () => {
     const { firstSightOf } = await import('../views.ts');
+    // First seen in a databook card, featured from Wano Act 3 on.
     const sight = await firstSightOf('characters', 'who-s-who');
-    expect(sight).not.toBe('undated');
-    expect(sight).not.toBeNull();
+    expect(sight).toEqual({ axis: 'manga', n: expect.any(Number) });
+    const n = sight !== null && sight !== 'undated' ? sight.n : 0;
+    expect(n).toBeGreaterThanOrEqual(970);
+    expect(n).toBeLessThanOrEqual(980);
   });
 
   test('an unknown page has no first sight', async () => {
@@ -912,6 +915,37 @@ describe.skipIf(!hasArtifact)('a page dated by what it holds', () => {
     expect((await buildEntityView('sbs', 'volume-24', 'en', cursor(1100), null))?.kind).toBe(
       'entity',
     );
+  });
+
+  test('a character linked to chapters and episodes is dated on the manga', async () => {
+    // More episodes than chapters feature Bepo: dated on the anime, a
+    // manga reader would never meet him.
+    const { buildEntityView } = await import('../views.ts');
+    const { buildSearchView } = await import('../search.ts');
+    expect((await buildEntityView('characters', 'bepo', 'en', cursor(400), null))?.kind).toBe(
+      'gated',
+    );
+    expect((await buildEntityView('characters', 'bepo', 'en', cursor(1150), null))?.kind).toBe(
+      'entity',
+    );
+    const found = await buildSearchView('bepo', 'en', cursor(1150));
+    expect(found.results.some((result) => result.id === 'character:bepo')).toBe(true);
+  });
+
+  test('a character first seen in an SBS is dated by the chapters of its volume', async () => {
+    const { buildEntityView } = await import('../views.ts');
+    const at = (n: number) =>
+      buildEntityView('characters', 'charlotte-gala', 'en', cursor(n), null);
+    expect((await at(800))?.kind).toBe('gated');
+    expect((await at(900))?.kind).toBe('entity');
+  });
+
+  test('the next page is withheld until the reader meets it', async () => {
+    const { buildEntityView } = await import('../views.ts');
+    const volume = await buildEntityView('volume', '50', 'en', cursor(482), null);
+    expect(volume?.kind === 'entity' ? volume.sequence?.next : 'gated').toBeNull();
+    const arc = await buildEntityView('arcs', 'romance-dawn', 'en', cursor(3), null);
+    expect(arc?.kind === 'entity' ? arc.sequence?.next ?? null : 'gated').toBeNull();
   });
 
   test('the search does not list a saga the reader has not reached', async () => {

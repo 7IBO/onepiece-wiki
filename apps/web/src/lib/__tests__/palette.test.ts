@@ -72,6 +72,7 @@ describe('toPaletteAnswer', () => {
       query: 'c',
       results: Array.from({ length: 20 }, (_, n) => result(n)),
       approximate: false,
+      truncated: false,
     });
     expect(answer.hits).toHaveLength(PALETTE_LIMIT);
     expect(answer.hits[0]?.href).toBe('/characters/c0');

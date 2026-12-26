@@ -11,7 +11,7 @@ export async function GET(request: Request): Promise<Response> {
   const q = (new URL(request.url).searchParams.get('q') ?? '').trim().slice(0, 120);
   const reader = await readReader();
   const view = q === ''
-    ? { query: '', results: [], approximate: false }
+    ? { query: '', results: [], approximate: false, truncated: false }
     : await buildSearchView(q, reader.locale, reader.gate);
   return Response.json(toPaletteAnswer(view), {
     headers: { 'cache-control': 'private, no-store' },

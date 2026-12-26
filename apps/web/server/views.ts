@@ -769,7 +769,12 @@ function slugLabel(
   slug: string,
   locale: Locale,
 ): string {
-  if (!/^\d+$/.test(slug)) return humanize(slug);
+  // Each word capitalised, as a name: « Portgas D Ace », not « Portgas d ace ».
+  if (!/^\d+$/.test(slug)) {
+    return slug.split('-').filter(Boolean).map((w) => (w[0] ?? '').toUpperCase() + w.slice(1)).join(
+      ' ',
+    );
+  }
   return `${entityTypeShortLabel(cat, type, locale)} ${slug}`;
 }
 
@@ -931,7 +936,7 @@ function buildSequence(
   const index = ordinalIndexFor(row.type, propertyId);
   const neighbour = (delta: number): SequenceNeighbourView | null => {
     const sibling = index.get(number + delta);
-    if (sibling === undefined || !isSourceVisible(sibling.id, cursor)) return null;
+    if (sibling === undefined || !isEntityVisible(sibling, cursor)) return null;
     return {
       chip: chipForRow(sibling, cat, locale, cursor),
       number: ordinalValue(sibling, propertyId) ?? number + delta,
@@ -939,7 +944,7 @@ function buildSequence(
   };
   let total = 0;
   for (const sibling of index.values()) {
-    if (isSourceVisible(sibling.id, cursor)) total += 1;
+    if (isEntityVisible(sibling, cursor)) total += 1;
   }
   const schema = cat.propertyTypes.get(propertyId);
   return {
@@ -2663,7 +2668,7 @@ function buildAppearances(
 function visiblePopulation(type: string, cursor: ProgressCursor): number {
   let total = 0;
   for (const row of db.listEntitiesByType(type)) {
-    if (isSourceVisible(row.id, cursor)) total += 1;
+    if (isEntityVisible(row, cursor)) total += 1;
   }
   return total;
 }

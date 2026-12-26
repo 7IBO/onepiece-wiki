@@ -2,7 +2,7 @@
  * Where an entity enters the story, and whether the reader has met it.
  * Pages, lists, links and the search ask the same questions here, so
  * they never disagree (WEB_APP.md, spoiler gating). The base is read
- * only: what is derived from it is kept for the life of the process.
+ * only: what is derived from it is kept while the artifact is the same.
  */
 // Namespace import: see the note in `views.ts`.
 import * as db from './db.ts';
@@ -15,12 +15,28 @@ import {
   type ProgressCursor,
 } from './progress.ts';
 
-// The base is rebuilt at each deploy, never at runtime: where each
-// entity enters the story is read once per process.
-const entriesById = new Map<string, string | null>();
-let linkedEntries: ReadonlyMap<string, string> | null = null;
+type LinkedEntries = {
+  /** Dated by a chapter or an episode linked to it. */
+  readonly direct: ReadonlyMap<string, string>;
+  /** Dated by the first appearance of a page linked to it. */
+  readonly through: ReadonlyMap<string, string>;
+};
 
-type Tally = Map<keyof ProgressCursor, { source: string; n: number; count: number; }>;
+// Keyed on the artifact's path, like `db.ts`'s statements: the tests
+// point some suites at a copy.
+let memoPath: string | null = null;
+const entriesById = new Map<string, string | null>();
+let linkedEntries: LinkedEntries | null = null;
+
+function memoFresh(): void {
+  const path = db.resolveDbPath();
+  if (path === memoPath) return;
+  memoPath = path;
+  entriesById.clear();
+  linkedEntries = null;
+}
+
+type Tally = Map<keyof ProgressCursor, string>;
 
 function tallyPoint(
   into: Map<string, Tally>,
@@ -30,31 +46,41 @@ function tallyPoint(
 ): void {
   const tally: Tally = into.get(target) ?? new Map();
   into.set(target, tally);
-  const current = tally.get(point.axis);
-  if (current === undefined) tally.set(point.axis, { source, n: point.n, count: 1 });
-  else {
-    current.count += 1;
-    if (point.n < current.n) Object.assign(current, { source, n: point.n });
-  }
+  const current = axisPointOf(tally.get(point.axis) ?? null);
+  if (current === null || point.n < current.n) tally.set(point.axis, source);
 }
 
-/** The medium with the most links wins, the manga on a tie: the rule of the build (ADR-122). */
+/**
+ * The manga whenever a chapter is linked, else the anime. An anime
+ * reader is gated on the manga too (`gateCursor`), but a manga reader
+ * never reaches an episode: a page dated by one would stay hidden from
+ * them for good, whatever the number of chapters that feature it.
+ */
 function earliestOfTally(tally: Tally): string | null {
-  let best: { source: string; count: number; } | null = null;
   for (const { axis } of CURSOR_AXES) {
-    const entry = tally.get(axis);
-    if (entry !== undefined && (best === null || entry.count > best.count)) best = entry;
+    const source = tally.get(axis);
+    if (source !== undefined) return source;
   }
-  return best?.source ?? null;
+  return null;
+}
+
+function settle(tallies: Map<string, Tally>): ReadonlyMap<string, string> {
+  const out = new Map<string, string>();
+  for (const [target, tally] of tallies) {
+    const source = earliestOfTally(tally);
+    if (source !== null) out.set(target, source);
+  }
+  return out;
 }
 
 /**
  * For every entity, the earliest chapter or episode linked to it (a
  * volume by its chapters, a character first seen in a databook by the
- * chapters that feature it); failing that, the earliest first
- * appearance of the pages linked to it (a saga by its arcs).
+ * chapters that feature it), and apart, the earliest first appearance
+ * of the pages linked to it (a saga by its arcs, a fruit by its user).
  */
-function linkedEntryMap(): ReadonlyMap<string, string> {
+function linkedEntryMaps(): LinkedEntries {
+  memoFresh();
   if (linkedEntries !== null) return linkedEntries;
   const direct = new Map<string, Tally>();
   const through = new Map<string, Tally>();
@@ -69,31 +95,26 @@ function linkedEntryMap(): ReadonlyMap<string, string> {
       tallyPoint(through, link.target, link.source_first, first);
     }
   }
-  const out = new Map<string, string>();
-  for (const [target, tally] of through) {
-    const source = earliestOfTally(tally);
-    if (source !== null) out.set(target, source);
-  }
-  for (const [target, tally] of direct) {
-    const source = earliestOfTally(tally);
-    if (source !== null) out.set(target, source);
-  }
-  linkedEntries = out;
-  return out;
+  linkedEntries = { direct: settle(direct), through: settle(through) };
+  return linkedEntries;
 }
 
 /**
- * Where an entity enters the story on the manga or the anime: its own
- * first appearance when the data dates it there; else what it is linked
- * to says (`linkedEntryMap`), for it or for the page it first appears
- * in (an SBS by its volume's chapters). Null for a chapter or an
+ * Where an entity enters the story on the manga or the anime, from the
+ * surest clue to the loosest: its own first appearance when the data
+ * dates it there; a chapter or an episode linked to it; the entry of
+ * the page it first appears in (an SBS, a databook); the first
+ * appearance of the pages linked to it. Null for a chapter or an
  * episode, which is its own gate, and for a page nothing dates.
  */
 export function entryFor(id: string, first: string | null): string | null {
   if (axisPointOf(id) !== null) return null;
   if (axisPointOf(first) !== null) return first;
-  const linked = linkedEntryMap();
-  return linked.get(id) ?? (first === null ? null : linked.get(first) ?? null);
+  const { direct, through } = linkedEntryMaps();
+  return direct.get(id)
+    ?? (first === null || first === id ? null : entryOf(first))
+    ?? through.get(id)
+    ?? null;
 }
 
 /**
@@ -102,28 +123,26 @@ export function entryFor(id: string, first: string | null): string | null {
  * spoiler, whatever the date of the link itself.
  */
 export function entryOf(id: string): string | null {
+  memoFresh();
   const known = entriesById.get(id);
   if (known !== undefined) return known;
+  // Set before the walk: a page first seen in a page first seen in it
+  // ends there instead of looping.
+  entriesById.set(id, null);
   const found = entryFor(id, db.getEntityById(id)?.first_appearance_source ?? null);
   entriesById.set(id, found);
   return found;
 }
 
 /**
- * Can the reader see this entity AT ALL?
+ * Can the reader see this entity AT ALL? The entity may BE a source
+ * beyond the cursor (a chapter not reached), or only EXIST from one (a
+ * character introduced later): either hides it.
  *
- * Two anchors, and they are different questions: the entity may BE a
- * source beyond the cursor (a chapter you have not reached), or it may
- * only EXIST from a source beyond it (a character introduced later).
- * Either one hides it.
- *
- * Extracted because three surfaces have to agree — the entity page,
- * the type listing and the home counts. They did not: the page gated
- * correctly while the listing rendered 1093 neutral tiles past the
- * reader's position and the home page announced how many chapters
- * exist. `design/v2` forbids exactly that (« aucun compteur d'absence,
- * aucune tuile pointillée, aucune barre grisée au-delà de la
- * position »), so the rule is now written ONCE.
+ * Written once because the page, the listings, the sequence and the
+ * home counts must agree: they once did not, and a listing showed 1093
+ * tiles past the reader's position. Nothing beyond the position is
+ * announced, not even as a count (docs/WEB_APP.md, spoiler gating).
  */
 export function isEntityVisible(
   row: { readonly id: string; readonly first_appearance_source: string | null; },
