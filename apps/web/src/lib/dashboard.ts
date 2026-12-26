@@ -14,7 +14,7 @@ const envUrl: unknown = import.meta.env['VITE_DASHBOARD_URL'];
 
 export const DASHBOARD_URL: string = typeof envUrl === 'string' && envUrl !== ''
   ? envUrl.replace(/\/$/, '')
-  : 'https://one-piece-wiki-v4-dashboard.vercel.app';
+  : 'https://dashboard.onepiece.wiki';
 
 /** Le formulaire d'edition du dashboard pour une entite. */
 export function dashboardEntityUrl(type: string, slug: string): string {

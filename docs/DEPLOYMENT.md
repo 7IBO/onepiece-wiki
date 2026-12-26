@@ -144,6 +144,12 @@ Ces étapes ne sont pas scriptables depuis le dépôt :
    ✅ fait : `onepiece.wiki` sert la production (`www` et l'adresse
    `vercel.app` y redirigent en 301, constaté le 09/12/2026) ; c'est
    l'origine des adresses canoniques et du sitemap (`docs/SEO.md`).
+   L'ancien domaine `one-piece.wiki` et son `www` redirigent en 301
+   vers `onepiece.wiki`.
+5. Le dashboard répond sur `dashboard.onepiece.wiki`
+   (`DASHBOARD_PUBLIC_URL`, d'où l'URL de rappel OAuth GitHub et
+   l'origine CORS du bucket R2) ; `dashboard.one-piece.wiki` y redirige
+   en 301.
 
 `ONEPIECE_DB_PATH` n'est **pas** nécessaire : le hook de build place
 l'artefact là où la résolution le cherche déjà.
