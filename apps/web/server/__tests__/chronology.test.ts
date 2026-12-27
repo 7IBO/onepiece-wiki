@@ -2,7 +2,8 @@
  * The chronology on the real build artifact. The sweeps pin the rules
  * at every position, not today's figures: nothing past the reader on
  * either axis, nothing on an axis they left empty, an end shown only once
- * a later arc has begun there. Skipped without `/dist/onepiece.db`.
+ * a later arc has begun there and, with a position, the reader is past
+ * it. Skipped without `/dist/onepiece.db`.
  */
 import { describe, expect, test } from 'bun:test';
 import { existsSync } from 'node:fs';
@@ -67,8 +68,8 @@ const otherOf = (axis: ChronologyAxis): ChronologyAxis => axis === 'manga' ? 'an
 /**
  * Every rule a view must keep for a reader at `gate`, as messages. On
  * each axis: nothing once the reader left it empty, nothing past their
- * reach. With a position, an end shows exactly when the reader is past
- * it; without one, exactly when a later arc has begun on that axis.
+ * reach. An end shows exactly when a later arc has a range on that axis
+ * and, with a position, the reader is past it.
  */
 function broken(
   view: ChronologyView,
@@ -91,16 +92,16 @@ function broken(
     const given = gate[on];
     const end = extent[on];
     if (positioned && given === null) wrong.push(`${id} shows ${on} the reader never gave`);
+    const later = ordered.slice(index + 1).some((entry) => entry.range[on] !== null);
     if (positioned && given !== null) {
       const limit = end === null ? given : Math.min(given, end);
       if (span.from > limit) wrong.push(`${id} ${on} starts past ${limit}`);
-      if ((span.to !== null) !== (range[1] < limit)) {
+      if ((span.to !== null) !== (later && range[1] < limit)) {
         wrong.push(`${id} ${on} ${JSON.stringify(span)} at ${limit}`);
       }
     }
-    if (!positioned) {
-      const later = ordered.slice(index + 1).some((entry) => entry.range[on] !== null);
-      if ((span.to !== null) !== later) wrong.push(`${id} ${on} ${JSON.stringify(span)}`);
+    if (!positioned && (span.to !== null) !== later) {
+      wrong.push(`${id} ${on} ${JSON.stringify(span)}`);
     }
     if (span.to !== null && span.to !== range[1]) wrong.push(`${id} ${on} ends at ${span.to}`);
   };
@@ -214,6 +215,28 @@ describe.skipIf(!existsSync(DB_PATH))('the chronology', () => {
     expect(arcsOf(view).some((entry) => entry.here)).toBe(false);
     const ahead = await chronologyAt(500, 1000, 'anime');
     expect(arcsOf(ahead).at(-1)?.main.to).not.toBeNull();
+  });
+
+  test('the last arc published stays open past its last linked chapter', async () => {
+    // A release imported before its arc link: the arc's range stops short.
+    const full = await pickerOf();
+    const lastSaga = full.sagas.at(-1);
+    const lastArc = lastSaga?.arcs.at(-1);
+    const chapters = lastArc?.range.manga;
+    if (lastSaga === undefined || lastArc === undefined || !chapters) {
+      throw new Error('the picker has no last arc with chapters');
+    }
+    const short: ProgressPickerView = {
+      sagas: [...full.sagas.slice(0, -1), {
+        ...lastSaga,
+        arcs: [...lastSaga.arcs.slice(0, -1), {
+          ...lastArc,
+          range: { ...lastArc.range, manga: [chapters[0], chapters[1] - 1] },
+        }],
+      }],
+    };
+    const view = await chronologyAt(chapters[1], null, null, short);
+    expect(arc(view, lastArc.id)?.main).toEqual({ from: chapters[0], to: null });
   });
 
   test('an episode alone follows the anime, the chapters cut where its episodes reach', async () => {

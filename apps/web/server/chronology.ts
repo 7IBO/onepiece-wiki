@@ -135,11 +135,11 @@ export async function buildChronology(
   const shown = picker.sagas.map((saga) => ({ saga, arcs: saga.arcs.filter(opened) }))
     .filter((entry) => entry.arcs.length > 0);
 
-  // With a position, an arc is over on an axis once the reader is past
-  // its last chapter or episode there: they have seen what came after,
-  // so its end tells them nothing new. On its last one it is not over.
-  // Without a position, once a later arc has begun there: the last one
-  // published never is. Each axis is judged on its own.
+  // An arc is over on an axis only once a later arc has a range there,
+  // so the last one published never is: its last linked chapter is not
+  // its end. With a position, the reader must also be past its last
+  // chapter or episode there: they have seen what came after, so its end
+  // tells them nothing new. Each axis is judged on its own.
   const ordered = picker.sagas.flatMap((saga) => saga.arcs);
   const capped = (n: number | null, on: ChronologyAxis): number | null => {
     const end = reader.extent[on];
@@ -150,11 +150,11 @@ export async function buildChronology(
   const overOn = (arc: ProgressArcView, on: ChronologyAxis): boolean => {
     const range = arc.range[on];
     if (range === null) return false;
-    if (positioned) {
-      const limit = reach(on);
-      return limit !== null && range[1] < limit;
-    }
-    return ordered.slice(ordered.indexOf(arc) + 1).some((later) => later.range[on] !== null);
+    const followed = ordered.slice(ordered.indexOf(arc) + 1)
+      .some((later) => later.range[on] !== null);
+    if (!followed || !positioned) return followed;
+    const limit = reach(on);
+    return limit !== null && range[1] < limit;
   };
 
   // The arc that holds the position, the first in reading order, as the
