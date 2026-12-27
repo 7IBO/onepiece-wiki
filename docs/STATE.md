@@ -15,8 +15,33 @@ this file is the current status + the open threads.
 > consciemment, pas à les interdire. Casser + migrer le corpus d'un
 > coup est le mode normal.
 
-**Last updated**: 2026-12-27 (étape 2 : « J'ai lu ce chapitre », après
-l'encadré de chaque type de fiche)
+**Last updated**: 2026-12-27 (étape 2 : les fiches sans date, après
+« J'ai lu ce chapitre »)
+
+## 2026-12-27 : les fiches sans date (étape 2, troisième PR)
+
+- Une fiche que rien ne date (359 sur 4050 le 27/12 : 82 cartes de
+  databook, 77 lieux, 57 personnages, 52 équipages, 44 fruits, l'arc
+  d'Elbaph…) pouvait suivre n'importe quelle position, et les listes, la
+  recherche, les liens et les compteurs la montraient quand même. Une
+  fois une position donnée, elle n'y est plus, et sa page dit qu'elle
+  n'est pas encore datée ; elle revient pour le lecteur au dernier
+  chapitre et au dernier épisode (« Je suis à jour ») et sans position
+  (`isEntryVisible`, `server/entry.ts` ; `WEB_APP.md`, règle 5). Un lien
+  vers où lire ou regarder une œuvre n'est jamais retenu.
+- Reste, vu en mesurant : 199 valeurs sans date de propriétés marquées
+  `spoiler_sensitive` au schéma (83 statuts, 47 classifications, 35
+  primes, 30 métiers, 4 modèles de Zoan) s'affichent à toute position.
+  Elles suivront la même règle dans la PR suivante. Les autres valeurs
+  sans date (noms, régions, dates de sortie, anniversaires) ne disent
+  rien de l'histoire et restent affichées (`REFONTE.md` §4, précisé en
+  ce sens).
+- Reste de l'étape 2 : les liens qui gardent `?scope=`, la chronologie
+  et le graphe, puis les restes des relectures de l'étape 1. Vu par les
+  relectures de la PR précédente, hors de celle-ci : au ch. 1043, la
+  fiche du chapitre dit « Dans le tome : Warrior of Liberation », titre
+  du tome 103 qui est celui du ch. 1044 ; la feuille de position donne
+  la fin de l'arc de Wano (ch. 1057) au-delà de la position.
 
 ## 2026-12-27 : « J'ai lu ce chapitre » (étape 2, deuxième PR)
 
@@ -38,13 +63,7 @@ l'encadré de chaque type de fiche)
   un axe ; la ligne de chargement s'affiche pendant le nouveau rendu.
 - L'accueil ne calcule plus les rubriques, que sa page ne lisait pas.
   `MONITORING.md` et `DEPLOYMENT.md` disent que le site tourne sous Node.
-- Reste de l'étape 2 : les fiches sans date encore listées dès qu'une
-  position est déclarée (fuite, prochaine PR), les liens qui gardent
-  `?scope=`, la chronologie et le graphe, puis les restes des relectures
-  de l'étape 1. Vu par les relectures, hors de cette PR : au ch. 1043, la
-  fiche du chapitre dit « Dans le tome : Warrior of Liberation », titre
-  du tome 103 qui est celui du ch. 1044 ; la feuille de position donne la
-  fin de l'arc de Wano (ch. 1057) au-delà de la position.
+- Ce qui restait de l'étape 2 est repris dans l'entrée suivante.
 
 ## 2026-12-27 : l'encadré de chaque type (étape 2, première PR)
 

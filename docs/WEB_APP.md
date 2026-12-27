@@ -71,9 +71,9 @@ anime's links often start late (Clover: ch. 391, first linked to ep.
 adaptation), and the bar names both, as the page is drawn: the chapter
 raised to what the episode already reaches when the page first shows in
 the anime (Alice: ep. 381, ch. 489, not her ch. 487),
-(« Cette fiche s’arrête au chapitre 1 et à l’épisode 1 »). A page nothing dates (359 of 4050 on 26/12, one
-of which hides a link at that point) reads the same at every position
-and has no bar.
+(« Cette fiche s’arrête au chapitre 1 et à l’épisode 1 »). A page nothing dates (359 of 4050 on 27/12,
+the Elbaph arc among them) is drawn whole and without a bar when no
+position is given; once one is, it may come after it (rule 5).
 
 Semantics (v1):
 
@@ -115,6 +115,14 @@ Semantics (v1):
    stay hidden from them (`entryFor`, `server/entry.ts`). The sequence
    (previous, next, « of 115 »), the lists, the links and the search
    follow it; the search after its SQL gate, before its limit.
+   A page nothing dates at all (`isUndated`) could come after any
+   position: once one is given, it is in no list, search, link or
+   count, and its own page says it is not dated yet (`isEntryVisible`),
+   until the reader stands at the last chapter and the last episode
+   (« Je suis à jour, ne rien cacher »; settled on 27/12, Thibault can
+   reopen it). A link to where a work is read or watched
+   (`available-on`) is real-world data and is never withheld
+   (`DATA_MODEL.md`, « Availability links »).
 6. Images: an image whose `spoiler_since` is beyond the cursor is not
    rendered (alt slot hidden entirely).
 7. **Names are gated like values.** See § Display names below: the one

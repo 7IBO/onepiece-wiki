@@ -24,7 +24,14 @@ import { getCatalogue } from './catalogue.ts';
 // form is transform-proof; keep type imports separate.
 import * as db from './db.ts';
 import type { EntityRow, PropertyRow, RelationRow } from './db.ts';
-import { debutBesides, entryFor, entryOf, firstBesidesRow, isEntityVisible } from './entry.ts';
+import {
+  debutBesides,
+  entryFor,
+  firstBesidesRow,
+  isEdgeVisible,
+  isEntityVisible,
+  isUndated,
+} from './entry.ts';
 import { buildFacts, type FactView } from './facts.ts';
 import { type LinkTemplateEntry, resolveAvailabilityUrl } from './links.ts';
 import {
@@ -548,6 +555,8 @@ export type GatedEntityView = {
   readonly name: string;
   /** Its number on its type's axis (« Chapitre 1044 »), which says nothing of what happens in it. */
   readonly number: number | null;
+  /** Closed because nothing dates it, not because it comes later (`isEntryVisible`). */
+  readonly undated: boolean;
 };
 
 export type EntityPageView = EntityView | GatedEntityView;
@@ -1297,17 +1306,6 @@ function latestForInfobox(
     if (lastScoped !== undefined) return lastScoped;
   }
   return entries[entries.length - 1] ?? null;
-}
-
-/**
- * A relation edge is visible when its `since` anchor is within the
- * cursor AND its target is not itself a beyond-cursor source entity
- * (a chapter you have not read must not surface through edges).
- */
-function isEdgeVisible(edge: RelationRow, cursor: ProgressCursor): boolean {
-  return isSourceVisible(edge.since_source, cursor)
-    && isSourceVisible(edge.target_entity_id, cursor)
-    && (!cursorActive(cursor) || isSourceVisible(entryOf(edge.target_entity_id), cursor));
 }
 
 /**
@@ -2891,7 +2889,8 @@ export async function buildEntityView(
     const urlSegment = urlSegmentOf(cat, row.type);
     const axis = ordinalPropertyOf(cat, row.type);
     const number = axis === null ? null : ordinalValue(row, axis);
-    return { kind: 'gated', type: row.type, urlSegment, typeLabel, slug: row.slug, name, number };
+    const head = { type: row.type, urlSegment, typeLabel, slug: row.slug, name, number };
+    return { kind: 'gated', ...head, undated: isUndated(row) };
   }
 
   const edges = db.listRelationsFrom(row.id).filter((edge) => isEdgeVisible(edge, cursor));

@@ -166,9 +166,11 @@ export async function Fiche({ params, section, search }: {
         {head}
         <PosBar
           locale={locale}
-          lead={t(locale, 'gatedTitle')}
-          // A manga reader said no episode: none is assumed seen (`gateCursor`).
-          more={axisOf(view.type) === 'anime' && reader.cursor.anime === null
+          lead={t(locale, view.undated ? 'gatedUndatedTitle' : 'gatedTitle')}
+          more={view.undated
+            ? tf(locale, 'gatedUndated', { name: view.name })
+            // A manga reader said no episode: none is assumed seen (`gateCursor`).
+            : axisOf(view.type) === 'anime' && reader.cursor.anime === null
             ? t(locale, 'gatedNoAnime')
             : tf(locale, 'gatedLead', { name: view.name })}
           extent={reader.extent}
@@ -192,7 +194,7 @@ export async function Fiche({ params, section, search }: {
   return (
     <>
       {head}
-      {/* A page nothing dates reads the same at every position: no bar. */}
+      {/* A page nothing dates has no point to stop at: no bar. */}
       {unpositioned && drawnAt !== null && drawnAt !== 'undated'
         ? (
           <PosBar

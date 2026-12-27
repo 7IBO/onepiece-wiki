@@ -53,8 +53,14 @@ libellés en capitales espacées (voir « Ce qui est refusé ») :
 3. **Rien de caché ne part dans la page.** Ni dans le HTML, ni dans les
    données envoyées au navigateur pour l'hydratation. Ce qui est masqué
    n'existe pas pour ce lecteur.
-4. **Une valeur sans date est cachée dès qu'une position est déclarée**,
-   et part dans la file de relecture du dashboard.
+4. **Ce que rien ne date se cache dès qu'une position est déclarée** :
+   une fiche sans date (listes, recherche, liens, compteurs ; sa page dit
+   qu'elle n'est pas encore datée) et la valeur sans date d'une
+   propriété marquée `spoiler_sensitive` (statut, prime…), jusqu'à ce que
+   le lecteur soit à jour. Elles iront dans la file de relecture du
+   dashboard. Une valeur sans date qui ne dit rien de l'histoire (un nom,
+   une date de sortie) reste affichée (tranché le 27/12, Thibault peut le
+   rouvrir).
 5. **Une navigation courte.** L'en-tête porte quatre éléments (logo,
    recherche, position, langue). Le menu a cinq entrées au plus
    (Personnages, Fruits, Équipages, Lieux, Histoire), ordonnées par des

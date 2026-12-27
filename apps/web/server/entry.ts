@@ -29,6 +29,9 @@ let memoPath: string | null = null;
 const entriesById = new Map<string, string | null>();
 let linkedEntries: LinkedEntries | null = null;
 let adaptations: readonly db.AdaptationRow[] | null = null;
+let lastPoints:
+  | readonly { readonly axis: keyof ProgressCursor; readonly n: number | null; }[]
+  | null = null;
 
 function memoFresh(): void {
   const path = db.resolveDbPath();
@@ -37,6 +40,7 @@ function memoFresh(): void {
   entriesById.clear();
   linkedEntries = null;
   adaptations = null;
+  lastPoints = null;
 }
 
 type Tally = Map<keyof ProgressCursor, string>;
@@ -153,9 +157,51 @@ export function isEntityVisible(
 ): boolean {
   if (!isSourceVisible(row.id, cursor)) return false;
   if (!isSourceVisible(row.first_appearance_source, cursor)) return false;
-  // A volume, a saga, an SBS: dated by what they hold (`entryFor`).
-  return !cursorActive(cursor)
-    || isSourceVisible(entryFor(row.id, row.first_appearance_source), cursor);
+  // A chapter or an episode is its own gate, passed above; a volume, a
+  // saga, an SBS are dated by what they hold (`entryFor`).
+  return axisPointOf(row.id) !== null
+    || isEntryVisible(entryFor(row.id, row.first_appearance_source), cursor);
+}
+
+/**
+ * Whether a page entering the story at `entry` (`entryFor`) shows at
+ * `cursor`. A page nothing dates may come after the position: once one
+ * is given, it shows only to a reader at the end of every axis (« Je
+ * suis à jour, ne rien cacher »), and before that in no list, search,
+ * link or count (359 pages on 27/12, the Elbaph arc among them).
+ */
+export function isEntryVisible(entry: string | null, cursor: ProgressCursor): boolean {
+  if (!cursorActive(cursor)) return true;
+  return entry === null ? atTheEnd(cursor) : isSourceVisible(entry, cursor);
+}
+
+/** A page nothing dates, chapters and episodes aside (`isEntryVisible`). */
+export function isUndated(row: db.EntityRow): boolean {
+  return axisPointOf(row.id) === null && entryFor(row.id, row.first_appearance_source) === null;
+}
+
+/** Whether the reader stands at the last chapter and the last episode the base holds. */
+function atTheEnd(cursor: ProgressCursor): boolean {
+  memoFresh();
+  lastPoints ??= CURSOR_AXES.map(({ axis, sourceType }) => ({
+    axis,
+    n: db.maxOrdinal(sourceType),
+  }));
+  return lastPoints.every(({ axis, n }) => n === null || (cursor[axis] ?? 0) >= n);
+}
+
+/**
+ * A link holds at the position (`since`) and leads to a page the reader
+ * has met: a chapter not read, a page met later or never dated must not
+ * surface through it. Where to read or watch a work is real-world data,
+ * exempt (DATA_MODEL.md, « Availability links »; an ADR-091 binding:
+ * without that relation, every link is gated).
+ */
+export function isEdgeVisible(edge: db.RelationRow, cursor: ProgressCursor): boolean {
+  if (!isSourceVisible(edge.since_source, cursor)) return false;
+  if (edge.relation_type === 'available-on') return true;
+  return isSourceVisible(edge.target_entity_id, cursor)
+    && isEntityIdVisible(edge.target_entity_id, cursor);
 }
 
 /** Whether the reader has met this page: the search's last word on a hit. */
