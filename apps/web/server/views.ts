@@ -2876,7 +2876,6 @@ export async function buildEntityView(
   locale: Locale,
   cursor: ProgressCursor = EMPTY_CURSOR,
   scope: string | null = null,
-  opensAt: ProgressCursor = cursor,
 ): Promise<EntityPageView | null> {
   const cat = await getCatalogue();
   const row = db.getEntityBySlug(resolveTypeSegment(cat, type), slug);
@@ -2884,9 +2883,9 @@ export async function buildEntityView(
   const typeLabel = entityTypeLabel(cat, row.type, locale);
   const name = resolveEntityName(row, cat, locale, cursor);
 
-  // Progression gate (WEB_APP.md rule 3), at the reader's own position
-  // (`opensAt`) when the page is drawn at its first sight (`loadFiche`).
-  if (!isEntityVisible(row, opensAt)) {
+  // Progression gate (WEB_APP.md rule 3): every appearance anchor, or
+  // the entity itself as a source, sits beyond the cursor.
+  if (!isEntityVisible(row, cursor)) {
     const urlSegment = urlSegmentOf(cat, row.type);
     const axis = ordinalPropertyOf(cat, row.type);
     const number = axis === null ? null : ordinalValue(row, axis);

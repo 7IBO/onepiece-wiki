@@ -81,6 +81,8 @@ cookies (`web_locale`, `web_progress`).
 - Complete entity: `character:monkey-d-luffy` (bounty history,
   affiliations, tabs).
 - Almost empty entity: `character:bit`, `devil-fruit:nibi-nibi-no-mi`.
+  Nothing dates either, so with a position both are closed until the
+  last chapter and episode (ADR-142): capture them without one.
 - Declared position: manga chapter 50 (`web_progress={"manga":50}`),
   before Sabo's real first appearance.
 
@@ -122,7 +124,10 @@ Why « n/a »:
   « Vitesse »), drawn on its boards.
 - Server error: no view triggers one without breaking the code.
   `/sitemap.xml` answers 404 until launch on purpose (#189, #192).
-- Empty list: no entity type is empty in the data.
+- Empty list: no entity type is empty in the data, but at a position a
+  type can have nothing yet (no ship nor organisation at ch. 1, since
+  those nothing dates wait for the end, ADR-142): the list then says so
+  in one line.
 - Both 404 views render the same page.
 - Legal notice: static text, the same for every reader, whatever their
   position.

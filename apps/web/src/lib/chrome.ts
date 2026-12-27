@@ -249,14 +249,14 @@ const STRINGS = {
     fr: '{name} arrive plus loin que ta position. Avance ta position pour ouvrir cette fiche.',
   },
   gatedUndatedTitle: {
-    en: 'This page is not placed in the story yet.',
-    fr: 'Cette fiche n’est pas encore placée dans l’histoire.',
+    en: 'Not placed in the story yet.',
+    fr: 'Pas encore placée dans l’histoire.',
   },
   gatedUndated: {
     en:
-      'The wiki does not know yet where it enters the story, maybe after your position. It opens at the last chapter and the last episode.',
+      'It may come after your position. It opens once you reach chapter {ch} and episode {ep}, the latest out.',
     fr:
-      'Le wiki ne sait pas encore où elle entre dans l’histoire, peut-être après ta position. Elle s’ouvre au dernier chapitre et au dernier épisode.',
+      'Elle peut venir après ta position. Elle s’ouvre quand tu en es au chapitre {ch} et à l’épisode {ep}, les derniers parus.',
   },
   gatedNoAnime: {
     en: 'You have not said which episode you are at. Say it to open this page.',

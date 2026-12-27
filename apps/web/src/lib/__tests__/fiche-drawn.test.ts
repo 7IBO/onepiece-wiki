@@ -44,6 +44,12 @@ describe.skipIf(!existsSync(resolveDbPath()))(
       expect(elbaph?.drawnAt).toBe('undated');
     });
 
+    test('keeps its links to other pages nothing dates', async () => {
+      // Ann and the fruit she ate: neither is placed in the story yet.
+      const ann = await loadFiche('characters', 'ann', nobody, null);
+      expect(JSON.stringify(ann?.view)).toContain('bijo-bijo-no-mi');
+    });
+
     test('closes once a position short of the end is given', async () => {
       const at = { manga: 1100, anime: 1100 };
       const reader: Reader = { ...nobody, cursor: at, gate: at, positioned: true };

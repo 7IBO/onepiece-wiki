@@ -24,13 +24,9 @@ type Props = {
   readonly position: Position;
   /** Set on a chapter or an episode the reader has not reached. */
   readonly mark: ReadMark | null;
-  /** A page nothing dates opens only at the end: no other position would open it. */
-  readonly latestOnly?: boolean;
 };
 
-export function PosBar(
-  { locale, lead, more, extent, position, mark, latestOnly = false }: Props,
-): ReactElement {
+export function PosBar({ locale, lead, more, extent, position, mark }: Props): ReactElement {
   const router = useRouter();
   const { openPosition } = useChrome();
   const positioned = position.manga !== null || position.anime !== null;
@@ -42,15 +38,11 @@ export function PosBar(
       {mark === null
         ? (
           <div className='acts'>
-            {latestOnly
-              ? null
-              : (
-                <button className='btn btn-1' type='button' onClick={() => openPosition()}>
-                  {t(locale, positioned ? 'homeChange' : 'positionNone')}
-                </button>
-              )}
+            <button className='btn btn-1' type='button' onClick={() => openPosition()}>
+              {t(locale, positioned ? 'homeChange' : 'positionNone')}
+            </button>
             <button
-              className={latestOnly ? 'btn btn-1' : 'btn btn-2'}
+              className='btn btn-2'
               type='button'
               onClick={() => {
                 writePosition(extent);

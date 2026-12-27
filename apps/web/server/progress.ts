@@ -31,6 +31,18 @@ export type ProgressCursor = {
   readonly anime: number | null;
 };
 
+/**
+ * The cursor a page is drawn at for a reader who gave no position
+ * (`loadFiche`): what nothing dates stays shown to them, on the page as
+ * in the lists (ADR-142). Kept apart from `ProgressCursor`, whose keys
+ * are its axes.
+ */
+export type UnpositionedCursor = ProgressCursor & { readonly unpositioned: true; };
+
+export function isUnpositioned(cursor: ProgressCursor): boolean {
+  return 'unpositioned' in cursor && cursor.unpositioned === true;
+}
+
 export const EMPTY_CURSOR: ProgressCursor = { manga: null, anime: null };
 
 /**

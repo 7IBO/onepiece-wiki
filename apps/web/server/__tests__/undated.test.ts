@@ -3,7 +3,7 @@
  * reader who gave a position, wherever it could show (WEB_APP.md,
  * spoiler gating, rule 5). Skipped without `/dist/onepiece.db`.
  */
-import { describe, expect, test } from 'bun:test';
+import { beforeAll, describe, expect, test } from 'bun:test';
 import { existsSync } from 'node:fs';
 import { resolve } from 'node:path';
 import type { ProgressCursor } from '../views.ts';
@@ -17,6 +17,12 @@ const cursor = (manga: number | null = null, anime: number | null = null): Progr
 });
 
 describe.skipIf(!hasArtifact)('a page nothing dates', () => {
+  // The checks read the schema groups once the catalogue is loaded, as
+  // every page and list awaits it first; before that they hide more.
+  beforeAll(async () => {
+    await (await import('../catalogue.ts')).getCatalogue();
+  });
+
   // No chapter, episode or dated page links to the arc of Elbaph yet:
   // it could come after any position.
   const endOfBase = async (): Promise<ProgressCursor> => {
@@ -26,7 +32,6 @@ describe.skipIf(!hasArtifact)('a page nothing dates', () => {
 
   test('shows with no position and at the end of the base, never in between', async () => {
     const { isEntityIdVisible } = await import('../entry.ts');
-    await (await import('../catalogue.ts')).getCatalogue();
     expect(isEntityIdVisible('arc:elbaph', cursor())).toBe(true);
     expect(isEntityIdVisible('arc:elbaph', cursor(1100, 1100))).toBe(false);
     expect(isEntityIdVisible('arc:elbaph', await endOfBase())).toBe(true);
@@ -81,11 +86,9 @@ describe.skipIf(!hasArtifact)('a page nothing dates', () => {
     if (ate !== undefined) expect(isEdgeVisible(ate, cursor(1100, 1100))).toBe(false);
   });
 
-  test('a page of the works or the real world stays open at every position', async () => {
-    const { getCatalogue } = await import('../catalogue.ts');
+  test('a page of the real world or a databook card stays open at every position', async () => {
     const { isEntityIdVisible, isUndated } = await import('../entry.ts');
     const db = await import('../db.ts');
-    await getCatalogue();
     for (const type of ['databook-card', 'streaming-platform', 'reference']) {
       const rows = db.listEntitiesByType(type);
       expect(rows.length).toBeGreaterThan(0);
@@ -99,10 +102,21 @@ describe.skipIf(!hasArtifact)('a page nothing dates', () => {
     }
   });
 
+  test('a databook card shows its number alone: no name, no link', async () => {
+    // What keeps the cards open (`tellsTheStory`): a name or a link
+    // could name what comes later.
+    const db = await import('../db.ts');
+    for (const row of db.listEntitiesByType('databook-card')) {
+      const named = db.listProperties(row.id).some((value) => value.property_id === 'name');
+      const linked = db.listRelationsFrom(row.id).length > 0;
+      expect({ id: row.id, named, linked }).toEqual({ id: row.id, named: false, linked: false });
+    }
+  });
+
   test('a link to where a work is read or watched is never withheld', async () => {
     const { isEdgeVisible } = await import('../entry.ts');
     const edge = {
-      target_entity_id: 'streaming-platform:crunchyroll',
+      target_entity_id: 'manga-chapter:60',
       qualifiers: null,
       since_source: null,
       until_source: null,
@@ -110,11 +124,11 @@ describe.skipIf(!hasArtifact)('a page nothing dates', () => {
       label: null,
       is_inferred: false,
     };
+    // Where to read a chapter not reached yet: still shown.
     expect(isEdgeVisible({ ...edge, relation_type: 'available-on' }, cursor(50))).toBe(true);
     // Any other link to a page not met is withheld, a later chapter's as well.
+    expect(isEdgeVisible({ ...edge, relation_type: 'features' }, cursor(50))).toBe(false);
     const elbaph = { ...edge, target_entity_id: 'arc:elbaph', relation_type: 'features' };
     expect(isEdgeVisible(elbaph, cursor(50))).toBe(false);
-    const later = { ...edge, target_entity_id: 'manga-chapter:60', relation_type: 'features' };
-    expect(isEdgeVisible(later, cursor(50))).toBe(false);
   });
 });

@@ -8602,8 +8602,8 @@ the spoiler rules live, and replaces only what draws them.
   first appearance on the manga or the anime, else the earliest chapter
   or episode it is dated by or linked to (a databook card, a volume, a
   saga); with none, only its undated facts (`firstSightOf`), and no
-  bar. Once a position is given, such a page is hidden until the last
-  chapter and episode (ADR-142). The home, lists and search show
+  bar. Once a position is given, such a page of the story is hidden
+  until the last chapter and episode (ADR-142). The home, lists and search show
   everything until a position is set.
 - A link to a page the reader has not met yet (its first appearance is
   past the position) is withheld with that page: « took part in the
@@ -8665,44 +8665,59 @@ the spoiler rules live, and replaces only what draws them.
 **Date**: 2026-12-27
 
 **Context**: 359 of the 4050 pages have no chapter, episode or dated
-page to place them (the Elbaph arc, 77 places, 57 characters, 52 crews,
-44 fruits…). Under ADR-141 they showed at every position, so a reader
-at chapter 50 found the Elbaph arc in the arcs, in the search and
-behind the links of dated pages: the spoiler the site exists to avoid.
-82 databook cards, two platforms and a reference have no date either,
-but say nothing of the story.
+page to place them. 274 belong to the story (the Elbaph arc, 77 places,
+57 characters, 52 crews, 44 fruits…). Under ADR-141 they showed at
+every position, so a reader at chapter 50 found the Elbaph arc in the
+arcs, in the search and behind the links of dated pages: the spoiler
+the site exists to avoid. The other 85 are 82 databook cards known by
+their number alone, two platforms and a reference. `REFONTE.md` §4
+(ADR-134) asked to hide every undated value once a position is given.
 
 **Options**:
 
 - A: Keep them visible at every position (ADR-141).
 - B: Hide a page of the story nothing dates once a position is given,
   until the reader stands at the last chapter and the last episode;
-  pages of the works and the real world stay open.
+  the real world and the number-only databook cards stay open.
 - C: Hide them from every reader, positioned or not.
+- For values: hide every undated value (§4 as written), or only those
+  of properties the schema marks `spoiler_sensitive`.
 
-**Choice**: B.
+**Choice**: B, and for values the properties marked
+`spoiler_sensitive`.
 
 **Rationale**: such a page may come after any position, so only a
 reader who has read and watched everything can be sure it spoils
 nothing. A reader with no position is shown everything, as the home and
 lists already do (ADR-123); C would hide pages from them for no reason.
-What tells the story is read from the schema, not listed by hand: the
-entity type's `ui_hint.group`, where `sources`, `production`, `meta`
-and `media` hold the works and the real world.
+The real world is read from the schema: the entity type's
+`ui_hint.group`, `production` and `meta` (a platform, a company, a
+reference). The rest of the works (`sources`, `media`) waits like the
+story: a volume's title or an image's caption can spoil (« Warrior of
+Liberation »), and none of them is undated today. The databook cards
+are the one exception by name (ADR-091): number only, no name, no
+link, which a test holds. For values, an undated name or release date
+tells nothing of the story, while a status or a bounty does: hiding
+every undated value would blank most pages of a reader with a position
+for no gain.
 
 **Consequences**:
 
 - `isEntityVisible` (`server/entry.ts`) closes such a page in lists,
-  search, links and counts; its page says « Cette fiche n'est pas encore
-  placée dans l'histoire » and offers « Je suis à jour » alone.
-- Whether a page opens is asked at the reader's own position
-  (`buildEntityView`'s `opensAt`), not at its first sight: without a
-  position, a page nothing dates opens with its undated facts.
+  search, links and counts; its page says « Pas encore placée dans
+  l'histoire » and names the chapter and the episode that open it, with
+  the bar's usual two ways out. A single « Je suis à jour » was tried
+  and dropped: for a reader of one medium it moves the other to its
+  end, past what they have seen.
+- A page drawn for a reader with no position carries it on its cursor
+  (`UnpositionedCursor`, `loadFiche`): the page itself and its links to
+  other undated pages still show, as in the lists.
 - « Je suis à jour » stores the last chapter and episode as numbers: a
   new chapter closes these pages again until the reader reaches it,
   since a page may come from that chapter.
 - A manga reader who never sets an episode never sees them: a page
-  nothing dates may come from the anime as well.
+  nothing dates may come from the anime as well. Linking the anime-only
+  arcs and Elbaph to their episodes, at the import, narrows this.
 - The undated values of properties marked `spoiler_sensitive` (199 on
   27/12: status, bounty, classification…) follow in the next pull
   request; both go to the atelier's review queue once it exists.

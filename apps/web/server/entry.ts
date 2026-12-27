@@ -13,6 +13,7 @@ import {
   CURSOR_AXES,
   cursorActive,
   isSourceVisible,
+  isUnpositioned,
   mangaReachedAt,
   type ProgressCursor,
 } from './progress.ts';
@@ -175,7 +176,7 @@ export function isEntityVisible(row: db.GateKeyRow, cursor: ProgressCursor): boo
   if (axisPointOf(row.id) !== null) return true;
   const entry = entryOf(row.id);
   if (entry !== null) return isSourceVisible(entry, cursor);
-  return !tellsTheStory(row.type) || atTheEnd(cursor);
+  return !tellsTheStory(row.type) || isUnpositioned(cursor) || atTheEnd(cursor);
 }
 
 /**
@@ -190,18 +191,21 @@ export function isUndated(row: db.GateKeyRow): boolean {
 }
 
 /**
- * The schema groups (`ui_hint.group`) of the works and the real world:
- * chapters, books and databook cards, the people and companies who make
- * them, platforms, references, images. A page of theirs that nothing
- * dates tells nothing of the story and stays open at every position
- * (settled on 27/12, Thibault can reopen it). Before the catalogue is
- * loaded, every type counts as the story's: the safe side.
+ * What tells nothing of the story, so a page of it that nothing dates
+ * stays open at every position (settled on 27/12, Thibault can reopen
+ * it): the real world, by the schema's `ui_hint.group` (a platform, a
+ * company, a reference), and the databook cards, known by their number
+ * alone (an ADR-091 binding, held by a test: none has a name or a
+ * link). Before the catalogue is loaded, the groups are unknown and
+ * count as the story's: the safe side.
  */
-const OUTSIDE_THE_STORY: ReadonlySet<string> = new Set(['sources', 'production', 'meta', 'media']);
+const REAL_WORLD_GROUPS: ReadonlySet<string> = new Set(['production', 'meta']);
+const BY_NUMBER_ALONE = 'databook-card';
 
 function tellsTheStory(type: string): boolean {
+  if (type === BY_NUMBER_ALONE) return false;
   const group = loadedCatalogue()?.entityTypes.get(type)?.ui_hint?.group;
-  return group === undefined || !OUTSIDE_THE_STORY.has(group);
+  return group === undefined || !REAL_WORLD_GROUPS.has(group);
 }
 
 /** Whether the reader stands at the last chapter and the last episode the base holds. */

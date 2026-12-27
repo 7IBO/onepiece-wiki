@@ -127,11 +127,14 @@ export default async function TypeListPage({ params, searchParams }: Props): Pro
     <>
       <header className='ahead'>
         <h1 className='h1'>{view.label}</h1>
-        <p className='lead ttl'>
-          {reader.positioned
-            ? tf(locale, 'listCount', { n: count })
-            : tf(locale, 'listCountAll', { n: count })}
-        </p>
+        {/* With nothing to list, the line below says so once. */}
+        {matching.length === 0 ? null : (
+          <p className='lead ttl'>
+            {reader.positioned
+              ? tf(locale, 'listCount', { n: count })
+              : tf(locale, 'listCountAll', { n: count })}
+          </p>
+        )}
       </header>
       {view.facets.length > 0 || view.items.length > 12
         ? <Filters view={view} query={query} base={base} locale={locale} />

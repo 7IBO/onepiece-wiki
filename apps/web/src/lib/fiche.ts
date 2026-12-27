@@ -5,11 +5,12 @@
  * fact up to the last chapter, the opposite of what the site promises.
  * A page that also debuts in the other medium stands at both debuts
  * (settled on 27/12): its first appearance then names the chapter and
- * the episode. Whether the page opens is still asked at the reader's
- * own position, so a page nothing dates opens to a reader without one.
- * Home, lists and search keep showing everything until a position is set.
+ * the episode. The cursor says it is drawn for a reader with no
+ * position (`unpositioned`), so what nothing dates still shows, the page
+ * itself included, as in the home, lists and search, which keep showing
+ * everything until a position is set (ADR-142).
  */
-import type { AxisPoint, ProgressCursor } from '../../server/progress';
+import type { AxisPoint, ProgressCursor, UnpositionedCursor } from '../../server/progress';
 import { cursorAtPoint } from '../../server/progress';
 import type { EntityPageView } from '../../server/views';
 import { buildEntityView, firstSightOf } from '../../server/views';
@@ -33,7 +34,7 @@ export type FicheLoad = {
 };
 
 /** Nothing dated is reached: only undated facts show. */
-const BEFORE_EVERYTHING: ProgressCursor = { manga: 0, anime: 0 };
+const BEFORE_EVERYTHING: UnpositionedCursor = { manga: 0, anime: 0, unpositioned: true };
 
 export async function loadFiche(
   type: string,
@@ -51,10 +52,14 @@ export async function loadFiche(
     ? reader.gate
     : sight === 'undated'
     ? BEFORE_EVERYTHING
-    : atBoth(gateFor(cursorAtPoint(sight)), besides);
-  const view = await buildEntityView(type, slug, reader.locale, at, scope, reader.gate);
+    : unpositioned(atBoth(gateFor(cursorAtPoint(sight)), besides));
+  const view = await buildEntityView(type, slug, reader.locale, at, scope);
   const drawnBoth = besides === null ? null : at;
   return view === null ? null : { view, drawnAt: sight, drawnBoth, unpositioned: true };
+}
+
+function unpositioned(cursor: ProgressCursor): UnpositionedCursor {
+  return { manga: cursor.manga, anime: cursor.anime, unpositioned: true };
 }
 
 /** The gate at a first sight, moved on to the debut in the other medium; never back. */

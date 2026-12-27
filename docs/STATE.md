@@ -26,16 +26,28 @@ this file is the current status + the open threads.
   position, et les listes, la recherche, les liens et les compteurs la
   montraient quand même. Une fois une position donnée, elle n'y est
   plus ; sa page dit qu'elle n'est pas encore placée dans l'histoire et
-  n'offre que « Je suis à jour ». Elle revient au dernier chapitre et au
-  dernier épisode, et s'ouvre sans position (ADR-142, `isUndated`,
-  `server/entry.ts` ; `WEB_APP.md`, règle 5). Les fiches des œuvres et du
-  monde réel (82 cartes de databook, 2 plateformes, 1 référence) restent
-  ouvertes, et un lien vers où lire ou regarder une œuvre n'est jamais
-  retenu.
+  à quel chapitre et quel épisode elle s'ouvre (les derniers parus).
+  Sans position, elle s'ouvre avec ses liens vers les autres fiches sans
+  date (ADR-142, `isUndated`, `server/entry.ts` ; `WEB_APP.md`, règle
+  5). Les fiches du monde réel (2 plateformes, 1 référence) et les 82
+  cartes de databook, connues par leur seul numéro, restent ouvertes ;
+  un lien vers où lire ou regarder une œuvre n'est jamais retenu. Une
+  liste vide à une position (aucun navire au ch. 1) le dit en une ligne.
 - À corriger dans les données, vu par les relectures : cinq arcs de
   l'animé hors manga (Caesar Retrieval, Silver Mine, Marine Rookie,
-  Cidre Guild, Uta's Past) ne sont liés à aucun épisode, donc cachés à
-  toute position avant la fin. Leurs épisodes sont à relier à l'import.
+  Cidre Guild, Uta's Past) et l'arc d'Elbaph ne sont liés à aucun
+  épisode, donc cachés avant la fin, même à qui regarde Elbaph à l'ép.
+  1178. Leurs épisodes sont à relier à l'import. Le Dero Dero no Mi
+  reste sans date alors que son mangeur, Artur Bacca, est daté :
+  `entryFor` date une fiche par la première apparition de ses liens, et
+  Artur Bacca n'en a pas ; le dater par la date de ses liens est à
+  décider avec l'import.
+- Vu par les relectures, sans fuite aujourd'hui : une valeur ou un
+  qualificatif qui nomme une fiche devient un lien sans le contrôle de
+  `isEntityIdVisible` (11 dans les données, aucune vers une fiche non
+  rencontrée) ; le texte de référencement d'une fiche fermée
+  (`seoGated`) parle de progression, faux pour une fiche sans date
+  (elle est en `noindex`).
 - Reste, vu en mesurant : 199 valeurs sans date de propriétés marquées
   `spoiler_sensitive` au schéma (83 statuts, 47 classifications, 35
   primes, 30 métiers, 4 modèles de Zoan) s'affichent à toute position.
