@@ -97,10 +97,11 @@ The dashboard never asks editors to maintain both sides.
 For each entity, precompute:
 
 - **`first_appearance`**: minimum `since` source across the entity's
-  appearances and properties. A page with none (an arc) opens at the
-  smallest chapter or episode linked to it; when both media link it and
-  a relation type marked `adaptation` says one adapts the other (an
-  episode adapts a chapter), at the original's (ADR-144)
+  appearances and properties. A page with none (an arc, a volume)
+  opens at the smallest numbered unit linked to it, in the medium that
+  links it most (ADR-122); when a relation type marked `adaptation` says
+  one of those media adapts another (an episode adapts a chapter), in
+  the original (ADR-144)
 - **`last_appearance`**: maximum `since` source across appearances
 - **`current_values`**: map of property → value at each "checkpoint"
   source (every arc end, plus optionally every chapter for small data)

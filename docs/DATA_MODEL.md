@@ -1192,6 +1192,11 @@ candidates the daily sync turns into queue items:
   earliest unit of a relation type marked `marks_appearance`, unless a
   decision answers them.
 
+A relation type marked `adaptation` (`adapted-by`) says its target
+adapts its source into another medium. A page with no date of its own
+that both media link (an arc) then opens in the original, the chapter
+rather than the episode (ADR-144).
+
 The public site never reads the decisions or the queue: they stay out of
 its bundle.
 

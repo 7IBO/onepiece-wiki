@@ -1,7 +1,7 @@
 /**
- * Where an arc opens, on the real build artifact: every chapter and
- * every episode is linked to its arc, and an arc held in both media
- * opens at its first chapter, the original's (ADR-144). Skipped without
+ * Where an arc opens, on the real build artifact: an arc held in both
+ * media opens at its first chapter, the original's (ADR-144), and an
+ * arc of the anime alone at its first episode. Skipped without
  * `/dist/onepiece.db`.
  */
 import { describe, expect, test } from 'bun:test';
@@ -41,7 +41,7 @@ describe.skipIf(!existsSync(DB_PATH))('the arcs, in both media', () => {
     expect(isEntityIdVisible('arc:loguetown', cursor(96))).toBe(true);
   });
 
-  test('the arc of Elbaph opens at chapter 1126 or episode 1156', async () => {
+  test('the arc of Elbaph opens at chapter 1126, the first of the arc', async () => {
     const { isEntityIdVisible } = await import('../entry.ts');
     expect(isEntityIdVisible('arc:elbaph', cursor(1125, 1155))).toBe(false);
     expect(isEntityIdVisible('arc:elbaph', cursor(1126))).toBe(true);

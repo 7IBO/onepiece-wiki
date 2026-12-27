@@ -218,9 +218,8 @@ function isNumberedSource(id: string): boolean {
  *   dérivation retombe exactement dessus, ce qui la valide au lieu de
  *   la contredire.
  *
- * Un arc sans chapitre ni épisode connu reste sans ancre, ce qui est
- * honnête : un conteneur dont on ignore le contenu n'a rien sur quoi se
- * fermer.
+ * An arc with no known chapter or episode stays without an anchor:
+ * a container whose content is unknown has nothing to close on.
  */
 function deriveContainerAnchors(
   rows: readonly EntityRow[],
@@ -262,25 +261,36 @@ function deriveContainerAnchors(
     // Several media describe the same container (an arc has chapters
     // and episodes). An adaptation gives way to its original: a reader
     // of the original never reaches the adaptation's numbers (ADR-144).
-    // Between media that do not adapt each other, the one with the most
-    // edges wins, then the type id, so the build stays deterministic.
-    let best: { id: string; ordinal: number; count: number; } | null = null;
-    let bestType = '';
-    for (const [sourceType, candidate] of candidates) {
+    // Only a direct adaptation counts, and a schema where every candidate
+    // adapts another (a cycle) falls back to all of them, so a page never
+    // loses its anchor to the flag. Between the rest, the most edges win,
+    // then the type id, so the build stays deterministic.
+    const types = [...candidates.keys()];
+    const originalsOnly = [...candidates].filter(([sourceType]) => {
       const adapted = originals.get(sourceType);
-      if (adapted !== undefined && [...candidates.keys()].some((type) => adapted.has(type))) {
-        continue;
-      }
-      if (
-        best === null || candidate.count > best.count
-        || (candidate.count === best.count && sourceType < bestType)
-      ) {
-        best = candidate;
-        bestType = sourceType;
-      }
-    }
+      return adapted === undefined
+        || !types.some((type) => type !== sourceType && adapted.has(type));
+    });
+    const best = mostEdges(originalsOnly.length > 0 ? originalsOnly : [...candidates]);
     if (best !== null) row.first_appearance_source = best.id;
   }
+}
+
+function mostEdges(
+  candidates: readonly (readonly [string, { id: string; count: number; }])[],
+): { id: string; count: number; } | null {
+  let best: { id: string; count: number; } | null = null;
+  let bestType = '';
+  for (const [sourceType, candidate] of candidates) {
+    if (
+      best === null || candidate.count > best.count
+      || (candidate.count === best.count && sourceType < bestType)
+    ) {
+      best = candidate;
+      bestType = sourceType;
+    }
+  }
+  return best;
 }
 
 /**

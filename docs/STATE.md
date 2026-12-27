@@ -34,8 +34,18 @@ arc, avant la page Chronologie)
   jamais pour qui lit le manga seul. 13 ancres changent : Loguetown,
   Amazon Lily, Post-Enies Lobby, Return to Sabaody, Bushon, Charlotte
   Cornstarch et Chesskipper passent au chapitre ; Elbaph s'ouvre au ch.
-  1126 ; les cinq arcs de l'animé seul à leur premier épisode. 261
+  1126 ; les cinq arcs de l'animé seul à leur premier épisode. 268
   fiches de l'histoire restent sans date (274 avant).
+- Qui n'a donné qu'un épisode voit ces fiches un peu après leur premier
+  épisode (Elbaph à l'ép. 1157 au lieu de 1156), et qui a donné un chapitre et un
+  épisode est filtré au chapitre seul : les deux cachent plus, jamais
+  moins. L'ancre sur deux axes (`IDEAS.md`) les corrigerait.
+- À corriger à l'import, vu par les relectures : Alice, Baburu et
+  Bogard ont un épisode pour première apparition alors qu'une
+  couverture du manga les montre avant (ch. 487, 690 et 92), donc le
+  lecteur du manga seul ne les voit pas ; Charlotte Cornstarch est liée
+  à l'ép. 828, où elle n'apparaît qu'en rêve, alors qu'elle arrive
+  vraiment à l'ép. 841.
 
 ## 2026-12-27 : les valeurs sensibles que rien ne place (étape 2, quatrième PR)
 

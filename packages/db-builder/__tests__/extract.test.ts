@@ -138,6 +138,29 @@ describe('extract — the anchor of a page met in two media (ADR-144)', () => {
   it('takes the medium with the most edges when none adapts the other', () => {
     expect(anchor(emptyCatalogue)).toBe('anime-episode:8');
   });
+
+  it('keeps the adaptation when the page has nothing in the original', () => {
+    const animeOnly = toMap([
+      arc,
+      unit('anime-episode:747', 'anime-episode'),
+      unit('anime-episode:748', 'anime-episode'),
+    ]);
+    const row = extract(animeOnly, withAdaptation).entities.find((r) => r.id === 'arc:test');
+    expect(row?.first_appearance_source).toBe('anime-episode:747');
+  });
+
+  it('keeps an anchor when a type adapts itself or two types adapt each other', () => {
+    const both = ['manga-chapter', 'anime-episode'];
+    const cyclic: ValidatedCatalogue = {
+      ...emptyCatalogue,
+      relationTypes: new Map([['adapted-by', {
+        ...adaptedBy,
+        valid_from_types: both,
+        valid_to_types: both,
+      }]]),
+    };
+    expect(anchor(cyclic)).toBe('anime-episode:8');
+  });
 });
 
 describe('extract — relation base qualifiers (ADR-037)', () => {

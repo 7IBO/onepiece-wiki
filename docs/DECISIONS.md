@@ -8725,7 +8725,7 @@ for no gain.
 - A manga reader who never sets an episode never sees them: a page
   nothing dates may come from the anime as well. Linking the anime-only
   arcs and Elbaph to their episodes narrowed this (ADR-144: 274 such
-  pages before, 261 after).
+  pages before, 268 after).
 - The undated values of properties marked `spoiler_sensitive` (199 on
   27/12: status, bounty, classification…) follow in ADR-143; both go to
   the atelier's review queue once it exists.
@@ -8823,7 +8823,8 @@ episode linked, 14 of the 33 arcs held in both media (Wano, Dressrosa
 and Egghead among them) opened at an episode, and a reader of the manga
 alone, whose episode axis stays empty, never met them. Four arcs
 (Loguetown, Amazon Lily, Post-Enies Lobby, Return to Sabaody) and three
-characters already had that fault on main.
+characters with no date of their own (Bushon, Charlotte Cornstarch,
+Chesskipper) already had that fault on main.
 
 **Options.**
 
@@ -8841,17 +8842,16 @@ characters already had that fault on main.
 **Choice.** C. The relation-type meta-schema gains an optional
 `adaptation` flag; `adapted-by` carries it. When a page with no date of
 its own is linked from several media and one adapts another, the
-adaptation is dropped before the count rule runs. Settled on 27/12,
-Thibault can reopen it.
+adaptation is dropped before the count rule runs. Only a direct
+adaptation counts, and a schema where every candidate adapts another
+falls back to the count rule, so the flag never leaves a page without
+an anchor. Settled on 27/12, Thibault can reopen it.
 
 **Rationale.** It is the rule the site already follows (`entryFor`: the
 manga whenever a chapter is linked, since an anime reader is gated on
 the manga too), now written once, in the schema, for the builder and the
 search alike (`search_gates` reads the same anchor). A page the anime
-alone holds (a filler arc) keeps its episode. The anchor on two axes
-that ADR-122 parked in `IDEAS.md` stays parked: with the manga as the
-anchor and the anime cursor raising the manga one, nothing a reader
-sees needs it yet.
+alone holds (a filler arc) keeps its episode.
 
 **Consequences.**
 
@@ -8859,7 +8859,21 @@ sees needs it yet.
   and Return to Sabaody open at their first chapter; Bushon, Charlotte
   Cornstarch and Chesskipper at theirs; Elbaph at chapter 1126; Caesar
   Retrieval, Cidre Guild, Marine Rookie, Silver Mine and Uta's Past at
-  their first episode. 261 pages of the story stay undated (274 before).
+  their first episode. 268 pages of the story stay undated (274
+  before): the six arcs that had no anchor now have one.
+- A reader who gave only an episode meets these pages a little after
+  their first episode, at the one whose chapters reach the anchor
+  (`mangaReachedAt` counts the middle of an episode's chapters): Elbaph
+  at episode 1157, one after its first; Chesskipper at 284, where main
+  showed him at 278. A reader who gave both a chapter and an episode is
+  gated on the chapter alone, so one at chapter 95 and episode 53 no
+  longer meets Loguetown. Both err on the side of hiding; the anchor on
+  two axes that ADR-122 parked in `IDEAS.md` is what would fix them.
+- Three characters keep an episode as their first appearance although a
+  chapter shows them first (Alice, ch. 487; Baburu, ch. 690; Bogard,
+  ch. 92, all on a cover): they carry their own `since`, which the rule
+  never overrides, so a reader of the manga alone does not meet them.
+  Their dates are for the import to correct.
 - Elbaph joins the Final Saga as its 33rd arc.
 - The episodes come from Fandom (CC BY-SA), like the chapters before
   them; the relations carry no source, as the chapters' do not.
