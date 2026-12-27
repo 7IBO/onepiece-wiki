@@ -220,8 +220,7 @@ page (chapter, episode, volume) is titled by its number (« Chapitre
 and next pages say their number over their name. A chapter gives its
 volume (« Tome : 8 ») and its arc, each with its rank (« 7ᵉ chapitre sur
 9 »), then « Dans l’animé », the episodes that adapt it; an episode « D’après »,
-the chapters it adapts. Every adapted page is named once one of them is
-within the position, those past it by their number alone, unlinked;
+the chapters it adapts, within the position like every edge (rule 5);
 past four, a contiguous run reads as a span and leaves the page's
 Apparitions tab, a run with gaps keeps it. An arc gives its saga and
 its rank there (« 5ᵉ arc de la saga »), the span of its chapters and
@@ -232,10 +231,11 @@ after its captain. A first appearance a row already names is not
 repeated.
 
 A length is given only once the container is over at the reader's
-position: the next one of its type has begun there, and every page it
-holds is within it. Until then the count says « jusqu’ici » and the span
-stops at the position; the last arc published is never over. A saga
-never gives its number of arcs. The rows come from the `part-of-*`,
+position: one of its type with a higher number has begun there (not only
+the next, which may open in the anime), and every page it holds is
+within it. Until then the count says « jusqu’ici » and the span stops at
+the position; the last arc published is never over. A saga never gives
+its number of arcs. The rows come from the `part-of-*`,
 `adapted-by` and `member-of` edges of the page kinds that have a
 template (sources, containers, crews); a page without them gets none.
 `facts.ts` is part of the presentation layer, like `views.ts`, for the

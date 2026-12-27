@@ -123,12 +123,12 @@ const STRINGS = {
   countSoFar: { en: '{n} {noun} so far', fr: '{n} {noun} jusqu’ici' },
   factInAnime: { en: 'In the anime', fr: 'Dans l’animé' },
   factBasedOn: { en: 'Based on', fr: 'D’après' },
-  fromToVowel: { en: '{from} to {to}', fr: 'de l’{from} à l’{to}' },
-  between: { en: 'between {from} and {to}', fr: 'entre le {from} et le {to}' },
-  betweenVowel: { en: 'between {from} and {to}', fr: 'entre l’{from} et l’{to}' },
+  fromToVowel: { en: '{from} to {to}', fr: 'de l’{from} à l’{to}' },
+  between: { en: 'between {from} and {to}', fr: 'entre le {from} et le {to}' },
+  betweenVowel: { en: 'between {from} and {to}', fr: 'entre l’{from} et l’{to}' },
   since: { en: 'since {ref}', fr: 'depuis le {ref}' },
   until: { en: 'until {ref}', fr: 'jusqu’au {ref}' },
-  fromTo: { en: '{from} to {to}', fr: 'du {from} au {to}' },
+  fromTo: { en: '{from} to {to}', fr: 'du {from} au {to}' },
   // Home
   homeTitle: { en: 'The One Piece wiki that waits for you', fr: 'Le wiki One Piece qui t’attend' },
   homeLead: {

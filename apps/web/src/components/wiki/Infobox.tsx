@@ -97,26 +97,9 @@ function When(
   return null;
 }
 
-/** A page the row names: a link when the reader has reached it, its number alone otherwise. */
-function Named(
-  { chip, closed, locale }: {
-    readonly chip: EntityChip;
-    readonly closed: ReadonlySet<string>;
-    readonly locale: Locale;
-  },
-): ReactElement {
-  return closed.has(chip.id)
-    ? <span className='off'>{refLabel(chip, locale)}</span>
-    : <Link className='ln' href={hrefOf(chip)}>{refLabel(chip, locale)}</Link>;
-}
-
 /** « du ch. 69 au ch. 95 », « entre l’ép. 1 et l’ép. 9 » when numbers are missing between. */
 function Span(
-  { span, closed, locale }: {
-    readonly span: FactSpanView;
-    readonly closed: ReadonlySet<string>;
-    readonly locale: Locale;
-  },
+  { span, locale }: { readonly span: FactSpanView; readonly locale: Locale; },
 ): ReactElement {
   const vowel = /^[aeiouyhéèêàâîôû]/i.test(refLabel(span.from, locale));
   const key = span.contiguous
@@ -128,9 +111,9 @@ function Span(
   return (
     <>
       {before}
-      <Named chip={span.from} closed={closed} locale={locale} />
+      <Link className='ln' href={hrefOf(span.from)}>{refLabel(span.from, locale)}</Link>
       {middle}
-      <Named chip={span.to} closed={closed} locale={locale} />
+      <Link className='ln' href={hrefOf(span.to)}>{refLabel(span.to, locale)}</Link>
       {after}
     </>
   );
@@ -138,7 +121,7 @@ function Span(
 
 /** A row's own label where the relation's would read oddly in a box (ADR-091). */
 function factLabel(item: FactView, locale: Locale): string {
-  const target = item.links[0]?.type ?? item.closed[0]?.type ?? item.span?.from.type;
+  const target = item.links[0]?.type ?? item.span?.from.type;
   if (item.key === 'adapted-by' && target === 'anime-episode') return t(locale, 'factInAnime');
   if (item.key === 'adapted-by.inverse' && target === 'manga-chapter') {
     return t(locale, 'factBasedOn');
@@ -155,35 +138,32 @@ function factLabel(item: FactView, locale: Locale): string {
 function FactRow(
   { item, locale }: { readonly item: FactView; readonly locale: Locale; },
 ): ReactElement {
-  const closed = new Set(item.closed.map((chip) => chip.id));
   const span = item.span !== null && isNumbered(item.span.from) ? item.span : null;
-  // The links keep their order; the pages past the position slot in by number.
-  const named = span !== null || item.closed.length === 0
-    ? item.links
-    : [...item.links, ...item.closed].sort((a, b) => Number(a.slug) - Number(b.slug));
-  const only = named.length === 1 ? named[0] : undefined;
+  const only = item.links.length === 1 ? item.links[0] : undefined;
   let main: ReactNode = null;
   let under: string | null = null;
   if (span !== null) {
     main = (
       <span className='span'>
-        <Span span={span} closed={closed} locale={locale} />
+        <Span span={span} locale={locale} />
       </span>
     );
     if (item.count !== null) under = countLabel(item.count, item.countType, item.complete, locale);
   } else if (only !== undefined) {
-    const bare = only.type === item.key && isNumbered(only);
-    main = bare
-      ? <Link className='ln' href={hrefOf(only)}>{only.slug}</Link>
-      : <Named chip={only} closed={closed} locale={locale} />;
+    // « Tome : 8 », its label already says what the number is.
+    const bare = isNumbered(only) && (item.key === only.type || item.key === `across:${only.type}`);
+    main = (
+      <Link className='ln' href={hrefOf(only)}>
+        {bare ? only.slug : refLabel(only, locale)}
+      </Link>
+    );
     if (!bare && refLabel(only, locale) !== only.name) under = only.name;
-    if (item.count !== null && !item.complete) {
-      under = countLabel(item.count, item.countType, false, locale);
-    }
-  } else if (named.length > 0) {
+  } else if (item.links.length > 0) {
     main = (
       <span className='multi'>
-        {named.map((chip) => <Named key={chip.id} chip={chip} closed={closed} locale={locale} />)}
+        {item.links.map((chip) => (
+          <Link key={chip.id} className='ln' href={hrefOf(chip)}>{refLabel(chip, locale)}</Link>
+        ))}
       </span>
     );
   } else if (item.count !== null) {

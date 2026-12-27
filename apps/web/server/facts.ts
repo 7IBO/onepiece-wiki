@@ -35,8 +35,6 @@ export type FactView = {
   readonly label: string;
   /** Pages the row names and links. */
   readonly links: readonly EntityChip[];
-  /** Pages it names past the reader's position: their number only, no link. */
-  readonly closed: readonly EntityChip[];
   /** How many, and of which type, when the row counts. */
   readonly count: number | null;
   readonly countType: string | null;
@@ -71,7 +69,6 @@ function fact(key: string, label: string, rest: Partial<FactView>): FactView {
     key,
     label,
     links: [],
-    closed: [],
     count: null,
     countType: null,
     complete: true,
@@ -84,43 +81,52 @@ function fact(key: string, label: string, rest: Partial<FactView>): FactView {
 
 // The artifact never changes at runtime (CLAUDE.md), so what does not
 // depend on the reader's position is read once per artifact, keyed on its
-// path like `entry.ts`: the tests point some suites at a copy.
+// path like `entry.ts`: the tests point some suites at a copy. The path is
+// checked once per page, in `buildFacts`.
 let memoPath: string | null = null;
-const childIdsMemo = new Map<string, readonly string[]>();
+const childMemo = new Map<string, readonly EntityRow[]>();
 const partOfMemo = new Map<string, readonly RelationRow[]>();
-const ordinalMemo = new Map<string, ReadonlyMap<number, EntityRow>>();
+const ordinalMemo = new Map<string, number | null>();
+const siblingMemo = new Map<string, readonly (readonly [number, EntityRow])[]>();
 
 function memoFresh(): void {
   const path = db.resolveDbPath();
   if (path === memoPath) return;
   memoPath = path;
-  childIdsMemo.clear();
+  childMemo.clear();
   partOfMemo.clear();
   ordinalMemo.clear();
+  siblingMemo.clear();
+}
+
+function ordinalOf(row: EntityRow, ctx: FactContext): number | null {
+  const cached = ordinalMemo.get(row.id);
+  if (cached !== undefined) return cached;
+  const n = ctx.ordinal(row);
+  ordinalMemo.set(row.id, n);
+  return n;
 }
 
 /** The pages a container holds (its inferred `part-of-*` inverses), whatever the position. */
-function childIds(containerId: string): readonly string[] {
-  memoFresh();
-  const cached = childIdsMemo.get(containerId);
+function children(containerId: string): readonly EntityRow[] {
+  const cached = childMemo.get(containerId);
   if (cached !== undefined) return cached;
-  const ids = db.listRelationsFrom(containerId)
+  const rows = db.listRelationsFrom(containerId)
     .filter((edge) => edge.is_inferred && edge.relation_type.startsWith(PART_OF))
-    .map((edge) => edge.target_entity_id);
-  childIdsMemo.set(containerId, ids);
-  return ids;
+    .flatMap((edge) => {
+      const row = db.getEntityById(edge.target_entity_id);
+      return row === null ? [] : [row];
+    });
+  childMemo.set(containerId, rows);
+  return rows;
 }
 
 function childrenOf(containerId: string, type: string): EntityRow[] {
-  return childIds(containerId).flatMap((id) => {
-    const row = db.getEntityById(id);
-    return row === null || row.type !== type ? [] : [row];
-  });
+  return children(containerId).filter((row) => row.type === type);
 }
 
 /** The containers a page sits in (its own `part-of-*` edges). */
 function containersOf(id: string): readonly RelationRow[] {
-  memoFresh();
   const cached = partOfMemo.get(id);
   if (cached !== undefined) return cached;
   const edges = db.listRelationsFrom(id).filter((edge) =>
@@ -131,47 +137,50 @@ function containersOf(id: string): readonly RelationRow[] {
 }
 
 /**
- * A container is over at the reader's position once the next one of its
- * type has begun there. Until then, even with every page the data holds
- * read, it may still be running: its length is not given.
+ * A container is over at the reader's position once one of its type with
+ * a higher number has begun there, not only the next: a manga reader
+ * never meets an arc that opens in the anime. Until then, even with every
+ * page the data holds read, it may still be running: its length is not
+ * given, and the last one published never is.
  */
 function isOver(row: EntityRow, ctx: FactContext): boolean {
-  memoFresh();
-  const n = ctx.ordinal(row);
+  const n = ordinalOf(row, ctx);
   if (n === null) return false;
-  let index = ordinalMemo.get(row.type);
-  if (index === undefined) {
-    const built = new Map<number, EntityRow>();
-    for (const sibling of db.listEntitiesByType(row.type)) {
-      const m = ctx.ordinal(sibling);
-      if (m !== null && !built.has(m)) built.set(m, sibling);
-    }
-    ordinalMemo.set(row.type, built);
-    index = built;
+  let siblings = siblingMemo.get(row.type);
+  if (siblings === undefined) {
+    siblings = db.listEntitiesByType(row.type)
+      .flatMap((sibling) => {
+        const m = ordinalOf(sibling, ctx);
+        return m === null ? [] : [[m, sibling] as const];
+      })
+      .sort((a, b) => a[0] - b[0]);
+    siblingMemo.set(row.type, siblings);
   }
-  const next = index.get(n + 1);
-  return next !== undefined && ctx.visible(next);
+  return siblings.some(([m, sibling]) => m > n && ctx.visible(sibling));
 }
 
-type Numbered = { readonly chip: EntityChip; readonly number: number | null; };
-
-/** First and last of a run, or null when it has no two ends or a number is missing. */
-function spanOf(items: readonly Numbered[]): FactSpanView | null {
-  const sorted = [...items].sort((a, b) => (a.number ?? 0) - (b.number ?? 0));
-  const from = sorted[0];
-  const to = sorted.at(-1);
-  if (from === undefined || to === undefined || from === to) return null;
-  if (sorted.some((item) => item.number === null)) return null;
-  const contiguous = sorted.every((item, i) =>
-    i === 0 || item.number === (sorted[i - 1]?.number ?? 0) + 1
-  );
-  return { from: from.chip, to: to.chip, contiguous };
+/** First and last of a run by number, or null when it has no two ends or a number is missing. */
+function spanOf(rows: readonly EntityRow[], ctx: FactContext): FactSpanView | null {
+  if (rows.length < 2) return null;
+  const numbered: (readonly [number, EntityRow])[] = [];
+  for (const row of rows) {
+    const n = ordinalOf(row, ctx);
+    if (n === null) return null;
+    numbered.push([n, row]);
+  }
+  numbered.sort((a, b) => a[0] - b[0]);
+  const from = numbered[0];
+  const to = numbered.at(-1);
+  if (from === undefined || to === undefined) return null;
+  const contiguous = numbered.every(([n], i) => i === 0 || n === (numbered[i - 1]?.[0] ?? 0) + 1);
+  return { from: ctx.chip(from[1]), to: ctx.chip(to[1]), contiguous };
 }
 
-function numbered(rows: readonly EntityRow[], ctx: FactContext): Numbered[] {
-  return rows
-    .map((row) => ({ chip: ctx.chip(row), number: ctx.ordinal(row) }))
-    .sort((a, b) => (a.number ?? 0) - (b.number ?? 0));
+/** Pages in their order, as the chips a row lists. */
+function ordered(rows: readonly EntityRow[], ctx: FactContext): EntityChip[] {
+  return [...rows]
+    .sort((a, b) => (ordinalOf(a, ctx) ?? 0) - (ordinalOf(b, ctx) ?? 0))
+    .map((row) => ctx.chip(row));
 }
 
 /** A source's volume and arc, each with its rank there. */
@@ -203,33 +212,31 @@ function positionFacts(
 
 /**
  * The episodes a chapter is adapted in, or the chapters an episode
- * adapts. Shown once one of them is within the position; those past it
- * keep their number, unlinked, since a number tells nothing of a story.
- * A long run with gaps stays listed in full on the page's tab.
+ * adapts, within the reader's position like every edge (WEB_APP.md, rule
+ * 5). Past four, a run reads as a span; one with gaps stays listed in full
+ * on the page's tab.
  */
-function adaptationFacts(row: EntityRow, ctx: FactContext): FactView[] {
+function adaptationFacts(
+  edges: readonly RelationRow[],
+  ctx: FactContext,
+): FactView[] {
   const rows: FactView[] = [];
   for (const key of ['adapted-by', 'adapted-by.inverse']) {
-    const matching = db.listRelationsFrom(row.id).filter((edge) => edge.relation_type === key);
+    const matching = edges.filter((edge) => edge.relation_type === key);
     const first = matching[0];
     if (first === undefined) continue;
     const targets = matching.flatMap((edge) => {
-      const target = db.getEntityById(edge.target_entity_id);
-      return target === null ? [] : [target];
+      const target = ctx.edgeVisible(edge) ? db.getEntityById(edge.target_entity_id) : null;
+      return target === null || !ctx.visible(target) ? [] : [target];
     });
-    const open = numbered(targets.filter((target) => ctx.visible(target)), ctx);
-    if (open.length === 0) continue;
-    const closed = numbered(targets.filter((target) => !ctx.visible(target)), ctx);
-    const all = [...open, ...closed].sort((a, b) => (a.number ?? 0) - (b.number ?? 0));
-    const span = all.length > MAX_LINKS ? spanOf(all) : null;
-    const listed = span === null;
+    if (targets.length === 0) continue;
+    const span = targets.length > MAX_LINKS ? spanOf(targets, ctx) : null;
     rows.push(fact(key, ctx.edgeLabel(first), {
-      links: listed ? open.map((item) => item.chip) : [],
-      closed: closed.map((item) => item.chip),
-      count: listed ? null : all.length,
-      countType: listed ? null : targets[0]?.type ?? null,
+      links: span === null ? ordered(targets, ctx) : [],
+      count: span === null ? null : targets.length,
+      countType: targets[0]?.type ?? null,
       span,
-      consumes: listed || span.contiguous ? key : null,
+      consumes: span === null || span.contiguous ? key : null,
     }));
   }
   return rows;
@@ -245,10 +252,10 @@ function rankAmongSiblings(
   parent: EntityRow,
   ctx: FactContext,
 ): FactRankView | null {
-  const own = ctx.ordinal(row);
+  const own = ordinalOf(row, ctx);
   if (own === null) return null;
   const before = childrenOf(parent.id, row.type)
-    .map((sibling) => ctx.ordinal(sibling))
+    .map((sibling) => ordinalOf(sibling, ctx))
     .filter((n): n is number => n !== null && n < own);
   return {
     n: before.length + 1,
@@ -273,16 +280,9 @@ function leavesOf(
     leaves.set(type, bucket);
   };
   for (const group of groups) {
-    if (LEAF_TYPES.has(group.type)) {
-      const visible = group.items.flatMap((item) => {
-        const target = db.getEntityById(item.chip.id);
-        return target === null ? [] : [target];
-      });
-      add(group.type, visible, childrenOf(row.id, group.type).length);
-      continue;
-    }
-    for (const middle of childrenOf(row.id, group.type)) {
-      for (const type of LEAF_TYPES) {
+    const middles = LEAF_TYPES.has(group.type) ? [row] : childrenOf(row.id, group.type);
+    for (const middle of middles) {
+      for (const type of LEAF_TYPES.has(group.type) ? [group.type] : LEAF_TYPES) {
         const all = childrenOf(middle.id, type);
         add(type, all.filter((leaf) => ctx.visible(leaf)), all.length);
       }
@@ -320,14 +320,13 @@ function acrossFacts(
     });
     const type = targets[0]?.type;
     if (type === undefined) return [];
-    const items = numbered(targets, ctx);
     return [
-      fact(`across:${type}`, items.length === 1 ? ctx.label(type) : ctx.plural(type), {
-        links: items.map((item) => item.chip),
-        count: items.length,
+      fact(`across:${type}`, targets.length === 1 ? ctx.label(type) : ctx.plural(type), {
+        links: ordered(targets, ctx),
+        count: targets.length,
         countType: type,
         complete,
-        span: items.length > 2 ? spanOf(items) : null,
+        span: targets.length > 2 ? spanOf(targets, ctx) : null,
       }),
     ];
   });
@@ -364,7 +363,7 @@ function containerFacts(
       count: visible.length,
       countType: type,
       complete,
-      span: spanOf(numbered(visible, ctx)),
+      span: spanOf(visible, ctx),
     }));
   }
   const held = new Set(template.groups.map((group) => group.type));
@@ -390,9 +389,10 @@ export function buildFacts(
   template: TemplateView,
   ctx: FactContext,
 ): readonly FactView[] {
+  memoFresh();
   switch (template.kind) {
     case 'source':
-      return [...positionFacts(template, ctx), ...adaptationFacts(row, ctx)];
+      return [...positionFacts(template, ctx), ...adaptationFacts(edges, ctx)];
     case 'container':
       return containerFacts(row, edges, template, ctx);
     case 'crew':

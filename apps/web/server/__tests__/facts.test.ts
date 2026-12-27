@@ -88,12 +88,21 @@ describe.skipIf(!hasArtifact)('the rows a page reads off its links', () => {
     expect(byKey(facts, 'holds:manga-chapter')?.complete).toBe(false);
   });
 
-  test('an episode names every chapter it adapts, linking those within the position', async () => {
+  test('an episode names the chapters it adapts up to the position, no further', async () => {
     const facts = await factsOf('episodes', '31', { manga: 70, anime: 31 });
     const row = byKey(facts, 'adapted-by.inverse');
     expect(row?.links.map((chip) => chip.slug)).toEqual(['69', '70']);
-    expect(row?.closed.map((chip) => chip.slug)).toEqual(['71']);
     expect(row?.consumes).toBe('adapted-by.inverse');
+    const chapter = await factsOf('chapters', '435', { manga: 1100, anime: 316 });
+    expect(byKey(chapter, 'adapted-by')?.links.map((chip) => chip.slug)).toEqual(['316']);
+  });
+
+  test('an arc is over once a later one has begun, even one the reader cannot see', async () => {
+    const manga = { manga: 1043, anime: null };
+    const arc = await factsOf('arcs', 'arlong-park', manga);
+    expect(byKey(arc, 'holds:manga-chapter')).toMatchObject({ count: 27, complete: true });
+    const chapter = await factsOf('chapters', '69', manga);
+    expect(byKey(chapter, 'arc')?.rank).toMatchObject({ n: 1, of: 27 });
   });
 
   test('a manga reader is not told which episodes adapt a chapter', async () => {
