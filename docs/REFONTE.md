@@ -63,10 +63,12 @@ libellés en capitales espacées (voir « Ce qui est refusé ») :
      s'ouvre. Les fiches du monde réel (une plateforme, une société, une
      référence) et les cartes de databook, connues par leur seul numéro,
      restent ouvertes ;
-   - la valeur sans date d'une propriété marquée `spoiler_sensitive`
-     (statut, prime…) suit dans la PR suivante. Une valeur sans date qui
-     ne dit rien de l'histoire (un nom, une date de sortie) reste
-     affichée.
+   - la valeur d'une propriété marquée `spoiler_sensitive` (statut,
+     prime, classe, profession) que rien ne place dans l'histoire, sans
+     date ou datée par une carte de databook, attend de même (ADR-143) ;
+     datée par un SBS, elle s'ouvre avec les chapitres de son volume.
+     Une valeur sans date qui ne dit rien de l'histoire (un nom, un
+     anniversaire, une date de sortie) reste affichée.
 5. **Une navigation courte.** L'en-tête porte quatre éléments (logo,
    recherche, position, langue). Le menu a cinq entrées au plus
    (Personnages, Fruits, Équipages, Lieux, Histoire), ordonnées par des

@@ -84,9 +84,9 @@ position is given, they may come after it (rule 5).
 Semantics (v1):
 
 1. A historisable entry with `since: "<type>:<n>"` on a numeric source
-   axis is VISIBLE iff `n <= cursor[axis]`. Entries with no `since` are
-   always visible. Entries anchored to a non-numeric / non-axis source
-   (film, sbs) are visible by default in v1 (documented limitation).
+   axis is VISIBLE iff `n <= cursor[axis]`. Entries with no `since`, or
+   anchored to a source off the two axes (a film, an SBS), are visible,
+   except for a property marked `spoiler_sensitive` (rule 5).
 2. Cross-medium reachability: a reader who gives only an episode has
    also reached, on the manga, the lower median of the chapters each
    episode up to theirs adapts (`adapted-by`), never going back, and
@@ -138,6 +138,17 @@ Semantics (v1):
    to where a work is read or watched (`available-on`) is real-world
    data and is never withheld
    (`DATA_MODEL.md`, « Availability links »).
+   A value of a property the schema marks `spoiler_sensitive` (a status,
+   a bounty, a classification, an occupation) follows the same rule
+   (ADR-143, settled on 27/12, Thibault can reopen it): dated by a
+   chapter or an episode, it shows from there; by another source (an
+   SBS, a databook card), from where that source enters the story (an
+   SBS by its volume's chapters); by nothing, or by a source nothing
+   places, only where an undated page opens. Its row leaves the box,
+   the history, the lists' tags and filters and a crew's total bounty;
+   the panel of missing facts still counts it, so it says nothing false.
+   Any other undated value (a name, a birthday, a release date) tells
+   nothing of the story and shows (`isValueOpen`, `server/values.ts`).
 6. Images: an image whose `spoiler_since` is beyond the cursor is not
    rendered (alt slot hidden entirely).
 7. **Names are gated like values.** See § Display names below: the one

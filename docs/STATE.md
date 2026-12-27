@@ -15,8 +15,26 @@ this file is the current status + the open threads.
 > consciemment, pas à les interdire. Casser + migrer le corpus d'un
 > coup est le mode normal.
 
-**Last updated**: 2026-12-27 (étape 2 : les fiches sans date, après
-« J'ai lu ce chapitre »)
+**Last updated**: 2026-12-27 (étape 2 : les valeurs sensibles sans
+date, après les fiches sans date)
+
+## 2026-12-27 : les valeurs sensibles que rien ne place (étape 2, quatrième PR)
+
+- Une valeur d'une propriété que le schéma marque `spoiler_sensitive`
+  (statut, prime, classe, métier, modèle de Zoan) que rien ne place dans
+  l'histoire attend comme une fiche sans date (ADR-143,
+  `isSensitiveValueOpen`, `server/entry.ts` ; `WEB_APP.md`, règle 5) :
+  57 valeurs sans date sur des fiches ouvertes (la prime de 500 millions
+  de Bastille, 26 statuts, 9 métiers) et 17 primes datées par une carte
+  de databook (les 480 millions de Black Maria). Les 5 valeurs datées par
+  un SBS s'ouvrent avec les chapitres de leur volume. L'encadré,
+  l'historique, les étiquettes et filtres des listes et la prime totale
+  d'un équipage lisent tous la même règle (`server/values.ts`). Les autres
+  valeurs sans date (noms, anniversaires, dates de sortie) restent
+  affichées.
+- À corriger dans les données : ces 79 valeurs sont à dater à l'import.
+  La prime de Bepo (500 sans date, 1 500 par une carte) ne s'affiche
+  qu'à la fin de la base d'ici là.
 
 ## 2026-12-27 : les fiches sans date (étape 2, troisième PR)
 
@@ -50,13 +68,9 @@ this file is the current status + the open threads.
   rencontrée) ; le texte de référencement d'une fiche fermée
   (`seoGated`) parle de progression, faux pour une fiche sans date
   (elle est en `noindex`).
-- Reste, vu en mesurant : 199 valeurs sans date de propriétés marquées
-  `spoiler_sensitive` au schéma (83 statuts, 47 classifications, 35
-  primes, 30 métiers, 4 modèles de Zoan) s'affichent à toute position.
-  Elles suivront la même règle dans la PR suivante. Les autres valeurs
-  sans date (noms, régions, dates de sortie, anniversaires) ne disent
-  rien de l'histoire et restent affichées (`REFONTE.md` §4, précisé en
-  ce sens).
+- Les 199 valeurs sensibles sans date (83 statuts, 47 classifications,
+  35 primes, 30 métiers, 4 modèles de Zoan) suivent la même règle dans
+  la PR suivante (voir plus haut).
 - Reste de l'étape 2 : les liens qui gardent `?scope=`, la chronologie
   et le graphe, puis les restes des relectures de l'étape 1. Vu par les
   relectures de la PR précédente, hors de celle-ci : au ch. 1043, la

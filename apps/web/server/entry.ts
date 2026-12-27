@@ -175,7 +175,31 @@ export function isEntityVisible(row: db.GateKeyRow, cursor: ProgressCursor): boo
   if (axisPointOf(row.id) !== null) return true;
   const entry = entryOf(row.id);
   if (entry !== null) return isSourceVisible(entry, cursor);
-  return !tellsTheStory(row.type) || isUnpositioned(cursor) || atTheEnd(cursor);
+  return !tellsTheStory(row.type) || opensUndated(cursor);
+}
+
+/**
+ * Whether what nothing places in the story shows at this position: to a
+ * reader at the last chapter and the last episode, and on a page drawn
+ * for a reader who gave none (ADR-142).
+ */
+function opensUndated(cursor: ProgressCursor): boolean {
+  return !cursorActive(cursor) || isUnpositioned(cursor) || atTheEnd(cursor);
+}
+
+/**
+ * Whether a value of a property the schema marks `spoiler_sensitive` (a
+ * status, a bounty) shows at the position. Dated by a chapter or an
+ * episode, it shows from there; by another source (an SBS, a databook
+ * card), from where that source enters the story; by nothing, or by a
+ * source nothing places, only where an undated page opens (ADR-143).
+ */
+export function isSensitiveValueOpen(since: string | null, cursor: ProgressCursor): boolean {
+  if (!cursorActive(cursor)) return true;
+  if (!isSourceVisible(since, cursor)) return false;
+  if (since !== null && axisPointOf(since) !== null) return true;
+  const entry = since === null ? null : entryOf(since);
+  return entry === null ? opensUndated(cursor) : isSourceVisible(entry, cursor);
 }
 
 /**

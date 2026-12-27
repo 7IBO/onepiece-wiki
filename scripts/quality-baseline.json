@@ -10,7 +10,7 @@
     "apps/dashboard/src/routes/explore.tsx": 800,
     "apps/dashboard/src/routes/types.$type.$slug.apparitions.tsx": 990,
     "apps/dashboard/src/routes/types.$type.table.tsx": 816,
-    "apps/web/server/views.ts": 3138,
+    "apps/web/server/views.ts": 3128,
     "apps/web/src/lib/entity-art.ts": 1693,
     "apps/web/src/routes/$type_.$slug.tsx": 1428,
     "packages/github-client/src/repo-ops.ts": 661,
