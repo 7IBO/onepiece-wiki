@@ -15,8 +15,28 @@ this file is the current status + the open threads.
 > consciemment, pas à les interdire. Casser + migrer le corpus d'un
 > coup est le mode normal.
 
-**Last updated**: 2026-12-26 (le site public passe en Next.js sur le
-design system de la refonte, ADR-141)
+**Last updated**: 2026-12-27 (étape 2 commencée : l'encadré de chaque
+type de fiche)
+
+## 2026-12-27 : l'encadré de chaque type (étape 2, première PR)
+
+- Chapitres, épisodes et tomes sont titrés par leur numéro, le nom
+  dessous. Leur encadré dit le tome et l'arc avec le rang (« 7ᵉ chapitre
+  sur 9 »), les épisodes qui adaptent un chapitre ou les chapitres
+  qu'adapte un épisode ; celui d'un arc dit sa saga et son rang, ses
+  chapitres et épisodes (« du ch. 69 au ch. 95 ») et ses tomes ; celui
+  d'un tome ses arcs ; celui d'un équipage ses membres à la position
+  (`server/facts.ts`, `WEB_APP.md` « The box »).
+- Une longueur ne se donne qu'une fois le contenant lu en entier ; une
+  saga ne dit jamais combien elle a d'arcs, les données ne sachant pas
+  si elle continue.
+- Manques vus en route, pour l'import (THI-2549) : Loguetown, Amazon
+  Lily, Return to Sabaody et Post-Enies Lobby ont un épisode pour
+  première apparition, donc un lecteur du manga seul ne les voit pas ;
+  Elbaph n'est rattaché à aucune saga ; les épisodes de Wano n'ont pas
+  d'arc.
+- Reste de l'étape 2 : « J'ai lu ce chapitre », les liens qui gardent
+  la position, la chronologie et le graphe.
 
 ## 2026-12-26 : la refonte devient visible (étape 1)
 

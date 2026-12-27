@@ -215,18 +215,23 @@ address per tab, in English, that never carries the position.
 **The box** (`server/facts.ts`, settled on 27/12, Thibault can reopen
 it): beside the page's own values, rows read off its links. A numbered
 page (chapter, episode, volume) is titled by its number (« Chapitre
-69 ») with its name under it, and its box leaves out the number and
-the name the head already says; its previous and next pages say their
-number too. A chapter gives its volume and its arc, each with its rank
-(« 7ᵉ chapitre sur 9 »), and the episodes that adapt it; an episode the
-chapters it adapts. An arc gives its saga and its rank there, how many
-chapters and episodes it holds (« du ch. 69 au ch. 95 ») and the
-volumes they sit in; a volume the arcs of its chapters; a crew its
-members at the position. A container's length shows only once the
-reader has seen all of it, and no count or span goes past the
-position. The rows come from the `part-of-*`, `adapted-by` and
-`member-of` edges: a type that gains such a relation gets its rows
-with no code change, a page without them gets none (ADR-091).
+69 ») with its name under it; its box leaves out that number and that
+name, and its previous and next pages say their number too. A chapter
+gives its volume and its arc, each with its rank (« 7ᵉ chapitre sur
+9 »), and the episodes that adapt it; an episode the chapters it
+adapts (past four, as a span). An arc gives its saga and its rank
+there (« 5ᵉ arc »), how many chapters and episodes it holds with their
+span (« du ch. 69 au ch. 95 ») and the volumes they sit in; a volume
+the arcs of its chapters; a crew its members at the position.
+
+A length is given only once the reader has seen all of the container;
+before, the count says « à ta position » and the span stops there. A
+saga never gives its number of arcs: the data cannot tell whether it is
+still running. The rows come from the `part-of-*`, `adapted-by` and
+`member-of` edges of the page kinds that have a template (sources,
+containers, crews); a page without them gets none. `facts.ts` is part
+of the presentation layer, like `views.ts`, for the bindings ADR-091
+allows.
 
 **Rows**: a list row holds two lines, the name, then its role or
 identity line, with the chapter or episode on the right (under the name

@@ -43,30 +43,39 @@ describe.skipIf(!hasArtifact)('the rows a page reads off its links', () => {
       .toEqual(['69', '70', '71']);
   });
 
-  test('an arc says its saga, its rank, its length and its volumes', async () => {
+  test('an arc says its saga and its rank there, its length and its volumes', async () => {
     const facts = await factsOf('arcs', 'arlong-park', far);
-    expect(byKey(facts, 'saga')?.rank).toMatchObject({ n: 5, of: 6 });
+    expect(byKey(facts, 'saga')?.rank).toMatchObject({ n: 5, of: null });
     const chapters = byKey(facts, 'holds:manga-chapter');
-    expect(chapters?.count).toBe(27);
+    expect(chapters).toMatchObject({ count: 27, complete: true });
     expect([chapters?.span?.from.slug, chapters?.span?.to.slug]).toEqual(['69', '95']);
     const volumes = byKey(facts, 'across:volume');
     expect([volumes?.span?.from.slug, volumes?.span?.to.slug]).toEqual(['8', '11']);
   });
 
-  test('a volume names the arcs its chapters sit in', async () => {
-    const facts = await factsOf('volumes', '8', far);
-    expect(byKey(facts, 'across:arc')?.links.map((chip) => chip.id))
+  test('a volume names the arcs its chapters sit in, however many', async () => {
+    const eight = await factsOf('volumes', '8', far);
+    expect(byKey(eight, 'across:arc')?.links.map((chip) => chip.id))
       .toEqual(['arc:baratie', 'arc:arlong-park']);
+    const twelve = await factsOf('volumes', '12', far);
+    expect(byKey(twelve, 'across:arc')?.links.length).toBe(3);
   });
 
   test('a container still running at the position does not say its length', async () => {
-    const facts = await factsOf('chapters', '75', { manga: 80, anime: null });
-    const arc = byKey(facts, 'arc');
-    expect(arc?.rank).toMatchObject({ n: 7, of: null });
-    const chapters = byKey(
-      await factsOf('arcs', 'arlong-park', { manga: 80, anime: null }),
-      'holds:manga-chapter',
-    );
-    expect(chapters?.span?.to.slug).toBe('80');
+    const chapter = await factsOf('chapters', '75', { manga: 80, anime: null });
+    expect(byKey(chapter, 'arc')?.rank).toMatchObject({ n: 7, of: null });
+    const arc = await factsOf('arcs', 'arlong-park', { manga: 80, anime: null });
+    expect(byKey(arc, 'holds:manga-chapter')).toMatchObject({ count: 12, complete: false });
+    expect(byKey(arc, 'holds:manga-chapter')?.span?.to.slug).toBe('80');
+  });
+
+  test('a saga never says how many arcs it has', async () => {
+    const facts = await factsOf('arcs', 'post-war', { manga: 581, anime: 410 });
+    expect(byKey(facts, 'saga')?.rank?.of).toBeNull();
+  });
+
+  test('a manga reader is not told which episodes adapt a chapter', async () => {
+    const facts = await factsOf('chapters', '69', { manga: 1100, anime: null });
+    expect(byKey(facts, 'adapted-by')).toBeUndefined();
   });
 });

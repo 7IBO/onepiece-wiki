@@ -5,14 +5,14 @@
  */
 import Link from 'next/link';
 import { Fragment, type ReactElement, type ReactNode } from 'react';
-import type { FactView } from '../../../server/facts';
+import type { FactSpanView, FactView } from '../../../server/facts';
 import type {
   EntityChip,
   EntityView,
   InfoboxRowView,
   PropertyEntryView,
 } from '../../../server/views';
-import { type ChromeKey, formatCount, type Locale, t } from '../../lib/chrome';
+import { type ChromeKey, formatCount, type Locale, t, tf } from '../../lib/chrome';
 import { dashboardEntityUrl } from '../../lib/dashboard';
 import { WORK_IMAGES_SHOWN } from '../../lib/images';
 import { hrefOf, isNumbered, numberedTitle, rankLabel, refLabel } from '../../lib/refs';
@@ -100,11 +100,17 @@ function When(
   return null;
 }
 
-/** « du ch. 69 au ch. 95 », each end a link. */
+/** « du ch. 69 au ch. 95 », « entre l’ép. 1 et l’ép. 9 » when numbers are missing between. */
 function Span(
-  { span, locale }: { readonly span: NonNullable<FactView['span']>; readonly locale: Locale; },
+  { span, locale }: { readonly span: FactSpanView; readonly locale: Locale; },
 ): ReactElement {
-  const [before = '', middle = '', after = ''] = t(locale, 'fromTo').split(/\{from\}|\{to\}/);
+  const vowel = /^[aeiouyhéèêàâîôû]/i.test(refLabel(span.from, locale));
+  const key = span.contiguous
+    ? vowel ? 'fromToVowel' : 'fromTo'
+    : vowel
+    ? 'betweenVowel'
+    : 'between';
+  const [before = '', middle = '', after = ''] = t(locale, key).split(/\{from\}|\{to\}/);
   return (
     <>
       {before}
@@ -116,27 +122,47 @@ function Span(
   );
 }
 
+function countText(item: FactView, count: number, locale: Locale): string {
+  return item.complete
+    ? formatCount(locale, count)
+    : tf(locale, 'countSoFar', { n: formatCount(locale, count) });
+}
+
+/**
+ * A derived row. A span of numbered pages reads as one (« du ch. 69 au
+ * ch. 95 »), under the count when there is one; pages named by their
+ * name are listed.
+ */
 function FactRow(
   { item, locale }: { readonly item: FactView; readonly locale: Locale; },
 ): ReactElement {
+  const span = item.span !== null && isNumbered(item.span.from) ? item.span : null;
+  let main: ReactNode = null;
+  if (span !== null && item.count === null) {
+    main = (
+      <span>
+        <Span span={span} locale={locale} />
+      </span>
+    );
+  } else if (span !== null && item.count !== null) {
+    main = <span>{countText(item, item.count, locale)}</span>;
+  } else if (item.links.length > 0) {
+    main = (
+      <span className='multi'>
+        {item.links.map((chip) => (
+          <Link key={chip.id} className='ln' href={hrefOf(chip)}>{refLabel(chip, locale)}</Link>
+        ))}
+      </span>
+    );
+  } else if (item.count !== null) main = <span>{countText(item, item.count, locale)}</span>;
   return (
     <div>
       <dt>{item.label}</dt>
       <dd>
-        {item.links.length === 0
-          ? item.count === null ? null : <span>{formatCount(locale, item.count)}</span>
-          : (
-            <span className='multi'>
-              {item.links.map((chip) => (
-                <Link key={chip.id} className='ln' href={hrefOf(chip)}>
-                  {refLabel(chip, locale)}
-                </Link>
-              ))}
-            </span>
-          )}
-        {item.span === null || !isNumbered(item.span.from) ? null : (
+        {main}
+        {span === null || item.count === null ? null : (
           <span className='when'>
-            <Span span={item.span} locale={locale} />
+            <Span span={span} locale={locale} />
           </span>
         )}
         {item.rank === null ? null : <span className='when'>{rankLabel(item.rank, locale)}</span>}
@@ -146,13 +172,15 @@ function FactRow(
 }
 
 /**
- * A row the page's head already states: the name under its own title,
- * and the number of a page titled by it (« Chapitre 69 »).
+ * On a page titled by its number (« Chapitre 69 », its name under it),
+ * the box leaves out that number and that name: the head says them.
  */
 function saidAbove(view: EntityView, row: InfoboxRowView, locale: Locale): boolean {
-  if (row.entry.until === null && row.entry.display === view.name) return true;
-  return view.sequence !== null && row.id === view.sequence.propertyId
-    && numberedTitle(view.type, view.sequence.number, locale) !== null;
+  if (view.sequence === null) return false;
+  const title = numberedTitle(view.type, view.sequence.number, locale);
+  if (title === null || title === view.name) return false;
+  return row.id === view.sequence.propertyId
+    || (row.entry.until === null && row.entry.display === view.name);
 }
 
 export function Infobox(

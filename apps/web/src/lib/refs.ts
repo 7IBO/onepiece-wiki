@@ -18,6 +18,8 @@ const SHORT: Readonly<Record<string, ChromeKey>> = {
 const NOUN: Readonly<Record<string, ChromeKey>> = {
   'manga-chapter': 'nounChapter',
   'anime-episode': 'nounEpisode',
+  arc: 'nounArc',
+  volume: 'nounVolume',
 };
 const TITLE: Readonly<Record<string, ChromeKey>> = {
   'manga-chapter': 'chapterTitle',
@@ -45,15 +47,27 @@ export function numberedTitle(type: string, n: number | null, locale: Locale): s
   return key === undefined || n === null ? null : tf(locale, key, { n });
 }
 
+function ordinal(n: number, locale: Locale): string {
+  if (locale === 'fr') return n === 1 ? '1ᵉʳ' : `${n}ᵉ`;
+  const tens = n % 100;
+  const suffix = tens > 10 && tens < 14
+    ? 'th'
+    : ({ 1: 'st', 2: 'nd', 3: 'rd' } as const)[n % 10 as 1 | 2 | 3] ?? 'th';
+  return `${n}${suffix}`;
+}
+
 /**
- * « 1ᵉʳ chapitre sur 27 ». The French ordinal is the masculine one: every
- * type counted this way (chapitre, épisode, arc, tome) is masculine.
+ * « 1ᵉʳ chapitre sur 27 ». The French ordinal is the masculine one, as
+ * every type named here is (chapitre, épisode, arc, tome); any other
+ * type says its number (« saga n° 2 »), which agrees with any noun.
  */
 export function rankLabel(rank: FactRankView, locale: Locale): string {
   const key = NOUN[rank.type];
-  const noun = key === undefined ? rank.noun : t(locale, key);
-  const ord = rank.n === 1 ? '1ᵉʳ' : `${rank.n}ᵉ`;
+  if (key === undefined) {
+    return tf(locale, 'rankPlain', { noun: rank.typeLabel.toLocaleLowerCase(locale), n: rank.n });
+  }
+  const values = { noun: t(locale, key), n: rank.n, ord: ordinal(rank.n, locale) };
   return rank.of === null
-    ? tf(locale, 'rankOpen', { noun, n: rank.n, ord })
-    : tf(locale, 'rankOf', { noun, n: rank.n, of: rank.of, ord });
+    ? tf(locale, 'rankOpen', values)
+    : tf(locale, 'rankOf', { ...values, of: rank.of });
 }
