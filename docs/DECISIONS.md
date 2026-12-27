@@ -8783,6 +8783,14 @@ it is, so the pages of a reader with a position do not empty.
   shows to a reader with a position only at the end of the base.
   Dating the 79 values at the import, and the atelier's queue, narrow
   it.
+- A page nothing dates, drawn for a reader with no position
+  (`isBeforeEverything`), shows these values, as the lists do: it stops
+  at no chapter. A dated page drawn at its first sight holds them.
+- A page or a name dated by an SBS still opens at its volume's first
+  chapter (`entryFor`), its sensitive values at the last: the
+  Inu Inu no Mi, Model: Hound shows its name from ch. 1111 and its
+  classification from ch. 1121. Nothing shows early; moving the page
+  to the volume's last chapter follows.
 - `destroyed_at` and `disbanded_at` name their chapter in their value,
   never in a `since`: a value of theirs would wait for the end. No data
   holds one today.

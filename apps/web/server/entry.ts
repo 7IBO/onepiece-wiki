@@ -11,6 +11,7 @@ import {
   axisPointOf,
   CURSOR_AXES,
   cursorActive,
+  isBeforeEverything,
   isSourceVisible,
   isUnpositioned,
   mangaReachedAt,
@@ -186,15 +187,17 @@ export function isEntityVisible(row: db.GateKeyRow, cursor: ProgressCursor): boo
  * episode, it shows from there; by another source (an SBS, a databook
  * card), once the story holds all that source covers (`knownFrom`); by
  * nothing, or by a source nothing places, only at the end of the base
- * (ADR-143). Not on a page drawn for a reader who gave no position: it
- * stops at a chapter, and such a value may come after it.
+ * (ADR-143), and on a page nothing dates drawn for a reader with no
+ * position, as the lists show it. Not on a dated page drawn for them: it
+ * stops at its first chapter, and such a value may come after it.
  */
 export function isSensitiveValueOpen(since: string | null, cursor: ProgressCursor): boolean {
   if (!cursorActive(cursor)) return true;
   if (!isSourceVisible(since, cursor)) return false;
   if (since !== null && axisPointOf(since) !== null) return true;
   const known = since === null ? null : knownFrom(since);
-  return known === null ? atTheEnd(cursor) : isSourceVisible(known, cursor);
+  if (known !== null) return isSourceVisible(known, cursor);
+  return atTheEnd(cursor) || isBeforeEverything(cursor);
 }
 
 /**

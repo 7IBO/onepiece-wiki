@@ -33,11 +33,18 @@ date, après les fiches sans date)
   les étiquettes et filtres des listes et la prime totale d'un équipage
   lisent la même règle (`server/values.ts`). Les autres valeurs sans
   date (noms, anniversaires, dates de sortie) restent affichées.
-- À corriger dans les données : ces 79 valeurs sont à dater à l'import,
-  à commencer par la prime de 550 millions d'Ace. Les primes sans source d'officiers de la
-  Marine (Bastille, Dalmatian, Komille, Cancer, Brannew, Fullbody,
-  Momousagi) sont à vérifier plutôt qu'à dater. Bepo a pour première
-  apparition la carte 0520, alors que son nom est daté du ch. 498.
+- À corriger dans les données : ces 79 valeurs sont à dater à
+  l'import, à commencer par la prime de 550 millions d'Ace. Les primes
+  sans source d'officiers de la Marine (Bastille, Dalmatian, Komille,
+  Cancer, Brannew, Fullbody, Momousagi) sont à vérifier plutôt qu'à
+  dater. Bepo a pour première apparition la carte 0520, alors que son
+  nom est daté du ch. 498.
+- Écart connu : une fiche ou un nom daté par un SBS s'ouvre au premier
+  chapitre de son volume (`entryFor`), une valeur sensible au dernier
+  (`knownFrom`) : de l'Inu Inu no Mi, Model: Hound, le nom se lit dès
+  le ch. 1111 et la classe au ch. 1121. Rien ne s'affiche trop tôt ;
+  ouvrir la fiche elle-même au dernier chapitre du volume est à faire
+  avec le reste de l'étape.
 - Vu par les relectures, hors de cette PR : sans position, la liste des
   personnages montre l'état final (« Mort » pour Ace, filtre « Mort 2 »),
   alors que sa fiche, dessinée au ch. 154, dit « Vivant » (les listes

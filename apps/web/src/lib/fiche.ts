@@ -5,10 +5,9 @@
  * fact up to the last chapter, the opposite of what the site promises.
  * A page that also debuts in the other medium stands at both debuts
  * (settled on 27/12): its first appearance then names the chapter and
- * the episode. The cursor says it is drawn for a reader with no
- * position (`unpositioned`), so what nothing dates still shows, the page
- * itself included, as in the home, lists and search, which keep showing
- * everything until a position is set (ADR-142).
+ * the episode. Drawn for a reader with no position (`unpositioned`),
+ * what nothing dates still shows, as in the lists (ADR-142), except a
+ * sensitive value on a dated page, which may come after it (ADR-143).
  */
 import type { AxisPoint, ProgressCursor, UnpositionedCursor } from '../../server/progress';
 import { cursorAtPoint } from '../../server/progress';

@@ -59,11 +59,13 @@ describe.skipIf(!hasArtifact)('a spoiler-sensitive value nothing places', () => 
     expect((await boxOf('characters', 'bastille', mangaOnly)).has('bounty')).toBe(false);
   });
 
-  // The total sums the bounties the reader may see: Big Mom's own is undated.
+  // The total sums the bounties the reader may see: three come from
+  // databook cards (Daifuku's, Oven's and Montd'Or's).
   test('leaves a crew total bounty', async () => {
     const mid = await boxOf('crews', 'big-mom-pirates', cursor(1100, 1100));
     const end = await boxOf('crews', 'big-mom-pirates', await endOfBase());
-    expect(mid.get('derived:total_bounty')).not.toBe(end.get('derived:total_bounty'));
+    expect(mid.get('derived:total_bounty')).toBe('4.3B Berry');
+    expect(end.get('derived:total_bounty')).toBe('5B Berry');
   });
 
   // Black Maria's bounty comes from a databook card, which no chapter places.

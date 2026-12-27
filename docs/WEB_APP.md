@@ -78,8 +78,10 @@ bar. The cursor a page is drawn at says the reader gave no position
 (`UnpositionedCursor`, `loadFiche`), so what nothing dates still shows
 there, as in the lists: the page itself, its links to other such pages
 (Ann and the Bijo Bijo no Mi), and those of a dated page drawn at its
-first sight (Artur Bacca, at ch. 765, and the Dero Dero no Mi). Once a
-position is given, they may come after it (rule 5).
+first sight (Artur Bacca, at ch. 765, and the Dero Dero no Mi). A
+dated page drawn at its first sight holds a spoiler-sensitive value
+nothing places, which may come after that chapter. Once a position is
+given, all of these may come after it (rule 5).
 
 Semantics (v1):
 
@@ -145,10 +147,11 @@ Semantics (v1):
    the story holds all that source covers (an SBS at its volume's last
    chapter, since it is printed with the volume); by nothing, or by a
    source nothing places (a databook card), only to a reader at the last
-   chapter and the last episode. A page drawn for a reader with no
-   position stops at a chapter, so it holds these values too; a reader
-   of one medium never sees them, and a new chapter holds them again
-   until the reader reaches it. Their row leaves the box, the history,
+   chapter and the last episode. A dated page drawn for a reader with
+   no position stops at its first chapter, so it holds these values
+   too; a page nothing dates shows them to that reader, as the lists
+   do (`isBeforeEverything`). A reader of one medium never sees them,
+   and a new chapter holds them again until the reader reaches it. Their row leaves the box, the history,
    the lists' tags and filters and a crew's total bounty, with nothing
    in its place; the panel of missing facts never calls such a value
    missing. Any other undated value (a name, a birthday, a release
