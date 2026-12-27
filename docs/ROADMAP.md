@@ -4,20 +4,16 @@ This is the sequential build order for the project. Each phase produces
 something runnable and testable. **Do not start phase N+1 until phase N is
 demonstrably working and reviewed.**
 
-Current phase is tracked at the top of this file. Update it as you progress.
+The phases below are the original build order, kept as history and as the
+spec of what is not built yet. What is being built now is tracked in
+`/docs/STATE.md`.
 
-> **Current phase**: 4.3, Contribution surface expansion (entity creation + apparitions hub + mobile triage). 4.2 shipped end-to-end (admin PR flow verified on prod).
->
-> **Post-4.3 execution order**: **re-sequenced by ADR-032**
-> (tooling-before-ingest): the dashboard/admin tooling lands first so
-> the 3.5 bulk ingest runs into mature triage/review tools. Order →
-> **W-F (UI-coherence foundation) → W-A (coherence linter) → W-B (admin
-> moderation queue + contributors, pulls 7.3 fwd) → W-C (schema/enum/
-> value editor, pulls 5 fwd) → W-E (availability links, ADR-028) → W-D
-> (media library + image UX)**, then resume **3.5 → 6 → 7 → 8 → 9+**.
-> The per-workstream breakdown is in `/docs/STATE.md` § "Active plan".
-> (Supersedes the ADR-027 ordering; phase specs below are unchanged,
-> only timing moves.)
+> **Current work** (since 2026-12-26): the visible redesign, ahead of the
+> remaining phases. In order: the whole public site on Next.js (done,
+> ADR-141); every entity type, the timeline and the graph (in progress);
+> the workshop that replaces the dashboard; then the data migration, the
+> daily Fandom sync and the full import. This replaces the order of
+> ADR-032 and the "current phase 4.3" this file carried.
 
 ## Phase 1: Foundations
 
