@@ -191,10 +191,10 @@ function isNumberedSource(id: string): boolean {
 }
 
 /**
- * The spoiler anchor of a page with no date of its own (an arc, a crew a
- * chapter names), derived from what links it (ADR-122): the smallest
- * numbered unit pointing at it. Without it an arc showed whole at any
- * position. A numbered page (an episode, a volume) is never given one,
+ * The spoiler anchor of a page with no date of its own (an arc, a
+ * character no `since` dates), derived from what links it (ADR-122):
+ * the smallest numbered unit pointing at it. Without it an arc showed
+ * whole at any position. A numbered page (an episode, a volume) is never given one,
  * since it closes on its own id and axis, and an anchor written by hand
  * stays the truth. A page nothing numbered links stays without one: a
  * container whose content is unknown has nothing to close on.
