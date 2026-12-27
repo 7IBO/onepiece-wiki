@@ -5,11 +5,17 @@
  */
 import Link from 'next/link';
 import { Fragment, type ReactElement, type ReactNode } from 'react';
-import type { EntityChip, EntityView, PropertyEntryView } from '../../../server/views';
-import { type ChromeKey, type Locale, t } from '../../lib/chrome';
+import type { FactView } from '../../../server/facts';
+import type {
+  EntityChip,
+  EntityView,
+  InfoboxRowView,
+  PropertyEntryView,
+} from '../../../server/views';
+import { type ChromeKey, formatCount, type Locale, t } from '../../lib/chrome';
 import { dashboardEntityUrl } from '../../lib/dashboard';
 import { WORK_IMAGES_SHOWN } from '../../lib/images';
-import { hrefOf, refLabel } from '../../lib/refs';
+import { hrefOf, isNumbered, numberedTitle, rankLabel, refLabel } from '../../lib/refs';
 import { Credit } from './Credit';
 import { Ref } from './Ref';
 import { type DetailRef, ValueDetail, type ValueRecord } from './ValueDetail';
@@ -94,11 +100,74 @@ function When(
   return null;
 }
 
+/** « du ch. 69 au ch. 95 », each end a link. */
+function Span(
+  { span, locale }: { readonly span: NonNullable<FactView['span']>; readonly locale: Locale; },
+): ReactElement {
+  const [before = '', middle = '', after = ''] = t(locale, 'fromTo').split(/\{from\}|\{to\}/);
+  return (
+    <>
+      {before}
+      <Ref chip={span.from} locale={locale} />
+      {middle}
+      <Ref chip={span.to} locale={locale} />
+      {after}
+    </>
+  );
+}
+
+function FactRow(
+  { item, locale }: { readonly item: FactView; readonly locale: Locale; },
+): ReactElement {
+  return (
+    <div>
+      <dt>{item.label}</dt>
+      <dd>
+        {item.links.length === 0
+          ? item.count === null ? null : <span>{formatCount(locale, item.count)}</span>
+          : (
+            <span className='multi'>
+              {item.links.map((chip) => (
+                <Link key={chip.id} className='ln' href={hrefOf(chip)}>
+                  {refLabel(chip, locale)}
+                </Link>
+              ))}
+            </span>
+          )}
+        {item.span === null || !isNumbered(item.span.from) ? null : (
+          <span className='when'>
+            <Span span={item.span} locale={locale} />
+          </span>
+        )}
+        {item.rank === null ? null : <span className='when'>{rankLabel(item.rank, locale)}</span>}
+      </dd>
+    </div>
+  );
+}
+
+/**
+ * A row the page's head already states: the name under its own title,
+ * and the number of a page titled by it (« Chapitre 69 »).
+ */
+function saidAbove(view: EntityView, row: InfoboxRowView, locale: Locale): boolean {
+  if (row.entry.until === null && row.entry.display === view.name) return true;
+  return view.sequence !== null && row.id === view.sequence.propertyId
+    && numberedTitle(view.type, view.sequence.number, locale) !== null;
+}
+
 export function Infobox(
   { view, locale }: { readonly view: EntityView; readonly locale: Locale; },
 ): ReactElement | null {
   const rows: ReactElement[] = [];
+  // Where the page sits (its volume, its arc, an arc's saga) comes first;
+  // what it holds and counts, after its own facts.
+  for (const item of view.facts) {
+    if (item.rank !== null) {
+      rows.push(<FactRow key={`f:${item.key}`} item={item} locale={locale} />);
+    }
+  }
   for (const row of view.infobox) {
+    if (saidAbove(view, row, locale)) continue;
     rows.push(
       <div key={`p:${row.id}`}>
         <dt>{row.label}</dt>
@@ -108,6 +177,11 @@ export function Infobox(
         </dd>
       </div>,
     );
+  }
+  for (const item of view.facts) {
+    if (item.rank === null) {
+      rows.push(<FactRow key={`f:${item.key}`} item={item} locale={locale} />);
+    }
   }
   for (const relation of view.infoboxRelations) {
     if (relation.chips.length === 0) continue;

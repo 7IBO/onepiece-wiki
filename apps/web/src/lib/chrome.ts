@@ -103,6 +103,14 @@ const STRINGS = {
   // References
   chapterShort: { en: 'ch. {n}', fr: 'ch. {n}' },
   episodeShort: { en: 'ep. {n}', fr: 'ép. {n}' },
+  volumeShort: { en: 'vol. {n}', fr: 'tome {n}' },
+  chapterTitle: { en: 'Chapter {n}', fr: 'Chapitre {n}' },
+  episodeTitle: { en: 'Episode {n}', fr: 'Épisode {n}' },
+  volumeTitle: { en: 'Volume {n}', fr: 'Tome {n}' },
+  nounChapter: { en: 'chapter', fr: 'chapitre' },
+  nounEpisode: { en: 'episode', fr: 'épisode' },
+  rankOf: { en: '{noun} {n} of {of}', fr: '{ord} {noun} sur {of}' },
+  rankOpen: { en: '{noun} {n}', fr: '{ord} {noun}' },
   since: { en: 'since {ref}', fr: 'depuis le {ref}' },
   until: { en: 'until {ref}', fr: 'jusqu’au {ref}' },
   fromTo: { en: '{from} to {to}', fr: 'du {from} au {to}' },
@@ -194,7 +202,6 @@ const STRINGS = {
   crewOthers: { en: '{n} other members at your position', fr: '{n} autres membres à ta position' },
   inArc: { en: 'In the arc', fr: 'Dans l’arc' },
   inVolume: { en: 'In the volume', fr: 'Dans le tome' },
-  adaptedIn: { en: 'Adapted in', fr: 'Adapté dans' },
   cast: { en: 'Who appears', fr: 'Qui apparaît' },
   availableOn: { en: 'Where to read or watch', fr: 'Où le lire ou le voir' },
   appearsIn: {
