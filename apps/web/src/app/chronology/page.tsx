@@ -56,6 +56,15 @@ function Spans(
   );
 }
 
+/** Up to date, the last one out; else, that nothing past it is shown. */
+function endNote(
+  axis: ChronologyAxis,
+  latest: boolean,
+): 'chronoLatestChapter' | 'chronoLatestEpisode' | 'chronoAfterChapter' | 'chronoAfterEpisode' {
+  if (latest) return axis === 'manga' ? 'chronoLatestChapter' : 'chronoLatestEpisode';
+  return axis === 'manga' ? 'chronoAfterChapter' : 'chronoAfterEpisode';
+}
+
 export default async function ChronologyPage({ searchParams }: Props): Promise<ReactElement> {
   const reader = await readReader();
   const { locale } = reader;
@@ -77,7 +86,7 @@ export default async function ChronologyPage({ searchParams }: Props): Promise<R
           <p className='lead'>{lead}</p>
           {axis === 'anime' ? <p className='note'>{t(locale, 'chronoAnimeOnly')}</p> : null}
         </div>
-        {view.axes.length < 2
+        {view.axes.length < 2 || view.sagas.length === 0
           ? null
           : (
             <div className='seg' role='group' aria-label={t(locale, 'chronoAxis')}>
@@ -96,10 +105,10 @@ export default async function ChronologyPage({ searchParams }: Props): Promise<R
           )}
       </header>
 
-      {reader.positioned ? null : (
+      {reader.positioned && view.sagas.length > 0 ? null : (
         <PosBar
           locale={locale}
-          lead={null}
+          lead={view.sagas.length === 0 ? t(locale, 'chronoEmpty') : null}
           more={t(locale, 'chronoMore')}
           extent={reader.extent}
           position={reader.cursor}
@@ -108,7 +117,7 @@ export default async function ChronologyPage({ searchParams }: Props): Promise<R
       )}
 
       {view.sagas.length === 0
-        ? <p className='empty'>{t(locale, 'chronoEmpty')}</p>
+        ? null
         : (
           <div className='chrono'>
             <div className='chs' aria-hidden='true'>
@@ -154,9 +163,7 @@ export default async function ChronologyPage({ searchParams }: Props): Promise<R
             ))}
             {position === null ? null : (
               <p className='cend'>
-                {tf(locale, axis === 'manga' ? 'chronoAfterChapter' : 'chronoAfterEpisode', {
-                  n: position,
-                })}
+                {tf(locale, endNote(axis, position === reader.extent[axis]), { n: position })}
               </p>
             )}
           </div>

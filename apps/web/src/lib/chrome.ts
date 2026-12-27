@@ -119,8 +119,8 @@ const STRINGS = {
     fr: 'Chaque arc à sa place dans les chapitres et les épisodes.',
   },
   chronoMore: {
-    en: 'Say where you are: the chronology will stop there, with nothing after.',
-    fr: 'Dis où tu en es : la chronologie s’arrêtera là, sans rien après.',
+    en: 'Say where you are: the chronology will stop there.',
+    fr: 'Dis où tu en es : la chronologie s’arrêtera là.',
   },
   chronoAxis: { en: 'Follow the manga or the anime', fr: 'Suivre le manga ou l’animé' },
   chronoColArc: { en: 'Arc', fr: 'Arc' },
@@ -154,6 +154,14 @@ const STRINGS = {
     fr: 'Les arcs propres à l’animé ne figurent pas sur cette page.',
   },
   chronoEmpty: { en: 'No arc to place yet.', fr: 'Aucun arc à placer pour l’instant.' },
+  chronoLatestChapter: {
+    en: 'Chapter {n} is the latest out.',
+    fr: 'Le chapitre {n} est le dernier paru.',
+  },
+  chronoLatestEpisode: {
+    en: 'Episode {n} is the latest out.',
+    fr: 'L’épisode {n} est le dernier paru.',
+  },
   // References
   chapterShort: { en: 'ch. {n}', fr: 'ch. {n}' },
   episodeShort: { en: 'ep. {n}', fr: 'ép. {n}' },

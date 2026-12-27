@@ -67,46 +67,59 @@ const otherOf = (axis: ChronologyAxis): ChronologyAxis => axis === 'manga' ? 'an
 /**
  * Every rule a view must keep for a reader at `gate`, as messages. On
  * each axis: nothing once the reader left it empty, nothing past their
- * reach, an end only strictly before it (a later arc has begun), and on
- * the axis followed the last arc alone still open.
+ * reach. With a position, an end shows exactly when the reader is past
+ * it; without one, exactly when a later arc has begun on that axis.
  */
-function broken(view: ChronologyView, gate: ProgressCursor, positioned: boolean): string[] {
+function broken(
+  view: ChronologyView,
+  reader: ChronologyReader,
+  ranges: ProgressPickerView,
+): string[] {
+  const { gate, extent } = reader;
+  const positioned = gate.manga !== null || gate.anime !== null;
+  const ordered = ranges.sagas.flatMap((saga) => saga.arcs);
   const wrong: string[] = [];
-  const arcs = arcsOf(view);
   const check = (id: string, span: ChronologySpan | null, on: ChronologyAxis): void => {
     if (span === null) return;
-    const limit = gate[on];
-    if (positioned && limit === null) wrong.push(`${id} shows ${on} the reader never gave`);
-    if (!positioned || limit === null) return;
-    if (span.from > limit) wrong.push(`${id} ${on} starts past ${limit}`);
-    if (span.to !== null && span.to >= limit) wrong.push(`${id} ${on} ends at or past ${limit}`);
+    const index = ordered.findIndex((entry) => entry.id === id);
+    const range = ordered[index]?.range[on];
+    if (range === undefined || range === null) {
+      wrong.push(`${id} shows ${on} it does not have`);
+      return;
+    }
+    if (span.from !== range[0]) wrong.push(`${id} ${on} starts at ${span.from}`);
+    const given = gate[on];
+    const end = extent[on];
+    if (positioned && given === null) wrong.push(`${id} shows ${on} the reader never gave`);
+    if (positioned && given !== null) {
+      const limit = end === null ? given : Math.min(given, end);
+      if (span.from > limit) wrong.push(`${id} ${on} starts past ${limit}`);
+      if ((span.to !== null) !== (range[1] < limit)) {
+        wrong.push(`${id} ${on} ${JSON.stringify(span)} at ${limit}`);
+      }
+    }
+    if (!positioned) {
+      const later = ordered.slice(index + 1).some((entry) => entry.range[on] !== null);
+      if ((span.to !== null) !== later) wrong.push(`${id} ${on} ${JSON.stringify(span)}`);
+    }
+    if (span.to !== null && span.to !== range[1]) wrong.push(`${id} ${on} ends at ${span.to}`);
   };
-  for (const entry of arcs) {
+  for (const entry of arcsOf(view)) {
     check(entry.id, entry.main, view.axis);
     check(entry.id, entry.other, otherOf(view.axis));
-  }
-  arcs.forEach((entry, index) => {
-    const last = index === arcs.length - 1;
-    if ((entry.main.to === null) !== last) wrong.push(`${entry.id} main open: ${!last}`);
-  });
-  const openOther = arcs.filter((entry) => entry.other !== null && entry.other.to === null);
-  const lastOther = arcs.filter((entry) => entry.other !== null).at(-1);
-  if (openOther.length > 1 || (openOther[0] !== undefined && openOther[0] !== lastOther)) {
-    wrong.push(`open on the other axis: ${openOther.map((entry) => entry.id).join(', ')}`);
   }
   return wrong;
 }
 
 async function sweep(manga: number | null, anime: number | null): Promise<string[]> {
   const reader = await readerAt(manga, anime);
+  const ranges = await pickerOf();
   const wrong: string[] = [];
   const { chronologyAxes } = await import('../chronology.ts');
   for (const axis of chronologyAxes(reader.cursor)) {
     const view = await chronologyAt(manga, anime, axis);
     wrong.push(
-      ...broken(view, reader.gate, manga !== null || anime !== null).map((line) =>
-        `${manga}/${anime} ${view.axis}: ${line}`
-      ),
+      ...broken(view, reader, ranges).map((line) => `${manga}/${anime} ${view.axis}: ${line}`),
     );
   }
   return wrong;
@@ -192,6 +205,15 @@ describe.skipIf(!existsSync(DB_PATH))('the chronology', () => {
     const onAnime = await chronologyAt(null, null, 'anime', moved);
     expect(arc(onAnime, lastArc.id)?.main).toEqual({ from: episodes[0], to: null });
     expect(arc(onAnime, lastArc.id)?.other).toEqual({ from: chapters[0], to: split });
+  });
+
+  test('past an arc, its end shows even when no arc of the manga follows yet', async () => {
+    // Episode 200 lies between Skypiea and the next arc of the manga.
+    const view = await chronologyAt(null, 200);
+    expect(arc(view, 'arc:skypiea')?.main).toEqual({ from: 153, to: 195 });
+    expect(arcsOf(view).some((entry) => entry.here)).toBe(false);
+    const ahead = await chronologyAt(500, 1000, 'anime');
+    expect(arcsOf(ahead).at(-1)?.main.to).not.toBeNull();
   });
 
   test('an episode alone follows the anime, the chapters cut where its episodes reach', async () => {

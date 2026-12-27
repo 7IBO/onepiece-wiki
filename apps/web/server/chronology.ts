@@ -135,19 +135,26 @@ export async function buildChronology(
   const shown = picker.sagas.map((saga) => ({ saga, arcs: saga.arcs.filter(opened) }))
     .filter((entry) => entry.arcs.length > 0);
 
-  // An arc is over on an axis once a later arc open to the reader has
-  // begun there within their reach; each axis is judged on its own, so
-  // the anime can still run an arc the manga has left.
-  const ordered = picker.sagas.flatMap((saga) => saga.arcs)
-    .filter((arc) => !positioned || isEntityIdVisible(arc.id, gate));
+  // With a position, an arc is over on an axis once the reader is past
+  // its last chapter or episode there: they have seen what came after,
+  // so its end tells them nothing new. On its last one it is not over.
+  // Without a position, once a later arc has begun there: the last one
+  // published never is. Each axis is judged on its own.
+  const ordered = picker.sagas.flatMap((saga) => saga.arcs);
+  const capped = (n: number | null, on: ChronologyAxis): number | null => {
+    const end = reader.extent[on];
+    return n === null || end === null ? n : Math.min(n, end);
+  };
   const reach = (on: ChronologyAxis): number | null =>
-    on === axis ? position : positioned ? gate[on] : null;
+    on === axis ? position : positioned ? capped(gate[on], on) : null;
   const overOn = (arc: ProgressArcView, on: ChronologyAxis): boolean => {
-    const limit = reach(on) ?? Number.POSITIVE_INFINITY;
-    return ordered.slice(ordered.indexOf(arc) + 1).some((later) => {
-      const range = later.range[on];
-      return range !== null && range[0] <= limit;
-    });
+    const range = arc.range[on];
+    if (range === null) return false;
+    if (positioned) {
+      const limit = reach(on);
+      return limit !== null && range[1] < limit;
+    }
+    return ordered.slice(ordered.indexOf(arc) + 1).some((later) => later.range[on] !== null);
   };
 
   // The arc that holds the position, the first in reading order, as the

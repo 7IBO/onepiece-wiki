@@ -479,7 +479,7 @@ a[aria-current] .cnt { color: var(--color-fg); }
 .seg a[aria-current] { background: var(--color-active); color: var(--color-fg); }
 .chrono { margin-top: 40px; }
 .chs, .arcs > li { display: grid; grid-template-columns: 220px 272px minmax(0, 1fr); column-gap: 16px; padding-left: 28px; }
-.chs { padding-bottom: 8px; border-bottom: 1px solid var(--color-line); font-size: 13px; color: var(--color-fg-3); }
+.chs { padding-bottom: 8px; border-bottom: 1px solid var(--color-line); font-size: 14px; color: var(--color-fg-3); }
 .chs .sc { position: relative; height: 20px; font-variant-numeric: tabular-nums; }
 .chs .sc span { position: absolute; top: 0; transform: translateX(-50%); white-space: nowrap; }
 .chs .sc span:first-child { transform: none; }
@@ -517,6 +517,9 @@ a[aria-current] .cnt { color: var(--color-fg); }
   .chrono { margin-top: 32px; }
   .chs { display: none; }
   .chg:first-of-type { margin-top: 0; }
+  /* The 44 px saga link already spaces the groups on a phone. */
+  .chg { margin-top: 12px; }
+  .chg + .chg > .sgh::before { top: -12px; }
   .seg a { height: 44px; }
   .sgh a { min-height: 44px; }
   .arcs > li { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 12px; padding-block: 10px; }
