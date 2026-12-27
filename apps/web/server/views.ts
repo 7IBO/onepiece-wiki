@@ -24,10 +24,14 @@ import { getCatalogue } from './catalogue.ts';
 // form is transform-proof; keep type imports separate.
 import * as db from './db.ts';
 import type { EntityRow, PropertyRow, RelationRow } from './db.ts';
+import { entryFor, entryOf, isEntityVisible } from './entry.ts';
 import { type LinkTemplateEntry, resolveAvailabilityUrl } from './links.ts';
 import {
+  type AxisPoint,
+  axisPointOf,
   CURSOR_AXES,
   cursorActive,
+  earliestPoint,
   EMPTY_CURSOR,
   isDepartureVisible,
   isSourceVisible,
@@ -256,8 +260,16 @@ export type PropertyEntryView = {
   readonly actualDisplay: string | null;
   readonly event: EntityChip | null;
   readonly qualifiers: readonly LabelledValue[];
-  readonly autoImported: boolean;
+  /**
+   * How far a human has checked the value (`review-statuses`). A value
+   * without the field reads as `auto_imported`: the corpus was imported
+   * in bulk, and an absent field never proves that anyone looked.
+   */
+  readonly reviewStatus: ReviewStatusView;
 };
+
+/** The `review-statuses` vocabulary, as the site reads it. */
+export type ReviewStatusView = 'reviewed' | 'not_reviewed' | 'flagged' | 'auto_imported';
 
 export type PropertyView = {
   readonly id: string;
@@ -478,6 +490,11 @@ export type AppearanceGroupView = {
   readonly items: readonly SourceItemView[];
 };
 
+export type OriginalNameView = {
+  readonly ja: string;
+  readonly latn: string | null;
+};
+
 export type EntityView = {
   readonly kind: 'entity';
   readonly id: string;
@@ -487,6 +504,8 @@ export type EntityView = {
   readonly typeLabel: string;
   readonly slug: string;
   readonly name: string;
+  /** The name in Japanese and in rōmaji, when the corpus has them for the name shown. */
+  readonly original: OriginalNameView | null;
   readonly firstAppearance: EntityChip | null;
   readonly image: ImageView | null;
   /** Every OTHER visible depiction — episode stills, covers, plates. */
@@ -611,6 +630,13 @@ function entityTypeLabel(cat: ValidatedCatalogue, type: string, locale: Locale):
   return schema === undefined ? humanize(type) : pickLabel(schema.labels, locale);
 }
 
+/** The type's section name, in the plural (`plural_labels`, else `labels`). */
+function entityTypePluralLabel(cat: ValidatedCatalogue, type: string, locale: Locale): string {
+  const schema = cat.entityTypes.get(type);
+  if (schema === undefined) return humanize(type);
+  return pickLabel(schema.plural_labels ?? schema.labels, locale);
+}
+
 /**
  * Libelle du type pour un usage INLINE — un lien, une puce, une ligne
  * secondaire — ou le contexte porte deja la distinction.
@@ -669,6 +695,19 @@ function epistemicView(
 // Entity name resolution
 
 /**
+ * The Japanese of the name the reader is shown. Read only when that
+ * name IS the canonical one: a later name's Japanese would give away
+ * what its own gate withholds.
+ */
+function originalName(row: EntityRow, shown: string, locale: Locale): OriginalNameView | null {
+  const key = row.canonical_name_key;
+  if (key === null || db.getTranslation(locale, key) !== shown) return null;
+  const ja = db.getExactTranslation('ja', key);
+  if (ja === null) return null;
+  return { ja, latn: db.getExactTranslation('ja-latn', key) };
+}
+
+/**
  * The name to show an entity under, FOR THIS READER.
  *
  * Names are historised like everything else (an entity renamed at
@@ -690,6 +729,7 @@ function epistemicView(
  * 2. the entity HAS names but the reader has reached none of them:
  *    degrade to the slug. Reaching for the raw key here is the leak.
  */
+
 function resolveEntityName(
   row: EntityRow,
   cat: ValidatedCatalogue,
@@ -729,7 +769,12 @@ function slugLabel(
   slug: string,
   locale: Locale,
 ): string {
-  if (!/^\d+$/.test(slug)) return humanize(slug);
+  // Each word capitalised, as a name: « Portgas D Ace », not « Portgas d ace ».
+  if (!/^\d+$/.test(slug)) {
+    return slug.split('-').filter(Boolean).map((w) => (w[0] ?? '').toUpperCase() + w.slice(1)).join(
+      ' ',
+    );
+  }
   return `${entityTypeShortLabel(cat, type, locale)} ${slug}`;
 }
 
@@ -891,7 +936,7 @@ function buildSequence(
   const index = ordinalIndexFor(row.type, propertyId);
   const neighbour = (delta: number): SequenceNeighbourView | null => {
     const sibling = index.get(number + delta);
-    if (sibling === undefined || !isSourceVisible(sibling.id, cursor)) return null;
+    if (sibling === undefined || !isEntityVisible(sibling, cursor)) return null;
     return {
       chip: chipForRow(sibling, cat, locale, cursor),
       number: ordinalValue(sibling, propertyId) ?? number + delta,
@@ -899,7 +944,7 @@ function buildSequence(
   };
   let total = 0;
   for (const sibling of index.values()) {
-    if (isSourceVisible(sibling.id, cursor)) total += 1;
+    if (isEntityVisible(sibling, cursor)) total += 1;
   }
   const schema = cat.propertyTypes.get(propertyId);
   return {
@@ -1258,7 +1303,8 @@ function latestForInfobox(
  */
 function isEdgeVisible(edge: RelationRow, cursor: ProgressCursor): boolean {
   return isSourceVisible(edge.since_source, cursor)
-    && isSourceVisible(edge.target_entity_id, cursor);
+    && isSourceVisible(edge.target_entity_id, cursor)
+    && (!cursorActive(cursor) || isSourceVisible(entryOf(edge.target_entity_id), cursor));
 }
 
 /**
@@ -1572,32 +1618,11 @@ function buildReleases(
   return out;
 }
 
-/**
- * Can the reader see this entity AT ALL?
- *
- * Two anchors, and they are different questions: the entity may BE a
- * source beyond the cursor (a chapter you have not reached), or it may
- * only EXIST from a source beyond it (a character introduced later).
- * Either one hides it.
- *
- * Extracted because three surfaces have to agree — the entity page,
- * the type listing and the home counts. They did not: the page gated
- * correctly while the listing rendered 1093 neutral tiles past the
- * reader's position and the home page announced how many chapters
- * exist. `design/v2` forbids exactly that (« aucun compteur d'absence,
- * aucune tuile pointillée, aucune barre grisée au-delà de la
- * position »), so the rule is now written ONCE.
- */
-function isEntityVisible(
-  row: { readonly id: string; readonly first_appearance_source: string | null; },
+/** The listed types the reader can browse, by `ui_hint.group`, with their counts at the cursor. */
+export async function buildTypeGroups(
+  locale: Locale,
   cursor: ProgressCursor,
-): boolean {
-  if (!isSourceVisible(row.id, cursor)) return false;
-  return row.first_appearance_source === null
-    || isSourceVisible(row.first_appearance_source, cursor);
-}
-
-export async function buildHomeView(locale: Locale, cursor: ProgressCursor): Promise<HomeView> {
+): Promise<{ readonly groups: readonly TypeGroup[]; readonly total: number; }> {
   const cat = await getCatalogue();
   const grouped = new Map<string, TypeSummary[]>();
   let total = 0;
@@ -1622,15 +1647,13 @@ export async function buildHomeView(locale: Locale, cursor: ProgressCursor): Pro
     const summary: TypeSummary = {
       id: type,
       urlSegment: urlSegmentOf(cat, type),
-      label: entityTypeLabel(cat, type, locale),
+      label: entityTypePluralLabel(cat, type, locale),
       count,
     };
     const bucket = grouped.get(group);
     if (bucket === undefined) grouped.set(group, [summary]);
     else bucket.push(summary);
   }
-  const reading = buildReading(cat, locale, cursor);
-  const crossed = buildCrossed(cat, locale, cursor, reading?.primary ?? null);
   const groups: TypeGroup[] = [...grouped.entries()]
     .map(([id, types]) => ({
       id,
@@ -1640,6 +1663,14 @@ export async function buildHomeView(locale: Locale, cursor: ProgressCursor): Pro
       const countOf = (g: TypeGroup): number => g.types.reduce((sum, t) => sum + t.count, 0);
       return countOf(b) - countOf(a) || a.id.localeCompare(b.id);
     });
+  return { groups, total };
+}
+
+export async function buildHomeView(locale: Locale, cursor: ProgressCursor): Promise<HomeView> {
+  const cat = await getCatalogue();
+  const { groups, total } = await buildTypeGroups(locale, cursor);
+  const reading = buildReading(cat, locale, cursor);
+  const crossed = buildCrossed(cat, locale, cursor, reading?.primary ?? null);
   return {
     groups,
     totalEntities: total,
@@ -1978,7 +2009,7 @@ export async function buildTypeListView(
   return {
     type: resolved,
     urlSegment: urlSegmentOf(cat, resolved),
-    label: entityTypeLabel(cat, resolved, locale),
+    label: entityTypePluralLabel(cat, resolved, locale),
     facets,
     items,
   };
@@ -2001,7 +2032,7 @@ function buildEntryView(
   const actual = revealSafe
     ? displayValue(entry.row.value, 'actual_value', schema, cat, locale, cursor)
     : null;
-  const reviewStatus = entry.row.value['review_status'];
+  const reviewStatus = readReviewStatus(entry.row.value['review_status']);
   return {
     display: value?.display ?? '—',
     valueChip: value?.chip ?? null,
@@ -2015,8 +2046,12 @@ function buildEntryView(
     actualDisplay: actual?.display ?? null,
     event: entry.row.event_id === null ? null : chipFor(entry.row.event_id, cat, locale, cursor),
     qualifiers: collectQualifiers(entry.row.value, localQualifiers, cat, locale, cursor),
-    autoImported: reviewStatus === 'auto_imported',
+    reviewStatus,
   };
+}
+
+function readReviewStatus(raw: unknown): ReviewStatusView {
+  return raw === 'reviewed' || raw === 'not_reviewed' || raw === 'flagged' ? raw : 'auto_imported';
 }
 
 function buildPropertyViews(
@@ -2448,7 +2483,7 @@ function buildCast(
     const bucket = groups.get(target.type);
     if (bucket === undefined) {
       groups.set(target.type, {
-        typeLabel: entityTypeLabel(cat, target.type, locale),
+        typeLabel: entityTypePluralLabel(cat, target.type, locale),
         items: [thumb],
       });
     } else bucket.items.push(thumb);
@@ -2562,7 +2597,9 @@ function buildContainerTemplate(
     if (bucket === undefined) {
       groups.set(key, {
         relationKey: edge.relation_type,
-        label: resolveEdgeLabel(edge, cat, locale),
+        // Named by what it holds (« Chapitres »), not by the edge
+        // (« Rassemble »): the heading and the tab say the same thing.
+        label: entityTypePluralLabel(cat, target.type, locale),
         type: target.type,
         typeLabel: entityTypeLabel(cat, target.type, locale),
         items: [item],
@@ -2631,7 +2668,7 @@ function buildAppearances(
 function visiblePopulation(type: string, cursor: ProgressCursor): number {
   let total = 0;
   for (const row of db.listEntitiesByType(type)) {
-    if (isSourceVisible(row.id, cursor)) total += 1;
+    if (isEntityVisible(row, cursor)) total += 1;
   }
   return total;
 }
@@ -2788,7 +2825,8 @@ function deriveTotalBountyRow(
       actualDisplay: null,
       event: null,
       qualifiers: [],
-      autoImported: false,
+      // A sum of values no one has checked yet is not checked either.
+      reviewStatus: 'auto_imported',
     },
   };
 }
@@ -2803,83 +2841,6 @@ function scopeToPropagate(
   const canonScope = latestRawValue(row, 'canon_scope', cursor);
   if (canonScope === LIVE_ACTION_SCOPE) return LIVE_ACTION_SCOPE;
   return incoming;
-}
-
-/**
- * The hover-card preview (WEB_APP.md § Hover preview): the least a
- * reader needs to decide whether to follow a link — the entity's
- * artwork or photo, its name, its identity line, and two or three
- * facts.
- *
- * **A preview is a SURFACING, exactly like a search hit.** It is
- * therefore built at the reader's cursor from the same helpers the
- * page uses, and an entity the reader has not reached returns null —
- * no card, not even a redacted one, since a redacted card would itself
- * announce that something exists later (ADR-108's third hazard).
- */
-export type EntityPreviewView = {
-  readonly chip: EntityChip;
-  readonly image: ImageView | null;
-  /** Identity line (epithet, release date…), spoiler-checked. */
-  readonly secondary: string | null;
-  /** Status micro-tag when it is not the unremarkable default. */
-  readonly tag: string | null;
-  readonly firstAppearance: string | null;
-  /** A few headline facts, in the type's own declared order. */
-  readonly facts: readonly LabelledValue[];
-};
-
-/** How many facts a preview shows. More is a page, not a preview. */
-const PREVIEW_FACT_LIMIT = 3;
-
-export async function buildEntityPreview(
-  type: string,
-  slug: string,
-  locale: Locale,
-  cursor: ProgressCursor = EMPTY_CURSOR,
-  scope: string | null = null,
-): Promise<EntityPreviewView | null> {
-  const cat = await getCatalogue();
-  const row = db.getEntityBySlug(resolveTypeSegment(cat, type), slug);
-  if (row === null) return null;
-  // Same gate as the page (rule 3): beyond the cursor, no preview.
-  if (
-    !isSourceVisible(row.id, cursor)
-    || (row.first_appearance_source !== null
-      && !isSourceVisible(row.first_appearance_source, cursor))
-  ) {
-    return null;
-  }
-  const chip = chipForRow(row, cat, locale, cursor);
-  const edges = db.listRelationsFrom(row.id).filter((edge) => isEdgeVisible(edge, cursor));
-  const secondaryProperty = CARD_SECONDARY_PROPERTIES[row.type];
-  const { infobox } = buildPropertyViews(row, cat, locale, cursor, scope);
-  const facts: LabelledValue[] = [];
-  for (const entry of infobox) {
-    if (facts.length >= PREVIEW_FACT_LIMIT) break;
-    // The identity line already says this one; a fact that renders as
-    // an em dash says nothing at all.
-    if (entry.id === secondaryProperty) continue;
-    const value = entry.entry.display;
-    if (value === '' || value === '—') continue;
-    // Ni le nom une deuxieme fois. Le titre de la carte le porte deja,
-    // et la fiche d'un equipage affichait « Straw Hat Pirates » en
-    // gras puis « NAME · Straw Hat Pirates » deux lignes plus bas. La
-    // comparaison porte sur la VALEUR, pas sur un id de propriete :
-    // c'est vrai quel que soit le champ dont le nom est tire.
-    if (value === chip.name) continue;
-    facts.push({ label: entry.label, value });
-  }
-  return {
-    chip,
-    image: resolveEntityImage(row, edges, cursor, scope, locale, chip.name),
-    secondary: cardSecondary(row, cat, locale, cursor),
-    tag: cardStatusTag(row, cat, locale, cursor),
-    firstAppearance: row.first_appearance_source === null
-      ? null
-      : chipFor(row.first_appearance_source, cat, locale, cursor)?.name ?? null,
-    facts,
-  };
 }
 
 /**
@@ -2910,6 +2871,27 @@ function buildMissingProperties(
     out.push({ label: pickLabel(schema.labels, locale), value: declaration.id });
   }
   return out;
+}
+
+/**
+ * Where a page is drawn for a reader who has given no position: the
+ * page itself when it is a chapter or an episode; else where it enters
+ * the story (`entryFor`: its first appearance, or what it is linked
+ * to); else the earliest chapter or episode one of its values is dated
+ * by; else 'undated', and only its undated facts are shown. Null when
+ * no such page exists.
+ */
+export async function firstSightOf(
+  type: string,
+  slug: string,
+): Promise<AxisPoint | 'undated' | null> {
+  const cat = await getCatalogue();
+  const row = db.getEntityBySlug(resolveTypeSegment(cat, type), slug);
+  if (row === null) return null;
+  const own = axisPointOf(row.id) ?? axisPointOf(entryFor(row.id, row.first_appearance_source));
+  if (own !== null) return own;
+  const dated = db.listProperties(row.id).map((property) => axisPointOf(property.since_source));
+  return earliestPoint(dated) ?? 'undated';
 }
 
 export async function buildEntityView(
@@ -2967,6 +2949,7 @@ export async function buildEntityView(
     typeLabel,
     slug: row.slug,
     name,
+    original: originalName(row, name, locale),
     firstAppearance,
     image: images[0] ?? null,
     gallery: images.slice(1),

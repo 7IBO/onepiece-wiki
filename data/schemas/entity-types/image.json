@@ -3,6 +3,10 @@
   "id": "image",
   "schema_version": 1,
   "labels": { "en": "Image", "fr": "Image" },
+  "plural_labels": {
+    "en": "Images",
+    "fr": "Images"
+  },
   "url_segment": "images",
   "properties": [
     { "id": "url", "required": true, "historical": true, "localizable": false },

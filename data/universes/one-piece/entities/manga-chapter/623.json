@@ -36,10 +36,6 @@
       "target": "anime-episode:544"
     },
     {
-      "type": "adapted-by",
-      "target": "anime-episode:13"
-    },
-    {
       "type": "features",
       "target": "character:arlong"
     },

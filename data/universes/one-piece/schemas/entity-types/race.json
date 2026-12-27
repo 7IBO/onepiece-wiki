@@ -6,6 +6,10 @@
     "en": "Race",
     "fr": "Race"
   },
+  "plural_labels": {
+    "en": "Races",
+    "fr": "Races"
+  },
   "url_segment": "races",
   "properties": [
     {

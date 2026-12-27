@@ -606,7 +606,8 @@ follow-up; new code follows them immediately.
 
 ### Layout, borders & responsive (added 2026-08-07, redesign audit)
 
-- **Layout tokens**: `--header-h` (styles.css) is the single source of
+- **Layout tokens**: `--header-h` (the dashboard's `src/styles.css`; the
+  public site's is `--hdr`, `apps/web/src/app/globals.css`) is the single source of
   truth for the header height: every sticky offset (`top-[var(--header-h)]`,
   save bars) derives from it; never hardcode a pixel offset.
   `--page-px` is the mobile page gutter; the `bleed` utility cancels it.

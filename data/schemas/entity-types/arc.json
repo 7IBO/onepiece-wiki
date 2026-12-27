@@ -3,6 +3,10 @@
   "id": "arc",
   "schema_version": 1,
   "labels": { "en": "Arc", "fr": "Arc" },
+  "plural_labels": {
+    "en": "Arcs",
+    "fr": "Arcs"
+  },
   "url_segment": "arcs",
   "properties": [
     { "id": "name", "required": true, "historical": true, "localizable": true },

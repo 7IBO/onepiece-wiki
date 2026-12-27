@@ -54,14 +54,16 @@ function readDate(raw: string): string | null {
  *    Episode of Luffy (p. 4-47) Episode of East Blue (p. 4-53)
  *    Episode 878 (p. 4-21, 27-53)"
  *
- * Three of those six are NOT episodes: an opening theme and two TV
- * specials. Matching `Episode <digits>` excludes them by construction
- * rather than by a list of exceptions to maintain — "Episode of
- * Luffy" has no number, so it cannot be mistaken for one.
+ * Three are NOT episodes: `Episode <digits>` excludes the opening
+ * and the two specials by construction. Nor is "Episode 1 (Special
+ * Edited Version)", cited by chapters 598 to 653: a named edition is
+ * another numbering, and its brackets say so.
  */
 export function parseAdaptedEpisodes(raw: string): readonly number[] {
   const out: number[] = [];
-  for (const match of raw.matchAll(/\bEpisode\s+(\d+)\b/gi)) {
+  for (
+    const match of raw.matchAll(/\bEpisode\s+(\d+)\b(?!\s*\([^)]*\b(?:Special|Version|Edit))/gi)
+  ) {
     const value = Number(match[1]);
     // Episodes are numbered from 1; a 0 here is a parse artefact.
     if (value >= 1 && !out.includes(value)) out.push(value);

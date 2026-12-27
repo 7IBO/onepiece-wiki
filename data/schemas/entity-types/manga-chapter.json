@@ -6,6 +6,10 @@
     "en": "Manga chapter",
     "fr": "Chapitre du manga"
   },
+  "plural_labels": {
+    "en": "Chapters",
+    "fr": "Chapitres"
+  },
   "short_labels": {
     "en": "Chapter",
     "fr": "Chapitre"

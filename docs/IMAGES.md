@@ -105,6 +105,17 @@ the `/takedown` + `/credits` pages are follow-ups mandated by ADR-107
 and land with the schema-v2 image axis, before the first bulk image
 import, not after.
 
+## What the public site shows
+
+None of the work in v0 (settled on 26/12 after the counter-analysis of
+the redesign, Thibault can reopen it): a portrait taken from Fandom has
+no ground in French law, and the three image entities of the corpus are
+fixtures whose files do not exist. `apps/web/src/lib/images.ts` turns
+the images off everywhere at once (the box, the rows, the gallery tab,
+the « Images » section); the data keeps them. They come back when
+Thibault has chosen what the site may show, the recommendation being
+the official covers and wanted posters alone.
+
 ## Upload workflow
 
 Phase 4 dashboard (Phase 1 has no UI; images entered by hand).

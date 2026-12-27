@@ -1,5 +1,5 @@
 import { describe, expect, test } from 'bun:test';
-import { isSlug } from '../api';
+import { isSlug } from '../lib/slug';
 
 describe('isSlug', () => {
   test('accepts a type or an entity slug', () => {

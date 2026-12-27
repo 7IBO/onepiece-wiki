@@ -3,6 +3,10 @@
   "id": "live-action-episode",
   "schema_version": 1,
   "labels": { "en": "Live-action episode", "fr": "Épisode en prise de vue réelle" },
+  "plural_labels": {
+    "en": "Live-action episodes",
+    "fr": "Épisodes en prise de vue réelle"
+  },
   "url_segment": "live-action-episodes",
   "properties": [
     { "id": "number", "required": true, "historical": false, "localizable": false },

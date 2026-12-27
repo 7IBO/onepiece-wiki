@@ -3,6 +3,10 @@
   "id": "film",
   "schema_version": 1,
   "labels": { "en": "Film", "fr": "Film" },
+  "plural_labels": {
+    "en": "Films",
+    "fr": "Films"
+  },
   "url_segment": "films",
   "properties": [
     { "id": "title_key", "required": true, "historical": false, "localizable": true },

@@ -1,0 +1,88 @@
+/**
+ * Lists of pages: one row is two lines, the name, then what says who or
+ * what it is, with the chapter and episode on the right; a portrait at
+ * the height of the two lines when the page has one.
+ */
+import Link from 'next/link';
+import type { ReactElement, ReactNode } from 'react';
+import type { ImageView, SourceItemView } from '../../../server/views';
+import { WORK_IMAGES_SHOWN } from '../../lib/images';
+import { hrefOf } from '../../lib/refs';
+
+type RowProps = {
+  readonly href: string;
+  readonly name: string;
+  readonly detail?: ReactNode;
+  readonly meta?: ReactNode;
+  readonly image?: ImageView | null;
+  /** The reader's own place in the list (their chapter, their arc). */
+  readonly here?: boolean;
+};
+
+export function Row(
+  { href, name, detail, meta, image: given = null, here = false }: RowProps,
+): ReactElement {
+  const image = WORK_IMAGES_SHOWN ? given : null;
+  const classes = ['it', image === null ? '' : 'av', here ? 'here' : ''].filter((c) => c !== '')
+    .join(' ');
+  return (
+    <div className={classes}>
+      {image === null ? null : (
+        <span className='th'>
+          <img src={image.url} alt='' loading='lazy' decoding='async' width={44} height={44} />
+        </span>
+      )}
+      <span className='n'>
+        <Link href={href} aria-current={here ? 'true' : undefined}>{name}</Link>
+      </span>
+      {detail === undefined || detail === null || detail === ''
+        ? null
+        : <span className='d'>{detail}</span>}
+      {meta === undefined || meta === null ? null : <span className='m'>{meta}</span>}
+    </div>
+  );
+}
+
+export function RowList({ children }: { readonly children: ReactNode; }): ReactElement {
+  return <div className='list'>{children}</div>;
+}
+
+/** Works in their order, as a strip of numbers; the one this page is about is lit. */
+export function Nums(
+  { items, label }: { readonly items: readonly SourceItemView[]; readonly label: string; },
+): ReactElement {
+  return (
+    <nav className='nums' aria-label={label}>
+      {items.map((item) => (
+        <Link
+          key={item.chip.id}
+          href={hrefOf(item.chip)}
+          aria-current={item.current ? 'page' : undefined}
+          title={item.chip.name}
+        >
+          {item.number ?? item.chip.name}
+        </Link>
+      ))}
+    </nav>
+  );
+}
+
+/** A section of a page: a heading, a line on the right, then its content. */
+export function Section(
+  { title, aside, children, id }: {
+    readonly title: string;
+    readonly aside?: ReactNode;
+    readonly children: ReactNode;
+    readonly id?: string;
+  },
+): ReactElement {
+  return (
+    <section className='sec' id={id}>
+      <div className='sech'>
+        <h2 className='h2'>{title}</h2>
+        {aside ?? null}
+      </div>
+      {children}
+    </section>
+  );
+}

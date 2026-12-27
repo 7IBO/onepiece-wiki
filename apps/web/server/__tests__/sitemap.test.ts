@@ -42,7 +42,7 @@ describe('renderers', () => {
   test('robots.txt leaves search open for its noindex and names the sitemap', () => {
     const robots = renderRobots('https://example.test', opening);
     expect(robots).not.toContain('/search');
-    expect(robots).toContain('Disallow: /_serverFn/');
+    expect(robots).toContain('Disallow: /api/');
     expect(robots).toContain('Sitemap: https://example.test/sitemap.xml');
   });
 

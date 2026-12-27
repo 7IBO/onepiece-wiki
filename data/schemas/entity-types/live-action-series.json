@@ -3,6 +3,10 @@
   "id": "live-action-series",
   "schema_version": 1,
   "labels": { "en": "Live-action series", "fr": "Série en prise de vue réelle" },
+  "plural_labels": {
+    "en": "Live-action series",
+    "fr": "Séries en prise de vue réelle"
+  },
   "url_segment": "live-action",
   "properties": [
     { "id": "title_key", "required": true, "historical": false, "localizable": true },

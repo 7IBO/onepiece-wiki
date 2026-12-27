@@ -6,6 +6,10 @@
     "en": "Anime episode",
     "fr": "Épisode d'anime"
   },
+  "plural_labels": {
+    "en": "Episodes",
+    "fr": "Épisodes"
+  },
   "short_labels": {
     "en": "Episode",
     "fr": "Épisode"

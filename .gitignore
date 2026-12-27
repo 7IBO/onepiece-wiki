@@ -17,6 +17,9 @@ build/
 .output/
 .nitro/
 .tanstack/
+# Next.js (apps/web)
+.next/
+next-env.d.ts
 # Vercel Build Output API (nitro `vercel` preset + relocated to repo
 # root by vercel.json's buildCommand)
 .vercel/

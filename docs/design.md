@@ -8,12 +8,12 @@ This file covers `apps/web` only; the dashboard has no reference yet.
 
 ## Links
 
-| What                                         | Link                                                   |
-| -------------------------------------------- | ------------------------------------------------------ |
-| Design system                                | Not made yet: drawn from the code, from this reference |
-| Canvas « OnePiece.wiki, design » (reference) | https://claude.ai/artifact/NDpNAphyctSRDeoyNFh2k2      |
-| Propositions                                 | Not made yet: opens with the first board               |
-| Archives 2026                                | Not made yet                                           |
+| What                                         | Link                                              |
+| -------------------------------------------- | ------------------------------------------------- |
+| Design system                                | `docs/design-system.md` (ADR-141)                 |
+| Canvas « OnePiece.wiki, design » (reference) | https://claude.ai/artifact/NDpNAphyctSRDeoyNFh2k2 |
+| Canvas « OnePiece.wiki, refonte » (boards)   | https://claude.ai/artifact/QtfEamJjNMgezNVMN2jbnB |
+| Archives 2026                                | Not made yet                                      |
 
 The reference canvas has five pages: Accueil et navigation, Listes,
 Fiches, Histoire (arcs, chapters, episodes), Recherche et erreurs. Each
@@ -42,14 +42,13 @@ artifact built from the same commit's `/data`: same code, same data.
 ```bash
 bun packages/db-builder/src/cli/build.ts
 bun run -F @onepiece-wiki/web build
-PORT=3100 bun apps/web/.output/server/index.mjs &
-bun run -F @onepiece-wiki/web reference:capture http://localhost:3100 dist/reference
+bun run -F @onepiece-wiki/web start &   # port 4200
+bun run -F @onepiece-wiki/web reference:capture http://localhost:4200 dist/reference
 ```
 
 `apps/web/scripts/capture-reference.ts` holds the list of views, in the
 order of the grid below. It captures in French (the home and the legal notice also in
-English), dark mode, with the
-first-visit banner closed except on its own view. Long pages are cut at
+English), dark mode. Long pages are cut at
 7000 px tall at 390 px and 5000 px at 1280 px; `meta.json` keeps each
 full height, and the canvas frame says where a page was cut.
 
@@ -69,18 +68,18 @@ waits for Thibault's approval on the board.
 ## Taste calibration
 
 Kept in `docs/VISION.md` §4 (nine iterations, seven rejected) and in
-`docs/REFONTE.md` part 1, « Ce qui est refusé ». For colour, ADR-112 and
-the header of the `@theme` block of `apps/web/src/styles.css` win over
-the older lines of VISION §4. A remark Thibault makes on a board is added
+`docs/REFONTE.md` part 1, « Ce qui est refusé ». Since ADR-141, the
+note at the top of VISION §4 and `docs/design-system.md` win over the
+older lines of VISION §4 and over ADR-111 and ADR-112. A remark Thibault makes on a board is added
 to VISION §4 the same day.
 
 ## Witness data
 
-No accounts: the site is public and the reader's only state is three
-cookies (`web_locale`, `web_progress`, `web_progress_seen`).
+No accounts: the site is public and the reader's only state is two
+cookies (`web_locale`, `web_progress`).
 
 - Complete entity: `character:monkey-d-luffy` (bounty history,
-  affiliations, gallery, sub-pages).
+  affiliations, tabs).
 - Almost empty entity: `character:bit`, `devil-fruit:nibi-nibi-no-mi`.
 - Declared position: manga chapter 50 (`web_progress={"manga":50}`),
   before Sabo's real first appearance.

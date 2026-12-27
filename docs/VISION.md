@@ -56,6 +56,18 @@ quotidien qui veut partager, commenter, échanger, découvrir.
 
 ## 4. Calibration du design : l'information la plus chère du projet
 
+> **Mise à jour du 16 au 26/12/2026 (ADR-141), qui prime sur le reste de
+> cette section.** Thibault a refusé la direction « produit officiel de
+> franchise » (ADR-111, ADR-112) : « ça fait pas du tout moderne ». Il
+> veut un wiki neuf, lu comme un article et structuré comme Wikipédia en
+> sombre, navigable comme une doc moderne (Vercel Docs pour le registre,
+> les wikis de jeux de wiki.gg pour la densité), avec le côté One Piece
+> porté par la donnée (noms japonais, affiches de prime, route des
+> mers), pas par le décor. Refusés : le bleu nuit, une couleur par fiche
+> ou par saga, les halos, les capitales espacées, les titres massifs
+> élargis. Le détail, avec ses mots et ses dates, est sur le canevas
+> « OnePiece.wiki, refonte » ; les valeurs sont `docs/design-system.md`.
+
 Neuf itérations, sept rejetées. Ce qui suit évite de refaire le chemin.
 
 ### Références validées par le mainteneur

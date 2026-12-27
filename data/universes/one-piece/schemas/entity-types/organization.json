@@ -3,6 +3,10 @@
   "id": "organization",
   "schema_version": 1,
   "labels": { "en": "Organization", "fr": "Organisation" },
+  "plural_labels": {
+    "en": "Organizations",
+    "fr": "Organisations"
+  },
   "url_segment": "organizations",
   "properties": [
     { "id": "name", "required": true, "historical": true, "localizable": true },

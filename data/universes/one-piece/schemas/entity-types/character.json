@@ -6,6 +6,10 @@
     "en": "Character",
     "fr": "Personnage"
   },
+  "plural_labels": {
+    "en": "Characters",
+    "fr": "Personnages"
+  },
   "url_segment": "characters",
   "properties": [
     {

@@ -3,6 +3,10 @@
   "id": "live-performance",
   "schema_version": 1,
   "labels": { "en": "Live performance", "fr": "Spectacle vivant" },
+  "plural_labels": {
+    "en": "Live performances",
+    "fr": "Spectacles vivants"
+  },
   "url_segment": "live-performances",
   "properties": [
     { "id": "title_key", "required": true, "historical": false, "localizable": true },

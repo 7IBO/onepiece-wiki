@@ -15,9 +15,24 @@ this file is the current status + the open threads.
 > consciemment, pas à les interdire. Casser + migrer le corpus d'un
 > coup est le mode normal.
 
-**Last updated**: 2026-12-01 (les fiches se relient : apparitions et
-liens fusionnés ; audit du site et des données, direction de la refonte
-et conditions de qualité : `REFONTE.md`, ADR-134)
+**Last updated**: 2026-12-26 (le site public passe en Next.js sur le
+design system de la refonte, ADR-141)
+
+## 2026-12-26 : la refonte devient visible (étape 1)
+
+- Le site public est reconstruit en Next.js 16 (ADR-141) : en-tête,
+  colonne de rubriques, palette ⌘K, position de lecture, fiche lue comme
+  un article avec son encadré daté, onglets, listes à deux lignes,
+  accueil avec la route des sagas. Spécification : `WEB_APP.md` ;
+  valeurs : `design-system.md`.
+- Sans position, une fiche s'ouvre à sa première apparition ; aucune
+  image de l'œuvre n'est montrée tant que leurs droits ne sont pas
+  tranchés (`src/lib/images.ts`).
+- Ce qui suit : étape 2, chaque type de fiche, la chronologie et le
+  graphe ; étape 3, l'atelier dans la même app. Les noms restent en
+  anglais tant que l'import des noms français n'est pas décidé.
+- Manque connu : la date d'un fait ne donne que le chapitre ; l'épisode
+  correspondant attend la table des adaptations (étape 2).
 
 ## 2026-12-01 : les fiches se relient
 

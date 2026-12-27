@@ -93,28 +93,28 @@ The architecture optimizes for three properties, in order:
 
 ### Runtime and tooling
 
-| Concern            | Choice                                                                           |
-| ------------------ | -------------------------------------------------------------------------------- |
-| Runtime            | Bun (with Node fallback where needed)                                            |
-| Monorepo           | Turborepo                                                                        |
-| Web framework      | TanStack Start                                                                   |
-| UI primitives      | Base UI                                                                          |
-| Styling            | Tailwind CSS v4 with `@theme` CSS-first config                                   |
-| Validation         | Zod                                                                              |
-| Forms              | React Hook Form + `@hookform/resolvers/zod`                                      |
-| Server state       | TanStack Query                                                                   |
-| Build DB           | SQLite via `bun:sqlite` (write); `better-sqlite3` read-side under Node (ADR-012) |
-| GitHub integration | Octokit with GitHub App                                                          |
-| Linter             | oxlint                                                                           |
-| Formatter          | dprint (oxfmt under consideration when it stabilises)                            |
-| Type checker       | `tsc --noEmit`, cached by Turborepo                                              |
-| Unit tests         | Vitest                                                                           |
-| E2E tests          | Playwright                                                                       |
-| Git hooks          | lefthook                                                                         |
-| Commits            | Conventional Commits + commitlint                                                |
-| Dead code          | knip                                                                             |
-| Image storage      | Cloudflare R2                                                                    |
-| Deployment         | Vercel                                                                           |
+| Concern            | Choice                                                                        |
+| ------------------ | ----------------------------------------------------------------------------- |
+| Runtime            | Bun (with Node fallback where needed)                                         |
+| Monorepo           | Turborepo                                                                     |
+| Web framework      | Next.js (public site, ADR-141); TanStack Start (dashboard)                    |
+| UI primitives      | Base UI                                                                       |
+| Styling            | Tailwind CSS v4 with `@theme` CSS-first config                                |
+| Validation         | Zod                                                                           |
+| Forms              | React Hook Form + `@hookform/resolvers/zod`                                   |
+| Server state       | TanStack Query                                                                |
+| Build DB           | SQLite via `bun:sqlite` (write); `node:sqlite` read-side under Node (ADR-141) |
+| GitHub integration | Octokit with GitHub App                                                       |
+| Linter             | oxlint                                                                        |
+| Formatter          | dprint (oxfmt under consideration when it stabilises)                         |
+| Type checker       | `tsc --noEmit`, cached by Turborepo                                           |
+| Unit tests         | Vitest                                                                        |
+| E2E tests          | Playwright                                                                    |
+| Git hooks          | lefthook                                                                      |
+| Commits            | Conventional Commits + commitlint                                             |
+| Dead code          | knip                                                                          |
+| Image storage      | Cloudflare R2                                                                 |
+| Deployment         | Vercel                                                                        |
 
 ### Why these choices
 
@@ -124,6 +124,8 @@ The architecture optimizes for three properties, in order:
 - **Turborepo**: best-in-class task caching, integrates well with Vercel.
 - **TanStack Start**: file-based routing with end-to-end type-safe server
   functions, no REST/tRPC boilerplate. Perfect for the dashboard.
+- **Next.js** (public site, ADR-141): server components render each page
+  for the reader at their position; Vercel serves it natively.
 - **Base UI**: headless, unstyled, fully accessible primitives. Pairs with
   Tailwind without conflicts.
 - **Tailwind v4**: new Oxide engine is fast, CSS-first config keeps tokens
@@ -226,45 +228,34 @@ spoiler filter) to validate the data model end-to-end. The full public app
 ships incrementally through Phase 6; its **foundation skeleton** lives in
 `apps/web`.
 
-`apps/web` is the read-only public site (working identity: "Grand Line
-Archives"), built on the same TanStack Start recipe as the dashboard
-(ADR-018/019) but with a distinct, dark-first editorial design (own
-Tailwind v4 `@theme` tokens in `src/styles.css`, Fraunces display serif +
-Inter body, no dashboard chrome reuse). Dev port: **4200**.
+`apps/web` is the read-only public site, onepiece.wiki, on Next.js 16
+(App Router, ADR-141), with its own design system (`docs/design-system.md`,
+tokens in `src/app/globals.css`, Instrument Sans). Dev port: **4200**.
+The full spec is `docs/WEB_APP.md`.
 
 Data path (all reads, zero writes):
 
-- **`server/db.ts`**: prepared `bun:sqlite` statements over
-  `/dist/onepiece.db` (types with counts, entities by type, entity +
-  properties + relations + translations + narratives). The app runs
-  under Bun in dev (`bun --bun vite dev`) and prod
-  (`bun .output/server/index.mjs`); `bun:sqlite` is declared
-  `ssr.external` for the SSR bundle. Relations are read in BOTH
-  directions from `source_entity_id` alone, thanks to the ADR-086
-  materialized inverse rows, with per-direction display labels taken
-  from the artifact's `label` column.
-- **`server/catalogue.ts`**: schema catalogue via schema-engine
-  (labels for entity types / properties / vocabularies / qualifier
-  registry; never hardcoded), using the dashboard's dual sourcing:
-  fs in dev, `import.meta.glob` in-memory bundle in prod.
-- **`server/views.ts`**: assembles display-ready view models
-  (localized names via the `translations` table, vocabulary labels,
-  epistemic badges, `actual_value` reveals, narrative markdown).
-  Components render only; no business logic client-side.
-- **`src/api.ts`**: TanStack Start server functions (`fetchHome`,
-  `fetchTypeList`, `fetchEntity`) called from route loaders.
-
-Routes: `/` (types grouped by `ui_hint.group` + counts), `/t/<type>`
-(localized entity list), `/e/<type>/<slug>` (reading page: facts,
-connections in both directions, narrative). Locale is cookie-driven
-(`web_locale`, FR/EN toggle in the header) and resolved in the root
-route's `beforeLoad`, so SSR first paint is already localized.
+- **`server/sqlite.ts`**: opens `/dist/onepiece.db` read-only with
+  `node:sqlite` under Node (Vercel, `next start`) and `bun:sqlite` under
+  Bun (tests, scripts).
+- **`server/db.ts`**: the prepared statements over it. Relations are read
+  in BOTH directions from `source_entity_id` alone, thanks to the
+  ADR-086 materialized inverse rows.
+- **`server/catalogue.ts`**: schema catalogue via schema-engine (labels
+  never hardcoded), read from the schema files on disk; `next.config.ts`
+  traces them into the function.
+- **`server/views.ts`**, **`server/search.ts`**: display-ready view
+  models, gated at the reader's position. Components render only.
+- **`server/entry.ts`**: where each entity enters the story and whether
+  the reader has met it, the one answer pages, lists, links and the
+  search share.
+- **`src/app/`**: the routes (server components and route handlers);
+  `src/lib/reader.ts` reads the locale and the position from the
+  cookies once per request.
 
 Build: `turbo run build --filter=@onepiece-wiki/web` depends on
 `@onepiece-wiki/db-builder#build:db` so the artifact always exists; in
-dev, `scripts/ensure-db.ts` builds it once if missing. Later phases add
-SEO/SSG, the spoiler cursor, search, and per-type templates
-(see ROADMAP Phase 6.x).
+dev, `scripts/ensure-db.ts` builds it once if missing.
 
 ## Deployment
 

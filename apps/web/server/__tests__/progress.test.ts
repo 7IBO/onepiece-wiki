@@ -7,8 +7,10 @@ import { describe, expect, test } from 'bun:test';
 import { resolveAvailabilityUrl } from '../links.ts';
 import {
   EMPTY_CURSOR,
+  gateCursor,
   isDepartureVisible,
   isSourceVisible,
+  mangaReachedAt,
   parseProgressCookie,
 } from '../progress.ts';
 
@@ -172,5 +174,50 @@ describe('resolveAvailabilityUrl', () => {
         homepage: null,
       }),
     ).toBeNull();
+  });
+});
+
+describe('an episode reaches the chapters it adapts', () => {
+  const rows = [
+    { episode: 1, chapter: 1 },
+    { episode: 1, chapter: 2 },
+    { episode: 4, chapter: 1 },
+    { episode: 4, chapter: 3 },
+    { episode: 4, chapter: 4 },
+    { episode: 5, chapter: 5 },
+    { episode: 5, chapter: 6 },
+    { episode: 5, chapter: 7 },
+    { episode: 504, chapter: 1 },
+  ];
+
+  test('the furthest middle chapter up to the episode', () => {
+    expect(mangaReachedAt(1, rows)).toBe(1);
+    expect(mangaReachedAt(4, rows)).toBe(3);
+    expect(mangaReachedAt(5, rows)).toBe(6);
+    expect(mangaReachedAt(1000, rows)).toBe(6);
+  });
+
+  test('one stray link does not carry the reader ahead', () => {
+    expect(mangaReachedAt(1, [{ episode: 1, chapter: 2 }, { episode: 1, chapter: 598 }])).toBe(2);
+    const three = [{ episode: 1, chapter: 2 }, { episode: 1, chapter: 3 }, {
+      episode: 1,
+      chapter: 598,
+    }];
+    expect(mangaReachedAt(1, three)).toBe(3);
+  });
+
+  test('null before the first adapting episode', () => {
+    expect(mangaReachedAt(0, rows)).toBeNull();
+    expect(mangaReachedAt(3, [{ episode: 4, chapter: 1 }])).toBeNull();
+  });
+
+  test('an anime-only reader is gated by the chapters seen', () => {
+    expect(gateCursor({ manga: null, anime: 5 }, rows)).toEqual({ manga: 6, anime: 5 });
+  });
+
+  test('a manga reader, a reader on both axes and no reader are left alone', () => {
+    expect(gateCursor({ manga: 40, anime: null }, rows)).toEqual({ manga: 40, anime: null });
+    expect(gateCursor({ manga: 40, anime: 5 }, rows)).toEqual({ manga: 40, anime: 5 });
+    expect(gateCursor(EMPTY_CURSOR, rows)).toBe(EMPTY_CURSOR);
   });
 });

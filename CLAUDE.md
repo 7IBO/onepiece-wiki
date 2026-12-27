@@ -140,15 +140,16 @@ If any task touches a specialized area, also read the relevant deep-dive doc:
 
 - **Runtime / package manager**: Bun
 - **Monorepo orchestration**: Turborepo
-- **Web framework (dashboard + preview)**: TanStack Start
+- **Web framework**: Next.js for the public site (`apps/web`, ADR-141);
+  TanStack Start for the dashboard
 - **UI primitives**: Base UI (https://base-ui.com)
 - **Styling**: Tailwind CSS v4 (CSS-first config with `@theme`)
 - **Validation**: Zod
 - **Forms**: React Hook Form + `@hookform/resolvers/zod`
 - **State (server)**: TanStack Query (bundled with TanStack Start)
 - **Database (build artifact)**: SQLite via `bun:sqlite` for the
-  write-side (build pipeline); `better-sqlite3` may be used read-side
-  under Node if/when a serverless target requires it (see ADR-012)
+  write-side (build pipeline); `node:sqlite` read-side under Node, for
+  the public site (ADR-141, replacing ADR-012's `better-sqlite3`)
 - **GitHub integration**: Octokit with a GitHub App
 - **Linter**: oxlint
 - **Formatter**: dprint (oxfmt under consideration when it stabilises)

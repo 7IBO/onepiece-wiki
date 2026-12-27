@@ -6,6 +6,10 @@
     "en": "SBS",
     "fr": "SBS"
   },
+  "plural_labels": {
+    "en": "SBS",
+    "fr": "SBS"
+  },
   "url_segment": "sbs",
   "properties": [
     {

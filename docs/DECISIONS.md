@@ -8556,6 +8556,109 @@ only a disagreement enters the queue, with its link.
   so nothing yet stops a crawl from creating it again; the daily sync
   needs a record of deleted ids before it creates entities on its own.
 
+## ADR-141: The public site moves to Next.js, on the redesign's design system
+
+**Date**: 2026-12-26
+
+**Context**: the redesign (16/12 to 26/12, canvas « OnePiece.wiki,
+refonte ») set a new direction for the public site: a wiki read like an
+article, a rail of sections, a box of dated facts, graphite with one
+straw accent for the reader's position. The survey of every page online
+(26/12) found the TanStack app reads as a database (types listed raw, no
+text), keeps what Thibault refused (a generated image and a colour per
+page, halos, tracked capitals), sets 65 to 85 % of its text under 14 px
+on a phone, and contradicts its own spoiler rule (without a position,
+Luffy's fruit showed Nika). Thibault's brief of 16/12 asked for « un
+wiki unique en React/Next.js »; on 26/12 he asked for the whole visible
+redesign before the invisible steps.
+
+**Options**:
+
+- A: Keep TanStack Start and restyle the existing components.
+- B: Rebuild `apps/web` on Next.js (App Router) in one pull request, on
+  a new design system, with every page of the old app.
+- C: A new Next.js app beside the old one, switched over later.
+
+**Choice**: B.
+
+**Rationale**: nearly every component changes, so A rewrites them all
+inside a framework the brief named out. C runs two public sites and two
+deploy configurations for weeks. B keeps the server layer
+(`server/views.ts`, `server/search.ts`, the SQL gates), which is where
+the spoiler rules live, and replaces only what draws them.
+
+**Consequences**:
+
+- Next.js 16 on Node. The database is read with `node:sqlite` under Node
+  and `bun:sqlite` under Bun (`server/sqlite.ts`), traced into the
+  function by `next.config.ts`; `apps/web/vercel.json` drops
+  `bunVersion`. This replaces ADR-012's `better-sqlite3` contingency.
+- Every page is dynamic and private to its reader. The shared copy of
+  the cookieless home (ADR-135) goes with `cache-policy.ts` and
+  `shared-home.ts`: it saved one call per anonymous visit and cost a
+  reload after hydration for every reader with a position.
+- Without a position, an entity page is drawn as at its first sight,
+  with a bar to set one: itself for a chapter or an episode, else its
+  first appearance on the manga or the anime, else the earliest chapter
+  or episode it is dated by or linked to (a databook card, a volume, a
+  saga); with none, only its undated facts (`firstSightOf`), and no
+  bar: such a page reads the same at every position. The home, lists
+  and search show everything until a position is set.
+- A link to a page the reader has not met yet (its first appearance is
+  past the position) is withheld with that page: « took part in the
+  Nika reveal » is the spoiler, whatever the link's own date.
+- A page its data does not date on the manga or the anime (115
+  volumes, 10 sagas, the SBS, a character first seen in a databook) is
+  dated by what it is linked to: the earliest linked chapter or episode,
+  else the date of the page it first appears in (an SBS by its volume's
+  chapters), else the earliest first appearance of its linked pages (a
+  saga by its arcs) (`entryFor`, `server/entry.ts`). The manga wins
+  whenever a chapter is linked, unlike ADR-122's « most links »: a
+  manga reader never reaches an episode, and 12 characters linked to
+  more episodes than chapters (Bepo, Black Maria…) were hidden from
+  every manga reader. Pages, the sequence, lists, links and the search
+  follow it; the search applies it after its SQL gate, before its
+  limit. The build's anchors (ADR-122) stay as they are: it knows no
+  reading axis, and a volume, numbered, is skipped there like a chapter.
+- Tabs replace ADR-110's sub-pages: one address each, in English,
+  never carrying the position (`src/lib/fiche-tabs.ts`). The old
+  `former-members` and `former-users` answer under `members` and
+  `users` (308, whatever the position); a tab the page does not show at
+  the reader's position opens the overview (307), so a link shared by a
+  reader further on never ends on a 404. An arc's tabs named after a
+  type are known whatever the position. The canon `?scope=` survives a redirect; links
+  do not carry it on until step 2 (`WEB_APP.md`).
+- Entity types gain an optional `plural_labels` (additive; `check:compat`
+  passes), for the rail, the lists and the home.
+- No image of the work is shown in v0 (`src/lib/images.ts`) until the
+  rights are decided; the pieces that show them stay.
+- The hover previews (`buildEntityPreview`) and the generated entity
+  art (ADR-102) are gone. Old `/e/` and `/t/` addresses redirect with
+  308, Next's permanent redirect, in place of 301.
+- A value whose `review_status` is not `reviewed` (an absent one
+  included) is underlined in dashes on the site, with its detail on
+  hover or tap.
+- `robots.txt` closes `/api/` in place of `/_serverFn/`.
+- The tokens and components are `docs/design-system.md`; the direction
+  of ADR-111 and ADR-112 (ocean ground, vermillion, Archivo) is
+  replaced.
+- A reader who gives only an episode is also gated on the manga: at
+  the lower median of the chapters each episode up to theirs adapts
+  (`adapted-by`), never going back (`mangaReachedAt`). Before, every
+  name dated by a chapter fell back to its slug for an anime watcher
+  (`WEB_APP.md`, spoiler gating, rule 2). The median keeps one stray
+  link from opening hundreds of chapters: 59 such links, read from
+  Fandom's numbering of a re-cut edition, tied chapters 598 to 653 to
+  episodes 1 to 21; they are gone, and the importer skips an episode
+  number followed by an edition in parentheses.
+- The dashboard stays on TanStack Start until the atelier moves into
+  this app (step 3 of the redesign).
+- The site runs on Node 24.x, the Vercel project's version, pinned in
+  the code by `engines.node` in `apps/web/package.json`.
+- Deploy configuration (`vercel.json`, the framework preset, the Node
+  version) cannot be verified locally: production is checked right after
+  the merge, with the revert ready.
+
 ## Template for new entries
 
 ```

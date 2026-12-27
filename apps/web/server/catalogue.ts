@@ -1,57 +1,56 @@
 /**
- * Schema catalogue for the public reader app. Labels (entity types,
- * property types, relation directions, vocabulary values, qualifier
- * registry) are never hardcoded — they are re-read from `/data/schemas`
- * through schema-engine, exactly like the dashboard does (ADR-019):
+ * Schema catalogue for the public reader app. Labels are never
+ * hardcoded: they are re-read from the schema files under `/data`
+ * through schema-engine, like the dashboard (ADR-019).
  *
- *  - dev (`vite dev`): `fsDataSource` reads the working tree, so
- *    schema edits reflect on refresh;
- *  - prod (`vite build` output): an in-memory source built from a
- *    Vite `import.meta.glob` of `/data/**​/*.json` inlined in the SSR
- *    bundle (serverless targets have no repo filesystem).
- *
- * The validated catalogue is loaded once per process and cached.
+ * The engine names the files by paths computed from its own module,
+ * which mean nothing once Next.js has bundled it; this keeps the
+ * `data/…` part and reads it under the repository found from the
+ * working directory (traced into the function, `next.config.ts`).
+ * Loaded once per process. The atelier's registry and review queue
+ * (ADR-140) are never read here.
  */
 import {
   type DataSource,
   fsDataSource,
-  inMemoryDataSource,
   loadSchemas,
   validateCatalogue,
   type ValidatedCatalogue,
 } from '@onepiece-wiki/schema-engine';
+import { existsSync } from 'node:fs';
+import { resolve } from 'node:path';
 
-/** See `apps/dashboard/server/data-source.ts` for the full rationale
- *  of the glob form (relative pattern, literal call sites, raw text). */
-function buildBundleSource(): DataSource {
-  // The decisions registry and the review queue are the atelier's
-  // (ADR-140): the public site never reads them, so they stay out of
-  // its bundle.
-  const rawJson = (import.meta as {
-    glob: <T>(
-      pattern: string | readonly string[],
-      opts: { eager: true; query: '?raw'; import: 'default'; },
-    ) => Record<string, T>;
-  }).glob<string>([
-    '../../../data/**/*.json',
-    '!../../../data/universes/*/decisions/**',
-    '!../../../data/universes/*/review-queue/**',
-  ], {
-    eager: true,
-    query: '?raw',
-    import: 'default',
-  });
-  return inMemoryDataSource(rawJson);
+/** The `data/…` part of an absolute path, or the path itself. */
+function dataRelative(path: string): string {
+  const norm = path.replace(/\\/g, '/');
+  const at = norm.lastIndexOf('/data/');
+  return at >= 0 ? norm.slice(at + 1) : norm;
 }
 
-const PROD = (import.meta as { env?: { PROD?: boolean; }; }).env?.PROD ?? false;
+/** The nearest folder at or above the working directory holding `data/schemas`. */
+function findRepoRoot(): string {
+  let dir = process.cwd();
+  for (;;) {
+    if (existsSync(resolve(dir, 'data', 'schemas'))) return dir;
+    const parent = resolve(dir, '..');
+    if (parent === dir) return process.cwd();
+    dir = parent;
+  }
+}
 
-const source: DataSource = PROD ? buildBundleSource() : fsDataSource;
+function rootedSource(root: string): DataSource {
+  const onDisk = (path: string): string => resolve(root, dataRelative(path));
+  return {
+    listJsonFiles: async (dir) => await fsDataSource.listJsonFiles(onDisk(dir)),
+    readTextFile: async (path) => await fsDataSource.readTextFile(onDisk(path)),
+    listSubdirectories: async (dir) => await fsDataSource.listSubdirectories(onDisk(dir)),
+  };
+}
 
 let cached: Promise<ValidatedCatalogue> | null = null;
 
 /** Load (once per process) and meta-validate the full schema catalogue. */
 export function getCatalogue(): Promise<ValidatedCatalogue> {
-  cached ??= loadSchemas(source).then(validateCatalogue);
+  cached ??= loadSchemas(rootedSource(findRepoRoot())).then(validateCatalogue);
   return cached;
 }

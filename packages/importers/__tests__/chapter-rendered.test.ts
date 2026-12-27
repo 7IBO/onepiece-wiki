@@ -131,6 +131,23 @@ describe('parseAdaptedEpisodes', () => {
   it('rejects episode 0 — episodes are numbered from 1', () => {
     expect(parseAdaptedEpisodes('Episode 0 (p. 1)')).toEqual([]);
   });
+
+  it('ignores an episode of another edition, such as a special edited version', () => {
+    expect(
+      parseAdaptedEpisodes(
+        'Episode 517 (p. 1-3, 6-16) Episode 518 (p. 17-18) Episode 1 (Special Edited Version) (p. 1-3)',
+      ),
+    ).toEqual([517, 518]);
+  });
+
+  it('keeps a series episode whatever page range or note follows it', () => {
+    expect(parseAdaptedEpisodes('Episode 12 (pp. 1-3) Episode 13 ( p. 4) Episode 14 (recap)'))
+      .toEqual([
+        12,
+        13,
+        14,
+      ]);
+  });
 });
 
 describe('stripFurigana', () => {

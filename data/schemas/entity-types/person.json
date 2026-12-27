@@ -3,6 +3,10 @@
   "id": "person",
   "schema_version": 1,
   "labels": { "en": "Person (real-world)", "fr": "Personne (réelle)" },
+  "plural_labels": {
+    "en": "People",
+    "fr": "Personnes"
+  },
   "url_segment": "people",
   "properties": [
     { "id": "name", "required": true, "historical": true, "localizable": true },

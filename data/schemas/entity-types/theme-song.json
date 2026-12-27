@@ -3,6 +3,10 @@
   "id": "theme-song",
   "schema_version": 1,
   "labels": { "en": "Theme song", "fr": "Générique" },
+  "plural_labels": {
+    "en": "Theme songs",
+    "fr": "Génériques"
+  },
   "url_segment": "theme-songs",
   "properties": [
     { "id": "name", "required": true, "historical": true, "localizable": true },

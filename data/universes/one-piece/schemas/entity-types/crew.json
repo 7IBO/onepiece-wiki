@@ -6,6 +6,10 @@
     "en": "Crew",
     "fr": "Équipage"
   },
+  "plural_labels": {
+    "en": "Crews",
+    "fr": "Équipages"
+  },
   "url_segment": "crews",
   "properties": [
     {

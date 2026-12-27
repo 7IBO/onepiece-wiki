@@ -45,6 +45,13 @@ export const EntityTypeSchema = z.object({
    */
   short_labels: LocalizedLabel.optional(),
   /**
+   * Libelle au PLURIEL, pour nommer la rubrique : le titre d'une liste
+   * (« Personnages »), la colonne du site, la description d'une page.
+   * `labels` reste le singulier qui nomme UNE fiche. Absent → on retombe
+   * sur `labels` (ADR-141).
+   */
+  plural_labels: LocalizedLabel.optional(),
+  /**
    * Ce type a-t-il sa place dans le wiki PUBLIC (accueil, listes,
    * recherche) ? Defaut `true`.
    *

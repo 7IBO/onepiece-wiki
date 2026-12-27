@@ -3,6 +3,10 @@
   "id": "weapon",
   "schema_version": 1,
   "labels": { "en": "Weapon", "fr": "Arme" },
+  "plural_labels": {
+    "en": "Weapons",
+    "fr": "Armes"
+  },
   "url_segment": "weapons",
   "properties": [
     { "id": "name", "required": true, "historical": true, "localizable": true },

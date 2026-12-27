@@ -3,6 +3,10 @@
   "id": "anime-special",
   "schema_version": 1,
   "labels": { "en": "Anime special", "fr": "Spécial anime" },
+  "plural_labels": {
+    "en": "Anime specials",
+    "fr": "Épisodes spéciaux"
+  },
   "url_segment": "specials",
   "properties": [
     { "id": "title_key", "required": true, "historical": false, "localizable": true },

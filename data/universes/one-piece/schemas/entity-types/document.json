@@ -3,6 +3,10 @@
   "id": "document",
   "schema_version": 1,
   "labels": { "en": "In-universe document", "fr": "Document in-universe" },
+  "plural_labels": {
+    "en": "In-universe documents",
+    "fr": "Documents"
+  },
   "url_segment": "documents",
   "properties": [
     {
