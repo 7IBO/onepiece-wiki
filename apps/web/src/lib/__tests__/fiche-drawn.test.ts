@@ -38,10 +38,11 @@ describe.skipIf(!existsSync(resolveDbPath()))(
   'a page nothing dates, for a reader with no position',
   () => {
     test('opens with its undated facts, and says it is drawn before everything', async () => {
-      // The arc of Elbaph: no chapter, episode or dated page links to it yet.
-      const elbaph = await loadFiche('arcs', 'elbaph', nobody, null);
-      expect(elbaph?.view.kind).toBe('entity');
-      expect(elbaph?.drawnAt).toBe('undated');
+      // The Ame Ame no Mi, a fruit of a film: no chapter, episode or
+      // dated page links to it.
+      const fruit = await loadFiche('devil-fruits', 'ame-ame-no-mi', nobody, null);
+      expect(fruit?.view.kind).toBe('entity');
+      expect(fruit?.drawnAt).toBe('undated');
     });
 
     test('keeps its links to other pages nothing dates', async () => {
@@ -53,8 +54,8 @@ describe.skipIf(!existsSync(resolveDbPath()))(
     test('closes once a position short of the end is given', async () => {
       const at = { manga: 1100, anime: 1100 };
       const reader: Reader = { ...nobody, cursor: at, gate: at, positioned: true };
-      const elbaph = await loadFiche('arcs', 'elbaph', reader, null);
-      expect(elbaph?.view.kind === 'gated' ? elbaph.view.undated : null).toBe(true);
+      const fruit = await loadFiche('devil-fruits', 'ame-ame-no-mi', reader, null);
+      expect(fruit?.view.kind === 'gated' ? fruit.view.undated : null).toBe(true);
     });
   },
 );

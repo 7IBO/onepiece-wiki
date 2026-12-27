@@ -11,7 +11,12 @@
       "value_key": "anime-episode.1059.title"
     }
   },
-  "relations": [],
+  "relations": [
+    {
+      "type": "part-of-arc",
+      "target": "arc:wano-country"
+    }
+  ],
   "slug_history": [
     "episode-1059"
   ]

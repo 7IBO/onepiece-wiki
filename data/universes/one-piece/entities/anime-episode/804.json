@@ -11,7 +11,12 @@
       "value_key": "anime-episode.804.title"
     }
   },
-  "relations": [],
+  "relations": [
+    {
+      "type": "part-of-arc",
+      "target": "arc:whole-cake-island"
+    }
+  ],
   "slug_history": [
     "episode-804"
   ]

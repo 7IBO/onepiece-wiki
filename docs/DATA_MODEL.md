@@ -338,6 +338,12 @@ self-documenting and queryable.
 in-universe occurrences). They are the primary navigation axis for users, as
 on Fandom. Events occur within arcs; arcs belong to sagas.
 
+An arc carries no date of its own: it opens at the first chapter or
+episode that links it (ADR-122). A relation type marked `adaptation`
+(`adapted-by`) says its target adapts its source into another medium,
+so an arc both media hold opens in the original, at its first chapter
+rather than its first episode (ADR-144).
+
 ### Canon scope
 
 Every source declares its canon scope (`manga`, `anime`, `anime_filler`,

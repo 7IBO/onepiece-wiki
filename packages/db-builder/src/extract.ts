@@ -191,41 +191,20 @@ function isNumberedSource(id: string): boolean {
 }
 
 /**
- * L'ancre anti-spoil d'un CONTENEUR, dérivée de ce qu'il contient.
- *
- * Le problème mesuré : 46 arcs sur 50 n'avaient pas de
- * `first_appearance_source`, parce que cette valeur vient des axes
- * `since` portés par l'entité elle-même — et un arc n'en porte aucun.
- * Un arc sans ancre s'affiche ENTIÈREMENT à n'importe quel curseur :
- * la page `arc/wano-country` déballait ses 149 chapitres à un lecteur
- * au chapitre 100. C'est la promesse centrale du produit qui fuyait.
- *
- * La règle, et elle ne nomme aucun type ni aucune relation : **une
- * entité sans ancre, vers laquelle pointent des arêtes venant de
- * sources ORDINALES, s'ouvre à la plus petite d'entre elles.** Un arc
- * s'ouvre à son premier chapitre, un volume au sien, une saga au
- * premier chapitre de ses arcs.
- *
- * Deux garde-fous :
- *
- * - on ne dérive QUE pour les types non ordinaux. Un épisode est
- *   lui-même une source : il se ferme sur son propre id, sur SON axe.
- *   Lui ajouter l'ancre du chapitre qu'il adapte lui imposerait en
- *   plus le curseur manga, ce qui changerait le comportement de 1145
- *   épisodes sans que personne l'ait demandé ;
- * - on ne dérive QUE si l'ancre est absente. Une valeur écrite à la
- *   main reste la vérité — et sur les 4 arcs qui en portaient une, la
- *   dérivation retombe exactement dessus, ce qui la valide au lieu de
- *   la contredire.
- *
- * 17 arcs n'ont encore aucun chapitre connu : ils restent sans ancre,
- * ce qui est honnête — un conteneur dont on ignore le contenu n'a rien
- * sur quoi se fermer.
+ * The spoiler anchor of a page with no date of its own (an arc, a
+ * character no `since` dates), derived from what links it (ADR-122):
+ * the smallest numbered unit pointing at it. Without it an arc showed
+ * whole at any position. A numbered page (an episode, a volume) is never given one,
+ * since it closes on its own id and axis, and an anchor written by hand
+ * stays the truth. A page nothing numbered links stays without one: a
+ * container whose content is unknown has nothing to close on.
  */
 function deriveContainerAnchors(
   rows: readonly EntityRow[],
   relations: readonly RelationRow[],
+  catalogue: ValidatedCatalogue,
 ): void {
+  const originals = originalsByAdaptation(catalogue);
   const byId = new Map(rows.map((row) => [row.id, row]));
   // Par CONTENEUR puis par TYPE de source : « le plus petit » n'a de
   // sens qu'à l'intérieur d'un même axe. Comparer `anime-episode:92` à
@@ -257,26 +236,56 @@ function deriveContainerAnchors(
     if (isNumberedSource(row.id)) continue;
     const candidates = perType.get(row.id);
     if (candidates === undefined || candidates.size === 0) continue;
-    // Plusieurs médias décrivent le même conteneur — 26 arcs sur 44
-    // portent à la fois des chapitres et des épisodes. On retient
-    // celui qui fournit LE PLUS d'arêtes : c'est le média dans lequel
-    // ce conteneur est le mieux documenté, et une ancre tirée d'un
-    // index partiel vaut moins qu'une ancre tirée d'un index complet.
-    // Départage par id de type, pour que la construction reste
-    // déterministe.
-    let best: { id: string; ordinal: number; count: number; } | null = null;
-    let bestType = '';
-    for (const [sourceType, candidate] of candidates) {
-      if (
-        best === null || candidate.count > best.count
-        || (candidate.count === best.count && sourceType < bestType)
-      ) {
-        best = candidate;
-        bestType = sourceType;
-      }
-    }
+    // Several media describe the same container (an arc has chapters
+    // and episodes). An adaptation gives way to its original: a reader
+    // of the original never reaches the adaptation's numbers (ADR-144).
+    // Only a direct adaptation counts; a type adapting itself, or two
+    // adapting each other, decide nothing, and if every candidate still
+    // adapts another all of them stay, so the flag never takes an anchor
+    // away. Between the rest, the most edges win, then the type id.
+    const types = [...candidates.keys()];
+    const adapts = (from: string, to: string): boolean =>
+      originals.get(from)?.has(to) === true && originals.get(to)?.has(from) !== true;
+    const originalsOnly = [...candidates].filter(([sourceType]) =>
+      !types.some((type) => adapts(sourceType, type))
+    );
+    const best = mostEdges(originalsOnly.length > 0 ? originalsOnly : [...candidates]);
     if (best !== null) row.first_appearance_source = best.id;
   }
+}
+
+function mostEdges(
+  candidates: readonly (readonly [string, { id: string; count: number; }])[],
+): { id: string; count: number; } | null {
+  let best: { id: string; count: number; } | null = null;
+  let bestType = '';
+  for (const [sourceType, candidate] of candidates) {
+    if (
+      best === null || candidate.count > best.count
+      || (candidate.count === best.count && sourceType < bestType)
+    ) {
+      best = candidate;
+      bestType = sourceType;
+    }
+  }
+  return best;
+}
+
+/**
+ * For each type of source, the types it adapts, read off the relation
+ * types the schema marks `adaptation` (an episode adapts a chapter).
+ */
+function originalsByAdaptation(catalogue: ValidatedCatalogue): Map<string, Set<string>> {
+  const out = new Map<string, Set<string>>();
+  for (const relation of catalogue.relationTypes.values()) {
+    if (!relation.adaptation) continue;
+    for (const to of relation.valid_to_types) {
+      const set = out.get(to) ?? new Set<string>();
+      for (const from of relation.valid_from_types) set.add(from);
+      out.set(to, set);
+    }
+  }
+  return out;
 }
 
 function extractEntityRow(entity: LoadedEntity): EntityRow {
@@ -495,7 +504,7 @@ export function extract(
   // Derived: a container's anti-spoiler anchor comes from what it
   // CONTAINS. Runs before the canon-scope pass, which reads the anchor
   // this one may have just written.
-  deriveContainerAnchors(out.entities, out.relations);
+  deriveContainerAnchors(out.entities, out.relations, catalogue);
 
   // Derived: an entity's primary canon scope is the canon_scope declared
   // by the source where it first appears. Resolved here because it needs

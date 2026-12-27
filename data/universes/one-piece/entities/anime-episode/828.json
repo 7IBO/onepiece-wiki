@@ -13,6 +13,10 @@
   },
   "relations": [
     {
+      "type": "part-of-arc",
+      "target": "arc:whole-cake-island"
+    },
+    {
       "type": "features",
       "target": "character:carrot"
     },

@@ -850,9 +850,10 @@ les maquettes `design/v2`.
 `entities.first_appearance_source` est mono-valuée, alors qu'un
 conteneur existe dans plusieurs médias : 26 arcs sur 44 portent à la
 fois des chapitres et des épisodes, et « s'ouvre au chapitre 155 ET à
-l'épisode 92 » ne peut pas s'écrire aujourd'hui. ADR-122 retient le
-média le mieux documenté, ce qui est un choix par défaut, pas la
-vérité.
+l'épisode 92 » ne peut pas s'écrire aujourd'hui. ADR-144 retient
+l'original quand un média adapte l'autre (le chapitre plutôt que
+l'épisode), et le média le mieux documenté sinon (ADR-122) : un choix
+par défaut, pas la vérité.
 
 `search_gates` a déjà la bonne forme : `(doc_id, source_type, ordinal)`,
 plusieurs lignes par document, et la recherche filtre déjà « visible

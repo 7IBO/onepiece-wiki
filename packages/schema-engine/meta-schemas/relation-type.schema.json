@@ -149,6 +149,10 @@
       "type": "boolean",
       "default": false
     },
+    "adaptation": {
+      "type": "boolean",
+      "default": false
+    },
     "ui_hint": {
       "type": "object",
       "properties": {

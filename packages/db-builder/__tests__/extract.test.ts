@@ -5,7 +5,7 @@
  * arrive with the Phase 3.5 ingest). The logic must be correct before
  * the data lands, so it is proven here against fabricated fixtures.
  */
-import type { LoadedEntity, ValidatedCatalogue } from '@onepiece-wiki/schema-engine';
+import type { LoadedEntity, RelationType, ValidatedCatalogue } from '@onepiece-wiki/schema-engine';
 import { describe, expect, it } from 'bun:test';
 import { extract } from '../src/extract.ts';
 
@@ -86,6 +86,121 @@ describe('extract — derived fields', () => {
     // first_appearance_source points at manga-chapter:999, which is not in
     // the map, so the scope cannot be resolved and stays null.
     expect(row?.primary_canon_scope).toBeNull();
+  });
+});
+
+describe('extract — the anchor of a page met in two media (ADR-144)', () => {
+  const adaptedBy: RelationType = {
+    id: 'adapted-by',
+    schema_version: 1,
+    labels: {
+      en: { active: 'Adapted by', inverse: 'Adapts' },
+      fr: { active: 'Adapté par', inverse: 'Adapte' },
+    },
+    valid_from_types: ['manga-chapter'],
+    valid_to_types: ['anime-episode'],
+    qualifiers: [],
+    allow_multiple_concurrent: true,
+    inverse_inferred: true,
+    historical: false,
+    marks_appearance: false,
+    adaptation: true,
+  };
+  const withAdaptation: ValidatedCatalogue = {
+    ...emptyCatalogue,
+    relationTypes: new Map([['adapted-by', adaptedBy]]),
+  };
+  // Two chapters and three episodes hold the arc: the anime has more edges.
+  const unit = (id: string, type: string): LoadedEntity =>
+    loaded(id, type, {
+      slug: id.slice(id.indexOf(':') + 1),
+      schema_version: 1,
+      properties: {},
+      relations: [{ type: 'part-of-arc', target: 'arc:test' }],
+    });
+  const arc = loaded('arc:test', 'arc', { slug: 'test', schema_version: 1, properties: {} });
+  const entities = toMap([
+    arc,
+    unit('manga-chapter:12', 'manga-chapter'),
+    unit('manga-chapter:13', 'manga-chapter'),
+    unit('anime-episode:8', 'anime-episode'),
+    unit('anime-episode:9', 'anime-episode'),
+    unit('anime-episode:10', 'anime-episode'),
+  ]);
+  const anchor = (catalogue: ValidatedCatalogue): string | null | undefined =>
+    extract(entities, catalogue).entities.find((row) => row.id === 'arc:test')
+      ?.first_appearance_source;
+
+  it('takes the original over its adaptation, whatever their counts', () => {
+    expect(anchor(withAdaptation)).toBe('manga-chapter:12');
+  });
+
+  it('takes the medium with the most edges when none adapts the other', () => {
+    expect(anchor(emptyCatalogue)).toBe('anime-episode:8');
+  });
+
+  it('keeps the adaptation when the page has nothing in the original', () => {
+    const animeOnly = toMap([
+      arc,
+      unit('anime-episode:747', 'anime-episode'),
+      unit('anime-episode:748', 'anime-episode'),
+    ]);
+    const row = extract(animeOnly, withAdaptation).entities.find((r) => r.id === 'arc:test');
+    expect(row?.first_appearance_source).toBe('anime-episode:747');
+  });
+
+  it('keeps an anchor when a type adapts itself or two types adapt each other', () => {
+    const both = ['manga-chapter', 'anime-episode'];
+    const cyclic: ValidatedCatalogue = {
+      ...emptyCatalogue,
+      relationTypes: new Map([['adapted-by', {
+        ...adaptedBy,
+        valid_from_types: both,
+        valid_to_types: both,
+      }]]),
+    };
+    expect(anchor(cyclic)).toBe('anime-episode:8');
+  });
+
+  it('lets neither a self-adaptation nor a mutual one hand the page to a third medium', () => {
+    const from = ['manga-chapter', 'anime-episode'];
+    const catalogueWith = (to: string[]): ValidatedCatalogue => ({
+      ...emptyCatalogue,
+      relationTypes: new Map([['adapted-by', {
+        ...adaptedBy,
+        valid_from_types: from,
+        valid_to_types: to,
+      }]]),
+    });
+    const episodes = [8, 9, 10].map((n) => unit(`anime-episode:${n}`, 'anime-episode'));
+    const chapters = [12, 13, 14].map((n) => unit(`manga-chapter:${n}`, 'manga-chapter'));
+    const first = (
+      list: LoadedEntity[],
+      catalogue: ValidatedCatalogue,
+    ): string | null | undefined =>
+      extract(toMap([arc, unit('volume:4', 'volume'), ...list]), catalogue).entities
+        .find((row) => row.id === 'arc:test')?.first_appearance_source;
+    // The episode adapts itself: that alone does not drop it for the volume.
+    expect(first(episodes, catalogueWith(['anime-episode']))).toBe('anime-episode:8');
+    // Chapter and episode adapt each other: the count decides between them.
+    expect(first([...chapters, ...episodes], catalogueWith(from))).toBe('anime-episode:8');
+    // Three media adapting one another in a ring: all stay, the count decides.
+    const ring: ValidatedCatalogue = {
+      ...emptyCatalogue,
+      relationTypes: new Map(
+        [['manga-chapter', 'anime-episode'], ['anime-episode', 'volume'], [
+          'volume',
+          'manga-chapter',
+        ]].map((
+          [source, target],
+        ) => [`${source}-to-${target}`, {
+          ...adaptedBy,
+          valid_from_types: [source],
+          valid_to_types: [target],
+        }]),
+      ),
+    };
+    expect(first([...chapters, ...episodes], ring)).toBe('anime-episode:8');
   });
 });
 
