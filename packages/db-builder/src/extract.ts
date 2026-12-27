@@ -191,35 +191,13 @@ function isNumberedSource(id: string): boolean {
 }
 
 /**
- * L'ancre anti-spoil d'un CONTENEUR, dérivée de ce qu'il contient.
- *
- * Le problème mesuré : 46 arcs sur 50 n'avaient pas de
- * `first_appearance_source`, parce que cette valeur vient des axes
- * `since` portés par l'entité elle-même — et un arc n'en porte aucun.
- * Un arc sans ancre s'affiche ENTIÈREMENT à n'importe quel curseur :
- * la page `arc/wano-country` déballait ses 149 chapitres à un lecteur
- * au chapitre 100. C'est la promesse centrale du produit qui fuyait.
- *
- * La règle, et elle ne nomme aucun type ni aucune relation : **une
- * entité sans ancre, vers laquelle pointent des arêtes venant de
- * sources ORDINALES, s'ouvre à la plus petite d'entre elles.** Un arc
- * s'ouvre à son premier chapitre, un volume au sien, une saga au
- * premier chapitre de ses arcs.
- *
- * Deux garde-fous :
- *
- * - on ne dérive QUE pour les types non ordinaux. Un épisode est
- *   lui-même une source : il se ferme sur son propre id, sur SON axe.
- *   Lui ajouter l'ancre du chapitre qu'il adapte lui imposerait en
- *   plus le curseur manga, ce qui changerait le comportement de 1145
- *   épisodes sans que personne l'ait demandé ;
- * - on ne dérive QUE si l'ancre est absente. Une valeur écrite à la
- *   main reste la vérité — et sur les 4 arcs qui en portaient une, la
- *   dérivation retombe exactement dessus, ce qui la valide au lieu de
- *   la contredire.
- *
- * An arc with no known chapter or episode stays without an anchor:
- * a container whose content is unknown has nothing to close on.
+ * The spoiler anchor of a page with no date of its own (an arc, a crew a
+ * chapter names), derived from what links it (ADR-122): the smallest
+ * numbered unit pointing at it. Without it an arc showed whole at any
+ * position. A numbered page (an episode, a volume) is never given one,
+ * since it closes on its own id and axis, and an anchor written by hand
+ * stays the truth. A page nothing numbered links stays without one: a
+ * container whose content is unknown has nothing to close on.
  */
 function deriveContainerAnchors(
   rows: readonly EntityRow[],
@@ -261,16 +239,16 @@ function deriveContainerAnchors(
     // Several media describe the same container (an arc has chapters
     // and episodes). An adaptation gives way to its original: a reader
     // of the original never reaches the adaptation's numbers (ADR-144).
-    // Only a direct adaptation counts, and a schema where every candidate
-    // adapts another (a cycle) falls back to all of them, so a page never
-    // loses its anchor to the flag. Between the rest, the most edges win,
-    // then the type id, so the build stays deterministic.
+    // Only a direct adaptation counts; a type adapting itself, or two
+    // adapting each other, decide nothing, and if every candidate still
+    // adapts another all of them stay, so the flag never takes an anchor
+    // away. Between the rest, the most edges win, then the type id.
     const types = [...candidates.keys()];
-    const originalsOnly = [...candidates].filter(([sourceType]) => {
-      const adapted = originals.get(sourceType);
-      return adapted === undefined
-        || !types.some((type) => type !== sourceType && adapted.has(type));
-    });
+    const adapts = (from: string, to: string): boolean =>
+      originals.get(from)?.has(to) === true && originals.get(to)?.has(from) !== true;
+    const originalsOnly = [...candidates].filter(([sourceType]) =>
+      !types.some((type) => adapts(sourceType, type))
+    );
     const best = mostEdges(originalsOnly.length > 0 ? originalsOnly : [...candidates]);
     if (best !== null) row.first_appearance_source = best.id;
   }

@@ -8843,9 +8843,10 @@ Chesskipper) already had that fault on main.
 `adaptation` flag; `adapted-by` carries it. When a page with no date of
 its own is linked from several media and one adapts another, the
 adaptation is dropped before the count rule runs. Only a direct
-adaptation counts, and a schema where every candidate adapts another
-falls back to the count rule, so the flag never leaves a page without
-an anchor. Settled on 27/12, Thibault can reopen it.
+adaptation counts; a type adapting itself, or two adapting each other,
+decide nothing, and if every candidate still adapts another (a ring),
+all of them stay, so the flag never takes an anchor away. Settled on
+27/12, Thibault can reopen it.
 
 **Rationale.** It is the rule the site already follows (`entryFor`: the
 manga whenever a chapter is linked, since an anime reader is gated on
@@ -8861,14 +8862,15 @@ alone holds (a filler arc) keeps its episode.
   Retrieval, Cidre Guild, Marine Rookie, Silver Mine and Uta's Past at
   their first episode. 268 pages of the story stay undated (274
   before): the six arcs that had no anchor now have one.
-- A reader who gave only an episode meets these pages a little after
-  their first episode, at the one whose chapters reach the anchor
+- A reader who gave only an episode meets four of these pages a little
+  after their first episode, at the one whose chapters reach the anchor
   (`mangaReachedAt` counts the middle of an episode's chapters): Elbaph
-  at episode 1157, one after its first; Chesskipper at 284, where main
-  showed him at 278. A reader who gave both a chapter and an episode is
-  gated on the chapter alone, so one at chapter 95 and episode 53 no
-  longer meets Loguetown. Both err on the side of hiding; the anchor on
-  two axes that ADR-122 parked in `IDEAS.md` is what would fix them.
+  one episode late, Bushon two, Chesskipper six, Charlotte Cornstarch
+  seven. A reader who gave both a chapter and an episode is gated on the
+  chapter alone, so one at chapter 95 and episode 53 no longer meets
+  Loguetown. Neither shows a page before the reader has met it; the
+  anchor on two axes that ADR-122 parked in `IDEAS.md` would close the
+  gap.
 - Three characters keep an episode as their first appearance although a
   chapter shows them first (Alice, ch. 487; Baburu, ch. 690; Bogard,
   ch. 92, all on a cover): they carry their own `since`, which the rule

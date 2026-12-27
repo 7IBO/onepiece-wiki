@@ -161,6 +161,47 @@ describe('extract — the anchor of a page met in two media (ADR-144)', () => {
     };
     expect(anchor(cyclic)).toBe('anime-episode:8');
   });
+
+  it('lets neither a self-adaptation nor a mutual one hand the page to a third medium', () => {
+    const from = ['manga-chapter', 'anime-episode'];
+    const catalogueWith = (to: string[]): ValidatedCatalogue => ({
+      ...emptyCatalogue,
+      relationTypes: new Map([['adapted-by', {
+        ...adaptedBy,
+        valid_from_types: from,
+        valid_to_types: to,
+      }]]),
+    });
+    const episodes = [8, 9, 10].map((n) => unit(`anime-episode:${n}`, 'anime-episode'));
+    const chapters = [12, 13, 14].map((n) => unit(`manga-chapter:${n}`, 'manga-chapter'));
+    const first = (
+      list: LoadedEntity[],
+      catalogue: ValidatedCatalogue,
+    ): string | null | undefined =>
+      extract(toMap([arc, unit('volume:4', 'volume'), ...list]), catalogue).entities
+        .find((row) => row.id === 'arc:test')?.first_appearance_source;
+    // The episode adapts itself: that alone does not drop it for the volume.
+    expect(first(episodes, catalogueWith(['anime-episode']))).toBe('anime-episode:8');
+    // Chapter and episode adapt each other: the count decides between them.
+    expect(first([...chapters, ...episodes], catalogueWith(from))).toBe('anime-episode:8');
+    // Three media adapting one another in a ring: all stay, the count decides.
+    const ring: ValidatedCatalogue = {
+      ...emptyCatalogue,
+      relationTypes: new Map(
+        [['manga-chapter', 'anime-episode'], ['anime-episode', 'volume'], [
+          'volume',
+          'manga-chapter',
+        ]].map((
+          [source, target],
+        ) => [`${source}-to-${target}`, {
+          ...adaptedBy,
+          valid_from_types: [source],
+          valid_to_types: [target],
+        }]),
+      ),
+    };
+    expect(first([...chapters, ...episodes], ring)).toBe('anime-episode:8');
+  });
 });
 
 describe('extract — relation base qualifiers (ADR-037)', () => {
