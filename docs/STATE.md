@@ -15,8 +15,27 @@ this file is the current status + the open threads.
 > consciemment, pas à les interdire. Casser + migrer le corpus d'un
 > coup est le mode normal.
 
-**Last updated**: 2026-12-27 (étape 2 commencée : l'encadré de chaque
-type de fiche)
+**Last updated**: 2026-12-27 (étape 2 : « J'ai lu ce chapitre », après
+l'encadré de chaque type de fiche)
+
+## 2026-12-27 : « J'ai lu ce chapitre » (étape 2, deuxième PR)
+
+- Sur un chapitre ou un épisode que le lecteur n'a pas atteint (sans
+  position, ou au-delà de la sienne), le premier bouton de la barre est
+  « J'ai lu ce chapitre » (« J'ai vu cet épisode ») ; sur le chapitre où
+  il en est, le « Suivant » caché devient « J'ai lu le chapitre suivant »,
+  qui avance d'un et ouvre la page (`src/lib/read-mark.ts`, `WEB_APP.md`).
+- La première apparition donne chapitre et épisode côte à côte quand les
+  liens d'apparition de la fiche tiennent l'autre (309 fiches le
+  27/12) ; jamais déduite de l'adaptation, qui peut être loin (le
+  chapitre 1 est adapté par l'épisode 4). Sans position, une telle fiche
+  est dessinée à ses deux débuts, et sa barre les nomme. Les dates des
+  valeurs gardent leur seule source : pour l'import complet, une date
+  par axe.
+- L'accueil ne calcule plus les rubriques, que sa page ne lisait pas.
+  `MONITORING.md` et `DEPLOYMENT.md` disent que le site tourne sous Node.
+- Reste de l'étape 2 : les liens qui gardent `?scope=`, la chronologie et
+  le graphe, puis les restes des relectures de l'étape 1.
 
 ## 2026-12-27 : l'encadré de chaque type (étape 2, première PR)
 
@@ -37,8 +56,6 @@ type de fiche)
   les voit pas ; Elbaph n'est rattaché à aucune saga ; les épisodes de
   Wano n'ont pas d'arc ; neuf chapitres n'ont pour titre français que
   « Chapitre N » (96, 432, 550, 574, 585, 731, 1043, 1044, 1053).
-- Reste de l'étape 2 : « J'ai lu ce chapitre », les liens qui gardent
-  la position, la chronologie et le graphe.
 
 ## 2026-12-26 : la refonte devient visible (étape 1)
 

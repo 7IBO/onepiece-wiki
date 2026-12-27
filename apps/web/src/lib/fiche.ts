@@ -3,7 +3,10 @@
  * page as at its first sight (`firstSightOf`; settled on 26/12, ADR-141,
  * Thibault can reopen it): an empty position would otherwise show every
  * fact up to the last chapter, the opposite of what the site promises.
- * Home, lists and search keep showing everything until a position is set.
+ * A page that also debuts in the other medium stands at both debuts
+ * (settled on 27/12): its first appearance then names the chapter and
+ * the episode. Home, lists and search keep showing everything until a
+ * position is set.
  */
 import type { AxisPoint, ProgressCursor } from '../../server/progress';
 import { cursorAtPoint } from '../../server/progress';
@@ -18,6 +21,8 @@ export type FicheLoad = {
    * an episode, or 'undated' when only its undated facts are shown.
    */
   readonly drawnAt: AxisPoint | 'undated' | null;
+  /** Its debut in the other medium, where it is drawn too; null when it has none. */
+  readonly drawnBesides: AxisPoint | null;
   /** True when the reader has no position: the page says so and offers one. */
   readonly unpositioned: boolean;
 };
@@ -33,14 +38,21 @@ export async function loadFiche(
 ): Promise<FicheLoad | null> {
   if (reader.positioned) {
     const view = await buildEntityView(type, slug, reader.locale, reader.gate, scope);
-    return view === null ? null : { view, drawnAt: null, unpositioned: false };
+    return view === null ? null : { view, drawnAt: null, drawnBesides: null, unpositioned: false };
   }
   const sight = await firstSightOf(type, slug);
+  const besides = sight === null || sight === 'undated' ? null : sight.besides;
   const at = sight === null
     ? reader.gate
     : sight === 'undated'
     ? BEFORE_EVERYTHING
-    : gateFor(cursorAtPoint(sight));
+    : atBoth(gateFor(cursorAtPoint(sight)), besides);
   const view = await buildEntityView(type, slug, reader.locale, at, scope);
-  return view === null ? null : { view, drawnAt: sight, unpositioned: true };
+  return view === null ? null : { view, drawnAt: sight, drawnBesides: besides, unpositioned: true };
+}
+
+/** The gate at a first sight, moved on to the debut in the other medium; never back. */
+function atBoth(gate: ProgressCursor, besides: AxisPoint | null): ProgressCursor {
+  if (besides === null) return gate;
+  return { ...gate, [besides.axis]: Math.max(gate[besides.axis] ?? 0, besides.n) };
 }

@@ -17,6 +17,7 @@ import { loadFiche } from '../../lib/fiche';
 import { type FicheTab, ficheTabs, findTab, tabFallback } from '../../lib/fiche-tabs';
 import { pageHeading } from '../../lib/heading';
 import { buildNav } from '../../lib/nav';
+import { readHere } from '../../lib/read-mark';
 import { readReader } from '../../lib/reader';
 import { SCOPE_PATTERN } from '../../lib/scope';
 import { canonicalUrl, pageMetadata, sectionDescription } from '../../lib/seo';
@@ -106,8 +107,12 @@ function Tabs({ view, tabs, current, locale }: {
   );
 }
 
-/** Up to where a page is shown to a reader who has given no position. */
-function drawnLead(drawnAt: AxisPoint, locale: Locale): string {
+/** Up to where a page is shown to a reader who has given no position: in one medium, or in both. */
+function drawnLead(drawnAt: AxisPoint, besides: AxisPoint | null, locale: Locale): string {
+  if (besides !== null) {
+    const [chapter, episode] = drawnAt.axis === 'manga' ? [drawnAt, besides] : [besides, drawnAt];
+    return tf(locale, 'firstSightBoth', { ch: chapter.n, ep: episode.n });
+  }
   return tf(locale, drawnAt.axis === 'manga' ? 'firstSightChapter' : 'firstSightEpisode', {
     n: drawnAt.n,
   });
@@ -121,7 +126,7 @@ export async function Fiche({ params, section, search }: {
   const scope = scopeOf(search);
   const loaded = await load(params.type, params.slug, scope);
   if (loaded === null) notFound();
-  const { view, reader, drawnAt, unpositioned } = loaded;
+  const { view, reader, drawnAt, drawnBesides, unpositioned } = loaded;
   const { locale } = reader;
   // A type named by its id (`/character/…`) or an old slug answers at its canonical address.
   if (params.type !== view.urlSegment || params.slug !== view.slug) {
@@ -165,6 +170,8 @@ export async function Fiche({ params, section, search }: {
           lead={t(locale, 'gatedTitle')}
           more={tf(locale, 'gatedLead', { name: view.name })}
           extent={reader.extent}
+          position={reader.cursor}
+          mark={readHere(view.type, view.number, reader.cursor)}
         />
       </>
     );
@@ -188,9 +195,11 @@ export async function Fiche({ params, section, search }: {
         ? (
           <PosBar
             locale={locale}
-            lead={drawnLead(drawnAt, locale)}
+            lead={drawnLead(drawnAt, drawnBesides, locale)}
             more={t(locale, 'firstSightMore')}
             extent={reader.extent}
+            position={reader.cursor}
+            mark={readHere(view.type, view.sequence?.number ?? null, reader.cursor)}
           />
         )
         : null}
@@ -199,7 +208,7 @@ export async function Fiche({ params, section, search }: {
         {overview ? <Infobox view={view} locale={locale} /> : null}
         <article className='body'>
           {overview
-            ? <Overview view={view} locale={locale} tabs={tabs} />
+            ? <Overview view={view} locale={locale} tabs={tabs} position={reader.cursor} />
             : <TabBody view={view} locale={locale} tab={tab} />}
         </article>
       </div>

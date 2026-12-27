@@ -45,7 +45,7 @@ export function HomeActions({ locale, cursor, extent, axis }: Props): ReactEleme
             type='button'
             onClick={() => save({ ...cursor, [axis]: (at ?? 0) + 1 })}
           >
-            {t(locale, axis === 'manga' ? 'homeNextChapter' : 'homeNextEpisode')}
+            {t(locale, axis === 'manga' ? 'readNextChapter' : 'readNextEpisode')}
           </button>
         )
         : null}

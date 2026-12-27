@@ -161,3 +161,23 @@ export function isEntityIdVisible(id: string, cursor: ProgressCursor): boolean {
   const row = db.getEntityById(id);
   return row === null || isEntityVisible(row, cursor);
 }
+
+/**
+ * Where a page first shows on another axis than `axis`: the earliest
+ * chapter or episode among its own appearance links (the inferred
+ * edges to one). A page drawn without a position stands at its debut in
+ * both media, so its first appearance can name the chapter and the
+ * episode (WEB_APP.md, « The box »). Null for a chapter or an episode,
+ * whose links to the other axis are its adaptation, not a debut.
+ */
+export function debutBesides(id: string, axis: keyof ProgressCursor): AxisPoint | null {
+  if (axisPointOf(id) !== null) return null;
+  let best: AxisPoint | null = null;
+  for (const edge of db.listRelationsFrom(id)) {
+    if (!edge.is_inferred) continue;
+    const point = axisPointOf(edge.target_entity_id);
+    if (point === null || point.axis === axis) continue;
+    if (best === null || (point.axis === best.axis && point.n < best.n)) best = point;
+  }
+  return best;
+}

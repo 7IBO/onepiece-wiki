@@ -275,10 +275,11 @@ a[aria-current] .cnt { color: var(--color-fg); }
 
 /* Pager between neighbours */
 .pager { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-top: 64px; }
-.pager a { display: block; padding: 16px; border-radius: var(--radius-lg); background: var(--color-bg-2); transition: background-color var(--t1) var(--ease-out); }
-.pager a:hover { background: var(--color-hover); }
+.pager a, .pager button { display: block; padding: 16px; border-radius: var(--radius-lg); background: var(--color-bg-2); transition: background-color var(--t1) var(--ease-out); }
+.pager button { width: 100%; border: 0; font: inherit; color: inherit; cursor: pointer; }
+.pager a:hover, .pager button:hover { background: var(--color-hover); }
 .pager small { display: block; font-size: 13px; color: var(--color-fg-3); }
-.pager a > span { display: block; font-weight: 500; text-wrap: balance; }
+.pager a > span, .pager button > span { display: block; font-weight: 500; text-wrap: balance; }
 .pager .next { grid-column: 2; text-align: right; }
 
 /* Sources under an article */

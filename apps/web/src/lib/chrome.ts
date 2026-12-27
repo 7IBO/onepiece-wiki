@@ -96,6 +96,10 @@ const STRINGS = {
     en: 'This page stops at episode {n}.',
     fr: 'Cette fiche s’arrête à l’épisode {n}.',
   },
+  firstSightBoth: {
+    en: 'This page stops at chapter {ch} and episode {ep}.',
+    fr: 'Cette fiche s’arrête au chapitre {ch} et à l’épisode {ep}.',
+  },
   firstSightMore: {
     en: 'Say where you are: the page will show everything up to there, nothing after.',
     fr: 'Dis où tu en es : la fiche montrera tout jusque-là, rien après.',
@@ -155,8 +159,10 @@ const STRINGS = {
     en: 'The whole wiki stops there: nothing that follows is sent to your browser.',
     fr: 'Tout le wiki s’arrête là : rien de ce qui suit n’est envoyé à ton navigateur.',
   },
-  homeNextChapter: { en: 'I read the next chapter', fr: 'J’ai lu le chapitre suivant' },
-  homeNextEpisode: { en: 'I saw the next episode', fr: 'J’ai vu l’épisode suivant' },
+  readNextChapter: { en: 'I read the next chapter', fr: 'J’ai lu le chapitre suivant' },
+  readNextEpisode: { en: 'I saw the next episode', fr: 'J’ai vu l’épisode suivant' },
+  readThisChapter: { en: 'I read this chapter', fr: 'J’ai lu ce chapitre' },
+  readThisEpisode: { en: 'I saw this episode', fr: 'J’ai vu cet épisode' },
   homeChange: { en: 'Change my position', fr: 'Changer de position' },
   roadAria: {
     en: 'Your road: {unit} {n}. What follows is not shown.',

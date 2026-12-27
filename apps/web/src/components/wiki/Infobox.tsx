@@ -12,6 +12,7 @@ import { dashboardEntityUrl } from '../../lib/dashboard';
 import { LIST_PREVIEW } from '../../lib/fiche-tabs';
 import { saidAbove } from '../../lib/heading';
 import { WORK_IMAGES_SHOWN } from '../../lib/images';
+import { firstElsewhere } from '../../lib/read-mark';
 import { countLabel, hrefOf, isNumbered, rankLabel, refLabel } from '../../lib/refs';
 import { Credit } from './Credit';
 import { Ref } from './Ref';
@@ -242,11 +243,21 @@ export function Infobox(
   factRows('tail');
   const first = view.firstAppearance;
   if (first !== null && !namedByFacts(view.facts).has(first.id)) {
+    const other = firstElsewhere(view.type, first.type, view.appearances);
     rows.push(
       <div key='first'>
         <dt>{t(locale, 'firstAppearance')}</dt>
         <dd>
-          <Link className='ln' href={hrefOf(first)}>{refLabel(first, locale)}</Link>
+          {other === null
+            ? <Link className='ln' href={hrefOf(first)}>{refLabel(first, locale)}</Link>
+            : (
+              // One line for the pair: the cell stacks its children.
+              <span className='span'>
+                <Link className='ln' href={hrefOf(first)}>{refLabel(first, locale)}</Link>
+                {' · '}
+                <Link className='ln' href={hrefOf(other)}>{refLabel(other, locale)}</Link>
+              </span>
+            )}
           {first.name === refLabel(first, locale)
             ? null
             : <span className='when'>{first.name}</span>}

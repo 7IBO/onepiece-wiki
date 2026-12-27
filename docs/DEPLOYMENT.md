@@ -38,7 +38,8 @@ accessible à personne (cf. `VISION.md` §1).
 
 Depuis ADR-141 (26/12), le site est une application Next.js : Next se
 construit et se sert sous Node, et `apps/web/vercel.json` ne déclare plus
-`bunVersion` (la clé reste celle du dashboard). La base se lit avec
+`bunVersion` ; le `vercel.json` de la racine, celui du dashboard, n'en
+déclare pas non plus : les deux applications tournent sous Node. La base se lit avec
 `node:sqlite`, sans option depuis Node 22.13, sans dépendance native ;
 le projet Vercel tourne en Node 24.x, épinglé dans le code par
 `engines.node` de `apps/web/package.json` (un réglage du tableau de bord

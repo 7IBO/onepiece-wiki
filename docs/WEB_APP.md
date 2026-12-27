@@ -62,7 +62,11 @@ sight (`firstSightOf`: the page itself for a chapter or an episode,
 else its first appearance, else the earliest chapter or episode it is
 dated by or linked to, else only its undated facts), with a bar that
 says up to where and invites the reader to say where they are
-(§ Pages and tabs). A page nothing dates (359 of 4050 on 26/12, one
+(§ Pages and tabs). A page that also debuts in the other medium is drawn
+at both debuts (`debutBesides`, `server/entry.ts`: the earliest chapter
+or episode among its own appearance links; never for a chapter or an
+episode, whose other medium is its adaptation), and the bar names both
+(« Cette fiche s’arrête au chapitre 1 et à l’épisode 1 »). A page nothing dates (359 of 4050 on 26/12, one
 of which hides a link at that point) reads the same at every position
 and has no bar.
 
@@ -118,6 +122,19 @@ number, the arc it falls in, « Je suis à jour » and « Oublier ma
 position ». The cookie is written in the browser and the page is
 rendered again on the server (`router.refresh()`), so nothing past the
 position ever reaches the browser.
+
+**Moving it from a chapter or an episode** (`src/lib/read-mark.ts`,
+settled on 27/12, Thibault can reopen it). On a chapter or an episode
+the reader has not reached (the page drawn without a position, or past
+theirs), the bar's first button is « J’ai lu ce chapitre » (« J’ai vu
+cet épisode »): it sets that axis to the page's number and keeps the
+other as the reader gave it; the second opens the sheet. On the page of
+the very chapter the reader is at, the pager's « Suivant », hidden
+because the next one lies past the position, becomes « J’ai lu le
+chapitre suivant » over « Chapitre 1044 »: its number and address, never
+its title (`SequenceView.beyond`). Both read the position the reader
+gave, not the gated one, so an anime watcher is never offered a
+chapter. The home keeps its own « J’ai lu le chapitre suivant ».
 
 ## Display names: one resolution, one gate
 
@@ -228,7 +245,13 @@ episodes (« du ch. 69 au ch. 95 », « 27 chapitres » under it) and the
 volumes they sit in; a saga the same spans, through its arcs; a volume
 the arcs of its chapters; a crew of more than eight members its size,
 after its captain. A first appearance a row already names is not
-repeated.
+repeated. A page's first appearance gives the chapter and the episode
+side by side (« ch. 551 · ép. 460 ») when the page's own appearance
+links hold the other one within the position (`firstElsewhere`,
+`src/lib/read-mark.ts`); never guessed from the chapter's adaptation,
+which can be far from the debut (chapter 1 is adapted by episode 4,
+and an anime debut can come first). The dates of values and links keep
+their one source until the import records a date per axis.
 
 A length is given only once the container is over at the reader's
 position: one of its type with a higher number has begun there (not only
