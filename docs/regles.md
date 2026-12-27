@@ -87,8 +87,6 @@ publication, a spend, a bulk deletion), still waits.
 
 - The Fandom sync is designed for a CI schedule (`docs/FANDOM_SYNC.md`),
   against the jobs rule; the choice is settled when it resumes.
-- `review-product` is still the socle's model, not yet rewritten with
-  this app's criteria.
 - Older docs (`docs/STATE.md`, `docs/DEPLOYMENT.md`, part of
   `docs/DESIGN_PLAN.md`) and older commits are in French; new ones are in
   English.

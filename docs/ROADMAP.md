@@ -1,23 +1,21 @@
 # Roadmap
 
-This is the sequential build order for the project. Each phase produces
-something runnable and testable. **Do not start phase N+1 until phase N is
-demonstrably working and reviewed.**
-
-Current phase is tracked at the top of this file. Update it as you progress.
-
-> **Current phase**: 4.3, Contribution surface expansion (entity creation + apparitions hub + mobile triage). 4.2 shipped end-to-end (admin PR flow verified on prod).
+> **Current work** (order settled on 2026-12-26, after the review of every
+> page of the site and the dashboard; Thibault can reopen it): the visible
+> redesign goes ahead of the remaining phases.
 >
-> **Post-4.3 execution order**: **re-sequenced by ADR-032**
-> (tooling-before-ingest): the dashboard/admin tooling lands first so
-> the 3.5 bulk ingest runs into mature triage/review tools. Order →
-> **W-F (UI-coherence foundation) → W-A (coherence linter) → W-B (admin
-> moderation queue + contributors, pulls 7.3 fwd) → W-C (schema/enum/
-> value editor, pulls 5 fwd) → W-E (availability links, ADR-028) → W-D
-> (media library + image UX)**, then resume **3.5 → 6 → 7 → 8 → 9+**.
-> The per-workstream breakdown is in `/docs/STATE.md` § "Active plan".
-> (Supersedes the ADR-027 ordering; phase specs below are unchanged,
-> only timing moves.)
+> 1. The whole public site on Next.js: done (ADR-141).
+> 2. Every entity type, the timeline and the graph: in progress.
+> 3. The atelier, which replaces the dashboard.
+> 4. The migration of review statuses and link dates, the daily Fandom
+>    sync, then the full import.
+>
+> `/docs/STATE.md` says where the current step stands. This order replaces
+> ADR-032's, the "Scheduling" lines of the phases below and the order of
+> work in `/docs/REFONTE.md` §4.
+
+The phases below are the original build order, kept as history and as the
+spec of what is not built yet.
 
 ## Phase 1: Foundations
 
