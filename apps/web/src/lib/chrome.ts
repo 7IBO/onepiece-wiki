@@ -248,6 +248,10 @@ const STRINGS = {
     en: '{name} comes later than where you are. Move your position forward to open this page.',
     fr: '{name} arrive plus loin que ta position. Avance ta position pour ouvrir cette fiche.',
   },
+  gatedNoAnime: {
+    en: 'You have not said which episode you are at. Say it to open this page.',
+    fr: 'Tu n’as pas dit à quel épisode tu en es. Dis-le pour ouvrir cette fiche.',
+  },
   // A value's record
   valueDetail: { en: 'About this value: {label}', fr: 'Détails de la valeur : {label}' },
   statusReviewed: { en: 'Checked by a person', fr: 'Vérifié par une personne' },

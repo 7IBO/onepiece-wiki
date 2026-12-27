@@ -276,7 +276,7 @@ a[aria-current] .cnt { color: var(--color-fg); }
 /* Pager between neighbours */
 .pager { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-top: 64px; }
 .pager a, .pager button { display: block; padding: 16px; border-radius: var(--radius-lg); background: var(--color-bg-2); transition: background-color var(--t1) var(--ease-out); }
-.pager button { width: 100%; border: 0; font: inherit; color: inherit; cursor: pointer; }
+.pager button { width: 100%; border: 0; font: inherit; color: inherit; cursor: pointer; display: flex; flex-direction: column; justify-content: flex-start; text-align: inherit; }
 .pager a:hover, .pager button:hover { background: var(--color-hover); }
 .pager small { display: block; font-size: 13px; color: var(--color-fg-3); }
 .pager a > span, .pager button > span { display: block; font-weight: 500; text-wrap: balance; }
@@ -408,8 +408,8 @@ a[aria-current] .cnt { color: var(--color-fg); }
   .pager .next { grid-column: 1; text-align: left; }
   .posbar { padding: 16px; }
   .posbar .acts { width: 100%; flex-wrap: wrap; }
-  /* Two buttons too wide for a phone go one under the other. */
-  .posbar .btn { flex: 1 1 auto; }
+  /* Two equal halves; one under the other when they do not fit. */
+  .posbar .btn { flex: 1 1 0; min-width: max-content; }
   .route .lab, .note, .tbl, .dpop, .crumb, .orig { font-size: 14px; }
   .credit { width: 36px; height: 36px; }
   .credit::after { content: ''; position: absolute; inset: -4px; }

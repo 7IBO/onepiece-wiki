@@ -21,8 +21,12 @@ export type FicheLoad = {
    * an episode, or 'undated' when only its undated facts are shown.
    */
   readonly drawnAt: AxisPoint | 'undated' | null;
-  /** Its debut in the other medium, where it is drawn too; null when it has none. */
-  readonly drawnBesides: AxisPoint | null;
+  /**
+   * When it also debuts in the other medium, the cursor it is drawn at:
+   * both its debuts, the chapter raised to what the episode already
+   * reaches (`gateFor`), so the bar names what the page really shows.
+   */
+  readonly drawnBoth: ProgressCursor | null;
   /** True when the reader has no position: the page says so and offers one. */
   readonly unpositioned: boolean;
 };
@@ -38,7 +42,7 @@ export async function loadFiche(
 ): Promise<FicheLoad | null> {
   if (reader.positioned) {
     const view = await buildEntityView(type, slug, reader.locale, reader.gate, scope);
-    return view === null ? null : { view, drawnAt: null, drawnBesides: null, unpositioned: false };
+    return view === null ? null : { view, drawnAt: null, drawnBoth: null, unpositioned: false };
   }
   const sight = await firstSightOf(type, slug);
   const besides = sight === null || sight === 'undated' ? null : sight.besides;
@@ -48,7 +52,8 @@ export async function loadFiche(
     ? BEFORE_EVERYTHING
     : atBoth(gateFor(cursorAtPoint(sight)), besides);
   const view = await buildEntityView(type, slug, reader.locale, at, scope);
-  return view === null ? null : { view, drawnAt: sight, drawnBesides: besides, unpositioned: true };
+  const drawnBoth = besides === null ? null : at;
+  return view === null ? null : { view, drawnAt: sight, drawnBoth, unpositioned: true };
 }
 
 /** The gate at a first sight, moved on to the debut in the other medium; never back. */

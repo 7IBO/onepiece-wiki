@@ -55,7 +55,7 @@ export function PosBar({ locale, lead, more, extent, position, mark }: Props): R
         )
         : (
           <div className='acts'>
-            <ReadHereButton mark={mark} position={position} locale={locale} />
+            <ReadHereButton mark={mark} locale={locale} />
             <button className='btn btn-2' type='button' onClick={() => openPosition(mark.axis)}>
               {t(locale, positioned ? 'homeChange' : 'positionNone')}
             </button>

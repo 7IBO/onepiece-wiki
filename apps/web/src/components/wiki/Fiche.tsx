@@ -9,7 +9,7 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import { notFound, permanentRedirect, redirect } from 'next/navigation';
 import { cache, type ReactElement } from 'react';
-import { type AxisPoint, EMPTY_CURSOR } from '../../../server/progress';
+import { type AxisPoint, EMPTY_CURSOR, type ProgressCursor } from '../../../server/progress';
 import { isEntityOpened } from '../../../server/sitemap';
 import { buildTypeGroups, type EntityView } from '../../../server/views';
 import { type Locale, t, tf } from '../../lib/chrome';
@@ -17,7 +17,7 @@ import { loadFiche } from '../../lib/fiche';
 import { type FicheTab, ficheTabs, findTab, tabFallback } from '../../lib/fiche-tabs';
 import { pageHeading } from '../../lib/heading';
 import { buildNav } from '../../lib/nav';
-import { readHere } from '../../lib/read-mark';
+import { axisOf, readHere } from '../../lib/read-mark';
 import { readReader } from '../../lib/reader';
 import { SCOPE_PATTERN } from '../../lib/scope';
 import { canonicalUrl, pageMetadata, sectionDescription } from '../../lib/seo';
@@ -108,10 +108,9 @@ function Tabs({ view, tabs, current, locale }: {
 }
 
 /** Up to where a page is shown to a reader who has given no position: in one medium, or in both. */
-function drawnLead(drawnAt: AxisPoint, besides: AxisPoint | null, locale: Locale): string {
-  if (besides !== null) {
-    const [chapter, episode] = drawnAt.axis === 'manga' ? [drawnAt, besides] : [besides, drawnAt];
-    return tf(locale, 'firstSightBoth', { ch: chapter.n, ep: episode.n });
+function drawnLead(drawnAt: AxisPoint, both: ProgressCursor | null, locale: Locale): string {
+  if (both !== null && both.manga !== null && both.anime !== null) {
+    return tf(locale, 'firstSightBoth', { ch: both.manga, ep: both.anime });
   }
   return tf(locale, drawnAt.axis === 'manga' ? 'firstSightChapter' : 'firstSightEpisode', {
     n: drawnAt.n,
@@ -126,7 +125,7 @@ export async function Fiche({ params, section, search }: {
   const scope = scopeOf(search);
   const loaded = await load(params.type, params.slug, scope);
   if (loaded === null) notFound();
-  const { view, reader, drawnAt, drawnBesides, unpositioned } = loaded;
+  const { view, reader, drawnAt, drawnBoth, unpositioned } = loaded;
   const { locale } = reader;
   // A type named by its id (`/character/…`) or an old slug answers at its canonical address.
   if (params.type !== view.urlSegment || params.slug !== view.slug) {
@@ -168,7 +167,10 @@ export async function Fiche({ params, section, search }: {
         <PosBar
           locale={locale}
           lead={t(locale, 'gatedTitle')}
-          more={tf(locale, 'gatedLead', { name: view.name })}
+          // A manga reader said no episode: none is assumed seen (`gateCursor`).
+          more={axisOf(view.type) === 'anime' && reader.cursor.anime === null
+            ? t(locale, 'gatedNoAnime')
+            : tf(locale, 'gatedLead', { name: view.name })}
           extent={reader.extent}
           position={reader.cursor}
           mark={readHere(view.type, view.number, reader.cursor)}
@@ -195,7 +197,7 @@ export async function Fiche({ params, section, search }: {
         ? (
           <PosBar
             locale={locale}
-            lead={drawnLead(drawnAt, drawnBesides, locale)}
+            lead={drawnLead(drawnAt, drawnBoth, locale)}
             more={t(locale, 'firstSightMore')}
             extent={reader.extent}
             position={reader.cursor}

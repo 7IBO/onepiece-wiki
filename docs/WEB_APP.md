@@ -68,7 +68,9 @@ or episode among its own appearance links, kept only when the
 adaptation puts it within twenty chapters of the other debut, since the
 anime's links often start late (Clover: ch. 391, first linked to ep.
 1119); never for a chapter or an episode, whose other medium is its
-adaptation), and the bar names both
+adaptation), and the bar names both, as the page is drawn: the chapter
+raised to what the episode already reaches when the page first shows in
+the anime (Alice: ep. 381, ch. 489, not her ch. 487),
 (« Cette fiche s’arrête au chapitre 1 et à l’épisode 1 »). A page nothing dates (359 of 4050 on 26/12, one
 of which hides a link at that point) reads the same at every position
 and has no bar.
@@ -138,10 +140,12 @@ chapitre suivant » over « Chapitre 1044 »: its number and address, never
 its title (`SequenceView.beyond`). Both read the position the reader
 gave, not the gated one, and an anime watcher is never offered a
 chapter: their chapters are worked out from the episode, which a
-chapter set by hand would stop. A click merges into the cookie as it
-is then (a page left open in another tab was drawn for an older
-position), never moves an axis back, and shows the loading line while
-the page is drawn again. The home keeps its own « J’ai lu le chapitre
+chapter set by hand would stop (`movedTo`). A click asks the same rule
+again of the cookie as it is then (a page left open in another tab was
+drawn for an older position), never moves an axis back, and shows the
+loading line while the page is drawn again. An episode past a manga
+reader who gave no episode says so, rather than « plus loin que ta
+position ». The home keeps its own « J’ai lu le chapitre
 suivant ».
 
 ## Display names: one resolution, one gate

@@ -1,6 +1,6 @@
 import { describe, expect, test } from 'bun:test';
 import type { SequenceView } from '../../../server/views';
-import { readHere, readNext } from '../read-mark';
+import { movedTo, readHere, readNext } from '../read-mark';
 
 const nowhere = { manga: null, anime: null };
 
@@ -65,5 +65,20 @@ describe('« J’ai lu le chapitre suivant »', () => {
     expect(readNext('manga-chapter', sequence(1040, 1041), { manga: null, anime: 1070 }))
       .toBeNull();
     expect(readNext('arc', sequence(30, 31), { manga: 1043, anime: null })).toBeNull();
+  });
+});
+
+describe('the position a click writes', () => {
+  test('the cookie as it is now, moved to the mark, never back', () => {
+    expect(movedTo({ manga: 500, anime: 400 }, { axis: 'manga', n: 501 })).toEqual({
+      manga: 501,
+      anime: 400,
+    });
+    expect(movedTo({ manga: 500, anime: 400 }, { axis: 'manga', n: 69 })).toBeNull();
+    expect(movedTo(nowhere, { axis: 'anime', n: 12 })).toEqual({ manga: null, anime: 12 });
+  });
+
+  test('no chapter for an anime watcher, even from a page drawn before they said so', () => {
+    expect(movedTo({ manga: null, anime: 1070 }, { axis: 'manga', n: 69 })).toBeNull();
   });
 });

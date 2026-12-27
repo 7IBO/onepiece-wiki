@@ -310,14 +310,7 @@ export function Overview(
             {view.sequence.next === null
               ? (next === null
                 ? null
-                : (
-                  <ReadNextButton
-                    next={next}
-                    type={view.type}
-                    position={position}
-                    locale={locale}
-                  />
-                ))
+                : <ReadNextButton next={next} type={view.type} locale={locale} />)
               : (
                 <Link className='next' href={hrefOf(view.sequence.next.chip)}>
                   <small>{pagerLabel(view, view.sequence.next, 'next', locale)}</small>

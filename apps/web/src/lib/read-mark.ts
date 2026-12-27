@@ -20,17 +20,23 @@ export function axisOf(type: string): Axis | null {
 }
 
 /**
- * « J'ai lu ce chapitre »: offered until the reader's own position
- * reaches this page, and never as a chapter to an anime watcher, whose
- * chapters are worked out from the episode (a chapter set by hand would
- * stop that, `gateCursor`).
+ * The position once the reader says they reached `mark`, or null when
+ * it says nothing new: they are there already, or `mark` is a chapter
+ * and they watch the anime only, whose chapters are worked out from the
+ * episode (a chapter set by hand would stop that, `gateCursor`). No axis
+ * ever goes back.
  */
+export function movedTo(position: Position, mark: ReadMark): Position | null {
+  const at = position[mark.axis];
+  if (mark.axis === 'manga' && at === null && position.anime !== null) return null;
+  return at !== null && at >= mark.n ? null : { ...position, [mark.axis]: mark.n };
+}
+
+/** « J'ai lu ce chapitre »: offered while it would move the reader's own position (`movedTo`). */
 export function readHere(type: string, n: number | null, position: Position): ReadMark | null {
   const axis = axisOf(type);
   if (axis === null || n === null) return null;
-  const at = position[axis];
-  if (axis === 'manga' && at === null && position.anime !== null) return null;
-  return at !== null && at >= n ? null : { axis, n };
+  return movedTo(position, { axis, n }) === null ? null : { axis, n };
 }
 
 /** « J'ai lu le chapitre suivant »: on the page of the chapter the reader is at, when the next one is hidden. */

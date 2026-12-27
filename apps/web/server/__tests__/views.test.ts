@@ -985,6 +985,8 @@ describe.skipIf(!hasArtifact)('a page dated by what it holds', () => {
     expect(volume?.kind === 'entity' ? volume.sequence?.next : 'gated').toBeNull();
     const arc = await buildEntityView('arcs', 'romance-dawn', 'en', cursor(3), null);
     expect(arc?.kind === 'entity' ? arc.sequence?.next ?? null : 'gated').toBeNull();
+    // Only chapters and episodes name the next one past the position: an arc's slug is its name.
+    expect(arc?.kind === 'entity' ? arc.sequence?.beyond ?? null : 'gated').toBeNull();
   });
 
   test('the search does not list a saga the reader has not reached', async () => {
