@@ -15,8 +15,27 @@ this file is the current status + the open threads.
 > consciemment, pas à les interdire. Casser + migrer le corpus d'un
 > coup est le mode normal.
 
-**Last updated**: 2026-12-27 (étape 2 : les valeurs sensibles sans
-date, après les fiches sans date)
+**Last updated**: 2026-12-27 (étape 2 : chaque épisode relié à son
+arc, avant la page Chronologie)
+
+## 2026-12-27 : chaque épisode relié à son arc (étape 2, cinquième PR)
+
+- 686 épisodes et les chapitres 1126 à 1192 sont reliés à leur arc,
+  lus sur la page « Story Arcs » de Fandom le 27/12 : 1160 épisodes sur
+  1178 ont un arc (474 avant). Les 18 qui restent (46, 47, 68, 69…)
+  n'ont d'arc nulle part sur cette page. Les 1599 liens déjà là
+  concordent tous ; l'épisode 4, compté par Fandom dans Romance Dawn et
+  Orange Town, reste à Orange Town. Elbaph devient le 33e arc, dans la
+  saga finale.
+- Une fiche présente dans le manga et dans l'animé s'ouvre au premier
+  chapitre, plus au média qui a le plus de liens (ADR-144, drapeau
+  `adaptation` sur `adapted-by`). Sans cette règle, les nouveaux liens
+  auraient ouvert 14 arcs à un épisode (Wano, Dressrosa, Egghead…), donc
+  jamais pour qui lit le manga seul. 13 ancres changent : Loguetown,
+  Amazon Lily, Post-Enies Lobby, Return to Sabaody, Bushon, Charlotte
+  Cornstarch et Chesskipper passent au chapitre ; Elbaph s'ouvre au ch.
+  1126 ; les cinq arcs de l'animé seul à leur premier épisode. 261
+  fiches de l'histoire restent sans date (274 avant).
 
 ## 2026-12-27 : les valeurs sensibles que rien ne place (étape 2, quatrième PR)
 
@@ -73,7 +92,7 @@ date, après les fiches sans date)
   l'animé hors manga (Caesar Retrieval, Silver Mine, Marine Rookie,
   Cidre Guild, Uta's Past) et l'arc d'Elbaph ne sont liés à aucun
   épisode, donc cachés avant la fin, même à qui regarde Elbaph à l'ép.
-  1178. Leurs épisodes sont à relier à l'import. Le Dero Dero no Mi
+  1178 (reliés depuis, ADR-144). Le Dero Dero no Mi
   reste sans date alors que son mangeur, Artur Bacca, est daté :
   `entryFor` date une fiche par la première apparition de ses liens, et
   Artur Bacca n'en a pas ; le dater par la date de ses liens est à
@@ -129,11 +148,12 @@ date, après les fiches sans date)
 - Une longueur ne se donne qu'une fois le contenant fini à la position
   (un suivant de son type commencé) et lu en entier ; avant, « jusqu'ici ».
   Une saga ne dit jamais combien elle a d'arcs.
-- Manques vus en route, pour le ticket de l'import complet :
-  Loguetown, Amazon Lily, Return to Sabaody et Post-Enies Lobby ont un
-  épisode pour première apparition, donc un lecteur du manga seul ne
-  les voit pas ; Elbaph n'est rattaché à aucune saga ; les épisodes de
-  Wano n'ont pas d'arc ; neuf chapitres n'ont pour titre français que
+- Manques vus en route, pour le ticket de l'import complet (les trois
+  premiers corrigés depuis, ADR-144) : Loguetown, Amazon Lily, Return
+  to Sabaody et Post-Enies Lobby ont un épisode pour première
+  apparition, donc un lecteur du manga seul ne les voit pas ; Elbaph
+  n'est rattaché à aucune saga ; les épisodes de Wano n'ont pas d'arc ;
+  neuf chapitres n'ont pour titre français que
   « Chapitre N » (96, 432, 550, 574, 585, 731, 1043, 1044, 1053).
 
 ## 2026-12-26 : la refonte devient visible (étape 1)

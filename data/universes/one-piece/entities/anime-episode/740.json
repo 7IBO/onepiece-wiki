@@ -13,6 +13,10 @@
   },
   "relations": [
     {
+      "type": "part-of-arc",
+      "target": "arc:dressrosa"
+    },
+    {
       "type": "features",
       "target": "character:bomba"
     },

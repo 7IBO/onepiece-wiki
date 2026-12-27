@@ -5,7 +5,7 @@
  * arrive with the Phase 3.5 ingest). The logic must be correct before
  * the data lands, so it is proven here against fabricated fixtures.
  */
-import type { LoadedEntity, ValidatedCatalogue } from '@onepiece-wiki/schema-engine';
+import type { LoadedEntity, RelationType, ValidatedCatalogue } from '@onepiece-wiki/schema-engine';
 import { describe, expect, it } from 'bun:test';
 import { extract } from '../src/extract.ts';
 
@@ -86,6 +86,57 @@ describe('extract — derived fields', () => {
     // first_appearance_source points at manga-chapter:999, which is not in
     // the map, so the scope cannot be resolved and stays null.
     expect(row?.primary_canon_scope).toBeNull();
+  });
+});
+
+describe('extract — the anchor of a page met in two media (ADR-144)', () => {
+  const adaptedBy: RelationType = {
+    id: 'adapted-by',
+    schema_version: 1,
+    labels: {
+      en: { active: 'Adapted by', inverse: 'Adapts' },
+      fr: { active: 'Adapté par', inverse: 'Adapte' },
+    },
+    valid_from_types: ['manga-chapter'],
+    valid_to_types: ['anime-episode'],
+    qualifiers: [],
+    allow_multiple_concurrent: true,
+    inverse_inferred: true,
+    historical: false,
+    marks_appearance: false,
+    adaptation: true,
+  };
+  const withAdaptation: ValidatedCatalogue = {
+    ...emptyCatalogue,
+    relationTypes: new Map([['adapted-by', adaptedBy]]),
+  };
+  // Two chapters and three episodes hold the arc: the anime has more edges.
+  const unit = (id: string, type: string): LoadedEntity =>
+    loaded(id, type, {
+      slug: id.slice(id.indexOf(':') + 1),
+      schema_version: 1,
+      properties: {},
+      relations: [{ type: 'part-of-arc', target: 'arc:test' }],
+    });
+  const arc = loaded('arc:test', 'arc', { slug: 'test', schema_version: 1, properties: {} });
+  const entities = toMap([
+    arc,
+    unit('manga-chapter:12', 'manga-chapter'),
+    unit('manga-chapter:13', 'manga-chapter'),
+    unit('anime-episode:8', 'anime-episode'),
+    unit('anime-episode:9', 'anime-episode'),
+    unit('anime-episode:10', 'anime-episode'),
+  ]);
+  const anchor = (catalogue: ValidatedCatalogue): string | null | undefined =>
+    extract(entities, catalogue).entities.find((row) => row.id === 'arc:test')
+      ?.first_appearance_source;
+
+  it('takes the original over its adaptation, whatever their counts', () => {
+    expect(anchor(withAdaptation)).toBe('manga-chapter:12');
+  });
+
+  it('takes the medium with the most edges when none adapts the other', () => {
+    expect(anchor(emptyCatalogue)).toBe('anime-episode:8');
   });
 });
 

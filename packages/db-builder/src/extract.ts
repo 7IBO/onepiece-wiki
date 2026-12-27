@@ -218,14 +218,16 @@ function isNumberedSource(id: string): boolean {
  *   dérivation retombe exactement dessus, ce qui la valide au lieu de
  *   la contredire.
  *
- * 17 arcs n'ont encore aucun chapitre connu : ils restent sans ancre,
- * ce qui est honnête — un conteneur dont on ignore le contenu n'a rien
- * sur quoi se fermer.
+ * Un arc sans chapitre ni épisode connu reste sans ancre, ce qui est
+ * honnête : un conteneur dont on ignore le contenu n'a rien sur quoi se
+ * fermer.
  */
 function deriveContainerAnchors(
   rows: readonly EntityRow[],
   relations: readonly RelationRow[],
+  catalogue: ValidatedCatalogue,
 ): void {
+  const originals = originalsByAdaptation(catalogue);
   const byId = new Map(rows.map((row) => [row.id, row]));
   // Par CONTENEUR puis par TYPE de source : « le plus petit » n'a de
   // sens qu'à l'intérieur d'un même axe. Comparer `anime-episode:92` à
@@ -257,16 +259,18 @@ function deriveContainerAnchors(
     if (isNumberedSource(row.id)) continue;
     const candidates = perType.get(row.id);
     if (candidates === undefined || candidates.size === 0) continue;
-    // Plusieurs médias décrivent le même conteneur — 26 arcs sur 44
-    // portent à la fois des chapitres et des épisodes. On retient
-    // celui qui fournit LE PLUS d'arêtes : c'est le média dans lequel
-    // ce conteneur est le mieux documenté, et une ancre tirée d'un
-    // index partiel vaut moins qu'une ancre tirée d'un index complet.
-    // Départage par id de type, pour que la construction reste
-    // déterministe.
+    // Several media describe the same container (an arc has chapters
+    // and episodes). An adaptation gives way to its original: a reader
+    // of the original never reaches the adaptation's numbers (ADR-144).
+    // Between media that do not adapt each other, the one with the most
+    // edges wins, then the type id, so the build stays deterministic.
     let best: { id: string; ordinal: number; count: number; } | null = null;
     let bestType = '';
     for (const [sourceType, candidate] of candidates) {
+      const adapted = originals.get(sourceType);
+      if (adapted !== undefined && [...candidates.keys()].some((type) => adapted.has(type))) {
+        continue;
+      }
       if (
         best === null || candidate.count > best.count
         || (candidate.count === best.count && sourceType < bestType)
@@ -277,6 +281,23 @@ function deriveContainerAnchors(
     }
     if (best !== null) row.first_appearance_source = best.id;
   }
+}
+
+/**
+ * For each type of source, the types it adapts, read off the relation
+ * types the schema marks `adaptation` (an episode adapts a chapter).
+ */
+function originalsByAdaptation(catalogue: ValidatedCatalogue): Map<string, Set<string>> {
+  const out = new Map<string, Set<string>>();
+  for (const relation of catalogue.relationTypes.values()) {
+    if (!relation.adaptation) continue;
+    for (const to of relation.valid_to_types) {
+      const set = out.get(to) ?? new Set<string>();
+      for (const from of relation.valid_from_types) set.add(from);
+      out.set(to, set);
+    }
+  }
+  return out;
 }
 
 function extractEntityRow(entity: LoadedEntity): EntityRow {
@@ -495,7 +516,7 @@ export function extract(
   // Derived: a container's anti-spoiler anchor comes from what it
   // CONTAINS. Runs before the canon-scope pass, which reads the anchor
   // this one may have just written.
-  deriveContainerAnchors(out.entities, out.relations);
+  deriveContainerAnchors(out.entities, out.relations, catalogue);
 
   // Derived: an entity's primary canon scope is the canon_scope declared
   // by the source where it first appears. Resolved here because it needs

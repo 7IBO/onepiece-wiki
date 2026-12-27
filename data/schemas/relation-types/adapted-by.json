@@ -41,5 +41,6 @@
     }
   ],
   "allow_multiple_concurrent": true,
-  "inverse_inferred": true
+  "inverse_inferred": true,
+  "adaptation": true
 }

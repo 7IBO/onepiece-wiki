@@ -13,6 +13,10 @@
   },
   "relations": [
     {
+      "type": "part-of-arc",
+      "target": "arc:wano-country"
+    },
+    {
       "type": "features",
       "target": "character:bean-washing-hag"
     },

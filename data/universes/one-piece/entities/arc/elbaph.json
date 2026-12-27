@@ -10,7 +10,15 @@
         "value_key": "arc.elbaph.name.common",
         "name_type": "common"
       }
-    ]
+    ],
+    "arc_number": {
+      "value": 33
+    }
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "part-of-saga",
+      "target": "saga:final"
+    }
+  ]
 }

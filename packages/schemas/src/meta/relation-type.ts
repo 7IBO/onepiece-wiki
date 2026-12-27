@@ -38,6 +38,9 @@ export const RelationTypeSchema = z.object({
   /** An edge of this type says its source unit shows the target, so the
    *  earliest such unit is the target's first appearance (ADR-140). */
   marks_appearance: z.boolean().default(false),
+  /** An edge of this type says its target adapts its source into another
+   *  medium, so a page met in both is anchored on the original (ADR-144). */
+  adaptation: z.boolean().default(false),
   ui_hint: RelationTypeUiHint.optional(),
 });
 export type RelationTypeSchema = z.infer<typeof RelationTypeSchema>;

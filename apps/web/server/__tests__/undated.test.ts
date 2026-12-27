@@ -18,8 +18,8 @@ const cursor = (manga: number | null = null, anime: number | null = null): Progr
 });
 
 describe.skipIf(!hasArtifact)('a page nothing dates', () => {
-  // No chapter, episode or dated page links to the arc of Elbaph yet:
-  // it could come after any position.
+  // No chapter, episode or dated page links to the Ame Ame no Mi, a
+  // fruit of a film: it could come after any position.
   const endOfBase = async (): Promise<ProgressCursor> => {
     const { maxOrdinal } = await import('../db.ts');
     return cursor(maxOrdinal('manga-chapter'), maxOrdinal('anime-episode'));
@@ -27,18 +27,26 @@ describe.skipIf(!hasArtifact)('a page nothing dates', () => {
 
   test('shows with no position and at the end of the base, never in between', async () => {
     const { isEntityIdVisible } = await import('../entry.ts');
-    expect(isEntityIdVisible('arc:elbaph', cursor())).toBe(true);
-    expect(isEntityIdVisible('arc:elbaph', cursor(1100, 1100))).toBe(false);
-    expect(isEntityIdVisible('arc:elbaph', await endOfBase())).toBe(true);
+    expect(isEntityIdVisible('devil-fruit:ame-ame-no-mi', cursor())).toBe(true);
+    expect(isEntityIdVisible('devil-fruit:ame-ame-no-mi', cursor(1100, 1100))).toBe(false);
+    expect(isEntityIdVisible('devil-fruit:ame-ame-no-mi', await endOfBase())).toBe(true);
   });
 
   test('is closed by its page, which says it is not dated', async () => {
     const { buildEntityView } = await import('../views.ts');
-    const closed = await buildEntityView('arcs', 'elbaph', 'en', cursor(1100, 1100), null);
+    const closed = await buildEntityView(
+      'devil-fruits',
+      'ame-ame-no-mi',
+      'en',
+      cursor(1100, 1100),
+      null,
+    );
     expect(closed?.kind === 'gated' ? closed.undated : null).toBe(true);
     const later = await buildEntityView('chapters', '1150', 'en', cursor(1100), null);
     expect(later?.kind === 'gated' ? later.undated : null).toBe(false);
-    expect((await buildEntityView('arcs', 'elbaph', 'en', await endOfBase(), null))?.kind).toBe(
+    expect(
+      (await buildEntityView('devil-fruits', 'ame-ame-no-mi', 'en', await endOfBase(), null))?.kind,
+    ).toBe(
       'entity',
     );
   });
@@ -52,7 +60,7 @@ describe.skipIf(!hasArtifact)('a page nothing dates', () => {
       const slugs = db.listEntitiesByType(type).filter(isUndated).map((row) => row.slug);
       if (slugs.length > 0) undated.set(type, new Set(slugs));
     }
-    expect(undated.get('arc')?.has('elbaph')).toBe(true);
+    expect(undated.get('devil-fruit')?.has('ame-ame-no-mi')).toBe(true);
     for (const n of [1, 50, 580, 1043]) {
       for (const [type, slugs] of undated) {
         const list = await buildTypeListView(type, 'en', cursor(n));
@@ -71,9 +79,9 @@ describe.skipIf(!hasArtifact)('a page nothing dates', () => {
     const { isEdgeVisible } = await import('../entry.ts');
     const db = await import('../db.ts');
     const hits = async (at: ProgressCursor) =>
-      (await buildSearchView('elbaph', 'en', at)).results.map((result) => result.id);
-    expect(await hits(cursor(1100, 1100))).not.toContain('arc:elbaph');
-    expect(await hits(await endOfBase())).toContain('arc:elbaph');
+      (await buildSearchView('ame ame', 'en', at)).results.map((result) => result.id);
+    expect(await hits(cursor(1100, 1100))).not.toContain('devil-fruit:ame-ame-no-mi');
+    expect(await hits(await endOfBase())).toContain('devil-fruit:ame-ame-no-mi');
     // Artur Bacca is dated; the fruit he ate is not.
     const ate = db.listRelationsFrom('character:artur-bacca')
       .find((edge) => edge.target_entity_id === 'devil-fruit:dero-dero-no-mi');
@@ -127,7 +135,7 @@ describe.skipIf(!hasArtifact)('a page nothing dates', () => {
       encodeURIComponent(JSON.stringify({ manga: 0, anime: 0, unpositioned: true })),
     );
     expect(forged).toEqual({ manga: 0, anime: 0 });
-    expect(isEntityIdVisible('arc:elbaph', forged)).toBe(false);
+    expect(isEntityIdVisible('devil-fruit:ame-ame-no-mi', forged)).toBe(false);
   });
 
   test('a link to where a work is read or watched is never withheld', async () => {
@@ -145,7 +153,11 @@ describe.skipIf(!hasArtifact)('a page nothing dates', () => {
     expect(isEdgeVisible({ ...edge, relation_type: 'available-on' }, cursor(50))).toBe(true);
     // Any other link to a page not met is withheld, a later chapter's as well.
     expect(isEdgeVisible({ ...edge, relation_type: 'features' }, cursor(50))).toBe(false);
-    const elbaph = { ...edge, target_entity_id: 'arc:elbaph', relation_type: 'features' };
-    expect(isEdgeVisible(elbaph, cursor(50))).toBe(false);
+    const undated = {
+      ...edge,
+      target_entity_id: 'devil-fruit:ame-ame-no-mi',
+      relation_type: 'features',
+    };
+    expect(isEdgeVisible(undated, cursor(50))).toBe(false);
   });
 });

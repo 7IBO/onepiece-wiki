@@ -373,6 +373,7 @@ A file in `/data/schemas/relation-types/<id>.json`.
 | `inverse_inferred`          | boolean  | yes      | Editorial: editors store one direction only. The artifact materializes the inverse of EVERY edge regardless (ADR-086) |
 | `historical`                | boolean  | no       | If true, relations themselves carry `since`/`until`                                                                   |
 | `marks_appearance`          | boolean  | no       | If true, the source unit shows the target: its earliest unit is the target's first appearance (ADR-140)               |
+| `adaptation`                | boolean  | no       | If true, the target adapts the source into another medium: a page met in both is anchored on the original (ADR-144)   |
 | `ui_hint`                   | object   | no       | Display hints                                                                                                         |
 
 ### Relation base qualifiers

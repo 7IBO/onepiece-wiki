@@ -229,8 +229,8 @@ function knownFrom(source: string): string | null {
 }
 
 /**
- * A page of the story that nothing dates (274 on 27/12, the Elbaph arc
- * among them) may come after the position: once one is given, it shows
+ * A page of the story that nothing dates (the fruit of a film, a crew no
+ * chapter names) may come after the position: once one is given, it shows
  * only to a reader at the last chapter and the last episode, and before
  * that in no list, search, link or count. A new chapter closes it again
  * until the reader reaches it: the page may come from that chapter.

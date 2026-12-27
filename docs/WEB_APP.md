@@ -72,9 +72,9 @@ adaptation), and the bar names both, as the page is drawn: the chapter
 raised to what the episode already reaches when the page first shows in
 the anime (Alice: ep. 381, ch. 489, not her ch. 487),
 (« Cette fiche s’arrête au chapitre 1 et à l’épisode 1 »). A page of the
-story nothing dates (274 of 4050 on 27/12, the Elbaph arc among them)
-opens when no position is given, with only its undated facts and no
-bar. The cursor a page is drawn at says the reader gave no position
+story nothing dates (261 of 4050 on 27/12, the fruits of the films
+among them) opens when no position is given, with only its undated
+facts and no bar. The cursor a page is drawn at says the reader gave no position
 (`UnpositionedCursor`, `loadFiche`), so what nothing dates still shows
 there, as in the lists: the page itself, its links to other such pages
 (Ann and the Bijo Bijo no Mi), and those of a dated page drawn at its
