@@ -141,14 +141,19 @@ Semantics (v1):
    A value of a property the schema marks `spoiler_sensitive` (a status,
    a bounty, a classification, an occupation) follows the same rule
    (ADR-143, settled on 27/12, Thibault can reopen it): dated by a
-   chapter or an episode, it shows from there; by another source (an
-   SBS, a databook card), from where that source enters the story (an
-   SBS by its volume's chapters); by nothing, or by a source nothing
-   places, only where an undated page opens. Its row leaves the box,
-   the history, the lists' tags and filters and a crew's total bounty;
-   the panel of missing facts still counts it, so it says nothing false.
-   Any other undated value (a name, a birthday, a release date) tells
-   nothing of the story and shows (`isValueOpen`, `server/values.ts`).
+   chapter or an episode, it shows from there; by another source, once
+   the story holds all that source covers (an SBS at its volume's last
+   chapter, since it is printed with the volume); by nothing, or by a
+   source nothing places (a databook card), only to a reader at the last
+   chapter and the last episode. A page drawn for a reader with no
+   position stops at a chapter, so it holds these values too; a reader
+   of one medium never sees them, and a new chapter holds them again
+   until the reader reaches it. Their row leaves the box, the history,
+   the lists' tags and filters and a crew's total bounty, with nothing
+   in its place; the panel of missing facts never calls such a value
+   missing. Any other undated value (a name, a birthday, a release
+   date) tells nothing of the story and shows (`isValueOpen`,
+   `server/values.ts`).
 6. Images: an image whose `spoiler_since` is beyond the cursor is not
    rendered (alt slot hidden entirely).
 7. **Names are gated like values.** See § Display names below: the one

@@ -30,6 +30,7 @@ type LinkedEntries = {
 let memoKey: string | null = null;
 let memoPath: string | null = null;
 const entriesById = new Map<string, string | null>();
+const knownById = new Map<string, string | null>();
 let linkedEntries: LinkedEntries | null = null;
 let adaptations: readonly db.AdaptationRow[] | null = null;
 let lastPoints:
@@ -45,6 +46,7 @@ function memoFresh(): void {
   if (path === memoPath) return;
   memoPath = path;
   entriesById.clear();
+  knownById.clear();
   linkedEntries = null;
   adaptations = null;
   lastPoints = null;
@@ -175,31 +177,52 @@ export function isEntityVisible(row: db.GateKeyRow, cursor: ProgressCursor): boo
   if (axisPointOf(row.id) !== null) return true;
   const entry = entryOf(row.id);
   if (entry !== null) return isSourceVisible(entry, cursor);
-  return !tellsTheStory(row.type) || opensUndated(cursor);
-}
-
-/**
- * Whether what nothing places in the story shows at this position: to a
- * reader at the last chapter and the last episode, and on a page drawn
- * for a reader who gave none (ADR-142).
- */
-function opensUndated(cursor: ProgressCursor): boolean {
-  return !cursorActive(cursor) || isUnpositioned(cursor) || atTheEnd(cursor);
+  return !tellsTheStory(row.type) || isUnpositioned(cursor) || atTheEnd(cursor);
 }
 
 /**
  * Whether a value of a property the schema marks `spoiler_sensitive` (a
  * status, a bounty) shows at the position. Dated by a chapter or an
  * episode, it shows from there; by another source (an SBS, a databook
- * card), from where that source enters the story; by nothing, or by a
- * source nothing places, only where an undated page opens (ADR-143).
+ * card), once the story holds all that source covers (`knownFrom`); by
+ * nothing, or by a source nothing places, only at the end of the base
+ * (ADR-143). Not on a page drawn for a reader who gave no position: it
+ * stops at a chapter, and such a value may come after it.
  */
 export function isSensitiveValueOpen(since: string | null, cursor: ProgressCursor): boolean {
   if (!cursorActive(cursor)) return true;
   if (!isSourceVisible(since, cursor)) return false;
   if (since !== null && axisPointOf(since) !== null) return true;
-  const entry = since === null ? null : entryOf(since);
-  return entry === null ? opensUndated(cursor) : isSourceVisible(entry, cursor);
+  const known = since === null ? null : knownFrom(since);
+  return known === null ? atTheEnd(cursor) : isSourceVisible(known, cursor);
+}
+
+/**
+ * The last chapter (else episode) a source off the axes, or the page it
+ * appears in, holds: an SBS is printed with its volume, after the
+ * volume's last chapter, not its first. Null when nothing links it to
+ * the story (a databook card). Kept per artifact.
+ */
+function knownFrom(source: string): string | null {
+  memoFresh();
+  const kept = knownById.get(source);
+  if (kept !== undefined) return kept;
+  let found: string | null = null;
+  for (const page of [source, gateKeyOf(source)?.first_appearance_source ?? null]) {
+    if (page === null || found !== null) continue;
+    const points = db.listRelationsFrom(page).flatMap((edge) => {
+      const at = axisPointOf(edge.target_entity_id);
+      return at === null ? [] : [{ id: edge.target_entity_id, at }];
+    });
+    const axis = points.some((point) => point.at.axis === 'manga') ? 'manga' : 'anime';
+    let best: (typeof points)[number] | null = null;
+    for (const point of points) {
+      if (point.at.axis === axis && (best === null || point.at.n > best.at.n)) best = point;
+    }
+    found = best?.id ?? null;
+  }
+  knownById.set(source, found);
+  return found;
 }
 
 /**

@@ -48,9 +48,22 @@ describe.skipIf(!hasArtifact)('a spoiler-sensitive value nothing places', () => 
     expect((await boxOf('characters', 'bastille', cursor())).get('bounty')).toBe('500M Berry');
   });
 
-  test('shows on a page drawn for a reader who gave no position', async () => {
+  test('stays held on a page drawn for a reader who gave no position', async () => {
     const drawn: UnpositionedCursor = { manga: 1100, anime: 1100, unpositioned: true };
-    expect((await boxOf('characters', 'bastille', drawn)).get('bounty')).toBe('500M Berry');
+    expect((await boxOf('characters', 'bastille', drawn)).has('bounty')).toBe(false);
+  });
+
+  test('stays held for a reader at the end of the manga alone', async () => {
+    const { maxOrdinal } = await import('../db.ts');
+    const mangaOnly = cursor(maxOrdinal('manga-chapter'), null);
+    expect((await boxOf('characters', 'bastille', mangaOnly)).has('bounty')).toBe(false);
+  });
+
+  // The total sums the bounties the reader may see: Big Mom's own is undated.
+  test('leaves a crew total bounty', async () => {
+    const mid = await boxOf('crews', 'big-mom-pirates', cursor(1100, 1100));
+    const end = await boxOf('crews', 'big-mom-pirates', await endOfBase());
+    expect(mid.get('derived:total_bounty')).not.toBe(end.get('derived:total_bounty'));
   });
 
   // Black Maria's bounty comes from a databook card, which no chapter places.
@@ -62,11 +75,11 @@ describe.skipIf(!hasArtifact)('a spoiler-sensitive value nothing places', () => 
       .toBe('480M Berry');
   });
 
-  test('dated by an SBS, opens where its volume enters the story', async () => {
-    const { entryOf, isSensitiveValueOpen } = await import('../entry.ts');
-    expect(entryOf('sbs:volume-85')).toBe('manga-chapter:849');
-    expect(isSensitiveValueOpen('sbs:volume-85', cursor(900))).toBe(true);
-    expect(isSensitiveValueOpen('sbs:volume-85', cursor(800))).toBe(false);
+  // An SBS is printed with its volume, after the volume's last chapter.
+  test('dated by an SBS, opens once its volume is out', async () => {
+    const { isSensitiveValueOpen } = await import('../entry.ts');
+    expect(isSensitiveValueOpen('sbs:volume-112', cursor(1143))).toBe(false);
+    expect(isSensitiveValueOpen('sbs:volume-112', cursor(1144))).toBe(true);
     expect(isSensitiveValueOpen('manga-chapter:50', cursor(60))).toBe(true);
     expect(isSensitiveValueOpen('manga-chapter:50', cursor(40))).toBe(false);
   });

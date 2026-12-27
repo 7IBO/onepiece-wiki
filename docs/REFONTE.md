@@ -65,10 +65,12 @@ libellés en capitales espacées (voir « Ce qui est refusé ») :
      restent ouvertes ;
    - la valeur d'une propriété marquée `spoiler_sensitive` (statut,
      prime, classe, profession) que rien ne place dans l'histoire, sans
-     date ou datée par une carte de databook, attend de même (ADR-143) ;
-     datée par un SBS, elle s'ouvre avec les chapitres de son volume.
-     Une valeur sans date qui ne dit rien de l'histoire (un nom, un
-     anniversaire, une date de sortie) reste affichée.
+     date ou datée par une carte de databook, ne s'ouvre qu'au dernier
+     chapitre et au dernier épisode, même sur une fiche ouverte sans
+     position, qui s'arrête à un chapitre (ADR-143) ; datée par un SBS,
+     elle s'ouvre au dernier chapitre de son volume. Une valeur sans date
+     qui ne dit rien de l'histoire (un nom, un anniversaire, une date de
+     sortie) reste affichée.
 5. **Une navigation courte.** L'en-tête porte quatre éléments (logo,
    recherche, position, langue). Le menu a cinq entrées au plus
    (Personnages, Fruits, Équipages, Lieux, Histoire), ordonnées par des

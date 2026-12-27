@@ -6,8 +6,8 @@
  *
  * Visibility rule: a source anchor `manga-chapter:N` /
  * `anime-episode:N` with numeric N is visible iff N <= the matching
- * cursor axis. Non-numeric anchors and anchors on source types that
- * are not axes (film, sbs…) stay visible — they are unfilterable.
+ * cursor axis. Other anchors (film, sbs…) pass here; a sensitive
+ * value is gated further where they enter the story (`entry.ts`).
  *
  * **An axis the reader left EMPTY counts as zero, as soon as they set
  * another one.** Declaring a position is declaring your whole

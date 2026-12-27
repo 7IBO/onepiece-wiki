@@ -8745,36 +8745,47 @@ bounty read the same raw values.
 **Options**:
 
 - A: Keep them visible, and fix the data at the import.
-- B: Hide every sensitive value that nothing places, as the pages.
+- B: Hold every sensitive value that nothing places until the end of
+  the base, as the pages.
 - C: Open such a value with its page's own entry in the story.
 
-**Choice**: B, with the source's own entry for a value dated off the
-axes: an SBS opens with its volume's chapters (`entryOf`), a databook
-card, which nothing places, waits for the end.
+**Choice**: B. A value dated off the axes opens once the story holds all
+its source covers: an SBS at its volume's last chapter (`knownFrom`); a
+databook card, which nothing places, waits for the end.
 
 **Rationale**: a bounty or a status is the kind of fact a reader comes
 to avoid, and the import cannot date the 79 values before the next
-reader opens them. C was tried on paper and dropped: a character's
-undated status « deceased » would show from their first chapter, and a
-bounty a databook gave long after a debut would show from that debut. A
-value with no
-bearing on the story (a name, a birthday, a release date) is left as
+reader opens them. C was dropped: a character's undated status
+« deceased » would show from their first chapter, and a bounty a
+databook gave long after a debut would show from that debut. For the
+same reason a page drawn for a reader with no position, which stops at
+its first sight, holds them too: the reviews found Ace's 550 million on
+his page drawn at chapter 154. An SBS is printed with its volume, so its
+first chapter would open it about ten chapters early. A value with
+no bearing on the story (a name, a birthday, a release date) is left as
 it is, so the pages of a reader with a position do not empty.
 
 **Consequences**:
 
-- `isSensitiveValueOpen` (`server/entry.ts`) holds the rule, the same as
-  for pages (`opensUndated`); `server/values.ts` holds the raw reads,
-  each with the schema's flag, so the box, the history, the tags, the
-  facets and the total bounty agree. A read without a position
-  (`lastRawValue`) is for what identifies a page: a number, an image's
-  size.
-- A row hidden this way leaves the box with nothing in its place, like
-  a value past the position. The panel of missing facts reads the raw
-  rows, so it never calls such a value missing.
-- Bepo's bounty (500 undated, 1,500 from a databook card) shows only at
-  the end of the base. Dating these values at the import, and the
-  atelier's queue, narrow it.
+- `isSensitiveValueOpen` (`server/entry.ts`) holds the rule;
+  `server/values.ts` holds the raw reads, each with the schema's flag,
+  so the box, the history, the tags, the facets and the total bounty
+  agree. A read without a position (`lastRawValue`) is for what
+  identifies a page: a number, an image's size.
+- A row held this way leaves the box with nothing in its place, like a
+  value past the position. The panel of missing facts reads the raw
+  rows, so it never calls such a value missing. A crew's total bounty
+  leaves it out: Big Mom Pirates read 4.3 billion at chapter 1100, 5 at
+  the end.
+- A reader of one medium never sees these values, as with the undated
+  pages (ADR-142), and a new chapter holds them again until the reader
+  reaches it. Bepo's bounty (500 undated, 1,500 from a databook card)
+  shows to a reader with a position only at the end of the base.
+  Dating the 79 values at the import, and the atelier's queue, narrow
+  it.
+- `destroyed_at` and `disbanded_at` name their chapter in their value,
+  never in a `since`: a value of theirs would wait for the end. No data
+  holds one today.
 
 ## Template for new entries
 
