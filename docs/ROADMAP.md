@@ -1,19 +1,21 @@
 # Roadmap
 
-This is the sequential build order for the project. Each phase produces
-something runnable and testable. **Do not start phase N+1 until phase N is
-demonstrably working and reviewed.**
+> **Current work** (order settled on 2026-12-26, after the review of every
+> page of the site and the dashboard; Thibault can reopen it): the visible
+> redesign goes ahead of the remaining phases.
+>
+> 1. The whole public site on Next.js: done (ADR-141).
+> 2. Every entity type, the timeline and the graph: in progress.
+> 3. The atelier, which replaces the dashboard.
+> 4. The migration of review statuses and link dates, the daily Fandom
+>    sync, then the full import.
+>
+> `/docs/STATE.md` says where the current step stands. This order replaces
+> ADR-032's, the "Scheduling" lines of the phases below and the order of
+> work in `/docs/REFONTE.md` §4.
 
 The phases below are the original build order, kept as history and as the
-spec of what is not built yet. What is being built now is tracked in
-`/docs/STATE.md`.
-
-> **Current work** (since 2026-12-26): the visible redesign, ahead of the
-> remaining phases. In order: the whole public site on Next.js (done,
-> ADR-141); every entity type, the timeline and the graph (in progress);
-> the workshop that replaces the dashboard; then the data migration, the
-> daily Fandom sync and the full import. This replaces the order of
-> ADR-032 and the "current phase 4.3" this file carried.
+spec of what is not built yet.
 
 ## Phase 1: Foundations
 

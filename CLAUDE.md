@@ -40,9 +40,10 @@ budgets, backups, the values the kit marks `LOCAL`, dated gaps):
   follow Conventional Commits (commitlint, lefthook) and carry no credit to
   Claude or Anthropic (`scripts/commit-message.ts`, and CI).
 - **Pull requests.** Open as a draft: CI runs when it is marked ready,
-  and again at every push after. Reviewers are in `.claude/agents/`. The dashboard's `via-dashboard` pull requests merge by
-  their own path (the moderation queue; `auto-merge-dashboard.yml`
-  enables nothing today, `docs/GITHUB_INTEGRATION.md`), not by a thread.
+  and again at every push after. Reviewers are in `.claude/agents/`.
+  The dashboard's `via-dashboard` pull requests merge by their own path
+  (the moderation queue; `auto-merge-dashboard.yml` enables nothing today,
+  `docs/GITHUB_INTEGRATION.md`), not by a thread.
 - Marketing lives in 7IBO/marketing.
 
 ## Project mission
