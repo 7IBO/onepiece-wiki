@@ -23,18 +23,20 @@ type de fiche)
 - Chapitres, épisodes et tomes sont titrés par leur numéro, le nom
   dessous. Leur encadré dit le tome et l'arc avec le rang (« 7ᵉ chapitre
   sur 9 »), les épisodes qui adaptent un chapitre ou les chapitres
-  qu'adapte un épisode ; celui d'un arc dit sa saga et son rang, ses
-  chapitres et épisodes (« du ch. 69 au ch. 95 ») et ses tomes ; celui
-  d'un tome ses arcs ; celui d'un équipage ses membres à la position
+  qu'adapte un épisode, jusqu'à la position ; celui d'un arc dit sa saga
+  et son rang, ses chapitres et épisodes (« du ch. 69 au ch. 95 ») et ses
+  tomes ; celui d'une saga les mêmes, à travers ses arcs ; celui d'un
+  tome ses arcs ; celui d'un équipage de plus de huit membres sa taille
   (`server/facts.ts`, `WEB_APP.md` « The box »).
-- Une longueur ne se donne qu'une fois le contenant lu en entier ; une
-  saga ne dit jamais combien elle a d'arcs, les données ne sachant pas
-  si elle continue.
-- Manques vus en route, pour l'import (THI-2549) : Loguetown, Amazon
-  Lily, Return to Sabaody et Post-Enies Lobby ont un épisode pour
-  première apparition, donc un lecteur du manga seul ne les voit pas ;
-  Elbaph n'est rattaché à aucune saga ; les épisodes de Wano n'ont pas
-  d'arc.
+- Une longueur ne se donne qu'une fois le contenant fini à la position
+  (un suivant de son type commencé) et lu en entier ; avant, « jusqu'ici ».
+  Une saga ne dit jamais combien elle a d'arcs.
+- Manques vus en route, pour le ticket de l'import complet :
+  Loguetown, Amazon Lily, Return to Sabaody et Post-Enies Lobby ont un
+  épisode pour première apparition, donc un lecteur du manga seul ne
+  les voit pas ; Elbaph n'est rattaché à aucune saga ; les épisodes de
+  Wano n'ont pas d'arc ; neuf chapitres n'ont pour titre français que
+  « Chapitre N » (96, 432, 550, 574, 585, 731, 1043, 1044, 1053).
 - Reste de l'étape 2 : « J'ai lu ce chapitre », les liens qui gardent
   la position, la chronologie et le graphe.
 
