@@ -35,6 +35,11 @@ export function readListQuery(search: Search, facets: readonly FacetView[]): Lis
   };
 }
 
+/** Whether the reader narrowed the list: by a name or a facet. */
+export function isFiltered(query: ListQuery): boolean {
+  return query.name !== '' || Object.keys(query.facets).length > 0;
+}
+
 function fold(value: string): string {
   return value.normalize('NFD').replace(/\p{Diacritic}/gu, '').toLocaleLowerCase();
 }

@@ -71,9 +71,15 @@ anime's links often start late (Clover: ch. 391, first linked to ep.
 adaptation), and the bar names both, as the page is drawn: the chapter
 raised to what the episode already reaches when the page first shows in
 the anime (Alice: ep. 381, ch. 489, not her ch. 487),
-(« Cette fiche s’arrête au chapitre 1 et à l’épisode 1 »). A page nothing dates (359 of 4050 on 26/12, one
-of which hides a link at that point) reads the same at every position
-and has no bar.
+(« Cette fiche s’arrête au chapitre 1 et à l’épisode 1 »). A page of the
+story nothing dates (274 of 4050 on 27/12, the Elbaph arc among them)
+opens when no position is given, with only its undated facts and no
+bar. The cursor a page is drawn at says the reader gave no position
+(`UnpositionedCursor`, `loadFiche`), so what nothing dates still shows
+there, as in the lists: the page itself, its links to other such pages
+(Ann and the Bijo Bijo no Mi), and those of a dated page drawn at its
+first sight (Artur Bacca, at ch. 765, and the Dero Dero no Mi). Once a
+position is given, they may come after it (rule 5).
 
 Semantics (v1):
 
@@ -115,6 +121,23 @@ Semantics (v1):
    stay hidden from them (`entryFor`, `server/entry.ts`). The sequence
    (previous, next, « of 115 »), the lists, the links and the search
    follow it; the search after its SQL gate, before its limit.
+   A page of the story nothing dates at all (`isUndated`) could come
+   after any position: once one is given, it is in no list, search,
+   link or count until the reader stands at the last chapter and the
+   last episode (« Je suis à jour »; ADR-142, settled on 27/12,
+   Thibault can reopen it). Its own page says it is not placed in the
+   story yet and names what opens it: the last chapter and episode, or
+   only the medium the reader has not finished, which « Changer de
+   position » then opens on (`axisToFinish`). A new chapter closes it
+   again until the reader reaches it, since the page may come from that
+   chapter. A platform, a company, a reference and the databook cards,
+   known by their number alone, say nothing of the story and stay open
+   (`NOTHING_OF_THE_STORY`, an ADR-091 binding); any other work or
+   object nothing dates (a volume, an SBS, an image, a figure) waits like
+   a page of the story, since its title or caption could spoil. A link
+   to where a work is read or watched (`available-on`) is real-world
+   data and is never withheld
+   (`DATA_MODEL.md`, « Availability links »).
 6. Images: an image whose `spoiler_since` is beyond the cursor is not
    rendered (alt slot hidden entirely).
 7. **Names are gated like values.** See § Display names below: the one

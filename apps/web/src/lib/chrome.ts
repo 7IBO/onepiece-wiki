@@ -178,7 +178,13 @@ const STRINGS = {
   page: { en: '1 page', fr: '1 fiche' },
   // Lists
   listCount: { en: '{n} pages up to your position', fr: '{n} fiches jusqu’à ta position' },
+  listCountOne: { en: '1 page up to your position', fr: '1 fiche jusqu’à ta position' },
   listCountAll: { en: '{n} pages', fr: '{n} fiches' },
+  listCountAllOne: { en: '1 page', fr: '1 fiche' },
+  listEmptyFilter: {
+    en: 'No page matches this filter.',
+    fr: 'Aucune fiche ne correspond à ce filtre.',
+  },
   listEmpty: {
     en: 'Nothing here yet up to your position.',
     fr: 'Rien ici jusqu’à ta position.',
@@ -247,6 +253,23 @@ const STRINGS = {
   gatedLead: {
     en: '{name} comes later than where you are. Move your position forward to open this page.',
     fr: '{name} arrive plus loin que ta position. Avance ta position pour ouvrir cette fiche.',
+  },
+  gatedUndatedTitle: {
+    en: 'This page is not placed in the story yet.',
+    fr: 'Cette fiche n’est pas encore placée dans l’histoire.',
+  },
+  gatedUndated: {
+    en: 'It may come after your position. You can open it at chapter {ch} and episode {ep}.',
+    fr:
+      'Elle peut venir après ta position. Tu pourras l’ouvrir au chapitre {ch} et à l’épisode {ep}.',
+  },
+  gatedUndatedChapter: {
+    en: 'It may come in the manga after your position. You can open it at chapter {ch}.',
+    fr: 'Elle peut venir dans le manga après ta position. Tu pourras l’ouvrir au chapitre {ch}.',
+  },
+  gatedUndatedEpisode: {
+    en: 'It may come in the anime after your position. You can open it at episode {ep}.',
+    fr: 'Elle peut venir dans l’animé après ta position. Tu pourras l’ouvrir à l’épisode {ep}.',
   },
   gatedNoAnime: {
     en: 'You have not said which episode you are at. Say it to open this page.',

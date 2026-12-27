@@ -33,3 +33,28 @@ describe.skipIf(!existsSync(resolveDbPath()))('the bar of a page drawn at both d
     ]);
   });
 });
+
+describe.skipIf(!existsSync(resolveDbPath()))(
+  'a page nothing dates, for a reader with no position',
+  () => {
+    test('opens with its undated facts, and says it is drawn before everything', async () => {
+      // The arc of Elbaph: no chapter, episode or dated page links to it yet.
+      const elbaph = await loadFiche('arcs', 'elbaph', nobody, null);
+      expect(elbaph?.view.kind).toBe('entity');
+      expect(elbaph?.drawnAt).toBe('undated');
+    });
+
+    test('keeps its links to other pages nothing dates', async () => {
+      // Ann and the fruit she ate: neither is placed in the story yet.
+      const ann = await loadFiche('characters', 'ann', nobody, null);
+      expect(JSON.stringify(ann?.view)).toContain('bijo-bijo-no-mi');
+    });
+
+    test('closes once a position short of the end is given', async () => {
+      const at = { manga: 1100, anime: 1100 };
+      const reader: Reader = { ...nobody, cursor: at, gate: at, positioned: true };
+      const elbaph = await loadFiche('arcs', 'elbaph', reader, null);
+      expect(elbaph?.view.kind === 'gated' ? elbaph.view.undated : null).toBe(true);
+    });
+  },
+);

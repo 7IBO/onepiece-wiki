@@ -53,8 +53,20 @@ libellés en capitales espacées (voir « Ce qui est refusé ») :
 3. **Rien de caché ne part dans la page.** Ni dans le HTML, ni dans les
    données envoyées au navigateur pour l'hydratation. Ce qui est masqué
    n'existe pas pour ce lecteur.
-4. **Une valeur sans date est cachée dès qu'une position est déclarée**,
-   et part dans la file de relecture du dashboard.
+4. **Ce que rien ne date se cache dès qu'une position est déclarée**,
+   jusqu'à ce que le lecteur soit au dernier chapitre et au dernier
+   épisode (tranché le 27/12, ADR-142, Thibault peut le rouvrir). Les
+   unes et les autres iront dans la file de relecture du dashboard :
+   - une fiche de l'histoire sans date sort des listes, de la recherche,
+     des liens et des compteurs ; sa page dit qu'elle n'est pas encore
+     placée dans l'histoire et à quel chapitre et quel épisode elle
+     s'ouvre. Les fiches du monde réel (une plateforme, une société, une
+     référence) et les cartes de databook, connues par leur seul numéro,
+     restent ouvertes ;
+   - la valeur sans date d'une propriété marquée `spoiler_sensitive`
+     (statut, prime…) suit dans la PR suivante. Une valeur sans date qui
+     ne dit rien de l'histoire (un nom, une date de sortie) reste
+     affichée.
 5. **Une navigation courte.** L'en-tête porte quatre éléments (logo,
    recherche, position, langue). Le menu a cinq entrées au plus
    (Personnages, Fruits, Équipages, Lieux, Histoire), ordonnées par des

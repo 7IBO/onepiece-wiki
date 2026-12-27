@@ -13,7 +13,7 @@ import { type AxisPoint, EMPTY_CURSOR, type ProgressCursor } from '../../../serv
 import { isEntityOpened } from '../../../server/sitemap';
 import { buildTypeGroups, type EntityView } from '../../../server/views';
 import { type Locale, t, tf } from '../../lib/chrome';
-import { loadFiche } from '../../lib/fiche';
+import { axisToFinish, loadFiche } from '../../lib/fiche';
 import { type FicheTab, ficheTabs, findTab, tabFallback } from '../../lib/fiche-tabs';
 import { pageHeading } from '../../lib/heading';
 import { buildNav } from '../../lib/nav';
@@ -25,6 +25,13 @@ import { isSlug } from '../../lib/slug';
 import { Overview, TabBody } from './FicheSections';
 import { Infobox } from './Infobox';
 import { PosBar } from './PosBar';
+
+/** What a page nothing dates says it waits for: one medium, or both. */
+const UNDATED_LEAD = {
+  manga: 'gatedUndatedChapter',
+  anime: 'gatedUndatedEpisode',
+  both: 'gatedUndated',
+} as const;
 
 export type FicheParams = { readonly type: string; readonly slug: string; };
 export type SearchParams = Readonly<Record<string, string | string[] | undefined>>;
@@ -166,14 +173,21 @@ export async function Fiche({ params, section, search }: {
         {head}
         <PosBar
           locale={locale}
-          lead={t(locale, 'gatedTitle')}
-          // A manga reader said no episode: none is assumed seen (`gateCursor`).
-          more={axisOf(view.type) === 'anime' && reader.cursor.anime === null
+          lead={t(locale, view.undated ? 'gatedUndatedTitle' : 'gatedTitle')}
+          more={view.undated
+            // The base holds chapters and episodes: the extent is never empty there.
+            ? tf(locale, UNDATED_LEAD[axisToFinish(reader) ?? 'both'], {
+              ch: reader.extent.manga ?? '',
+              ep: reader.extent.anime ?? '',
+            })
+            // A manga reader said no episode: none is assumed seen (`gateCursor`).
+            : axisOf(view.type) === 'anime' && reader.cursor.anime === null
             ? t(locale, 'gatedNoAnime')
             : tf(locale, 'gatedLead', { name: view.name })}
           extent={reader.extent}
           position={reader.cursor}
           mark={readHere(view.type, view.number, reader.cursor)}
+          openAt={view.undated ? axisToFinish(reader) : null}
         />
       </>
     );
@@ -192,7 +206,7 @@ export async function Fiche({ params, section, search }: {
   return (
     <>
       {head}
-      {/* A page nothing dates reads the same at every position: no bar. */}
+      {/* A page nothing dates has no point to stop at: no bar. */}
       {unpositioned && drawnAt !== null && drawnAt !== 'undated'
         ? (
           <PosBar

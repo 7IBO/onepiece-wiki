@@ -15,8 +15,54 @@ this file is the current status + the open threads.
 > consciemment, pas à les interdire. Casser + migrer le corpus d'un
 > coup est le mode normal.
 
-**Last updated**: 2026-12-27 (étape 2 : « J'ai lu ce chapitre », après
-l'encadré de chaque type de fiche)
+**Last updated**: 2026-12-27 (étape 2 : les fiches sans date, après
+« J'ai lu ce chapitre »)
+
+## 2026-12-27 : les fiches sans date (étape 2, troisième PR)
+
+- Une fiche de l'histoire que rien ne date (274 le 27/12 : 77 lieux, 57
+  personnages, 52 équipages, 44 fruits, 22 navires, 12 armes, 6 arcs dont
+  celui d'Elbaph, 4 organisations) pouvait suivre n'importe quelle
+  position, et les listes, la recherche, les liens et les compteurs la
+  montraient quand même. Une fois une position donnée, elle n'y est
+  plus ; sa page dit qu'elle n'est pas encore placée dans l'histoire et
+  ce qui l'ouvre : le dernier chapitre et le dernier épisode, ou le seul
+  média qui reste à finir.
+  Sans position, elle s'ouvre avec ses liens vers les autres fiches sans
+  date (ADR-142, `isUndated`, `server/entry.ts` ; `WEB_APP.md`, règle
+  5). Les fiches du monde réel (2 plateformes, 1 référence) et les 82
+  cartes de databook, connues par leur seul numéro, restent ouvertes ;
+  un lien vers où lire ou regarder une œuvre n'est jamais retenu. Une
+  liste vide à une position (aucun navire au ch. 1) le dit en une ligne,
+  et une liste vidée par un filtre dit que rien n'y correspond.
+- À corriger dans les données, vu par les relectures : cinq arcs de
+  l'animé hors manga (Caesar Retrieval, Silver Mine, Marine Rookie,
+  Cidre Guild, Uta's Past) et l'arc d'Elbaph ne sont liés à aucun
+  épisode, donc cachés avant la fin, même à qui regarde Elbaph à l'ép.
+  1178. Leurs épisodes sont à relier à l'import. Le Dero Dero no Mi
+  reste sans date alors que son mangeur, Artur Bacca, est daté :
+  `entryFor` date une fiche par la première apparition de ses liens, et
+  Artur Bacca n'en a pas ; le dater par la date de ses liens est à
+  décider avec l'import.
+- Vu par les relectures, sans fuite aujourd'hui : une valeur ou un
+  qualificatif qui nomme une fiche devient un lien sans le contrôle de
+  `isEntityIdVisible` (11 dans les données, aucune vers une fiche non
+  rencontrée) ; le texte de référencement d'une fiche fermée
+  (`seoGated`) parle de progression, faux pour une fiche sans date
+  (elle est en `noindex`).
+- Reste, vu en mesurant : 199 valeurs sans date de propriétés marquées
+  `spoiler_sensitive` au schéma (83 statuts, 47 classifications, 35
+  primes, 30 métiers, 4 modèles de Zoan) s'affichent à toute position.
+  Elles suivront la même règle dans la PR suivante. Les autres valeurs
+  sans date (noms, régions, dates de sortie, anniversaires) ne disent
+  rien de l'histoire et restent affichées (`REFONTE.md` §4, précisé en
+  ce sens).
+- Reste de l'étape 2 : les liens qui gardent `?scope=`, la chronologie
+  et le graphe, puis les restes des relectures de l'étape 1. Vu par les
+  relectures de la PR précédente, hors de celle-ci : au ch. 1043, la
+  fiche du chapitre dit « Dans le tome : Warrior of Liberation », titre
+  du tome 103 qui est celui du ch. 1044 ; la feuille de position donne
+  la fin de l'arc de Wano (ch. 1057) au-delà de la position.
 
 ## 2026-12-27 : « J'ai lu ce chapitre » (étape 2, deuxième PR)
 
@@ -38,13 +84,7 @@ l'encadré de chaque type de fiche)
   un axe ; la ligne de chargement s'affiche pendant le nouveau rendu.
 - L'accueil ne calcule plus les rubriques, que sa page ne lisait pas.
   `MONITORING.md` et `DEPLOYMENT.md` disent que le site tourne sous Node.
-- Reste de l'étape 2 : les fiches sans date encore listées dès qu'une
-  position est déclarée (fuite, prochaine PR), les liens qui gardent
-  `?scope=`, la chronologie et le graphe, puis les restes des relectures
-  de l'étape 1. Vu par les relectures, hors de cette PR : au ch. 1043, la
-  fiche du chapitre dit « Dans le tome : Warrior of Liberation », titre
-  du tome 103 qui est celui du ch. 1044 ; la feuille de position donne la
-  fin de l'arc de Wano (ch. 1057) au-delà de la position.
+- Ce qui restait de l'étape 2 est repris dans l'entrée suivante.
 
 ## 2026-12-27 : l'encadré de chaque type (étape 2, première PR)
 
