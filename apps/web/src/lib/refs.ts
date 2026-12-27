@@ -8,18 +8,18 @@
  */
 import type { FactRankView } from '../../server/facts';
 import type { EntityChip } from '../../server/views';
-import { type ChromeKey, type Locale, t, tf } from './chrome';
+import { type ChromeKey, formatCount, type Locale, t, tf } from './chrome';
 
 const SHORT: Readonly<Record<string, ChromeKey>> = {
   'manga-chapter': 'chapterShort',
   'anime-episode': 'episodeShort',
   volume: 'volumeShort',
 };
-const NOUN: Readonly<Record<string, ChromeKey>> = {
-  'manga-chapter': 'nounChapter',
-  'anime-episode': 'nounEpisode',
-  arc: 'nounArc',
-  volume: 'nounVolume',
+const NOUN: Readonly<Record<string, readonly [ChromeKey, ChromeKey]>> = {
+  'manga-chapter': ['nounChapter', 'nounChapters'],
+  'anime-episode': ['nounEpisode', 'nounEpisodes'],
+  arc: ['nounArc', 'nounArcs'],
+  volume: ['nounVolume', 'nounVolumes'],
 };
 const TITLE: Readonly<Record<string, ChromeKey>> = {
   'manga-chapter': 'chapterTitle',
@@ -62,12 +62,25 @@ function ordinal(n: number, locale: Locale): string {
  * type says its number (« saga n° 2 »), which agrees with any noun.
  */
 export function rankLabel(rank: FactRankView, locale: Locale): string {
-  const key = NOUN[rank.type];
-  if (key === undefined) {
+  const nouns = NOUN[rank.type];
+  if (nouns === undefined) {
     return tf(locale, 'rankPlain', { noun: rank.typeLabel.toLocaleLowerCase(locale), n: rank.n });
   }
-  const values = { noun: t(locale, key), n: rank.n, ord: ordinal(rank.n, locale) };
-  return rank.of === null
-    ? tf(locale, 'rankOpen', values)
-    : tf(locale, 'rankOf', { ...values, of: rank.of });
+  const values = { noun: t(locale, nouns[0]), n: rank.n, ord: ordinal(rank.n, locale) };
+  if (rank.of !== null) return tf(locale, 'rankOf', { ...values, of: rank.of });
+  return tf(locale, rank.parentType === 'saga' ? 'rankInSaga' : 'rankOpen', values);
+}
+
+/** « 27 chapitres », « 12 chapitres jusqu’ici »; the bare figure for a type with no noun here. */
+export function countLabel(
+  n: number,
+  type: string | null,
+  complete: boolean,
+  locale: Locale,
+): string {
+  const nouns = type === null ? undefined : NOUN[type];
+  const noun = nouns === undefined ? '' : t(locale, nouns[n === 1 ? 0 : 1]);
+  return tf(locale, complete ? 'countOf' : 'countSoFar', { n: formatCount(locale, n), noun })
+    .replace(/\s+/g, ' ')
+    .trim();
 }

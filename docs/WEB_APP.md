@@ -215,23 +215,32 @@ address per tab, in English, that never carries the position.
 **The box** (`server/facts.ts`, settled on 27/12, Thibault can reopen
 it): beside the page's own values, rows read off its links. A numbered
 page (chapter, episode, volume) is titled by its number (« Chapitre
-69 ») with its name under it; its box leaves out that number and that
-name, and its previous and next pages say their number too. A chapter
-gives its volume and its arc, each with its rank (« 7ᵉ chapitre sur
-9 »), and the episodes that adapt it; an episode the chapters it
-adapts (past four, as a span). An arc gives its saga and its rank
-there (« 5ᵉ arc »), how many chapters and episodes it holds with their
-span (« du ch. 69 au ch. 95 ») and the volumes they sit in; a volume
-the arcs of its chapters; a crew its members at the position.
+69 ») with its name under it, also when the name is still only « Chapitre
+1043 »; its box leaves out that number and that name, and its previous
+and next pages say their number over their name. A chapter gives its
+volume (« Tome : 8 ») and its arc, each with its rank (« 7ᵉ chapitre sur
+9 »), then « Dans l’animé », the episodes that adapt it; an episode « D’après »,
+the chapters it adapts. Every adapted page is named once one of them is
+within the position, those past it by their number alone, unlinked;
+past four, a contiguous run reads as a span and leaves the page's
+Apparitions tab, a run with gaps keeps it. An arc gives its saga and
+its rank there (« 5ᵉ arc de la saga »), the span of its chapters and
+episodes (« du ch. 69 au ch. 95 », « 27 chapitres » under it) and the
+volumes they sit in; a saga the same spans, through its arcs; a volume
+the arcs of its chapters; a crew of more than eight members its size,
+after its captain. A first appearance a row already names is not
+repeated.
 
-A length is given only once the reader has seen all of the container;
-before, the count says « à ta position » and the span stops there. A
-saga never gives its number of arcs: the data cannot tell whether it is
-still running. The rows come from the `part-of-*`, `adapted-by` and
-`member-of` edges of the page kinds that have a template (sources,
-containers, crews); a page without them gets none. `facts.ts` is part
-of the presentation layer, like `views.ts`, for the bindings ADR-091
-allows.
+A length is given only once the container is over at the reader's
+position: the next one of its type has begun there, and every page it
+holds is within it. Until then the count says « jusqu’ici » and the span
+stops at the position; the last arc published is never over. A saga
+never gives its number of arcs. The rows come from the `part-of-*`,
+`adapted-by` and `member-of` edges of the page kinds that have a
+template (sources, containers, crews); a page without them gets none.
+`facts.ts` is part of the presentation layer, like `views.ts`, for the
+bindings ADR-091 allows; the numbered titles and what the head says
+are in `src/lib/heading.ts` and `src/lib/refs.ts`.
 
 **Rows**: a list row holds two lines, the name, then its role or
 identity line, with the chapter or episode on the right (under the name

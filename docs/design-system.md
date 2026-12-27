@@ -32,6 +32,7 @@ Instrument Sans (SIL OFL, `public/fonts/`), one variable family:
 | Class   | Size (phone) | Weight, width       | Use                                           |
 | ------- | ------------ | ------------------- | --------------------------------------------- |
 | `.h1`   | 40 px (32)   | 700, condensed 75 % | a page's name; the home's stays 40 on a phone |
+| `.ttl`  | 20 px        | 500                 | a numbered page's name, under its number      |
 | `.h2`   | 22 px        | 600                 | a section                                     |
 | `.h3`   | 17 px        | 600                 | a heading inside a text                       |
 | `.lead` | 17 px        | 400, `fg-2`         | the line under a title                        |

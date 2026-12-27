@@ -74,6 +74,28 @@ describe.skipIf(!hasArtifact)('the rows a page reads off its links', () => {
     expect(byKey(facts, 'saga')?.rank?.of).toBeNull();
   });
 
+  test('a saga counts chapters and episodes, and says no length while it runs', async () => {
+    const facts = await factsOf('sagas', 'east-blue', { manga: 96, anime: 48 });
+    expect(byKey(facts, 'holds:arc')).toBeUndefined();
+    expect(byKey(facts, 'holds:manga-chapter')).toMatchObject({ count: 96, complete: false });
+    expect(byKey(facts, 'holds:anime-episode')?.complete).toBe(false);
+    const over = await factsOf('sagas', 'east-blue', far);
+    expect(byKey(over, 'holds:manga-chapter')).toMatchObject({ count: 100, complete: true });
+  });
+
+  test('the last arc published is never told complete', async () => {
+    const facts = await factsOf('arcs', 'egghead', far);
+    expect(byKey(facts, 'holds:manga-chapter')?.complete).toBe(false);
+  });
+
+  test('an episode names every chapter it adapts, linking those within the position', async () => {
+    const facts = await factsOf('episodes', '31', { manga: 70, anime: 31 });
+    const row = byKey(facts, 'adapted-by.inverse');
+    expect(row?.links.map((chip) => chip.slug)).toEqual(['69', '70']);
+    expect(row?.closed.map((chip) => chip.slug)).toEqual(['71']);
+    expect(row?.consumes).toBe('adapted-by.inverse');
+  });
+
   test('a manga reader is not told which episodes adapt a chapter', async () => {
     const facts = await factsOf('chapters', '69', { manga: 1100, anime: null });
     expect(byKey(facts, 'adapted-by')).toBeUndefined();

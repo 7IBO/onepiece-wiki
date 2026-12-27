@@ -222,6 +222,7 @@ a[aria-current] .cnt { color: var(--color-fg); }
 .ibox dd .when { font-size: 13px; font-weight: 400; line-height: 1.4; color: var(--color-fg-2); }
 .ibox dd .when .ch { color: inherit; }
 .ibox dd .multi { display: flex; flex-direction: column; }
+.ibox dd .off { font-weight: 400; color: var(--color-fg-2); }
 .ibox .ft { display: flex; align-items: center; gap: 4px 12px; flex-wrap: wrap; padding: 8px 14px; border-top: 1px solid var(--color-line); font-size: 13px; color: var(--color-fg-3); }
 .ibox .ft a { display: inline-flex; align-items: center; min-height: 32px; color: var(--color-fg-2); transition: color var(--t1) var(--ease-out); }
 .ibox .ft a:hover { color: var(--color-fg); }
@@ -384,10 +385,8 @@ a[aria-current] .cnt { color: var(--color-fg); }
   .ibox dd:not(:has(.val, .when a, .multi)) > .ln:not(:only-child) { position: static; }
   .ibox dd:not(:has(.val, .when a, .multi)) > .ln:not(:only-child)::after { inset: 0; width: auto; transform: none; }
   /* Several links one above the other: each grows into the gap it shares. */
-  .ibox dd .multi { gap: 8px; }
-  .ibox dd .multi > .ln::after { content: ''; position: absolute; left: 50%; width: max(100%, 44px); top: -4px; bottom: -4px; transform: translateX(-50%); }
-  .ibox dd .multi > .ln:first-child::after { top: -10px; }
-  .ibox dd .multi > .ln:last-child::after { bottom: -10px; }
+  .ibox dd .multi { gap: 20px; }
+  .ibox dd .multi > .ln::after, .ibox dd > .span > .ln::after { content: ''; position: absolute; left: 50%; width: max(100%, 44px); top: -10px; bottom: -10px; transform: translateX(-50%); }
   .sech a { min-height: 44px; }
   .it { grid-template-areas: "n n" "d m"; align-items: baseline; min-height: 64px; column-gap: 12px; }
   .it.av { grid-template-areas: "im n n" "im d m"; }

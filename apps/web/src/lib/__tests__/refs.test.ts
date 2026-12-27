@@ -1,5 +1,5 @@
 import { describe, expect, test } from 'bun:test';
-import { numberedTitle, rankLabel, refLabel } from '../refs';
+import { countLabel, numberedTitle, rankLabel, refLabel } from '../refs';
 
 const chip = (type: string, slug: string, name: string) => ({
   id: `${type}:${slug}`,
@@ -26,11 +26,18 @@ describe('how a page is referred to', () => {
 });
 
 describe('a rank in a container', () => {
-  const rank = (type: string, n: number, of: number | null) => ({ type, typeLabel: 'Saga', n, of });
+  const rank = (type: string, n: number, of: number | null, parentType = 'volume') => ({
+    type,
+    typeLabel: 'Saga',
+    n,
+    of,
+    parentType,
+  });
 
   test('in French, with the masculine ordinal', () => {
     expect(rankLabel(rank('manga-chapter', 1, 27), 'fr')).toBe('1ᵉʳ chapitre sur 27');
     expect(rankLabel(rank('arc', 5, null), 'fr')).toBe('5ᵉ arc');
+    expect(rankLabel(rank('arc', 1, null, 'saga'), 'fr')).toBe('1ᵉʳ arc de la saga');
   });
 
   test('in English, never read as a page number', () => {
@@ -41,5 +48,15 @@ describe('a rank in a container', () => {
 
   test('a type without a noun of its own says its number', () => {
     expect(rankLabel(rank('saga', 2, null), 'fr')).toBe('saga n° 2');
+  });
+});
+
+describe('a count', () => {
+  test('says what it counts, and that it stops at the position', () => {
+    expect(countLabel(27, 'manga-chapter', true, 'fr')).toBe('27 chapitres');
+    expect(countLabel(1, 'manga-chapter', true, 'fr')).toBe('1 chapitre');
+    expect(countLabel(12, 'manga-chapter', false, 'fr')).toBe('12 chapitres jusqu’ici');
+    expect(countLabel(4, 'volume', true, 'en')).toBe('4 volumes');
+    expect(countLabel(9, null, false, 'fr')).toBe('9 jusqu’ici');
   });
 });
