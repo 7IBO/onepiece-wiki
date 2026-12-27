@@ -96,6 +96,10 @@ const STRINGS = {
     en: 'This page stops at episode {n}.',
     fr: 'Cette fiche s’arrête à l’épisode {n}.',
   },
+  firstSightBoth: {
+    en: 'This page stops at chapter {ch} and episode {ep}.',
+    fr: 'Cette fiche s’arrête au chapitre {ch} et à l’épisode {ep}.',
+  },
   firstSightMore: {
     en: 'Say where you are: the page will show everything up to there, nothing after.',
     fr: 'Dis où tu en es : la fiche montrera tout jusque-là, rien après.',
@@ -155,8 +159,10 @@ const STRINGS = {
     en: 'The whole wiki stops there: nothing that follows is sent to your browser.',
     fr: 'Tout le wiki s’arrête là : rien de ce qui suit n’est envoyé à ton navigateur.',
   },
-  homeNextChapter: { en: 'I read the next chapter', fr: 'J’ai lu le chapitre suivant' },
-  homeNextEpisode: { en: 'I saw the next episode', fr: 'J’ai vu l’épisode suivant' },
+  readNextChapter: { en: 'I read the next chapter', fr: 'J’ai lu le chapitre suivant' },
+  readNextEpisode: { en: 'I watched the next episode', fr: 'J’ai vu l’épisode suivant' },
+  readThisChapter: { en: 'I read this chapter', fr: 'J’ai lu ce chapitre' },
+  readThisEpisode: { en: 'I watched this episode', fr: 'J’ai vu cet épisode' },
   homeChange: { en: 'Change my position', fr: 'Changer de position' },
   roadAria: {
     en: 'Your road: {unit} {n}. What follows is not shown.',
@@ -237,10 +243,14 @@ const STRINGS = {
     fr: 'Faits repris du Wiki One Piece sur Fandom (CC BY-SA) et confrontés à One Piece API.',
   },
   emptySection: { en: 'Nothing here up to your position.', fr: 'Rien ici jusqu’à ta position.' },
-  gatedTitle: { en: 'Not yet in your story', fr: 'Pas encore dans ton histoire' },
+  gatedTitle: { en: 'Not yet in your story.', fr: 'Pas encore dans ton histoire.' },
   gatedLead: {
     en: '{name} comes later than where you are. Move your position forward to open this page.',
     fr: '{name} arrive plus loin que ta position. Avance ta position pour ouvrir cette fiche.',
+  },
+  gatedNoAnime: {
+    en: 'You have not said which episode you are at. Say it to open this page.',
+    fr: 'Tu n’as pas dit à quel épisode tu en es. Dis-le pour ouvrir cette fiche.',
   },
   // A value's record
   valueDetail: { en: 'About this value: {label}', fr: 'Détails de la valeur : {label}' },

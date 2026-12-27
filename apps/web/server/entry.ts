@@ -12,6 +12,7 @@ import {
   CURSOR_AXES,
   cursorActive,
   isSourceVisible,
+  mangaReachedAt,
   type ProgressCursor,
 } from './progress.ts';
 
@@ -27,6 +28,7 @@ type LinkedEntries = {
 let memoPath: string | null = null;
 const entriesById = new Map<string, string | null>();
 let linkedEntries: LinkedEntries | null = null;
+let adaptations: readonly db.AdaptationRow[] | null = null;
 
 function memoFresh(): void {
   const path = db.resolveDbPath();
@@ -34,6 +36,7 @@ function memoFresh(): void {
   memoPath = path;
   entriesById.clear();
   linkedEntries = null;
+  adaptations = null;
 }
 
 type Tally = Map<keyof ProgressCursor, string>;
@@ -160,4 +163,58 @@ export function isEntityIdVisible(id: string, cursor: ProgressCursor): boolean {
   if (!cursorActive(cursor)) return true;
   const row = db.getEntityById(id);
   return row === null || isEntityVisible(row, cursor);
+}
+
+/**
+ * How far, in chapters, a debut on one axis may sit from the other's:
+ * the anime reorders what it adapts, so a true pair can be twenty
+ * chapters apart (A.O.: ch. 551 and ep. 460, seven). Past that, the
+ * appearance links of the other axis are missing their start, and the
+ * earliest of them is a later scene, not a debut (Clover: ch. 391, but
+ * linked to no episode before 1119).
+ */
+const DEBUT_DRIFT = 20;
+
+/**
+ * Where a page first shows on another axis than `axis`, given its debut
+ * `n` on that axis: the earliest chapter or episode among its own
+ * appearance links (the inferred edges to one), kept only when the
+ * adaptation agrees it is the same moment (`DEBUT_DRIFT`). A page drawn
+ * without a position stands at its debut in both media, so its first
+ * appearance can name the chapter and the episode (WEB_APP.md, « The
+ * box »). Null for a chapter or an episode, whose links to the other
+ * axis are its adaptation, not a debut.
+ */
+export function debutBesides(id: string, own: AxisPoint): AxisPoint | null {
+  if (axisPointOf(id) !== null) return null;
+  let best: AxisPoint | null = null;
+  for (const edge of db.listRelationsFrom(id)) {
+    if (!edge.is_inferred) continue;
+    const point = axisPointOf(edge.target_entity_id);
+    if (point === null || point.axis === own.axis) continue;
+    if (best === null || point.n < best.n) best = point;
+  }
+  if (best === null) return null;
+  memoFresh();
+  adaptations ??= db.listAdaptations();
+  const [chapter, episode] = own.axis === 'manga' ? [own.n, best.n] : [best.n, own.n];
+  const reached = mangaReachedAt(episode, adaptations);
+  if (reached === null) return null;
+  // The extra axis may only open what the page's own debut already holds.
+  const drift = own.axis === 'manga' ? reached - chapter : chapter - reached;
+  return drift <= DEBUT_DRIFT ? best : null;
+}
+
+/**
+ * The page of the other axis's debut (`debutBesides`), for a page whose
+ * first appearance is a chapter or an episode, once the reader has met it.
+ */
+export function firstBesidesRow(row: db.EntityRow, cursor: ProgressCursor): db.EntityRow | null {
+  const own = axisPointOf(row.first_appearance_source);
+  const point = own === null ? null : debutBesides(row.id, own);
+  const type = CURSOR_AXES.find((entry) => entry.axis === point?.axis)?.sourceType;
+  const other = point === null || type === undefined
+    ? null
+    : db.getEntityById(`${type}:${point.n}`);
+  return other !== null && isEntityVisible(other, cursor) ? other : null;
 }

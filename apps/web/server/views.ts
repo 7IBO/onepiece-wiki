@@ -24,7 +24,7 @@ import { getCatalogue } from './catalogue.ts';
 // form is transform-proof; keep type imports separate.
 import * as db from './db.ts';
 import type { EntityRow, PropertyRow, RelationRow } from './db.ts';
-import { entryFor, entryOf, isEntityVisible } from './entry.ts';
+import { debutBesides, entryFor, entryOf, firstBesidesRow, isEntityVisible } from './entry.ts';
 import { buildFacts, type FactView } from './facts.ts';
 import { type LinkTemplateEntry, resolveAvailabilityUrl } from './links.ts';
 import {
@@ -183,17 +183,11 @@ export type CrossedView = {
 };
 
 export type HomeView = {
-  readonly groups: readonly TypeGroup[];
-  readonly totalEntities: number | null; // null when shared (ADR-135)
   /** The works just behind the cursor; empty when none is declared. */
   readonly crossed: readonly CrossedView[];
-  /** Inclusive ordinal span of `crossed`, for the section's overline. */
-  readonly crossedSpan: { readonly from: number; readonly to: number; } | null;
   /** Null when the reader has declared no progression at all. */
   readonly reading: ReadingView | null;
   readonly releases: readonly ReleaseView[];
-  /** Echoed so the page can mount its own progression control. */
-  readonly cursor: ProgressCursor;
 };
 
 // ---------------------------------------------------------------------------
@@ -466,6 +460,8 @@ export type SequenceView = {
   readonly total: number;
   readonly prev: SequenceNeighbourView | null;
   readonly next: SequenceNeighbourView | null;
+  /** The next chapter or episode past the reader's position: its address and number, never its name. */
+  readonly beyond: Pick<EntityChip, 'urlSegment' | 'slug'> & { readonly number: number; } | null;
 };
 
 /**
@@ -503,6 +499,8 @@ export type EntityView = {
   /** The name in Japanese and in rōmaji, when the corpus has them for the name shown. */
   readonly original: OriginalNameView | null;
   readonly firstAppearance: EntityChip | null;
+  /** The debut on the other axis (chapter or episode), once the reader has reached it. */
+  readonly firstBesides: EntityChip | null;
   readonly image: ImageView | null;
   /** Every OTHER visible depiction — episode stills, covers, plates. */
   readonly gallery: readonly ImageView[];
@@ -548,6 +546,8 @@ export type GatedEntityView = {
   readonly typeLabel: string;
   readonly slug: string;
   readonly name: string;
+  /** Its number on its type's axis (« Chapitre 1044 »), which says nothing of what happens in it. */
+  readonly number: number | null;
 };
 
 export type EntityPageView = EntityView | GatedEntityView;
@@ -945,6 +945,7 @@ function buildSequence(
     if (isEntityVisible(sibling, cursor)) total += 1;
   }
   const schema = cat.propertyTypes.get(propertyId);
+  const after = index.get(number + 1);
   return {
     propertyId,
     label: schema === undefined ? humanize(propertyId) : pickLabel(schema.labels, locale),
@@ -952,6 +953,10 @@ function buildSequence(
     total,
     prev: neighbour(-1),
     next: neighbour(1),
+    beyond: after === undefined || isEntityVisible(after, cursor)
+        || !CURSOR_AXES.some((entry) => entry.sourceType === row.type)
+      ? null
+      : { urlSegment: urlSegmentOf(cat, after.type), slug: after.slug, number: number + 1 },
   };
 }
 
@@ -1666,20 +1671,9 @@ export async function buildTypeGroups(
 
 export async function buildHomeView(locale: Locale, cursor: ProgressCursor): Promise<HomeView> {
   const cat = await getCatalogue();
-  const { groups, total } = await buildTypeGroups(locale, cursor);
   const reading = buildReading(cat, locale, cursor);
   const crossed = buildCrossed(cat, locale, cursor, reading?.primary ?? null);
-  return {
-    groups,
-    totalEntities: total,
-    crossed,
-    crossedSpan: crossed.length === 0
-      ? null
-      : { from: crossed[crossed.length - 1]!.number, to: crossed[0]!.number },
-    reading,
-    releases: buildReleases(cat, locale, cursor),
-    cursor,
-  };
+  return { crossed, reading, releases: buildReleases(cat, locale, cursor) };
 }
 
 /**
@@ -2862,19 +2856,20 @@ function buildMissingProperties(
  * the story (`entryFor`: its first appearance, or what it is linked
  * to); else the earliest chapter or episode one of its values is dated
  * by; else 'undated', and only its undated facts are shown. Null when
- * no such page exists.
+ * no such page exists. `besides`: its debut in the other medium.
  */
 export async function firstSightOf(
   type: string,
   slug: string,
-): Promise<AxisPoint | 'undated' | null> {
+): Promise<AxisPoint & { readonly besides: AxisPoint | null; } | 'undated' | null> {
   const cat = await getCatalogue();
   const row = db.getEntityBySlug(resolveTypeSegment(cat, type), slug);
   if (row === null) return null;
-  const own = axisPointOf(row.id) ?? axisPointOf(entryFor(row.id, row.first_appearance_source));
-  if (own !== null) return own;
-  const dated = db.listProperties(row.id).map((property) => axisPointOf(property.since_source));
-  return earliestPoint(dated) ?? 'undated';
+  const own = axisPointOf(row.id) ?? axisPointOf(entryFor(row.id, row.first_appearance_source))
+    ?? earliestPoint(
+      db.listProperties(row.id).map((property) => axisPointOf(property.since_source)),
+    );
+  return own === null ? 'undated' : { ...own, besides: debutBesides(row.id, own) };
 }
 
 export async function buildEntityView(
@@ -2894,7 +2889,9 @@ export async function buildEntityView(
   // the entity itself as a source, sits beyond the cursor.
   if (!isEntityVisible(row, cursor)) {
     const urlSegment = urlSegmentOf(cat, row.type);
-    return { kind: 'gated', type: row.type, urlSegment, typeLabel, slug: row.slug, name };
+    const axis = ordinalPropertyOf(cat, row.type);
+    const number = axis === null ? null : ordinalValue(row, axis);
+    return { kind: 'gated', type: row.type, urlSegment, typeLabel, slug: row.slug, name, number };
   }
 
   const edges = db.listRelationsFrom(row.id).filter((edge) => isEdgeVisible(edge, cursor));
@@ -2934,6 +2931,7 @@ export async function buildEntityView(
     ? null
     : chipFor(row.first_appearance_source, cat, locale, cursor);
   const images = resolveEntityImages(row, edges, cursor, scope, locale, name);
+  const besides = firstBesidesRow(row, cursor);
   return {
     kind: 'entity',
     id: row.id,
@@ -2944,6 +2942,7 @@ export async function buildEntityView(
     name,
     original: originalName(row, name, locale),
     firstAppearance,
+    firstBesides: besides === null ? null : chipForRow(besides, cat, locale, cursor),
     image: images[0] ?? null,
     gallery: images.slice(1),
     sequence: buildSequence(row, cat, locale, cursor),

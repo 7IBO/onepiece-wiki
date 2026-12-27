@@ -242,12 +242,23 @@ export function Infobox(
   factRows('tail');
   const first = view.firstAppearance;
   if (first !== null && !namedByFacts(view.facts).has(first.id)) {
+    const other = view.firstBesides;
     rows.push(
       <div key='first'>
         <dt>{t(locale, 'firstAppearance')}</dt>
         <dd>
-          <Link className='ln' href={hrefOf(first)}>{refLabel(first, locale)}</Link>
-          {first.name === refLabel(first, locale)
+          {other === null
+            ? <Link className='ln' href={hrefOf(first)}>{refLabel(first, locale)}</Link>
+            : (
+              // One line for the pair (the cell stacks its children), and no
+              // title under it: the title is the chapter's, not the episode's.
+              <span className='span'>
+                <Link className='ln' href={hrefOf(first)}>{refLabel(first, locale)}</Link>
+                <span className='sep' aria-hidden='true'>·</span>
+                <Link className='ln' href={hrefOf(other)}>{refLabel(other, locale)}</Link>
+              </span>
+            )}
+          {other !== null || first.name === refLabel(first, locale)
             ? null
             : <span className='when'>{first.name}</span>}
         </dd>

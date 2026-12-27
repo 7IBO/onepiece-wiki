@@ -275,10 +275,11 @@ a[aria-current] .cnt { color: var(--color-fg); }
 
 /* Pager between neighbours */
 .pager { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-top: 64px; }
-.pager a { display: block; padding: 16px; border-radius: var(--radius-lg); background: var(--color-bg-2); transition: background-color var(--t1) var(--ease-out); }
-.pager a:hover { background: var(--color-hover); }
+.pager a, .pager button { display: block; padding: 16px; border-radius: var(--radius-lg); background: var(--color-bg-2); transition: background-color var(--t1) var(--ease-out); }
+.pager button { width: 100%; border: 0; font: inherit; color: inherit; cursor: pointer; display: flex; flex-direction: column; justify-content: flex-start; text-align: inherit; }
+.pager a:hover, .pager button:hover { background: var(--color-hover); }
 .pager small { display: block; font-size: 13px; color: var(--color-fg-3); }
-.pager a > span { display: block; font-weight: 500; text-wrap: balance; }
+.pager a > span, .pager button > span { display: block; font-weight: 500; text-wrap: balance; }
 .pager .next { grid-column: 2; text-align: right; }
 
 /* Sources under an article */
@@ -289,6 +290,12 @@ a[aria-current] .cnt { color: var(--color-fg); }
 .posbar p { flex: 1 1 320px; font-size: 14px; color: var(--color-fg-2); text-wrap: pretty; }
 .posbar p b { color: var(--color-fg); font-weight: 500; }
 .posbar .acts { display: flex; gap: 8px; }
+/* The title takes focus when the bar it was in goes: no ring for a heading. */
+.h1:focus { outline: none; }
+/* While the page is drawn again, the button holds a loading line at its foot. */
+.posbar .btn, .pager button { position: relative; }
+.posbar .btn > .lline, .pager button > .lline { position: absolute; left: 12px; right: 12px; bottom: 4px; display: block; }
+.posbar .btn:disabled, .pager button:disabled { cursor: progress; }
 
 /* ---------- Overlays ---------- */
 .scrim { position: fixed; inset: 0; z-index: 40; background: rgba(0, 0, 0, 0.6); transition: opacity var(--t2) var(--ease-out); }
@@ -400,8 +407,9 @@ a[aria-current] .cnt { color: var(--color-fg); }
   .pager { grid-template-columns: minmax(0, 1fr); gap: 8px; margin-top: 48px; }
   .pager .next { grid-column: 1; text-align: left; }
   .posbar { padding: 16px; }
-  .posbar .acts { width: 100%; }
-  .posbar .btn { flex: 1; }
+  .posbar .acts { width: 100%; flex-wrap: wrap; }
+  /* Two equal halves; one under the other when they do not fit. */
+  .posbar .btn { flex: 1 1 0; min-width: max-content; }
   .route .lab, .note, .tbl, .dpop, .crumb, .orig { font-size: 14px; }
   .credit { width: 36px; height: 36px; }
   .credit::after { content: ''; position: absolute; inset: -4px; }

@@ -19,9 +19,12 @@ import { type FicheTab, LIST_PREVIEW } from '../../lib/fiche-tabs';
 import { pagerLabel } from '../../lib/heading';
 import { Markdown } from '../../lib/markdown';
 import { around, NUMS_WINDOW } from '../../lib/nums';
+import type { Position } from '../../lib/position';
+import { readNext } from '../../lib/read-mark';
 import { hrefOf, refLabel } from '../../lib/refs';
 import { Credit } from './Credit';
 import { Dated, Value } from './Infobox';
+import { ReadNextButton } from './ReadMark';
 import { Ref } from './Ref';
 import { Nums, Row, RowList, Section } from './Rows';
 
@@ -173,11 +176,16 @@ function SourcesLine(
 }
 
 export function Overview(
-  { view, locale, tabs }: Props & { readonly tabs: readonly FicheTab[]; },
+  { view, locale, tabs, position }: Props & {
+    readonly tabs: readonly FicheTab[];
+    /** The position as the reader gave it: the pager offers the next chapter from the reader's own. */
+    readonly position: Position;
+  },
 ): ReactElement {
   const tab = (id: string): FicheTab | null =>
     tabs.find((candidate) => candidate.id === id) ?? null;
   const template = view.template;
+  const next = readNext(view.type, view.sequence, position);
   return (
     <>
       {view.narrative === null ? null : (
@@ -288,7 +296,8 @@ export function Overview(
         </Section>
       )}
 
-      {view.sequence === null || (view.sequence.prev === null && view.sequence.next === null)
+      {view.sequence === null
+          || (view.sequence.prev === null && view.sequence.next === null && next === null)
         ? null
         : (
           <nav className='pager' aria-label={view.sequence.label}>
@@ -299,7 +308,9 @@ export function Overview(
               </Link>
             )}
             {view.sequence.next === null
-              ? null
+              ? (next === null
+                ? null
+                : <ReadNextButton next={next} type={view.type} locale={locale} />)
               : (
                 <Link className='next' href={hrefOf(view.sequence.next.chip)}>
                   <small>{pagerLabel(view, view.sequence.next, 'next', locale)}</small>

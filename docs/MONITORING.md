@@ -108,11 +108,13 @@ makes or pastes a token. A preview's signature would be refused, so
 previews and local runs do not sign: they send nothing unless
 `CONSOLE_INGEST_TOKEN` is set there.
 
-On the site, which runs on Vercel's Bun runtime, the request context
-`@vercel/oidc` reads holds no `x-vercel-oidc-token` header: each request
-hands its own header to the package (`rememberOidcToken`), which
-exchanges it for the console's audience. The dashboard, on Node, finds
-the header itself; the same call there is only a fallback.
+Both apps run on Node (the site since its Next.js rebuild, ADR-141). On
+Bun, the request context `@vercel/oidc` reads held no
+`x-vercel-oidc-token` header, so each request of the site still hands
+its own header to the package (`rememberOidcToken`), which exchanges it
+for the console's audience. On Node the package finds the header itself,
+as on the dashboard: the call is now a fallback, kept until a signed
+send from the site is seen at the console, then removed.
 
 `CONSOLE_INGEST_TOKEN`, if ever set in a project, is used only when the
 signature fails (2 s at most to get it: a cold function needed more than
@@ -121,9 +123,9 @@ arriving, the console's own `INGEST_TOKEN_ONEPIECE` can go.
 
 Every send is handed to Vercel's `waitUntil` (`inBackground`): it leaves
 after the answer, never delays a page, and is not lost when the function
-freezes. Not yet proven on the site: `waitUntil` reads the same request
-context, so if Bun gives none it does nothing, and a send relies on the
-instance staying up.
+freezes. `waitUntil` reads the same request context, which Vercel's Node
+functions give (the dashboard's sends leave that way); on the site it is
+proven by the same first signed send as above.
 
 ### Sign of life and test error
 

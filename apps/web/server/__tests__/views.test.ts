@@ -34,13 +34,13 @@ async function entity(
 }
 
 describe.skipIf(!hasArtifact)('reader view models (real artifact)', () => {
-  test('home view groups every entity type with counts', async () => {
-    const { buildHomeView } = await import('../views.ts');
-    const home = await buildHomeView('en', cursor());
-    expect(home.totalEntities).toBeGreaterThan(0);
-    const allTypes = home.groups.flatMap((group) => group.types.map((t) => t.id));
+  test('the sections group every entity type with counts', async () => {
+    const { buildTypeGroups } = await import('../views.ts');
+    const { groups, total } = await buildTypeGroups('en', cursor());
+    expect(total).toBeGreaterThan(0);
+    const allTypes = groups.flatMap((group) => group.types.map((t) => t.id));
     expect(allTypes).toContain('character');
-    const character = home.groups
+    const character = groups
       .flatMap((group) => group.types)
       .find((t) => t.id === 'character');
     expect(character?.label).toBe('Characters');
@@ -261,6 +261,8 @@ describe.skipIf(!hasArtifact)('reader view models (real artifact)', () => {
       null,
     );
     expect(chapter?.kind).toBe('gated');
+    // Its number is all it says: « Chapitre 1044 », for « J'ai lu ce chapitre ».
+    if (chapter?.kind === 'gated') expect(chapter.number).toBe(1044);
     // No cursor → fully rendered.
     const open = await buildEntityView('arc', 'wano-country', 'en', cursor(), null);
     expect(open?.kind).toBe('entity');
@@ -365,6 +367,9 @@ describe.skipIf(!hasArtifact)('reader view models (real artifact)', () => {
     const ch1043 = await entity('manga-chapter', '1043', 'en', cursor(1043));
     // 1044 exists, but announcing even its title would be a spoiler.
     expect(ch1043.sequence?.next).toBeNull();
+    // Its address and number are no spoiler: « J'ai lu le chapitre suivant » leads there.
+    expect(ch1043.sequence?.beyond).toEqual({ urlSegment: 'chapters', slug: '1044', number: 1044 });
+    expect((await entity('manga-chapter', '1043')).sequence?.beyond).toBeNull();
     // `prev` was asserted null with the comment "1042 is not in the
     // corpus" — an absence, which proved nothing about the gate, and
     // which a later import falsified. The claim that holds for ANY
@@ -609,14 +614,14 @@ describe.skipIf(!hasArtifact)('reader view models (real artifact)', () => {
 });
 
 describe.skipIf(!hasArtifact)('ce que le schema retire du wiki public', () => {
-  test("un type `public_listing: false` ne figure pas dans l'accueil", async () => {
+  test('un type `public_listing: false` ne figure pas dans les rubriques', async () => {
     // `streaming-platform` est de la donnee de production : Crunchyroll
     // est utile sur la fiche d'un episode (« ou le regarder »), pas
     // comme rubrique a parcourir. Le drapeau vit au SCHEMA — une liste
     // de types en dur dans le template serait un id code en dur.
-    const { buildHomeView } = await import('../views.ts');
-    const home = await buildHomeView('en', cursor());
-    const ids = home.groups.flatMap((group) => group.types.map((t) => t.id));
+    const { buildTypeGroups } = await import('../views.ts');
+    const { groups } = await buildTypeGroups('en', cursor());
+    const ids = groups.flatMap((group) => group.types.map((t) => t.id));
     expect(ids).not.toContain('streaming-platform');
     // Et le total compte ce qui est PARCOURABLE, pas ce qui existe.
     expect(ids).toContain('character');
@@ -867,21 +872,55 @@ describe.skipIf(!hasArtifact)(
 describe.skipIf(!hasArtifact)('where a page is drawn for a reader with no position', () => {
   test('a chapter or an episode is drawn at itself', async () => {
     const { firstSightOf } = await import('../views.ts');
-    expect(await firstSightOf('chapters', '1044')).toEqual({ axis: 'manga', n: 1044 });
-    expect(await firstSightOf('episodes', '12')).toEqual({ axis: 'anime', n: 12 });
+    // Never at its adaptation: chapter 1 is adapted by episode 4.
+    expect(await firstSightOf('chapters', '1044')).toEqual({
+      axis: 'manga',
+      n: 1044,
+      besides: null,
+    });
+    expect(await firstSightOf('episodes', '12')).toEqual({ axis: 'anime', n: 12, besides: null });
   });
 
-  test('a character is drawn at its first appearance', async () => {
+  test('a character is drawn at its first appearance, in both media when it has both', async () => {
     const { firstSightOf } = await import('../views.ts');
-    expect(await firstSightOf('characters', 'monkey-d-luffy')).toEqual({ axis: 'manga', n: 1 });
+    expect(await firstSightOf('characters', 'monkey-d-luffy')).toEqual({
+      axis: 'manga',
+      n: 1,
+      besides: { axis: 'anime', n: 1 },
+    });
+    // Debuts in episode 460, inside the adaptation of its first chapter (455 to 461).
+    expect(await firstSightOf('characters', 'a-o')).toEqual({
+      axis: 'manga',
+      n: 551,
+      besides: { axis: 'anime', n: 460 },
+    });
+    // Seen only in the anime: nothing besides.
+    expect(await firstSightOf('characters', 'abi')).toEqual({
+      axis: 'anime',
+      n: 317,
+      besides: null,
+    });
+  });
+
+  test('an episode is no debut when the adaptation puts it far past the first chapter', async () => {
+    const { firstSightOf } = await import('../views.ts');
+    // Their episode links start late: Clover at 1119 for ch. 391, Anjo at 400 for ch. 1.
+    for (const [slug, n] of [['clou-d-clover', 391], ['anjo', 1], ['demalo-black', 598]] as const) {
+      expect(await firstSightOf('characters', slug)).toEqual({ axis: 'manga', n, besides: null });
+    }
+    const clover = await entity('characters', 'clou-d-clover', 'en', cursor(1100, 1150));
+    expect(clover.firstBesides).toBeNull();
+    const ao = await entity('characters', 'a-o', 'en', cursor(1100, 1150));
+    expect(ao.firstBesides?.id).toBe('anime-episode:460');
+    // Not named before the reader reaches it.
+    expect((await entity('characters', 'a-o', 'en', cursor(1100, null))).firstBesides).toBeNull();
   });
 
   test('a page first seen outside the manga and the anime is still drawn at a chapter or an episode', async () => {
     const { firstSightOf } = await import('../views.ts');
     // First seen in a databook card, featured from Wano Act 3 on.
     const sight = await firstSightOf('characters', 'who-s-who');
-    expect(sight).toEqual({ axis: 'manga', n: expect.any(Number) });
-    const n = sight !== null && sight !== 'undated' ? sight.n : 0;
+    const n = sight !== null && sight !== 'undated' && sight.axis === 'manga' ? sight.n : 0;
     expect(n).toBeGreaterThanOrEqual(970);
     expect(n).toBeLessThanOrEqual(980);
   });
@@ -946,6 +985,8 @@ describe.skipIf(!hasArtifact)('a page dated by what it holds', () => {
     expect(volume?.kind === 'entity' ? volume.sequence?.next : 'gated').toBeNull();
     const arc = await buildEntityView('arcs', 'romance-dawn', 'en', cursor(3), null);
     expect(arc?.kind === 'entity' ? arc.sequence?.next ?? null : 'gated').toBeNull();
+    // Only chapters and episodes name the next one past the position: an arc's slug is its name.
+    expect(arc?.kind === 'entity' ? arc.sequence?.beyond ?? null : 'gated').toBeNull();
   });
 
   test('the search does not list a saga the reader has not reached', async () => {
