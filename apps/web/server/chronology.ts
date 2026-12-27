@@ -2,20 +2,26 @@
  * The chronology: every arc in its place on the axis the reader follows,
  * up to their position. It cuts the picker's scale of arcs (views.ts,
  * built from the corpus) the way every page is cut: an arc appears once
- * its first chapter or episode is reached, an arc still under way shows
- * where it started and never where it ends, and names are resolved at
- * the reader's position. What is past the position never leaves here.
+ * its page is open to the reader, an arc is over only once a later one
+ * has begun (the last one shown, or published, never is), and an arc
+ * not over shows where it started, never where it ends. Names are
+ * resolved at the reader's position. Nothing past it leaves here.
  */
 import { getCatalogue } from './catalogue.ts';
 // Namespace import: see the note in `views.ts`.
 import * as db from './db.ts';
 import { isEntityIdVisible } from './entry.ts';
 import { cursorActive, type ProgressCursor } from './progress.ts';
-import type { Locale, ProgressArcView, ProgressPickerView } from './views.ts';
+import {
+  type Locale,
+  type ProgressArcView,
+  type ProgressPickerView,
+  resolveEntityName,
+} from './views.ts';
 
 export type ChronologyAxis = keyof ProgressCursor;
 
-/** A stretch of chapters or episodes; `to` is null while the reader is inside it. */
+/** A stretch of chapters or episodes; `to` is null while the arc is not over. */
 export type ChronologySpan = {
   readonly from: number;
   readonly to: number | null;
@@ -27,7 +33,7 @@ export type ChronologyArcView = {
   readonly href: string;
   /** On the axis followed. */
   readonly main: ChronologySpan;
-  /** On the other axis, cut the same way; null when the arc has no source there. */
+  /** On the other axis; null when the arc has none there, or none the reader has reached. */
   readonly other: ChronologySpan | null;
   /** The arc that holds the reader's position. */
   readonly here: boolean;
@@ -42,7 +48,7 @@ export type ChronologySagaView = {
 
 export type ChronologyView = {
   readonly axis: ChronologyAxis;
-  /** The axes the page can follow: both without a position, else those the reader reaches. */
+  /** The axes the page can follow: both without a position, else those the reader gave. */
   readonly axes: readonly ChronologyAxis[];
   /** The last chapter or episode reached on the axis; null without a position. */
   readonly position: number | null;
@@ -53,7 +59,7 @@ export type ChronologyView = {
 
 export type ChronologyReader = {
   readonly locale: Locale;
-  /** The position as the reader gave it: it picks the axis shown first. */
+  /** The position as the reader gave it: it picks the axes. */
   readonly cursor: ProgressCursor;
   /** The position facts are gated by. */
   readonly gate: ProgressCursor;
@@ -67,39 +73,39 @@ function otherAxis(axis: ChronologyAxis): ChronologyAxis {
 }
 
 /**
- * The axes offered. A reader who gave a chapter alone reaches no episode
- * (the gate never infers the anime from the manga), so their page has
- * one axis; an episode alone also reaches the chapters it adapts.
+ * The axes offered: those the reader gave. An episode alone also reaches
+ * the chapters it adapts, but a manga axis would then speak of chapters
+ * the reader never read; the anime axis already names them.
  */
-export function chronologyAxes(gate: ProgressCursor): readonly ChronologyAxis[] {
-  if (!cursorActive(gate)) return AXES;
-  return AXES.filter((axis) => gate[axis] !== null);
+export function chronologyAxes(cursor: ProgressCursor): readonly ChronologyAxis[] {
+  if (!cursorActive(cursor)) return AXES;
+  return AXES.filter((axis) => cursor[axis] !== null);
 }
 
-/** The axis asked for when the page offers it, else the one the reader gave first. */
+/** The axis asked for when the page offers it, else the first offered. */
 export function chronologyAxis(
   requested: string | null,
-  cursor: ProgressCursor,
   axes: readonly ChronologyAxis[],
 ): ChronologyAxis {
-  const offered = axes.find((axis) => axis === requested);
-  if (offered !== undefined) return offered;
-  const given = AXES.find((axis) => cursor[axis] !== null && axes.includes(axis));
-  return given ?? axes[0] ?? 'manga';
+  return axes.find((axis) => axis === requested) ?? axes[0] ?? 'manga';
 }
 
-function cut(
+/**
+ * A span as the reader may see it. `over` says the arc has ended for
+ * them; `reached` is their position on this axis, null when they gave
+ * none there: the whole span of an arc that is over is then shown, as
+ * the arc's own page shows it.
+ */
+function spanFor(
   range: readonly [number, number] | null,
-  position: number | null,
-  open: boolean,
+  over: boolean,
+  positioned: boolean,
+  reached: number | null,
 ): ChronologySpan | null {
   if (range === null) return null;
-  const ends = !open && (position === null || range[1] <= position);
+  if (positioned && reached !== null && range[0] > reached) return null;
+  const ends = over && (reached === null || range[1] <= reached);
   return { from: range[0], to: ends ? range[1] : null };
-}
-
-function slugOf(id: string): string {
-  return db.getEntityById(id)?.slug ?? id.slice(id.indexOf(':') + 1);
 }
 
 export async function buildChronology(
@@ -108,15 +114,15 @@ export async function buildChronology(
   requested: string | null,
 ): Promise<ChronologyView> {
   const cat = await getCatalogue();
-  const segmentOf = (id: string): string => {
-    const type = id.slice(0, id.indexOf(':'));
-    return cat.entityTypes.get(type)?.url_segment ?? type;
-  };
   const { gate, locale } = reader;
   const positioned = cursorActive(gate);
-  const axes = chronologyAxes(gate);
-  const axis = chronologyAxis(requested, reader.cursor, axes);
-  const position = positioned ? gate[axis] : null;
+  const axes = chronologyAxes(reader.cursor);
+  const axis = chronologyAxis(requested, axes);
+  const other = otherAxis(axis);
+  const extent = reader.extent[axis];
+  const given = positioned ? gate[axis] : null;
+  // A hand-written cookie past the last release draws no longer scale.
+  const position = given === null || extent === null ? given : Math.min(given, extent);
 
   const opened = (arc: ProgressArcView): boolean => {
     const range = arc.range[axis];
@@ -126,34 +132,50 @@ export async function buildChronology(
   };
   const shown = picker.sagas.map((saga) => ({ saga, arcs: saga.arcs.filter(opened) }))
     .filter((entry) => entry.arcs.length > 0);
+  const last = shown.at(-1)?.arcs.at(-1)?.id ?? null;
 
-  // The arc that holds the position, the first in reading order: the
-  // one the header names (`arcAt`, src/lib/arcs.ts).
-  const here = position === null ? null : shown.flatMap((entry) => entry.arcs).find((arc) => {
-    const range = arc.range[axis];
-    return range !== null && range[0] <= position && position <= range[1];
-  })?.id ?? null;
+  // The arc that holds the position, the first in reading order, as the
+  // header names it (`arcAt`); none when that arc's page is not open yet.
+  const here = position === null
+    ? null
+    : shown.flatMap((entry) => entry.arcs).find((arc) => {
+      const range = arc.range[axis];
+      return range !== null && range[0] <= position && position <= range[1];
+    })?.id ?? null;
 
-  const sagas = shown.map(({ saga, arcs }): ChronologySagaView => ({
-    id: saga.id,
-    name: db.displayNameAtCursor(saga.id, gate, locale) ?? saga.name,
-    href: isEntityIdVisible(saga.id, gate) ? `/${segmentOf(saga.id)}/${slugOf(saga.id)}` : null,
-    arcs: arcs.map((arc): ChronologyArcView => {
-      const main = cut(arc.range[axis], position, false) ?? { from: 0, to: null };
-      return {
+  const page = (id: string): { readonly name: string; readonly href: string; } | null => {
+    const row = db.getEntityById(id);
+    if (row === null) return null;
+    const segment = cat.entityTypes.get(row.type)?.url_segment ?? row.type;
+    return { name: resolveEntityName(row, cat, locale, gate), href: `/${segment}/${row.slug}` };
+  };
+
+  const sagas: ChronologySagaView[] = [];
+  for (const { saga, arcs } of shown) {
+    const sagaPage = page(saga.id);
+    if (sagaPage === null) continue;
+    const views: ChronologyArcView[] = [];
+    for (const arc of arcs) {
+      const arcPage = page(arc.id);
+      // Over once a later arc has begun: the last one shown never is.
+      const main = spanFor(arc.range[axis], arc.id !== last, positioned, position);
+      if (arcPage === null || main === null) continue;
+      views.push({
         id: arc.id,
-        name: db.displayNameAtCursor(arc.id, gate, locale) ?? arc.name,
-        href: `/${segmentOf(arc.id)}/${slugOf(arc.id)}`,
+        ...arcPage,
         main,
-        other: cut(arc.range[otherAxis(axis)], null, main.to === null),
+        other: spanFor(arc.range[other], main.to !== null, positioned, gate[other]),
         here: arc.id === here,
-      };
-    }),
-  }));
+      });
+    }
+    if (views.length === 0) continue;
+    sagas.push({
+      id: saga.id,
+      name: sagaPage.name,
+      href: isEntityIdVisible(saga.id, gate) ? sagaPage.href : null,
+      arcs: views,
+    });
+  }
 
-  const lastEnd = Math.max(
-    1,
-    ...picker.sagas.flatMap((saga) => saga.arcs.map((arc) => arc.range[axis]?.[1] ?? 1)),
-  );
-  return { axis, axes, position, scale: position ?? reader.extent[axis] ?? lastEnd, sagas };
+  return { axis, axes, position, scale: Math.max(1, position ?? extent ?? 1), sagas };
 }

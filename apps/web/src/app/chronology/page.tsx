@@ -9,6 +9,7 @@ import {
 } from '../../../server/chronology';
 import { PosBar } from '../../components/wiki/PosBar';
 import { type Locale, t, tf } from '../../lib/chrome';
+import { barOf, markAt, percent, scaleMarks } from '../../lib/chronology-scale';
 import { progressPicker } from '../../lib/nav';
 import { readReader } from '../../lib/reader';
 import { canonicalUrl, pageMetadata } from '../../lib/seo';
@@ -36,7 +37,17 @@ function spanText(span: ChronologySpan, axis: ChronologyAxis, locale: Locale): s
   });
 }
 
-/** « ch. 1 à 7 · ép. 1 à 4 », or « depuis le ch. 909 · ép. 890 » for the arc under way. */
+/** What an arc not over says: where it started, on both axes when it has both. */
+function sinceText(arc: ChronologyArcView, axis: ChronologyAxis, locale: Locale): string {
+  if (arc.other === null) {
+    return tf(locale, axis === 'manga' ? 'sinceChapter' : 'sinceEpisode', { n: arc.main.from });
+  }
+  return axis === 'manga'
+    ? tf(locale, 'sinceChapterEpisode', { ch: arc.main.from, ep: arc.other.from })
+    : tf(locale, 'sinceEpisodeChapter', { ep: arc.main.from, ch: arc.other.from });
+}
+
+/** « ch. 1 to 7 · ep. 1 to 3 », or « since ch. 909 and ep. 890 » for an arc not over. */
 function Spans(
   { arc, axis, locale }: {
     readonly arc: ChronologyArcView;
@@ -45,35 +56,31 @@ function Spans(
   },
 ): ReactElement {
   const other: ChronologyAxis = axis === 'manga' ? 'anime' : 'manga';
-  const main = arc.main.to === null
-    ? tf(locale, axis === 'manga' ? 'sinceChapter' : 'sinceEpisode', { n: arc.main.from })
-    : spanText(arc.main, axis, locale);
   return (
     <span className='rg'>
-      <span className='cx'>{main}</span>
-      {arc.other === null ? null : (
-        <>
-          <span className='sep' aria-hidden='true'>·</span>
-          <span className='cx'>{spanText(arc.other, other, locale)}</span>
-        </>
-      )}
-      {arc.here ? <span className='me'>{t(locale, 'chronoHere')}</span> : null}
+      {arc.main.to === null
+        ? <span className='cx'>{sinceText(arc, axis, locale)}</span>
+        : (
+          <>
+            <span className='cx'>{spanText(arc.main, axis, locale)}</span>
+            {arc.other === null ? null : (
+              <>
+                <span className='sep' aria-hidden='true'>·</span>
+                <span className='cx'>{spanText(arc.other, other, locale)}</span>
+              </>
+            )}
+          </>
+        )}
+      {arc.here
+        ? (
+          <>
+            {' '}
+            <span className='me'>{t(locale, 'chronoHere')}</span>
+          </>
+        )
+        : null}
     </span>
   );
-}
-
-/** Round marks on the scale: the first, a few even steps, the last, never two touching. */
-function marks(scale: number): readonly number[] {
-  const steps = [10, 20, 25, 50, 100, 200, 250, 500, 1000];
-  const step = steps.find((candidate) => scale / candidate <= 5) ?? 1000;
-  const out = [1];
-  for (let n = step; scale - n >= step * 0.8; n += step) out.push(n);
-  if (scale > 1) out.push(scale);
-  return out;
-}
-
-function percent(n: number): string {
-  return `${Math.round(n * 10000) / 100}%`;
 }
 
 export default async function ChronologyPage({ searchParams }: Props): Promise<ReactElement> {
@@ -95,6 +102,7 @@ export default async function ChronologyPage({ searchParams }: Props): Promise<R
         <div>
           <h1 className='h1'>{t(locale, 'chronology')}</h1>
           <p className='lead'>{lead}</p>
+          {axis === 'anime' ? <p className='note'>{t(locale, 'chronoAnimeOnly')}</p> : null}
         </div>
         {view.axes.length < 2
           ? null
@@ -134,19 +142,19 @@ export default async function ChronologyPage({ searchParams }: Props): Promise<R
               <span>{t(locale, 'chronoColArc')}</span>
               <span>{t(locale, axis === 'manga' ? 'chronoColSpan' : 'chronoColSpanAnime')}</span>
               <span className='sc'>
-                {marks(scale).map((n) => (
-                  <span key={n} style={{ left: percent(n === 1 ? 0 : n / scale) }}>{n}</span>
+                {scaleMarks(scale).map((n) => (
+                  <span key={n} style={{ left: percent(markAt(n, scale)) }}>{n}</span>
                 ))}
               </span>
             </div>
             {view.sagas.map((saga) => (
               <section key={saga.id} className='chg' aria-labelledby={saga.id.replace(':', '-')}>
-                <h2 id={saga.id.replace(':', '-')} className='h2'>
+                <h2 id={saga.id.replace(':', '-')} className='sgh'>
                   {saga.href === null ? saga.name : <Link href={saga.href}>{saga.name}</Link>}
                 </h2>
                 <ol className='arcs'>
                   {saga.arcs.map((arc) => {
-                    const to = arc.main.to ?? position ?? arc.main.from;
+                    const bar = barOf(arc.main.from, arc.main.to ?? position ?? scale, scale);
                     return (
                       <li
                         key={arc.id}
@@ -156,12 +164,7 @@ export default async function ChronologyPage({ searchParams }: Props): Promise<R
                         <Link className='t' href={arc.href}>{arc.name}</Link>
                         <Spans arc={arc} axis={axis} locale={locale} />
                         <span className='trk' aria-hidden='true'>
-                          <i
-                            style={{
-                              left: percent((arc.main.from - 1) / scale),
-                              width: percent((to - arc.main.from + 1) / scale),
-                            }}
-                          />
+                          <i style={{ left: percent(bar.left), width: percent(bar.width) }} />
                         </span>
                       </li>
                     );
@@ -178,7 +181,6 @@ export default async function ChronologyPage({ searchParams }: Props): Promise<R
             )}
           </div>
         )}
-      {axis === 'anime' ? <p className='note cnote'>{t(locale, 'chronoAnimeOnly')}</p> : null}
     </>
   );
 }

@@ -280,17 +280,22 @@ until a position is set.
 **The chronology** (`server/chronology.ts`, settled on 27/12, Thibault
 can reopen it): the picker's scale of arcs (`buildProgressPicker`), cut
 like every page. On the axis followed, an arc appears once its first
-chapter or episode is reached and its page is open to the reader; the
-arc that holds the position shows where it started on both axes and
-never where it ends (« depuis le ch. 909 · ép. 890 »), so its end never
-leaves the server. The bars are drawn on the scale from 1 to the
-position, or to the last release without one. A reader who gave a
-chapter alone reaches no episode, so their page follows the manga only;
-an episode alone also reaches the chapters it adapts, and the page
-offers both, the anime first. `?axis=` asks for an axis and is ignored
-when the reader does not reach it. Arcs of the anime alone have no saga
-in the data, so the page leaves them out, as the picker does, and says
-so on the anime axis.
+chapter or episode is reached and its page is open to the reader. As
+for a length (below), an arc is over only once a later one has begun:
+the last one shown, and the last one published, are never over. An arc
+not over shows where it started (« depuis le ch. 909 et l’ép. 890 »),
+never where it ends, so its end never leaves the server; on the arc's
+last chapter it is still not over. The other axis is cut the same way
+at the reader's position there: a span or a start past it is not shown.
+A reader who gave no position on the other axis sees the whole span of
+an arc that is over there, as the arc's own page shows it. The page
+offers the axes the reader gave (both without a position): an episode
+alone reaches the chapters it adapts, but a manga axis would then speak
+of chapters never read, and the anime axis already names them.
+`?axis=` asks for an axis and is ignored when it is not offered. Names
+go through `resolveEntityName`. Arcs of the anime alone have no saga in
+the data, so the page leaves them out, as the picker does, and says so
+on the anime axis. The scale's geometry is `src/lib/chronology-scale.ts`.
 
 **Tabs** (`src/lib/fiche-tabs.ts`, settled on 20/12): Présentation
 first and Sources last; between them a tab exists only when it shows
@@ -501,6 +506,6 @@ missing locale falls back to EN then to the key. URLs stay locale-free
 
 ## Out of scope for this step (ROADMAP Phase 6.x)
 
-The chronology and the graph of links (step 2 of the redesign), OG
+The graph of links (step 2 of the redesign), OG
 images and JSON-LD (`docs/SEO.md`), the atelier in this app (step 3),
 PWA/offline.

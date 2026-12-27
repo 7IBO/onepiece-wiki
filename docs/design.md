@@ -113,7 +113,7 @@ dark only, so every capture is dark.
 | Arc, saga, volume                                               | Histoire    | n/a               | yes         | n/a         | n/a        | n/a     | n/a             | no               | yes | yes  |
 | Chapter, episode                                                | Histoire    | n/a               | yes         | n/a         | n/a        | n/a     | n/a             | no               | yes | yes  |
 | SBS, databook card                                              | Histoire    | n/a               | yes         | n/a         | n/a        | n/a     | n/a             | no               | yes | yes  |
-| Chronology (manga, anime)                                       | Histoire    | n/a               | n/a         | yes         | n/a        | n/a     | n/a             | yes              | no  | no   |
+| Chronology (manga, anime)                                       | Histoire    | n/a               | no          | yes         | n/a        | n/a     | n/a             | yes              | no  | no   |
 | Closed page: past the position, or not placed in the story yet  | Fiches      | n/a               | n/a         | n/a         | n/a        | n/a     | n/a             | yes              | no  | no   |
 | Search results                                                  | Recherche   | yes (empty query) | no          | yes         | n/a        | n/a     | yes (no result) | no               | yes | yes  |
 | Not found (type, entity)                                        | Recherche   | n/a               | n/a         | n/a         | n/a        | n/a     | yes             | n/a              | yes | yes  |
@@ -124,6 +124,8 @@ Why « n/a »:
   shows no waiting state. The redesign adds one (REFONTE part 2,
   « Vitesse »), drawn on its boards.
 - Server error: no view triggers one without breaking the code.
+- Chronology, empty: only a cookie written by hand at chapter 0 reaches it;
+  the position sheet starts at 1.
   `/sitemap.xml` answers 404 until launch on purpose (#189, #192).
 - Empty list: no entity type is empty in the data, but at a position a
   type can have nothing yet (no ship nor organisation at ch. 1, since

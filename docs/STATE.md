@@ -21,15 +21,27 @@ this file is the current status + the open threads.
 
 - `/chronology` place chaque arc dans les chapitres ou les épisodes
   lus, jusqu'à la position, groupé par saga, d'après la planche
-  « Histoire » du canevas. L'arc en cours ne dit que son début
-  (« depuis le ch. 909 · ép. 890 ») : sa fin ne quitte pas le serveur.
-  Elle ouvre le groupe « Histoire » du menu et entre au sitemap.
+  « Histoire » du canevas. Un arc n'est fini qu'une fois le suivant
+  commencé : celui où l'on est, même à son dernier chapitre, et le
+  dernier paru (Elbaph) ne disent que leur début (« depuis le ch. 909
+  et l'ép. 890 »). L'autre axe est coupé à la position du lecteur sur
+  cet axe. La page ouvre le groupe « Histoire » du menu et entre au
+  sitemap.
 - Les groupes par mer de la planche (East Blue, Paradis, Nouveau Monde,
   noms japonais) ne sont pas dans les données : la page groupe par saga.
   Les 16 arcs de l'animé seul n'ont pas de saga et restent hors de la
   page, comme du sélecteur de position ; la page le dit sur l'axe animé.
-- Qui n'a donné qu'un chapitre n'a que l'axe manga : la porte ne déduit
-  pas l'animé du manga.
+- La page suit les axes que le lecteur a donnés (les deux sans
+  position) : un épisode seul atteint aussi des chapitres, mais l'axe
+  manga parlerait alors de chapitres jamais lus. La planche montrait le
+  choix manga ou animé à un lecteur du ch. 1043 seul : il n'apparaît
+  qu'avec les deux positions, ou aucune.
+- Les sagas sont de petits titres au-dessus de leurs arcs, comme sur la
+  planche ; la planche groupait aussi par mer, absente des données.
+- Aux ép. 4, 19, 78, 783, 878 et 1156, l'en-tête nomme l'arc qui
+  commence alors que sa fiche n'est pas encore ouverte (sa première
+  apparition est au chapitre) : la page ne le montre pas, et rien n'y
+  dit « tu es là ». L'ancre sur deux axes (`IDEAS.md`) le réglerait.
 
 ## 2026-12-27 : chaque épisode relié à son arc (étape 2, cinquième PR)
 

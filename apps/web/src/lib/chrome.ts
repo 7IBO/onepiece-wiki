@@ -107,22 +107,22 @@ const STRINGS = {
   // The chronology
   chronology: { en: 'Chronology', fr: 'Chronologie' },
   chronoLeadManga: {
-    en: 'Each arc in its place in the chapters you have read, up to your position.',
-    fr: 'Chaque arc à sa place dans les chapitres que tu as lus, jusqu’à ta position.',
+    en: 'Every arc in its place, up to your chapter.',
+    fr: 'Chaque arc à sa place, jusqu’à ton chapitre.',
   },
   chronoLeadAnime: {
-    en: 'Each arc in its place in the episodes you have watched, up to your position.',
-    fr: 'Chaque arc à sa place dans les épisodes que tu as vus, jusqu’à ta position.',
+    en: 'Every arc in its place, up to your episode.',
+    fr: 'Chaque arc à sa place, jusqu’à ton épisode.',
   },
   chronoLeadAll: {
-    en: 'Each arc in its place in the chapters and episodes released so far.',
-    fr: 'Chaque arc à sa place dans les chapitres et les épisodes parus.',
+    en: 'Every arc in its place in the chapters and episodes.',
+    fr: 'Chaque arc à sa place dans les chapitres et les épisodes.',
   },
   chronoMore: {
     en: 'Say where you are: the chronology will stop there, with nothing after.',
     fr: 'Dis où tu en es : la chronologie s’arrêtera là, sans rien après.',
   },
-  chronoAxis: { en: 'Follow', fr: 'Suivre' },
+  chronoAxis: { en: 'Follow the manga or the anime', fr: 'Suivre le manga ou l’animé' },
   chronoColArc: { en: 'Arc', fr: 'Arc' },
   chronoColSpan: { en: 'Chapters and episodes', fr: 'Chapitres et épisodes' },
   chronoColSpanAnime: { en: 'Episodes and chapters', fr: 'Épisodes et chapitres' },
@@ -130,18 +130,26 @@ const STRINGS = {
   spanEpisodes: { en: 'ep. {from} to {to}', fr: 'ép. {from} à {to}' },
   sinceChapter: { en: 'since ch. {n}', fr: 'depuis le ch. {n}' },
   sinceEpisode: { en: 'since ep. {n}', fr: 'depuis l’ép. {n}' },
+  sinceChapterEpisode: {
+    en: 'since ch. {ch} and ep. {ep}',
+    fr: 'depuis le ch. {ch} et l’ép. {ep}',
+  },
+  sinceEpisodeChapter: {
+    en: 'since ep. {ep} and ch. {ch}',
+    fr: 'depuis l’ép. {ep} et le ch. {ch}',
+  },
   chronoHere: { en: 'you are here', fr: 'tu es là' },
   chronoAfterChapter: {
-    en: 'After chapter {n}: nothing is shown until you move on.',
+    en: 'After chapter {n}: nothing is shown until you read further.',
     fr: 'Après le chapitre {n} : rien d’affiché tant que tu n’as pas avancé.',
   },
   chronoAfterEpisode: {
-    en: 'After episode {n}: nothing is shown until you move on.',
+    en: 'After episode {n}: nothing is shown until you watch further.',
     fr: 'Après l’épisode {n} : rien d’affiché tant que tu n’as pas avancé.',
   },
   chronoAnimeOnly: {
-    en: 'Arcs of the anime alone are not placed here yet.',
-    fr: 'Les arcs propres à l’animé n’y sont pas encore placés.',
+    en: 'Anime-only arcs are not on this page.',
+    fr: 'Les arcs propres à l’animé ne figurent pas sur cette page.',
   },
   chronoEmpty: { en: 'No arc to place yet.', fr: 'Aucun arc à placer pour l’instant.' },
   // References
