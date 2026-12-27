@@ -158,6 +158,10 @@ function FactRow(
       </Link>
     );
     if (!bare && refLabel(only, locale) !== only.name) under = only.name;
+    // One page of a container still running is not all it holds.
+    if (item.key.startsWith('holds:') && item.count !== null && !item.complete) {
+      under = countLabel(item.count, item.countType, false, locale);
+    }
   } else if (item.links.length > 0) {
     main = (
       <span className='multi'>

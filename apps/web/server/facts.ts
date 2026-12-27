@@ -212,8 +212,8 @@ function positionFacts(
 
 /**
  * The episodes a chapter is adapted in, or the chapters an episode
- * adapts, within the reader's position like every edge (WEB_APP.md, rule
- * 5). Past four, a run reads as a span; one with gaps stays listed in full
+ * adapts, read off the page's edges, which come filtered to the reader's
+ * position like every edge (WEB_APP.md, rule 5). Past four, a run reads as a span; one with gaps stays listed in full
  * on the page's tab.
  */
 function adaptationFacts(
@@ -226,7 +226,7 @@ function adaptationFacts(
     const first = matching[0];
     if (first === undefined) continue;
     const targets = matching.flatMap((edge) => {
-      const target = ctx.edgeVisible(edge) ? db.getEntityById(edge.target_entity_id) : null;
+      const target = db.getEntityById(edge.target_entity_id);
       return target === null || !ctx.visible(target) ? [] : [target];
     });
     if (targets.length === 0) continue;
