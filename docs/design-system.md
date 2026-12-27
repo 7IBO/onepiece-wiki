@@ -32,6 +32,7 @@ Instrument Sans (SIL OFL, `public/fonts/`), one variable family:
 | Class   | Size (phone) | Weight, width       | Use                                           |
 | ------- | ------------ | ------------------- | --------------------------------------------- |
 | `.h1`   | 40 px (32)   | 700, condensed 75 % | a page's name; the home's stays 40 on a phone |
+| `.ttl`  | 20 px        | 500                 | a numbered page's name, under its number      |
 | `.h2`   | 22 px        | 600                 | a section                                     |
 | `.h3`   | 17 px        | 600                 | a heading inside a text                       |
 | `.lead` | 17 px        | 400, `fg-2`         | the line under a title                        |
@@ -54,21 +55,21 @@ count in a pill). Japanese names use the system's Japanese face
 
 ## Components
 
-| Component      | Where                              | Rule                                                                                                     |
-| -------------- | ---------------------------------- | -------------------------------------------------------------------------------------------------------- |
-| Header         | `SiteChrome`                       | wordmark, search field (⌘K), the position button                                                         |
-| Rail           | `SiteChrome` (`Rail`), `MenuSheet` | Accueil, then « Univers », « Histoire », « Le wiki », the language switch at its foot                    |
-| Palette        | `SearchPalette`                    | results as you type, grouped by type; full screen on a phone                                             |
-| Position sheet | `PositionSheet`                    | manga or anime, a number, its arc; a bottom sheet on a phone                                             |
-| Position bar   | `PosBar`                           | on an entity page without a position: what is shown, and the two ways to set one                         |
-| Tabs           | `Fiche` (`.stabs`)                 | underlined, a count in a pill when the tab lists things                                                  |
-| Box            | `Infobox`                          | image (when shown) with its credit (i), dated rows, « Proposer une correction »                          |
-| Value          | `ValueDetail`                      | dotted when checked, dashed when not, amber when flagged; detail on hover or tap                         |
-| Row            | `Row`                              | two lines (name, then role); chapter or episode on the right, under the name on a phone; 44 px thumbnail |
-| Number strip   | `Nums`                             | an arc's or a volume's chapters, a window of 24 around the page's own                                    |
-| Table          | `.tbl` in `FicheSections`          | a value's history: value, since, until (when one ends)                                                   |
-| Tiles          | home                               | the sections, with their page count                                                                      |
-| Route          | home                               | the sagas up to the reader's position, the rest one unnamed stretch                                      |
+| Component      | Where                              | Rule                                                                                                                                                                        |
+| -------------- | ---------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Header         | `SiteChrome`                       | wordmark, search field (⌘K), the position button                                                                                                                            |
+| Rail           | `SiteChrome` (`Rail`), `MenuSheet` | Accueil, then « Univers », « Histoire », « Le wiki », the language switch at its foot                                                                                       |
+| Palette        | `SearchPalette`                    | results as you type, grouped by type; full screen on a phone                                                                                                                |
+| Position sheet | `PositionSheet`                    | manga or anime, a number, its arc; a bottom sheet on a phone                                                                                                                |
+| Position bar   | `PosBar`                           | on an entity page without a position: what is shown, and the two ways to set one                                                                                            |
+| Tabs           | `Fiche` (`.stabs`)                 | underlined, a count in a pill when the tab lists things                                                                                                                     |
+| Box            | `Infobox`                          | image (when shown) with its credit (i); where the page sits, with its rank; dated rows; what it holds, with its span (« du ch. 69 au ch. 95 »); « Proposer une correction » |
+| Value          | `ValueDetail`                      | dotted when checked, dashed when not, amber when flagged; detail on hover or tap                                                                                            |
+| Row            | `Row`                              | two lines (name, then role); chapter or episode on the right, under the name on a phone; 44 px thumbnail                                                                    |
+| Number strip   | `Nums`                             | an arc's or a volume's chapters, a window of 24 around the page's own                                                                                                       |
+| Table          | `.tbl` in `FicheSections`          | a value's history: value, since, until (when one ends)                                                                                                                      |
+| Tiles          | home                               | the sections, with their page count                                                                                                                                         |
+| Route          | home                               | the sagas up to the reader's position, the rest one unnamed stretch                                                                                                         |
 
 ## Motion
 

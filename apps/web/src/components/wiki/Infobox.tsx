@@ -5,11 +5,14 @@
  */
 import Link from 'next/link';
 import { Fragment, type ReactElement, type ReactNode } from 'react';
+import type { FactSpanView, FactView } from '../../../server/facts';
 import type { EntityChip, EntityView, PropertyEntryView } from '../../../server/views';
 import { type ChromeKey, type Locale, t } from '../../lib/chrome';
 import { dashboardEntityUrl } from '../../lib/dashboard';
+import { LIST_PREVIEW } from '../../lib/fiche-tabs';
+import { saidAbove } from '../../lib/heading';
 import { WORK_IMAGES_SHOWN } from '../../lib/images';
-import { hrefOf, refLabel } from '../../lib/refs';
+import { countLabel, hrefOf, isNumbered, rankLabel, refLabel } from '../../lib/refs';
 import { Credit } from './Credit';
 import { Ref } from './Ref';
 import { type DetailRef, ValueDetail, type ValueRecord } from './ValueDetail';
@@ -94,11 +97,122 @@ function When(
   return null;
 }
 
+/** « du ch. 69 au ch. 95 », « entre l’ép. 1 et l’ép. 9 » when numbers are missing between. */
+function Span(
+  { span, locale }: { readonly span: FactSpanView; readonly locale: Locale; },
+): ReactElement {
+  const vowel = /^[aeiouyhéèêàâîôû]/i.test(refLabel(span.from, locale));
+  const key = span.contiguous
+    ? vowel ? 'fromToVowel' : 'fromTo'
+    : vowel
+    ? 'betweenVowel'
+    : 'between';
+  const [before = '', middle = '', after = ''] = t(locale, key).split(/\{from\}|\{to\}/);
+  return (
+    <>
+      {before}
+      <Link className='ln' href={hrefOf(span.from)}>{refLabel(span.from, locale)}</Link>
+      {middle}
+      <Link className='ln' href={hrefOf(span.to)}>{refLabel(span.to, locale)}</Link>
+      {after}
+    </>
+  );
+}
+
+/** A row's own label where the relation's would read oddly in a box (ADR-091). */
+function factLabel(item: FactView, locale: Locale): string {
+  const target = item.links[0]?.type ?? item.span?.from.type;
+  if (item.key === 'adapted-by' && target === 'anime-episode') return t(locale, 'factInAnime');
+  if (item.key === 'adapted-by.inverse' && target === 'manga-chapter') {
+    return t(locale, 'factBasedOn');
+  }
+  return item.label;
+}
+
+/**
+ * A derived row. A run of numbered pages reads as a span (« du ch. 69 au
+ * ch. 95 »), its count under it; pages named by their name are listed; a
+ * single page is a link, its name under its number. « Tome : 8 », not
+ * « Tome : tome 8 ».
+ */
+function FactRow(
+  { item, locale }: { readonly item: FactView; readonly locale: Locale; },
+): ReactElement {
+  const span = item.span !== null && isNumbered(item.span.from) ? item.span : null;
+  const only = item.links.length === 1 ? item.links[0] : undefined;
+  let main: ReactNode = null;
+  let under: string | null = null;
+  if (span !== null) {
+    main = (
+      <span className='span'>
+        <Span span={span} locale={locale} />
+      </span>
+    );
+    if (item.count !== null) under = countLabel(item.count, item.countType, item.complete, locale);
+  } else if (only !== undefined) {
+    // « Tome : 8 », its label already says what the number is.
+    const bare = isNumbered(only) && (item.key === only.type || item.key === `across:${only.type}`);
+    main = (
+      <Link className='ln' href={hrefOf(only)}>
+        {bare ? only.slug : refLabel(only, locale)}
+      </Link>
+    );
+    if (!bare && refLabel(only, locale) !== only.name) under = only.name;
+    // One page of a container still running is not all it holds.
+    if (item.key.startsWith('holds:') && item.count !== null && !item.complete) {
+      under = countLabel(item.count, item.countType, false, locale);
+    }
+  } else if (item.links.length > 0) {
+    main = (
+      <span className='multi'>
+        {item.links.map((chip) => (
+          <Link key={chip.id} className='ln' href={hrefOf(chip)}>{refLabel(chip, locale)}</Link>
+        ))}
+      </span>
+    );
+  } else if (item.count !== null) {
+    main = <span>{countLabel(item.count, item.countType, item.complete, locale)}</span>;
+  }
+  return (
+    <div>
+      <dt>{factLabel(item, locale)}</dt>
+      <dd>
+        {main}
+        {under === null ? null : <span className='when'>{under}</span>}
+        {item.rank === null ? null : <span className='when'>{rankLabel(item.rank, locale)}</span>}
+      </dd>
+    </div>
+  );
+}
+
+/** Where a page sits and what adapts it lead the box; a crew's size follows its captain. */
+function factGroup(item: FactView): 'top' | 'tail' | 'after' {
+  if (item.rank !== null || item.key.startsWith('adapted-by')) return 'top';
+  return item.key === 'members' ? 'tail' : 'after';
+}
+
+/** The pages a first appearance would repeat: the start of a span, or a page a row names. */
+function namedByFacts(facts: readonly FactView[]): ReadonlySet<string> {
+  return new Set(facts.flatMap((item) => [
+    ...item.links.map((chip) => chip.id),
+    ...(item.span === null ? [] : [item.span.from.id]),
+  ]));
+}
+
 export function Infobox(
   { view, locale }: { readonly view: EntityView; readonly locale: Locale; },
 ): ReactElement | null {
   const rows: ReactElement[] = [];
+  const factRows = (group: 'top' | 'tail' | 'after'): void => {
+    for (const item of view.facts) {
+      if (factGroup(item) !== group) continue;
+      if (item.key === 'members' && (item.count ?? 0) <= LIST_PREVIEW) continue;
+      rows.push(<FactRow key={`f:${item.key}`} item={item} locale={locale} />);
+    }
+  };
+  factRows('top');
   for (const row of view.infobox) {
+    if (saidAbove(view, row, locale)) continue;
     rows.push(
       <div key={`p:${row.id}`}>
         <dt>{row.label}</dt>
@@ -109,6 +223,7 @@ export function Infobox(
       </div>,
     );
   }
+  factRows('after');
   for (const relation of view.infoboxRelations) {
     if (relation.chips.length === 0) continue;
     rows.push(
@@ -124,17 +239,17 @@ export function Infobox(
       </div>,
     );
   }
-  if (view.firstAppearance !== null) {
+  factRows('tail');
+  const first = view.firstAppearance;
+  if (first !== null && !namedByFacts(view.facts).has(first.id)) {
     rows.push(
       <div key='first'>
         <dt>{t(locale, 'firstAppearance')}</dt>
         <dd>
-          <Link className='ln' href={hrefOf(view.firstAppearance)}>
-            {refLabel(view.firstAppearance, locale)}
-          </Link>
-          {view.firstAppearance.name === refLabel(view.firstAppearance, locale)
+          <Link className='ln' href={hrefOf(first)}>{refLabel(first, locale)}</Link>
+          {first.name === refLabel(first, locale)
             ? null
-            : <span className='when'>{view.firstAppearance.name}</span>}
+            : <span className='when'>{first.name}</span>}
         </dd>
       </div>,
     );

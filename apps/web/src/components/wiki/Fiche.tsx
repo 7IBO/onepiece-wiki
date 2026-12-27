@@ -15,6 +15,7 @@ import { buildTypeGroups, type EntityView } from '../../../server/views';
 import { type Locale, t, tf } from '../../lib/chrome';
 import { loadFiche } from '../../lib/fiche';
 import { type FicheTab, ficheTabs, findTab, tabFallback } from '../../lib/fiche-tabs';
+import { pageHeading } from '../../lib/heading';
 import { buildNav } from '../../lib/nav';
 import { readReader } from '../../lib/reader';
 import { SCOPE_PATTERN } from '../../lib/scope';
@@ -70,7 +71,11 @@ export async function ficheMetadata(
   const { view, reader } = loaded;
   const tab = view.kind === 'entity' ? findTab(ficheTabs(view, reader.locale), section) : null;
   const tabLabel = section === '' || tab === null ? null : tab.label;
-  return pageMetadata(tabLabel === null ? view.name : `${view.name}, ${tabLabel}`, {
+  const title = pageHeading(view, reader.locale);
+  const name = title === null
+    ? view.name
+    : tf(reader.locale, 'labelled', { label: title, value: view.name });
+  return pageMetadata(tabLabel === null ? name : `${name}, ${tabLabel}`, {
     description: sectionDescription(view, tabLabel, reader.locale),
     canonical: canonicalUrl(pathOf(view, section)),
     indexable: section === '' && view.kind === 'entity'
@@ -127,12 +132,14 @@ export async function Fiche({ params, section, search }: {
   const sectionLabel =
     nav.flatMap((group) => group.items).find((item) => item.href === `/${view.urlSegment}`)?.label
       ?? view.typeLabel;
+  const heading = pageHeading(view, locale);
   const head = (
     <header className='ahead'>
       <nav className='crumb' aria-label={t(locale, 'railLabel')}>
         <Link href={`/${view.urlSegment}`}>{sectionLabel}</Link>
       </nav>
-      <h1 className='h1'>{view.name}</h1>
+      <h1 className='h1'>{heading ?? view.name}</h1>
+      {heading === null ? null : <p className='ttl'>{view.name}</p>}
       {view.kind === 'entity' && view.original !== null
         ? (
           <p className='orig'>

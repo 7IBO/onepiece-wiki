@@ -16,6 +16,7 @@ import type {
 import { type ChromeKey, formatCount, type Locale, t, tf } from '../../lib/chrome';
 import { dashboardEntityUrl } from '../../lib/dashboard';
 import { type FicheTab, LIST_PREVIEW } from '../../lib/fiche-tabs';
+import { pagerLabel } from '../../lib/heading';
 import { Markdown } from '../../lib/markdown';
 import { around, NUMS_WINDOW } from '../../lib/nums';
 import { hrefOf, refLabel } from '../../lib/refs';
@@ -228,11 +229,6 @@ export function Overview(
                 </Section>
               )
             )}
-            {template.adaptations.length === 0 ? null : (
-              <Section title={t(locale, 'adaptedIn')}>
-                <SourceRows items={template.adaptations} locale={locale} />
-              </Section>
-            )}
           </>
         )
         : null}
@@ -298,7 +294,7 @@ export function Overview(
           <nav className='pager' aria-label={view.sequence.label}>
             {view.sequence.prev === null ? null : (
               <Link href={hrefOf(view.sequence.prev.chip)}>
-                <small>{t(locale, 'previous')}</small>
+                <small>{pagerLabel(view, view.sequence.prev, 'previous', locale)}</small>
                 <span>{view.sequence.prev.chip.name}</span>
               </Link>
             )}
@@ -306,7 +302,7 @@ export function Overview(
               ? null
               : (
                 <Link className='next' href={hrefOf(view.sequence.next.chip)}>
-                  <small>{t(locale, 'next')}</small>
+                  <small>{pagerLabel(view, view.sequence.next, 'next', locale)}</small>
                   <span>{view.sequence.next.chip.name}</span>
                 </Link>
               )}

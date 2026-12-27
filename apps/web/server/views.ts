@@ -25,6 +25,7 @@ import { getCatalogue } from './catalogue.ts';
 import * as db from './db.ts';
 import type { EntityRow, PropertyRow, RelationRow } from './db.ts';
 import { entryFor, entryOf, isEntityVisible } from './entry.ts';
+import { buildFacts, type FactView } from './facts.ts';
 import { type LinkTemplateEntry, resolveAvailabilityUrl } from './links.ts';
 import {
   type AxisPoint,
@@ -409,11 +410,6 @@ export type SourceTemplateView = {
    * 1193 before ADR-120 and there was nothing to draw.
    */
   readonly volume: SourcePositionView | null;
-  /**
-   * Episodes this source was adapted into (`adapted-by`), with their
-   * own titles. The plate's « ADAPTATION ANIME » block.
-   */
-  readonly adaptations: readonly SourceItemView[];
 };
 
 /** One ordered set a container entity holds (an arc's chapters, a
@@ -520,6 +516,8 @@ export type EntityView = {
   readonly appearances: readonly AppearanceGroupView[];
   readonly infobox: readonly InfoboxRowView[];
   readonly infoboxRelations: readonly InfoboxRelationRowView[];
+  /** Rows read off the page's links (an arc's saga and length, a chapter's volume). */
+  readonly facts: readonly FactView[];
   readonly properties: readonly PropertyView[];
   readonly relations: readonly RelationGroupView[];
   readonly narrative: string | null;
@@ -2548,20 +2546,7 @@ function buildSourceTemplate(
     }
   }
 
-  // Adaptations go through `sourceItem` like every other ordered
-  // sibling, so they are gated and numbered the same way — an episode
-  // beyond the reader's ANIME cursor does not appear here just
-  // because they reached the chapter.
-  const adaptations: SourceItemView[] = [];
-  for (const edge of edges) {
-    if (edge.relation_type !== 'adapted-by') continue;
-    const target = db.getEntityById(edge.target_entity_id);
-    if (target === null) continue;
-    if (!isSourceVisible(target.id, cursor)) continue;
-    adaptations.push(sourceItem(target, row.id, cat, locale, cursor));
-  }
-
-  return { kind: 'source', arc, volume, adaptations: adaptations.sort(byNumber) };
+  return { kind: 'source', arc, volume };
 }
 
 /**
@@ -2692,13 +2677,11 @@ function consumedRelationKeys(row: EntityRow, template: TemplateView): ReadonlyS
     case 'source':
       consumed.add('part-of-arc');
       consumed.add('occurs-during-arc');
-      // The volume ribbon and the adaptation panel consume these two
-      // now. Without the additions they rendered TWICE — once as the
-      // plate's block and once again at the bottom as a generic
-      // connection row, which is what a page looks like when a
-      // module is added and this switch is not.
+      // The volume ribbon consumes this one. Without it the volume
+      // rendered TWICE: once as the ribbon, once as a generic
+      // connection row at the bottom. The adaptations are the box's
+      // facts, which consume their own relation.
       consumed.add('part-of-volume');
-      consumed.add('adapted-by');
       break;
     case 'container':
       for (const group of template.groups) consumed.add(group.relationKey);
@@ -2916,7 +2899,17 @@ export async function buildEntityView(
 
   const edges = db.listRelationsFrom(row.id).filter((edge) => isEdgeVisible(edge, cursor));
   const template = buildTemplate(row, edges, cat, locale, cursor, scope);
-  const templateKeys = consumedRelationKeys(row, template);
+  const facts = buildFacts(row, edges, template, {
+    chip: (target) => chipForRow(target, cat, locale, cursor),
+    ordinal: (target) => ordinalOf(target, cat),
+    label: (id) => entityTypeLabel(cat, id, locale),
+    plural: (id) => entityTypePluralLabel(cat, id, locale),
+    edgeLabel: (edge) => resolveEdgeLabel(edge, cat, locale),
+    visible: (target) => isEntityVisible(target, cursor),
+    edgeVisible: (edge) => isEdgeVisible(edge, cursor),
+  });
+  const templateKeys = new Set(consumedRelationKeys(row, template));
+  for (const item of facts) if (item.consumes !== null) templateKeys.add(item.consumes);
   // Appearances take what the template left; whatever they take is in
   // turn withheld from the generic connection sections, so a fact is
   // never rendered twice — and never dropped either.
@@ -2959,6 +2952,7 @@ export async function buildEntityView(
     appearances,
     infobox,
     infoboxRelations: buildInfoboxRelations(row, edges, cat, locale, cursor),
+    facts,
     properties,
     relations: buildRelationViews(edges, cat, locale, consumed, cursor, scope),
     narrative: db.getNarrative(row.id, locale),
