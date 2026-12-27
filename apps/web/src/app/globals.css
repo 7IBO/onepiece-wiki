@@ -513,7 +513,6 @@ a[aria-current] .cnt { color: var(--color-fg); }
 .trk i { position: absolute; top: 0; bottom: 0; min-width: 4px; border-radius: 3px; background: var(--color-fg-3); transition: background-color var(--t1) var(--ease-out); }
 .arcs > li:hover .trk i { background: var(--color-fg); }
 .cend { margin-top: 32px; padding: 16px; border: 1px dashed var(--color-line-2); border-radius: var(--radius-lg); font-size: 14px; color: var(--color-fg-2); text-wrap: pretty; }
-.cnote { margin-top: 16px; }
 @media (max-width: 860px) {
   .chrono { margin-top: 32px; }
   .chs { display: none; }

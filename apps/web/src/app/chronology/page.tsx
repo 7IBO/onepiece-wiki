@@ -1,15 +1,15 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
-import type { ReactElement } from 'react';
+import { Fragment, type ReactElement } from 'react';
 import {
   buildChronology,
   type ChronologyArcView,
   type ChronologyAxis,
-  type ChronologySpan,
 } from '../../../server/chronology';
 import { PosBar } from '../../components/wiki/PosBar';
 import { type Locale, t, tf } from '../../lib/chrome';
 import { barOf, markAt, percent, scaleMarks } from '../../lib/chronology-scale';
+import { spanPieces } from '../../lib/chronology-text';
 import { progressPicker } from '../../lib/nav';
 import { readReader } from '../../lib/reader';
 import { canonicalUrl, pageMetadata } from '../../lib/seo';
@@ -27,26 +27,6 @@ export async function generateMetadata(): Promise<Metadata> {
   });
 }
 
-function spanText(span: ChronologySpan, axis: ChronologyAxis, locale: Locale): string {
-  if (span.to === null || span.to === span.from) {
-    return tf(locale, axis === 'manga' ? 'chapterShort' : 'episodeShort', { n: span.from });
-  }
-  return tf(locale, axis === 'manga' ? 'spanChapters' : 'spanEpisodes', {
-    from: span.from,
-    to: span.to,
-  });
-}
-
-/** What an arc not over says: where it started, on both axes when it has both. */
-function sinceText(arc: ChronologyArcView, axis: ChronologyAxis, locale: Locale): string {
-  if (arc.other === null) {
-    return tf(locale, axis === 'manga' ? 'sinceChapter' : 'sinceEpisode', { n: arc.main.from });
-  }
-  return axis === 'manga'
-    ? tf(locale, 'sinceChapterEpisode', { ch: arc.main.from, ep: arc.other.from })
-    : tf(locale, 'sinceEpisodeChapter', { ep: arc.main.from, ch: arc.other.from });
-}
-
 /** « ch. 1 to 7 · ep. 1 to 3 », or « since ch. 909 and ep. 890 » for an arc not over. */
 function Spans(
   { arc, axis, locale }: {
@@ -55,22 +35,15 @@ function Spans(
     readonly locale: Locale;
   },
 ): ReactElement {
-  const other: ChronologyAxis = axis === 'manga' ? 'anime' : 'manga';
+  const pieces = spanPieces(locale, axis, arc.main, arc.other);
   return (
     <span className='rg'>
-      {arc.main.to === null
-        ? <span className='cx'>{sinceText(arc, axis, locale)}</span>
-        : (
-          <>
-            <span className='cx'>{spanText(arc.main, axis, locale)}</span>
-            {arc.other === null ? null : (
-              <>
-                <span className='sep' aria-hidden='true'>·</span>
-                <span className='cx'>{spanText(arc.other, other, locale)}</span>
-              </>
-            )}
-          </>
-        )}
+      {pieces.map((piece, index) => (
+        <Fragment key={piece}>
+          {index === 0 ? null : <span className='sep' aria-hidden='true'>·</span>}
+          <span className='cx'>{piece}</span>
+        </Fragment>
+      ))}
       {arc.here
         ? (
           <>
@@ -140,7 +113,14 @@ export default async function ChronologyPage({ searchParams }: Props): Promise<R
           <div className='chrono'>
             <div className='chs' aria-hidden='true'>
               <span>{t(locale, 'chronoColArc')}</span>
-              <span>{t(locale, axis === 'manga' ? 'chronoColSpan' : 'chronoColSpanAnime')}</span>
+              <span>
+                {t(
+                  locale,
+                  axis === 'manga'
+                    ? (view.showsOther ? 'chronoColSpan' : 'chronoColChapters')
+                    : (view.showsOther ? 'chronoColSpanAnime' : 'chronoColEpisodes'),
+                )}
+              </span>
               <span className='sc'>
                 {scaleMarks(scale).map((n) => (
                   <span key={n} style={{ left: percent(markAt(n, scale)) }}>{n}</span>

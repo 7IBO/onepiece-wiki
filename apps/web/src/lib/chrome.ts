@@ -126,6 +126,8 @@ const STRINGS = {
   chronoColArc: { en: 'Arc', fr: 'Arc' },
   chronoColSpan: { en: 'Chapters and episodes', fr: 'Chapitres et épisodes' },
   chronoColSpanAnime: { en: 'Episodes and chapters', fr: 'Épisodes et chapitres' },
+  chronoColChapters: { en: 'Chapters', fr: 'Chapitres' },
+  chronoColEpisodes: { en: 'Episodes', fr: 'Épisodes' },
   spanChapters: { en: 'ch. {from} to {to}', fr: 'ch. {from} à {to}' },
   spanEpisodes: { en: 'ep. {from} to {to}', fr: 'ép. {from} à {to}' },
   sinceChapter: { en: 'since ch. {n}', fr: 'depuis le ch. {n}' },

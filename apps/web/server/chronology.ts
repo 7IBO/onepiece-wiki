@@ -52,6 +52,8 @@ export type ChronologyView = {
   readonly axes: readonly ChronologyAxis[];
   /** The last chapter or episode reached on the axis; null without a position. */
   readonly position: number | null;
+  /** Whether the other axis has anything to show: not for a reader who gave nothing there. */
+  readonly showsOther: boolean;
   /** The end of the scale the arcs are drawn on: the position, else the last one released. */
   readonly scale: number;
   readonly sagas: readonly ChronologySagaView[];
@@ -91,10 +93,10 @@ export function chronologyAxis(
 }
 
 /**
- * A span as the reader may see it. `over` says the arc has ended for
- * them; `reached` is their position on this axis, null when they gave
- * none there: the whole span of an arc that is over is then shown, as
- * the arc's own page shows it.
+ * A span as the reader may see it. `over` says the arc has ended on this
+ * axis for them; `reached` is their position here. Once they gave a
+ * position, an axis they left empty counts as zero, as for every page:
+ * nothing of it is shown. Without a position the whole span shows.
  */
 function spanFor(
   range: readonly [number, number] | null,
@@ -103,7 +105,7 @@ function spanFor(
   reached: number | null,
 ): ChronologySpan | null {
   if (range === null) return null;
-  if (positioned && reached !== null && range[0] > reached) return null;
+  if (positioned && (reached === null || range[0] > reached)) return null;
   const ends = over && (reached === null || range[1] <= reached);
   return { from: range[0], to: ends ? range[1] : null };
 }
@@ -132,7 +134,21 @@ export async function buildChronology(
   };
   const shown = picker.sagas.map((saga) => ({ saga, arcs: saga.arcs.filter(opened) }))
     .filter((entry) => entry.arcs.length > 0);
-  const last = shown.at(-1)?.arcs.at(-1)?.id ?? null;
+
+  // An arc is over on an axis once a later arc open to the reader has
+  // begun there within their reach; each axis is judged on its own, so
+  // the anime can still run an arc the manga has left.
+  const ordered = picker.sagas.flatMap((saga) => saga.arcs)
+    .filter((arc) => !positioned || isEntityIdVisible(arc.id, gate));
+  const reach = (on: ChronologyAxis): number | null =>
+    on === axis ? position : positioned ? gate[on] : null;
+  const overOn = (arc: ProgressArcView, on: ChronologyAxis): boolean => {
+    const limit = reach(on) ?? Number.POSITIVE_INFINITY;
+    return ordered.slice(ordered.indexOf(arc) + 1).some((later) => {
+      const range = later.range[on];
+      return range !== null && range[0] <= limit;
+    });
+  };
 
   // The arc that holds the position, the first in reading order, as the
   // header names it (`arcAt`); none when that arc's page is not open yet.
@@ -157,14 +173,13 @@ export async function buildChronology(
     const views: ChronologyArcView[] = [];
     for (const arc of arcs) {
       const arcPage = page(arc.id);
-      // Over once a later arc has begun: the last one shown never is.
-      const main = spanFor(arc.range[axis], arc.id !== last, positioned, position);
+      const main = spanFor(arc.range[axis], overOn(arc, axis), positioned, position);
       if (arcPage === null || main === null) continue;
       views.push({
         id: arc.id,
         ...arcPage,
         main,
-        other: spanFor(arc.range[other], main.to !== null, positioned, gate[other]),
+        other: spanFor(arc.range[other], overOn(arc, other), positioned, reach(other)),
         here: arc.id === here,
       });
     }
@@ -177,5 +192,12 @@ export async function buildChronology(
     });
   }
 
-  return { axis, axes, position, scale: Math.max(1, position ?? extent ?? 1), sagas };
+  return {
+    axis,
+    axes,
+    position,
+    showsOther: !positioned || (gate[other] ?? 0) > 0,
+    scale: Math.max(1, position ?? extent ?? 1),
+    sagas,
+  };
 }

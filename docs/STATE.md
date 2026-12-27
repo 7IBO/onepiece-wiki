@@ -24,9 +24,10 @@ this file is the current status + the open threads.
   « Histoire » du canevas. Un arc n'est fini qu'une fois le suivant
   commencé : celui où l'on est, même à son dernier chapitre, et le
   dernier paru (Elbaph) ne disent que leur début (« depuis le ch. 909
-  et l'ép. 890 »). L'autre axe est coupé à la position du lecteur sur
-  cet axe. La page ouvre le groupe « Histoire » du menu et entre au
-  sitemap.
+  et l'ép. 890 »). Chaque axe juge seul : l'animé peut encore dérouler
+  un arc que le manga a quitté. Qui n'a donné qu'un chapitre ne voit
+  aucun numéro d'épisode, comme sur une fiche d'arc. La page ouvre le
+  groupe « Histoire » du menu et entre au sitemap.
 - Les groupes par mer de la planche (East Blue, Paradis, Nouveau Monde,
   noms japonais) ne sont pas dans les données : la page groupe par saga.
   Les 16 arcs de l'animé seul n'ont pas de saga et restent hors de la
