@@ -143,7 +143,7 @@ export async function Fiche({ params, section, search }: {
       <nav className='crumb' aria-label={t(locale, 'railLabel')}>
         <Link href={`/${view.urlSegment}`}>{sectionLabel}</Link>
       </nav>
-      <h1 className='h1'>{heading ?? view.name}</h1>
+      <h1 className='h1' tabIndex={-1}>{heading ?? view.name}</h1>
       {heading === null ? null : <p className='ttl'>{view.name}</p>}
       {view.kind === 'entity' && view.original !== null
         ? (

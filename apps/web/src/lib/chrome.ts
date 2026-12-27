@@ -160,9 +160,9 @@ const STRINGS = {
     fr: 'Tout le wiki s’arrête là : rien de ce qui suit n’est envoyé à ton navigateur.',
   },
   readNextChapter: { en: 'I read the next chapter', fr: 'J’ai lu le chapitre suivant' },
-  readNextEpisode: { en: 'I saw the next episode', fr: 'J’ai vu l’épisode suivant' },
+  readNextEpisode: { en: 'I watched the next episode', fr: 'J’ai vu l’épisode suivant' },
   readThisChapter: { en: 'I read this chapter', fr: 'J’ai lu ce chapitre' },
-  readThisEpisode: { en: 'I saw this episode', fr: 'J’ai vu cet épisode' },
+  readThisEpisode: { en: 'I watched this episode', fr: 'J’ai vu cet épisode' },
   homeChange: { en: 'Change my position', fr: 'Changer de position' },
   roadAria: {
     en: 'Your road: {unit} {n}. What follows is not shown.',
@@ -243,7 +243,7 @@ const STRINGS = {
     fr: 'Faits repris du Wiki One Piece sur Fandom (CC BY-SA) et confrontés à One Piece API.',
   },
   emptySection: { en: 'Nothing here up to your position.', fr: 'Rien ici jusqu’à ta position.' },
-  gatedTitle: { en: 'Not yet in your story', fr: 'Pas encore dans ton histoire' },
+  gatedTitle: { en: 'Not yet in your story.', fr: 'Pas encore dans ton histoire.' },
   gatedLead: {
     en: '{name} comes later than where you are. Move your position forward to open this page.',
     fr: '{name} arrive plus loin que ta position. Avance ta position pour ouvrir cette fiche.',

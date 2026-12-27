@@ -290,6 +290,12 @@ a[aria-current] .cnt { color: var(--color-fg); }
 .posbar p { flex: 1 1 320px; font-size: 14px; color: var(--color-fg-2); text-wrap: pretty; }
 .posbar p b { color: var(--color-fg); font-weight: 500; }
 .posbar .acts { display: flex; gap: 8px; }
+/* The title takes focus when the bar it was in goes: no ring for a heading. */
+.h1:focus { outline: none; }
+/* While the page is drawn again, the button holds a loading line at its foot. */
+.posbar .btn, .pager button { position: relative; }
+.posbar .btn > .lline, .pager button > .lline { position: absolute; left: 12px; right: 12px; bottom: 4px; display: block; }
+.posbar .btn:disabled, .pager button:disabled { cursor: progress; }
 
 /* ---------- Overlays ---------- */
 .scrim { position: fixed; inset: 0; z-index: 40; background: rgba(0, 0, 0, 0.6); transition: opacity var(--t2) var(--ease-out); }
@@ -401,8 +407,9 @@ a[aria-current] .cnt { color: var(--color-fg); }
   .pager { grid-template-columns: minmax(0, 1fr); gap: 8px; margin-top: 48px; }
   .pager .next { grid-column: 1; text-align: left; }
   .posbar { padding: 16px; }
-  .posbar .acts { width: 100%; }
-  .posbar .btn { flex: 1; }
+  .posbar .acts { width: 100%; flex-wrap: wrap; }
+  /* Two buttons too wide for a phone go one under the other. */
+  .posbar .btn { flex: 1 1 auto; }
   .route .lab, .note, .tbl, .dpop, .crumb, .orig { font-size: 14px; }
   .credit { width: 36px; height: 36px; }
   .credit::after { content: ''; position: absolute; inset: -4px; }

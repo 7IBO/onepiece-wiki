@@ -26,16 +26,25 @@ l'encadré de chaque type de fiche)
   il en est, le « Suivant » caché devient « J'ai lu le chapitre suivant »,
   qui avance d'un et ouvre la page (`src/lib/read-mark.ts`, `WEB_APP.md`).
 - La première apparition donne chapitre et épisode côte à côte quand les
-  liens d'apparition de la fiche tiennent l'autre (309 fiches le
-  27/12) ; jamais déduite de l'adaptation, qui peut être loin (le
-  chapitre 1 est adapté par l'épisode 4). Sans position, une telle fiche
-  est dessinée à ses deux débuts, et sa barre les nomme. Les dates des
-  valeurs gardent leur seule source : pour l'import complet, une date
-  par axe.
+  liens d'apparition de la fiche tiennent l'autre et que l'adaptation le
+  place à moins de vingt chapitres du premier (327 fiches le 27/12) :
+  les liens de l'animé commencent souvent tard (Clover, ch. 391, lié
+  d'abord à l'ép. 1119 ; 14 fiches écartées). Sans position, une telle
+  fiche est dessinée à ses deux débuts, et sa barre les nomme. Les dates
+  des valeurs gardent leur seule source : pour l'import complet, une
+  date par axe, et des liens d'apparition complets côté animé.
+- Un lecteur de l'animé seul ne se voit jamais proposer un chapitre ; un
+  clic part de la position du cookie à cet instant et ne recule jamais
+  un axe ; la ligne de chargement s'affiche pendant le nouveau rendu.
 - L'accueil ne calcule plus les rubriques, que sa page ne lisait pas.
   `MONITORING.md` et `DEPLOYMENT.md` disent que le site tourne sous Node.
-- Reste de l'étape 2 : les liens qui gardent `?scope=`, la chronologie et
-  le graphe, puis les restes des relectures de l'étape 1.
+- Reste de l'étape 2 : les fiches sans date encore listées dès qu'une
+  position est déclarée (fuite, prochaine PR), les liens qui gardent
+  `?scope=`, la chronologie et le graphe, puis les restes des relectures
+  de l'étape 1. Vu par les relectures, hors de cette PR : au ch. 1043, la
+  fiche du chapitre dit « Dans le tome : Warrior of Liberation », titre
+  du tome 103 qui est celui du ch. 1044 ; la feuille de position donne la
+  fin de l'arc de Wano (ch. 1057) au-delà de la position.
 
 ## 2026-12-27 : l'encadré de chaque type (étape 2, première PR)
 
@@ -1903,7 +1912,7 @@ diverging duplicates, and the required historical `name` needs a
 human-chosen `since` anchor: arc pages keep ranking via
 `unknownBoxes` until a live Arc Box capture proves a clean path.
 
-**Current phase**: 4.3 (see ROADMAP). **Post-4.3 order re-sequenced by
+**Post-4.3 order re-sequenced by
 ADR-032** (tooling-before-ingest): W-F → W-A → W-B → W-C → W-E → W-D,
 then resume 3.5 → 6 → 7 → 8 → 9+. Workstream breakdown below
 (§ "Active plan").

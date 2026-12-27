@@ -888,7 +888,7 @@ describe.skipIf(!hasArtifact)('where a page is drawn for a reader with no positi
       n: 1,
       besides: { axis: 'anime', n: 1 },
     });
-    // Debuts in episode 460, before the adaptation of its first chapter.
+    // Debuts in episode 460, inside the adaptation of its first chapter (455 to 461).
     expect(await firstSightOf('characters', 'a-o')).toEqual({
       axis: 'manga',
       n: 551,
@@ -900,6 +900,20 @@ describe.skipIf(!hasArtifact)('where a page is drawn for a reader with no positi
       n: 317,
       besides: null,
     });
+  });
+
+  test('an episode is no debut when the adaptation puts it far past the first chapter', async () => {
+    const { firstSightOf } = await import('../views.ts');
+    // Their episode links start late: Clover at 1119 for ch. 391, Anjo at 400 for ch. 1.
+    for (const [slug, n] of [['clou-d-clover', 391], ['anjo', 1], ['demalo-black', 598]] as const) {
+      expect(await firstSightOf('characters', slug)).toEqual({ axis: 'manga', n, besides: null });
+    }
+    const clover = await entity('characters', 'clou-d-clover', 'en', cursor(1100, 1150));
+    expect(clover.firstBesides).toBeNull();
+    const ao = await entity('characters', 'a-o', 'en', cursor(1100, 1150));
+    expect(ao.firstBesides?.id).toBe('anime-episode:460');
+    // Not named before the reader reaches it.
+    expect((await entity('characters', 'a-o', 'en', cursor(1100, null))).firstBesides).toBeNull();
   });
 
   test('a page first seen outside the manga and the anime is still drawn at a chapter or an episode', async () => {

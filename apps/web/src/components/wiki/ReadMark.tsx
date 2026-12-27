@@ -6,14 +6,29 @@
  * refresh redraws the layout, which navigation alone leaves as it was.
  */
 import { useRouter } from 'next/navigation';
-import type { ReactElement } from 'react';
+import { type ReactElement, useTransition } from 'react';
+import { parseProgressCookie } from '../../../server/progress';
 import { type Locale, t } from '../../lib/chrome';
-import { type Position, writePosition } from '../../lib/position';
+import { type Position, PROGRESS_COOKIE, writePosition } from '../../lib/position';
 import type { ReadMark, ReadNext } from '../../lib/read-mark';
 import { numberedTitle } from '../../lib/refs';
 
-function moved(position: Position, mark: ReadMark): Position {
-  return { ...position, [mark.axis]: mark.n };
+/**
+ * The position as the cookie holds it now, moved to `mark`: a page left
+ * open in another tab, or brought back by Back, was drawn for an older
+ * one, and no axis ever goes back.
+ */
+function moved(rendered: Position, mark: ReadMark): Position {
+  const raw = document.cookie.split('; ').find((part) => part.startsWith(`${PROGRESS_COOKIE}=`));
+  const now = raw === undefined
+    ? rendered
+    : parseProgressCookie(raw.slice(PROGRESS_COOKIE.length + 1));
+  return { ...now, [mark.axis]: Math.max(now[mark.axis] ?? 0, mark.n) };
+}
+
+/** A thin line after 300 ms while the page is drawn again (REFONTE.md, « Vitesse »). */
+function Pending({ on }: { readonly on: boolean; }): ReactElement | null {
+  return on ? <span className='lline' aria-hidden='true' /> : null;
 }
 
 /** « J'ai lu ce chapitre », in the bar of a page the reader has not reached. */
@@ -25,16 +40,22 @@ export function ReadHereButton(
   },
 ): ReactElement {
   const router = useRouter();
+  const [pending, start] = useTransition();
   return (
     <button
       className='btn btn-1'
       type='button'
+      disabled={pending}
+      aria-busy={pending}
       onClick={() => {
         writePosition(moved(position, mark));
-        router.refresh();
+        // The bar goes once the page is drawn again: focus stays on the page's title.
+        document.querySelector<HTMLElement>('h1.h1')?.focus({ preventScroll: true });
+        start(() => router.refresh());
       }}
     >
       {t(locale, mark.axis === 'manga' ? 'readThisChapter' : 'readThisEpisode')}
+      <Pending on={pending} />
     </button>
   );
 }
@@ -49,18 +70,24 @@ export function ReadNextButton(
   },
 ): ReactElement {
   const router = useRouter();
+  const [pending, start] = useTransition();
   return (
     <button
       className='next'
       type='button'
+      disabled={pending}
+      aria-busy={pending}
       onClick={() => {
         writePosition(moved(position, next));
-        router.push(next.href);
-        router.refresh();
+        start(() => {
+          router.push(next.href);
+          router.refresh();
+        });
       }}
     >
       <small>{t(locale, next.axis === 'manga' ? 'readNextChapter' : 'readNextEpisode')}</small>
       <span>{numberedTitle(type, next.n, locale) ?? next.n}</span>
+      <Pending on={pending} />
     </button>
   );
 }

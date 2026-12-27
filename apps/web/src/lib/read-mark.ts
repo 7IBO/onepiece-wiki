@@ -7,12 +7,7 @@
  * alone does not say which chapter was read.
  */
 import { CURSOR_AXES } from '../../server/progress';
-import type {
-  AppearanceGroupView,
-  EntityChip,
-  SequenceView,
-  SourceItemView,
-} from '../../server/views';
+import type { SequenceView } from '../../server/views';
 import type { Axis, Position } from './position';
 import { hrefOf } from './refs';
 
@@ -24,11 +19,17 @@ export function axisOf(type: string): Axis | null {
   return CURSOR_AXES.find((entry) => entry.sourceType === type)?.axis ?? null;
 }
 
-/** « J'ai lu ce chapitre »: offered until the reader's own position reaches this page. */
+/**
+ * « J'ai lu ce chapitre »: offered until the reader's own position
+ * reaches this page, and never as a chapter to an anime watcher, whose
+ * chapters are worked out from the episode (a chapter set by hand would
+ * stop that, `gateCursor`).
+ */
 export function readHere(type: string, n: number | null, position: Position): ReadMark | null {
   const axis = axisOf(type);
   if (axis === null || n === null) return null;
   const at = position[axis];
+  if (axis === 'manga' && at === null && position.anime !== null) return null;
   return at !== null && at >= n ? null : { axis, n };
 }
 
@@ -42,29 +43,4 @@ export function readNext(
   if (axis === null || sequence === null || sequence.beyond === null) return null;
   if (position[axis] !== sequence.number) return null;
   return { axis, n: sequence.beyond.number, href: hrefOf(sequence.beyond) };
-}
-
-/**
- * Where a page first shows on the other axis (its first episode when it
- * first appears in a chapter, and back), read from its own appearance
- * links. Never guessed from the chapter's adaptation: chapter 1 is
- * adapted by episode 4, and an anime debut can come first. Null for a
- * chapter or an episode, and when the base holds no such link.
- */
-export function firstElsewhere(
-  pageType: string,
-  firstType: string,
-  appearances: readonly AppearanceGroupView[],
-): EntityChip | null {
-  if (axisOf(pageType) !== null || axisOf(firstType) === null) return null;
-  let first: SourceItemView | null = null;
-  for (const group of appearances) {
-    if (group.type === firstType || axisOf(group.type) === null) continue;
-    for (const item of group.items) {
-      const before = first === null || first.number === null
-        || (item.number ?? Infinity) < first.number;
-      if (item.number !== null && before) first = item;
-    }
-  }
-  return first?.chip ?? null;
 }

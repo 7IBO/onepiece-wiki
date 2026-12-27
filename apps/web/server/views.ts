@@ -24,7 +24,7 @@ import { getCatalogue } from './catalogue.ts';
 // form is transform-proof; keep type imports separate.
 import * as db from './db.ts';
 import type { EntityRow, PropertyRow, RelationRow } from './db.ts';
-import { debutBesides, entryFor, entryOf, isEntityVisible } from './entry.ts';
+import { debutBesides, entryFor, entryOf, firstBesidesRow, isEntityVisible } from './entry.ts';
 import { buildFacts, type FactView } from './facts.ts';
 import { type LinkTemplateEntry, resolveAvailabilityUrl } from './links.ts';
 import {
@@ -460,7 +460,7 @@ export type SequenceView = {
   readonly total: number;
   readonly prev: SequenceNeighbourView | null;
   readonly next: SequenceNeighbourView | null;
-  /** The next one when it lies past the reader's position: its address and number, never its name. */
+  /** The next chapter or episode past the reader's position: its address and number, never its name. */
   readonly beyond: Pick<EntityChip, 'urlSegment' | 'slug'> & { readonly number: number; } | null;
 };
 
@@ -499,6 +499,8 @@ export type EntityView = {
   /** The name in Japanese and in rōmaji, when the corpus has them for the name shown. */
   readonly original: OriginalNameView | null;
   readonly firstAppearance: EntityChip | null;
+  /** The debut on the other axis (chapter or episode), once the reader has reached it. */
+  readonly firstBesides: EntityChip | null;
   readonly image: ImageView | null;
   /** Every OTHER visible depiction — episode stills, covers, plates. */
   readonly gallery: readonly ImageView[];
@@ -952,6 +954,7 @@ function buildSequence(
     prev: neighbour(-1),
     next: neighbour(1),
     beyond: after === undefined || isEntityVisible(after, cursor)
+        || !CURSOR_AXES.some((entry) => entry.sourceType === row.type)
       ? null
       : { urlSegment: urlSegmentOf(cat, after.type), slug: after.slug, number: number + 1 },
   };
@@ -2866,7 +2869,7 @@ export async function firstSightOf(
     ?? earliestPoint(
       db.listProperties(row.id).map((property) => axisPointOf(property.since_source)),
     );
-  return own === null ? 'undated' : { ...own, besides: debutBesides(row.id, own.axis) };
+  return own === null ? 'undated' : { ...own, besides: debutBesides(row.id, own) };
 }
 
 export async function buildEntityView(
@@ -2928,6 +2931,7 @@ export async function buildEntityView(
     ? null
     : chipFor(row.first_appearance_source, cat, locale, cursor);
   const images = resolveEntityImages(row, edges, cursor, scope, locale, name);
+  const besides = firstBesidesRow(row, cursor);
   return {
     kind: 'entity',
     id: row.id,
@@ -2938,6 +2942,7 @@ export async function buildEntityView(
     name,
     original: originalName(row, name, locale),
     firstAppearance,
+    firstBesides: besides === null ? null : chipForRow(besides, cat, locale, cursor),
     image: images[0] ?? null,
     gallery: images.slice(1),
     sequence: buildSequence(row, cat, locale, cursor),

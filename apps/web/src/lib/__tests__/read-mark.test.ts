@@ -1,6 +1,6 @@
 import { describe, expect, test } from 'bun:test';
-import type { AppearanceGroupView, EntityChip, SequenceView } from '../../../server/views';
-import { firstElsewhere, readHere, readNext } from '../read-mark';
+import type { SequenceView } from '../../../server/views';
+import { readHere, readNext } from '../read-mark';
 
 const nowhere = { manga: null, anime: null };
 
@@ -15,36 +15,6 @@ function sequence(number: number, beyond: number | null): SequenceView {
     beyond: beyond === null
       ? null
       : { urlSegment: 'chapters', slug: String(beyond), number: beyond },
-  };
-}
-
-function chip(type: string, n: number): EntityChip {
-  const urlSegment = type === 'manga-chapter' ? 'chapters' : 'episodes';
-  return {
-    id: `${type}:${n}`,
-    type,
-    urlSegment,
-    typeLabel: type,
-    slug: String(n),
-    name: String(n),
-  };
-}
-
-function group(type: string, numbers: readonly number[]): AppearanceGroupView {
-  return {
-    key: `features.inverse:${type}`,
-    label: 'Features',
-    type,
-    typeLabel: type,
-    count: numbers.length,
-    total: 2000,
-    items: numbers.map((n) => ({
-      chip: chip(type, n),
-      number: n,
-      current: false,
-      image: null,
-      context: null,
-    })),
   };
 }
 
@@ -67,6 +37,14 @@ describe('« J’ai lu ce chapitre »', () => {
     expect(readHere('character', 1, nowhere)).toBeNull();
     expect(readHere('manga-chapter', null, nowhere)).toBeNull();
   });
+
+  test('never a chapter to an anime watcher: the episode says which chapters they saw', () => {
+    expect(readHere('manga-chapter', 1044, { manga: null, anime: 1070 })).toBeNull();
+    expect(readHere('anime-episode', 1071, { manga: null, anime: 1070 })).toEqual({
+      axis: 'anime',
+      n: 1071,
+    });
+  });
 });
 
 describe('« J’ai lu le chapitre suivant »', () => {
@@ -87,20 +65,5 @@ describe('« J’ai lu le chapitre suivant »', () => {
     expect(readNext('manga-chapter', sequence(1040, 1041), { manga: null, anime: 1070 }))
       .toBeNull();
     expect(readNext('arc', sequence(30, 31), { manga: 1043, anime: null })).toBeNull();
-  });
-});
-
-describe('first appearance on the other axis', () => {
-  test('the earliest episode a page appears in, next to its first chapter', () => {
-    const appearances = [group('manga-chapter', [551, 552]), group('anime-episode', [472, 460])];
-    expect(firstElsewhere('character', 'manga-chapter', appearances)?.id).toBe('anime-episode:460');
-    expect(firstElsewhere('character', 'anime-episode', appearances)?.id).toBe('manga-chapter:551');
-  });
-
-  test('nothing when the base holds no link, and never on a chapter or an episode', () => {
-    expect(firstElsewhere('character', 'manga-chapter', [group('manga-chapter', [1])])).toBeNull();
-    const appearances = [group('anime-episode', [4])];
-    expect(firstElsewhere('manga-chapter', 'manga-chapter', appearances)).toBeNull();
-    expect(firstElsewhere('character', 'sbs', appearances)).toBeNull();
   });
 });

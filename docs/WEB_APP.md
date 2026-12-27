@@ -64,8 +64,11 @@ dated by or linked to, else only its undated facts), with a bar that
 says up to where and invites the reader to say where they are
 (§ Pages and tabs). A page that also debuts in the other medium is drawn
 at both debuts (`debutBesides`, `server/entry.ts`: the earliest chapter
-or episode among its own appearance links; never for a chapter or an
-episode, whose other medium is its adaptation), and the bar names both
+or episode among its own appearance links, kept only when the
+adaptation puts it within twenty chapters of the other debut, since the
+anime's links often start late (Clover: ch. 391, first linked to ep.
+1119); never for a chapter or an episode, whose other medium is its
+adaptation), and the bar names both
 (« Cette fiche s’arrête au chapitre 1 et à l’épisode 1 »). A page nothing dates (359 of 4050 on 26/12, one
 of which hides a link at that point) reads the same at every position
 and has no bar.
@@ -133,8 +136,13 @@ the very chapter the reader is at, the pager's « Suivant », hidden
 because the next one lies past the position, becomes « J’ai lu le
 chapitre suivant » over « Chapitre 1044 »: its number and address, never
 its title (`SequenceView.beyond`). Both read the position the reader
-gave, not the gated one, so an anime watcher is never offered a
-chapter. The home keeps its own « J’ai lu le chapitre suivant ».
+gave, not the gated one, and an anime watcher is never offered a
+chapter: their chapters are worked out from the episode, which a
+chapter set by hand would stop. A click merges into the cookie as it
+is then (a page left open in another tab was drawn for an older
+position), never moves an axis back, and shows the loading line while
+the page is drawn again. The home keeps its own « J’ai lu le chapitre
+suivant ».
 
 ## Display names: one resolution, one gate
 
@@ -246,11 +254,11 @@ volumes they sit in; a saga the same spans, through its arcs; a volume
 the arcs of its chapters; a crew of more than eight members its size,
 after its captain. A first appearance a row already names is not
 repeated. A page's first appearance gives the chapter and the episode
-side by side (« ch. 551 · ép. 460 ») when the page's own appearance
-links hold the other one within the position (`firstElsewhere`,
-`src/lib/read-mark.ts`); never guessed from the chapter's adaptation,
-which can be far from the debut (chapter 1 is adapted by episode 4,
-and an anime debut can come first). The dates of values and links keep
+side by side (« ch. 551 · ép. 460 », the chapter's title then left out)
+when the page has that second debut (`debutBesides`, above) and the
+reader has reached it (`EntityView.firstBesides`); never taken from the
+chapter's adaptation alone, which can be far from the debut (chapter 1
+is adapted by episode 4, and an anime debut can come first). The dates of values and links keep
 their one source until the import records a date per axis.
 
 A length is given only once the container is over at the reader's
