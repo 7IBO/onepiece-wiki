@@ -71,9 +71,12 @@ anime's links often start late (Clover: ch. 391, first linked to ep.
 adaptation), and the bar names both, as the page is drawn: the chapter
 raised to what the episode already reaches when the page first shows in
 the anime (Alice: ep. 381, ch. 489, not her ch. 487),
-(« Cette fiche s’arrête au chapitre 1 et à l’épisode 1 »). A page nothing dates (359 of 4050 on 27/12,
-the Elbaph arc among them) is drawn whole and without a bar when no
-position is given; once one is, it may come after it (rule 5).
+(« Cette fiche s’arrête au chapitre 1 et à l’épisode 1 »). A page of the
+story nothing dates (274 of 4050 on 27/12, the Elbaph arc among them)
+opens when no position is given, with only its undated facts and no
+bar: whether a page opens is asked at the reader's own position, not at
+the one it is drawn at (`loadFiche`). Once a position is given, it may
+come after it (rule 5).
 
 Semantics (v1):
 
@@ -115,13 +118,18 @@ Semantics (v1):
    stay hidden from them (`entryFor`, `server/entry.ts`). The sequence
    (previous, next, « of 115 »), the lists, the links and the search
    follow it; the search after its SQL gate, before its limit.
-   A page nothing dates at all (`isUndated`) could come after any
-   position: once one is given, it is in no list, search, link or
-   count, and its own page says it is not dated yet (`isEntryVisible`),
-   until the reader stands at the last chapter and the last episode
-   (« Je suis à jour, ne rien cacher »; settled on 27/12, Thibault can
-   reopen it). A link to where a work is read or watched
-   (`available-on`) is real-world data and is never withheld
+   A page of the story nothing dates at all (`isUndated`) could come
+   after any position: once one is given, it is in no list, search,
+   link or count until the reader stands at the last chapter and the
+   last episode (« Je suis à jour »; ADR-142, settled on 27/12,
+   Thibault can reopen it). Its own page says it is not placed in the
+   story yet and offers « Je suis à jour » alone: no other position
+   would open it. A new chapter closes it again until the reader
+   reaches it, since the page may come from that chapter. Pages of the
+   works and the real world (schema groups `sources`, `production`,
+   `meta`, `media`: a databook card, a platform, a reference) say
+   nothing of the story and stay open. A link to where a work is read
+   or watched (`available-on`) is real-world data and is never withheld
    (`DATA_MODEL.md`, « Availability links »).
 6. Images: an image whose `spoiler_since` is beyond the cursor is not
    rendered (alt slot hidden entirely).

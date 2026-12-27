@@ -26,6 +26,7 @@ describe.skipIf(!hasArtifact)('a page nothing dates', () => {
 
   test('shows with no position and at the end of the base, never in between', async () => {
     const { isEntityIdVisible } = await import('../entry.ts');
+    await (await import('../catalogue.ts')).getCatalogue();
     expect(isEntityIdVisible('arc:elbaph', cursor())).toBe(true);
     expect(isEntityIdVisible('arc:elbaph', cursor(1100, 1100))).toBe(false);
     expect(isEntityIdVisible('arc:elbaph', await endOfBase())).toBe(true);
@@ -80,6 +81,24 @@ describe.skipIf(!hasArtifact)('a page nothing dates', () => {
     if (ate !== undefined) expect(isEdgeVisible(ate, cursor(1100, 1100))).toBe(false);
   });
 
+  test('a page of the works or the real world stays open at every position', async () => {
+    const { getCatalogue } = await import('../catalogue.ts');
+    const { isEntityIdVisible, isUndated } = await import('../entry.ts');
+    const db = await import('../db.ts');
+    await getCatalogue();
+    for (const type of ['databook-card', 'streaming-platform', 'reference']) {
+      const rows = db.listEntitiesByType(type);
+      expect(rows.length).toBeGreaterThan(0);
+      for (const row of rows) {
+        expect({ id: row.id, undated: isUndated(row) }).toEqual({ id: row.id, undated: false });
+        expect({ id: row.id, met: isEntityIdVisible(row.id, cursor(50)) }).toEqual({
+          id: row.id,
+          met: true,
+        });
+      }
+    }
+  });
+
   test('a link to where a work is read or watched is never withheld', async () => {
     const { isEdgeVisible } = await import('../entry.ts');
     const edge = {
@@ -92,6 +111,10 @@ describe.skipIf(!hasArtifact)('a page nothing dates', () => {
       is_inferred: false,
     };
     expect(isEdgeVisible({ ...edge, relation_type: 'available-on' }, cursor(50))).toBe(true);
-    expect(isEdgeVisible({ ...edge, relation_type: 'features' }, cursor(50))).toBe(false);
+    // Any other link to a page not met is withheld, a later chapter's as well.
+    const elbaph = { ...edge, target_entity_id: 'arc:elbaph', relation_type: 'features' };
+    expect(isEdgeVisible(elbaph, cursor(50))).toBe(false);
+    const later = { ...edge, target_entity_id: 'manga-chapter:60', relation_type: 'features' };
+    expect(isEdgeVisible(later, cursor(50))).toBe(false);
   });
 });

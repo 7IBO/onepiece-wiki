@@ -20,15 +20,22 @@ this file is the current status + the open threads.
 
 ## 2026-12-27 : les fiches sans date (étape 2, troisième PR)
 
-- Une fiche que rien ne date (359 sur 4050 le 27/12 : 82 cartes de
-  databook, 77 lieux, 57 personnages, 52 équipages, 44 fruits, l'arc
-  d'Elbaph…) pouvait suivre n'importe quelle position, et les listes, la
-  recherche, les liens et les compteurs la montraient quand même. Une
-  fois une position donnée, elle n'y est plus, et sa page dit qu'elle
-  n'est pas encore datée ; elle revient pour le lecteur au dernier
-  chapitre et au dernier épisode (« Je suis à jour ») et sans position
-  (`isEntryVisible`, `server/entry.ts` ; `WEB_APP.md`, règle 5). Un lien
-  vers où lire ou regarder une œuvre n'est jamais retenu.
+- Une fiche de l'histoire que rien ne date (274 le 27/12 : 77 lieux, 57
+  personnages, 52 équipages, 44 fruits, 22 navires, 12 armes, 6 arcs dont
+  celui d'Elbaph, 4 organisations) pouvait suivre n'importe quelle
+  position, et les listes, la recherche, les liens et les compteurs la
+  montraient quand même. Une fois une position donnée, elle n'y est
+  plus ; sa page dit qu'elle n'est pas encore placée dans l'histoire et
+  n'offre que « Je suis à jour ». Elle revient au dernier chapitre et au
+  dernier épisode, et s'ouvre sans position (ADR-142, `isUndated`,
+  `server/entry.ts` ; `WEB_APP.md`, règle 5). Les fiches des œuvres et du
+  monde réel (82 cartes de databook, 2 plateformes, 1 référence) restent
+  ouvertes, et un lien vers où lire ou regarder une œuvre n'est jamais
+  retenu.
+- À corriger dans les données, vu par les relectures : cinq arcs de
+  l'animé hors manga (Caesar Retrieval, Silver Mine, Marine Rookie,
+  Cidre Guild, Uta's Past) ne sont liés à aucun épisode, donc cachés à
+  toute position avant la fin. Leurs épisodes sont à relier à l'import.
 - Reste, vu en mesurant : 199 valeurs sans date de propriétés marquées
   `spoiler_sensitive` au schéma (83 statuts, 47 classifications, 35
   primes, 30 métiers, 4 modèles de Zoan) s'affichent à toute position.

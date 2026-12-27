@@ -168,7 +168,7 @@ export async function Fiche({ params, section, search }: {
           locale={locale}
           lead={t(locale, view.undated ? 'gatedUndatedTitle' : 'gatedTitle')}
           more={view.undated
-            ? tf(locale, 'gatedUndated', { name: view.name })
+            ? t(locale, 'gatedUndated')
             // A manga reader said no episode: none is assumed seen (`gateCursor`).
             : axisOf(view.type) === 'anime' && reader.cursor.anime === null
             ? t(locale, 'gatedNoAnime')
@@ -176,6 +176,7 @@ export async function Fiche({ params, section, search }: {
           extent={reader.extent}
           position={reader.cursor}
           mark={readHere(view.type, view.number, reader.cursor)}
+          latestOnly={view.undated}
         />
       </>
     );

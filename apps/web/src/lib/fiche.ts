@@ -5,8 +5,9 @@
  * fact up to the last chapter, the opposite of what the site promises.
  * A page that also debuts in the other medium stands at both debuts
  * (settled on 27/12): its first appearance then names the chapter and
- * the episode. Home, lists and search keep showing everything until a
- * position is set.
+ * the episode. Whether the page opens is still asked at the reader's
+ * own position, so a page nothing dates opens to a reader without one.
+ * Home, lists and search keep showing everything until a position is set.
  */
 import type { AxisPoint, ProgressCursor } from '../../server/progress';
 import { cursorAtPoint } from '../../server/progress';
@@ -51,7 +52,7 @@ export async function loadFiche(
     : sight === 'undated'
     ? BEFORE_EVERYTHING
     : atBoth(gateFor(cursorAtPoint(sight)), besides);
-  const view = await buildEntityView(type, slug, reader.locale, at, scope);
+  const view = await buildEntityView(type, slug, reader.locale, at, scope, reader.gate);
   const drawnBoth = besides === null ? null : at;
   return view === null ? null : { view, drawnAt: sight, drawnBoth, unpositioned: true };
 }

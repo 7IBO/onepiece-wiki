@@ -8602,8 +8602,9 @@ the spoiler rules live, and replaces only what draws them.
   first appearance on the manga or the anime, else the earliest chapter
   or episode it is dated by or linked to (a databook card, a volume, a
   saga); with none, only its undated facts (`firstSightOf`), and no
-  bar: such a page reads the same at every position. The home, lists
-  and search show everything until a position is set.
+  bar. Once a position is given, such a page is hidden until the last
+  chapter and episode (ADR-142). The home, lists and search show
+  everything until a position is set.
 - A link to a page the reader has not met yet (its first appearance is
   past the position) is withheld with that page: « took part in the
   Nika reveal » is the spoiler, whatever the link's own date.
@@ -8658,6 +8659,55 @@ the spoiler rules live, and replaces only what draws them.
 - Deploy configuration (`vercel.json`, the framework preset, the Node
   version) cannot be verified locally: production is checked right after
   the merge, with the revert ready.
+
+## ADR-142: A page of the story that nothing dates is hidden once a position is given
+
+**Date**: 2026-12-27
+
+**Context**: 359 of the 4050 pages have no chapter, episode or dated
+page to place them (the Elbaph arc, 77 places, 57 characters, 52 crews,
+44 fruits…). Under ADR-141 they showed at every position, so a reader
+at chapter 50 found the Elbaph arc in the arcs, in the search and
+behind the links of dated pages: the spoiler the site exists to avoid.
+82 databook cards, two platforms and a reference have no date either,
+but say nothing of the story.
+
+**Options**:
+
+- A: Keep them visible at every position (ADR-141).
+- B: Hide a page of the story nothing dates once a position is given,
+  until the reader stands at the last chapter and the last episode;
+  pages of the works and the real world stay open.
+- C: Hide them from every reader, positioned or not.
+
+**Choice**: B.
+
+**Rationale**: such a page may come after any position, so only a
+reader who has read and watched everything can be sure it spoils
+nothing. A reader with no position is shown everything, as the home and
+lists already do (ADR-123); C would hide pages from them for no reason.
+What tells the story is read from the schema, not listed by hand: the
+entity type's `ui_hint.group`, where `sources`, `production`, `meta`
+and `media` hold the works and the real world.
+
+**Consequences**:
+
+- `isEntityVisible` (`server/entry.ts`) closes such a page in lists,
+  search, links and counts; its page says « Cette fiche n'est pas encore
+  placée dans l'histoire » and offers « Je suis à jour » alone.
+- Whether a page opens is asked at the reader's own position
+  (`buildEntityView`'s `opensAt`), not at its first sight: without a
+  position, a page nothing dates opens with its undated facts.
+- « Je suis à jour » stores the last chapter and episode as numbers: a
+  new chapter closes these pages again until the reader reaches it,
+  since a page may come from that chapter.
+- A manga reader who never sets an episode never sees them: a page
+  nothing dates may come from the anime as well.
+- The undated values of properties marked `spoiler_sensitive` (199 on
+  27/12: status, bounty, classification…) follow in the next pull
+  request; both go to the atelier's review queue once it exists.
+- The gate keys are kept per artifact (`gateKeyOf`), so a page with
+  hundreds of links pays no JSON for each.
 
 ## Template for new entries
 

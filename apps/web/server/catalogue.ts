@@ -48,9 +48,22 @@ function rootedSource(root: string): DataSource {
 }
 
 let cached: Promise<ValidatedCatalogue> | null = null;
+let loaded: ValidatedCatalogue | null = null;
 
 /** Load (once per process) and meta-validate the full schema catalogue. */
 export function getCatalogue(): Promise<ValidatedCatalogue> {
-  cached ??= loadSchemas(rootedSource(findRepoRoot())).then(validateCatalogue);
+  cached ??= loadSchemas(rootedSource(findRepoRoot())).then(validateCatalogue).then((cat) => {
+    loaded = cat;
+    return cat;
+  });
   return cached;
+}
+
+/**
+ * The catalogue once `getCatalogue` has loaded it, for the spoiler
+ * checks that cannot wait (`entry.ts`); null before, and they then take
+ * the safe side. Every page and list awaits `getCatalogue` first.
+ */
+export function loadedCatalogue(): ValidatedCatalogue | null {
+  return loaded;
 }

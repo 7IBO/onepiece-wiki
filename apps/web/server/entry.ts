@@ -4,6 +4,7 @@
  * they never disagree (WEB_APP.md, spoiler gating). The base is read
  * only: what is derived from it is kept while the artifact is the same.
  */
+import { loadedCatalogue } from './catalogue.ts';
 // Namespace import: see the note in `views.ts`.
 import * as db from './db.ts';
 import {
@@ -24,7 +25,9 @@ type LinkedEntries = {
 };
 
 // Keyed on the artifact's path, like `db.ts`'s statements: the tests
-// point some suites at a copy.
+// point some suites at a copy. Finding the path walks the disk, and the
+// checks below ask for it on every link: what decides it is read first.
+let memoKey: string | null = null;
 let memoPath: string | null = null;
 const entriesById = new Map<string, string | null>();
 let linkedEntries: LinkedEntries | null = null;
@@ -32,8 +35,12 @@ let adaptations: readonly db.AdaptationRow[] | null = null;
 let lastPoints:
   | readonly { readonly axis: keyof ProgressCursor; readonly n: number | null; }[]
   | null = null;
+let gateKeys: ReadonlyMap<string, db.GateKeyRow> | null = null;
 
 function memoFresh(): void {
+  const key = `${process.env['ONEPIECE_DB_PATH'] ?? ''}\n${process.cwd()}`;
+  if (key === memoKey) return;
+  memoKey = key;
   const path = db.resolveDbPath();
   if (path === memoPath) return;
   memoPath = path;
@@ -41,6 +48,7 @@ function memoFresh(): void {
   linkedEntries = null;
   adaptations = null;
   lastPoints = null;
+  gateKeys = null;
 }
 
 type Tally = Map<keyof ProgressCursor, string>;
@@ -136,9 +144,16 @@ export function entryOf(id: string): string | null {
   // Set before the walk: a page first seen in a page first seen in it
   // ends there instead of looping.
   entriesById.set(id, null);
-  const found = entryFor(id, db.getEntityById(id)?.first_appearance_source ?? null);
+  const found = entryFor(id, gateKeyOf(id)?.first_appearance_source ?? null);
   entriesById.set(id, found);
   return found;
+}
+
+/** An entity's id, type and first appearance, without its JSON: kept per artifact. */
+function gateKeyOf(id: string): db.GateKeyRow | undefined {
+  memoFresh();
+  gateKeys ??= new Map(db.listGateKeys().map((row) => [row.id, row]));
+  return gateKeys.get(id);
 }
 
 /**
@@ -151,33 +166,42 @@ export function entryOf(id: string): string | null {
  * tiles past the reader's position. Nothing beyond the position is
  * announced, not even as a count (docs/WEB_APP.md, spoiler gating).
  */
-export function isEntityVisible(
-  row: { readonly id: string; readonly first_appearance_source: string | null; },
-  cursor: ProgressCursor,
-): boolean {
+export function isEntityVisible(row: db.GateKeyRow, cursor: ProgressCursor): boolean {
+  if (!cursorActive(cursor)) return true;
   if (!isSourceVisible(row.id, cursor)) return false;
   if (!isSourceVisible(row.first_appearance_source, cursor)) return false;
   // A chapter or an episode is its own gate, passed above; a volume, a
   // saga, an SBS are dated by what they hold (`entryFor`).
-  return axisPointOf(row.id) !== null
-    || isEntryVisible(entryFor(row.id, row.first_appearance_source), cursor);
+  if (axisPointOf(row.id) !== null) return true;
+  const entry = entryOf(row.id);
+  if (entry !== null) return isSourceVisible(entry, cursor);
+  return !tellsTheStory(row.type) || atTheEnd(cursor);
 }
 
 /**
- * Whether a page entering the story at `entry` (`entryFor`) shows at
- * `cursor`. A page nothing dates may come after the position: once one
- * is given, it shows only to a reader at the end of every axis (« Je
- * suis à jour, ne rien cacher »), and before that in no list, search,
- * link or count (359 pages on 27/12, the Elbaph arc among them).
+ * A page of the story that nothing dates (274 on 27/12, the Elbaph arc
+ * among them) may come after the position: once one is given, it shows
+ * only to a reader at the last chapter and the last episode, and before
+ * that in no list, search, link or count. A new chapter closes it again
+ * until the reader reaches it: the page may come from that chapter.
  */
-export function isEntryVisible(entry: string | null, cursor: ProgressCursor): boolean {
-  if (!cursorActive(cursor)) return true;
-  return entry === null ? atTheEnd(cursor) : isSourceVisible(entry, cursor);
+export function isUndated(row: db.GateKeyRow): boolean {
+  return axisPointOf(row.id) === null && tellsTheStory(row.type) && entryOf(row.id) === null;
 }
 
-/** A page nothing dates, chapters and episodes aside (`isEntryVisible`). */
-export function isUndated(row: db.EntityRow): boolean {
-  return axisPointOf(row.id) === null && entryFor(row.id, row.first_appearance_source) === null;
+/**
+ * The schema groups (`ui_hint.group`) of the works and the real world:
+ * chapters, books and databook cards, the people and companies who make
+ * them, platforms, references, images. A page of theirs that nothing
+ * dates tells nothing of the story and stays open at every position
+ * (settled on 27/12, Thibault can reopen it). Before the catalogue is
+ * loaded, every type counts as the story's: the safe side.
+ */
+const OUTSIDE_THE_STORY: ReadonlySet<string> = new Set(['sources', 'production', 'meta', 'media']);
+
+function tellsTheStory(type: string): boolean {
+  const group = loadedCatalogue()?.entityTypes.get(type)?.ui_hint?.group;
+  return group === undefined || !OUTSIDE_THE_STORY.has(group);
 }
 
 /** Whether the reader stands at the last chapter and the last episode the base holds. */
@@ -198,17 +222,21 @@ function atTheEnd(cursor: ProgressCursor): boolean {
  * without that relation, every link is gated).
  */
 export function isEdgeVisible(edge: db.RelationRow, cursor: ProgressCursor): boolean {
+  if (!cursorActive(cursor)) return true;
   if (!isSourceVisible(edge.since_source, cursor)) return false;
   if (edge.relation_type === 'available-on') return true;
-  return isSourceVisible(edge.target_entity_id, cursor)
-    && isEntityIdVisible(edge.target_entity_id, cursor);
+  return isEntityIdVisible(edge.target_entity_id, cursor);
 }
 
-/** Whether the reader has met this page: the search's last word on a hit. */
+/**
+ * Whether the reader has met this page: the search's and the links' last
+ * word. Read from the gate keys, kept per artifact: a page with hundreds
+ * of links asks it for each, and a whole row costs its JSON.
+ */
 export function isEntityIdVisible(id: string, cursor: ProgressCursor): boolean {
   if (!cursorActive(cursor)) return true;
-  const row = db.getEntityById(id);
-  return row === null || isEntityVisible(row, cursor);
+  const row = gateKeyOf(id);
+  return row === undefined ? isSourceVisible(id, cursor) : isEntityVisible(row, cursor);
 }
 
 /**
