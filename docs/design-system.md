@@ -70,6 +70,8 @@ count in a pill). Japanese names use the system's Japanese face
 | Table          | `.tbl` in `FicheSections`          | a value's history: value, since, until (when one ends)                                                                                                                      |
 | Tiles          | home                               | the sections, with their page count                                                                                                                                         |
 | Route          | home                               | the sagas up to the reader's position, the rest one unnamed stretch                                                                                                         |
+| Chronology     | `/chronology` (`.arcs`, `.trk`)    | one line down each saga's arcs, a dot per arc, the reader's own in straw; a bar on the scale 1 to the position; on a phone, the bar under the name                          |
+| Segmented      | `.seg`                             | two to four choices side by side, buttons or links; the current one on `--color-active`                                                                                     |
 
 ## Motion
 

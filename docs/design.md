@@ -113,6 +113,7 @@ dark only, so every capture is dark.
 | Arc, saga, volume                                               | Histoire    | n/a               | yes         | n/a         | n/a        | n/a     | n/a             | no               | yes | yes  |
 | Chapter, episode                                                | Histoire    | n/a               | yes         | n/a         | n/a        | n/a     | n/a             | no               | yes | yes  |
 | SBS, databook card                                              | Histoire    | n/a               | yes         | n/a         | n/a        | n/a     | n/a             | no               | yes | yes  |
+| Chronology (manga, anime)                                       | Histoire    | n/a               | n/a         | yes         | n/a        | n/a     | n/a             | yes              | no  | no   |
 | Closed page: past the position, or not placed in the story yet  | Fiches      | n/a               | n/a         | n/a         | n/a        | n/a     | n/a             | yes              | no  | no   |
 | Search results                                                  | Recherche   | yes (empty query) | no          | yes         | n/a        | n/a     | yes (no result) | no               | yes | yes  |
 | Not found (type, entity)                                        | Recherche   | n/a               | n/a         | n/a         | n/a        | n/a     | yes             | n/a              | yes | yes  |

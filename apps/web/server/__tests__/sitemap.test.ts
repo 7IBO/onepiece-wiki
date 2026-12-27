@@ -72,6 +72,7 @@ describe.skipIf(!existsSync(DB_PATH))('sitemap paths (real artifact)', () => {
     const before = await sitemapPaths(new Date('2026-01-01T00:00:00Z'), opening);
     expect(before[0]).toBe('/');
     expect(before).toContain('/characters');
+    expect(before).toContain('/chronology');
     expect(before.every((path) => path.split('/').length === 2)).toBe(true);
     expect(new Set(before).size).toBe(before.length);
   });

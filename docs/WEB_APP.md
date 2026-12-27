@@ -268,6 +268,7 @@ Effect on an entity page (v1 = images + flagged values):
 | `/{segment}/{slug}`       | an entity page: title, original name, tabs, the overview with its box                                                                                |
 | `/{segment}/{slug}/{tab}` | one tab of it                                                                                                                                        |
 | `/search?q=`              | search results                                                                                                                                       |
+| `/chronology?axis=`       | every arc on the axis followed, up to the position (`server/chronology.ts`)                                                                          |
 | `/legal`                  | the legal notice (`src/lib/legal.ts`)                                                                                                                |
 
 **Without a position**, an entity page opens as at its first
@@ -275,6 +276,21 @@ appearance (the cursor set to that chapter or episode, or to the page's
 own number for a chapter or an episode), with a bar that says so and
 offers to set one. The home, the lists and the search show everything
 until a position is set.
+
+**The chronology** (`server/chronology.ts`, settled on 27/12, Thibault
+can reopen it): the picker's scale of arcs (`buildProgressPicker`), cut
+like every page. On the axis followed, an arc appears once its first
+chapter or episode is reached and its page is open to the reader; the
+arc that holds the position shows where it started on both axes and
+never where it ends (« depuis le ch. 909 · ép. 890 »), so its end never
+leaves the server. The bars are drawn on the scale from 1 to the
+position, or to the last release without one. A reader who gave a
+chapter alone reaches no episode, so their page follows the manga only;
+an episode alone also reaches the chapters it adapts, and the page
+offers both, the anime first. `?axis=` asks for an axis and is ignored
+when the reader does not reach it. Arcs of the anime alone have no saga
+in the data, so the page leaves them out, as the picker does, and says
+so on the anime axis.
 
 **Tabs** (`src/lib/fiche-tabs.ts`, settled on 20/12): Présentation
 first and Sources last; between them a tab exists only when it shows

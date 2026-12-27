@@ -469,3 +469,56 @@ a[aria-current] .cnt { color: var(--color-fg); }
 .lsec .note + .list { margin-top: 12px; }
 /* The language switch closes the rail. */
 .lang { margin: 24px 12px 0; }
+
+/* ---------- Chronology: each arc on the scale of the reader's own chapters ---------- */
+.chead { display: flex; align-items: flex-end; justify-content: space-between; flex-wrap: wrap; gap: 16px 24px; }
+.chead > div:first-child { flex: 1 1 420px; }
+.chead .lead { margin-top: 10px; }
+.seg a { display: inline-flex; flex: 1; align-items: center; justify-content: center; height: 32px; padding: 0 16px; border-radius: var(--radius-sm); font-size: 14px; font-weight: 500; color: var(--color-fg-2); transition: color var(--t1) var(--ease-out), background-color var(--t1) var(--ease-out); }
+.seg a:hover { color: var(--color-fg); }
+.seg a[aria-current] { background: var(--color-active); color: var(--color-fg); }
+.chrono { margin-top: 40px; }
+.chs, .arcs > li { display: grid; grid-template-columns: 220px 240px minmax(0, 1fr); column-gap: 16px; padding-left: 28px; }
+.chs { padding-bottom: 8px; border-bottom: 1px solid var(--color-line); font-size: 13px; color: var(--color-fg-3); }
+.chs .sc { position: relative; height: 20px; font-variant-numeric: tabular-nums; }
+.chs .sc span { position: absolute; top: 0; transform: translateX(-50%); white-space: nowrap; }
+.chs .sc span:first-child { transform: none; }
+.chs .sc span:last-child { transform: translateX(-100%); }
+.chg { margin-top: 40px; }
+.chg:first-of-type { margin-top: 32px; }
+.chg > .h2 { margin-bottom: 8px; }
+.chg > .h2 a { text-decoration: underline; text-decoration-color: transparent; text-underline-offset: 4px; transition: text-decoration-color var(--t1) var(--ease-out); }
+.chg > .h2 a:hover { text-decoration-color: var(--ul); }
+.arcs > li { position: relative; align-items: center; min-height: 44px; padding-block: 6px; }
+/* The road: one line down the arcs of a saga, a dot on each, the reader's own in straw. */
+.arcs > li::before { content: ''; position: absolute; left: 7px; top: 0; bottom: 0; width: 2px; background: var(--color-line-2); }
+.arcs > li::after { content: ''; position: absolute; left: 3px; top: 50%; width: 10px; height: 10px; margin-top: -5px; border-radius: 50%; background: var(--color-bg); box-shadow: inset 0 0 0 2px var(--color-fg-3); transition: box-shadow var(--t1) var(--ease-out); }
+.arcs > li::before, .arcs > li::after { pointer-events: none; }
+.arcs > li:hover::after { box-shadow: inset 0 0 0 2px var(--color-fg); }
+.arcs > li.now::before { bottom: 50%; }
+.arcs > li.now::after { left: 1px; width: 14px; height: 14px; margin-top: -7px; background: var(--color-straw); box-shadow: 0 0 0 3px var(--color-bg); }
+.arcs .t { min-width: 0; font-weight: 500; line-height: 22px; text-wrap: pretty; text-decoration: underline; text-decoration-color: transparent; text-underline-offset: 3px; transition: text-decoration-color var(--t1) var(--ease-out); }
+.arcs .t::after { content: ''; position: absolute; inset: 0; }
+.arcs > li:hover .t { text-decoration-color: var(--ul); }
+.arcs .rg { font-size: 14px; line-height: 20px; color: var(--color-fg-2); font-variant-numeric: tabular-nums; }
+.arcs .rg .sep { margin: 0 6px; }
+.arcs .me { margin-left: 8px; font-size: 13px; font-weight: 500; color: var(--color-straw); white-space: nowrap; }
+.trk { position: relative; height: 6px; border-radius: 3px; background: var(--color-hover); pointer-events: none; }
+.trk i { position: absolute; top: 0; bottom: 0; min-width: 4px; border-radius: 3px; background: var(--color-fg-3); transition: background-color var(--t1) var(--ease-out); }
+.arcs > li:hover .trk i { background: var(--color-fg); }
+.cend { margin-top: 32px; padding: 16px; border: 1px dashed var(--color-line-2); border-radius: var(--radius-lg); font-size: 14px; color: var(--color-fg-2); text-wrap: pretty; }
+.cnote { margin-top: 16px; }
+@media (max-width: 860px) {
+  .chrono { margin-top: 32px; }
+  .chs { display: none; }
+  .chg:first-of-type { margin-top: 0; }
+  .arcs > li { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 12px; padding-block: 10px; }
+  .arcs .t { flex: 1 1 auto; font-size: 16px; }
+  .arcs .rg { margin-left: auto; text-align: right; }
+  .arcs .me { font-size: 14px; }
+  .trk { flex: 1 0 100%; margin-top: 6px; }
+  /* The dot sits on the arc's name, the first of its lines. */
+  .arcs > li::after { top: 21px; }
+  .arcs > li.now::before { bottom: auto; height: 21px; }
+  .cend { font-size: 14px; }
+}

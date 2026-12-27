@@ -15,8 +15,21 @@ this file is the current status + the open threads.
 > consciemment, pas à les interdire. Casser + migrer le corpus d'un
 > coup est le mode normal.
 
-**Last updated**: 2026-12-27 (étape 2 : chaque épisode relié à son
-arc, avant la page Chronologie)
+**Last updated**: 2026-12-27 (étape 2 : la page Chronologie)
+
+## 2026-12-27 : la page Chronologie (étape 2, sixième PR)
+
+- `/chronology` place chaque arc dans les chapitres ou les épisodes
+  lus, jusqu'à la position, groupé par saga, d'après la planche
+  « Histoire » du canevas. L'arc en cours ne dit que son début
+  (« depuis le ch. 909 · ép. 890 ») : sa fin ne quitte pas le serveur.
+  Elle ouvre le groupe « Histoire » du menu et entre au sitemap.
+- Les groupes par mer de la planche (East Blue, Paradis, Nouveau Monde,
+  noms japonais) ne sont pas dans les données : la page groupe par saga.
+  Les 16 arcs de l'animé seul n'ont pas de saga et restent hors de la
+  page, comme du sélecteur de position ; la page le dit sur l'axe animé.
+- Qui n'a donné qu'un chapitre n'a que l'axe manga : la porte ne déduit
+  pas l'animé du manga.
 
 ## 2026-12-27 : chaque épisode relié à son arc (étape 2, cinquième PR)
 

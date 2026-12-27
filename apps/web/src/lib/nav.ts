@@ -49,6 +49,8 @@ export const buildNav = cache(async (reader: Reader): Promise<readonly NavGroup[
       into.push({ href: `/${type.urlSegment}`, label: type.label, count: type.count });
     }
   }
+  // The chronology reads the works and their arcs: it opens the story's group.
+  story.unshift({ href: '/chronology', label: t(reader.locale, 'chronology'), count: null });
   wiki.push({ href: '/legal', label: t(reader.locale, 'legal'), count: null });
   const out: NavGroup[] = [];
   if (world.length > 0) {

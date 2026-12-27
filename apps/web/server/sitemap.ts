@@ -174,5 +174,10 @@ export async function sitemapPaths(
     .map((row) => `/${segmentOf(row.type)}`);
   const entries = await rankedEntries();
   const opened = entries.slice(0, openedCount(entries.length, today, opening));
-  return ['/', ...listings, ...opened.map((row) => `/${segmentOf(row.type)}/${row.slug}`)];
+  return [
+    '/',
+    '/chronology',
+    ...listings,
+    ...opened.map((row) => `/${segmentOf(row.type)}/${row.slug}`),
+  ];
 }
