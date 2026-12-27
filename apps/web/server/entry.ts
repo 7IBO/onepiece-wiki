@@ -4,7 +4,6 @@
  * they never disagree (WEB_APP.md, spoiler gating). The base is read
  * only: what is derived from it is kept while the artifact is the same.
  */
-import { loadedCatalogue } from './catalogue.ts';
 // Namespace import: see the note in `views.ts`.
 import * as db from './db.ts';
 import {
@@ -191,21 +190,22 @@ export function isUndated(row: db.GateKeyRow): boolean {
 }
 
 /**
- * What tells nothing of the story, so a page of it that nothing dates
- * stays open at every position (settled on 27/12, Thibault can reopen
- * it): the real world, by the schema's `ui_hint.group` (a platform, a
- * company, a reference), and the databook cards, known by their number
- * alone (an ADR-091 binding, held by a test: none has a name or a
- * link). Before the catalogue is loaded, the groups are unknown and
- * count as the story's: the safe side.
+ * The types that tell nothing of the story, so a page of theirs that
+ * nothing dates stays open at every position (settled on 27/12,
+ * Thibault can reopen it): a platform, a company, a reference, and the
+ * databook cards, known by their number alone, which a test holds. Named
+ * (an ADR-091 binding): a type left out waits like the story, the safe
+ * side, since a title or a caption can spoil (a volume, a figure).
  */
-const REAL_WORLD_GROUPS: ReadonlySet<string> = new Set(['production', 'meta']);
-const BY_NUMBER_ALONE = 'databook-card';
+const NOTHING_OF_THE_STORY: ReadonlySet<string> = new Set([
+  'streaming-platform',
+  'company',
+  'reference',
+  'databook-card',
+]);
 
 function tellsTheStory(type: string): boolean {
-  if (type === BY_NUMBER_ALONE) return false;
-  const group = loadedCatalogue()?.entityTypes.get(type)?.ui_hint?.group;
-  return group === undefined || !REAL_WORLD_GROUPS.has(group);
+  return !NOTHING_OF_THE_STORY.has(type);
 }
 
 /** Whether the reader stands at the last chapter and the last episode the base holds. */

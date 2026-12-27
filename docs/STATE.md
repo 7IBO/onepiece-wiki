@@ -26,13 +26,15 @@ this file is the current status + the open threads.
   position, et les listes, la recherche, les liens et les compteurs la
   montraient quand même. Une fois une position donnée, elle n'y est
   plus ; sa page dit qu'elle n'est pas encore placée dans l'histoire et
-  à quel chapitre et quel épisode elle s'ouvre (les derniers parus).
+  ce qui l'ouvre : le dernier chapitre et le dernier épisode, ou le seul
+  média qui reste à finir.
   Sans position, elle s'ouvre avec ses liens vers les autres fiches sans
   date (ADR-142, `isUndated`, `server/entry.ts` ; `WEB_APP.md`, règle
   5). Les fiches du monde réel (2 plateformes, 1 référence) et les 82
   cartes de databook, connues par leur seul numéro, restent ouvertes ;
   un lien vers où lire ou regarder une œuvre n'est jamais retenu. Une
-  liste vide à une position (aucun navire au ch. 1) le dit en une ligne.
+  liste vide à une position (aucun navire au ch. 1) le dit en une ligne,
+  et une liste vidée par un filtre dit que rien n'y correspond.
 - À corriger dans les données, vu par les relectures : cinq arcs de
   l'animé hors manga (Caesar Retrieval, Silver Mine, Marine Rookie,
   Cidre Guild, Uta's Past) et l'arc d'Elbaph ne sont liés à aucun

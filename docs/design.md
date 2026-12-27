@@ -104,7 +104,7 @@ dark only, so every capture is dark.
 | Position dialog                                                 | Accueil     | yes               | n/a         | n/a         | n/a        | n/a     | n/a             | no               | yes | yes  |
 | Search palette                                                  | Accueil     | no                | yes         | no          | n/a        | no      | n/a             | no               | yes | yes  |
 | Legal notice (French, English)                                  | Accueil     | n/a               | n/a         | n/a         | n/a        | n/a     | n/a             | n/a              | yes | yes  |
-| Type list (10 types)                                            | Listes      | n/a               | yes (sagas) | yes         | n/a        | n/a     | n/a             | yes (characters) | yes | yes  |
+| Type list (10 types)                                            | Listes      | no                | yes (sagas) | yes         | n/a        | n/a     | n/a             | yes (characters) | yes | yes  |
 | Character sheet                                                 | Fiches      | n/a               | yes (Bit)   | yes (Luffy) | yes        | n/a     | n/a             | yes              | yes | yes  |
 | Character sub-pages                                             | Fiches      | no                | yes         | no          | n/a        | n/a     | n/a             | no               | yes | yes  |
 | Devil fruit sheet                                               | Fiches      | n/a               | yes         | yes         | yes        | n/a     | n/a             | no               | yes | yes  |

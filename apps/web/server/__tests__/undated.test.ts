@@ -3,9 +3,10 @@
  * reader who gave a position, wherever it could show (WEB_APP.md,
  * spoiler gating, rule 5). Skipped without `/dist/onepiece.db`.
  */
-import { beforeAll, describe, expect, test } from 'bun:test';
+import { describe, expect, test } from 'bun:test';
 import { existsSync } from 'node:fs';
 import { resolve } from 'node:path';
+import type { UnpositionedCursor } from '../progress.ts';
 import type { ProgressCursor } from '../views.ts';
 
 const DB_PATH = resolve(import.meta.dirname, '..', '..', '..', '..', 'dist', 'onepiece.db');
@@ -17,12 +18,6 @@ const cursor = (manga: number | null = null, anime: number | null = null): Progr
 });
 
 describe.skipIf(!hasArtifact)('a page nothing dates', () => {
-  // The checks read the schema groups once the catalogue is loaded, as
-  // every page and list awaits it first; before that they hide more.
-  beforeAll(async () => {
-    await (await import('../catalogue.ts')).getCatalogue();
-  });
-
   // No chapter, episode or dated page links to the arc of Elbaph yet:
   // it could come after any position.
   const endOfBase = async (): Promise<ProgressCursor> => {
@@ -113,6 +108,28 @@ describe.skipIf(!hasArtifact)('a page nothing dates', () => {
     }
   });
 
+  test('a work or an object nothing dates waits like the story', async () => {
+    const { isEntityVisible } = await import('../entry.ts');
+    // None is undated today: a title or a caption could spoil once one is.
+    for (const type of ['volume', 'sbs', 'image', 'merchandise']) {
+      const row = { id: `${type}:not-placed`, type, first_appearance_source: null };
+      expect({ type, at50: isEntityVisible(row, cursor(50)) }).toEqual({ type, at50: false });
+      expect(isEntityVisible(row, await endOfBase())).toBe(true);
+      const nobody: UnpositionedCursor = { manga: 0, anime: 0, unpositioned: true };
+      expect(isEntityVisible(row, nobody)).toBe(true);
+    }
+  });
+
+  test('no cookie can say the reader gave no position', async () => {
+    const { parseProgressCookie } = await import('../progress.ts');
+    const { isEntityIdVisible } = await import('../entry.ts');
+    const forged = parseProgressCookie(
+      encodeURIComponent(JSON.stringify({ manga: 0, anime: 0, unpositioned: true })),
+    );
+    expect(forged).toEqual({ manga: 0, anime: 0 });
+    expect(isEntityIdVisible('arc:elbaph', forged)).toBe(false);
+  });
+
   test('a link to where a work is read or watched is never withheld', async () => {
     const { isEdgeVisible } = await import('../entry.ts');
     const edge = {
@@ -124,7 +141,7 @@ describe.skipIf(!hasArtifact)('a page nothing dates', () => {
       label: null,
       is_inferred: false,
     };
-    // Where to read a chapter not reached yet: still shown.
+    // The exemption goes by the relation, whatever its target.
     expect(isEdgeVisible({ ...edge, relation_type: 'available-on' }, cursor(50))).toBe(true);
     // Any other link to a page not met is withheld, a later chapter's as well.
     expect(isEdgeVisible({ ...edge, relation_type: 'features' }, cursor(50))).toBe(false);

@@ -8,6 +8,7 @@ import { Row, RowList } from '../../components/wiki/Rows';
 import { formatCount, type Locale, t, tf } from '../../lib/chrome';
 import {
   applyListQuery,
+  isFiltered,
   listHref,
   type ListQuery,
   PAGE_SIZE,
@@ -131,8 +132,10 @@ export default async function TypeListPage({ params, searchParams }: Props): Pro
         {matching.length === 0 ? null : (
           <p className='lead ttl'>
             {reader.positioned
-              ? tf(locale, 'listCount', { n: count })
-              : tf(locale, 'listCountAll', { n: count })}
+              ? tf(locale, matching.length === 1 ? 'listCountOne' : 'listCount', { n: count })
+              : tf(locale, matching.length === 1 ? 'listCountAllOne' : 'listCountAll', {
+                n: count,
+              })}
           </p>
         )}
       </header>
@@ -140,20 +143,26 @@ export default async function TypeListPage({ params, searchParams }: Props): Pro
         ? <Filters view={view} query={query} base={base} locale={locale} />
         : null}
       <section className='sec lsec'>
-        {shown.length === 0 ? <p className='empty'>{t(locale, 'listEmpty')}</p> : (
-          <RowList>
-            {shown.map((item) => (
-              <Row
-                key={item.slug}
-                href={`${base}/${item.slug}`}
-                name={item.name}
-                image={item.image}
-                detail={[item.secondary, item.tag].filter((part) => part !== null).join(' · ')}
-                meta={ordinalLabel(view, item, locale)}
-              />
-            ))}
-          </RowList>
-        )}
+        {shown.length === 0
+          ? (
+            <p className='empty'>
+              {t(locale, isFiltered(query) ? 'listEmptyFilter' : 'listEmpty')}
+            </p>
+          )
+          : (
+            <RowList>
+              {shown.map((item) => (
+                <Row
+                  key={item.slug}
+                  href={`${base}/${item.slug}`}
+                  name={item.name}
+                  image={item.image}
+                  detail={[item.secondary, item.tag].filter((part) => part !== null).join(' · ')}
+                  meta={ordinalLabel(view, item, locale)}
+                />
+              ))}
+            </RowList>
+          )}
         {pages <= 1 ? null : (
           <nav className='pager' aria-label={t(locale, 'pagination')}>
             {page <= 1 ? <span /> : (

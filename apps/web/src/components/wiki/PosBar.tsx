@@ -8,7 +8,7 @@
 import { useRouter } from 'next/navigation';
 import type { ReactElement } from 'react';
 import { type Locale, t } from '../../lib/chrome';
-import { type Position, writePosition } from '../../lib/position';
+import { type Axis, type Position, writePosition } from '../../lib/position';
 import type { ReadMark } from '../../lib/read-mark';
 import { useChrome } from '../site/chrome-context';
 import { ReadHereButton } from './ReadMark';
@@ -24,9 +24,13 @@ type Props = {
   readonly position: Position;
   /** Set on a chapter or an episode the reader has not reached. */
   readonly mark: ReadMark | null;
+  /** The medium the sheet opens on, when the page waits for that one. */
+  readonly openAt?: Axis | null;
 };
 
-export function PosBar({ locale, lead, more, extent, position, mark }: Props): ReactElement {
+export function PosBar(
+  { locale, lead, more, extent, position, mark, openAt = null }: Props,
+): ReactElement {
   const router = useRouter();
   const { openPosition } = useChrome();
   const positioned = position.manga !== null || position.anime !== null;
@@ -38,7 +42,11 @@ export function PosBar({ locale, lead, more, extent, position, mark }: Props): R
       {mark === null
         ? (
           <div className='acts'>
-            <button className='btn btn-1' type='button' onClick={() => openPosition()}>
+            <button
+              className='btn btn-1'
+              type='button'
+              onClick={() => openPosition(openAt ?? undefined)}
+            >
               {t(locale, positioned ? 'homeChange' : 'positionNone')}
             </button>
             <button

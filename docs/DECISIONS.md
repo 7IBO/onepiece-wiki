@@ -8690,13 +8690,13 @@ their number alone, two platforms and a reference. `REFONTE.md` §4
 reader who has read and watched everything can be sure it spoils
 nothing. A reader with no position is shown everything, as the home and
 lists already do (ADR-123); C would hide pages from them for no reason.
-The real world is read from the schema: the entity type's
-`ui_hint.group`, `production` and `meta` (a platform, a company, a
-reference). The rest of the works (`sources`, `media`) waits like the
-story: a volume's title or an image's caption can spoil (« Warrior of
-Liberation »), and none of them is undated today. The databook cards
-are the one exception by name (ADR-091): number only, no name, no
-link, which a test holds. For values, an undated name or release date
+What stays open is named, an ADR-091 binding: a platform, a company, a
+reference, and the databook cards, number only, no name, no link, which
+a test holds. A schema group was tried and dropped: `production` also
+holds merchandise and songs, `sources` volumes and SBS, `media` images,
+whose title or caption can spoil (« Warrior of Liberation », a « Gear
+5 » figure); none of them is undated today, and a type left out waits
+like the story, the safe side. For values, an undated name or release date
 tells nothing of the story, while a status or a bounty does: hiding
 every undated value would blank most pages of a reader with a position
 for no gain.
@@ -8705,13 +8705,16 @@ for no gain.
 
 - `isEntityVisible` (`server/entry.ts`) closes such a page in lists,
   search, links and counts; its page says « Pas encore placée dans
-  l'histoire » and names the chapter and the episode that open it, with
-  the bar's usual two ways out. A single « Je suis à jour » was tried
-  and dropped: for a reader of one medium it moves the other to its
-  end, past what they have seen.
+  l'histoire » and names what opens it: the last chapter and episode,
+  or only the medium the reader has not finished, which « Changer de
+  position » opens on. It keeps the bar's usual two ways out: a single
+  « Je suis à jour » was tried and dropped, since for a reader of one
+  medium it moves the other to its end, past what they have seen.
 - A page drawn for a reader with no position carries it on its cursor
   (`UnpositionedCursor`, `loadFiche`): the page itself and its links to
-  other undated pages still show, as in the lists.
+  undated pages still show, as in the lists, a dated page drawn at its
+  first sight included (Artur Bacca and the Dero Dero no Mi). A cookie
+  cannot carry it: `parseProgressCookie` keeps the two axes alone.
 - « Je suis à jour » stores the last chapter and episode as numbers: a
   new chapter closes these pages again until the reader reaches it,
   since a page may come from that chapter.

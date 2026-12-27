@@ -76,9 +76,10 @@ story nothing dates (274 of 4050 on 27/12, the Elbaph arc among them)
 opens when no position is given, with only its undated facts and no
 bar. The cursor a page is drawn at says the reader gave no position
 (`UnpositionedCursor`, `loadFiche`), so what nothing dates still shows
-there, as in the lists: the page itself, and its links to other such
-pages (Ann and the Bijo Bijo no Mi). Once a position is given, it may
-come after it (rule 5).
+there, as in the lists: the page itself, its links to other such pages
+(Ann and the Bijo Bijo no Mi), and those of a dated page drawn at its
+first sight (Artur Bacca, at ch. 765, and the Dero Dero no Mi). Once a
+position is given, they may come after it (rule 5).
 
 Semantics (v1):
 
@@ -125,15 +126,17 @@ Semantics (v1):
    link or count until the reader stands at the last chapter and the
    last episode (« Je suis à jour »; ADR-142, settled on 27/12,
    Thibault can reopen it). Its own page says it is not placed in the
-   story yet and names the chapter and the episode that open it, with
-   the bar's usual two ways out. A new chapter closes it again until
-   the reader reaches it, since the page may come from that chapter.
-   The real world (schema groups `production` and `meta`: a platform, a
-   company, a reference) and the databook cards, known by their number
-   alone, say nothing of the story and stay open; a work nothing dates
-   (a volume, an SBS, an image) waits like a page of the story, since
-   its title or caption could spoil. A link to where a work is read or
-   watched (`available-on`) is real-world data and is never withheld
+   story yet and names what opens it: the last chapter and episode, or
+   only the medium the reader has not finished, which « Changer de
+   position » then opens on (`axisToFinish`). A new chapter closes it
+   again until the reader reaches it, since the page may come from that
+   chapter. A platform, a company, a reference and the databook cards,
+   known by their number alone, say nothing of the story and stay open
+   (`NOTHING_OF_THE_STORY`, an ADR-091 binding); any other work or
+   object nothing dates (a volume, an SBS, an image, a figure) waits like
+   a page of the story, since its title or caption could spoil. A link
+   to where a work is read or watched (`available-on`) is real-world
+   data and is never withheld
    (`DATA_MODEL.md`, « Availability links »).
 6. Images: an image whose `spoiler_since` is beyond the cursor is not
    rendered (alt slot hidden entirely).

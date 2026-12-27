@@ -13,7 +13,7 @@ import { type AxisPoint, EMPTY_CURSOR, type ProgressCursor } from '../../../serv
 import { isEntityOpened } from '../../../server/sitemap';
 import { buildTypeGroups, type EntityView } from '../../../server/views';
 import { type Locale, t, tf } from '../../lib/chrome';
-import { loadFiche } from '../../lib/fiche';
+import { axisToFinish, loadFiche } from '../../lib/fiche';
 import { type FicheTab, ficheTabs, findTab, tabFallback } from '../../lib/fiche-tabs';
 import { pageHeading } from '../../lib/heading';
 import { buildNav } from '../../lib/nav';
@@ -25,6 +25,13 @@ import { isSlug } from '../../lib/slug';
 import { Overview, TabBody } from './FicheSections';
 import { Infobox } from './Infobox';
 import { PosBar } from './PosBar';
+
+/** What a page nothing dates says it waits for: one medium, or both. */
+const UNDATED_LEAD = {
+  manga: 'gatedUndatedChapter',
+  anime: 'gatedUndatedEpisode',
+  both: 'gatedUndated',
+} as const;
 
 export type FicheParams = { readonly type: string; readonly slug: string; };
 export type SearchParams = Readonly<Record<string, string | string[] | undefined>>;
@@ -169,7 +176,7 @@ export async function Fiche({ params, section, search }: {
           lead={t(locale, view.undated ? 'gatedUndatedTitle' : 'gatedTitle')}
           more={view.undated
             // The base holds chapters and episodes: the extent is never empty there.
-            ? tf(locale, 'gatedUndated', {
+            ? tf(locale, UNDATED_LEAD[axisToFinish(reader) ?? 'both'], {
               ch: reader.extent.manga ?? '',
               ep: reader.extent.anime ?? '',
             })
@@ -180,6 +187,7 @@ export async function Fiche({ params, section, search }: {
           extent={reader.extent}
           position={reader.cursor}
           mark={readHere(view.type, view.number, reader.cursor)}
+          openAt={view.undated ? axisToFinish(reader) : null}
         />
       </>
     );

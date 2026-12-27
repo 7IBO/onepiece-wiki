@@ -14,6 +14,7 @@ import type { AxisPoint, ProgressCursor, UnpositionedCursor } from '../../server
 import { cursorAtPoint } from '../../server/progress';
 import type { EntityPageView } from '../../server/views';
 import { buildEntityView, firstSightOf } from '../../server/views';
+import type { Axis } from './position';
 import { gateFor, type Reader } from './reader';
 
 export type FicheLoad = {
@@ -60,6 +61,21 @@ export async function loadFiche(
 
 function unpositioned(cursor: ProgressCursor): UnpositionedCursor {
   return { manga: cursor.manga, anime: cursor.anime, unpositioned: true };
+}
+
+/**
+ * The medium a reader still has to finish before a page nothing dates
+ * opens (`isUndated`): the other one when they stand at the end of one,
+ * null when both are left. The bar names it and opens the sheet on it.
+ */
+export function axisToFinish(reader: Reader): Axis | null {
+  const done = (axis: Axis): boolean => {
+    const last = reader.extent[axis];
+    return last === null || (reader.gate[axis] ?? 0) >= last;
+  };
+  if (done('manga') && !done('anime')) return 'anime';
+  if (done('anime') && !done('manga')) return 'manga';
+  return null;
 }
 
 /** The gate at a first sight, moved on to the debut in the other medium; never back. */
