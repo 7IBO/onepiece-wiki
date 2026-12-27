@@ -45,6 +45,14 @@ import {
   isSourceVisible,
   type ProgressCursor,
 } from './progress.ts';
+import {
+  isSensitive,
+  isValueOpen,
+  lastRawValue,
+  latestRawValue,
+  rawPropertyEntries,
+  visibleRawEntries,
+} from './values.ts';
 
 export type Locale = 'en' | 'fr';
 export type { ProgressCursor };
@@ -833,40 +841,6 @@ function chipOrPlaceholder(
   };
 }
 
-// ---------------------------------------------------------------------------
-// Raw-data helpers (structural reads of well-known property shapes)
-
-function isRecord(value: unknown): value is Record<string, unknown> {
-  return value !== null && typeof value === 'object' && !Array.isArray(value);
-}
-
-/** All entries of one property from an entity's raw data blob. */
-function rawPropertyEntries(
-  row: EntityRow,
-  propertyId: string,
-): readonly Record<string, unknown>[] {
-  const properties = row.data['properties'];
-  if (!isRecord(properties)) return [];
-  const raw = properties[propertyId];
-  if (raw === null || raw === undefined) return [];
-  const entries = Array.isArray(raw) ? raw : [raw];
-  return entries.filter(isRecord);
-}
-
-/** Latest spoiler-visible scalar `value` of a property, or null. */
-function latestRawValue(
-  row: EntityRow,
-  propertyId: string,
-  cursor: ProgressCursor,
-): unknown {
-  const entries = rawPropertyEntries(row, propertyId).filter((entry) => {
-    const since = entry['since'];
-    return typeof since === 'string' ? isSourceVisible(since, cursor) : true;
-  });
-  const last = entries[entries.length - 1];
-  return last === undefined ? null : last['value'] ?? null;
-}
-
 /**
  * The property that ORDERS an entity type, discovered from the schema:
  * the first declared property whose id is `number` or ends in
@@ -895,7 +869,7 @@ function ordinalPropertyOf(cat: ValidatedCatalogue, type: string): string | null
  * the entity itself, not on its number.
  */
 function ordinalValue(row: EntityRow, propertyId: string): number | null {
-  const value = latestRawValue(row, propertyId, EMPTY_CURSOR);
+  const value = lastRawValue(row, propertyId);
   return typeof value === 'number' && Number.isFinite(value) ? value : null;
 }
 
@@ -985,10 +959,7 @@ function latestVisibleDisplay(
   locale: Locale,
   cursor: ProgressCursor,
 ): string | null {
-  const entries = rawPropertyEntries(row, propertyId).filter((entry) => {
-    const since = entry['since'];
-    return typeof since === 'string' ? isSourceVisible(since, cursor) : true;
-  });
+  const entries = visibleRawEntries(row, propertyId, cat, cursor);
   const last = entries[entries.length - 1];
   if (last === undefined) return null;
   const resolved = displayValue(
@@ -1041,7 +1012,7 @@ function cardStatusTag(
   locale: Locale,
   cursor: ProgressCursor,
 ): string | null {
-  const raw = latestRawValue(row, CARD_STATUS_PROPERTY, cursor);
+  const raw = latestRawValue(row, CARD_STATUS_PROPERTY, cat, cursor);
   if (typeof raw !== 'string' || raw === CARD_STATUS_DEFAULT) return null;
   return latestVisibleDisplay(row, CARD_STATUS_PROPERTY, cat, locale, cursor);
 }
@@ -1277,11 +1248,12 @@ function entryCanonScope(entry: PropertyRow): string | null {
  */
 function filterPropertyEntries(
   entries: readonly PropertyRow[],
+  sensitive: boolean,
   cursor: ProgressCursor,
   scope: string | null,
 ): readonly FilteredEntry[] {
   const visible = entries.filter((entry) => {
-    if (!isSourceVisible(entry.since_source, cursor)) return false;
+    if (!isValueOpen(entry.since_source, sensitive, cursor)) return false;
     const entryScope = entryCanonScope(entry);
     if (entryScope === null) return true;
     return scope === null ? DEFAULT_SCOPES.has(entryScope) : entryScope === scope;
@@ -1322,29 +1294,27 @@ function edgeEnded(edge: RelationRow, cursor: ProgressCursor): boolean {
 // Images (depicted-by → image entities, spoiler + scope aware)
 
 function imageOrigin(image: EntityRow): string | null {
-  const value = latestRawValue(image, 'source_origin', EMPTY_CURSOR);
+  const value = lastRawValue(image, 'source_origin');
   return typeof value === 'string' ? value : null;
 }
 
 function buildImageView(
   image: EntityRow,
+  cat: ValidatedCatalogue,
   cursor: ProgressCursor,
   locale: Locale,
   fallbackAlt: string,
 ): ImageView | null {
-  const urls = rawPropertyEntries(image, 'url').filter((entry) => {
-    const since = entry['since'];
-    return typeof since === 'string' ? isSourceVisible(since, cursor) : true;
-  });
+  const urls = visibleRawEntries(image, 'url', cat, cursor);
   const url = urls[urls.length - 1]?.['value'];
   if (typeof url !== 'string' || url === '') return null;
   const altKeyEntry = rawPropertyEntries(image, 'alt_text_key')[0]?.['value_key'];
   const alt = typeof altKeyEntry === 'string'
     ? db.getTranslation(locale, altKeyEntry) ?? fallbackAlt
     : fallbackAlt;
-  const attribution = latestRawValue(image, 'attribution', cursor);
-  const width = latestRawValue(image, 'image_width', EMPTY_CURSOR);
-  const height = latestRawValue(image, 'image_height', EMPTY_CURSOR);
+  const attribution = latestRawValue(image, 'attribution', cat, cursor);
+  const width = lastRawValue(image, 'image_width');
+  const height = lastRawValue(image, 'image_height');
   return {
     url,
     alt,
@@ -1371,6 +1341,7 @@ function buildImageView(
 function resolveEntityImages(
   row: EntityRow,
   edges: readonly RelationRow[],
+  cat: ValidatedCatalogue,
   cursor: ProgressCursor,
   scope: string | null,
   locale: Locale,
@@ -1383,9 +1354,9 @@ function resolveEntityImages(
     if (!isSourceVisible(edge.since_source, cursor)) continue;
     const image = db.getEntityById(edge.target_entity_id);
     if (image === null) continue;
-    const spoilerSince = latestRawValue(image, 'spoiler_since', EMPTY_CURSOR);
+    const spoilerSince = lastRawValue(image, 'spoiler_since');
     if (typeof spoilerSince === 'string' && !isSourceVisible(spoilerSince, cursor)) continue;
-    const view = buildImageView(image, cursor, locale, name);
+    const view = buildImageView(image, cat, cursor, locale, name);
     if (view === null) continue;
     const origin = imageOrigin(image);
     const originScore = scope === LIVE_ACTION_SCOPE
@@ -1409,12 +1380,13 @@ function resolveEntityImages(
 function resolveEntityImage(
   row: EntityRow,
   edges: readonly RelationRow[],
+  cat: ValidatedCatalogue,
   cursor: ProgressCursor,
   scope: string | null,
   locale: Locale,
   name: string,
 ): ImageView | null {
-  return resolveEntityImages(row, edges, cursor, scope, locale, name)[0] ?? null;
+  return resolveEntityImages(row, edges, cat, cursor, scope, locale, name)[0] ?? null;
 }
 
 /**
@@ -1447,7 +1419,15 @@ export function buildEntityCardView(
   const chip = chipForRow(row, cat, locale, cursor);
   return {
     chip,
-    image: resolveEntityImage(row, db.listRelationsFrom(row.id), cursor, null, locale, chip.name),
+    image: resolveEntityImage(
+      row,
+      db.listRelationsFrom(row.id),
+      cat,
+      cursor,
+      null,
+      locale,
+      chip.name,
+    ),
     secondary: cardSecondary(row, cat, locale, cursor),
     tag: cardStatusTag(row, cat, locale, cursor),
   };
@@ -1888,7 +1868,7 @@ function buildFacets(
     const counts = new Map<string, number>();
     const values = new Map<string, string>();
     for (const row of rows) {
-      const raw = latestRawValue(row, declaration.id, cursor);
+      const raw = latestRawValue(row, declaration.id, cat, cursor);
       if (typeof raw !== 'string' || raw === '') continue;
       values.set(row.id, raw);
       counts.set(raw, (counts.get(raw) ?? 0) + 1);
@@ -1923,7 +1903,7 @@ function buildFacets(
     const counts = new Map<string, number>();
     const values = new Map<string, string>();
     for (const row of rows) {
-      const raw = latestRawValue(row, declaration.id, cursor);
+      const raw = latestRawValue(row, declaration.id, cat, cursor);
       if (typeof raw !== 'boolean') continue;
       const key = raw ? 'true' : 'false';
       values.set(row.id, key);
@@ -1973,7 +1953,15 @@ export async function buildTypeListView(
         name,
         ordinal: ordinalOf(row, cat),
         facets: byRow.get(row.id) ?? {},
-        image: resolveEntityImage(row, db.listRelationsFrom(row.id), cursor, null, locale, name),
+        image: resolveEntityImage(
+          row,
+          db.listRelationsFrom(row.id),
+          cat,
+          cursor,
+          null,
+          locale,
+          name,
+        ),
         secondary: cardSecondary(row, cat, locale, cursor),
         subtitle: row.first_appearance_source === null
           ? null
@@ -2066,7 +2054,7 @@ function buildPropertyViews(
   for (const [propertyId, entries] of byProperty) {
     const schema = cat.propertyTypes.get(propertyId);
     const localQualifiers = schema?.allowed_qualifiers ?? [];
-    const filtered = filterPropertyEntries(entries, cursor, scope);
+    const filtered = filterPropertyEntries(entries, isSensitive(cat, propertyId), cursor, scope);
     if (filtered.length === 0) continue;
     const label = schema === undefined ? humanize(propertyId) : pickLabel(schema.labels, locale);
     views.push({
@@ -2128,6 +2116,7 @@ function buildRelationViews(
       image: targetRow === null ? null : resolveEntityImage(
         targetRow,
         db.listRelationsFrom(targetRow.id),
+        cat,
         cursor,
         scope,
         locale,
@@ -2185,6 +2174,7 @@ function memberThumb(
     image: resolveEntityImage(
       target,
       db.listRelationsFrom(target.id),
+      cat,
       cursor,
       scope,
       locale,
@@ -2212,6 +2202,7 @@ function memberRow(
     image: resolveEntityImage(
       target,
       db.listRelationsFrom(target.id),
+      cat,
       cursor,
       scope,
       locale,
@@ -2367,7 +2358,7 @@ function appearanceItem(
   const edges = db.listRelationsFrom(target.id);
   return {
     ...base,
-    image: resolveEntityImage(target, edges, cursor, scope, locale, base.chip.name),
+    image: resolveEntityImage(target, edges, cat, cursor, scope, locale, base.chip.name),
     context: containerChip(edges, cat, locale, cursor),
   };
 }
@@ -2438,7 +2429,7 @@ function buildAvailability(
         template: entry['value'] as string,
         region: typeof entry['region'] === 'string' ? entry['region'] : null,
       }));
-    const homepage = latestRawValue(platform, 'homepage_url', cursor);
+    const homepage = latestRawValue(platform, 'homepage_url', cat, cursor);
     const urlOverride = edge.qualifiers?.['url'];
     const externalId = edge.qualifiers?.['external_id'];
     items.push({
@@ -2779,7 +2770,7 @@ function deriveTotalBountyRow(
     if (edge.relation_type !== MEMBER_OF_INVERSE || edgeEnded(edge, cursor)) continue;
     const member = db.getEntityById(edge.target_entity_id);
     if (member === null) continue;
-    const bounty = latestRawValue(member, BOUNTY_PROPERTY, cursor);
+    const bounty = latestRawValue(member, BOUNTY_PROPERTY, cat, cursor);
     if (typeof bounty !== 'number' || !Number.isFinite(bounty)) continue;
     total += bounty;
     found = true;
@@ -2809,11 +2800,12 @@ function deriveTotalBountyRow(
 /** The canon scope outgoing links should carry (WEB_APP.md § scope). */
 function scopeToPropagate(
   row: EntityRow,
+  cat: ValidatedCatalogue,
   cursor: ProgressCursor,
   incoming: string | null,
 ): string | null {
   if (LIVE_ACTION_TYPES.has(row.type)) return LIVE_ACTION_SCOPE;
-  const canonScope = latestRawValue(row, 'canon_scope', cursor);
+  const canonScope = latestRawValue(row, 'canon_scope', cat, cursor);
   if (canonScope === LIVE_ACTION_SCOPE) return LIVE_ACTION_SCOPE;
   return incoming;
 }
@@ -2929,7 +2921,7 @@ export async function buildEntityView(
   const firstAppearance = row.first_appearance_source === null
     ? null
     : chipFor(row.first_appearance_source, cat, locale, cursor);
-  const images = resolveEntityImages(row, edges, cursor, scope, locale, name);
+  const images = resolveEntityImages(row, edges, cat, cursor, scope, locale, name);
   const besides = firstBesidesRow(row, cursor);
   return {
     kind: 'entity',
@@ -2956,7 +2948,7 @@ export async function buildEntityView(
     narrative: db.getNarrative(row.id, locale),
     missingProperties: buildMissingProperties(row, cat, locale),
     template,
-    propagateScope: scopeToPropagate(row, cursor, scope),
+    propagateScope: scopeToPropagate(row, cat, cursor, scope),
   };
 }
 

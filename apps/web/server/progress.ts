@@ -6,8 +6,8 @@
  *
  * Visibility rule: a source anchor `manga-chapter:N` /
  * `anime-episode:N` with numeric N is visible iff N <= the matching
- * cursor axis. Non-numeric anchors and anchors on source types that
- * are not axes (film, sbs…) stay visible — they are unfilterable.
+ * cursor axis. Other anchors (film, sbs…) pass here; a sensitive
+ * value is gated further where they enter the story (`entry.ts`).
  *
  * **An axis the reader left EMPTY counts as zero, as soon as they set
  * another one.** Declaring a position is declaring your whole
@@ -34,13 +34,18 @@ export type ProgressCursor = {
 /**
  * The cursor a page is drawn at for a reader who gave no position
  * (`loadFiche`): what nothing dates stays shown to them, on the page as
- * in the lists (ADR-142). Kept apart from `ProgressCursor`, whose keys
- * are its axes.
+ * in the lists (ADR-142), but a sensitive value on a dated page (ADR-143).
+ * Kept apart from `ProgressCursor`, whose keys are its axes.
  */
 export type UnpositionedCursor = ProgressCursor & { readonly unpositioned: true; };
 
 export function isUnpositioned(cursor: ProgressCursor): boolean {
   return 'unpositioned' in cursor && cursor.unpositioned === true;
+}
+
+/** Whether a page nothing dates is drawn for such a reader: it reaches no chapter or episode. */
+export function isBeforeEverything(cursor: ProgressCursor): boolean {
+  return isUnpositioned(cursor) && cursor.manga === 0 && cursor.anime === 0;
 }
 
 export const EMPTY_CURSOR: ProgressCursor = { manga: null, anime: null };

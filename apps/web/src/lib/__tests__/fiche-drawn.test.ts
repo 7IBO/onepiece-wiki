@@ -58,3 +58,24 @@ describe.skipIf(!existsSync(resolveDbPath()))(
     });
   },
 );
+
+describe.skipIf(!existsSync(resolveDbPath()))(
+  'a page drawn at its first sight, for a reader with no position',
+  () => {
+    // Ace's bounty carries no date: it may come after chapter 154, where his page stops.
+    test('holds a spoiler-sensitive value nothing places', async () => {
+      const ace = await loadFiche('characters', 'portgas-d-ace', nobody, null);
+      const box = ace?.view.kind === 'entity' ? ace.view.infobox.map((row) => row.id) : null;
+      expect(box).toContain('name');
+      expect(box).not.toContain('bounty');
+    });
+
+    test('shows them on a page nothing dates, as the lists do', async () => {
+      // The Nibi Nibi no Mi: no chapter places it, nor its classification.
+      const nibi = await loadFiche('devil-fruits', 'nibi-nibi-no-mi', nobody, null);
+      const box = nibi?.view.kind === 'entity' ? nibi.view.infobox.map((row) => row.id) : null;
+      expect(nibi?.drawnAt).toBe('undated');
+      expect(box).toContain('classification');
+    });
+  },
+);

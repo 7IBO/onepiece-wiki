@@ -78,15 +78,17 @@ bar. The cursor a page is drawn at says the reader gave no position
 (`UnpositionedCursor`, `loadFiche`), so what nothing dates still shows
 there, as in the lists: the page itself, its links to other such pages
 (Ann and the Bijo Bijo no Mi), and those of a dated page drawn at its
-first sight (Artur Bacca, at ch. 765, and the Dero Dero no Mi). Once a
-position is given, they may come after it (rule 5).
+first sight (Artur Bacca, at ch. 765, and the Dero Dero no Mi). A
+dated page drawn at its first sight holds a spoiler-sensitive value
+nothing places, which may come after that chapter. Once a position is
+given, all of these may come after it (rule 5).
 
 Semantics (v1):
 
 1. A historisable entry with `since: "<type>:<n>"` on a numeric source
-   axis is VISIBLE iff `n <= cursor[axis]`. Entries with no `since` are
-   always visible. Entries anchored to a non-numeric / non-axis source
-   (film, sbs) are visible by default in v1 (documented limitation).
+   axis is VISIBLE iff `n <= cursor[axis]`. Entries with no `since`, or
+   anchored to a source off the two axes (a film, an SBS), are visible,
+   except for a property marked `spoiler_sensitive` (rule 5).
 2. Cross-medium reachability: a reader who gives only an episode has
    also reached, on the manga, the lower median of the chapters each
    episode up to theirs adapts (`adapted-by`), never going back, and
@@ -138,6 +140,23 @@ Semantics (v1):
    to where a work is read or watched (`available-on`) is real-world
    data and is never withheld
    (`DATA_MODEL.md`, « Availability links »).
+   A value of a property the schema marks `spoiler_sensitive` (a status,
+   a bounty, a classification, an occupation) follows the same rule
+   (ADR-143, settled on 27/12, Thibault can reopen it): dated by a
+   chapter or an episode, it shows from there; by another source, once
+   the story holds all that source covers (an SBS at its volume's last
+   chapter, since it is printed with the volume); by nothing, or by a
+   source nothing places (a databook card), only to a reader at the last
+   chapter and the last episode. A dated page drawn for a reader with
+   no position stops at its first chapter, so it holds these values
+   too; a page nothing dates shows them to that reader, as the lists
+   do (`isBeforeEverything`). A reader of one medium never sees them,
+   and a new chapter holds them again until the reader reaches it. Their row leaves the box, the history,
+   the lists' tags and filters and a crew's total bounty, with nothing
+   in its place; the panel of missing facts never calls such a value
+   missing. Any other undated value (a name, a birthday, a release
+   date) tells nothing of the story and shows (`isValueOpen`,
+   `server/values.ts`).
 6. Images: an image whose `spoiler_since` is beyond the cursor is not
    rendered (alt slot hidden entirely).
 7. **Names are gated like values.** See § Display names below: the one

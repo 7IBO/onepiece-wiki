@@ -8722,10 +8722,78 @@ for no gain.
   nothing dates may come from the anime as well. Linking the anime-only
   arcs and Elbaph to their episodes, at the import, narrows this.
 - The undated values of properties marked `spoiler_sensitive` (199 on
-  27/12: status, bounty, classification…) follow in the next pull
-  request; both go to the atelier's review queue once it exists.
+  27/12: status, bounty, classification…) follow in ADR-143; both go to
+  the atelier's review queue once it exists.
 - The gate keys are kept per artifact (`gateKeyOf`), so a page with
   hundreds of links pays no JSON for each.
+
+## ADR-143: A spoiler-sensitive value nothing places waits like an undated page
+
+**Date**: 2026-12-27
+
+**Context**: ADR-142 hid the pages nothing dates and left their values
+for a second step. Among the values of the 14 properties the schema
+marks `spoiler_sensitive`, 199 carry no `since`; 57 sit on pages a
+reader can open (Bastille's bounty of 500 million, 26 statuses, 9
+occupations), and showed at every position. 22 more are dated by a
+source off the two axes: 17 bounties by a databook card (Black Maria's
+480 million), 5 values by an SBS. `isSourceVisible` lets both through
+(WEB_APP.md, rule 1), so the bounty showed from the character's first
+chapter. The lists' « Dead » tag, their filters and a crew's total
+bounty read the same raw values.
+
+**Options**:
+
+- A: Keep them visible, and fix the data at the import.
+- B: Hold every sensitive value that nothing places until the end of
+  the base, as the pages.
+- C: Open such a value with its page's own entry in the story.
+
+**Choice**: B. A value dated off the axes opens once the story holds all
+its source covers: an SBS at its volume's last chapter (`knownFrom`); a
+databook card, which nothing places, waits for the end.
+
+**Rationale**: a bounty or a status is the kind of fact a reader comes
+to avoid, and the import cannot date the 79 values before the next
+reader opens them. C was dropped: a character's undated status
+« deceased » would show from their first chapter, and a bounty a
+databook gave long after a debut would show from that debut. For the
+same reason a page drawn for a reader with no position, which stops at
+its first sight, holds them too: the reviews found Ace's 550 million on
+his page drawn at chapter 154. An SBS is printed with its volume, so its
+first chapter would open it about ten chapters early. A value with
+no bearing on the story (a name, a birthday, a release date) is left as
+it is, so the pages of a reader with a position do not empty.
+
+**Consequences**:
+
+- `isSensitiveValueOpen` (`server/entry.ts`) holds the rule;
+  `server/values.ts` holds the raw reads, each with the schema's flag,
+  so the box, the history, the tags, the facets and the total bounty
+  agree. A read without a position (`lastRawValue`) is for what
+  identifies a page: a number, an image's size.
+- A row held this way leaves the box with nothing in its place, like a
+  value past the position. The panel of missing facts reads the raw
+  rows, so it never calls such a value missing. A crew's total bounty
+  leaves it out: Big Mom Pirates read 4.3 billion at chapter 1100, 5 at
+  the end.
+- A reader of one medium never sees these values, as with the undated
+  pages (ADR-142), and a new chapter holds them again until the reader
+  reaches it. Bepo's bounty (500 undated, 1,500 from a databook card)
+  shows to a reader with a position only at the end of the base.
+  Dating the 79 values at the import, and the atelier's queue, narrow
+  it.
+- A page nothing dates, drawn for a reader with no position
+  (`isBeforeEverything`), shows these values, as the lists do: it stops
+  at no chapter. A dated page drawn at its first sight holds them.
+- A page or a name dated by an SBS still opens at its volume's first
+  chapter (`entryFor`), its sensitive values at the last: the
+  Inu Inu no Mi, Model: Hound shows its name from ch. 1111 and its
+  classification from ch. 1121. Nothing shows early; moving the page
+  to the volume's last chapter follows.
+- `destroyed_at` and `disbanded_at` name their chapter in their value,
+  never in a `since`: a value of theirs would wait for the end. No data
+  holds one today.
 
 ## Template for new entries
 
