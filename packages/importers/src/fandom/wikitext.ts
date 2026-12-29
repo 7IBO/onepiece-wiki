@@ -365,7 +365,7 @@ export type NihongoName = {
 export function parseNihongo(value: string): NihongoName | null {
   const t = parseTemplates(value).find((x) => x.name.toLowerCase() === 'nihongo');
   if (t === undefined) return null;
-  const text = (t.positional[0] ?? '').replace(/^"|"$/g, '').trim();
+  const text = cleanValue(t.positional[0] ?? '').replace(/^"|"$/g, '').trim();
   if (text === '') return null;
   const kanji = t.positional[1]?.trim() ?? null;
   const romaji = t.positional[2]?.trim() ?? null;

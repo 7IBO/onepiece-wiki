@@ -383,14 +383,15 @@ are defined in `/data/schemas/vocabulary/review-statuses.json`:
 An entry with no `review_status` is read as `auto_imported`, by the
 public site and in the built database alike (settled on 26/12, Thibault
 can reopen it): its value is underlined as still to verify, never shown
-as checked.
+as checked. The dashboard's form does not fill the field: a value typed there
+stays to verify until someone sets it to `reviewed`.
 
 These two qualifiers are **independent of `epistemic_status`**. A value
 can carry `epistemic_status: "confirmed"` and
 `review_status: "not_reviewed"` simultaneously: the data asserts an
 in-universe truth that no human has verified the assertion of. Spoiler
-filtering ignores both qualifiers; they exist for the contributor
-workflow, not the reader.
+filtering ignores both qualifiers; the reader sees only the underline
+of a value still to verify.
 
 See `/docs/EPISTEMIC_MODEL.md` § "Epistemic status vs review status"
 for how the two axes differ.
