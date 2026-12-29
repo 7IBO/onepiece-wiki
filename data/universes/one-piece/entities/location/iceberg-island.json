@@ -17,10 +17,5 @@
       "value": "paradise"
     }
   },
-  "relations": [
-    {
-      "type": "ruled-by",
-      "target": "character:world-tree"
-    }
-  ]
+  "relations": []
 }

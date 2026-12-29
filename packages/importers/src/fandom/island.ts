@@ -16,7 +16,7 @@
  *   rname       100 %   romanisation
  *   region       85 %   « East Blue (Yotsuba Island Region) »
  *   ename        75 %   variantes de doublage
- *   affiliation  30 %   équipage / organisation qui la tient
+ *   affiliation  30 %   équipages, organisations, alliés liés au lieu
  *   image        17 %   hors périmètre (ADR-107)
  *   type         15 %   « Afternoon/Never-night Island », « Prehistoric island »
  *   log          10 %   « Less than one day », « Half a day »
@@ -50,8 +50,8 @@ import {
   parseSourceRefs,
   PRESENTATION_PARAMS,
   readJapaneseName,
-  resolveRelationParam,
   slugify,
+  splitSegments,
 } from './box.ts';
 import type { ParsedPage } from './client.ts';
 import { buildQrefTable, cleanValue, findTemplate, parseLooseNumber } from './wikitext.ts';
@@ -238,20 +238,18 @@ export function mapIsland(page: ParsedPage, ctx: BoxMapContext = {}): IslandMapR
     } else warnings.push(`population: "${text}" — illisible comme nombre`);
   }
 
-  // `affiliation` sur un lieu nomme qui le tient. La direction
-  // canonique est lieu → détenteur, et `ruled-by` n'accepte que
-  // `character` et `organization` : une affiliation à un ÉQUIPAGE n'a
-  // pas d'arête au schéma et repart en avertissement plutôt qu'en
-  // arête invalide.
-  const affiliation = resolveRelationParam({
-    raw: get('affiliation'),
-    param: 'affiliation',
-    relationType: 'ruled-by',
-    targetTypes: ['organization', 'character'],
-    ...(ctx.titleIndex !== undefined ? { titleIndex: ctx.titleIndex } : {}),
-    since: debut,
-  });
-  warnings.push(...affiliation.warnings);
+  // `affiliation` ne dit pas qui gouverne : Fandom y range tout ce qui
+  // est lié au lieu (Amazon Lily y a les Kuja et Luffy, leur ami, mais
+  // pas l'impératrice). Le champ est donc signalé, sans lien : `ruled-by`,
+  // `controls-territory` ou `based-in` se choisissent en lisant la page.
+  const affiliationRaw = get('affiliation');
+  if (affiliationRaw !== undefined) {
+    const names = splitSegments(affiliationRaw).map(cleanValue).filter((name) => name !== '');
+    warnings.push(
+      `affiliation: "${names.join(', ')}" — lié au lieu, sans dire s'il le gouverne ; `
+        + 'aucun lien écrit',
+    );
+  }
 
   const enameRaw = get('ename');
   if (enameRaw !== undefined) {
@@ -269,7 +267,7 @@ export function mapIsland(page: ParsedPage, ctx: BoxMapContext = {}): IslandMapR
       slug,
       canonical_name_key: nameKey,
       properties,
-      relations: [...affiliation.relations],
+      relations: [],
     },
     translations: {
       en,

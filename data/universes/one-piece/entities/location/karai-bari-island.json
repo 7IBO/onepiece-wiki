@@ -18,13 +18,5 @@
       "value": "new_world"
     }
   },
-  "relations": [
-    {
-      "type": "ruled-by",
-      "target": "organization:buggy-s-delivery",
-      "qualifiers": {
-        "since": "manga-chapter:803"
-      }
-    }
-  ]
+  "relations": []
 }

@@ -85,25 +85,38 @@ describe('mapIsland', () => {
     expect(result?.warnings.some((w) => w.includes('datée dans son texte'))).toBe(true);
   });
 
-  test('une affiliation à un équipage ne devient pas une arête invalide', () => {
-    // `ruled-by` va de location vers character/organization : un
-    // équipage n'y est pas admis, et l'inventer casserait le corpus.
+  test("une affiliation n'écrit jamais que quelqu'un gouverne le lieu", () => {
+    // Le champ d'Amazon Lily, tel que Fandom l'écrit : Luffy y est un
+    // ami, et l'impératrice n'y est pas.
+    const entry = (entityId: string, title: string, pageId: number) => ({
+      entityId,
+      page: title,
+      pageId,
+      redirects: [],
+      lastRevId: 1,
+      lastImportedAt: '',
+    });
     const result = mapIsland(
-      page('Whole Cake Island', '|affiliation = [[Big Mom Pirates]]'),
+      page(
+        'Amazon Lily',
+        '|affiliation = [[Kuja]]<br/>[[Kuja Pirates]]<br/>[[Monkey D. Luffy]]',
+      ),
       {
         titleIndex: buildTitleIndex({
-          pages: [{
-            entityId: 'crew:big-mom-pirates',
-            page: 'Big Mom Pirates',
-            pageId: 2,
-            redirects: [],
-            lastRevId: 1,
-            lastImportedAt: '',
-          }],
+          pages: [
+            entry('organization:kuja', 'Kuja', 2),
+            entry('crew:kuja-pirates', 'Kuja Pirates', 3),
+            entry('character:monkey-d-luffy', 'Monkey D. Luffy', 4),
+          ],
         }),
       },
     );
     expect(result?.entity.relations).toEqual([]);
+    expect(
+      result?.warnings.some((w) =>
+        w.startsWith('affiliation: "Kuja, Kuja Pirates, Monkey D. Luffy"')
+      ),
+    ).toBe(true);
   });
 
   test('sans Island Box, le mapper décline', () => {

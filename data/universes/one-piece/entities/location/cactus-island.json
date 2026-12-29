@@ -18,13 +18,5 @@
       "value": "paradise"
     }
   },
-  "relations": [
-    {
-      "type": "ruled-by",
-      "target": "organization:baroque-works",
-      "qualifiers": {
-        "since": "manga-chapter:106"
-      }
-    }
-  ]
+  "relations": []
 }

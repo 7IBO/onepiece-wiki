@@ -330,7 +330,7 @@ Beside the list, a map draws the page and its first twelve neighbours,
 with a dashed line between two neighbours linked to each other. It is
 drawn on the server, with no script, and only when it says more than the
 list: three neighbours at least, and either two relations or one link
-between neighbours. On 29/12 that is 8 pages; the imports of links will
+between neighbours. On 29/12 that is 7 pages; the imports of links will
 bring the others. Both ends of a dashed link are gated like any link
 (`linksAmong`). A phone gets the list alone.
 Each line is bent clear of the names it does not join

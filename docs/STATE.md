@@ -15,7 +15,19 @@ this file is the current status + the open threads.
 > consciemment, pas à les interdire. Casser + migrer le corpus d'un
 > coup est le mode normal.
 
-**Last updated**: 2026-12-29 (étape 2 : la carte des liens, puis les finitions)
+**Last updated**: 2026-12-29 (« affiliation » d'un lieu n'est pas « gouverne »)
+
+## 2026-12-29 : une affiliation n'est pas un dirigeant
+
+- L'import des lieux écrivait `ruled-by` depuis le champ « affiliation »
+  de Fandom, qui liste tout ce qui est lié au lieu : Luffy « gouvernait »
+  Amazon Lily. Le champ donne maintenant un avertissement et aucun lien
+  (`island.ts`), et les sept liens écrits ainsi sont retirés, après
+  relecture de leur page : Amazon Lily, Karai Bari, Cactus Island et les
+  quatre îles du jeu Unlimited Cruise. Plus aucun lieu n'a de dirigeant ;
+  ceux qui en ont un (Boa Hancock à Amazon Lily) sont à écrire à la main
+  ou depuis une source qui le dit. De même pour Buggy's Delivery, dont
+  Karai Bari est la base (`based-in`).
 
 ## 2026-12-29 : les finitions (étape 2, huitième PR)
 
@@ -40,7 +52,7 @@ this file is the current status + the open threads.
   compris, et dessine à côté une carte : la fiche au centre, douze
   voisines au plus, un pointillé entre deux voisines liées. Règles dans
   `docs/WEB_APP.md`, « Relations ».
-- La carte n'apparaît que sur 8 fiches (Luffy, Ace, Amazon Lily,
+- La carte n'apparaît que sur 7 fiches (Luffy, Ace, Cabaji,
   Marineford…) : la base n'a que trois liens de famille et aucun allié,
   ami, rival ni ennemi. Elle se remplira avec l'import des liens.
 - Écarts avec la planche, voulus : la relation est écrite au-dessus du nom
