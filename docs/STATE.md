@@ -15,7 +15,7 @@ this file is the current status + the open threads.
 > consciemment, pas à les interdire. Casser + migrer le corpus d'un
 > coup est le mode normal.
 
-**Last updated**: 2026-12-29 (l'installation figée sur Vercel)
+**Last updated**: 2026-12-29 (actions GitHub épinglées)
 
 ## 2026-12-29 : l'installation figée sur Vercel
 
