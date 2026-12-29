@@ -37,5 +37,21 @@
       "value": "S"
     }
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "organization:cp9",
+      "qualifiers": {
+        "since": "manga-chapter:375",
+        "until": "manga-chapter:1083"
+      }
+    },
+    {
+      "type": "member-of",
+      "target": "organization:cp0",
+      "qualifiers": {
+        "since": "manga-chapter:1083"
+      }
+    }
+  ]
 }

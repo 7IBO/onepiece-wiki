@@ -31,5 +31,22 @@
       "value": "X"
     }
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "organization:galley-la-company",
+      "qualifiers": {
+        "since": "manga-chapter:326",
+        "role": "leader"
+      }
+    },
+    {
+      "type": "member-of",
+      "target": "organization:tom-s-workers",
+      "qualifiers": {
+        "since": "manga-chapter:352",
+        "loyalty_status": "former_member"
+      }
+    }
+  ]
 }

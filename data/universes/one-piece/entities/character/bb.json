@@ -26,6 +26,13 @@
       "qualifiers": {
         "since": "manga-chapter:805"
       }
+    },
+    {
+      "type": "member-of",
+      "target": "organization:guardians",
+      "qualifiers": {
+        "since": "manga-chapter:809"
+      }
     }
   ]
 }

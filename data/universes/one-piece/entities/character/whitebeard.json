@@ -60,6 +60,15 @@
       "qualifiers": {
         "since": "manga-chapter:552"
       }
+    },
+    {
+      "type": "member-of",
+      "target": "organization:four-emperors",
+      "qualifiers": {
+        "since": "manga-chapter:432",
+        "until": "manga-chapter:576",
+        "departure_reason": "deceased"
+      }
     }
   ]
 }

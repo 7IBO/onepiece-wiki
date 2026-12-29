@@ -54,6 +54,22 @@
       "qualifiers": {
         "since": "manga-chapter:521"
       }
+    },
+    {
+      "type": "member-of",
+      "target": "organization:seven-warlords-of-the-sea",
+      "qualifiers": {
+        "since": "manga-chapter:516",
+        "until": "manga-chapter:956",
+        "departure_reason": "abolished"
+      }
+    },
+    {
+      "type": "member-of",
+      "target": "organization:gorgon-sisters",
+      "qualifiers": {
+        "since": "manga-chapter:517"
+      }
     }
   ]
 }

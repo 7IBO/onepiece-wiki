@@ -29,6 +29,13 @@
       "qualifiers": {
         "since": "manga-chapter:12"
       }
+    },
+    {
+      "type": "member-of",
+      "target": "organization:cross-guild",
+      "qualifiers": {
+        "since": "manga-chapter:1058"
+      }
     }
   ]
 }

@@ -36,5 +36,13 @@
       "value": "X"
     }
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "organization:kouzuki-family",
+      "qualifiers": {
+        "since": "manga-chapter:817"
+      }
+    }
+  ]
 }

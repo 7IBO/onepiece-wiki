@@ -17,6 +17,18 @@ this file is the current status + the open threads.
 
 **Last updated**: 2026-12-29 (une révélation ne se devine plus avant l'heure)
 
+## 2026-12-29 : 235 liens entre personnages et organisations
+
+- Écrits à la main dans les fiches des personnages, chacun au chapitre où
+  le lecteur l'apprend : Lucci est à Galley-La de 327 à 345, puis au CP9.
+  Le chapitre de fin est donné quand l'histoire le dit (Crocodile, 211).
+- Un infiltré n'est jamais marqué comme tel avant l'heure : Kanjuro sert
+  les Kouzuki de 817 à 974, sans mention « infiltré ».
+- Un lien raconté au passé porte « ancien membre » (MADS, Tom's Workers).
+- Laissés de côté : les 51 membres de l'alliance de Wano, sans chapitre
+  dans la copie, les liens vus dans l'anime ou un film, et les personnages
+  sans date de nom.
+
 ## 2026-12-29 : 65 organisations ajoutées
 
 - Marine, Gouvernement mondial, Armée révolutionnaire, Doyens, Grands
@@ -27,8 +39,8 @@ this file is the current status + the open threads.
   Baroque Works à 107, la famille Charlotte à 812, Buggy's Delivery à 803.
 - Neuf types ajoutés à `org-types` (gouvernement, famille, noblesse,
   alliance, bande, force armée, entreprise, groupe de recherche, détenteurs d'un titre).
-- Reste à faire : relier les personnages à ces organisations. Onze
-  petits groupes du manga restent aussi à dater (liste dans `FANDOM_SYNC.md`).
+- Onze petits groupes du manga restent à dater (liste dans
+  `FANDOM_SYNC.md`).
 
 ## 2026-12-29 : une révélation ne se devine plus avant l'heure
 

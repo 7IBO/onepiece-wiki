@@ -36,5 +36,13 @@
       "value": "F"
     }
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "organization:franky-family",
+      "qualifiers": {
+        "since": "manga-chapter:335"
+      }
+    }
+  ]
 }

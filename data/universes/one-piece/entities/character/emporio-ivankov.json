@@ -44,6 +44,13 @@
       "qualifiers": {
         "since": "manga-chapter:538"
       }
+    },
+    {
+      "type": "member-of",
+      "target": "organization:revolutionary-army",
+      "qualifiers": {
+        "since": "manga-chapter:539"
+      }
     }
   ]
 }

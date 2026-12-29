@@ -60,6 +60,13 @@
     {
       "type": "ate-fruit",
       "target": "devil-fruit:buki-buki-no-mi"
+    },
+    {
+      "type": "member-of",
+      "target": "organization:chinjao-family",
+      "qualifiers": {
+        "since": "manga-chapter:881"
+      }
     }
   ]
 }

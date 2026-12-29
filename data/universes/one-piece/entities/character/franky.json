@@ -67,6 +67,23 @@
         "role": "shipwright",
         "since": "manga-chapter:437"
       }
+    },
+    {
+      "type": "member-of",
+      "target": "organization:franky-family",
+      "qualifiers": {
+        "since": "manga-chapter:329",
+        "until": "manga-chapter:436",
+        "role": "leader"
+      }
+    },
+    {
+      "type": "member-of",
+      "target": "organization:tom-s-workers",
+      "qualifiers": {
+        "since": "manga-chapter:354",
+        "loyalty_status": "former_member"
+      }
     }
   ]
 }

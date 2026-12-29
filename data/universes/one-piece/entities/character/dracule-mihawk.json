@@ -50,6 +50,22 @@
       "qualifiers": {
         "since": "manga-chapter:1058"
       }
+    },
+    {
+      "type": "member-of",
+      "target": "organization:seven-warlords-of-the-sea",
+      "qualifiers": {
+        "since": "manga-chapter:69",
+        "until": "manga-chapter:956",
+        "departure_reason": "abolished"
+      }
+    },
+    {
+      "type": "member-of",
+      "target": "organization:cross-guild",
+      "qualifiers": {
+        "since": "manga-chapter:1056"
+      }
     }
   ]
 }

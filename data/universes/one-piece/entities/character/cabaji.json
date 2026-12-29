@@ -71,6 +71,13 @@
     {
       "type": "resides-in",
       "target": "location:karai-bari-island"
+    },
+    {
+      "type": "member-of",
+      "target": "organization:cross-guild",
+      "qualifiers": {
+        "since": "manga-chapter:1058"
+      }
     }
   ]
 }

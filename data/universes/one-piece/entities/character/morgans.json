@@ -43,5 +43,14 @@
       "value": "XF"
     }
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "organization:world-economy-news-paper",
+      "qualifiers": {
+        "since": "manga-chapter:860",
+        "role": "leader"
+      }
+    }
+  ]
 }

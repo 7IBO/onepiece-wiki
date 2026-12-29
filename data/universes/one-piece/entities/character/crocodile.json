@@ -54,6 +54,31 @@
       "qualifiers": {
         "since": "manga-chapter:170"
       }
+    },
+    {
+      "type": "member-of",
+      "target": "organization:baroque-works",
+      "qualifiers": {
+        "since": "manga-chapter:113",
+        "until": "manga-chapter:211",
+        "role": "leader"
+      }
+    },
+    {
+      "type": "member-of",
+      "target": "organization:seven-warlords-of-the-sea",
+      "qualifiers": {
+        "since": "manga-chapter:113",
+        "until": "manga-chapter:211",
+        "departure_reason": "revoked"
+      }
+    },
+    {
+      "type": "member-of",
+      "target": "organization:cross-guild",
+      "qualifiers": {
+        "since": "manga-chapter:1056"
+      }
     }
   ]
 }

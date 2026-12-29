@@ -44,6 +44,21 @@
       "qualifiers": {
         "since": "manga-chapter:402"
       }
+    },
+    {
+      "type": "member-of",
+      "target": "organization:cp9",
+      "qualifiers": {
+        "since": "manga-chapter:345",
+        "until": "manga-chapter:907"
+      }
+    },
+    {
+      "type": "member-of",
+      "target": "organization:cp0",
+      "qualifiers": {
+        "since": "manga-chapter:907"
+      }
     }
   ]
 }

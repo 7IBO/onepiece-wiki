@@ -19,5 +19,27 @@
       }
     ]
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "organization:world-government",
+      "qualifiers": {
+        "since": "manga-chapter:908"
+      }
+    },
+    {
+      "type": "member-of",
+      "target": "organization:nerona-family",
+      "qualifiers": {
+        "since": "manga-chapter:1086"
+      }
+    },
+    {
+      "type": "member-of",
+      "target": "organization:first-twenty",
+      "qualifiers": {
+        "since": "manga-chapter:1179"
+      }
+    }
+  ]
 }

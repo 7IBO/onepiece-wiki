@@ -52,6 +52,29 @@
       "qualifiers": {
         "since": "manga-chapter:120"
       }
+    },
+    {
+      "type": "member-of",
+      "target": "organization:baroque-works",
+      "qualifiers": {
+        "since": "manga-chapter:118",
+        "until": "manga-chapter:211"
+      }
+    },
+    {
+      "type": "member-of",
+      "target": "organization:buggy-s-delivery",
+      "qualifiers": {
+        "since": "manga-chapter:803",
+        "until": "manga-chapter:1056"
+      }
+    },
+    {
+      "type": "member-of",
+      "target": "organization:cross-guild",
+      "qualifiers": {
+        "since": "manga-chapter:1058"
+      }
     }
   ]
 }

@@ -46,6 +46,21 @@
     {
       "type": "ate-fruit",
       "target": "devil-fruit:sube-sube-no-mi"
+    },
+    {
+      "type": "member-of",
+      "target": "organization:buggy-s-delivery",
+      "qualifiers": {
+        "since": "manga-chapter:803",
+        "until": "manga-chapter:1056"
+      }
+    },
+    {
+      "type": "member-of",
+      "target": "organization:cross-guild",
+      "qualifiers": {
+        "since": "manga-chapter:1058"
+      }
     }
   ]
 }

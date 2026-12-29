@@ -50,6 +50,14 @@
       "qualifiers": {
         "since": "manga-chapter:724"
       }
+    },
+    {
+      "type": "member-of",
+      "target": "organization:seven-warlords-of-the-sea",
+      "qualifiers": {
+        "since": "manga-chapter:303",
+        "until": "manga-chapter:801"
+      }
     }
   ]
 }

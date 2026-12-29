@@ -43,6 +43,27 @@
       "qualifiers": {
         "since": "manga-chapter:1137"
       }
+    },
+    {
+      "type": "member-of",
+      "target": "organization:world-nobles",
+      "qualifiers": {
+        "since": "manga-chapter:1137"
+      }
+    },
+    {
+      "type": "member-of",
+      "target": "organization:knights-of-god",
+      "qualifiers": {
+        "since": "manga-chapter:1137"
+      }
+    },
+    {
+      "type": "member-of",
+      "target": "organization:manmayer-family",
+      "qualifiers": {
+        "since": "manga-chapter:1137"
+      }
     }
   ]
 }

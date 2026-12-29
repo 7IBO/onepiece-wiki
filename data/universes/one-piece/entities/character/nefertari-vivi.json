@@ -36,5 +36,14 @@
       "value": "F"
     }
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "organization:sand-sand-clan",
+      "qualifiers": {
+        "since": "manga-chapter:163",
+        "loyalty_status": "former_member"
+      }
+    }
+  ]
 }

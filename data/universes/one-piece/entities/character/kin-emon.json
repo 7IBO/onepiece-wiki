@@ -53,6 +53,20 @@
       "qualifiers": {
         "since": "manga-chapter:921"
       }
+    },
+    {
+      "type": "member-of",
+      "target": "organization:kouzuki-family",
+      "qualifiers": {
+        "since": "manga-chapter:816"
+      }
+    },
+    {
+      "type": "member-of",
+      "target": "organization:nine-red-scabbards",
+      "qualifiers": {
+        "since": "manga-chapter:932"
+      }
     }
   ]
 }

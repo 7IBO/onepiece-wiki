@@ -95,6 +95,13 @@
       "qualifiers": {
         "role": "group_photo"
       }
+    },
+    {
+      "type": "member-of",
+      "target": "organization:four-emperors",
+      "qualifiers": {
+        "since": "manga-chapter:1053"
+      }
     }
   ]
 }

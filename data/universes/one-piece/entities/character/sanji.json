@@ -63,6 +63,13 @@
         "role": "cook",
         "since": "manga-chapter:68"
       }
+    },
+    {
+      "type": "member-of",
+      "target": "organization:vinsmoke-family",
+      "qualifiers": {
+        "since": "manga-chapter:812"
+      }
     }
   ]
 }

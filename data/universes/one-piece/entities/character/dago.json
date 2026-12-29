@@ -31,6 +31,13 @@
     {
       "type": "resides-in",
       "target": "location:water-7"
+    },
+    {
+      "type": "member-of",
+      "target": "organization:franky-family",
+      "qualifiers": {
+        "since": "manga-chapter:329"
+      }
     }
   ]
 }

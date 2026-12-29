@@ -52,6 +52,14 @@
     {
       "type": "ate-fruit",
       "target": "devil-fruit:mane-mane-no-mi"
+    },
+    {
+      "type": "member-of",
+      "target": "organization:baroque-works",
+      "qualifiers": {
+        "since": "manga-chapter:154",
+        "until": "manga-chapter:211"
+      }
     }
   ]
 }
