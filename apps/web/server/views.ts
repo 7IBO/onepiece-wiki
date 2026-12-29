@@ -2011,20 +2011,18 @@ function buildPropertyViews(
     const filtered = filterPropertyEntries(entries, isSensitive(cat, propertyId), cursor, scope);
     if (filtered.length === 0) continue;
     const label = schema === undefined ? humanize(propertyId) : pickLabel(schema.labels, locale);
-    views.push({
-      id: propertyId,
-      label,
-      entries: filtered.map((entry) =>
-        buildEntryView(entry, schema, localQualifiers, cat, locale, cursor)
-      ),
-    });
-    const latest = latestForInfobox(filtered, scope);
-    if (latest !== null) {
-      infobox.push({
-        id: propertyId,
-        label,
-        entry: buildEntryView(latest, schema, localQualifiers, cat, locale, cursor),
-      });
+    const shown = filtered.map((entry) =>
+      buildEntryView(entry, schema, localQualifiers, cat, locale, cursor)
+    );
+    views.push({ id: propertyId, label, entries: shown });
+    // The box names the page as its title does: a later alias (Brook's
+    // « Demon King Satan-sama ») joins the history, not the box.
+    const latest = filtered.find((entry) =>
+      scope === null && entry.row.value['value_key'] === row.canonical_name_key
+    ) ?? latestForInfobox(filtered, scope);
+    const boxed = latest === null ? undefined : shown[filtered.indexOf(latest)];
+    if (boxed !== undefined) {
+      infobox.push({ id: propertyId, label, entry: boxed });
     }
   }
   const order = (id: string): number => declaredOrder.get(id) ?? Number.MAX_SAFE_INTEGER;

@@ -219,6 +219,10 @@ reached. Ordering mirrors what the builder recorded in `name_rank`:
 `display_name_properties` in order, latest entry winning, reader locale
 as the last tiebreak.
 
+The infobox's name row says the same name as the title: a later alias
+(Brook, « Demon King Satan-sama » from chapter 592) is in the history of
+names, never in the box.
+
 Because the gate sits in the WHERE clause, a canonical name the reader
 has not reached does not exist for that query, and resolution falls
 through to the name that WAS in force at the cursor.
