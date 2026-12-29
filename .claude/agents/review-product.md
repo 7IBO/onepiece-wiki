@@ -39,7 +39,7 @@ first refuses the pull request.
    or follows from it (a rank, a span); a length is given only once the
    arc, saga or volume is over at the position. A value nobody checked
    looks unchecked, and no empty section shows.
-3. **No image of the work** while `WORK_IMAGES_SHOWN` is off.
+3. **No image of the work** while the switch is off (`src/lib/images.ts`).
 4. **Texts.** The writing rules, in French and in English, both
    complete: no long dash used as a pause (refuses), no emoji, no hype
    word, no name of the schema shown to a reader.

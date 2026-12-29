@@ -6,11 +6,11 @@
  */
 import Link from 'next/link';
 import type { CSSProperties, ReactElement, ReactNode } from 'react';
-import type { ImageView } from '../../../server/views';
+import type { ImageView } from '../../../server/images';
 import { sectionGlyph } from '../../lib/featured';
 import { hueStyle, pageHue } from '../../lib/hue';
-import { WORK_IMAGES_SHOWN } from '../../lib/images';
 import { largeName, letterCount } from '../../lib/native-name';
+import { WorkImage } from './WorkImage';
 
 type CardProps = {
   readonly href: string;
@@ -23,19 +23,25 @@ type CardProps = {
 };
 
 export function Card(
-  { href, type, slug, name, detail = null, native, image: given = null }: CardProps,
+  { href, type, slug, name, detail = null, native, image = null }: CardProps,
 ): ReactElement {
-  const image = WORK_IMAGES_SHOWN ? given : null;
   const large = image === null ? largeName(native) ?? sectionGlyph(`/${href.split('/')[1]}`) : null;
   return (
     <Link
       className={image === null ? 'card nm hue' : 'card hue'}
-      style={hueStyle(pageHue(type, slug))}
+      style={hueStyle(pageHue(type, slug, image?.hue ?? null))}
       href={href}
     >
       {image === null ? null : (
-        <span className='im'>
-          <img src={image.url} alt='' loading='lazy' decoding='async' width={220} height={190} />
+        <span className={image.role === 'cover' ? 'im whole' : 'im'}>
+          <WorkImage
+            src={image.url}
+            alt=''
+            loading='lazy'
+            decoding='async'
+            width={220}
+            height={190}
+          />
         </span>
       )}
       <span className='tx'>

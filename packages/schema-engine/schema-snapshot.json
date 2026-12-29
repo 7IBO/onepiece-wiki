@@ -391,7 +391,7 @@
     "image": {
       "properties": {
         "alt_text_key": {
-          "required": true
+          "required": false
         },
         "attribution": {
           "required": true
@@ -405,13 +405,22 @@
         "image_height": {
           "required": false
         },
+        "image_hue": {
+          "required": false
+        },
         "image_width": {
           "required": false
         },
         "license": {
           "required": true
         },
+        "rights_holder": {
+          "required": false
+        },
         "source_origin": {
+          "required": false
+        },
+        "source_url": {
           "required": false
         },
         "spoiler_since": {
@@ -1513,6 +1522,18 @@
         "pattern": null
       }
     },
+    "image_hue": {
+      "value_type": "number",
+      "enum_ref": null,
+      "historical": false,
+      "localizable": false,
+      "constraints": {
+        "min": 0,
+        "max": 360,
+        "step": 1,
+        "pattern": null
+      }
+    },
     "image_width": {
       "value_type": "number",
       "enum_ref": null,
@@ -1933,6 +1954,18 @@
         "pattern": null
       }
     },
+    "rights_holder": {
+      "value_type": "string",
+      "enum_ref": null,
+      "historical": false,
+      "localizable": false,
+      "constraints": {
+        "min": null,
+        "max": null,
+        "step": null,
+        "pattern": null
+      }
+    },
     "runtime_minutes": {
       "value_type": "number",
       "enum_ref": null,
@@ -2008,6 +2041,18 @@
     "source_origin": {
       "value_type": "enum",
       "enum_ref": "source-origins",
+      "historical": false,
+      "localizable": false,
+      "constraints": {
+        "min": null,
+        "max": null,
+        "step": null,
+        "pattern": null
+      }
+    },
+    "source_url": {
+      "value_type": "string",
+      "enum_ref": null,
       "historical": false,
       "localizable": false,
       "constraints": {

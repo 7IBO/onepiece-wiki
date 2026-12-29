@@ -25,7 +25,6 @@ import { readNext } from '../../lib/read-mark';
 import { hrefOf, refLabel } from '../../lib/refs';
 import { pathOf } from '../../lib/scope';
 import { Card, CardGrid } from './Cards';
-import { Credit } from './Credit';
 import { Dated, Value } from './Infobox';
 import { LinksTab } from './LinksTab';
 import { ReadNextButton } from './ReadMark';
@@ -499,28 +498,6 @@ export function TabBody({ view, locale, tab, cursor }: Props & {
             </Section>
           ))}
         </>
-      );
-    case 'gallery':
-      return (
-        <section className='sec'>
-          <div className='gallery'>
-            {view.gallery.map((image) => (
-              <figure key={image.url}>
-                <img
-                  src={image.url}
-                  alt={image.alt}
-                  loading='lazy'
-                  decoding='async'
-                  width={image.width ?? undefined}
-                  height={image.height ?? undefined}
-                />
-                {image.attribution === null
-                  ? null
-                  : <Credit locale={locale} text={image.attribution} />}
-              </figure>
-            ))}
-          </div>
-        </section>
       );
     case 'sources':
       return <SourcesTab view={view} locale={locale} />;

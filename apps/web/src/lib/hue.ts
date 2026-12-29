@@ -5,7 +5,8 @@
  *
  * It is read from the type and the id alone, both in the address the
  * reader opened: a colour taken from a crew would tell which one a
- * character joins later.
+ * character joins later. An image the reader may see gives its own hue
+ * instead, so the page and its image are one colour.
  */
 import type { CSSProperties } from 'react';
 
@@ -43,7 +44,8 @@ export function typeHue(type: string): number {
   return TYPE_HUES[type] ?? DEFAULT_HUE;
 }
 
-export function pageHue(type: string, slug: string): number {
+export function pageHue(type: string, slug: string, image: number | null = null): number {
+  if (image !== null) return image;
   if (!SPREAD_TYPES.has(type)) return typeHue(type);
   return SPREAD[hash(slug) % SPREAD.length] ?? DEFAULT_HUE;
 }

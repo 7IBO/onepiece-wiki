@@ -151,6 +151,14 @@ this file is the current status + the open threads.
   leurs crédits et leur retrait, les pages d'histoire, puis
   l'atelier.
 
+## 2026-12-29 : les images de l'œuvre, prêtes et éteintes
+
+- Le site sait montrer une image en haut d'une fiche, dans les listes et
+  dans la bande du bas, avec son crédit (ADR-152, `IMAGES.md`). `/credits`
+  et `/takedown` sont en ligne avant la première image.
+- Le réglage est sur `off` : il passe à `on` avec les premières vraies
+  images (portraits et couvertures de tomes), dans la PR suivante.
+
 ## 2026-12-29 : le suivi de Fandom écrit, à la main
 
 - Le workflow `data-sync` remplace `fandom-sync` : lancé à la main, il lit
@@ -509,9 +517,7 @@ this file is the current status + the open threads.
   un article avec son encadré daté, onglets, listes à deux lignes,
   accueil avec la route des sagas. Spécification : `WEB_APP.md` ;
   valeurs : `design-system.md`.
-- Sans position, une fiche s'ouvre à sa première apparition ; aucune
-  image de l'œuvre n'est montrée tant que leurs droits ne sont pas
-  tranchés (`src/lib/images.ts`).
+- Sans position, une fiche s'ouvre à sa première apparition.
 - Ce qui suit : étape 2, chaque type de fiche, la chronologie et le
   graphe ; étape 3, l'atelier dans la même app. Les noms restent en
   anglais tant que l'import des noms français n'est pas décidé.

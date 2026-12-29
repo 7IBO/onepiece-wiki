@@ -166,8 +166,12 @@ Semantics (v1):
    missing. Any other undated value (a name, a birthday, a release
    date) tells nothing of the story and shows (`isValueOpen`,
    `server/values.ts`).
-6. Images: an image whose `spoiler_since` is beyond the cursor is not
-   rendered (alt slot hidden entirely).
+6. Images: an image whose `spoiler_since` or link date is beyond the
+   cursor is not sent, nor is one without a date. Dated by a volume or
+   an SBS, it waits for all that source covers, like a sensitive value.
+   A reader with no position gets, in the lists too, only an image from
+   the page's first sight: a later look in the list of everyone would
+   tell them the story.
 7. **Names are gated like values.** See § Display names below: the one
    rule that used to have an exception, and no longer does.
 8. **A volume's title waits for its last chapter** (`isTitleOpen`,
@@ -290,6 +294,8 @@ Effect on an entity page (v1 = images + flagged values):
 | `/{segment}/{slug}/{tab}` | one tab of it                                                                                                                                                                                           |
 | `/search?q=`              | search results                                                                                                                                                                                          |
 | `/chronology?axis=`       | every arc on the axis followed, up to the position (`server/chronology.ts`)                                                                                                                             |
+| `/credits`                | who holds the rights of the images and where they were taken, no count (`src/lib/image-notices.ts`)                                                                                                     |
+| `/takedown`               | how to have an image removed                                                                                                                                                                            |
 | `/legal`                  | the legal notice (`src/lib/legal.ts`)                                                                                                                                                                   |
 | `/design`                 | the design system at full size, `noindex`, linked from nowhere (`docs/design-system.md`)                                                                                                                |
 
@@ -410,7 +416,8 @@ detail (source, since, until, why) opens on hover or tap
 
 **Sections**: the menu and the footer group the types by their schema's
 `ui_hint.group`: « Univers », « Histoire » (sources, narrative,
-events) and « Le wiki » (meta, then the legal notice), with the
+events) and « Le wiki » (meta, then the image credits, the removal of an
+image and the legal notice), with the
 language switch beside them. The labels are the schema's
 `plural_labels` (`docs/SCHEMA_SPEC.md`).
 
@@ -548,16 +555,18 @@ place of the segment (`/character/…`) and redirects to it; the
 canonical address names the segment form (ADR-138, `docs/SEO.md`). The
 historical `/e/{type}/{slug}` and `/t/{type}` paths redirect
 permanently (308, `next.config.ts`). A static segment wins over a type
-segment, so no entity type may be named `search`, `legal`,
-`chronology`, `design` or `api`.
+segment, so no entity type may be named `search`, `legal`, `credits`,
+`takedown`, `chronology`, `design` or `api`.
 
 ## Images
 
-None of the work in v0 (`src/lib/images.ts`, settled on 26/12 after
-the counter-analysis): the data keeps its images, the site shows them
-once their rights are decided (`docs/IMAGES.md`). The pieces are
-drawn for them: the box's image with its credit (i), a 44 px thumbnail
-in a row, the gallery tab.
+One switch, `src/lib/images.ts`, shows or hides every image of the work;
+what may be shown and how to take it down are in `docs/IMAGES.md`. The
+rules of choice are in `server/images.ts`: the top of the page, the cards
+and the rows take the best image the reader may see, and the page takes
+that image's hue. The band at the foot of a page (`PageImages`) lists its
+images and opens a window with their credit. There is no gallery tab: an
+old address with `tab=gallery` opens the page's first tab.
 
 ## i18n
 

@@ -82,10 +82,10 @@ in this space have tolerated for decades, not something French law
 permits (there is no `fair use`, and the `courte citation` exception
 does not extend to whole images). The rules that bound the risk:
 
-- **TMDB is the preferred source wherever it covers**: episode stills
-  and film posters. Its API terms are the only ones in this space we can
-  actually comply with, and its attribution requirement is honoured on
-  every page that displays one.
+- **A source is one whose terms we can keep** (ADR-152): MangaDex for the
+  volume covers (credit, no ads, no hot link), onepieceapi.com for one
+  portrait per character, TMDB for episode stills and film posters when
+  they come. AniList is out: its terms forbid storing its files.
 - **Every re-hosted third-party image names its rights holder**, carries
   a licence value that is not `unverified-external`, and records the
   source URL it came from.
@@ -93,28 +93,46 @@ does not extend to whole images). The rules that bound the risk:
   candidate imports (ADR-101) and a build guard rejects it on `main`,
   in the same spirit as the existing `staging://` guard in
   `packages/schema-engine/src/cli/validate.ts`.
-- **Fandom's CDN is never hot-linked**, which the rule above already
-  covers, and never mirrored either: its image files are outside the
-  facts-only ingest boundary set by ADR-107.
+- **Fandom's image files are never fetched**, by hot link or by copy:
+  no robot reads Fandom (ADR-150). onepieceapi.com gives no origin for
+  its portraits, and they are probably the anime stills Fandom shows
+  too; the rights are the studio's in both cases, and it is the studio
+  the credit names.
+- **No ads and no donations** while images of the work are shown.
 - **A public takedown page** names a contact and commits to removal
   within 48 hours, without argument. A rights holder asking is the end
   of the conversation, not the start of one.
 
-The `rights_holder` property, the `unverified-external` build guard and
-the `/takedown` + `/credits` pages are follow-ups mandated by ADR-107
-and land with the schema-v2 image axis, before the first bulk image
-import, not after.
-
 ## What the public site shows
 
-None of the work in v0 (settled on 26/12 after the counter-analysis of
-the redesign, Thibault can reopen it): a portrait taken from Fandom has
-no ground in French law, and the three image entities of the corpus are
-fixtures whose files do not exist. `apps/web/src/lib/images.ts` turns
-the images off everywhere at once (the box, the rows, the gallery tab,
-the « Images » section); the data keeps them. They come back when
-Thibault has chosen what the site may show, the recommendation being
-the official covers and wanted posters alone.
+Official covers, posters, and one portrait per character; a scene only
+where the page cannot be understood without it (ADR-152). The file is
+small, at most 640 px wide.
+
+- At the top of a page, the best image the reader may see; in the lists
+  and the cards, the same one. Without one, the coloured tile.
+- At the foot of the page, the band of its images, then those of its crew
+  and its fruit, 24 at most. A click opens the window: what it shows,
+  since when, its credit, its rights holder, its source, and the link to
+  `/takedown`.
+- `/credits` names the rights holders and the sites, with no count;
+  `/takedown` says how to have one removed, within 48 hours.
+- An `image` has no page, no list and no place in the search
+  (`public_listing: false` for the menus, `hasPublicPage` for its address).
+- A file that no longer answers leaves the coloured tile, never a broken
+  icon.
+- Covers are shown whole; portraits are cropped from the top.
+
+**The switch.** `apps/web/src/lib/images.ts` is the only place that
+decides. Off, the server sends no image and no address of one. Its
+default is in the code; `WORK_IMAGES` wins over it. To take everything
+down at once: set `WORK_IMAGES=off` on the Vercel project
+`one-piece-wiki-v4-web`, then redeploy. The files stay on
+`assets.one-piece.wiki` until they are deleted from the bucket, so a
+removal asked by a rights holder ends there.
+
+**Removing one image.** Delete its entity and the `depicted-by` that
+point at it in a pull request, then the file from the bucket.
 
 ## Upload workflow
 
@@ -267,9 +285,10 @@ won't collapse "looks similar enough."
 
 ## Captions and accessibility
 
-- **`alt_text_key`** is required on every image. The localised string
-  it points to is the screen-reader description. It is _not_ the
-  caption.
+- **`alt_text_key`** is needed when the image shows more than its page
+  says (a group, a scene). Without it the description is the page's name
+  at the reader's position, which a fixed text could not follow. It is
+  _not_ the caption.
 - **`caption_key`** is optional and historisable. The caption that
   appears under the image in prose context. Treated like any other
   localisable property: the key resolves through the standard i18n

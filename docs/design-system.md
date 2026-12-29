@@ -35,10 +35,12 @@ lightness and strength never move, so ink reads on all of them
 | `--edge` | the hairlines of the box                                  |
 
 A person, a crew or an organization takes its hue from its slug, among
-nine; any other page takes the hue of its type. A hue is never drawn from
-the data: it could tell what the reader has not reached.
+nine; any other page takes the hue of its type. A page whose
+image shows takes the hue of that image (`image_hue`), under the same gate
+as the image: a hue never tells what the reader has not reached.
 
-No gradient, no glow, no glass.
+No gradient, no glow, no glass. One exception: the mask that melts a
+portrait into the band at the top of its page.
 
 ## Type
 
@@ -80,7 +82,8 @@ too.
 | Position sheet | `PositionSheet`                      | manga or anime, a number, its arc; a bottom sheet on a phone                                                                                                                                                                                                                                                              |
 | Position bar   | `PosBar`                             | on a page without a position, or past it: what is shown and how to move; on a chapter or an episode, « J’ai lu ce chapitre » first                                                                                                                                                                                        |
 | Tabs           | `Fiche` (`.stabs`)                   | underlined, a count in a pill when the tab lists things                                                                                                                                                                                                                                                                   |
-| Box            | `Infobox`                            | image (when shown) with its credit (i); where the page sits, with its rank; dated rows; what it holds, with its span (« du ch. 69 au ch. 95 »); « Proposer une correction »                                                                                                                                               |
+| Box            | `Infobox`                            | where the page sits, with its rank; dated rows; what it holds, with its span (« du ch. 69 au ch. 95 »); « Proposer une correction »                                                                                                                                                                                       |
+| Images         | `PageImages`                         | the band at the foot of a page, one height, then the window: the image, its credit, previous and next; Escape gives the focus back                                                                                                                                                                                        |
 | Value          | `ValueDetail`                        | dotted when checked, dashed when not, amber when flagged; detail on hover or tap                                                                                                                                                                                                                                          |
 | Row            | `Row`                                | two lines (name, then role); chapter or episode on the right, under the name on a phone; 44 px thumbnail                                                                                                                                                                                                                  |
 | Number strip   | `Nums`                               | an arc's or a volume's chapters, a window of 24 around the page's own; past 60 numbers, plain links drawn from their runs (`NumberGrid`), without the page's name on hover                                                                                                                                                |

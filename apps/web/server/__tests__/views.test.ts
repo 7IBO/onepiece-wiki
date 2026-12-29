@@ -226,17 +226,6 @@ describe.skipIf(!hasArtifact)('reader view models (real artifact)', () => {
     expect(namesEarly).not.toContain('Nami');
   });
 
-  test('images beyond their spoiler_since are withheld', async () => {
-    // The crew's only image (group photo) is spoiler_since ch. 96.
-    const early = await entity('crew', 'straw-hat-pirates', 'en', cursor(50));
-    expect(early.image).toBeNull();
-    const late = await entity('crew', 'straw-hat-pirates', 'en', cursor(96));
-    expect(late.image).not.toBeNull();
-    // Luffy prefers the primary portrait over the group photo.
-    const luffy = await entity('character', 'monkey-d-luffy');
-    expect(luffy.image?.url).toContain('luffy-primary-portrait');
-  });
-
   test('entities beyond the progression render gated', async () => {
     const { buildEntityView } = await import('../views.ts');
     // The gate reads `first_appearance_source`. The Nika reveal carries

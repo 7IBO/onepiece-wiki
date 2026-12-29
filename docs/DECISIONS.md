@@ -9140,6 +9140,53 @@ list, search or link.
   it as alive. The mapper now reads it; the characters already imported
   keep the wrong value until they are corrected in their own change.
 
+## ADR-152: The images of the work are shown, small, credited, behind one switch
+
+**Date**: 2026-12-29 (settled by Claude on Thibault's words of the day,
+he can reopen it)
+
+**Context**: the site has shown no image of the work since 26/12.
+Thibault: « un wiki sans aucune image ça va pas du tout », the site has
+no income and no ads, and he takes the risk knowingly. ADR-107 already
+allowed re-hosting with a rights holder, a source and a takedown page,
+none of which existed. It preferred TMDB, which has neither characters
+nor manga covers.
+
+**Options**:
+
+- A: free images and our own drawings only.
+- B: official covers and posters, no portrait.
+- C: covers, posters and one portrait per character, small and credited.
+
+**Choice**: C.
+
+**Rationale**: A was refused when he saw it. B leaves the character pages,
+the most read, without a face. C is what a reader expects of a wiki; it
+has no ground in French law, so everything that limits the harm comes
+first: small files, a named rights holder, removal within 48 hours, no
+income, and one switch that takes everything down.
+
+**Consequences**:
+
+- Amends ADR-107, rule 7: covers come from MangaDex, portraits from
+  onepieceapi.com. The second gives no origin for its files; they are
+  probably the stills Fandom shows too. Fandom itself is not read.
+- Each image is dated by what it draws, not by the debut of who it draws:
+  a look from after the timeskip waits for chapter 598. In doubt, the
+  later chapter, or no image.
+- The page takes the hue of its image (`image_hue`), over the hue of its
+  slug (ADR-149), so that both agree.
+- An image has no page: its address would hold a file and a credit, and
+  nothing to read. `public_listing: false` hides the type from the menus,
+  `hasPublicPage` closes its address.
+- A reader without a position sees only the image of a page's first
+  sight. A volume's cover, dated by its last chapter, waits for a
+  position, like its title.
+- `/credits` and `/takedown` go online before the first image, with the
+  switch off. The build guard of ADR-107 (rights holder, source, no
+  `unverified-external`) comes with the first images, which replace the
+  three fixtures.
+
 ## Template for new entries
 
 ```

@@ -549,6 +549,15 @@ group photo of the Straw Hats depicts nine characters via nine
 separate `depicted-by` relations, all pointing at the same image
 entity.
 
+**Whose it is.** An image taken from the work names its
+`rights_holder` (who can ask for its removal) and its `source_url` (the
+page the file came from), beside `license` and `attribution`.
+`image_hue` (0 to 360) is the hue of its background, computed when the
+file is prepared: the page that shows the image takes it as its own
+colour. The three are optional in the schema. An image has no public
+page: the type says `public_listing: false`, and its credit shows on the
+pages it illustrates.
+
 **Spoiler gating.** Each image carries a required `spoiler_since`
 property (a source ref) defining when the image itself becomes safe
 to display. Combined with the relation's optional `since`, this gives

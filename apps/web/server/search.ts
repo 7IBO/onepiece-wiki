@@ -56,9 +56,10 @@ import { getCatalogue } from './catalogue.ts';
 import * as db from './db.ts';
 import type { SearchHitRow } from './db.ts';
 import { isEntityIdVisible, isTitleOpen } from './entry.ts';
+import type { ImageView } from './images.ts';
 import { EMPTY_CURSOR, type ProgressCursor } from './progress.ts';
 import { ftsMatchExpression } from './search-sql.ts';
-import { buildEntityCardView, type ImageView, type Locale, propertyLabel } from './views.ts';
+import { buildEntityCardView, type Locale, propertyLabel } from './views.ts';
 
 export type SearchResultView = {
   readonly id: string;
