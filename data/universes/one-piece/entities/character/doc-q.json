@@ -1,0 +1,63 @@
+{
+  "id": "character:doc-q",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "doc-q",
+  "canonical_name_key": "character.doc-q.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.doc-q.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:234"
+      }
+    ],
+    "epithet": [
+      {
+        "value_key": "character.doc-q.epithet.death-god",
+        "since": "manga-chapter:234"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:234"
+      }
+    ],
+    "height": [
+      {
+        "value": 342,
+        "source": "databook-card:0275"
+      }
+    ],
+    "birthday": {
+      "value": "10-18"
+    },
+    "blood_type": {
+      "value": "S"
+    }
+  },
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "crew:blackbeard-pirates",
+      "qualifiers": {
+        "since": "manga-chapter:234"
+      }
+    },
+    {
+      "type": "resides-in",
+      "target": "location:hachinosu",
+      "qualifiers": {
+        "since": "manga-chapter:925"
+      }
+    },
+    {
+      "type": "ate-fruit",
+      "target": "devil-fruit:shiku-shiku-no-mi",
+      "qualifiers": {
+        "since": "manga-chapter:1063"
+      }
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "id": "character:wadatsumi",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "wadatsumi",
+  "canonical_name_key": "character.wadatsumi.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.wadatsumi.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:606"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:606"
+      }
+    ],
+    "age": [
+      {
+        "value": 25,
+        "source": "databook-card:0737"
+      }
+    ],
+    "birthday": {
+      "value": "02-09"
+    },
+    "blood_type": {
+      "value": "F"
+    }
+  },
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "crew:sun-pirates",
+      "qualifiers": {
+        "since": "manga-chapter:830"
+      }
+    }
+  ]
+}

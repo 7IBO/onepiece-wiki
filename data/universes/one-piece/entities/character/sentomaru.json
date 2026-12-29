@@ -1,0 +1,35 @@
+{
+  "id": "character:sentomaru",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "sentomaru",
+  "canonical_name_key": "character.sentomaru.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.sentomaru.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:508"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:508"
+      }
+    ],
+    "height": [
+      {
+        "value": 279,
+        "source": "databook-card:0541"
+      }
+    ],
+    "birthday": {
+      "value": "03-10"
+    },
+    "blood_type": {
+      "value": "F"
+    }
+  },
+  "relations": []
+}

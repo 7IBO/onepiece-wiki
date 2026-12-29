@@ -1,0 +1,75 @@
+{
+  "id": "character:jack",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "jack",
+  "canonical_name_key": "character.jack.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.jack.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:805"
+      }
+    ],
+    "epithet": [
+      {
+        "value_key": "character.jack.epithet.jack-the-drought",
+        "since": "manga-chapter:808"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:805"
+      }
+    ],
+    "bounty": [
+      {
+        "value": 1000000000,
+        "since": "manga-chapter:809"
+      }
+    ],
+    "age": [
+      {
+        "value": 28,
+        "source": "databook-card:0960"
+      }
+    ],
+    "height": [
+      {
+        "value": 830,
+        "source": "databook-card:0960"
+      }
+    ],
+    "birthday": {
+      "value": "09-28"
+    },
+    "blood_type": {
+      "value": "F"
+    }
+  },
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "crew:beasts-pirates",
+      "qualifiers": {
+        "since": "manga-chapter:808"
+      }
+    },
+    {
+      "type": "resides-in",
+      "target": "location:wano-country",
+      "qualifiers": {
+        "since": "manga-chapter:917"
+      }
+    },
+    {
+      "type": "ate-fruit",
+      "target": "devil-fruit:zou-zou-no-mi-model-mammoth",
+      "qualifiers": {
+        "since": "manga-chapter:810"
+      }
+    }
+  ]
+}

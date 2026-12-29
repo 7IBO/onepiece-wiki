@@ -1,0 +1,46 @@
+{
+  "id": "character:stussy",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "stussy",
+  "canonical_name_key": "character.stussy.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.stussy.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:860"
+      }
+    ],
+    "epithet": [
+      {
+        "value_key": "character.stussy.epithet.queen-of-the-pleasure-district",
+        "since": "manga-chapter:860"
+      }
+    ],
+    "status": [
+      {
+        "value": "unknown"
+      }
+    ],
+    "age": [
+      {
+        "value": 36,
+        "source": "databook-card:1032"
+      }
+    ],
+    "height": [
+      {
+        "value": 179,
+        "source": "databook-card:1032"
+      }
+    ],
+    "birthday": {
+      "value": "04-24"
+    },
+    "blood_type": {
+      "value": "S"
+    }
+  },
+  "relations": []
+}

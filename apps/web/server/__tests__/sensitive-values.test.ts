@@ -64,8 +64,8 @@ describe.skipIf(!hasArtifact)('a spoiler-sensitive value nothing places', () => 
   test('leaves a crew total bounty', async () => {
     const mid = await boxOf('crews', 'big-mom-pirates', cursor(1100, 1100));
     const end = await boxOf('crews', 'big-mom-pirates', await endOfBase());
-    expect(mid.get('derived:total_bounty')).toBe('8.6B Berry');
-    expect(end.get('derived:total_bounty')).toBe('9.4B Berry');
+    expect(mid.get('derived:total_bounty')).toBe('9.4B Berry');
+    expect(end.get('derived:total_bounty')).toBe('10.2B Berry');
   });
 
   // Black Maria's bounty comes from a databook card, which no chapter places.

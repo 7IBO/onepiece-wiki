@@ -1,0 +1,40 @@
+{
+  "id": "character:fukurokuju",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "fukurokuju",
+  "canonical_name_key": "character.fukurokuju.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.fukurokuju.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:931"
+      }
+    ],
+    "status": [
+      {
+        "value": "unknown"
+      }
+    ],
+    "age": [
+      {
+        "value": 61,
+        "source": "databook-card:1358"
+      }
+    ],
+    "height": [
+      {
+        "value": 221,
+        "source": "sbs:volume-97"
+      }
+    ],
+    "birthday": {
+      "value": "03-29"
+    },
+    "blood_type": {
+      "value": "X"
+    }
+  },
+  "relations": []
+}

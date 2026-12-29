@@ -1,0 +1,29 @@
+{
+  "id": "character:scopper-gaban",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "scopper-gaban",
+  "canonical_name_key": "character.scopper-gaban.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.scopper-gaban.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:966"
+      }
+    ],
+    "epithet": [
+      {
+        "value_key": "character.scopper-gaban.epithet.mountain-eater",
+        "since": "manga-chapter:1139"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:966"
+      }
+    ]
+  },
+  "relations": []
+}

@@ -1,0 +1,35 @@
+{
+  "id": "character:genzo",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "genzo",
+  "canonical_name_key": "character.genzo.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.genzo.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:80"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:80"
+      }
+    ],
+    "height": [
+      {
+        "value": 173,
+        "source": "databook-card:0098"
+      }
+    ],
+    "birthday": {
+      "value": "06-17"
+    },
+    "blood_type": {
+      "value": "F"
+    }
+  },
+  "relations": []
+}

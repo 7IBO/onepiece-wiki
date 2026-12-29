@@ -1,0 +1,26 @@
+{
+  "id": "character:gatz",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "gatz",
+  "canonical_name_key": "character.gatz.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.gatz.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:709"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:709"
+      }
+    ],
+    "birthday": {
+      "value": "08-26"
+    }
+  },
+  "relations": []
+}

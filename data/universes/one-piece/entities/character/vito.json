@@ -1,0 +1,55 @@
+{
+  "id": "character:vito",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "vito",
+  "canonical_name_key": "character.vito.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.vito.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:812"
+      }
+    ],
+    "epithet": [
+      {
+        "value_key": "character.vito.epithet.monster-gun",
+        "since": "manga-chapter:813"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:812"
+      }
+    ],
+    "age": [
+      {
+        "value": 36,
+        "source": "databook-card:0976"
+      }
+    ],
+    "height": [
+      {
+        "value": 242,
+        "source": "databook-card:0976"
+      }
+    ],
+    "birthday": {
+      "value": "10-21"
+    },
+    "blood_type": {
+      "value": "S"
+    }
+  },
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "crew:fire-tank-pirates",
+      "qualifiers": {
+        "since": "manga-chapter:813"
+      }
+    }
+  ]
+}

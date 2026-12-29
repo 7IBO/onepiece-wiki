@@ -1,0 +1,34 @@
+{
+  "id": "character:salome",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "salome",
+  "canonical_name_key": "character.salome.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.salome.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:575"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:575"
+      }
+    ],
+    "birthday": {
+      "value": "03-06"
+    }
+  },
+  "relations": [
+    {
+      "type": "resides-in",
+      "target": "location:amazon-lily",
+      "qualifiers": {
+        "since": "manga-chapter:575"
+      }
+    }
+  ]
+}

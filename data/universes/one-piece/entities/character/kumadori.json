@@ -1,0 +1,35 @@
+{
+  "id": "character:kumadori",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "kumadori",
+  "canonical_name_key": "character.kumadori.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.kumadori.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:375"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:375"
+      }
+    ],
+    "height": [
+      {
+        "value": 338,
+        "source": "databook-card:0406"
+      }
+    ],
+    "birthday": {
+      "value": "02-20"
+    },
+    "blood_type": {
+      "value": "XF"
+    }
+  },
+  "relations": []
+}

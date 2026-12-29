@@ -1,0 +1,41 @@
+{
+  "id": "character:minister-of-the-right",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "minister-of-the-right",
+  "canonical_name_key": "character.minister-of-the-right.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.minister-of-the-right.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:612"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:612"
+      }
+    ],
+    "age": [
+      {
+        "value": 55,
+        "source": "databook-card:0734"
+      }
+    ],
+    "height": [
+      {
+        "value": 313,
+        "source": "databook-card:0734"
+      }
+    ],
+    "birthday": {
+      "value": "04-05"
+    },
+    "blood_type": {
+      "value": "XF"
+    }
+  },
+  "relations": []
+}

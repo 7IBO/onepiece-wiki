@@ -1,0 +1,47 @@
+{
+  "id": "character:shishilian",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "shishilian",
+  "canonical_name_key": "character.shishilian.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.shishilian.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:808"
+      }
+    ],
+    "epithet": [
+      {
+        "value_key": "character.shishilian.epithet.full-power-shishilian",
+        "since": "manga-chapter:808"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:808"
+      }
+    ],
+    "age": [
+      {
+        "value": 34,
+        "source": "databook-card:0966"
+      }
+    ],
+    "height": [
+      {
+        "value": 196,
+        "source": "databook-card:0966"
+      }
+    ],
+    "birthday": {
+      "value": "04-04"
+    },
+    "blood_type": {
+      "value": "XF"
+    }
+  },
+  "relations": []
+}

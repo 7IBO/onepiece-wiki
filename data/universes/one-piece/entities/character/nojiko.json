@@ -1,0 +1,43 @@
+{
+  "id": "character:nojiko",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "nojiko",
+  "canonical_name_key": "character.nojiko.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.nojiko.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:70"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:70"
+      }
+    ],
+    "height": [
+      {
+        "value": 170,
+        "source": "databook-card:0097"
+      }
+    ],
+    "birthday": {
+      "value": "07-25"
+    },
+    "blood_type": {
+      "value": "S"
+    }
+  },
+  "relations": [
+    {
+      "type": "resides-in",
+      "target": "location:cocoyasi-village",
+      "qualifiers": {
+        "since": "manga-chapter:70"
+      }
+    }
+  ]
+}

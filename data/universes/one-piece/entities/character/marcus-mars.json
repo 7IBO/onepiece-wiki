@@ -1,0 +1,31 @@
+{
+  "id": "character:marcus-mars",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "marcus-mars",
+  "canonical_name_key": "character.marcus-mars.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.marcus-mars.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:1086"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:1086"
+      }
+    ]
+  },
+  "relations": [
+    {
+      "type": "resides-in",
+      "target": "location:mary-geoise",
+      "qualifiers": {
+        "since": "manga-chapter:1086"
+      }
+    }
+  ]
+}

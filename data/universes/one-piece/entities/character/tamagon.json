@@ -1,0 +1,31 @@
+{
+  "id": "character:tamagon",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "tamagon",
+  "canonical_name_key": "character.tamagon.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.tamagon.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:435"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:435"
+      }
+    ]
+  },
+  "relations": [
+    {
+      "type": "resides-in",
+      "target": "location:water-7",
+      "qualifiers": {
+        "since": "manga-chapter:435"
+      }
+    }
+  ]
+}

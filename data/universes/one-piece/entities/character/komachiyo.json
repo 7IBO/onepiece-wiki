@@ -1,0 +1,23 @@
+{
+  "id": "character:komachiyo",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "komachiyo",
+  "canonical_name_key": "character.komachiyo.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.komachiyo.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:912"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:912"
+      }
+    ]
+  },
+  "relations": []
+}

@@ -1,0 +1,39 @@
+{
+  "id": "character:izou",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "izou",
+  "canonical_name_key": "character.izou.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.izou.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:943"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:943"
+      },
+      {
+        "value": "dead",
+        "since": "manga-chapter:1052"
+      }
+    ],
+    "height": [
+      {
+        "value": 192,
+        "source": "sbs:volume-96"
+      }
+    ],
+    "birthday": {
+      "value": "10-13"
+    },
+    "blood_type": {
+      "value": "X"
+    }
+  },
+  "relations": []
+}

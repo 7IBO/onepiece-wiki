@@ -1,0 +1,41 @@
+{
+  "id": "character:jarul",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "jarul",
+  "canonical_name_key": "character.jarul.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.jarul.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:866"
+      }
+    ],
+    "epithet": [
+      {
+        "value_key": "character.jarul.epithet.mountain-beard-jarul",
+        "since": "manga-chapter:866"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:866"
+      }
+    ],
+    "height": [
+      {
+        "value": 2050,
+        "source": "databook-card:1114"
+      }
+    ],
+    "birthday": {
+      "value": "12-08"
+    },
+    "blood_type": {
+      "value": "F"
+    }
+  },
+  "relations": []
+}

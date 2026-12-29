@@ -1,0 +1,44 @@
+{
+  "id": "character:jango",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "jango",
+  "canonical_name_key": "character.jango.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.jango.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:26"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:26"
+      }
+    ],
+    "bounty": [
+      {
+        "value": 1000000
+      },
+      {
+        "value": 9000000,
+        "since": "manga-chapter:136"
+      }
+    ],
+    "height": [
+      {
+        "value": 207,
+        "source": "databook-card:0066"
+      }
+    ],
+    "birthday": {
+      "value": "12-28"
+    },
+    "blood_type": {
+      "value": "S"
+    }
+  },
+  "relations": []
+}

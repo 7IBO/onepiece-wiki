@@ -1,0 +1,47 @@
+{
+  "id": "character:hack",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "hack",
+  "canonical_name_key": "character.hack.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.hack.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:708"
+      }
+    ],
+    "epithet": [
+      {
+        "value_key": "character.hack.epithet.hundredth-dan-hack",
+        "since": "manga-chapter:708"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:708"
+      }
+    ],
+    "age": [
+      {
+        "value": 38,
+        "source": "sbs:volume-77"
+      }
+    ],
+    "height": [
+      {
+        "value": 280,
+        "source": "sbs:volume-77"
+      }
+    ],
+    "birthday": {
+      "value": "08-09"
+    },
+    "blood_type": {
+      "value": "F"
+    }
+  },
+  "relations": []
+}

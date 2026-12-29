@@ -1,0 +1,48 @@
+{
+  "id": "character:gunko",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "gunko",
+  "canonical_name_key": "character.gunko.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.gunko.name.gunko",
+        "name_type": "alias",
+        "since": "manga-chapter:1137"
+      },
+      {
+        "value_key": "character.gunko.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:1137"
+      }
+    ],
+    "epithet": [
+      {
+        "value_key": "character.gunko.epithet.father-killing-princess",
+        "since": "manga-chapter:1173"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:1137"
+      }
+    ],
+    "age": [
+      {
+        "value": 77,
+        "source": "manga-chapter:1183"
+      }
+    ]
+  },
+  "relations": [
+    {
+      "type": "ate-fruit",
+      "target": "devil-fruit:aro-aro-no-mi",
+      "qualifiers": {
+        "since": "manga-chapter:1137"
+      }
+    }
+  ]
+}

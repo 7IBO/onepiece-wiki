@@ -1,0 +1,26 @@
+{
+  "id": "character:sodom",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "sodom",
+  "canonical_name_key": "character.sodom.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.sodom.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:383"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:383"
+      }
+    ],
+    "birthday": {
+      "value": "08-06"
+    }
+  },
+  "relations": []
+}

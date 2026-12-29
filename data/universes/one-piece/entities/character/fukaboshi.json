@@ -1,0 +1,49 @@
+{
+  "id": "character:fukaboshi",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "fukaboshi",
+  "canonical_name_key": "character.fukaboshi.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.fukaboshi.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:610"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:610"
+      }
+    ],
+    "age": [
+      {
+        "value": 24,
+        "source": "databook-card:0715"
+      }
+    ],
+    "height": [
+      {
+        "value": 604,
+        "source": "databook-card:0715"
+      }
+    ],
+    "birthday": {
+      "value": "02-04"
+    },
+    "blood_type": {
+      "value": "S"
+    }
+  },
+  "relations": [
+    {
+      "type": "resides-in",
+      "target": "location:ryugu-palace",
+      "qualifiers": {
+        "since": "manga-chapter:610"
+      }
+    }
+  ]
+}

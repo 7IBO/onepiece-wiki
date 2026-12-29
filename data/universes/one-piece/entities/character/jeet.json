@@ -1,0 +1,31 @@
+{
+  "id": "character:jeet",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "jeet",
+  "canonical_name_key": "character.jeet.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.jeet.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:708"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:708"
+      }
+    ]
+  },
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "crew:ideo-pirates",
+      "qualifiers": {
+        "since": "manga-chapter:888"
+      }
+    }
+  ]
+}

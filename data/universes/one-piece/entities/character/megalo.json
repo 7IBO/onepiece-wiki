@@ -1,0 +1,26 @@
+{
+  "id": "character:megalo",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "megalo",
+  "canonical_name_key": "character.megalo.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.megalo.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:612"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:612"
+      }
+    ],
+    "birthday": {
+      "value": "04-08"
+    }
+  },
+  "relations": []
+}

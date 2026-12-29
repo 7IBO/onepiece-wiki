@@ -1,0 +1,54 @@
+{
+  "id": "character:hina",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "hina",
+  "canonical_name_key": "character.hina.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.hina.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:212"
+      }
+    ],
+    "epithet": [
+      {
+        "value_key": "character.hina.epithet.black-cage-hina",
+        "since": "manga-chapter:212"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:212"
+      }
+    ],
+    "bounty": [
+      {
+        "value": 200000000
+      }
+    ],
+    "height": [
+      {
+        "value": 181,
+        "source": "databook-card:0224"
+      }
+    ],
+    "birthday": {
+      "value": "03-03"
+    },
+    "blood_type": {
+      "value": "F"
+    }
+  },
+  "relations": [
+    {
+      "type": "ate-fruit",
+      "target": "devil-fruit:ori-ori-no-mi",
+      "qualifiers": {
+        "since": "manga-chapter:217"
+      }
+    }
+  ]
+}

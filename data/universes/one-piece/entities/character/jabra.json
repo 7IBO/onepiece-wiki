@@ -1,0 +1,43 @@
+{
+  "id": "character:jabra",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "jabra",
+  "canonical_name_key": "character.jabra.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.jabra.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:375"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:375"
+      }
+    ],
+    "height": [
+      {
+        "value": 212,
+        "source": "databook-card:0404"
+      }
+    ],
+    "birthday": {
+      "value": "06-05"
+    },
+    "blood_type": {
+      "value": "S"
+    }
+  },
+  "relations": [
+    {
+      "type": "ate-fruit",
+      "target": "devil-fruit:inu-inu-no-mi-model-wolf",
+      "qualifiers": {
+        "since": "manga-chapter:401"
+      }
+    }
+  ]
+}

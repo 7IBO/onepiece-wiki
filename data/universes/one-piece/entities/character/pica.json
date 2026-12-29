@@ -1,0 +1,56 @@
+{
+  "id": "character:pica",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "pica",
+  "canonical_name_key": "character.pica.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.pica.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:722"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:722"
+      }
+    ],
+    "age": [
+      {
+        "value": 40,
+        "source": "sbs:volume-75"
+      }
+    ],
+    "height": [
+      {
+        "value": 470,
+        "source": "databook-card:0914"
+      }
+    ],
+    "birthday": {
+      "value": "12-14"
+    },
+    "blood_type": {
+      "value": "X"
+    }
+  },
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "crew:donquixote-pirates",
+      "qualifiers": {
+        "since": "manga-chapter:722"
+      }
+    },
+    {
+      "type": "ate-fruit",
+      "target": "devil-fruit:ishi-ishi-no-mi",
+      "qualifiers": {
+        "since": "manga-chapter:737"
+      }
+    }
+  ]
+}

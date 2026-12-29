@@ -1,0 +1,55 @@
+{
+  "id": "character:bartholomew-kuma",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "bartholomew-kuma",
+  "canonical_name_key": "character.bartholomew-kuma.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.bartholomew-kuma.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:233"
+      }
+    ],
+    "epithet": [
+      {
+        "value_key": "character.bartholomew-kuma.epithet.tyrant",
+        "since": "manga-chapter:474"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:233"
+      }
+    ],
+    "bounty": [
+      {
+        "value": 296000000,
+        "since": "manga-chapter:234"
+      }
+    ],
+    "height": [
+      {
+        "value": 689,
+        "source": "sbs:volume-58"
+      }
+    ],
+    "birthday": {
+      "value": "02-09"
+    },
+    "blood_type": {
+      "value": "X"
+    }
+  },
+  "relations": [
+    {
+      "type": "ate-fruit",
+      "target": "devil-fruit:nikyu-nikyu-no-mi",
+      "qualifiers": {
+        "since": "manga-chapter:484"
+      }
+    }
+  ]
+}
