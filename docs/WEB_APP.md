@@ -314,6 +314,30 @@ members, a fruit's users, relations, appearances, a container's
 lists). A count goes on a tab that lists pages, never on a text. One
 address per tab, in English, that never carries the position.
 
+**Relations** (`src/lib/page-links.ts`, `server/graph.ts`,
+`src/lib/link-graph.ts`, settled on 29/12, Thibault can reopen it): the
+tab lists every link of the page, by relation: those the overview does
+not show, then for a character the crews and the fruit it does show, so
+the list is whole. It does not exist when the overview shows them all. The two
+directions of a mutual relation (family, ally, friend, rival, enemy) are
+one group, and « holds » is left out for the fruit « ate » already
+names. A link's qualifiers are not shown when nothing dates them (« sworn
+brother », « killed »): they can tell more than the link does. The role
+and the rank in a crew are, as the overview already shows them; the date
+of joining is not, until the import's default dates are checked. A crew's
+members and a fruit's users keep their own tab.
+
+Beside the list, a map draws the page and its first twelve neighbours,
+with a dashed line between two neighbours linked to each other. It is
+drawn on the server, with no script, and only when it says more than the
+list: three neighbours at least, and either two relations or one link
+between neighbours. On 29/12 that is 8 pages; the imports of links will
+bring the others. Both ends of a dashed link are gated like any link
+(`linksAmong`). A phone gets the list alone.
+Each line is bent clear of the names it does not join
+(`src/lib/link-route.ts`); in a frame full of names on two lines, some
+pairs have no clear way and keep the least bad.
+
 **The box** (`server/facts.ts`, settled on 27/12, Thibault can reopen
 it): beside the page's own values, rows read off its links. A numbered
 page (chapter, episode, volume) is titled by its number (« Chapitre
@@ -516,6 +540,5 @@ missing locale falls back to EN then to the key. URLs stay locale-free
 
 ## Out of scope for this step (ROADMAP Phase 6.x)
 
-The graph of links (step 2 of the redesign), OG
-images and JSON-LD (`docs/SEO.md`), the atelier in this app (step 3),
+OG images and JSON-LD (`docs/SEO.md`), the atelier in this app (step 3),
 PWA/offline.

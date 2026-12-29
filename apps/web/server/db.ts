@@ -132,6 +132,7 @@ type Statements = {
   readonly entityById: ReadStatement;
   readonly propertiesByEntity: ReadStatement;
   readonly relationsFrom: ReadStatement;
+  readonly linksAmong: ReadStatement;
   readonly translation: ReadStatement;
   readonly narrative: ReadStatement;
   readonly searchLexical: ReadStatement;
@@ -241,6 +242,16 @@ function getStatements(): Statements {
               until_source, epistemic_status, label, is_inferred
          FROM relations WHERE source_entity_id = ?
          ORDER BY is_inferred, relation_type`,
+    ),
+    // The stored links among a few pages; their inverse rows would repeat them.
+    linksAmong: db.prepare(
+      `SELECT source_entity_id, target_entity_id, relation_type, qualifiers, since_source,
+              until_source, epistemic_status, label, is_inferred
+         FROM relations
+        WHERE source_entity_id IN (SELECT value FROM json_each(?1))
+          AND target_entity_id IN (SELECT value FROM json_each(?1))
+          AND is_inferred = 0
+        ORDER BY source_entity_id, target_entity_id, relation_type`,
     ),
     translation: db.prepare('SELECT value FROM translations WHERE locale = ? AND key = ?'),
     narrative: db.prepare('SELECT markdown FROM narratives WHERE entity_id = ? AND locale = ?'),
@@ -356,9 +367,8 @@ export function listProperties(entityId: string): readonly PropertyRow[] {
   }));
 }
 
-export function listRelationsFrom(entityId: string): readonly RelationRow[] {
-  const rows = getStatements().relationsFrom.all(entityId) as Record<string, unknown>[];
-  return rows.map((row) => ({
+function toRelationRow(row: Record<string, unknown>): RelationRow {
+  return {
     target_entity_id: row['target_entity_id'] as string,
     relation_type: row['relation_type'] as string,
     qualifiers: row['qualifiers'] === null
@@ -369,6 +379,22 @@ export function listRelationsFrom(entityId: string): readonly RelationRow[] {
     epistemic_status: row['epistemic_status'] as string,
     label: row['label'] === null ? null : parseJson<Record<string, string>>(row['label']),
     is_inferred: Number(row['is_inferred']) === 1,
+  };
+}
+
+export function listRelationsFrom(entityId: string): readonly RelationRow[] {
+  const rows = getStatements().relationsFrom.all(entityId) as Record<string, unknown>[];
+  return rows.map(toRelationRow);
+}
+
+export type LinkRow = RelationRow & { readonly source_entity_id: string; };
+
+/** The stored links that go from one of these pages to another. */
+export function listLinksAmong(ids: readonly string[]): readonly LinkRow[] {
+  const rows = getStatements().linksAmong.all(JSON.stringify(ids)) as Record<string, unknown>[];
+  return rows.map((row) => ({
+    ...toRelationRow(row),
+    source_entity_id: row['source_entity_id'] as string,
   }));
 }
 

@@ -259,6 +259,21 @@ const STRINGS = {
   // Fiche
   tabOverview: { en: 'Overview', fr: 'Présentation' },
   tabRelations: { en: 'Relations', fr: 'Relations' },
+  linkFamily: { en: 'Family', fr: 'Famille' },
+  graphNote: {
+    en: 'Solid line: a link of this page. Dashed: a link between two other pages.',
+    fr: 'Trait plein : un lien de cette fiche. Pointillé : un lien entre deux autres fiches.',
+  },
+  graphNoteSolid: {
+    en: 'Each line is a link of this page.',
+    fr: 'Chaque trait est un lien de cette fiche.',
+  },
+  graphLeft: {
+    en: 'The first {n} pages of the list, out of {total}.',
+    fr: 'Les {n} premières fiches de la liste, sur {total}.',
+  },
+  graphBetween: { en: 'Links between these pages', fr: 'Liens entre ces fiches' },
+  graphPair: { en: '{from}, {label}: {to}', fr: '{from}, {label} : {to}' },
   tabAppearances: { en: 'Appearances', fr: 'Apparitions' },
   tabGallery: { en: 'Gallery', fr: 'Galerie' },
   tabSources: { en: 'Sources', fr: 'Sources' },

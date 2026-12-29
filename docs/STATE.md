@@ -15,7 +15,28 @@ this file is the current status + the open threads.
 > consciemment, pas à les interdire. Casser + migrer le corpus d'un
 > coup est le mode normal.
 
-**Last updated**: 2026-12-27 (étape 2 : la page Chronologie)
+**Last updated**: 2026-12-29 (étape 2 : la carte des liens)
+
+## 2026-12-29 : la carte des liens (étape 2, septième PR)
+
+- L'onglet Relations liste tous les liens de la fiche, équipage et fruit
+  compris, et dessine à côté une carte : la fiche au centre, douze
+  voisines au plus, un pointillé entre deux voisines liées. Règles dans
+  `docs/WEB_APP.md`, « Relations ».
+- La carte n'apparaît que sur 8 fiches (Luffy, Ace, Amazon Lily,
+  Marineford…) : la base n'a que trois liens de famille et aucun allié,
+  ami, rival ni ennemi. Elle se remplira avec l'import des liens.
+- Écarts avec la planche, voulus : la relation est écrite au-dessus du nom
+  et non sur le trait, où douze mots se chevauchaient ; pas de portrait ni
+  de caractère japonais (images coupées). « Frère juré » n'est pas écrit :
+  rien ne date cette précision, qui se sait au ch. 585.
+  Pas de panneau derrière la carte, et le centre est plein et non cerclé.
+- À corriger à l'import : le nom « Bacura (VIZ, Funimation), » ; la date
+  d'entrée de Cabaji dans ses trois groupes (ch. 1058, valeur par défaut,
+  alors qu'il paraît au ch. 9), donc aucune date d'équipage n'est montrée ;
+  les trois liens de famille, sans date : Ace et Sabo se lisent liés dès le
+  ch. 583, la planche dit 585. Avant d'importer des liens faux ou finis, la
+  carte devra lire leur statut et leur fin.
 
 ## 2026-12-27 : la page Chronologie (étape 2, sixième PR)
 
