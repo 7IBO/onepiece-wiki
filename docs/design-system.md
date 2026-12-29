@@ -35,10 +35,12 @@ lightness and strength never move, so ink reads on all of them
 | `--edge` | the hairlines of the box                                  |
 
 A person, a crew or an organization takes its hue from its slug, among
-nine; any other page takes the hue of its type. A hue is never drawn from
-the data: it could tell what the reader has not reached.
+nine; any other page takes the hue of its type. A page whose
+image shows takes the hue of that image (`image_hue`), under the same gate
+as the image: a hue never tells what the reader has not reached.
 
-No gradient, no glow, no glass.
+No gradient, no glow, no glass. One exception: the mask that melts a
+portrait into the band at the top of its page.
 
 ## Type
 

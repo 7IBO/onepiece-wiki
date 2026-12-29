@@ -1299,6 +1299,7 @@ export function buildEntityCardView(
   return {
     chip,
     image: resolveEntityImage(
+      row.id,
       db.listRelationsFrom(row.id),
       cat,
       cursor,
@@ -1813,6 +1814,7 @@ export async function buildTypeListView(
         ordinal: ordinalOf(row, cat),
         facets: byRow.get(row.id) ?? {},
         image: resolveEntityImage(
+          row.id,
           db.listRelationsFrom(row.id),
           cat,
           cursor,
@@ -1980,6 +1982,7 @@ function buildRelationViews(
     const item: RelationItemView = {
       target,
       image: targetRow === null ? null : resolveEntityImage(
+        targetRow.id,
         db.listRelationsFrom(targetRow.id),
         cat,
         cursor,
@@ -2038,6 +2041,7 @@ function memberThumb(
     chip,
     native: originalName(target, chip.name, locale)?.ja ?? null,
     image: resolveEntityImage(
+      target.id,
       db.listRelationsFrom(target.id),
       cat,
       cursor,
@@ -2066,6 +2070,7 @@ function memberRow(
     chip,
     native: originalName(target, chip.name, locale)?.ja ?? null,
     image: resolveEntityImage(
+      target.id,
       db.listRelationsFrom(target.id),
       cat,
       cursor,
@@ -2226,7 +2231,7 @@ function appearanceItem(
   const edges = db.listRelationsFrom(target.id);
   return {
     ...base,
-    image: resolveEntityImage(edges, cat, cursor, scope, locale, base.chip.name),
+    image: resolveEntityImage(target.id, edges, cat, cursor, scope, locale, base.chip.name),
     context: containerChip(edges, cat, locale, cursor),
   };
 }
@@ -2809,7 +2814,7 @@ export async function buildEntityView(
   const firstAppearance = row.first_appearance_source === null
     ? null
     : chipFor(row.first_appearance_source, cat, locale, cursor);
-  const image = resolveEntityImage(edges, cat, cursor, scope, locale, name);
+  const image = resolveEntityImage(row.id, edges, cat, cursor, scope, locale, name);
   const infoboxRelations = buildInfoboxRelations(row, edges, cat, locale, cursor);
   const besides = firstBesidesRow(row, cursor);
   return {

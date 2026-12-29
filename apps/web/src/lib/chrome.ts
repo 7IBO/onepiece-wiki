@@ -385,7 +385,7 @@ const STRINGS = {
   pageImages: { en: 'Images on this page', fr: 'Images de cette page' },
   imagePrevious: { en: 'Previous image', fr: 'Image précédente' },
   imageNext: { en: 'Next image', fr: 'Image suivante' },
-  imageFrom: { en: 'Shown from', fr: 'Montrée à partir du' },
+  imageFrom: { en: 'Shown since', fr: 'Montrée depuis' },
   imageRights: { en: 'Rights', fr: 'Droits' },
   imageKind: { en: 'Kind', fr: 'Nature' },
   imageSource: { en: 'Taken from', fr: 'Provenance' },
@@ -393,8 +393,6 @@ const STRINGS = {
   imageCount: { en: '{n} of {total}', fr: '{n} sur {total}' },
   creditsSources: { en: 'Where the images come from', fr: 'D’où viennent les images' },
   creditsFrom: { en: 'taken from {site}', fr: 'pris sur {site}' },
-  creditsOne: { en: '{n} image', fr: '{n} image' },
-  creditsCount: { en: '{n} images', fr: '{n} images' },
   imageTakedown: { en: 'Ask for its removal', fr: 'Demander son retrait' },
   // Errors
   notFoundTitle: { en: 'This page does not exist', fr: 'Cette page n’existe pas' },

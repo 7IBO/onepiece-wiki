@@ -1,15 +1,17 @@
 /* The images of the work: at the top of a page, in the band at its foot, in their window (ADR-152). */
 
 /* A portrait melts into the band of colour; a cover is an object, shown whole. */
-.hero.face, .hero.cover { min-height: 400px; }
-.hero.face > .pic { position: absolute; max-width: none; top: 0; right: -32px; width: min(640px, 62%); height: 100%; object-fit: cover; object-position: 50% 12%; mask-image: linear-gradient(90deg, transparent, #000 34%, #000 84%, transparent); }
-.hero.face > .ht { max-width: 56%; }
+.hero:is(.face, .cover):has(> .pic) { min-height: 400px; }
+.hero:has(> .pic) > .big { display: none; }
+.hero.face > .pic { position: absolute; max-width: none; top: 0; right: -32px; width: min(600px, 54%); height: 100%; object-fit: cover; object-position: 50% 0; mask-image: linear-gradient(90deg, transparent, #000 34%, #000 84%, transparent); }
+.hero.face:has(> .pic) > .ht { max-width: 50%; }
 .hero.cover > .pic { flex: none; width: auto; height: 340px; border-radius: var(--radius-lg); }
 
 .strip { display: flex; gap: 12px; margin: 0; padding: 4px; margin-inline: -4px; overflow-x: auto; list-style: none; scrollbar-width: thin; }
 .strip li { flex: none; width: 150px; }
 .strip button { width: 100%; text-align: left; border-radius: var(--radius-lg); }
-.strip img { display: block; width: 150px; height: 150px; border-radius: var(--radius-lg); background: var(--color-bg-3); object-fit: cover; object-position: 50% 20%; transition: opacity var(--t1) var(--ease-out); }
+.strip img { display: block; width: 150px; height: 150px; border-radius: var(--radius-lg); background: var(--color-bg-3); object-fit: cover; object-position: 50% 0; transition: opacity var(--t1) var(--ease-out); }
+.strip img.whole, .card .im.whole img, .it > .th.whole img { object-fit: contain; object-position: 50% 50%; }
 .strip button:hover img { opacity: 0.85; }
 .strip span { display: block; margin-top: 8px; font-size: 15px; font-weight: 600; line-height: 1.35; }
 .strip small { display: block; font-size: 15px; line-height: 1.35; color: var(--color-fg-3); }
@@ -36,11 +38,13 @@
 .viewer .end a { display: inline-flex; align-items: center; min-height: 44px; font-weight: 600; }
 
 @media (max-width: 760px) {
-  .hero.face { display: block; min-height: 0; padding-bottom: 300px; }
-  .hero.face > .ht { max-width: none; }
+  .hero.face:has(> .pic) { display: block; min-height: 0; padding-bottom: 300px; }
+  .hero.face:has(> .pic) > .ht { max-width: none; }
+  .hero.cover:has(> .pic) { min-height: 0; }
   .hero.face > .pic { top: auto; right: -16px; bottom: 0; width: calc(100% + 32px); height: 320px; object-position: 50% 0; mask-image: linear-gradient(transparent, #000 24%); }
   .hero.cover > .pic { align-self: flex-start; height: 260px; }
   .strip { margin-inline: -16px; padding-inline: 16px; scrollbar-width: none; }
   .viewer { top: 0; left: 0; width: 100vw; height: 100dvh; grid-template-columns: minmax(0, 1fr); grid-template-rows: min(46dvh, 380px) minmax(0, 1fr); transform: none; border-radius: 0; }
   .viewer .inf { padding: 18px 16px; }
+  .viewer dd a { display: inline-flex; align-items: center; min-width: 44px; min-height: 44px; }
 }

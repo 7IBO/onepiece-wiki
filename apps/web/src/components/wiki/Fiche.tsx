@@ -240,7 +240,7 @@ export async function Fiche({ params, section, search }: {
             : <TabBody view={view} locale={locale} tab={tab} cursor={cursor} />}
         </article>
       </div>
-      {overview ? <PageImages images={view.images} locale={locale} /> : null}
+      {overview ? <PageImages images={view.images} pageId={view.id} locale={locale} /> : null}
     </>
   );
 }

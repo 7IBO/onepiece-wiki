@@ -391,7 +391,7 @@
     "image": {
       "properties": {
         "alt_text_key": {
-          "required": true
+          "required": false
         },
         "attribution": {
           "required": true

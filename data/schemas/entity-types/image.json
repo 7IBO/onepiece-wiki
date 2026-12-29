@@ -12,7 +12,7 @@
   "properties": [
     { "id": "url", "required": true, "historical": true, "localizable": false },
     { "id": "caption_key", "required": false, "historical": true, "localizable": true },
-    { "id": "alt_text_key", "required": true, "historical": true, "localizable": true },
+    { "id": "alt_text_key", "required": false, "historical": true, "localizable": true },
     { "id": "license", "required": true, "historical": false, "localizable": false },
     { "id": "attribution", "required": true, "historical": false, "localizable": false },
     { "id": "rights_holder", "required": false, "historical": false, "localizable": false },

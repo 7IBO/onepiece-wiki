@@ -3,12 +3,14 @@
  * what it is, and beside it the page's image when it has one, else the
  * Japanese name drawn large. The large name is decoration; the readable
  * one stands under the title. A portrait melts into the band; a cover
- * is an object, shown whole.
+ * is an object, shown whole. The large name stays under an image, hidden
+ * while it is there (`images.css`), and comes back if its file is gone.
  */
 import type { CSSProperties, ReactElement, ReactNode } from 'react';
 import type { ImageView } from '../../../server/images';
 import { hueStyle } from '../../lib/hue';
 import { letterCount } from '../../lib/native-name';
+import { WorkImage } from './WorkImage';
 
 type Props = {
   readonly hue: number;
@@ -33,7 +35,7 @@ export function Hero(
         {children}
       </div>
       {image === null ? null : (
-        <img
+        <WorkImage
           className='pic'
           src={image.url}
           alt={image.alt}
@@ -43,7 +45,7 @@ export function Hero(
           fetchPriority='high'
         />
       )}
-      {image !== null || large === null ? null : (
+      {large === null ? null : (
         <span
           className='big jp'
           lang='ja'

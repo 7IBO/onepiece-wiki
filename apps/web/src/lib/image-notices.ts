@@ -25,7 +25,7 @@ const TAKEDOWN: Record<Locale, LegalNotice> = {
   },
   en: {
     title: 'Removing an image',
-    lead: 'An image is yours and you do not want it here? It is removed within 48 hours.',
+    lead: 'Is one of these images yours, and you want it removed? It is done within 48 hours.',
     sections: [
       {
         title: 'Write to us',
@@ -49,12 +49,12 @@ const CREDITS: Record<Locale, LegalNotice> = {
   fr: {
     title: 'Crédits des images',
     lead:
-      'Les images de One Piece appartiennent à leurs auteurs. Le wiki les montre en petit, pour reconnaître qui ou quoi une page décrit.',
+      'Les images de One Piece appartiennent à leurs auteurs. Le wiki les montre pour qu’on reconnaisse qui ou quoi une page décrit.',
     sections: [
       {
         title: 'Droits',
         lines: [
-          'One Piece © Eiichiro Oda / Shueisha, Toei Animation. Aucune de ces images n’est libre de droits, et le wiki n’en revendique aucune.',
+          'One Piece © Eiichiro Oda / Shueisha, Toei Animation. Le wiki ne revendique aucun droit sur ces images.',
           'Le wiki est gratuit, sans publicité et sans don.',
         ],
       },
@@ -70,12 +70,12 @@ const CREDITS: Record<Locale, LegalNotice> = {
   en: {
     title: 'Image credits',
     lead:
-      'The images of One Piece belong to their authors. The wiki shows them small, to tell who or what a page is about.',
+      'The images of One Piece belong to their authors. The wiki shows them to tell who or what a page is about.',
     sections: [
       {
         title: 'Rights',
         lines: [
-          'One Piece © Eiichiro Oda / Shueisha, Toei Animation. None of these images is free of rights, and the wiki claims none of them.',
+          'One Piece © Eiichiro Oda / Shueisha, Toei Animation. The wiki claims no right on these images.',
           'The wiki is free, with no ads and no donations.',
         ],
       },
@@ -94,6 +94,15 @@ export function takedownNotice(locale: Locale): LegalNotice {
   return TAKEDOWN[locale];
 }
 
-export function creditsNotice(locale: Locale): LegalNotice {
-  return CREDITS[locale];
+/** While the switch is off, the page says so instead of describing images nobody sees. */
+const NO_IMAGE: Record<Locale, string> = {
+  fr: 'Aucune image de One Piece n’est affichée pour l’instant.',
+  en: 'No image of One Piece is shown for now.',
+};
+
+export function creditsNotice(locale: Locale, shown: boolean): LegalNotice {
+  const notice = CREDITS[locale];
+  return shown
+    ? notice
+    : { title: notice.title, lead: NO_IMAGE[locale], sections: notice.sections.slice(0, 1) };
 }

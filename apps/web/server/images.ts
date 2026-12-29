@@ -1,15 +1,16 @@
 /**
  * What pages show of the `image` entities (docs/IMAGES.md, ADR-152).
  * Every image goes through this module, so two rules hold everywhere:
- * the address of a picture leaves the server only for a reader who has
- * reached it, and one switch (`workImagesShown`) sends none at all.
+ * the address of a picture leaves the server only once its chapter is
+ * reached (at a page's first sight, for a reader who gave no position),
+ * and one switch (`workImagesShown`) sends none at all.
  */
 import type { ValidatedCatalogue } from '@onepiece-wiki/schema-engine';
 import { workImagesShown } from '../src/lib/images.ts';
 import * as db from './db.ts';
 import type { EntityRow, RelationRow } from './db.ts';
-import { isEdgeVisible, isEntityVisible } from './entry.ts';
-import { isSourceVisible, type ProgressCursor } from './progress.ts';
+import { entryOf, isEdgeVisible, isEntityVisible, isSensitiveValueOpen } from './entry.ts';
+import { axisPointOf, cursorActive, type ProgressCursor } from './progress.ts';
 import { lastRawValue, rawPropertyEntries, visibleRawEntries } from './values.ts';
 import type { EntityChip, Locale } from './views.ts';
 
@@ -45,22 +46,21 @@ export type PageImageView = ImageView & {
   readonly since: EntityChip | null;
   readonly attribution: string | null;
   readonly rightsHolder: string | null;
-  readonly license: string | null;
+  /** Where in the work it comes from: a cover, a still of the anime. */
+  readonly origin: string | null;
   readonly sourceUrl: string | null;
 };
 
-/** One line of the credits page: a source and a rights holder, with how many images they stand for. */
+/** One line of the credits page: a rights holder, and the site their images were taken from. */
 export type ImageCreditView = {
   readonly rightsHolder: string;
   readonly source: string | null;
-  readonly license: string | null;
-  readonly count: number;
 };
 
 type Depiction = {
   readonly image: EntityRow;
-  readonly edge: RelationRow;
   readonly view: ImageView;
+  readonly since: string;
 };
 
 /** An image has no page of its own: its credit is in the window of the pages it shows on. */
@@ -103,25 +103,50 @@ function imageView(
 }
 
 /**
+ * A reader who gave no position is shown a page as it first appears, so
+ * its image too: a later look in the list of everyone would tell a new
+ * reader the story. Null when nothing dates the page.
+ */
+function sightOf(id: string, cursor: ProgressCursor): ProgressCursor | null {
+  if (cursorActive(cursor)) return cursor;
+  const sight = axisPointOf(entryOf(id) ?? id);
+  return sight === null ? null : { manga: 0, anime: 0, [sight.axis]: sight.n };
+}
+
+/** The later of an image's two dates: both must be reached. */
+function laterOf(since: string, linkSince: string | null): string {
+  const own = axisPointOf(since);
+  const link = axisPointOf(linkSince);
+  return linkSince !== null && own?.axis === link?.axis && (link?.n ?? 0) > (own?.n ?? 0)
+    ? linkSince
+    : since;
+}
+
+/**
  * The images of an entity the reader may see, best first: the scope
  * steers the origin (live action or not), then the role ranks them.
  */
 function depictionsOf(
+  id: string,
   edges: readonly RelationRow[],
   cat: ValidatedCatalogue,
-  cursor: ProgressCursor,
+  reader: ProgressCursor,
   scope: string | null,
   locale: Locale,
   name: string,
 ): readonly Depiction[] {
-  if (!workImagesShown()) return [];
+  const cursor = workImagesShown() ? sightOf(id, reader) : null;
+  if (cursor === null) return [];
   const found: (Depiction & { readonly rank: number; })[] = [];
   for (const edge of edges) {
-    if (edge.relation_type !== DEPICTED_BY || !isSourceVisible(edge.since_source, cursor)) continue;
+    if (edge.relation_type !== DEPICTED_BY) continue;
+    // Dated by a volume or an SBS, an image waits for all it covers, like a sensitive value.
+    const linkSince = edge.since_source;
+    if (linkSince !== null && !isSensitiveValueOpen(linkSince, cursor)) continue;
     const image = db.getEntityById(edge.target_entity_id);
     if (image === null) continue;
     const since = textOf(image, 'spoiler_since');
-    if (since !== null && !isSourceVisible(since, cursor)) continue;
+    if (since === null || !isSensitiveValueOpen(since, cursor)) continue;
     const role = roleOf(edge);
     const view = imageView(image, cat, cursor, locale, name, role);
     if (view === null) continue;
@@ -129,12 +154,14 @@ function depictionsOf(
     const wrongScope = live !== (scope === LIVE_ACTION_SCOPE) ? 10 : 0;
     found.push({
       image,
-      edge,
       view,
+      since: laterOf(since, linkSince),
       rank: wrongScope + (role === null ? 5 : ROLE_PRIORITY[role] ?? 4),
     });
   }
-  return found.sort((a, b) => a.rank - b.rank);
+  // Of two portraits, the one of the later chapter is how the reader knows them now.
+  const at = (item: Depiction): number => axisPointOf(item.since)?.n ?? 0;
+  return found.sort((a, b) => a.rank - b.rank || at(b) - at(a));
 }
 
 function roleOf(edge: RelationRow): string | null {
@@ -144,6 +171,7 @@ function roleOf(edge: RelationRow): string | null {
 
 /** The image a card, a row or the top of a page shows; null draws the coloured tile. */
 export function resolveEntityImage(
+  id: string,
   edges: readonly RelationRow[],
   cat: ValidatedCatalogue,
   cursor: ProgressCursor,
@@ -151,7 +179,7 @@ export function resolveEntityImage(
   locale: Locale,
   name: string,
 ): ImageView | null {
-  return depictionsOf(edges, cat, cursor, scope, locale, name)[0]?.view ?? null;
+  return depictionsOf(id, edges, cat, cursor, scope, locale, name)[0]?.view ?? null;
 }
 
 type PageImagesInput = {
@@ -171,60 +199,57 @@ export function pageImages(input: PageImagesInput): readonly PageImageView[] {
   const { cat, cursor, scope, locale } = input;
   const out = new Map<string, PageImageView>();
   const add = (shows: EntityChip, depiction: Depiction): void => {
-    const { image, edge, view } = depiction;
+    const { image, view } = depiction;
     if (out.has(view.url) || out.size >= PAGE_IMAGES_MAX) return;
-    const since = edge.since_source ?? textOf(image, 'spoiler_since');
-    const license = textOf(image, 'license');
+    const origin = textOf(image, 'source_origin');
     out.set(view.url, {
       ...view,
       shows,
-      since: since === null ? null : input.chip(since),
+      since: input.chip(depiction.since),
       attribution: textOf(image, 'attribution'),
       rightsHolder: textOf(image, 'rights_holder'),
-      license: license === null ? null : licenseLabel(cat, license, locale),
+      origin: origin === null ? null : originLabel(cat, origin, locale),
       sourceUrl: textOf(image, 'source_url'),
     });
   };
-  const own = depictionsOf(input.page.edges, cat, cursor, scope, locale, input.page.chip.name);
+  const own = depictionsOf(
+    input.page.chip.id,
+    input.page.edges,
+    cat,
+    cursor,
+    scope,
+    locale,
+    input.page.chip.name,
+  );
   for (const depiction of own) add(input.page.chip, depiction);
   for (const chip of input.linked) {
     const row = db.getEntityById(chip.id);
     if (row === null || !isEntityVisible(row, cursor)) continue;
     const edges = db.listRelationsFrom(row.id).filter((edge) => isEdgeVisible(edge, cursor));
-    const first = depictionsOf(edges, cat, cursor, scope, locale, chip.name)[0];
+    const first = depictionsOf(row.id, edges, cat, cursor, scope, locale, chip.name)[0];
     if (first !== undefined) add(chip, first);
   }
   return [...out.values()];
 }
 
-function licenseLabel(cat: ValidatedCatalogue, license: string, locale: Locale): string {
-  const labels = cat.vocabularies.get('image-licenses')?.values[license]?.labels;
-  return labels?.[locale] ?? labels?.['en'] ?? license;
+function originLabel(cat: ValidatedCatalogue, origin: string, locale: Locale): string {
+  const labels = cat.vocabularies.get('source-origins')?.values[origin]?.labels;
+  return labels?.[locale] ?? labels?.['en'] ?? origin;
 }
 
 function siteOf(url: string | null): string | null {
   return url !== null && URL.canParse(url) ? new URL(url).hostname.replace(/^www\./, '') : null;
 }
 
-/** Counted over the whole base: how many images a source gave tells nothing of the story. */
-export function buildImageCredits(
-  cat: ValidatedCatalogue,
-  locale: Locale,
-): readonly ImageCreditView[] {
+/** Read over the whole base, and never counted: a number would tell how much is still to come. */
+export function buildImageCredits(): readonly ImageCreditView[] {
   if (!workImagesShown()) return [];
   const lines = new Map<string, ImageCreditView>();
   for (const image of db.listEntitiesByType(IMAGE_TYPE)) {
-    const rightsHolder = textOf(image, 'rights_holder') ?? textOf(image, 'attribution');
+    const rightsHolder = textOf(image, 'rights_holder');
     if (rightsHolder === null) continue;
     const source = siteOf(textOf(image, 'source_url'));
-    const license = textOf(image, 'license');
-    const key = JSON.stringify([rightsHolder, source, license]);
-    lines.set(key, {
-      rightsHolder,
-      source,
-      license: license === null ? null : licenseLabel(cat, license, locale),
-      count: (lines.get(key)?.count ?? 0) + 1,
-    });
+    lines.set(JSON.stringify([rightsHolder, source]), { rightsHolder, source });
   }
-  return [...lines.values()].sort((a, b) => b.count - a.count);
+  return [...lines.values()].sort((a, b) => a.rightsHolder.localeCompare(b.rightsHolder));
 }

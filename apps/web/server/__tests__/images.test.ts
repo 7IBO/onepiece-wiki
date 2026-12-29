@@ -1,5 +1,5 @@
 /** What leaves the server of an image, read on the real artifact: nothing early, nothing once switched off. */
-import { afterEach, beforeEach, describe, expect, test } from 'bun:test';
+import { afterEach, beforeEach, describe, expect, spyOn, test } from 'bun:test';
 import { existsSync } from 'node:fs';
 import { resolve } from 'node:path';
 import type { ProgressCursor } from '../progress.ts';
@@ -49,11 +49,10 @@ describe.skipIf(!existsSync(DB_PATH))('images (real artifact)', () => {
     process.env['WORK_IMAGES'] = 'off';
     const { buildTypeListView } = await import('../views.ts');
     const { buildImageCredits } = await import('../images.ts');
-    const { getCatalogue } = await import('../catalogue.ts');
     const sent = JSON.stringify([
       await page('character', 'monkey-d-luffy', cursor(1100)),
       await buildTypeListView('characters', 'en', cursor(1100)),
-      buildImageCredits(await getCatalogue(), 'en'),
+      buildImageCredits(),
     ]);
     expect(sent).not.toContain(LUFFY);
     expect(sent).not.toContain(GROUP);
@@ -65,10 +64,41 @@ describe.skipIf(!existsSync(DB_PATH))('images (real artifact)', () => {
     expect(await buildTypeListView('images', 'en')).toBeNull();
   });
 
-  test('the credits name the rights holder and count the images', async () => {
-    const { buildImageCredits } = await import('../images.ts');
+  test('a reader without a position gets no image later than the first sight of a page', async () => {
+    const { buildTypeListView } = await import('../views.ts');
+    const list = JSON.stringify(await buildTypeListView('crews', 'en'));
+    expect(list).not.toContain(GROUP);
+    expect(JSON.stringify(await buildTypeListView('crews', 'en', cursor(96)))).toContain(GROUP);
+    expect(JSON.stringify(await buildTypeListView('characters', 'en'))).toContain(LUFFY);
+  });
+
+  test('dated by a volume, an image waits for its last chapter; undated, it is never sent', async () => {
+    const { resolveEntityImage } = await import('../images.ts');
     const { getCatalogue } = await import('../catalogue.ts');
-    const credits = buildImageCredits(await getCatalogue(), 'fr');
-    expect(credits.every((credit) => credit.rightsHolder !== '' && credit.count > 0)).toBe(true);
+    const db = await import('../db.ts');
+    const cat = await getCatalogue();
+    const image = db.getEntityById(`image:${GROUP}`)!;
+    const at = (since: string | null, manga: number): boolean => {
+      const properties = { ...(image.data['properties'] as Record<string, unknown>) };
+      if (since === null) delete properties['spoiler_since'];
+      else properties['spoiler_since'] = { value: since };
+      const row = { ...image, data: { ...image.data, properties } };
+      const spy = spyOn(db, 'getEntityById').mockReturnValue(row);
+      const edges = db.listRelationsFrom('crew:straw-hat-pirates');
+      const found = resolveEntityImage(
+        'crew:straw-hat-pirates',
+        edges,
+        cat,
+        cursor(manga),
+        null,
+        'en',
+        'x',
+      );
+      spy.mockRestore();
+      return found !== null;
+    };
+    expect(at('volume:103', 1044)).toBe(false);
+    expect(at('volume:103', 1100)).toBe(true);
+    expect(at(null, 1100)).toBe(false);
   });
 });

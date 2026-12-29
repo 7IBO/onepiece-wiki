@@ -9177,7 +9177,11 @@ income, and one switch that takes everything down.
 - The page takes the hue of its image (`image_hue`), over the hue of its
   slug (ADR-149), so that both agree.
 - An image has no page: its address would hold a file and a credit, and
-  nothing to read. `public_listing: false` hides the type.
+  nothing to read. `public_listing: false` hides the type from the menus,
+  `hasPublicPage` closes its address.
+- A reader without a position sees only the image of a page's first
+  sight. A volume's cover, dated by its last chapter, waits for a
+  position, like its title.
 - `/credits` and `/takedown` go online before the first image, with the
   switch off. The build guard of ADR-107 (rights holder, source, no
   `unverified-external`) comes with the first images, which replace the

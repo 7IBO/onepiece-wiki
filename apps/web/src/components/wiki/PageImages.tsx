@@ -6,14 +6,20 @@
  */
 import { Dialog } from '@base-ui/react/dialog';
 import Link from 'next/link';
-import { type ReactElement, type ReactNode, useState } from 'react';
+import { type ReactElement, type ReactNode, useRef, useState } from 'react';
 import type { PageImageView } from '../../../server/images';
 import { type Locale, t, tf } from '../../lib/chrome';
 import { hueStyle, pageHue } from '../../lib/hue';
 import { hrefOf, refLabel } from '../../lib/refs';
 import { ChevronIcon, CloseIcon } from '../site/icons';
+import { WorkImage } from './WorkImage';
 
-type Props = { readonly images: readonly PageImageView[]; readonly locale: Locale; };
+type Props = {
+  readonly images: readonly PageImageView[];
+  /** The page they are on: its own images need no link to it. */
+  readonly pageId: string;
+  readonly locale: Locale;
+};
 
 function Fact({ label, children }: {
   readonly label: string;
@@ -32,7 +38,10 @@ function siteName(url: string): string {
   return URL.canParse(url) ? new URL(url).hostname.replace(/^www\./, '') : url;
 }
 
-export function PageImages({ images, locale }: Props): ReactElement | null {
+export function PageImages({ images: sent, pageId, locale }: Props): ReactElement | null {
+  const [missing, setMissing] = useState<ReadonlySet<string>>(new Set());
+  const close = useRef<HTMLButtonElement>(null);
+  const images = sent.filter((item) => !missing.has(item.url));
   const [at, setAt] = useState<number | null>(null);
   const [last, setLast] = useState(0);
   if (images.length === 0) return null;
@@ -53,15 +62,17 @@ export function PageImages({ images, locale }: Props): ReactElement | null {
         {images.map((item, index) => (
           <li key={item.url}>
             <button type='button' onClick={() => open(index)}>
-              <img
+              <WorkImage
+                className={item.role === 'cover' ? 'whole' : undefined}
                 src={item.url}
-                alt={item.alt}
+                alt=''
+                onMissing={() => setMissing((urls) => new Set(urls).add(item.url))}
                 loading='lazy'
                 decoding='async'
                 width={150}
                 height={150}
               />
-              <span>{item.shows.name}</span>
+              <span>{item.alt}</span>
               {item.since === null
                 ? null
                 : (
@@ -78,6 +89,7 @@ export function PageImages({ images, locale }: Props): ReactElement | null {
           <Dialog.Backdrop className='scrim' />
           <Dialog.Popup
             className='viewer'
+            initialFocus={close}
             onKeyDown={(event) => {
               if (event.key === 'ArrowLeft') open(last - 1);
               if (event.key === 'ArrowRight') open(last + 1);
@@ -87,7 +99,7 @@ export function PageImages({ images, locale }: Props): ReactElement | null {
               className='pic hue'
               style={hueStyle(pageHue(image.shows.type, image.shows.slug, image.hue))}
             >
-              <img key={image.url} src={image.url} alt={image.alt} decoding='async' />
+              <img key={image.url} src={image.url} alt='' decoding='async' />
               {images.length === 1 ? null : (
                 <>
                   <button
@@ -111,8 +123,8 @@ export function PageImages({ images, locale }: Props): ReactElement | null {
             </div>
             <div className='inf'>
               <div className='top'>
-                <Dialog.Title className='h3'>{image.shows.name}</Dialog.Title>
-                <Dialog.Close className='ibtn' aria-label={t(locale, 'close')}>
+                <Dialog.Title className='h3' aria-live='polite'>{image.alt}</Dialog.Title>
+                <Dialog.Close ref={close} className='ibtn' aria-label={t(locale, 'close')}>
                   <CloseIcon />
                 </Dialog.Close>
               </div>
@@ -123,9 +135,9 @@ export function PageImages({ images, locale }: Props): ReactElement | null {
                   </Fact>
                 )}
                 {rights === null ? null : <Fact label={t(locale, 'imageRights')}>{rights}</Fact>}
-                {image.license === null
+                {image.origin === null
                   ? null
-                  : <Fact label={t(locale, 'imageKind')}>{image.license}</Fact>}
+                  : <Fact label={t(locale, 'imageKind')}>{image.origin}</Fact>}
                 {image.sourceUrl === null ? null : (
                   <Fact label={t(locale, 'imageSource')}>
                     <a href={image.sourceUrl} rel='noreferrer nofollow'>
@@ -133,15 +145,17 @@ export function PageImages({ images, locale }: Props): ReactElement | null {
                     </a>
                   </Fact>
                 )}
-                <Fact label={t(locale, 'imagePage')}>
-                  <Link href={hrefOf(image.shows)} onClick={() => setAt(null)}>
-                    {image.shows.name}
-                  </Link>
-                </Fact>
+                {image.shows.id === pageId ? null : (
+                  <Fact label={t(locale, 'imagePage')}>
+                    <Link href={hrefOf(image.shows)}>{image.shows.name}</Link>
+                  </Fact>
+                )}
               </dl>
               <p className='end'>
-                <span aria-live='polite'>
-                  {tf(locale, 'imageCount', { n: last + 1, total: images.length })}
+                <span>
+                  {images.length === 1
+                    ? null
+                    : tf(locale, 'imageCount', { n: last + 1, total: images.length })}
                 </span>
                 <Link href='/takedown'>{t(locale, 'imageTakedown')}</Link>
               </p>

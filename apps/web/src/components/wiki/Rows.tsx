@@ -10,6 +10,7 @@ import type { SourceItemView } from '../../../server/views';
 import { runsOf } from '../../lib/number-runs';
 import { hrefOf } from '../../lib/refs';
 import { NumberGrid } from './NumberGrid';
+import { WorkImage } from './WorkImage';
 
 type RowProps = {
   readonly href: string;
@@ -29,8 +30,15 @@ export function Row(
   return (
     <div className={classes}>
       {image === null ? null : (
-        <span className='th'>
-          <img src={image.url} alt='' loading='lazy' decoding='async' width={44} height={44} />
+        <span className={image.role === 'cover' ? 'th whole' : 'th'}>
+          <WorkImage
+            src={image.url}
+            alt=''
+            loading='lazy'
+            decoding='async'
+            width={44}
+            height={44}
+          />
         </span>
       )}
       <span className='n'>

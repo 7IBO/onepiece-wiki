@@ -115,9 +115,13 @@ small, at most 640 px wide.
   and its fruit, 24 at most. A click opens the window: what it shows,
   since when, its credit, its rights holder, its source, and the link to
   `/takedown`.
-- `/credits` counts the images by rights holder and source;
+- `/credits` names the rights holders and the sites, with no count;
   `/takedown` says how to have one removed, within 48 hours.
-- An `image` has no page, no list and no place in the search.
+- An `image` has no page, no list and no place in the search
+  (`public_listing: false` for the menus, `hasPublicPage` for its address).
+- A file that no longer answers leaves the coloured tile, never a broken
+  icon.
+- Covers are shown whole; portraits are cropped from the top.
 
 **The switch.** `apps/web/src/lib/images.ts` is the only place that
 decides. Off, the server sends no image and no address of one. Its
@@ -281,9 +285,10 @@ won't collapse "looks similar enough."
 
 ## Captions and accessibility
 
-- **`alt_text_key`** is required on every image. The localised string
-  it points to is the screen-reader description. It is _not_ the
-  caption.
+- **`alt_text_key`** is needed when the image shows more than its page
+  says (a group, a scene). Without it the description is the page's name
+  at the reader's position, which a fixed text could not follow. It is
+  _not_ the caption.
 - **`caption_key`** is optional and historisable. The caption that
   appears under the image in prose context. Treated like any other
   localisable property: the key resolves through the standard i18n

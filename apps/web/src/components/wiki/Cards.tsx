@@ -10,6 +10,7 @@ import type { ImageView } from '../../../server/images';
 import { sectionGlyph } from '../../lib/featured';
 import { hueStyle, pageHue } from '../../lib/hue';
 import { largeName, letterCount } from '../../lib/native-name';
+import { WorkImage } from './WorkImage';
 
 type CardProps = {
   readonly href: string;
@@ -32,8 +33,15 @@ export function Card(
       href={href}
     >
       {image === null ? null : (
-        <span className='im'>
-          <img src={image.url} alt='' loading='lazy' decoding='async' width={220} height={190} />
+        <span className={image.role === 'cover' ? 'im whole' : 'im'}>
+          <WorkImage
+            src={image.url}
+            alt=''
+            loading='lazy'
+            decoding='async'
+            width={220}
+            height={190}
+          />
         </span>
       )}
       <span className='tx'>

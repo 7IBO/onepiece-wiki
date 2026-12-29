@@ -166,8 +166,12 @@ Semantics (v1):
    missing. Any other undated value (a name, a birthday, a release
    date) tells nothing of the story and shows (`isValueOpen`,
    `server/values.ts`).
-6. Images: an image whose `spoiler_since` is beyond the cursor is not
-   rendered (alt slot hidden entirely).
+6. Images: an image whose `spoiler_since` or link date is beyond the
+   cursor is not sent, nor is one without a date. Dated by a volume or
+   an SBS, it waits for all that source covers, like a sensitive value.
+   A reader with no position gets, in the lists too, only an image from
+   the page's first sight: a later look in the list of everyone would
+   tell them the story.
 7. **Names are gated like values.** See § Display names below: the one
    rule that used to have an exception, and no longer does.
 8. **A volume's title waits for its last chapter** (`isTitleOpen`,
@@ -290,6 +294,8 @@ Effect on an entity page (v1 = images + flagged values):
 | `/{segment}/{slug}/{tab}` | one tab of it                                                                                                                                                                                           |
 | `/search?q=`              | search results                                                                                                                                                                                          |
 | `/chronology?axis=`       | every arc on the axis followed, up to the position (`server/chronology.ts`)                                                                                                                             |
+| `/credits`                | who holds the rights of the images and where they were taken, no count (`src/lib/image-notices.ts`)                                                                                                     |
+| `/takedown`               | how to have an image removed                                                                                                                                                                            |
 | `/legal`                  | the legal notice (`src/lib/legal.ts`)                                                                                                                                                                   |
 | `/design`                 | the design system at full size, `noindex`, linked from nowhere (`docs/design-system.md`)                                                                                                                |
 
@@ -410,7 +416,8 @@ detail (source, since, until, why) opens on hover or tap
 
 **Sections**: the menu and the footer group the types by their schema's
 `ui_hint.group`: « Univers », « Histoire » (sources, narrative,
-events) and « Le wiki » (meta, then the legal notice), with the
+events) and « Le wiki » (meta, then the image credits, the removal of an
+image and the legal notice), with the
 language switch beside them. The labels are the schema's
 `plural_labels` (`docs/SCHEMA_SPEC.md`).
 
