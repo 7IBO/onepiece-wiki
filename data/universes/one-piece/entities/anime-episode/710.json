@@ -31,6 +31,10 @@
     {
       "type": "features",
       "target": "character:qing-jiao-chin-jao"
+    },
+    {
+      "type": "features",
+      "target": "character:roronoa-zoro"
     }
   ],
   "slug_history": [

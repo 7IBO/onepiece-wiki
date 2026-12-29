@@ -50,6 +50,25 @@
     {
       "type": "features",
       "target": "character:akudai-kanzaburo"
+    },
+    {
+      "type": "features",
+      "target": "character:nami"
+    },
+    {
+      "type": "features",
+      "target": "character:usopp"
+    },
+    {
+      "type": "features",
+      "target": "character:sanji"
+    },
+    {
+      "type": "features",
+      "target": "character:tony-tony-chopper",
+      "qualifiers": {
+        "appearance_type": "cover_story"
+      }
     }
   ],
   "slug_history": [

@@ -41,6 +41,24 @@
       "qualifiers": {
         "appearance_type": "cover_story"
       }
+    },
+    {
+      "type": "features",
+      "target": "character:sanji"
+    },
+    {
+      "type": "features",
+      "target": "character:franky",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:jinbe",
+      "qualifiers": {
+        "appearance_type": "cover_story"
+      }
     }
   ],
   "slug_history": [

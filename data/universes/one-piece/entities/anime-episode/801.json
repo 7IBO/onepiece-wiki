@@ -27,6 +27,10 @@
     {
       "type": "features",
       "target": "character:cosette"
+    },
+    {
+      "type": "features",
+      "target": "character:sanji"
     }
   ],
   "slug_history": [

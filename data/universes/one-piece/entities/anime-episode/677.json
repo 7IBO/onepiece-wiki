@@ -71,6 +71,26 @@
     {
       "type": "features",
       "target": "character:bobomba"
+    },
+    {
+      "type": "features",
+      "target": "character:usopp"
+    },
+    {
+      "type": "features",
+      "target": "character:nico-robin"
+    },
+    {
+      "type": "features",
+      "target": "character:franky"
+    },
+    {
+      "type": "features",
+      "target": "character:sabo"
+    },
+    {
+      "type": "features",
+      "target": "character:roronoa-zoro"
     }
   ],
   "slug_history": [

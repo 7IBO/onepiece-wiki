@@ -50,6 +50,24 @@
     {
       "type": "features",
       "target": "character:bellamy"
+    },
+    {
+      "type": "features",
+      "target": "character:roronoa-zoro"
+    },
+    {
+      "type": "features",
+      "target": "character:usopp",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:jinbe",
+      "qualifiers": {
+        "appearance_type": "cover_story"
+      }
     }
   ],
   "slug_history": [

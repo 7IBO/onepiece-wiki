@@ -38,6 +38,25 @@
     {
       "type": "features",
       "target": "character:daz-bonez"
+    },
+    {
+      "type": "features",
+      "target": "character:roronoa-zoro"
+    },
+    {
+      "type": "features",
+      "target": "character:nami"
+    },
+    {
+      "type": "features",
+      "target": "character:usopp",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:nico-robin"
     }
   ],
   "slug_history": [

@@ -46,6 +46,33 @@
     {
       "type": "features",
       "target": "character:qing-jiao-chin-jao"
+    },
+    {
+      "type": "features",
+      "target": "character:roronoa-zoro"
+    },
+    {
+      "type": "features",
+      "target": "character:usopp"
+    },
+    {
+      "type": "features",
+      "target": "character:nico-robin"
+    },
+    {
+      "type": "features",
+      "target": "character:franky"
+    },
+    {
+      "type": "features",
+      "target": "character:jinbe",
+      "qualifiers": {
+        "appearance_type": "cover_story"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:sabo"
     }
   ],
   "slug_history": [

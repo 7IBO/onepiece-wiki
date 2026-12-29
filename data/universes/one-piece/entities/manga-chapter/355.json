@@ -30,6 +30,24 @@
     {
       "type": "adapted-by",
       "target": "anime-episode:249"
+    },
+    {
+      "type": "features",
+      "target": "character:usopp",
+      "qualifiers": {
+        "appearance_type": "cover_story"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:nico-robin",
+      "qualifiers": {
+        "appearance_type": "wanted_poster"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:franky"
     }
   ],
   "slug_history": [

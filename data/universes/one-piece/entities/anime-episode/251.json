@@ -27,6 +27,30 @@
     {
       "type": "features",
       "target": "character:corgy"
+    },
+    {
+      "type": "features",
+      "target": "character:franky"
+    },
+    {
+      "type": "features",
+      "target": "character:usopp"
+    },
+    {
+      "type": "features",
+      "target": "character:nami"
+    },
+    {
+      "type": "features",
+      "target": "character:tony-tony-chopper"
+    },
+    {
+      "type": "features",
+      "target": "character:nico-robin"
+    },
+    {
+      "type": "features",
+      "target": "character:sanji"
     }
   ],
   "slug_history": [

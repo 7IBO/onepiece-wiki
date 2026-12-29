@@ -43,6 +43,26 @@
     {
       "type": "features",
       "target": "character:choo"
+    },
+    {
+      "type": "features",
+      "target": "character:jinbe"
+    },
+    {
+      "type": "features",
+      "target": "character:tony-tony-chopper"
+    },
+    {
+      "type": "features",
+      "target": "character:nami"
+    },
+    {
+      "type": "features",
+      "target": "character:sanji"
+    },
+    {
+      "type": "features",
+      "target": "character:franky"
     }
   ],
   "slug_history": [

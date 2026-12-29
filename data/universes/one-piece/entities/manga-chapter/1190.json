@@ -34,6 +34,18 @@
     {
       "type": "features",
       "target": "character:crocus"
+    },
+    {
+      "type": "features",
+      "target": "character:nami"
+    },
+    {
+      "type": "features",
+      "target": "character:usopp"
+    },
+    {
+      "type": "features",
+      "target": "character:shanks"
     }
   ],
   "slug_history": [

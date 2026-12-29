@@ -53,6 +53,61 @@
     {
       "type": "features",
       "target": "character:carrot"
+    },
+    {
+      "type": "features",
+      "target": "character:jinbe"
+    },
+    {
+      "type": "features",
+      "target": "character:portgas-d-ace",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:tony-tony-chopper"
+    },
+    {
+      "type": "features",
+      "target": "character:brook"
+    },
+    {
+      "type": "features",
+      "target": "character:nami"
+    },
+    {
+      "type": "features",
+      "target": "character:roronoa-zoro",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:usopp",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:franky",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:nico-robin",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:sanji"
     }
   ],
   "slug_history": [

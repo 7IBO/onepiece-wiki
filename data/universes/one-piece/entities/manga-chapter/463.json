@@ -46,6 +46,14 @@
     {
       "type": "features",
       "target": "character:absalom"
+    },
+    {
+      "type": "features",
+      "target": "character:nami"
+    },
+    {
+      "type": "features",
+      "target": "character:sanji"
     }
   ],
   "slug_history": [

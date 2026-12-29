@@ -46,6 +46,13 @@
     {
       "type": "features",
       "target": "character:bogard"
+    },
+    {
+      "type": "features",
+      "target": "character:portgas-d-ace",
+      "qualifiers": {
+        "appearance_type": "cover_story"
+      }
     }
   ],
   "slug_history": [

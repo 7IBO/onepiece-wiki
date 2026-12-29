@@ -39,6 +39,32 @@
     {
       "type": "features",
       "target": "character:atmos"
+    },
+    {
+      "type": "features",
+      "target": "character:portgas-d-ace"
+    },
+    {
+      "type": "features",
+      "target": "character:buggy"
+    },
+    {
+      "type": "features",
+      "target": "character:jinbe"
+    },
+    {
+      "type": "features",
+      "target": "character:nami",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:tony-tony-chopper",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
     }
   ],
   "slug_history": [

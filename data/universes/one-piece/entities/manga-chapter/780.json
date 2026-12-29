@@ -42,6 +42,14 @@
     {
       "type": "features",
       "target": "character:bellamy"
+    },
+    {
+      "type": "features",
+      "target": "character:roronoa-zoro"
+    },
+    {
+      "type": "features",
+      "target": "character:usopp"
     }
   ],
   "slug_history": [

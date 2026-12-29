@@ -19,10 +19,16 @@
       }
     ],
     "bounty": [
-      { "value": 4048900000, "since": "manga-chapter:1053" }
+      {
+        "value": 4048900000,
+        "since": "manga-chapter:957"
+      }
     ],
     "status": [
-      { "value": "alive", "since": "manga-chapter:1" }
+      {
+        "value": "alive",
+        "since": "manga-chapter:1"
+      }
     ]
   },
   "relations": []

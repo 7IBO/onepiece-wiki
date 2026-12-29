@@ -34,6 +34,10 @@
     {
       "type": "features",
       "target": "character:chaka"
+    },
+    {
+      "type": "features",
+      "target": "character:nico-robin"
     }
   ],
   "slug_history": [

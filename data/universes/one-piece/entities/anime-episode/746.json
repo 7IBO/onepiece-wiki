@@ -93,6 +93,40 @@
     {
       "type": "features",
       "target": "character:bill"
+    },
+    {
+      "type": "features",
+      "target": "character:franky"
+    },
+    {
+      "type": "features",
+      "target": "character:nico-robin"
+    },
+    {
+      "type": "features",
+      "target": "character:roronoa-zoro"
+    },
+    {
+      "type": "features",
+      "target": "character:usopp"
+    },
+    {
+      "type": "features",
+      "target": "character:shanks",
+      "qualifiers": {
+        "appearance_type": "silhouette"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:buggy",
+      "qualifiers": {
+        "appearance_type": "silhouette"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:sabo"
     }
   ],
   "slug_history": [

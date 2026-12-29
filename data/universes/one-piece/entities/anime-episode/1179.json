@@ -1,0 +1,68 @@
+{
+  "id": "anime-episode:1179",
+  "type": "anime-episode",
+  "schema_version": 1,
+  "slug": "1179",
+  "properties": {
+    "number": {
+      "value": 1179
+    },
+    "title_key": {
+      "value_key": "anime-episode.1179.title"
+    }
+  },
+  "relations": [
+    {
+      "type": "part-of-arc",
+      "target": "arc:elbaph"
+    },
+    {
+      "type": "features",
+      "target": "character:nico-robin"
+    },
+    {
+      "type": "features",
+      "target": "character:brook"
+    },
+    {
+      "type": "features",
+      "target": "character:jinbe"
+    },
+    {
+      "type": "features",
+      "target": "character:usopp"
+    },
+    {
+      "type": "features",
+      "target": "character:nami"
+    },
+    {
+      "type": "features",
+      "target": "character:tony-tony-chopper"
+    },
+    {
+      "type": "features",
+      "target": "character:bjorn"
+    },
+    {
+      "type": "features",
+      "target": "character:bent"
+    },
+    {
+      "type": "features",
+      "target": "character:collun"
+    },
+    {
+      "type": "features",
+      "target": "character:blade"
+    },
+    {
+      "type": "features",
+      "target": "character:ange"
+    },
+    {
+      "type": "features",
+      "target": "character:brogy"
+    }
+  ]
+}

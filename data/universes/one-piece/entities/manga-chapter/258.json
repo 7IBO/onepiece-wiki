@@ -46,6 +46,18 @@
     {
       "type": "features",
       "target": "character:braham"
+    },
+    {
+      "type": "features",
+      "target": "character:roronoa-zoro"
+    },
+    {
+      "type": "features",
+      "target": "character:tony-tony-chopper"
+    },
+    {
+      "type": "features",
+      "target": "character:nico-robin"
     }
   ],
   "slug_history": [

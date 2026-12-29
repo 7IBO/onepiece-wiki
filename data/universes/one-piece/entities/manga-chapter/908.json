@@ -70,6 +70,10 @@
     {
       "type": "features",
       "target": "character:couran"
+    },
+    {
+      "type": "features",
+      "target": "character:sabo"
     }
   ],
   "slug_history": [

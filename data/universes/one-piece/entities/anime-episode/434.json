@@ -31,6 +31,10 @@
     {
       "type": "features",
       "target": "character:borsalino"
+    },
+    {
+      "type": "features",
+      "target": "character:buggy"
     }
   ],
   "slug_history": [

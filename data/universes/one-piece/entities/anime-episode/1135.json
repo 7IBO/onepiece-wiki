@@ -27,6 +27,10 @@
     {
       "type": "features",
       "target": "character:alpha"
+    },
+    {
+      "type": "features",
+      "target": "character:sabo"
     }
   ],
   "slug_history": [

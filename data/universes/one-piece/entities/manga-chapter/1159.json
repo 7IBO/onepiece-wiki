@@ -30,6 +30,10 @@
     {
       "type": "features",
       "target": "character:buckingham-stussy"
+    },
+    {
+      "type": "features",
+      "target": "character:shanks"
     }
   ],
   "slug_history": [

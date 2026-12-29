@@ -78,6 +78,22 @@
     {
       "type": "features",
       "target": "character:choco-police-chocopolice"
+    },
+    {
+      "type": "features",
+      "target": "character:nami"
+    },
+    {
+      "type": "features",
+      "target": "character:sanji"
+    },
+    {
+      "type": "features",
+      "target": "character:brook"
+    },
+    {
+      "type": "features",
+      "target": "character:jinbe"
     }
   ],
   "slug_history": [

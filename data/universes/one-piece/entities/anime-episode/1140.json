@@ -27,6 +27,14 @@
     {
       "type": "features",
       "target": "character:brogy"
+    },
+    {
+      "type": "features",
+      "target": "character:franky"
+    },
+    {
+      "type": "features",
+      "target": "character:sanji"
     }
   ],
   "slug_history": [

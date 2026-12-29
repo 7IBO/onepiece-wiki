@@ -27,6 +27,10 @@
     {
       "type": "features",
       "target": "character:den"
+    },
+    {
+      "type": "features",
+      "target": "character:jinbe"
     }
   ],
   "slug_history": [

@@ -42,6 +42,14 @@
     {
       "type": "features",
       "target": "character:bentham"
+    },
+    {
+      "type": "features",
+      "target": "character:franky"
+    },
+    {
+      "type": "features",
+      "target": "character:buggy"
     }
   ],
   "slug_history": [

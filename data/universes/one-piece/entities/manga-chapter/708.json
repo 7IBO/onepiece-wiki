@@ -80,6 +80,13 @@
     {
       "type": "features",
       "target": "character:abdullah"
+    },
+    {
+      "type": "features",
+      "target": "character:franky",
+      "qualifiers": {
+        "appearance_type": "mentioned"
+      }
     }
   ],
   "slug_history": [

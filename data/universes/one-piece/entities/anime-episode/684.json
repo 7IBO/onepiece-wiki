@@ -35,6 +35,10 @@
     {
       "type": "features",
       "target": "character:abdullah"
+    },
+    {
+      "type": "features",
+      "target": "character:roronoa-zoro"
     }
   ],
   "slug_history": [

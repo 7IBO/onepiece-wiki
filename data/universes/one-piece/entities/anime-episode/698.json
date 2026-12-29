@@ -46,6 +46,14 @@
     {
       "type": "features",
       "target": "character:baby-5"
+    },
+    {
+      "type": "features",
+      "target": "character:nico-robin"
+    },
+    {
+      "type": "features",
+      "target": "character:franky"
     }
   ],
   "slug_history": [

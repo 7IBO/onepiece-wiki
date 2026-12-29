@@ -30,6 +30,7 @@ import type { FandomRegistry } from './registry.ts';
 import { buildTitleIndex, detectEntityLinks, normalizeTitle } from './registry.ts';
 import { mapSaga } from './saga.ts';
 import { mapShip } from './ship.ts';
+import { fetchWithInfobox } from './tabs-top.ts';
 import { mapVolume } from './volume.ts';
 import { mapWeapon } from './weapon.ts';
 import { findTemplate, parseRedirect, parseTemplates } from './wikitext.ts';
@@ -241,7 +242,7 @@ export async function crawl(
     let page: ParsedPage;
     try {
       // eslint-disable-next-line no-await-in-loop
-      page = await client.fetchParse(title);
+      page = await fetchWithInfobox(client, title);
     } catch (err) {
       failures.push({ page: title, reason: err instanceof Error ? err.message : String(err) });
       continue;
@@ -254,7 +255,7 @@ export async function crawl(
       redirectedFrom = page.title;
       try {
         // eslint-disable-next-line no-await-in-loop
-        page = await client.fetchParse(target);
+        page = await fetchWithInfobox(client, target);
       } catch (err) {
         failures.push({ page: target, reason: err instanceof Error ? err.message : String(err) });
         continue;

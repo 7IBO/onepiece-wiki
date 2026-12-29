@@ -42,6 +42,14 @@
     {
       "type": "features",
       "target": "character:arlong"
+    },
+    {
+      "type": "features",
+      "target": "character:roronoa-zoro"
+    },
+    {
+      "type": "features",
+      "target": "character:sanji"
     }
   ],
   "slug_history": [

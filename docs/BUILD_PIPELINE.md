@@ -168,7 +168,8 @@ the resolved translations and emits three tables plus an FTS5 index
 doc gets a row in `search_gates` for each numeric progression anchor
 that gates it: the entity's own id when it is a numbered source
 (`manga-chapter:1044`), its `first_appearance_source`, and the entry's
-own `since`. Per source type only the LATEST ordinal survives: a doc
+own `since` (for the slug, the `since` of the canonical name it
+spells). Per source type only the LATEST ordinal survives: a doc
 is visible only once the reader has passed every one of its anchors.
 The builder does not know which source types are cursor axes; it emits
 every numeric anchor and the reader app (a presentation binding,

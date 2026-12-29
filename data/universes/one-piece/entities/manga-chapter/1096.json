@@ -42,6 +42,13 @@
     {
       "type": "features",
       "target": "character:bogard"
+    },
+    {
+      "type": "features",
+      "target": "character:roronoa-zoro",
+      "qualifiers": {
+        "appearance_type": "cover_story"
+      }
     }
   ],
   "slug_history": [

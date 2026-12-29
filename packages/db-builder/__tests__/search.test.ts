@@ -182,6 +182,27 @@ describe('buildSearchRows — spoiler gates', () => {
     expect(gatesOf(slug?.doc_id ?? -1)).toEqual([{ source_type: 'manga-chapter', ordinal: 1 }]);
   });
 
+  it('gates the slug by the name it spells, not by the first appearance alone', () => {
+    const renamed = buildSearchRows(
+      [entityRow({
+        slug: 'nico-robin',
+        first_appearance_source: 'manga-chapter:114',
+        data: {
+          canonical_name_key: 'robin.name',
+          properties: {
+            name: [
+              { value_key: 'robin.alias', since: 'manga-chapter:114' },
+              { value_key: 'robin.name', since: 'manga-chapter:177' },
+            ],
+          },
+        },
+      })],
+      TRANSLATIONS,
+      catalogue,
+    );
+    expect(renamed.gates).toEqual([{ doc_id: 1, source_type: 'manga-chapter', ordinal: 177 }]);
+  });
+
   it("gates a value by the LATER of the entity's anchor and its own `since`", () => {
     const epithet = docs.find((d) => d.field === 'epithet');
     // The entity exists from chapter 1, the epithet only from 900.

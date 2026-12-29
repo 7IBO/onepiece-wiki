@@ -91,7 +91,11 @@ export function pageLinks(view: EntityView): readonly PageLinkGroup[] {
   }
   const own: PageLinkGroup[] = [];
   for (const group of view.relations) {
+    // Two links to one page, « brother » then « sworn brother »: the later one stands.
     const items = group.items
+      .filter((item, at, all) =>
+        !all.slice(at + 1).some((next) => next.target.id === item.target.id)
+      )
       .filter((item) => !isHolding(group.key) || !eaten.has(item.target.id))
       .map(fromItem);
     if (items.length === 0) continue;

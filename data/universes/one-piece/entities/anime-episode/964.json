@@ -23,6 +23,14 @@
     {
       "type": "features",
       "target": "character:andre"
+    },
+    {
+      "type": "features",
+      "target": "character:shanks"
+    },
+    {
+      "type": "features",
+      "target": "character:buggy"
     }
   ],
   "slug_history": [

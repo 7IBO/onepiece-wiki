@@ -26,6 +26,10 @@
     {
       "type": "part-of-volume",
       "target": "volume:114"
+    },
+    {
+      "type": "features",
+      "target": "character:shanks"
     }
   ],
   "slug_history": [

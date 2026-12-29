@@ -1,0 +1,69 @@
+{
+  "id": "character:jinbe",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "jinbe",
+  "canonical_name_key": "character.jinbe.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.jinbe.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:528"
+      },
+      {
+        "value_key": "character.jinbe.name.jimbei",
+        "name_type": "alias",
+        "since": "manga-chapter:528"
+      }
+    ],
+    "epithet": [
+      {
+        "value_key": "character.jinbe.epithet.knight-of-the-sea",
+        "since": "manga-chapter:528"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:528"
+      }
+    ],
+    "bounty": [
+      {
+        "value": 250000000,
+        "since": "manga-chapter:528"
+      },
+      {
+        "value": 438000000,
+        "since": "manga-chapter:976"
+      },
+      {
+        "value": 1100000000,
+        "since": "manga-chapter:1058"
+      }
+    ],
+    "height": [
+      {
+        "value": 301,
+        "source": "sbs:volume-58"
+      }
+    ],
+    "birthday": {
+      "value": "04-02"
+    },
+    "blood_type": {
+      "value": "F"
+    }
+  },
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "crew:straw-hat-pirates",
+      "qualifiers": {
+        "role": "helmsman",
+        "since": "manga-chapter:976"
+      }
+    }
+  ]
+}

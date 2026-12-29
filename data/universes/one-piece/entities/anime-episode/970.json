@@ -19,6 +19,14 @@
     {
       "type": "features",
       "target": "character:anba"
+    },
+    {
+      "type": "features",
+      "target": "character:buggy"
+    },
+    {
+      "type": "features",
+      "target": "character:shanks"
     }
   ],
   "slug_history": [
