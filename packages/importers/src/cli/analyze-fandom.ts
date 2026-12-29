@@ -16,10 +16,8 @@
  * report is a build artifact; run-to-run diffs, not commits, are how
  * Fandom-side structure changes surface).
  *
- * NETWORK: needs egress to onepiece.fandom.com — cloud Claude
- * sandboxes deny it at the proxy (CONNECT 403); the CLI fails fast
- * with "Fandom unreachable". Run locally or on CI with egress
- * (ADR-079 §6, /docs/FANDOM_SYNC.md).
+ * STOPPED since ADR-150: it reads the live wiki, which Fandom's terms
+ * close to robots, and exits 1 saying so (docs/FANDOM_SYNC.md).
  */
 import { join } from 'node:path';
 import { ENTITY_TYPES_DIR, REPO_ROOT, UNIVERSES_DIR } from '../../../schema-engine/src/paths.ts';

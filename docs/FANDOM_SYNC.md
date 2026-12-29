@@ -2,8 +2,7 @@
 
 How the wiki keeps up with onepiece.fandom.com after the one-shot
 importers of ADR-079 and the sync registry of ADR-081. Three CLIs in
-`packages/importers` make "keeping up with Fandom" a scheduled,
-reviewable loop instead of ad-hoc re-imports:
+`packages/importers` were written for that, all three stopped (below):
 
 1. **`fandom:analyze`**, full-wiki STRUCTURAL sweep: what categories
    and infobox templates exist over there, which fields they carry,
@@ -26,13 +25,17 @@ admin-queue path (ADR-079 §4).
 
 ## `fandom:dump`: the official copy (ADR-150)
 
-Fandom publishes the wiki as one file. Fetch it, check it and extract it
-**outside the repository** (it is republished nowhere), then:
+Fandom publishes the wiki as one file. It is fetched, checked and
+extracted **outside the repository**, and deleted after use: it is
+republished nowhere, and it also holds the pages and discussions of the
+wiki's members (`.gitignore` refuses it in case).
 
 ```sh
+mkdir -p ~/fandom-copy && cd ~/fandom-copy
 curl -O https://s3.amazonaws.com/wikia_xml_dumps/o/on/onepiece_pages_current.xml.7z
 7z x onepiece_pages_current.xml.7z
-bun run fandom:dump onepiece_pages_current.xml [--out DIR]
+cd - && bun run fandom:dump ~/fandom-copy/onepiece_pages_current.xml [--out DIR]
+rm -r ~/fandom-copy
 ```
 
 The copy of 29/08/2026 is 65 MB, 437 MB extracted, and reads in 15
@@ -40,17 +43,17 @@ seconds. The command writes `fandom-dump.md` and `.json` into
 `packages/importers/reports/` and nothing into `/data`: the pages of each
 kind we do not have, then the missing characters by number of chapters.
 
-- **What is read**: articles and templates. User pages, discussions and
-  editors' names are skipped.
+- **What is kept**: articles and templates, without their links to
+  members. User pages, discussions and editors' names are left out.
 - **What is not in the file**: anything the wiki computes. A chapter's
   volume, date and episode, and an arc's range, come from rendered pages.
 - **When a name is given**: `name-reveal.ts` reads the notes of the page's
-  own references (« Law's full name is revealed », chapter 763). It takes
-  the full name's reveal first, then the first note giving the name, then
-  a presentation, for a one-word name not already long present. A page
-  that settles nothing answers « to date », and its character is not
-  imported on a guess. On that copy, 239 of the 1,134 missing
-  characters seen in a chapter are dated this way.
+  own references (« Law's full name is revealed », chapter 763): the full
+  name's reveal first, else the first note giving the whole name. A note
+  that presents the character or gives part of the name is a **hint**: it
+  is shown to the human who dates the name, and an import must never take
+  it for a date. On that copy, 143 of the 1,134 missing characters seen in
+  a chapter are dated, and 131 more have a hint.
 - **Refused**: a file cut short, or of another wiki.
 
 `dumpClient` gives the importers a `FandomClient` answered by the copy.
@@ -549,7 +552,7 @@ clear `Fandom unreachable: …` message instead of a stack trace. Fetching
 the copy needs `s3.amazonaws.com`. All tests run on recorded/hand-crafted
 fixtures: zero network.
 
-## Licensing rules (ADR-079 §5 recap)
+## Licensing rules (ADR-107, ADR-150)
 
 Fandom text is CC-BY-SA. We ingest **facts** (not copyrightable) into
 structured JSON: infobox metadata, numbers, titles, source refs.

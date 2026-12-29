@@ -4,7 +4,8 @@
  *
  * Only articles and templates are kept. The file also holds user pages,
  * discussions and the name of whoever edited each page: none of it is
- * read into memory, so none of it can reach a report or the corpus.
+ * kept, nor are the links an article makes to a user (a translator's
+ * credit), so none of it can reach a report or the corpus.
  */
 import { FandomClient } from './client.ts';
 import { normalizeTitle } from './registry.ts';
@@ -43,6 +44,9 @@ function decode(text: string): string {
   return text.replace(/&(?:lt|gt|quot|#039|amp);/g, (entity) => ENTITIES[entity] ?? entity);
 }
 
+/** Fandom's words for the pages of its members. */
+const MEMBER_LINK = /\[\[\s*:?\s*(?:User(?: talk| blog)?|Message Wall)\s*:[^\]]*\]\]/gi;
+
 function tag(line: string, name: string): string | null {
   const open = `<${name}>`;
   const from = line.indexOf(open);
@@ -76,7 +80,9 @@ export async function readDump(lines: AsyncIterable<string>): Promise<WikiDump> 
     const end = line.indexOf('</text>');
     text?.push(end === -1 ? line : line.slice(0, end));
     if (end === -1) return;
-    if (page !== null) page.wikitext = decode((text ?? []).join('\n'));
+    if (page !== null) {
+      page.wikitext = decode((text ?? []).join('\n')).replace(MEMBER_LINK, '');
+    }
     text = null;
   };
 

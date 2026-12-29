@@ -74,6 +74,7 @@ jobs:
       - name: Lire les apparitions et fondre les arêtes
         if: github.event.inputs.pass == 'appearances'
         run: |
+          set -o pipefail
           bun run import:fandom appearances \
             --kind "${{ github.event.inputs.kind }}" \
             --from "${{ github.event.inputs.from }}" \
@@ -91,6 +92,7 @@ jobs:
       - name: Relire un type et fondre ses liens
         if: github.event.inputs.pass == 'edges'
         run: |
+          set -o pipefail
           bun run import:fandom edges \
             --type "${{ github.event.inputs.type }}" \
             --from "${{ github.event.inputs.from }}" \

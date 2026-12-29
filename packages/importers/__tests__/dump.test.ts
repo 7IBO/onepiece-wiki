@@ -7,6 +7,7 @@ import {
   renderInventory,
 } from '../src/fandom/dump-inventory.ts';
 import { dumpClient, pageIn, readDump, type WikiDump } from '../src/fandom/dump.ts';
+import { isFandom } from '../src/fandom/live-read.ts';
 import { fetchWithInfobox } from '../src/fandom/tabs-top.ts';
 
 type Fixture = {
@@ -92,6 +93,12 @@ describe('readDump', () => {
     expect(JSON.stringify([...dump.pages.values()])).not.toContain('Some Editor');
   });
 
+  it('drops the links an article makes to a member', async () => {
+    const text = '|translator=[[User:Some One|Some One]] of [[A Crew]]';
+    const dump = await read([{ title: 'Page', id: 1, text }]);
+    expect(dump.pages.get('Page')?.wikitext).toBe('|translator= of [[A Crew]]');
+  });
+
   it('follows a redirect once', async () => {
     const dump = await read([
       { title: 'Old', id: 1, text: '#REDIRECT [[New]]', redirect: 'New' },
@@ -131,6 +138,11 @@ describe('dumpClient', () => {
 });
 
 describe('a client given nothing to read', () => {
+  it('knows Fandom by its addresses', () => {
+    expect(isFandom('https://onepiece.fandom.com/fr/wiki/X')).toBe(true);
+    expect(isFandom('https://notfandom.com/fandom.com')).toBe(false);
+  });
+
   it('sends no request to Fandom', async () => {
     await expect(new FandomClient().fetchParse('Page')).rejects.toThrow('forbid');
     await expect(new FandomClient().queryRevisions(['Page'])).rejects.toThrow('forbid');
@@ -153,6 +165,16 @@ describe('inventory', () => {
       { title: 'Chapter 7', id: 5, text: chapter('[[Ann]]') },
     ]);
     expect(chaptersByCharacter(dump).get('Ann')).toEqual([7, 12]);
+  });
+
+  it('takes a subpage with the infobox of its parent for no character', async () => {
+    const dump = await read([
+      { title: 'Nami/Gallery', id: 1, text: '{{Nami Tabs Top}}' },
+      { title: 'Template:Nami Tabs Top', id: 2, ns: 10, text: character('Nami') },
+      { title: 'Doc/Lilith', id: 3, text: '{{Doc/Lilith Tabs Top}}' },
+      { title: 'Template:Doc/Lilith Tabs Top', id: 4, ns: 10, text: character('Lilith') },
+    ]);
+    expect(inventory(dump, { pages: [] }).characters.map((c) => c.page)).toEqual(['Doc/Lilith']);
   });
 
   it('ranks what we miss, and leaves out what we have under another title', async () => {

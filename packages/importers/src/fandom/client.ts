@@ -12,7 +12,7 @@
  *  - enforces a minimum delay between live requests (rate limiting).
  */
 
-import { refuseLiveRead } from './live-read.ts';
+import { LiveReadRefused, refuseLiveRead } from './live-read.ts';
 
 export type FandomClientOptions = {
   /** Wiki origin, default the One Piece wiki. */
@@ -555,12 +555,11 @@ export class FandomClient {
   }
 
   /**
-   * Wrap a transport-level fetch failure (DNS, refused CONNECT, TLS…)
-   * into an actionable message: a network that does not allow
-   * onepiece.fandom.com refuses it at its proxy, and every CLI must fail
-   * FAST with a clear "Fandom unreachable" instead of a bare stack trace.
+   * Wrap a transport-level fetch failure (DNS, refused CONNECT, TLS)
+   * into a message that says what to do, not a bare stack trace.
    */
   private unreachableError(err: unknown): Error {
+    if (err instanceof LiveReadRefused) return err;
     const detail = err instanceof Error ? err.message : String(err);
     return new Error(
       `Fandom unreachable: ${detail}. Either Fandom refused the request, or this `

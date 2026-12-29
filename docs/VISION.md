@@ -228,8 +228,8 @@ d'images maison, TCG des personnages et concepts.
 
 - **Egress bloqué en sandbox** : `fandom.com`, `api-onepiece`, les CDN
   d'images, TMDB et `onenoobiece.fr` répondent tous 403 au CONNECT. Seul
-  GitHub passe. Les importeurs se construisent et se testent sur fixtures,
-  mais **le mainteneur doit les lancer en local**.
+  GitHub passe. Les importeurs se construisent et se testent sur fixtures ;
+  Fandom se lit dans sa copie officielle, hors ligne (ADR-150).
 - **Zéro image réelle** dans le corpus ; les trois entités image pointent
   vers un domaine fictif.
 - Le projet est en **bêta, zéro utilisateur** : casser et migrer d'un coup

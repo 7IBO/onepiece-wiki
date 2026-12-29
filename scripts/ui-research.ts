@@ -5,8 +5,8 @@
  *   bun scripts/ui-research.ts <url> [<url>…]
  *
  * Le bac à sable de l'agent passe par une passerelle qui refuse tout
- * hôte non autorisé (403 sur le CONNECT), donc speedrun.com et Fandom
- * y sont injoignables. Les runners CI, eux, ont un egress normal — et
+ * hôte non autorisé (403 sur le CONNECT), donc speedrun.com y est
+ * injoignable ; Fandom est refusé partout (ADR-150). Les runners CI, eux, ont un egress normal — et
  * ta machine aussi. Ce script existe pour que la relève se fasse là où
  * le réseau existe, et que l'analyse se fasse ici sur son résultat.
  *
@@ -24,6 +24,7 @@
  */
 import { access, mkdir, rm, writeFile } from 'node:fs/promises';
 import { join } from 'node:path';
+import { isFandom } from '../packages/importers/src/fandom/live-read.ts';
 
 /**
  * Les archétypes de page de speedrun.com, parce que « plein de pages »
@@ -136,6 +137,9 @@ async function main(): Promise<void> {
     ...(preset ?? []),
     ...args.filter((a, i) => a.startsWith('http') && i !== cdpValueAt),
   ];
+  if (urls.some(isFandom)) {
+    throw new Error("Fandom's terms forbid robots on its site (ADR-150).");
+  }
   if (urls.length === 0) {
     process.stderr.write(
       'usage: bun scripts/ui-research.ts [--preset speedrun] [<url>…]\n\n'

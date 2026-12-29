@@ -8,18 +8,14 @@
  * reference of the page says where it is given. In doubt this answers
  * null: an undated name waits for a human, a wrong date spoils.
  */
-import {
-  cleanValue,
-  parseQrefs,
-  parseTemplatesDeep,
-  type QrefSource,
-  type WikiTemplate,
-} from './wikitext.ts';
+import { cleanValue, parseQrefs, parseTemplatesDeep, type WikiTemplate } from './wikitext.ts';
 
 export type NameReveal = {
-  /** `named`: a reference says the name is given there. `introduced`: it
-   *  says the character is presented there. */
-  readonly by: 'named' | 'introduced';
+  /** `named`: a reference says this name is given there. `hint`: it gives
+   *  part of the name, or presents the character. A hint helps the human
+   *  who dates the name and never dates it: Hocker is introduced in
+   *  chapter 12, and only a databook names him. */
+  readonly by: 'named' | 'hint';
   readonly source: string;
 };
 
@@ -28,44 +24,39 @@ const NOT_THE_NAME =
   /\b(?:origin|meaning|source|reason|inspiration|spelling|alternate|other|alias|epithet|codename|fruit|crew|ship|sword|weapon|technique|attack|rifle)\b|\bromani[sz]ed|\bnamed after\b|\bnames?\b.{0,20}\bof\b/i;
 const NAME_GIVEN =
   /\bnames?\b.{0,40}\b(?:revealed|given|mentioned|stated|confirmed|shown|called)\b|\b(?:is|are|was|were) (?:first |finally )?named\b/i;
+/** A note that says what is NOT told. */
+const DENIED = /\b(?:not|never|unknown|unnamed|yet)\b/i;
 /** The name behind the one used so far: the page is titled by it. */
 const FULL_NAME =
-  /\b(?:full|real|true|birth) (?:names?|identity)\b.{0,40}\b(?:revealed|given|stated|confirmed|shown)\b/i;
+  /\b(?:full|real|true|birth) (?:names?|identity)\b.{0,40}\b(?:revealed|given|stated|confirmed|shown)\b|\b(?:reveal|confirm|state|give|mention)\w*\b.{0,40}\b(?:full|real|true|birth) (?:name|identity)\b/i;
 const INTRODUCED =
   /\b(?:is|are|was|were) (?:first |finally |formally |officially )*introduced\b|\bintroduces? (?:him|her|them|it)self\b/i;
 
-/** « Igaram is introduced as Mr. 8 »: presented under another name. */
-const UNDER_ANOTHER_NAME = /\bintroduced\b.* as \p{Lu}/u;
-
-/** Past this many chapters already lived through, « is introduced » is a
- *  return (Koby in chapter 432), not the presentation. */
-const SEEN_BEFORE = 4;
-
-function wordsOf(title: string): ReadonlySet<string> {
-  return new Set(title.replace(/\([^)]*\)/g, '').toLowerCase().match(/[\p{L}\p{N}]+/gu) ?? []);
+function wordsIn(text: string): readonly string[] {
+  return text.toLowerCase().replace(/['’]s?(?=\s|$)/g, '').match(/[\p{L}\p{N}]+/gu) ?? [];
 }
 
-/** What comes before the verb names this character and nobody else:
- *  « The Hyougoro Family is introduced » is not about Hyougoro. */
+/** What comes before the verb names this character and nothing else:
+ *  « Kid's brother's name » and « The Hyougoro Family » do not. */
 function isSubject(before: string, title: ReadonlySet<string>): boolean {
-  if (/^(?:his|her|their|its)\b/i.test(before.trim())) {
-    return !/\p{Lu}/u.test(before.trim().slice(1));
-  }
-  const names = (before.match(/\p{Lu}[\p{L}\p{N}]*/gu) ?? []).map((w) => w.toLowerCase());
-  return names.length > 0 && names.every((word) => title.has(word));
+  if (/^\s*(?:his|her|their|its)\s*$/i.test(before)) return true;
+  const words = wordsIn(before).filter((word) => word !== 'the');
+  return words.length > 0 && words.every((word) => title.has(word));
 }
 
+/** Chapter 0 is a prologue printed after chapter 562: it dates nothing. */
 function chapterOf(source: string): number | null {
-  const n = /^manga-chapter:(\d+)$/.exec(source)?.[1];
+  const n = /^manga-chapter:([1-9]\d*)$/.exec(source)?.[1];
   return n === undefined ? null : Number(n);
 }
 
-/** The chapter a reference cites, else the first source it cites. */
+/** The chapter a reference cites, else the first source it cites; null
+ *  for a source we cannot name (`data=blue deep`, a databook). */
 function sourceOf(template: WikiTemplate): string | null {
   const args = Object.entries(template.named).map(([key, value]) => `|${key}=${value}`).join('');
-  const sources: readonly QrefSource[] = parseQrefs(`{{Qref${args}}}`);
-  const chapter = sources.find((s) => chapterOf(s.sourceId) !== null);
-  return (chapter ?? sources[0])?.sourceId ?? null;
+  const sources = parseQrefs(`{{Qref${args}}}`).map((s) => s.sourceId)
+    .filter((id) => id !== 'manga-chapter:0');
+  return sources.find((id) => chapterOf(id) !== null) ?? sources[0] ?? null;
 }
 
 /** Chapters in order; a column or a card after them, since nothing says
@@ -75,49 +66,41 @@ function inOrder(sources: readonly string[]): readonly string[] {
   return [...sources].sort((a, b) => at(a) - at(b));
 }
 
-/**
- * The source that gives the name in the page's title, or null when no
- * reference settles it. `chapters` are those the character is in.
- */
-export function nameReveal(
-  title: string,
-  wikitext: string,
-  chapters: readonly number[],
-): NameReveal | null {
-  const words = wordsOf(title);
+/** The source that gives the name in the page's title, a hint of where to
+ *  look for it, or null when the page's references say nothing safe. */
+export function nameReveal(title: string, wikitext: string): NameReveal | null {
+  const words = new Set(wordsIn(title.replace(/\([^)]*\)/g, '')));
   const full: string[] = [];
   const given: string[] = [];
-  const introduced: string[] = [];
+  const hints: string[] = [];
+  // Another name first (« Mr. 3's real name is revealed », on Galdino's
+  // page), or a full name given where we cannot say.
   let hidden = false;
 
   for (const template of parseTemplatesDeep(wikitext)) {
     if (template.name.toLowerCase() !== 'qref') continue;
     const note = cleanValue(template.positional.at(-1) ?? '');
-    const says = FULL_NAME.exec(note) ?? NAME_GIVEN.exec(note) ?? INTRODUCED.exec(note);
-    if (says === null || NOT_THE_NAME.test(note) || UNDER_ANOTHER_NAME.test(note)) continue;
-    const isFull = FULL_NAME.test(note);
-    if (!isSubject(note.slice(0, says.index), words)) {
-      // « Mr. 3's real name is revealed », on Galdino's page.
-      if (isFull) hidden = true;
+    if (NOT_THE_NAME.test(note) || DENIED.test(note)) continue;
+    const fullName = FULL_NAME.exec(note);
+    const says = fullName ?? NAME_GIVEN.exec(note) ?? INTRODUCED.exec(note);
+    if (says === null) continue;
+    const before = note.slice(0, says.index);
+    const source = sourceOf(template);
+    if (fullName !== null) {
+      if (isSubject(before, words) && source !== null) full.push(source);
+      else hidden = true;
       continue;
     }
-    const source = sourceOf(template);
-    if (source === null) continue;
-    (isFull ? full : NAME_GIVEN.test(note) ? given : introduced).push(source);
+    if (!isSubject(before, words) || source === null) continue;
+    // « Marco's name » is not the name « Polo Marco ».
+    const whole = NAME_GIVEN.test(note)
+      && (words.size === 1 || [...words].every((word) => wordsIn(before).includes(word)));
+    (whole ? given : hints).push(source);
   }
 
-  const last = inOrder(full).at(-1);
-  if (last !== undefined) return { by: 'named', source: last };
-  // They went by another name first, and which chapter ended it is not
-  // told of them by name.
   if (hidden) return null;
-  const [named] = inOrder(given);
+  const named = inOrder(full).at(-1) ?? inOrder(given)[0];
   if (named !== undefined) return { by: 'named', source: named };
-  // Presented is not named in full: Garp is « introduced » in chapter 92
-  // and a Monkey D. in chapter 432.
-  const [presented] = inOrder(introduced);
-  if (presented === undefined || words.size > 1) return null;
-  const at = chapterOf(presented);
-  if (at === null || chapters.filter((n) => n < at).length > SEEN_BEFORE) return null;
-  return { by: 'introduced', source: presented };
+  const [hint] = inOrder(hints);
+  return hint === undefined ? null : { by: 'hint', source: hint };
 }

@@ -7,7 +7,7 @@ import { detectKind, type MapperKind } from './crawl.ts';
 import { type DumpPage, pageIn, type WikiDump } from './dump.ts';
 import { type NameReveal, nameReveal } from './name-reveal.ts';
 import { buildTitleIndex, extractWikiLinks, type FandomRegistry } from './registry.ts';
-import { joinTabsTop, tabsTopTemplate } from './tabs-top.ts';
+import { joinTabsTop, tabsTopArticle, tabsTopTemplate } from './tabs-top.ts';
 
 export type MissingCharacter = {
   readonly page: string;
@@ -15,7 +15,7 @@ export type MissingCharacter = {
   readonly chapters: number;
   readonly first: number | null;
   readonly last: number | null;
-  /** Null: no reference says where the name is given, so a human must. */
+  /** Dated only when `named`: a hint or null waits for a human. */
   readonly name: NameReveal | null;
 };
 
@@ -70,6 +70,13 @@ function fullText(dump: WikiDump, page: DumpPage): string {
   return box === null ? page.wikitext : joinTabsTop(box.wikitext, page.wikitext);
 }
 
+/** « Nami/Gallery » carries Nami's infobox and is no other character;
+ *  « Vegapunk/Lilith » has her own. */
+function isSubpage(page: DumpPage): boolean {
+  const template = tabsTopTemplate(page.wikitext);
+  return template !== null && page.title.includes('/') && tabsTopArticle(template) !== page.title;
+}
+
 export function inventory(dump: WikiDump, registry: FandomRegistry): DumpInventory {
   const followedIds = new Set(registry.pages.map((p) => p.pageId));
   const followed = buildTitleIndex(registry);
@@ -80,6 +87,7 @@ export function inventory(dump: WikiDump, registry: FandomRegistry): DumpInvento
 
   for (const page of dump.pages.values()) {
     if (page.redirect !== undefined || page.title.startsWith('Template:')) continue;
+    if (isSubpage(page)) continue;
     const text = fullText(dump, page);
     const found = detectKind(text);
     if (found.kind === 'none') continue;
@@ -101,7 +109,7 @@ export function inventory(dump: WikiDump, registry: FandomRegistry): DumpInvento
       chapters: seen.length,
       first: seen[0] ?? null,
       last: seen.at(-1) ?? null,
-      name: nameReveal(page.title, text, seen),
+      name: nameReveal(page.title, text),
     });
   }
   return {
@@ -118,7 +126,7 @@ export function inventory(dump: WikiDump, registry: FandomRegistry): DumpInvento
 /** The inventory for a human: counts, then the characters in order. */
 export function renderInventory(found: DumpInventory, top = 100): string {
   const inStory = found.characters.filter((c) => c.chapters > 0);
-  const dated = inStory.filter((c) => c.name !== null);
+  const dated = inStory.filter((c) => c.name?.by === 'named');
   return [
     `# What the copy of the wiki holds that we do not`,
     '',
@@ -132,13 +140,17 @@ export function renderInventory(found: DumpInventory, top = 100): string {
     '',
     `${found.characters.length} characters missing, ${inStory.length} of them in at least one `
     + `chapter. The page of ${dated.length} of those says where the name is given; the others `
-    + `wait for a human to date it.`,
+    + `wait for a human to date it, from a hint where there is one.`,
     '',
     '| Character | Chapters | First | Name given |',
     '|---|---|---|---|',
     ...inStory.slice(0, top).map((c) =>
       `| ${c.page} | ${c.chapters} | ${c.first} | ${
-        c.name === null ? 'to date' : `${c.name.source} (${c.name.by})`
+        c.name === null
+          ? 'to date'
+          : c.name.by === 'named'
+          ? c.name.source
+          : `to date, see ${c.name.source}`
       } |`
     ),
     '',

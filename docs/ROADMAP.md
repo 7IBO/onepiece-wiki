@@ -7,8 +7,8 @@
 > 1. The whole public site on Next.js: done (ADR-141).
 > 2. Every entity type, the timeline and the graph: done (29/12).
 > 3. The atelier, which replaces the dashboard.
-> 4. The migration of review statuses and link dates, the daily Fandom
->    sync (written by hand-started runs, ADR-148; its schedule is left), then the full import.
+> 4. The migration of review statuses and link dates, then the full
+>    import, from Fandom's official copy (ADR-150, which stops the daily sync).
 >
 > `/docs/STATE.md` says where the current step stands. This order replaces
 > ADR-032's, the "Scheduling" lines of the phases below and the order of

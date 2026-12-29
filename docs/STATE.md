@@ -24,8 +24,8 @@ this file is the current status + the open threads.
   `data-sync` s'arrêtent sur ce message ; le suivi quotidien ne sera donc
   pas allumé.
 - `bun run fandom:dump` lit la copie officielle (29/08/2026) sans réseau
-  et liste ce qui nous manque : 2 079 personnages, dont 1 134 vus dans au
-  moins un chapitre. Le corpus n'a ni Law, ni Vivi, ni Doflamingo.
+  et liste ce qui nous manque : 1 970 personnages, dont 1 134 vus dans au
+  moins un chapitre. La page de 143 d'entre eux dit où leur nom est donné. Le corpus n'a ni Law, ni Vivi, ni Doflamingo.
 - Reste à faire : importer ces fiches par lots, les plus présentes
   d'abord, en datant à la main les noms que la page ne date pas ; passer
   les autres imports à la copie, ou les retirer.

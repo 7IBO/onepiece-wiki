@@ -26,7 +26,7 @@ La PR sort étiquetée `via-dashboard` + `import`, donc elle atterrit
 dans la file de modération du dashboard. **Rien ne merge sans
 humain** (ADR-079 §4).
 
-Six workflows existent sur le même modèle : `fandom-import`,
+Sept workflows existent sur le même modèle : `fandom-import`, `fandom-appearances`,
 `data-sync` (qui remplace `fandom-sync` depuis le 29/12), `fandom-analyze`, `fandom-render`,
 `fandom-chapter-render`, `fandom-arc-edges`. **Tous arrêtés depuis le
 29/12 (ADR-150)** : les conditions de Fandom interdisent les robots, la
@@ -102,11 +102,9 @@ aucune vraie image, toute l'illustration du site est générée.
 
 ### Rien n'avance tout seul
 
-Les six workflows sont en `workflow_dispatch` **manuel**.
-`data-sync.yml` n'a pas d'horaire non plus.
-
-À 25 pages par run, les ~1 300 pages à mapper demandent **une
-cinquantaine de déclenchements à la main**.
+Les sept workflows étaient en `workflow_dispatch` **manuel**, et sont
+arrêtés (ADR-150). La copie officielle rend toutes les pages d'un coup :
+ce qui limite est la relecture des lots, plus le nombre de runs.
 
 ### La frontière est par catégorie, pas globale
 
