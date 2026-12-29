@@ -19,9 +19,16 @@ vérifier que sur la plateforme.
 | `apps/web`       | oui        | Node    | projet `one-piece-wiki-v4-web`, Next.js (ADR-141)    |
 
 Chaque application a son projet Vercel, dont la racine est son dossier :
-le site lit `apps/web/vercel.json`, le dashboard n'a pas de fichier et
-tient ses réglages du projet. Le `vercel.json` de la racine du dépôt
-n'est lu par aucun des deux.
+le site lit `apps/web/vercel.json`, le dashboard `apps/dashboard/vercel.json`,
+qui ne fixe que l'installation et laisse le reste aux réglages du projet.
+Le `vercel.json` de la racine du dépôt n'est lu par aucun des deux.
+
+Les deux installent avec la version de Bun du dépôt et sans toucher au
+lockfile (`bunx bun@<version> install --frozen-lockfile`) : Vercel ignore
+`packageManager` et prend sinon son propre Bun. La version se change au
+même moment dans `package.json` (`@types/bun` compris), `ci.yml` et ces
+deux fichiers. Elle ne
+vaut que pour l'installation : la construction garde le Bun de Vercel.
 
 ## 2. Le runtime : Node, depuis Next.js
 
