@@ -4,8 +4,12 @@ import { notFound, permanentRedirect } from 'next/navigation';
 import { cache, type ReactElement } from 'react';
 import { buildTypeListView, type EntityListItem, type TypeListView } from '../../../server/views';
 import { ChevronDownIcon, SearchIcon } from '../../components/site/icons';
+import { Card, CardGrid } from '../../components/wiki/Cards';
+import { Hero } from '../../components/wiki/Hero';
 import { Row, RowList } from '../../components/wiki/Rows';
-import { formatCount, type Locale, t, tf } from '../../lib/chrome';
+import { type ChromeKey, formatCount, type Locale, t, tf } from '../../lib/chrome';
+import { sectionGlyph } from '../../lib/featured';
+import { typeHue } from '../../lib/hue';
 import {
   applyListQuery,
   isFiltered,
@@ -13,6 +17,9 @@ import {
   type ListQuery,
   PAGE_SIZE,
   readListQuery,
+  type Sort,
+  sortItems,
+  sortsOf,
 } from '../../lib/list-query';
 import { readReader } from '../../lib/reader';
 import { canonicalUrl, pageMetadata, typeListDescription } from '../../lib/seo';
@@ -23,6 +30,21 @@ type Props = {
   readonly params: Promise<{ readonly type: string; }>;
   readonly searchParams: Promise<Search>;
 };
+
+/** Types listed as cards; numbered works and objects read better as rows (ADR-091). */
+const CARD_TYPES: ReadonlySet<string> = new Set([
+  'character',
+  'crew',
+  'organization',
+  'devil-fruit',
+  'location',
+]);
+
+const SORT_LABEL = {
+  presence: 'sortPresence',
+  arrival: 'sortArrival',
+  name: 'sortName',
+} as const satisfies Readonly<Record<Sort, ChromeKey>>;
 
 const load = cache(async (type: string) => {
   if (!isSlug(type)) return null;
@@ -64,6 +86,7 @@ function Filters({ view, query, base, locale }: {
         {Object.entries(query.facets).map(([facet, value]) => (
           <input key={facet} type='hidden' name={facet} value={value} />
         ))}
+        {query.sort === null ? null : <input type='hidden' name='sort' value={query.sort} />}
         <input
           type='search'
           name='q'
@@ -120,18 +143,20 @@ export default async function TypeListPage({ params, searchParams }: Props): Pro
   if (type !== view.urlSegment) permanentRedirect(`/${view.urlSegment}`);
   const base = `/${view.urlSegment}`;
   const query = readListQuery(await searchParams, view.facets);
-  const matching = applyListQuery(view.items, query);
+  const sorts = sortsOf(view.items);
+  const sort = sorts.find((known) => known === query.sort) ?? sorts[0] ?? null;
+  const found = applyListQuery(view.items, query);
+  const matching = sort === null ? found : sortItems(found, sort);
   const pages = Math.max(1, Math.ceil(matching.length / PAGE_SIZE));
   const page = Math.min(query.page, pages);
   const shown = matching.slice((page - 1) * PAGE_SIZE, page * PAGE_SIZE);
   const count = formatCount(locale, matching.length);
   return (
     <>
-      <header className='ahead'>
-        <h1 className='h1'>{view.label}</h1>
+      <Hero hue={typeHue(view.type)} title={view.label} large={sectionGlyph(base)}>
         {/* With nothing to list, the line below says so once. */}
         {matching.length === 0 ? null : (
-          <p className='lead ttl'>
+          <p className='lead'>
             {reader.positioned
               ? tf(locale, matching.length === 1 ? 'listCountOne' : 'listCount', { n: count })
               : tf(locale, matching.length === 1 ? 'listCountAllOne' : 'listCountAll', {
@@ -139,16 +164,49 @@ export default async function TypeListPage({ params, searchParams }: Props): Pro
               })}
           </p>
         )}
-      </header>
+      </Hero>
       {view.facets.length > 0 || view.items.length > 12
         ? <Filters view={view} query={query} base={base} locale={locale} />
         : null}
+      {sorts.length < 2 || shown.length < 2
+        ? null
+        : (
+          <nav className='sorts' aria-label={t(locale, 'sortLabel')}>
+            {sorts.map((option) => (
+              <Link
+                key={option}
+                href={listHref(base, query, { sort: option })}
+                aria-current={option === sort ? 'true' : undefined}
+                scroll={false}
+              >
+                {t(locale, SORT_LABEL[option])}
+              </Link>
+            ))}
+          </nav>
+        )}
       <section className='sec lsec'>
         {shown.length === 0
           ? (
             <p className='empty'>
               {t(locale, isFiltered(query) ? 'listEmptyFilter' : 'listEmpty')}
             </p>
+          )
+          : CARD_TYPES.has(view.type)
+          ? (
+            <CardGrid>
+              {shown.map((item) => (
+                <Card
+                  key={item.slug}
+                  href={`${base}/${item.slug}`}
+                  type={view.type}
+                  slug={item.slug}
+                  name={item.name}
+                  native={item.native}
+                  image={item.image}
+                  detail={[item.secondary, item.tag].filter((part) => part !== null).join(', ')}
+                />
+              ))}
+            </CardGrid>
           )
           : (
             <RowList>

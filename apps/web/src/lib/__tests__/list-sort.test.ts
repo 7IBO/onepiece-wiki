@@ -1,0 +1,60 @@
+import { describe, expect, it } from 'bun:test';
+import type { EntityListItem } from '../../../server/views';
+import { listHref, readListQuery, sortItems, sortsOf } from '../list-query';
+
+function item(
+  slug: string,
+  presence: number,
+  arrival: number | null,
+  ordinal: number | null = null,
+): EntityListItem {
+  return {
+    slug,
+    name: slug,
+    ordinal,
+    facets: {},
+    image: null,
+    secondary: null,
+    subtitle: null,
+    tag: null,
+    native: null,
+    presence,
+    arrival,
+  };
+}
+
+const slugs = (items: readonly EntityListItem[]): readonly string[] => items.map((i) => i.slug);
+
+describe('the order of a list', () => {
+  const people = [item('ace', 3, 154), item('koby', 9, 2), item('luffy', 90, 1), item('tom', 3, 2)];
+
+  it('puts the most present first, the earliest first when equal', () => {
+    expect(slugs(sortItems(people, 'presence'))).toEqual(['luffy', 'koby', 'tom', 'ace']);
+  });
+
+  it('follows the story, by name when two arrive together', () => {
+    expect(slugs(sortItems(people, 'arrival'))).toEqual(['luffy', 'koby', 'tom', 'ace']);
+  });
+
+  it('closes the arrivals with what nothing dates', () => {
+    expect(slugs(sortItems([item('a', 0, null), item('b', 0, 5)], 'arrival'))).toEqual(['b', 'a']);
+  });
+
+  it('offers presence only when it was counted, so only to a reader with a position', () => {
+    expect(sortsOf(people)).toEqual(['presence', 'arrival', 'name']);
+    expect(sortsOf(people.map((i) => ({ ...i, presence: 0 })))).toEqual(['arrival', 'name']);
+  });
+
+  it('leaves numbered works, and types nothing dates, in their own order', () => {
+    expect(sortsOf([item('1', 0, 1, 1), item('2', 0, 2, 2)])).toEqual([]);
+    expect(sortsOf([item('a', 0, null), item('b', 0, null)])).toEqual([]);
+  });
+
+  it('keeps the order in the address, and goes back to the first page', () => {
+    const query = readListQuery({ sort: 'name', page: '3' }, []);
+    expect(query.sort).toBe('name');
+    expect(listHref('/characters', query, { sort: 'arrival' })).toBe('/characters?sort=arrival');
+    expect(listHref('/characters', query, { page: 2 })).toBe('/characters?sort=name&page=2');
+    expect(readListQuery({ sort: 'bounty' }, []).sort).toBeNull();
+  });
+});

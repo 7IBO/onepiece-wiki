@@ -197,6 +197,16 @@ export type EntityListItem = {
   readonly subtitle: string | null;
   /** Status micro-tag when it is not the unremarkable default (spoiler-checked). */
   readonly tag: string | null;
+  /** Its Japanese name, when the name shown is the canonical one (`originalName`). */
+  readonly native: string | null;
+  /**
+   * How many chapters (or episodes) up to the reader's position it
+   * appears in: a count of the whole story would tell who will matter.
+   * 0 for a reader with no position.
+   */
+  readonly presence: number;
+  /** The chapter it first appears in; null for what only the anime shows, or nothing dates. */
+  readonly arrival: number | null;
 };
 
 /** One selectable value of a listing facet, with its population. */
@@ -299,6 +309,8 @@ export type InfoboxRelationRowView = {
 /** A linked entity with an optional portrait and a short note (role…). */
 export type MemberThumbView = {
   readonly chip: EntityChip;
+  /** Its Japanese name, when the name shown is the canonical one (`originalName`). */
+  readonly native: string | null;
   readonly image: ImageView | null;
   /** Type-appropriate identity line (character epithet…), spoiler-checked. */
   readonly secondary: string | null;
@@ -307,6 +319,8 @@ export type MemberThumbView = {
 
 export type MemberRowView = {
   readonly chip: EntityChip;
+  /** Its Japanese name, when the name shown is the canonical one (`originalName`). */
+  readonly native: string | null;
   readonly image: ImageView | null;
   /** Type-appropriate identity line (character epithet…), spoiler-checked. */
   readonly secondary: string | null;
@@ -1881,6 +1895,11 @@ function buildFacets(
   return { facets, byRow };
 }
 
+function chapterOf(source: string | null): number | null {
+  const point = axisPointOf(source);
+  return point !== null && point.axis === 'manga' ? point.n : null;
+}
+
 export async function buildTypeListView(
   type: string,
   locale: Locale,
@@ -1896,6 +1915,10 @@ export async function buildTypeListView(
   const rows = all.filter((row) => isEntityVisible(row, cursor));
   // Card enrichment reads the already-loaded row blobs; the image adds
   // one prepared relation lookup per row (v7 image-led listings).
+  const lead = CURSOR_AXES.find((entry) => cursor[entry.axis] !== null);
+  const presence = lead === undefined
+    ? new Map<string, number>()
+    : db.presenceUpTo(lead.sourceType, cursor[lead.axis] ?? 0);
   const { facets, byRow } = buildFacets(rows, resolved, cat, locale, cursor);
   const items = rows
     .map((row) => {
@@ -1919,6 +1942,9 @@ export async function buildTypeListView(
           ? null
           : chipFor(row.first_appearance_source, cat, locale, cursor)?.name ?? null,
         tag: cardStatusTag(row, cat, locale, cursor),
+        native: originalName(row, name, locale)?.ja ?? null,
+        presence: presence.get(row.id) ?? 0,
+        arrival: chapterOf(row.first_appearance_source),
       };
     })
     // ORDERED TYPES SORT BY THEIR ORDINAL, not by their title. Sorting
@@ -2125,6 +2151,7 @@ function memberThumb(
   const chip = chipForRow(target, cat, locale, cursor);
   return {
     chip,
+    native: originalName(target, chip.name, locale)?.ja ?? null,
     image: resolveEntityImage(
       target,
       db.listRelationsFrom(target.id),
@@ -2153,6 +2180,7 @@ function memberRow(
   const schema = cat.relationTypes.get(edge.relation_type.replace(/\.inverse$/, ''));
   return {
     chip,
+    native: originalName(target, chip.name, locale)?.ja ?? null,
     image: resolveEntityImage(
       target,
       db.listRelationsFrom(target.id),
@@ -2234,9 +2262,14 @@ function splitCurrentFormer(
     if (view === null) continue;
     (edgeEnded(edge, cursor) ? former : current).push(view);
   }
-  const byName = (a: MemberRowView, b: MemberRowView): number =>
-    a.chip.name.localeCompare(b.chip.name);
-  return { current: current.sort(byName), former: former.sort(byName) };
+  // In the order they came, as a reader met them; the undated ones close the list.
+  const joined = (view: MemberRowView): number =>
+    view.since === null ? Infinity : axisPointOf(view.since.id)?.n ?? Infinity;
+  const byArrival = (a: MemberRowView, b: MemberRowView): number => {
+    const [left, right] = [joined(a), joined(b)];
+    return left === right ? a.chip.name.localeCompare(b.chip.name) : left - right;
+  };
+  return { current: current.sort(byArrival), former: former.sort(byArrival) };
 }
 
 function buildCrewTemplate(

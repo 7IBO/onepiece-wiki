@@ -127,6 +127,7 @@ type Statements = {
   readonly axisMax: ReadStatement;
   readonly adaptations: ReadStatement;
   readonly anchorLinks: ReadStatement;
+  readonly presence: ReadStatement;
   readonly entitiesByType: ReadStatement;
   readonly entityBySlug: ReadStatement;
   readonly entityById: ReadStatement;
@@ -223,6 +224,11 @@ function getStatements(): Statements {
       `SELECT MAX(CAST(json_extract(p.value, '$.value') AS INTEGER)) AS n
          FROM properties p JOIN entities e ON e.id = p.entity_id
         WHERE e.type = ? AND p.property_id = 'number'`,
+    ),
+    presence: db.prepare(
+      `SELECT entity_id, COUNT(DISTINCT source_id) AS n FROM appearances
+        WHERE source_id LIKE ? || ':%' AND CAST(substr(source_id, length(?) + 2) AS INTEGER) <= ?
+        GROUP BY entity_id`,
     ),
     entitiesByType: db.prepare(
       `SELECT ${entityColumns} FROM entities WHERE type = ? ORDER BY slug`,
@@ -338,6 +344,15 @@ export type SitemapEntryRow = {
 
 export function listSitemapEntries(): readonly SitemapEntryRow[] {
   return getStatements().sitemapEntries.all() as SitemapEntryRow[];
+}
+
+/** How many works of one type, up to one of them, each entity appears in. */
+export function presenceUpTo(sourceType: string, n: number): ReadonlyMap<string, number> {
+  const rows = getStatements().presence.all(sourceType, sourceType, n) as {
+    entity_id: string;
+    n: number;
+  }[];
+  return new Map(rows.map((row) => [row.entity_id, row.n]));
 }
 
 export function listEntitiesByType(type: string): readonly EntityRow[] {
