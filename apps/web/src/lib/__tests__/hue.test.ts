@@ -8,7 +8,7 @@ import { readFileSync } from 'node:fs';
 import { resolve } from 'node:path';
 import { pageHue, SPREAD, typeHue } from '../hue';
 
-const css = readFileSync(resolve(import.meta.dir, '../../app/globals.css'), 'utf8');
+const css = readFileSync(resolve(import.meta.dir, '../../app/tokens.css'), 'utf8');
 
 function rgbOf(l: number, c: number, h: number): readonly number[] {
   const a = c * Math.cos(h * Math.PI / 180);

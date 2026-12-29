@@ -19,13 +19,13 @@ this file is the current status + the open threads.
 
 ## 2026-12-29 : le site public en clair
 
-- Nouvelle direction (ADR-149, THI-3408) : fond blanc, une couleur par
+- Nouvelle direction (ADR-149) : fond blanc, une couleur par
   page, sections dans l'en-tête, cartes pleines quand il n'y a pas
   d'image, listes triées par présence, arrivée ou nom.
 - Ensuite, dans l'ordre du plan
   (https://claude.ai/artifact/QifraRHQvzKwKGGDA1JeUr) : les images avec
-  leurs crédits et leur retrait (THI-2996), les pages d'histoire, puis
-  l'atelier (THI-3211).
+  leurs crédits et leur retrait, les pages d'histoire, puis
+  l'atelier.
 
 ## 2026-12-29 : le suivi de Fandom écrit, à la main
 

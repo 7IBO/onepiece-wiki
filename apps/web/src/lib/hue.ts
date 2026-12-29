@@ -1,7 +1,7 @@
 /**
  * The colour of a page or a card (docs/design-system.md, « Colour »).
  * Only the hue changes: the lightness and the strength are fixed in
- * `globals.css`, so ink stays readable on every one of them.
+ * `tokens.css`, so ink stays readable on every one of them.
  *
  * It is read from the type and the id alone, both in the address the
  * reader opened: a colour taken from a crew would tell which one a

@@ -35,6 +35,7 @@ import {
 } from './entry.ts';
 import { buildFacts, type FactView } from './facts.ts';
 import { type LinkTemplateEntry, resolveAvailabilityUrl } from './links.ts';
+import { arrivalOrder, byArrival, chapterOf, presenceOf } from './order.ts';
 import {
   type AxisPoint,
   axisPointOf,
@@ -1895,11 +1896,6 @@ function buildFacets(
   return { facets, byRow };
 }
 
-function chapterOf(source: string | null): number | null {
-  const point = axisPointOf(source);
-  return point !== null && point.axis === 'manga' ? point.n : null;
-}
-
 export async function buildTypeListView(
   type: string,
   locale: Locale,
@@ -1915,15 +1911,7 @@ export async function buildTypeListView(
   const rows = all.filter((row) => isEntityVisible(row, cursor));
   // Card enrichment reads the already-loaded row blobs; the image adds
   // one prepared relation lookup per row (v7 image-led listings).
-  // Both media count: an episode alone also opens the chapters it adapts.
-  const presence = new Map<string, number>();
-  for (const { axis, sourceType } of CURSOR_AXES) {
-    const n = cursor[axis];
-    if (n === null) continue;
-    for (const [id, count] of db.presenceUpTo(resolved, sourceType, n)) {
-      presence.set(id, (presence.get(id) ?? 0) + count);
-    }
-  }
+  const presence = presenceOf(resolved, cursor);
   const { facets, byRow } = buildFacets(rows, resolved, cat, locale, cursor);
   const items = rows
     .map((row) => {
@@ -2143,20 +2131,6 @@ function resolveEdgeLabel(edge: RelationRow, cat: ValidatedCatalogue, locale: Lo
   if (schema === undefined) return humanize(baseType);
   const pair = schema.labels[locale] ?? schema.labels.en;
   return edge.is_inferred ? pair.inverse : pair.active;
-}
-
-const ANIME_ONLY = 100_000;
-
-/** Members stand in the order they came, as a reader met them; the undated ones close the list. */
-function arrivalOrder(source: string | null): number {
-  const point = axisPointOf(source);
-  if (point === null) return Infinity;
-  // An episode's number is no chapter's: those only the anime dates come after.
-  return point.axis === 'manga' ? point.n : ANIME_ONLY + point.n;
-}
-
-function byArrival(a: number, b: number, nameA: string, nameB: string): number {
-  return a === b ? nameA.localeCompare(nameB) : a - b;
 }
 
 function memberThumb(

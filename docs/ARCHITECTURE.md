@@ -230,7 +230,7 @@ ships incrementally through Phase 6; its **foundation skeleton** lives in
 
 `apps/web` is the read-only public site, onepiece.wiki, on Next.js 16
 (App Router, ADR-141), with its own design system (`docs/design-system.md`,
-tokens in `src/app/globals.css`, Gabarito and Figtree). Dev port: **4200**.
+tokens in `src/app/tokens.css`, Gabarito and Figtree). Dev port: **4200**.
 The full spec is `docs/WEB_APP.md`.
 
 Data path (all reads, zero writes):

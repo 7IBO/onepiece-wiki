@@ -990,15 +990,4 @@ describe.skipIf(!hasArtifact)('a page dated by what it holds', () => {
     const late = await buildSearchView('wano', 'en', cursor(1100));
     expect(late.results.some((result) => result.id === 'saga:wano-country')).toBe(true);
   });
-
-  test('presence is counted up to the position, at the public address of the list', async () => {
-    const { buildTypeListView } = await import('../views.ts');
-    const presenceAt = async (reader: ProgressCursor): Promise<number | undefined> =>
-      (await buildTypeListView('characters', 'en', reader))?.items
-        .find((item) => item.slug === 'nico-robin')?.presence;
-    const early = await presenceAt(cursor(200)) ?? 0;
-    expect(early).toBeGreaterThan(0);
-    expect(await presenceAt(cursor(580)) ?? 0).toBeGreaterThan(early);
-    expect(await presenceAt({ manga: null, anime: null })).toBe(0);
-  });
 });

@@ -1,7 +1,7 @@
 # Design system of the public site
 
 The tokens, components and motion rules of `apps/web` (ADR-149). The
-values live in `apps/web/src/app/globals.css`; this file says what each
+values live in `apps/web/src/app/tokens.css`; this file says what each
 one is for. The direction comes from the plan « OnePiece.wiki : plan de
 la v1 » (https://claude.ai/artifact/QifraRHQvzKwKGGDA1JeUr, 29/12); what
 Thibault refused is in `docs/VISION.md` §4.
