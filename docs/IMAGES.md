@@ -144,10 +144,10 @@ Phase 4 dashboard (Phase 1 has no UI; images entered by hand).
 Per ADR-015, when the dashboard opens to non-admin contributors the
 storage layer splits in two:
 
-| Prefix     | Visibility           | Who writes                 | Lifecycle                                            |
-| ---------- | -------------------- | -------------------------- | ---------------------------------------------------- |
-| `pending/` | private, signed URLs | every authenticated upload | auto-purge > 14 days; promoted to `images/` on merge |
-| `images/`  | public CDN           | promotion workflow only    | permanent                                            |
+| Prefix     | Visibility           | Who writes                 | Lifecycle                                                 |
+| ---------- | -------------------- | -------------------------- | --------------------------------------------------------- |
+| `pending/` | private, signed URLs | every authenticated upload | kept (no purge rule yet); copied to `images/` on approval |
+| `images/`  | public CDN           | promotion workflow only    | permanent                                                 |
 
 Mechanism:
 
@@ -168,18 +168,20 @@ Mechanism:
   3. S3-copy each `pending/<key>` → `images/<key>` on R2.
   4. Push a single rewrite commit per touched file on the PR head
      branch (Co-authored-by the approver).
-  5. Best-effort delete the `pending/` sources.
-  6. Stop: the rewrite is a new commit, and `main` waits for its
+  5. Stop: the rewrite is a new commit, and `main` waits for its
      checks. The queue says so; a second Approve, once they pass, finds
      nothing staged and squash-merges the PR (as the first one does for
      a PR with no staged image).
 - **Reject path**: `POST /api/admin/reject { prNumber }` →
-  `rejectAndCleanupPR()` closes the PR + deletes the staged
-  objects it introduced. A PR rejected between the two approvals leaves
-  its public copy in `images/`, which no page names.
-- An R2 bucket lifecycle rule deletes anything in `pending/` older
-  than 14 days, covering abandoned uploads, race-deleted sources,
-  and any pending PRs the admin neither approves nor rejects.
+  `rejectPR()` closes the PR. A PR rejected between the two approvals
+  leaves its public copy in `images/`, which no page names.
+- **The server deletes no file** (ADR-146): the keys are text from a
+  public PR, and one naming another's image would erase its only copy.
+  An approval refuses a key the upload never makes (`..`, a second
+  folder).
+- `pending/` is meant to empty itself by an R2 lifecycle rule (14 days).
+  Read on 29/12: the bucket has no such rule, so staged files stay.
+  Adding it deletes files, so it waits for Thibault.
 
 Consequences for downstream code:
 

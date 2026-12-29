@@ -611,8 +611,8 @@ Actions delegate to the GitHub API server-side:
   approval copies it to `images/` and rewrites its address on the
   branch; a second one merges, once the checks pass (`IMAGES.md`).
 - **Request changes** → comment + mark PR as draft.
-- **Close** → close without merge; R2 lifecycle purges the staged
-  bytes after 14 days.
+- **Close** → close without merge; the staged bytes stay
+  in `pending/` (`IMAGES.md`).
 - **Block contributor** → adds the login to a server-side store
   consulted by `BLOCKED_GITHUB_USERNAMES` resolution.
 

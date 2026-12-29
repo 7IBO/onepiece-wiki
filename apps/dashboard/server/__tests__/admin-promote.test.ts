@@ -9,25 +9,25 @@ import type { R2Config } from '../r2.ts';
 
 const calls: string[] = [];
 
-class Command {
-  constructor(readonly input: { readonly Key: string; readonly CopySource?: string; }) {}
+let copyFails = false;
+
+class CopyObjectCommand {
+  constructor(readonly input: { readonly Key: string; readonly CopySource: string; }) {}
 }
-class CopyObjectCommand extends Command {}
-class DeleteObjectCommand extends Command {}
 class S3Client {
-  async send(command: Command): Promise<void> {
-    const { CopySource, Key } = command.input;
-    calls.push(CopySource === undefined ? `delete ${Key}` : `copy ${CopySource} to ${Key}`);
+  async send({ input }: CopyObjectCommand): Promise<void> {
+    if (copyFails) throw new Error('NoSuchKey');
+    calls.push(`copy ${input.CopySource} to ${input.Key}`);
   }
 }
-mock.module('@aws-sdk/client-s3', () => ({ S3Client, CopyObjectCommand, DeleteObjectCommand }));
+mock.module('@aws-sdk/client-s3', () => ({ S3Client, CopyObjectCommand }));
 
-const { isImageEntityPath, promoteAndMergePR, rejectAndCleanupPR } = await import(
+const { isImageEntityPath, promoteAndMergePR, rejectPR, stagedKeysOf } = await import(
   '../admin-promote.ts'
 );
 
 const PATH = 'data/universes/one-piece/entities/image/robin.json';
-const STAGED = '{"url":"staging://pending/2026/robin.webp"}';
+const STAGED = '{"url":"staging://pending/robin-1a2b.webp"}';
 const cfg = { dataRepo: { owner: 'o', repo: 'r' } } as GitHubAppConfig;
 const r2: R2Config = {
   accountId: 'a',
@@ -38,6 +38,7 @@ const r2: R2Config = {
   maxUploadBytes: 1,
 };
 let content = STAGED;
+let headRepo = 'o/r';
 
 const octokit = {
   pulls: {
@@ -48,14 +49,14 @@ const octokit = {
         body: '',
         state: 'open',
         merged: false,
-        head: { ref: 'edit/robin', sha: 'h' },
-        base: { ref: 'main' },
+        head: { ref: 'edit/robin', sha: 'h', repo: { full_name: headRepo } },
+        base: { ref: 'main', repo: { full_name: 'o/r' } },
         user: { login: 'someone' },
       },
     }),
     listFiles: async () => ({ data: [{ filename: PATH, status: 'added' }] }),
-    merge: async () => {
-      calls.push('merge');
+    merge: async (params: { readonly sha?: string; }) => {
+      calls.push(`merge ${params.sha}`);
       return { data: { merged: true, sha: 'merged' } };
     },
     update: async () => {
@@ -85,6 +86,8 @@ const args = { octokit, cfg, r2, prNumber: 7 };
 beforeEach(() => {
   calls.length = 0;
   content = STAGED;
+  headRepo = 'o/r';
+  copyFails = false;
 });
 
 describe('a PR that carries a staged image', () => {
@@ -97,11 +100,10 @@ describe('a PR that carries a staged image', () => {
   test('the first approval moves the image and leaves the merge to the checks', async () => {
     const outcome = await promoteAndMergePR({ ...args, approverLogin: 'admin' });
     expect(outcome.mergedSha).toBeNull();
-    expect(content).toBe('{"url":"https://images.test/images/2026/robin.webp"}');
+    expect(content).toBe('{"url":"https://images.test/images/robin-1a2b.webp"}');
     expect(calls).toEqual([
-      'copy b/pending/2026/robin.webp to images/2026/robin.webp',
+      'copy b/pending/robin-1a2b.webp to images/robin-1a2b.webp',
       'commit',
-      'delete pending/2026/robin.webp',
     ]);
   });
 
@@ -110,12 +112,35 @@ describe('a PR that carries a staged image', () => {
     calls.length = 0;
     const outcome = await promoteAndMergePR({ ...args, approverLogin: 'admin' });
     expect(outcome.mergedSha).toBe('merged');
-    expect(calls).toEqual(['merge']);
+    expect(calls).toEqual(['merge h']);
   });
 
-  test('a rejection closes it and deletes the staged file', async () => {
-    const outcome = await rejectAndCleanupPR(args);
-    expect(outcome.deletedKeys).toEqual(['pending/2026/robin.webp']);
-    expect(calls).toEqual(['close', 'delete pending/2026/robin.webp']);
+  test('a rejection closes it and deletes nothing', async () => {
+    await rejectPR({ octokit, cfg, prNumber: 7 });
+    expect(calls).toEqual(['close']);
+  });
+
+  test('a failed copy leaves the branch as it was', async () => {
+    copyFails = true;
+    await expect(promoteAndMergePR({ ...args, approverLogin: 'admin' })).rejects.toThrow();
+    expect(calls).toEqual([]);
+    expect(content).toBe(STAGED);
+  });
+
+  test('a key the upload never makes stops the approval', async () => {
+    for (
+      const key of ['pending/../images/luffy.webp', 'pending/a/b.webp', 'images/luffy.webp', '']
+    ) {
+      expect(() => stagedKeysOf(`{"url":"staging://${key}"}`)).toThrow();
+    }
+    content = '{"url":"staging://pending/../images/luffy.webp"}';
+    await expect(promoteAndMergePR({ ...args, approverLogin: 'admin' })).rejects.toThrow();
+    expect(calls).toEqual([]);
+  });
+
+  test('a pull request from a fork is refused', async () => {
+    headRepo = 'someone/r';
+    await expect(promoteAndMergePR({ ...args, approverLogin: 'admin' })).rejects.toThrow('fork');
+    expect(calls).toEqual([]);
   });
 });

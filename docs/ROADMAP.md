@@ -896,21 +896,17 @@ Per ADR-015 the work splits into four shippable sub-phases:
   Approve in the queue UI (Phase 7.3) → server endpoint
   `POST /api/admin/promote` calls `apps/dashboard/api/admin-promote.ts`:
   S3-copies `pending/key` → `images/key`, pushes a rewrite commit
-  on the PR head branch, squash-merges via the GitHub API,
-  best-effort deletes the `pending/` source.
-- A symmetric `POST /api/admin/reject` closes the PR and deletes
-  the staged sources it introduced.
-- R2 lifecycle rule: anything in `pending/` older than 14 days is
-  auto-purged (covers abandoned uploads + races where the explicit
-  delete failed).
+  on the PR head branch; a second approval squash-merges (ADR-146).
+- A symmetric `POST /api/admin/reject` closes the PR.
+- R2 lifecycle rule to add: anything in `pending/` older than 14 days
+  is purged (the server itself deletes nothing).
 - Build guard in `packages/schema-engine/src/cli/validate.ts` fails
   CI on any `staging://` URL surviving in `main`, so an admin who
   tried to merge a PR directly on GitHub (bypassing the dashboard)
   doesn't ship broken URLs.
 - **Exit**: an admin uploading an image goes through `pending/`;
-  approving the PR via dashboard promotes the bytes + merges in
-  one operation. PR rejected → `pending/` object deleted
-  immediately + lifecycle as belt-and-suspenders.
+  approving the PR via dashboard promotes the bytes, then merges on a
+  second approval once the checks pass (ADR-146).
 
 #### Phase 7.2: Open writes to anyone (anonymous + authenticated)
 
@@ -957,9 +953,9 @@ require GitHub login. Login is opt-in for attribution.
   computation server-side so the rendering matches the editor),
   staged image previews via `/api/preview/...`, raw GitHub PR link.
 - Action buttons (call GitHub API server-side):
-  - "Approve & merge" → squash-merge (triggers promote-images).
+  - "Approve & merge" → squash-merge (publishes its images first).
   - "Request changes" → comment + draft state.
-  - "Close" → close without merging (lifecycle purges staged
+  - "Close" → close without merging (the lifecycle rule, once there, purges staged
     assets).
 - Block-contributor shortcut writes to a server-side allow-list
   store (Phase 7.4 if/when this needs to outgrow env vars).

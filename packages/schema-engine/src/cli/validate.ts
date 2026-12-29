@@ -4,12 +4,8 @@
  *
  * Also enforces the post-merge invariant from ADR-015 / Phase 7.1:
  * no entity JSON on `main` may contain a `staging://` URL. Those
- * are transient placeholders that the `promote-images.yml`
- * workflow rewrites to canonical public URLs after the bytes are
- * copied from `pending/` to `images/` on R2. A `staging://`
- * survivor means the workflow didn't run (or only half-ran) — CI
- * fails the PR here so a half-applied promote can't reach
- * downstream consumers (preview app, public app, db-builder).
+ * are placeholders that an admin's approval in the dashboard queue
+ * rewrites to public URLs. One left means the PR is not approved yet.
  */
 import { loadEntities } from '../entity-loader.ts';
 import { loadSchemas } from '../loader.ts';
@@ -48,8 +44,8 @@ for (const entity of loaded.entities.values()) {
 if (stagingOffenders.length > 0) {
   process.stderr.write(
     '\nstaging:// URLs found in committed entity JSON — the\n'
-      + 'promote-images workflow needs to run (or finish) before this\n'
-      + 'data can land on main. See ADR-015 / docs/IMAGES.md.\n\n',
+      + 'images must be approved in the dashboard queue before this data\n'
+      + 'can land on main. See docs/IMAGES.md.\n\n',
   );
   for (const o of stagingOffenders) {
     process.stderr.write(`  ${o.id}\n`);

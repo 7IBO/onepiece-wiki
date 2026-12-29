@@ -52,14 +52,10 @@ async function loadSdk(): Promise<SdkBundle> {
  * Two-stage storage (ADR-015 / Phase 7.1).
  *
  *  - Uploads land in `pending/` — a private prefix served only via
- *    short-lived signed URLs. The R2 bucket has a lifecycle rule
- *    that purges objects under this prefix after 14 days, so PRs
- *    that close without merging never leak bytes forever.
- *  - On PR merge, the `promote-images.yml` GitHub Actions workflow
- *    S3-copies referenced `pending/<key>` objects to `images/<key>`
- *    (the public CDN prefix) and opens a follow-up commit rewriting
- *    any `staging://<key>` URLs in entity JSON to the canonical
- *    public URL.
+ *    short-lived signed URLs. Nothing purges it yet (`IMAGES.md`).
+ *  - An admin's approval copies `pending/<key>` to `images/<key>`, the
+ *    public prefix, and rewrites the `staging://<key>` address on the
+ *    PR branch (`admin-promote.ts`).
  *
  *  Until Phase 7.2 lands (contributor auth), the dashboard still
  *  gates `/api/uploads/presign` behind admin auth, so the only
@@ -150,9 +146,8 @@ export const ALLOWED_IMAGE_TYPES: ReadonlySet<string> = new Set([
  *
  * Layout: `pending/<slug>-<rand>.<ext>`. The flat layout matches
  * the convention in /docs/IMAGES.md ("flat layout handles reuse
- * cleanly"); the `pending/` prefix is what makes the object
- * subject to the lifecycle purge until the merge workflow
- * promotes it to `images/`.
+ * cleanly"); the `pending/` prefix keeps the object
+ * private until an approval copies it to `images/`.
  *
  * The `prefix` argument is exposed so promotion code (and tests)
  * can build keys under `images/` too, but every real upload uses
@@ -173,8 +168,8 @@ export function buildObjectKey(filename: string, prefix: string = PENDING_PREFIX
 }
 
 /**
- * URL scheme stored on the entity `url` property until the merge
- * workflow rewrites it. Frontend code resolves `staging://<key>`
+ * URL scheme stored on the entity `url` property until the approval
+ * rewrites it. Frontend code resolves `staging://<key>`
  * by hitting `/api/preview/<key>` (signed read URL, 60s TTL).
  */
 export const STAGING_URL_PREFIX = 'staging://';
@@ -208,8 +203,8 @@ export function publicKeyFor(stagingKey: string): string {
 export type PresignResult = {
   readonly uploadUrl: string;
   /** `staging://<key>` placeholder. The dashboard stores this on
-   *  the entity JSON until the promote-images workflow rewrites
-   *  it to the canonical public URL after the PR merges. */
+   *  the entity JSON until an approval rewrites it to the
+   *  canonical public URL. */
   readonly stagingUrl: string;
   readonly key: string;
   readonly expiresIn: number;

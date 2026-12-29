@@ -143,25 +143,18 @@ const UI_STRINGS = {
   queueWorking: { en: 'Working…', fr: 'En cours…' },
   queueApproved: { en: 'PR #{n} merged.', fr: 'PR #{n} fusionnée.' },
   queuePromoted: {
-    en: 'Images of PR #{n} published. Its checks run again: approve once more when they pass.',
-    fr:
-      'Images de la PR #{n} publiées. Ses contrôles repassent : approuve encore une fois quand ils sont verts.',
+    en: 'Images of PR #{n} published. Approve it again once its checks pass.',
+    fr: 'Images de la PR #{n} publiées. Approuve-la encore une fois ses contrôles verts.',
   },
   queueRejected: { en: 'PR #{n} closed.', fr: 'PR #{n} fermée.' },
   queueOpenOnGithub: { en: 'Open on GitHub', fr: 'Ouvrir sur GitHub' },
-  queueConfirmApproveTitle: {
-    en: 'Approve & merge PR #{n}?',
-    fr: 'Approuver et fusionner la PR #{n} ?',
-  },
+  queueConfirmApproveTitle: { en: 'Approve PR #{n}?', fr: 'Approuver la PR #{n} ?' },
   queueConfirmApproveBody: {
-    en: '“{title}” will be merged into the data repository.',
-    fr: '« {title} » sera fusionnée dans le dépôt de données.',
+    en: '“{title}” will be merged, or its images published first.',
+    fr: '« {title} » sera fusionnée, ou d’abord ses images publiées.',
   },
   queueConfirmRejectTitle: { en: 'Reject PR #{n}?', fr: 'Rejeter la PR #{n} ?' },
-  queueConfirmRejectBody: {
-    en: '“{title}” will be closed and its staged images deleted.',
-    fr: '« {title} » sera fermée et ses images en attente supprimées.',
-  },
+  queueConfirmRejectBody: { en: '“{title}” will be closed.', fr: '« {title} » sera fermée.' },
   queueDetailEmpty: {
     en: 'No structured data change in this PR.',
     fr: 'Aucun changement de données structurées dans cette PR.',
