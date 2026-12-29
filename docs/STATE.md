@@ -17,6 +17,21 @@ this file is the current status + the open threads.
 
 **Last updated**: 2026-12-29 (une révélation ne se devine plus avant l'heure)
 
+## 2026-12-29 : 28 lieux ajoutés, les autres rangés
+
+- 19 îles de Totto Land, quatre régions de Wano, le Dock 1, Scrap Island,
+  G-4, deux royaumes : lus dans la copie officielle (`fandom:locations`),
+  chacun ouvert au chapitre qui le nomme. Le wiki compte 364 lieux.
+- 19 anciens lieux s'ouvraient à leur premier dessin, donc trop tôt :
+  Dawn Island passe de 1 à 589, Onigashima de 793 à 920, Pangaea Castle de
+  142 à 906. Elbaph s'ouvre plus tôt, à 116, où Dorry le nomme.
+- Quatre lieux de mangas dérivés portaient un chapitre du manga principal :
+  leur date est retirée.
+- Tous étaient marqués « île ». Ville, royaume, bâtiment, base… sont
+  corrigés, avec un type ajouté : `natural_site` (montagne, désert, rivière).
+- 98 lieux disent lequel les contient (`part-of-location`).
+- Reste : aucun lieu n'a de nom français.
+
 ## 2026-12-29 : 256 liens entre personnages et organisations
 
 - Écrits à la main dans les fiches des personnages, chacun au chapitre où

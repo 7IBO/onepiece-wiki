@@ -8,11 +8,11 @@
     "name": [
       {
         "value_key": "location.shimotsuki-village.name",
-        "since": "manga-chapter:5"
+        "since": "manga-chapter:440"
       }
     ],
     "location_subtype": {
-      "value": "island"
+      "value": "village"
     },
     "region": {
       "value": "east_blue"

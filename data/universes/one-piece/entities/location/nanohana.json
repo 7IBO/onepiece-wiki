@@ -12,8 +12,13 @@
       }
     ],
     "location_subtype": {
-      "value": "island"
+      "value": "city"
     }
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "part-of-location",
+      "target": "location:arabasta-kingdom"
+    }
+  ]
 }

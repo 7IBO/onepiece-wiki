@@ -8,11 +8,11 @@
     "name": [
       {
         "value_key": "location.spider-miles.name",
-        "since": "manga-chapter:752"
+        "since": "manga-chapter:761"
       }
     ],
     "location_subtype": {
-      "value": "island"
+      "value": "town"
     },
     "region": {
       "value": "north_blue"

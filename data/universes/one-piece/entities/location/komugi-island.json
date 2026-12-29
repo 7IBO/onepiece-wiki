@@ -1,0 +1,24 @@
+{
+  "id": "location:komugi-island",
+  "type": "location",
+  "schema_version": 1,
+  "slug": "komugi-island",
+  "canonical_name_key": "location.komugi-island.name",
+  "properties": {
+    "name": [
+      {
+        "value_key": "location.komugi-island.name",
+        "since": "manga-chapter:891"
+      }
+    ],
+    "location_subtype": {
+      "value": "island"
+    }
+  },
+  "relations": [
+    {
+      "type": "part-of-location",
+      "target": "location:totto-land"
+    }
+  ]
+}

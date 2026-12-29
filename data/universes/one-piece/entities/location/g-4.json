@@ -1,0 +1,19 @@
+{
+  "id": "location:g-4",
+  "type": "location",
+  "schema_version": 1,
+  "slug": "g-4",
+  "canonical_name_key": "location.g-4.name",
+  "properties": {
+    "name": [
+      {
+        "value_key": "location.g-4.name",
+        "since": "manga-chapter:1115"
+      }
+    ],
+    "location_subtype": {
+      "value": "marine_base"
+    }
+  },
+  "relations": []
+}

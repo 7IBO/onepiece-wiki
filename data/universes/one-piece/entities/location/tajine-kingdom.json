@@ -1,0 +1,19 @@
+{
+  "id": "location:tajine-kingdom",
+  "type": "location",
+  "schema_version": 1,
+  "slug": "tajine-kingdom",
+  "canonical_name_key": "location.tajine-kingdom.name",
+  "properties": {
+    "name": [
+      {
+        "value_key": "location.tajine-kingdom.name",
+        "since": "manga-chapter:905"
+      }
+    ],
+    "location_subtype": {
+      "value": "kingdom"
+    }
+  },
+  "relations": []
+}

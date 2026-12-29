@@ -8,12 +8,17 @@
     "name": [
       {
         "value_key": "location.pangaea-castle.name",
-        "since": "manga-chapter:142"
+        "since": "manga-chapter:906"
       }
     ],
     "location_subtype": {
-      "value": "island"
+      "value": "building"
     }
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "part-of-location",
+      "target": "location:mary-geoise"
+    }
+  ]
 }

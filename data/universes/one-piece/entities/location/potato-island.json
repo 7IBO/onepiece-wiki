@@ -1,0 +1,24 @@
+{
+  "id": "location:potato-island",
+  "type": "location",
+  "schema_version": 1,
+  "slug": "potato-island",
+  "canonical_name_key": "location.potato-island.name",
+  "properties": {
+    "name": [
+      {
+        "value_key": "location.potato-island.name",
+        "since": "manga-chapter:894"
+      }
+    ],
+    "location_subtype": {
+      "value": "island"
+    }
+  },
+  "relations": [
+    {
+      "type": "part-of-location",
+      "target": "location:totto-land"
+    }
+  ]
+}

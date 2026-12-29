@@ -15,5 +15,10 @@
       "value": "island"
     }
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "part-of-location",
+      "target": "location:udon"
+    }
+  ]
 }

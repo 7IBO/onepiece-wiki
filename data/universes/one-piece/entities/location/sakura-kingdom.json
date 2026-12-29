@@ -8,11 +8,11 @@
     "name": [
       {
         "value_key": "location.sakura-kingdom.name",
-        "since": "manga-chapter:142"
+        "since": "manga-chapter:243"
       }
     ],
     "location_subtype": {
-      "value": "island"
+      "value": "kingdom"
     }
   },
   "relations": []

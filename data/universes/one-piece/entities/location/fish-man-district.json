@@ -12,8 +12,13 @@
       }
     ],
     "location_subtype": {
-      "value": "island"
+      "value": "fishman_district"
     }
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "part-of-location",
+      "target": "location:fish-man-island"
+    }
+  ]
 }

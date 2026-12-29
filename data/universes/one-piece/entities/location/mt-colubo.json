@@ -8,12 +8,17 @@
     "name": [
       {
         "value_key": "location.mt-colubo.name",
-        "since": "manga-chapter:582"
+        "since": "manga-chapter:586"
       }
     ],
     "location_subtype": {
-      "value": "island"
+      "value": "natural_site"
     }
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "part-of-location",
+      "target": "location:dawn-island"
+    }
+  ]
 }

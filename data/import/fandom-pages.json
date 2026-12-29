@@ -18186,6 +18186,14 @@
       "lastImportedAt": "2026-09-10T16:07:06.540Z"
     },
     {
+      "entityId": "location:biscuits-island",
+      "page": "Biscuits Island",
+      "pageId": 296113,
+      "redirects": [],
+      "lastRevId": 1944969,
+      "lastImportedAt": "2026-12-29T22:32:54.628Z"
+    },
+    {
       "entityId": "location:blacksmith-village",
       "page": "Blacksmith Village",
       "pageId": 356045,
@@ -18266,6 +18274,14 @@
       "lastImportedAt": "2026-09-10T16:07:06.540Z"
     },
     {
+      "entityId": "location:cacao-island",
+      "page": "Cacao Island",
+      "pageId": 285963,
+      "redirects": [],
+      "lastRevId": 2101262,
+      "lastImportedAt": "2026-12-29T22:32:54.628Z"
+    },
+    {
       "entityId": "location:cactus-island",
       "page": "Cactus Island",
       "pageId": 4516,
@@ -18298,6 +18314,14 @@
       "lastImportedAt": "2026-09-10T16:07:06.540Z"
     },
     {
+      "entityId": "location:candy-island",
+      "page": "Candy Island",
+      "pageId": 296114,
+      "redirects": [],
+      "lastRevId": 2065657,
+      "lastImportedAt": "2026-12-29T22:32:54.628Z"
+    },
+    {
       "entityId": "location:carta",
       "page": "Carta",
       "pageId": 244848,
@@ -18328,6 +18352,14 @@
       "redirects": [],
       "lastRevId": 2120854,
       "lastImportedAt": "2026-09-10T16:07:06.540Z"
+    },
+    {
+      "entityId": "location:cheese-island",
+      "page": "Cheese Island",
+      "pageId": 295512,
+      "redirects": [],
+      "lastRevId": 1944970,
+      "lastImportedAt": "2026-12-29T22:32:54.628Z"
     },
     {
       "entityId": "location:clockwork-island",
@@ -18402,6 +18434,14 @@
       "lastImportedAt": "2026-09-10T16:07:06.540Z"
     },
     {
+      "entityId": "location:cutlery-island",
+      "page": "Cutlery Island",
+      "pageId": 306196,
+      "redirects": [],
+      "lastRevId": 2127701,
+      "lastImportedAt": "2026-12-29T22:32:54.628Z"
+    },
+    {
       "entityId": "location:dawn-island",
       "page": "Dawn Island",
       "pageId": 12018,
@@ -18432,6 +18472,14 @@
       "redirects": [],
       "lastRevId": 2048189,
       "lastImportedAt": "2026-09-10T16:07:06.540Z"
+    },
+    {
+      "entityId": "location:dock-1",
+      "page": "Dock 1",
+      "pageId": 8309,
+      "redirects": [],
+      "lastRevId": 1934094,
+      "lastImportedAt": "2026-12-29T22:32:54.628Z"
     },
     {
       "entityId": "location:doerena-kingdom",
@@ -18660,6 +18708,14 @@
       "lastImportedAt": "2026-09-10T16:07:06.540Z"
     },
     {
+      "entityId": "location:flavor-island",
+      "page": "Flavor Island",
+      "pageId": 302132,
+      "redirects": [],
+      "lastRevId": 1945539,
+      "lastImportedAt": "2026-12-29T22:32:54.628Z"
+    },
+    {
       "entityId": "location:flevance",
       "page": "Flevance",
       "pageId": 255680,
@@ -18740,6 +18796,22 @@
       "lastImportedAt": "2026-09-10T16:07:06.540Z"
     },
     {
+      "entityId": "location:fruits-island",
+      "page": "Fruits Island",
+      "pageId": 305316,
+      "redirects": [],
+      "lastRevId": 1971339,
+      "lastImportedAt": "2026-12-29T22:32:54.628Z"
+    },
+    {
+      "entityId": "location:funwari-island",
+      "page": "Funwari Island",
+      "pageId": 305319,
+      "redirects": [],
+      "lastRevId": 2019366,
+      "lastImportedAt": "2026-12-29T22:32:54.628Z"
+    },
+    {
       "entityId": "location:g-1",
       "page": "G-1",
       "pageId": 46989,
@@ -18770,6 +18842,14 @@
       "redirects": [],
       "lastRevId": 2127779,
       "lastImportedAt": "2026-09-10T16:07:06.540Z"
+    },
+    {
+      "entityId": "location:g-4",
+      "page": "G-4",
+      "pageId": 346423,
+      "redirects": [],
+      "lastRevId": 2127780,
+      "lastImportedAt": "2026-12-29T22:32:54.628Z"
     },
     {
       "entityId": "location:g-5",
@@ -18980,6 +19060,14 @@
       "lastImportedAt": "2026-09-10T16:07:06.540Z"
     },
     {
+      "entityId": "location:hakumai",
+      "page": "Hakumai",
+      "pageId": 320312,
+      "redirects": [],
+      "lastRevId": 2091361,
+      "lastImportedAt": "2026-12-29T22:32:54.628Z"
+    },
+    {
       "entityId": "location:hand-island",
       "page": "Hand Island",
       "pageId": 179870,
@@ -19026,6 +19114,14 @@
       "redirects": [],
       "lastRevId": 2115109,
       "lastImportedAt": "2026-09-10T16:07:06.540Z"
+    },
+    {
+      "entityId": "location:ice-island",
+      "page": "Ice Island",
+      "pageId": 305322,
+      "redirects": [],
+      "lastRevId": 1945543,
+      "lastImportedAt": "2026-12-29T22:32:54.628Z"
     },
     {
       "entityId": "location:iceberg-island",
@@ -19076,12 +19172,28 @@
       "lastImportedAt": "2026-09-10T16:07:06.540Z"
     },
     {
+      "entityId": "location:jam-island",
+      "page": "Jam Island",
+      "pageId": 287491,
+      "redirects": [],
+      "lastRevId": 2000372,
+      "lastImportedAt": "2026-12-29T22:32:54.628Z"
+    },
+    {
       "entityId": "location:jaya",
       "page": "Jaya",
       "pageId": 4664,
       "redirects": [],
       "lastRevId": 2085525,
       "lastImportedAt": "2026-09-10T16:07:06.540Z"
+    },
+    {
+      "entityId": "location:jelly-island",
+      "page": "Jelly Island",
+      "pageId": 305320,
+      "redirects": [],
+      "lastRevId": 2033389,
+      "lastImportedAt": "2026-12-29T22:32:54.628Z"
     },
     {
       "entityId": "location:jewel-ice-sheet",
@@ -19192,6 +19304,14 @@
       "lastImportedAt": "2026-09-10T16:07:06.540Z"
     },
     {
+      "entityId": "location:komugi-island",
+      "page": "Komugi Island",
+      "pageId": 303515,
+      "redirects": [],
+      "lastRevId": 1991766,
+      "lastImportedAt": "2026-12-29T22:32:54.628Z"
+    },
+    {
       "entityId": "location:kuen-village",
       "page": "Kuen Village",
       "pageId": 315129,
@@ -19216,6 +19336,14 @@
       ],
       "lastRevId": 2120892,
       "lastImportedAt": "2026-09-10T16:07:06.540Z"
+    },
+    {
+      "entityId": "location:kuri",
+      "page": "Kuri",
+      "pageId": 303376,
+      "redirects": [],
+      "lastRevId": 2107419,
+      "lastImportedAt": "2026-12-29T22:32:54.628Z"
     },
     {
       "entityId": "location:kutsukku-island",
@@ -19266,6 +19394,14 @@
       "redirects": [],
       "lastRevId": 2119910,
       "lastImportedAt": "2026-09-10T16:07:06.540Z"
+    },
+    {
+      "entityId": "location:liqueur-island",
+      "page": "Liqueur Island",
+      "pageId": 302134,
+      "redirects": [],
+      "lastRevId": 1945550,
+      "lastImportedAt": "2026-12-29T22:32:54.628Z"
     },
     {
       "entityId": "location:little-garden",
@@ -19428,6 +19564,14 @@
       "redirects": [],
       "lastRevId": 1950861,
       "lastImportedAt": "2026-09-10T16:07:06.540Z"
+    },
+    {
+      "entityId": "location:milenge-island",
+      "page": "Milenge Island",
+      "pageId": 305321,
+      "redirects": [],
+      "lastRevId": 1945553,
+      "lastImportedAt": "2026-12-29T22:32:54.628Z"
     },
     {
       "entityId": "location:minion-island",
@@ -19644,6 +19788,14 @@
       "lastImportedAt": "2026-09-10T16:07:06.540Z"
     },
     {
+      "entityId": "location:nuts-island",
+      "page": "Nuts Island",
+      "pageId": 295501,
+      "redirects": [],
+      "lastRevId": 2049182,
+      "lastImportedAt": "2026-12-29T22:32:54.628Z"
+    },
+    {
       "entityId": "location:ocean-s-navel",
       "page": "Ocean's Navel",
       "pageId": 4929,
@@ -19756,6 +19908,14 @@
       "lastImportedAt": "2026-09-10T16:07:06.540Z"
     },
     {
+      "entityId": "location:piepie-island",
+      "page": "Piepie Island",
+      "pageId": 313448,
+      "redirects": [],
+      "lastRevId": 2019373,
+      "lastImportedAt": "2026-12-29T22:32:54.628Z"
+    },
+    {
       "entityId": "location:pinwhale-village",
       "page": "Pinwhale Village",
       "pageId": 355200,
@@ -19780,12 +19940,28 @@
       "lastImportedAt": "2026-09-10T16:07:06.540Z"
     },
     {
+      "entityId": "location:poripori-island",
+      "page": "Poripori Island",
+      "pageId": 303514,
+      "redirects": [],
+      "lastRevId": 1991767,
+      "lastImportedAt": "2026-12-29T22:32:54.628Z"
+    },
+    {
       "entityId": "location:port-chibaralta-island",
       "page": "Port Chibaralta Island",
       "pageId": 308931,
       "redirects": [],
       "lastRevId": 1965203,
       "lastImportedAt": "2026-09-10T16:07:06.540Z"
+    },
+    {
+      "entityId": "location:potato-island",
+      "page": "Potato Island",
+      "pageId": 313447,
+      "redirects": [],
+      "lastRevId": 2019374,
+      "lastImportedAt": "2026-12-29T22:32:54.628Z"
     },
     {
       "entityId": "location:primula",
@@ -19902,6 +20078,14 @@
       "lastImportedAt": "2026-09-10T16:07:06.540Z"
     },
     {
+      "entityId": "location:ringo",
+      "page": "Ringo",
+      "pageId": 317026,
+      "redirects": [],
+      "lastRevId": 2104559,
+      "lastImportedAt": "2026-12-29T22:32:54.628Z"
+    },
+    {
       "entityId": "location:risky-red-island",
       "page": "Risky Red Island",
       "pageId": 133305,
@@ -19916,6 +20100,14 @@
       "redirects": [],
       "lastRevId": 2085872,
       "lastImportedAt": "2026-09-10T16:07:06.540Z"
+    },
+    {
+      "entityId": "location:rokumitsu-island",
+      "page": "Rokumitsu Island",
+      "pageId": 305323,
+      "redirects": [],
+      "lastRevId": 2019365,
+      "lastImportedAt": "2026-12-29T22:32:54.628Z"
     },
     {
       "entityId": "location:rommel-kingdom",
@@ -20082,6 +20274,14 @@
       "lastImportedAt": "2026-09-10T16:07:06.540Z"
     },
     {
+      "entityId": "location:scrap-island",
+      "page": "Scrap Island",
+      "pageId": 6270,
+      "redirects": [],
+      "lastRevId": 2022829,
+      "lastImportedAt": "2026-12-29T22:32:54.628Z"
+    },
+    {
       "entityId": "location:sea-forest",
       "page": "Sea Forest",
       "pageId": 62613,
@@ -20180,6 +20380,14 @@
       "redirects": [],
       "lastRevId": 2108476,
       "lastImportedAt": "2026-09-10T16:07:06.540Z"
+    },
+    {
+      "entityId": "location:shishano-kingdom",
+      "page": "Shishano Kingdom",
+      "pageId": 307662,
+      "redirects": [],
+      "lastRevId": 2122068,
+      "lastImportedAt": "2026-12-29T22:32:54.628Z"
     },
     {
       "entityId": "location:silver-mine",
@@ -20354,6 +20562,14 @@
       "lastImportedAt": "2026-09-10T16:07:06.540Z"
     },
     {
+      "entityId": "location:tajine-kingdom",
+      "page": "Tajine Kingdom",
+      "pageId": 307668,
+      "redirects": [],
+      "lastRevId": 2053857,
+      "lastImportedAt": "2026-12-29T22:32:54.628Z"
+    },
+    {
       "entityId": "location:tamarisk",
       "page": "Tamarisk",
       "pageId": 16960,
@@ -20508,6 +20724,14 @@
       "redirects": [],
       "lastRevId": 2114327,
       "lastImportedAt": "2026-09-10T16:07:06.540Z"
+    },
+    {
+      "entityId": "location:udon",
+      "page": "Udon",
+      "pageId": 312924,
+      "redirects": [],
+      "lastRevId": 2092891,
+      "lastImportedAt": "2026-12-29T22:32:54.628Z"
     },
     {
       "entityId": "location:ukkari-hot-spring-island",

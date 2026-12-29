@@ -12,8 +12,13 @@
       }
     ],
     "location_subtype": {
-      "value": "island"
+      "value": "town"
     }
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "part-of-location",
+      "target": "location:dressrosa"
+    }
+  ]
 }

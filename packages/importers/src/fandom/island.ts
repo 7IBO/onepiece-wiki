@@ -77,6 +77,7 @@ export type IslandMapResult = {
 /** Noms d'infobox reconnus (analyseur ADR-092). */
 export const ISLAND_INFOBOX_NAMES: readonly string[] = [
   'Island Box',
+  'Island_Box',
   'Islandbox',
   'Island box',
   'Infobox island',

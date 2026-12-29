@@ -8,11 +8,11 @@
     "name": [
       {
         "value_key": "location.blue-sea.name",
-        "since": "manga-chapter:1"
+        "since": "manga-chapter:238"
       }
     ],
     "location_subtype": {
-      "value": "island"
+      "value": "sea"
     }
   },
   "relations": []
