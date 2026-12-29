@@ -47,15 +47,7 @@
     },
     "blood_type": {
       "value": "X"
-    },
-    "occupation": [
-      {
-        "value": [
-          "scientist"
-        ],
-        "since": "manga-chapter:664"
-      }
-    ]
+    }
   },
   "relations": [
     {

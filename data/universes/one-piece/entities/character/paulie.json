@@ -29,15 +29,7 @@
     },
     "blood_type": {
       "value": "S"
-    },
-    "occupation": [
-      {
-        "value": [
-          "shipwright"
-        ],
-        "since": "manga-chapter:488"
-      }
-    ]
+    }
   },
   "relations": []
 }

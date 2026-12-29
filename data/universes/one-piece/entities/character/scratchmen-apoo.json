@@ -47,13 +47,5 @@
       "value": "XF"
     }
   },
-  "relations": [
-    {
-      "type": "ate-fruit",
-      "target": "devil-fruit:oto-oto-no-mi",
-      "qualifiers": {
-        "since": "manga-chapter:509"
-      }
-    }
-  ]
+  "relations": []
 }

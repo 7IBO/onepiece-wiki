@@ -9131,7 +9131,11 @@ list, search or link.
   longer, a name early spoils.
 - An address can differ from the title of the wiki's page
   (`trafalgar-law`, `whitebeard`, `mr-3`). The ledger keeps the pair.
-- A page can open a few chapters after the character is drawn.
+- A page can open long after the character is drawn (Rayleigh: 500, drawn
+  in 19). The box's « First appearance » would be false, so the site says
+  « Known from », on every page.
+- A fruit is linked from the chapter that says who ate it, never from its
+  first use, and occupations are left out: the box mixes covers with jobs.
 - The box writes a status as a digit since the first imports, which read
   it as alive. The mapper now reads it; the characters already imported
   keep the wrong value until they are corrected in their own change.

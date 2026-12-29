@@ -35,22 +35,14 @@
     },
     "blood_type": {
       "value": "X"
-    },
-    "occupation": [
-      {
-        "value": [
-          "shipwright"
-        ],
-        "since": "manga-chapter:345"
-      }
-    ]
+    }
   },
   "relations": [
     {
       "type": "ate-fruit",
       "target": "devil-fruit:ushi-ushi-no-mi-model-giraffe",
       "qualifiers": {
-        "since": "manga-chapter:401"
+        "since": "manga-chapter:402"
       }
     }
   ]

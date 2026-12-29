@@ -43,13 +43,5 @@
       "value": "S"
     }
   },
-  "relations": [
-    {
-      "type": "ate-fruit",
-      "target": "devil-fruit:nui-nui-no-mi",
-      "qualifiers": {
-        "since": "manga-chapter:711"
-      }
-    }
-  ]
+  "relations": []
 }

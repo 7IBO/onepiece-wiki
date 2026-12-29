@@ -37,13 +37,5 @@
       "value": "F"
     }
   },
-  "relations": [
-    {
-      "type": "ate-fruit",
-      "target": "devil-fruit:hito-hito-no-mi-model-daibutsu",
-      "qualifiers": {
-        "since": "manga-chapter:571"
-      }
-    }
-  ]
+  "relations": []
 }

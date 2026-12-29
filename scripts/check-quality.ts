@@ -257,7 +257,11 @@ function clones(): Record<string, number> {
 }
 
 function measure(): Measure {
-  const files = execFileSync('git', ['ls-files', '-z'], { encoding: 'utf8' })
+  const files = execFileSync('git', ['ls-files', '-z'], {
+    encoding: 'utf8',
+    // The list of files passed the default of 1 MiB.
+    maxBuffer: 64 * 1024 * 1024,
+  })
     .split('\0')
     .filter((f) => f && checked(f));
   const now: Measure = { lines: {}, comments: {}, clones: {} };

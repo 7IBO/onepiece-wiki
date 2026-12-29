@@ -9,19 +9,19 @@
       {
         "value_key": "character.gan-fall.name.common",
         "name_type": "common",
-        "since": "manga-chapter:244"
+        "since": "manga-chapter:255"
       }
     ],
     "epithet": [
       {
         "value_key": "character.gan-fall.epithet.knight-of-the-sky",
-        "since": "manga-chapter:244"
+        "since": "manga-chapter:255"
       }
     ],
     "status": [
       {
         "value": "alive",
-        "since": "manga-chapter:244"
+        "since": "manga-chapter:255"
       }
     ],
     "height": [

@@ -19,23 +19,19 @@ import {
   recordImports,
 } from '../fandom/registry.ts';
 import { fetchWithInfobox } from '../fandom/tabs-top.ts';
-import { loadVocabularyIndexes } from '../fandom/vocabulary.ts';
 import { stageCitedSources } from './stage-cited-sources.ts';
 
 const IMPORT_DIR = join(REPO_ROOT, 'data', 'import');
 const ENTITIES = join(REPO_ROOT, 'data', 'universes', 'one-piece', 'entities');
 
-/** The first chapter each entity is dated by, for those that are. */
-async function datedEntities(): Promise<ReadonlyMap<string, string>> {
-  const out = new Map<string, string>();
+/** The entities that carry a chapter of their own. */
+async function datedEntities(): Promise<ReadonlySet<string>> {
+  const out = new Set<string>();
   for await (const file of new Bun.Glob('*/*.json').scan({ cwd: ENTITIES })) {
     const text = await Bun.file(join(ENTITIES, file)).text();
-    const chapters = [...text.matchAll(/"since": "manga-chapter:(\d+)"/g)].map((m) => Number(m[1]));
-    if (chapters.length === 0) continue;
-    out.set(
-      file.replace(/\.json$/, '').replace('/', ':'),
-      `manga-chapter:${Math.min(...chapters)}`,
-    );
+    if (text.includes('"since": "manga-chapter:')) {
+      out.add(file.replace(/\.json$/, '').replace('/', ':'));
+    }
   }
   return out;
 }
@@ -48,11 +44,7 @@ async function run(path: string, stage: boolean): Promise<void> {
   const ledger = join(IMPORT_DIR, 'fandom-pages.json');
   const registry = await Bun.file(ledger).json() as FandomRegistry;
   const known = new Set(registry.pages.map((link) => link.page));
-  const occupations = (await loadVocabularyIndexes(REPO_ROOT)).get('occupations');
-  const ctx = {
-    titleIndex: buildTitleIndex(registry),
-    ...(occupations === undefined ? {} : { occupations }),
-  };
+  const ctx = { titleIndex: buildTitleIndex(registry) };
   const dated = await datedEntities();
   const client = dumpClient(await openDump(path));
 
@@ -62,7 +54,7 @@ async function run(path: string, stage: boolean): Promise<void> {
   for (const character of table.characters) {
     if (known.has(character.page)) continue;
     const page = await fetchWithInfobox(client, character.page);
-    const mapped = mapDatedCharacter(page, character, ctx, (id) => dated.get(id) ?? null);
+    const mapped = mapDatedCharacter(page, character, ctx, (id) => dated.has(id));
     if (mapped === null) throw new Error(`${character.page}: no character infobox in the copy`);
     process.stdout.write(`${mapped.entity.id}\n`);
     for (const warning of mapped.warnings) process.stdout.write(`  ${warning}\n`);

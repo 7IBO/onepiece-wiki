@@ -38,17 +38,10 @@
   },
   "relations": [
     {
-      "type": "resides-in",
-      "target": "location:hachinosu",
-      "qualifiers": {
-        "since": "manga-chapter:1059"
-      }
-    },
-    {
       "type": "ate-fruit",
       "target": "devil-fruit:hie-hie-no-mi",
       "qualifiers": {
-        "since": "manga-chapter:303"
+        "since": "manga-chapter:319"
       }
     }
   ]

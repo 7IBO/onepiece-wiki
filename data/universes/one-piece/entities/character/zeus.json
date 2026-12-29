@@ -28,13 +28,5 @@
       "value": "06-26"
     }
   },
-  "relations": [
-    {
-      "type": "member-of",
-      "target": "crew:straw-hat-pirates",
-      "qualifiers": {
-        "since": "manga-chapter:903"
-      }
-    }
-  ]
+  "relations": []
 }

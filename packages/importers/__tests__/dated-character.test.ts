@@ -22,10 +22,7 @@ const ctx = {
   }),
   occupations: new Map([['doctor', 'doctor'], ['spy', 'spy']]),
 };
-const dates: Record<string, string> = {
-  'crew:red-crew': 'manga-chapter:5',
-  'devil-fruit:kiri-kiri-no-mi': 'manga-chapter:60',
-};
+const dated = new Set(['crew:red-crew', 'devil-fruit:kiri-kiri-no-mi']);
 const cite = (chapter: number): string => `{{Qref|chap=${chapter}|Something happens.}}`;
 
 const DORA: DatedCharacter = {
@@ -42,15 +39,15 @@ type Mapped = {
   readonly properties: Record<string, readonly Record<string, unknown>[]>;
   readonly relations: readonly unknown[];
 };
-function read(box: string, dated: DatedCharacter = DORA): Mapped & { readonly en: unknown; } {
+function read(box: string, row: DatedCharacter = DORA): Mapped & { readonly en: unknown; } {
   const wikitext = `{{Char Box\n| ename = Dora D. Mask\n| jname = ドラ\n| first = ${
     cite(10)
   }\n${box}\n}}`;
   const out = mapDatedCharacter(
-    { title: dated.page, pageId: 1, wikitext },
-    dated,
+    { title: row.page, pageId: 1, wikitext },
+    row,
     ctx,
-    (id) => dates[id] ?? null,
+    (id) => dated.has(id),
   );
   if (out === null) throw new Error('no infobox');
   return { ...(out.entity as unknown as Mapped), en: out.translations.en };
@@ -105,13 +102,9 @@ describe('mapDatedCharacter', () => {
       .toBeUndefined();
   });
 
-  it('dates the occupations by the last one told, or leaves them out', () => {
-    const both = read(`| occupation = [[Doctor]];${cite(55)}<br />[[Spy]]${cite(88)}`);
-    expect(both.properties['occupation']).toEqual([
-      { value: ['doctor', 'spy'], since: 'manga-chapter:88' },
-    ]);
-    expect(read(`| occupation = [[Doctor]];${cite(55)}<br />[[Spy]]`).properties['occupation'])
-      .toBeUndefined();
+  it('leaves the occupations out: a cover reads like a job', () => {
+    const { properties } = read(`| occupation = [[Spy]]; [[Doctor]] (cover)${cite(55)}`);
+    expect(properties['occupation']).toBeUndefined();
   });
 
   it('keeps a plain membership and leaves the ended or hidden ones', () => {
@@ -121,13 +114,15 @@ describe('mapDatedCharacter', () => {
     ]);
   });
 
-  it('dates a fruit by its first use, unless a human refuses it', () => {
+  it('links a fruit only from the chapter that says who ate it', () => {
     const box = '| dfname = [[Kiri Kiri no Mi]]';
-    expect(read(box).relations).toEqual([{
-      type: 'ate-fruit',
-      target: 'devil-fruit:kiri-kiri-no-mi',
-      qualifiers: { since: 'manga-chapter:60' },
-    }]);
-    expect(read(box, { ...DORA, without: ['ate-fruit'] }).relations).toEqual([]);
+    const from = (since: string): unknown[] => [
+      { type: 'ate-fruit', target: 'devil-fruit:kiri-kiri-no-mi', qualifiers: { since } },
+    ];
+    expect(read(box).relations).toEqual([]);
+    expect(read(`${box}${cite(65)}`).relations).toEqual(from('manga-chapter:65'));
+    expect(read(box, { ...DORA, fruit: 'manga-chapter:72' }).relations)
+      .toEqual(from('manga-chapter:72'));
+    expect(read(`${box}${cite(65)}`, { ...DORA, without: ['ate-fruit'] }).relations).toEqual([]);
   });
 });

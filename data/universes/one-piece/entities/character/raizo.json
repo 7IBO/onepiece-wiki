@@ -37,13 +37,5 @@
       "value": "X"
     }
   },
-  "relations": [
-    {
-      "type": "ate-fruit",
-      "target": "devil-fruit:maki-maki-no-mi",
-      "qualifiers": {
-        "since": "manga-chapter:817"
-      }
-    }
-  ]
+  "relations": []
 }

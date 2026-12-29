@@ -37,13 +37,5 @@
       "value": "X"
     }
   },
-  "relations": [
-    {
-      "type": "ate-fruit",
-      "target": "devil-fruit:baku-baku-no-mi",
-      "qualifiers": {
-        "since": "manga-chapter:131"
-      }
-    }
-  ]
+  "relations": []
 }

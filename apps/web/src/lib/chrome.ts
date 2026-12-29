@@ -307,7 +307,7 @@ const STRINGS = {
   tabFormerUsers: { en: 'Former users', fr: 'Anciens détenteurs' },
   tabsLabel: { en: 'Parts of the page', fr: 'Parties de la fiche' },
   infobox: { en: 'At a glance', fr: 'En bref' },
-  firstAppearance: { en: 'First appearance', fr: 'Première apparition' },
+  firstAppearance: { en: 'Known from', fr: 'Connu à partir de' },
   inTruth: { en: 'In truth: {value}', fr: 'En vérité : {value}' },
   members: { en: 'Members', fr: 'Membres' },
   formerMembers: { en: 'Former members', fr: 'Anciens membres' },

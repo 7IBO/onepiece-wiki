@@ -34,15 +34,7 @@
     },
     "blood_type": {
       "value": "S"
-    },
-    "occupation": [
-      {
-        "value": [
-          "scientist"
-        ],
-        "since": "manga-chapter:684"
-      }
-    ]
+    }
   },
   "relations": [
     {
@@ -56,7 +48,7 @@
       "type": "ate-fruit",
       "target": "devil-fruit:nomi-nomi-no-mi",
       "qualifiers": {
-        "since": "manga-chapter:1066"
+        "since": "manga-chapter:1067"
       }
     }
   ]

@@ -56,13 +56,6 @@
       "qualifiers": {
         "since": "manga-chapter:925"
       }
-    },
-    {
-      "type": "ate-fruit",
-      "target": "devil-fruit:ryu-ryu-no-mi-model-brachiosaurus",
-      "qualifiers": {
-        "since": "manga-chapter:945"
-      }
     }
   ]
 }

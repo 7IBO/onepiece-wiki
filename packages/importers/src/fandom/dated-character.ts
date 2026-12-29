@@ -12,7 +12,7 @@ import type { MapperEmit } from '../emit.ts';
 import { slugify } from '../slug.ts';
 import { CHARACTER_INFOBOX_NAMES, type CharacterMapContext, mapCharacter } from './character.ts';
 import type { ParsedPage } from './client.ts';
-import { buildQrefTable, cleanValue, findTemplate, parseQrefs } from './wikitext.ts';
+import { cleanValue, findTemplate } from './wikitext.ts';
 
 const Chapter = z.string().regex(/^manga-chapter:[1-9]\d*$/);
 
@@ -30,6 +30,9 @@ export const CharacterNames = z.object({
       why: z.string().min(1),
       alias: z.boolean().optional(),
     })).min(1),
+    /** The chapter that says which fruit they ate. The first use of a power
+     *  is often unexplained, so it dates nothing. */
+    fruit: Chapter.optional(),
     /** Properties and relations a human judged told too early by the page. */
     without: z.array(z.string()).optional(),
   })),
@@ -46,7 +49,7 @@ type Edge = {
 };
 
 const BREAK = /<br\s*\/?>/i;
-/** « [[A]];{{Qref}} [[B]] »: two values on one line. */
+/** « [[A]];{{Qref}} [[B]] »: two memberships on one line. */
 const BETWEEN_LINKS = /(\}\}|\]\];)\s*(?=\[\[)/g;
 const COMMENT = /<!--[\s\S]*?-->/g;
 
@@ -87,26 +90,12 @@ function heldBack(page: ParsedPage, opensOn: string): ParsedPage | null {
   }
   params['ename'] = opensOn;
   params['alias'] = '';
+  // « Shipwright (cover) »: the field mixes covers, past and present jobs.
+  params['occupation'] = '';
   params['epithet'] = citedEpithet(params['epithet'] ?? '');
   const text = Object.entries(params).map(([key, value]) => `| ${key} = ${value}`).join('\n');
   // The article follows: it defines the references the box cites by name.
   return { ...page, wikitext: `{{Char Box\n${text}\n}}\n${page.wikitext}` };
-}
-
-/** The chapter that has told every occupation of the field; null when one
- *  is not dated. */
-function lastCited(raw: string, page: ParsedPage): string | null {
-  const table = buildQrefTable(page.wikitext);
-  let last = 0;
-  for (
-    const part of raw.replace(BETWEEN_LINKS, '$1<br />').split(BREAK)
-      .filter((p) => cleanValue(p) !== '')
-  ) {
-    const cited = parseQrefs(part, table).flatMap((s) => chapterOf(s.sourceId) ?? []);
-    if (cited.length === 0) return null;
-    last = Math.max(last, ...cited);
-  }
-  return last === 0 ? null : `manga-chapter:${last}`;
 }
 
 /** The names of the table, as the entity and its translations hold them. */
@@ -124,8 +113,8 @@ function namesOf(slug: string, dated: DatedCharacter): {
   return { entries, text };
 }
 
-/** The first chapter an entity already in the base is dated by, or null. */
-export type DatedBy = (entityId: string) => string | null;
+/** Whether an entity already in the base has a date of its own. */
+export type IsDated = (entityId: string) => boolean;
 
 /** A death or a doubt with no chapter stays undated: the site keeps it for
  *  a reader at the end. Alive says nothing, so it holds from the opening. */
@@ -139,16 +128,15 @@ function statusOf(entries: readonly Entry[], opens: string): readonly Entry[] {
 
 /**
  * The entity of a character whose names are dated, or null when the page
- * has no infobox. `datedBy` tells whether a target has a date of its own:
- * without one it opens with the first page linked to it, so a link told
- * later than the character's own opening would give it away. A fruit is
- * dated by its first use, which is its eater's, and that dates the link.
+ * has no infobox. A target without a date of its own opens with the first
+ * page linked to it, so a link told later than the character's own opening
+ * would give it away: `isDated` tells them apart.
  */
 export function mapDatedCharacter(
   page: ParsedPage,
   dated: DatedCharacter,
   ctx: CharacterMapContext,
-  datedBy: DatedBy,
+  isDated: IsDated,
 ): DatedEmit | null {
   const first = dated.names[0]!;
   const opens = chapterOf(first.since)!;
@@ -179,31 +167,12 @@ export function mapDatedCharacter(
     if (kept.length > 0) properties[id] = kept;
   }
 
-  const occupation = properties['occupation'] as readonly Entry[] | undefined;
-  if (occupation !== undefined) {
-    const raw = findTemplate(held.wikitext, 'Char Box')?.named['occupation'] ?? '';
-    const since = lastCited(raw, held);
-    if (since === null) {
-      delete properties['occupation'];
-      warnings.push('occupation: one of them is not dated, left out');
-    } else {
-      const at = chapterOf(since)!;
-      properties['occupation'] = occupation.map((entry) => ({
-        ...entry,
-        since: at < opens ? first.since : since,
-      }));
-    }
-  }
-
   const edges = (mapped.entity.relations as readonly Edge[])
     .filter((edge) => dated.without?.includes(edge.type) !== true);
-  const fruits = edges.filter((edge) => edge.type === 'ate-fruit').length;
   const relations = edges.flatMap((edge) => {
-    const own = datedBy(edge.target);
-    const since = edge.qualifiers?.since
-      ?? (edge.type === 'ate-fruit' && fruits === 1 ? own ?? undefined : undefined);
+    const since = (edge.type === 'ate-fruit' ? dated.fruit : undefined) ?? edge.qualifiers?.since;
     const at = chapterOf(since);
-    if (since === undefined || at === null || (at > opens && own === null)) {
+    if (since === undefined || at === null || (at > opens && !isDated(edge.target))) {
       warnings.push(`${edge.type} ${edge.target}: no date we can hold, left out`);
       return [];
     }

@@ -37,13 +37,5 @@
       "value": "F"
     }
   },
-  "relations": [
-    {
-      "type": "ate-fruit",
-      "target": "devil-fruit:juku-juku-no-mi",
-      "qualifiers": {
-        "since": "manga-chapter:924"
-      }
-    }
-  ]
+  "relations": []
 }

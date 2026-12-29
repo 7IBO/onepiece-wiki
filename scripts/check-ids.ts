@@ -52,7 +52,11 @@ const isDoc = (file: string) => /\.mdx?$/.test(file);
 const isBinary = (bytes: Buffer) => bytes.subarray(0, 8000).includes(0);
 
 if (import.meta.main) {
-  const files = execFileSync('git', ['ls-files', '-z'], { encoding: 'utf8' })
+  const files = execFileSync('git', ['ls-files', '-z'], {
+    encoding: 'utf8',
+    // The list of files passed the default of 1 MiB.
+    maxBuffer: 64 * 1024 * 1024,
+  })
     .split('\0')
     .filter(Boolean);
   const findings: string[] = [];

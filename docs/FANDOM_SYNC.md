@@ -74,11 +74,12 @@ characters: read the chapter in the copy, add their names, run without
   `trafalgar-law`, `mr-3`. Nothing on the page is dated before.
 - **The page goes by the last name** that is not marked `alias`.
 - **A fact without a chapter is left out**, a link too. A death with no
-  chapter stays undated, so only a reader at the end sees it. A fruit's
-  link is dated by the fruit's own first use, unless `without` in the
-  table refuses it.
-- **Left out for now**: occupations that mix past and present, « former »
-  memberships, and which chapters a character appears in. A chapter's
+  chapter stays undated, so only a reader at the end sees it.
+- **A fruit is linked from the chapter that says who ate it** (`fruit` in
+  the table, or the box's reference), never from its first use: a power
+  is often shown long before it is explained. `without` refuses a fact.
+- **Left out for now**: occupations (the box mixes covers, past and
+  present jobs), ended memberships, and which chapters a character appears in. A chapter's
   list names people behind a mask, so it waits for its own review.
 
 A character already in the base is left as it is.

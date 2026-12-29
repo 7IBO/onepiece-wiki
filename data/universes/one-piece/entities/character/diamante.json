@@ -44,13 +44,6 @@
       "qualifiers": {
         "since": "manga-chapter:702"
       }
-    },
-    {
-      "type": "ate-fruit",
-      "target": "devil-fruit:hira-hira-no-mi",
-      "qualifiers": {
-        "since": "manga-chapter:736"
-      }
     }
   ]
 }

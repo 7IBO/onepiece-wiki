@@ -9,7 +9,7 @@
       {
         "value_key": "character.koby.name.common",
         "name_type": "common",
-        "since": "manga-chapter:3"
+        "since": "manga-chapter:2"
       }
     ],
     "epithet": [
@@ -21,7 +21,7 @@
     "status": [
       {
         "value": "alive",
-        "since": "manga-chapter:3"
+        "since": "manga-chapter:2"
       }
     ],
     "bounty": [
