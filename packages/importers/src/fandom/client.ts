@@ -12,10 +12,6 @@
  *    page title) so repeated runs are polite to Fandom and parser
  *    work is reproducible offline,
  *  - enforces a minimum delay between live requests (rate limiting).
- *
- * NOTE (environment): cloud Claude sessions currently deny
- * `onepiece.fandom.com` at the network policy — live fetches must run
- * locally/CI or after the domain is allowlisted. See ADR-079 §6.
  */
 
 export type FandomClientOptions = {
@@ -560,16 +556,15 @@ export class FandomClient {
 
   /**
    * Wrap a transport-level fetch failure (DNS, refused CONNECT, TLS…)
-   * into an actionable message: in cloud sandboxes the proxy denies
-   * onepiece.fandom.com with CONNECT 403, and every CLI must fail FAST
-   * with a clear "Fandom unreachable" instead of a bare stack trace.
+   * into an actionable message: a network that does not allow
+   * onepiece.fandom.com refuses it at its proxy, and every CLI must fail
+   * FAST with a clear "Fandom unreachable" instead of a bare stack trace.
    */
   private unreachableError(err: unknown): Error {
     const detail = err instanceof Error ? err.message : String(err);
     return new Error(
-      `Fandom unreachable: ${detail} — ${this.baseUrl} needs direct egress; `
-        + 'cloud Claude sandboxes deny it at the proxy (CONNECT 403). '
-        + 'Run this from a machine or CI runner with egress (ADR-079 §6).',
+      `Fandom unreachable: ${detail}. Either Fandom refused the request, or this `
+        + `network does not allow ${this.baseUrl}.`,
     );
   }
 

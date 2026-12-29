@@ -129,6 +129,9 @@ function splitOnBr(raw: string): readonly string[] {
   return raw.split(/<br\s*\/?>/i).map((s) => s.trim()).filter((s) => s !== '');
 }
 
+/** Statuses an uncited page may date at the debut. */
+const NEVER_A_SPOILER: ReadonlySet<string> = new Set(['alive', 'unknown']);
+
 /** `since` candidate from a segment's Qrefs — chapters anchor better
  *  than episodes in the corpus, so manga refs win when both cite. */
 function bestSinceOf(sources: readonly QrefSource[]): string | null {
@@ -395,7 +398,13 @@ export function mapCharacter(
       const statusSource = sourceOf(statusRaw);
       properties['status'] = [{
         value: hit[1],
-        ...(statusSource !== null ? { since: statusSource } : since),
+        // Never the debut's: a death dated there would show to a reader
+        // who has just met them.
+        ...(statusSource !== null
+          ? { since: statusSource }
+          : NEVER_A_SPOILER.has(hit[1])
+          ? since
+          : {}),
       }];
     } else {
       properties['status'] = [{ value: 'alive', ...since }];

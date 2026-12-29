@@ -180,10 +180,13 @@ export function findTemplate(
  * Japanese titles are written with it, whole or in part, and
  * `cleanValue` drops templates with their content. The base is the text
  * that displays; the reading is the furigana above it, a pronunciation
- * aid. A Ruby with no reading is left for the caller to warn about.
+ * aid, and may be missing.
  */
 export function inlineRuby(value: string): string {
-  return value.replace(/\{\{\s*Ruby\s*\|([^{}|]*)\|[^{}]*\}\}/gi, (_, base: string) => base.trim());
+  return value.replace(
+    /\{\{\s*Ruby\s*\|([^{}|]*)(?:\|[^{}]*)?\}\}/gi,
+    (_, base: string) => base.trim(),
+  );
 }
 
 /**

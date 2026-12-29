@@ -1,6 +1,6 @@
 /**
- * One reading of Fandom, turned into a plan: every change since the last
- * import of the pages we follow, each at its level, and the chapters and
+ * One reading of Fandom, turned into a plan: for each page we follow that
+ * moved in the period, every change since its import, each at its level, and the chapters and
  * episodes that came out. It writes nothing: the plan is what a later
  * step applies, and what a dry run shows.
  */
@@ -42,6 +42,8 @@ export type SyncChange = {
   readonly rule?: string;
   /** The change as the review queue keeps it, whatever its level. */
   readonly item: QueueItem;
+  /** What the page stopped showing as this value came. */
+  readonly left?: readonly unknown[];
   /** The language of a text that changed under the same value. */
   readonly locale?: SourceLocale;
   /** The words behind a translation key, which the queue does not keep. */
@@ -58,7 +60,7 @@ export type SyncProblem = {
   readonly page: string;
   readonly why:
     | 'page_gone'
-    | 'page_merged'
+    | 'other_page'
     | 'revision_unreadable'
     | 'infobox_gone'
     | 'entity_unknown'
@@ -101,11 +103,12 @@ export type SyncInput = {
   readonly log?: (line: string) => void;
 };
 
-type Touched = { readonly link: FandomPageLink; readonly base: number; };
+type Touched = { readonly link: FandomPageLink; readonly base: number | 'none' | 'at_start'; };
 
 /** The followed pages the feed names, by page id so a rename is seen,
  *  with the revision to compare from: the imported one, else the one
- *  before the first change of the period. */
+ *  before the period's first edit. With neither (only its template or a
+ *  log moved), the page is read as it was when the period started. */
 export function touchedPages(
   registry: FandomRegistry,
   feed: readonly RecentChange[],
@@ -124,7 +127,9 @@ export function touchedPages(
     if (changes.length === 0) return [];
     const own = changes.filter((c) => tabsTopArticle(c.title) === null)
       .sort((a, b) => a.timestamp.localeCompare(b.timestamp));
-    return [{ link, base: link.lastRevId ?? own[0]?.oldRevId ?? 0 }];
+    const first = own.find((c) => c.created || c.oldRevId !== 0);
+    const base = link.lastRevId ?? (first?.created === true ? 'none' : first?.oldRevId);
+    return [{ link, base: base ?? 'at_start' }];
   });
 }
 
@@ -221,6 +226,7 @@ function keepFact(
       ...at,
       ...(change.locale === undefined ? {} : { locale: change.locale }),
       ...(heldAt === undefined ? {} : { held_at: heldAt }),
+      ...(change.left === undefined ? {} : { left: change.left.map((f) => f.value) }),
       ...(current === undefined && proposed === undefined ? {} : {
         texts: {
           ...(current === undefined ? {} : { current }),
@@ -241,18 +247,21 @@ function keepFact(
 type Reading = { readonly live: PageRevision; readonly base: PageRevision | null; };
 
 /** Both texts with their infobox: a main character's is in a template
- *  that has its own history, read as it was on the day of the import. */
+ *  that has its own history, read as it was on the day of the import.
+ *  A side is null when the article calls a template that cannot be read. */
 async function withInfobox(
   input: SyncInput,
   link: FandomPageLink,
   read: Reading,
-): Promise<Reading> {
+): Promise<{ readonly live: PageRevision | null; readonly base: PageRevision | null; }> {
   const template = tabsTopTemplate(read.live.wikitext);
   if (template === null) return read;
   const now = await readAt(input.client, template, input.now);
   const then = await readAt(input.client, template, link.lastImportedAt ?? input.since);
-  const joined = (page: PageRevision, box: PageRevision | null): PageRevision =>
-    box === null ? page : { ...page, wikitext: joinTabsTop(box.wikitext, page.wikitext) };
+  const joined = (page: PageRevision, box: PageRevision | null): PageRevision | null => {
+    if (tabsTopTemplate(page.wikitext) === null) return page;
+    return box === null ? null : { ...page, wikitext: joinTabsTop(box.wikitext, page.wikitext) };
+  };
   return {
     live: joined(read.live, now),
     base: read.base === null ? null : joined(read.base, then),
@@ -297,9 +306,10 @@ export async function planSync(input: SyncInput): Promise<SyncPlan> {
     if (live === undefined) {
       return problem(latest.missing.has(target ?? link.page) ? 'page_gone' : 'revision_unreadable');
     }
+    // Another page's text would read as a rewrite of this entity: ours
+    // was merged into it, or moved away and its title taken.
+    if (link.pageId !== 0 && live.pageId !== link.pageId) return problem('other_page');
     if (target !== undefined) {
-      // Another page's text would read as a rewrite of this entity.
-      if (link.pageId !== 0 && live.pageId !== link.pageId) return problem('page_merged');
       keep(
         judge,
         { entity: link.entityId, page: target, revision: live.revId },
@@ -309,14 +319,22 @@ export async function planSync(input: SyncInput): Promise<SyncPlan> {
     }
     return [{ link, base, live }];
   });
-  const bases = await readRevisions(client, moved.map((m) => m.base).filter((id) => id !== 0));
+  const bases = await readRevisions(
+    client,
+    moved.flatMap((m) => typeof m.base === 'number' ? [m.base] : []),
+  );
 
   for (const { link, base, live } of moved) {
     const entity = link.entityId;
     const at = { entity, page: live.title };
     const stored = corpus.entity(entity);
-    const was = bases.get(base) ?? null;
-    if (stored === undefined || (was === null && base !== 0)) {
+    const was = typeof base === 'number'
+      ? bases.get(base) ?? null
+      // eslint-disable-next-line no-await-in-loop
+      : base === 'none'
+      ? null
+      : await readAt(client, live.title, input.since);
+    if (stored === undefined || (was === null && base !== 'none')) {
       judge.problems.push({
         ...at,
         why: stored === undefined ? 'entity_unknown' : 'revision_unreadable',
@@ -325,6 +343,13 @@ export async function planSync(input: SyncInput): Promise<SyncPlan> {
     }
     // eslint-disable-next-line no-await-in-loop
     const read = await withInfobox(input, link, { live, base: was });
+    if (read.live === null || (read.base === null && was !== null)) {
+      judge.problems.push({
+        ...at,
+        why: read.live === null ? 'infobox_gone' : 'revision_unreadable',
+      });
+      continue;
+    }
     const map = (page: PageRevision): ReturnType<Mapper> => {
       const kind = detectKind(page.wikitext);
       if (kind.kind === 'none' || kind.kind === 'unknown') return null;

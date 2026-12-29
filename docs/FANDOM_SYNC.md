@@ -135,9 +135,7 @@ Exit codes: `0` on success, `1` on bad flags or any error (including
 ### Running it from CI (the report loop)
 
 The report is a gitignored build artifact, so a CI run would produce it
-and throw it away, and a cloud Claude session cannot reach Fandom at
-all (the sandbox proxy answers 403 CONNECT; CI runners have normal
-egress). `.github/workflows/fandom-analyze.yml` closes that loop: on
+and throw it away. `.github/workflows/fandom-analyze.yml` keeps it: on
 `workflow_dispatch` it runs the `--full` sweep, writes into
 `docs/audits/`, and **commits the report to an `audit/fandom-structure-
 <run>` branch**. The runner does the looking; the commit is how it
@@ -415,7 +413,9 @@ its feed of changes 90 days, hence the limit.
 | proposed | everything else: corrections, withdrawals, links, any fact dated before the entity's first appearance, any fact not dated |
 
 What is applied alone only ever **adds**. It never replaces or removes a
-value, and never moves a first appearance. The rules are in
+value, never moves a first appearance, and waits for a human as soon as
+the page dropped a value in the same edit, or we changed the one it
+replaces. The rules are in
 `data/import/sync-rules.json`: a new one enters once a human accepted
 about 150 of its proposals.
 
@@ -424,8 +424,11 @@ hidden, infobox gone) is listed under « not judged », never passed over.
 A value a mapper cannot read is in the report's `unread`.
 
 **Before anything writes from this plan**, the step that applies it must
-settle four things: a page's `lastRevId` may advance only once each of its
-changes is applied or queued; the queue keeps one item per subject, and
+settle six things: a page's `lastRevId` may advance only once each of its
+changes is applied or queued; each run starts from the last one that
+finished, or a failed day is lost; the pages already behind before the
+first run (684 on 2026-12-29, 173 of them last edited more than 85 days
+ago) are caught up once, since only the feed names a page here; the queue keeps one item per subject, and
 has no field for a text that changed in one language; a run stops when
 Fandom refuses it or when more than 5 % of the facts would change; and an
 episode has no stored date, so its age is told by its rank.

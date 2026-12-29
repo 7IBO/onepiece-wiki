@@ -79,6 +79,7 @@ describe('shared "* Box" helpers', () => {
   it('reads {{Ruby|base|reading}} as the written Japanese name', () => {
     const name = (jname: string): string | null => readJapaneseName(paramReader({ jname })).ja;
     expect(name('{{Ruby|秋水|しゅうすい}}')).toBe('秋水');
+    expect(name('{{Ruby|秋水}}')).toBe('秋水');
     expect(name('ワノ国編')).toBe('ワノ国編');
     // Part of a title: the words around it stay.
     expect(name('悪魔の契約〝{{Ruby|黒転支配|ドミ・リバーシ}}〟')).toBe('悪魔の契約〝黒転支配〟');

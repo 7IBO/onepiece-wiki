@@ -159,12 +159,14 @@ describe('status vocabulary mapping', () => {
 
   it.each([
     ['Deceased{{Qref|chap=574}}', 'dead', 'manga-chapter:574'],
-    ['Presumed Deceased', 'presumed_dead', 'manga-chapter:1'],
-    ['Missing', 'missing', 'manga-chapter:1'],
+    ['Presumed Deceased', 'presumed_dead', null],
+    ['Missing', 'missing', null],
     ['Unknown', 'unknown', 'manga-chapter:1'],
   ])('maps "%s" → %s', (raw, expected, since) => {
     const result = mapCharacter(syntheticPage(`${base}|status=${raw}}}`));
-    expect(result!.entity.properties['status']).toEqual([{ value: expected, since }]);
+    expect(result!.entity.properties['status']).toEqual([
+      { value: expected, ...(since === null ? {} : { since }) },
+    ]);
   });
 });
 

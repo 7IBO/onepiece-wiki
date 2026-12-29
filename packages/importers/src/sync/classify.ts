@@ -108,7 +108,8 @@ function appliedRule(
   const rule = ctx.rules.applied.find((r) =>
     r.entity_type === entityType && r.property === subject.property
   );
-  if (rule === undefined) return undefined;
+  // A value left as this one came: it may be a correction, not a step.
+  if (rule === undefined || change.left !== undefined) return undefined;
   const at = unitOf(after.anchors[0] ?? '');
   // An entity nothing places has no first appearance to protect, and
   // dating it is a human's call.

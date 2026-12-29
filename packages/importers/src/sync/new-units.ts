@@ -3,7 +3,7 @@
  * the feed: a page is often created days before its unit comes out, and
  * a missed run would never see it again.
  */
-import type { MapperEmit } from '../emit.ts';
+import type { EmitTranslations, MapperEmit } from '../emit.ts';
 import { isPlaceholderName } from '../fandom/box.ts';
 import { enrichChapterFromRendered } from '../fandom/chapter-rendered.ts';
 import { detectKind, type MapperKind } from '../fandom/crawl.ts';
@@ -39,12 +39,23 @@ function releaseDate(emit: MapperEmit): string | null {
   return typeof date === 'string' ? date : null;
 }
 
+/** Without the « TBA » an announced page holds in place of a title. */
+function withoutPlaceholders(translations: EmitTranslations): EmitTranslations {
+  const kept = (texts: Readonly<Record<string, string>>): Record<string, string> =>
+    Object.fromEntries(Object.entries(texts).filter(([, text]) => !isPlaceholderName(text)));
+  const { en, ja, 'ja-latn': latin } = translations;
+  return {
+    en: kept(en),
+    ...(ja === undefined ? {} : { ja: kept(ja) }),
+    ...(latin === undefined ? {} : { 'ja-latn': kept(latin) }),
+  };
+}
+
 /** Out and complete, it is applied alone; announced, it is flagged. */
 function judge(emit: MapperEmit, rule: NumberedRule, today: string): Verdict {
   const date = releaseDate(emit);
   if (date === null || date > today) return { level: 'flagged', kind: 'unreleased' };
-  const titles = Object.values(emit.translations.en);
-  if (titles.length === 0 || titles.some(isPlaceholderName)) {
+  if (Object.keys(emit.translations.en).length === 0) {
     return { level: 'proposed', kind: 'new_entity' };
   }
   return { level: 'applied', kind: 'new_entity', rule: rule.rule };
@@ -73,7 +84,7 @@ async function nextOf(input: SyncInput, rule: NumberedRule): Promise<NewUnit[]> 
     // Its links wait: the volume it will join does not exist yet.
     const emit = {
       entity: { ...mapped.entity, properties, relations: [] },
-      translations: mapped.translations,
+      translations: withoutPlaceholders(mapped.translations),
     };
     const verdict = judge(emit, rule, input.now.slice(0, 10));
     out.push({ page: title, revision: page.revId, emit, verdict });

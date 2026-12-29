@@ -34,9 +34,11 @@ function line(change: SyncChange, unread: ReadonlySet<string>): string {
     : ` (ours at ${change.held_at})`;
   const at = item.since === undefined ? was : ` at ${item.since}${was}`;
   const inLocale = change.locale === undefined ? '' : ` (${locale})`;
-  return `  ${change.entity} [${why}] ${
-    about(item.subject)
-  }${inLocale}: ${before} -> ${after}${at}`;
+  const left = change.left === undefined
+    ? ''
+    : `, and the page no longer shows ${change.left.map((v) => JSON.stringify(v)).join(', ')}`;
+  return `  ${change.entity} [${why}] ${about(item.subject)}${inLocale}: `
+    + `${before} -> ${after}${at}${left}`;
 }
 
 export function renderPlan(plan: SyncPlan): string {

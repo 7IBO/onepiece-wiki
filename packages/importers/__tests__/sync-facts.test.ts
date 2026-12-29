@@ -44,13 +44,37 @@ describe('compareFacts: only what the page itself changed', () => {
     expect(hows(compareFacts(a!, b!, c!))).toEqual(['disputed']);
   });
 
-  it('takes a list that grew for history, not for a withdrawal', () => {
-    const changes = compareFacts(
+  it('names, on a new value, the one the page stopped showing', () => {
+    const [change, ...rest] = compareFacts(
       bounties(at(30, 96)),
       bounties(at(100, 217)),
       bounties(at(30, 96)),
     );
-    expect(hows(changes)).toEqual(['added']);
+    expect(rest).toEqual([]);
+    expect(change?.how).toBe('added');
+    expect(change?.left?.map((f) => f.value)).toEqual([30]);
+  });
+
+  it('reports a value gone from a box that lists them all', () => {
+    const base = bounties(at(30, 96), at(50, 40));
+    const changes = compareFacts(base, bounties(at(30, 96), at(90, 60)), base);
+    expect(hows(changes)).toEqual(['added', 'withdrawn']);
+  });
+
+  it('disputes what replaces a value a human changed or removed', () => {
+    const base = bounties(at(30, 96), at(100, 217));
+    const raised = bounties(at(30, 96), at(120, 217));
+    expect(hows(compareFacts(base, raised, bounties(at(30, 96), at(90, 213))))).toEqual([
+      'disputed',
+    ]);
+    const redated = bounties(at(30, 96), at(100, 218));
+    expect(hows(compareFacts(base, redated, bounties(at(30, 96))))).toEqual(['disputed']);
+    const moved = bounties(at(30, 96), at(120, 218));
+    expect(hows(compareFacts(base, moved, bounties(at(30, 96))))).toEqual(['disputed']);
+    // A list of one, as the mappers write a height: it names our value.
+    const height = (value: number): FactGroups => character({ height: [{ value }] });
+    const [change] = compareFacts(height(180), height(190), height(174));
+    expect(change).toMatchObject({ how: 'disputed', before: { value: 174 } });
   });
 
   it('reads a moved date as a change of the same value', () => {
@@ -139,6 +163,12 @@ describe('classify', () => {
     expect(verdict(bounties(at(30, 96), at(100, 217)), held, held, 'crew')).toEqual([...proposed]);
     // Nothing dates the character: no first appearance to compare with.
     expect(verdict(bounties(at(100, 217)), character({}))).toEqual([...proposed]);
+  });
+
+  it('proposes it when another value left the page in the same edit', () => {
+    const both = bounties(at(30, 96), at(100, 217));
+    expect(verdict(bounties(at(30, 96), at(120, 218)), both).map((v) => v.level))
+      .not.toContain('applied');
   });
 
   it('never applies a value dated before the first appearance', () => {

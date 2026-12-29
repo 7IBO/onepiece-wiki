@@ -11,6 +11,8 @@ export type RecentChange = {
   /** Revision before this change; 0 for a page just created or a log. */
   readonly oldRevId: number;
   readonly timestamp: string;
+  /** The change created the page. */
+  readonly created: boolean;
 };
 
 export type PageRevision = {
@@ -40,6 +42,7 @@ type Envelope = {
       title?: string;
       pageid?: number;
       old_revid?: number;
+      type?: string;
       timestamp?: string;
     }[];
     readonly redirects?: readonly { from?: string; to?: string; }[];
@@ -90,12 +93,17 @@ export async function recentChanges(
     rclimit: '500',
     rcend: sinceIso,
   });
+  // An answer with no list is a refusal, not a quiet day.
+  if (answers.some((a) => a.query?.recentchanges === undefined)) {
+    throw new Error('Fandom answered without its list of changes.');
+  }
   return answers.flatMap((a) => a.query?.recentchanges ?? []).flatMap((c) =>
     c.title === undefined ? [] : [{
       title: c.title,
       pageId: c.pageid ?? 0,
       oldRevId: c.old_revid ?? 0,
       timestamp: c.timestamp ?? '',
+      created: c.type === 'new',
     }]
   );
 }

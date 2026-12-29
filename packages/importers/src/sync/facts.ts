@@ -39,6 +39,8 @@ export type FactChange = {
   readonly how: 'added' | 'changed' | 'withdrawn' | 'disputed';
   readonly before?: Fact;
   readonly after?: Fact;
+  /** On an addition, what the page stopped showing in the same edit. */
+  readonly left?: readonly Fact[];
   /** Set when the value stands and only this locale's text moved. */
   readonly locale?: SourceLocale;
 };
@@ -133,10 +135,14 @@ function replaced(after: Fact, gone: readonly Fact[], came: number): Fact | unde
 }
 
 /** What we hold that the new value argues with: the same value under
- *  another date, or the one value of a property that holds one. */
-function rival(after: Fact, stored: readonly Fact[]): Fact | undefined {
-  return stored.find((s) => sameValue(s, after))
-    ?? (after.listed ? undefined : stored[0]);
+ *  another date, the value at the date of the one it replaced, or the
+ *  only value we have. Several candidates name none. */
+function rival(after: Fact, was: Fact | undefined, stored: readonly Fact[]): Fact | undefined {
+  const twin = stored.find((s) => sameValue(s, after));
+  if (twin !== undefined || (after.listed && was === undefined)) return twin;
+  const dated = stored.filter((s) => was !== undefined && sameAnchors(s, was));
+  if (dated.length === 1) return dated[0];
+  return stored.length === 1 || !after.listed ? stored[0] : undefined;
 }
 
 function textChanges(
@@ -171,34 +177,49 @@ function compareGroup(
 ): FactChange[] {
   const came = without(live, base);
   const gone = without(base, live);
+  const heldFor = (was: Fact): Fact | undefined =>
+    stored.find((s) => same(s, was)) ?? stored.find((s) => covers(s, was));
   const out: FactChange[] = textChanges(base, live, stored);
-  const explained = new Set<Fact>();
-  let grew = false;
+  const replacedBy = new Map<Fact, Fact>();
+  for (const after of came) {
+    const was = replaced(
+      after,
+      gone.filter((g) => ![...replacedBy.values()].includes(g)),
+      came.length,
+    );
+    if (was !== undefined) replacedBy.set(after, was);
+  }
+  const left = gone.filter((g) => ![...replacedBy.values()].includes(g));
+  // A value the page dropped and we no longer hold was a human's call.
+  const settledHere = left.find((g) => heldFor(g) === undefined);
   for (const after of came) {
     const { subject } = after;
-    const was = replaced(after, gone.filter((g) => !explained.has(g)), came.length);
-    if (was === undefined) grew = true;
-    else explained.add(was);
     if (stored.some((s) => covers(s, after))) continue;
-    const held = was === undefined ? undefined : stored.find((s) => same(s, was));
+    const was = replacedBy.get(after);
+    const held = was === undefined ? undefined : heldFor(was);
     if (held !== undefined) {
       out.push({ subject, how: 'changed', before: held, after });
       continue;
     }
-    const other = rival(after, stored);
-    if (other === undefined) out.push({ subject, how: 'added', after });
-    else {
-      const how = covers(after, other) ? 'changed' : 'disputed';
-      out.push({ subject, how, before: other, after });
-    }
+    const lost = was ?? settledHere;
+    const other = rival(after, lost, stored);
+    if (other !== undefined) {
+      out.push({
+        subject,
+        how: covers(after, other) ? 'changed' : 'disputed',
+        before: other,
+        after,
+      });
+    } else if (lost !== undefined) out.push({ subject, how: 'disputed', after });
+    else out.push({ subject, how: 'added', after, ...(left.length === 0 ? {} : { left }) });
   }
-  // An infobox shows the current state: when a list gained a value, the
-  // one it stopped showing became history, it was not withdrawn.
-  if (grew) return out;
-  for (const was of gone) {
-    const held = stored.find((s) => same(s, was));
-    if (explained.has(was) || held === undefined) continue;
-    out.push({ subject: was.subject, how: 'withdrawn', before: held });
+  // Some boxes show the current state alone: their one value replaced by
+  // another became history. The new one names it (`left`), a human tells.
+  // A box that listed several lists them all, so one that left is gone.
+  if (came.length > replacedBy.size && base.length === 1) return out;
+  for (const was of left) {
+    const held = heldFor(was);
+    if (held !== undefined) out.push({ subject: was.subject, how: 'withdrawn', before: held });
   }
   return out;
 }

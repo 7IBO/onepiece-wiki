@@ -14,7 +14,12 @@ type Wiki = {
   readonly pages: Readonly<Record<string, readonly (readonly [number, string])[]>>;
   readonly redirects?: Readonly<Record<string, string>>;
   readonly rendered?: Readonly<Record<string, string>>;
-  readonly changed: readonly { title: string; pageid?: number; old_revid: number; }[];
+  readonly changed: readonly {
+    title: string;
+    pageid?: number;
+    old_revid: number;
+    type?: string;
+  }[];
 };
 
 const STAMP = '2026-12-28T10:00:00Z';
@@ -90,7 +95,12 @@ const KURO = {
 
 async function plan(
   wiki: Wiki,
-  options: { decisions?: readonly Decision[]; latest?: number; page?: string; } = {},
+  options: {
+    decisions?: readonly Decision[];
+    latest?: number;
+    page?: string;
+    neverImported?: boolean;
+  } = {},
 ): Promise<SyncPlan> {
   const registry: FandomRegistry = {
     pages: [{
@@ -98,8 +108,9 @@ async function plan(
       page: options.page ?? 'Kuro',
       pageId: 1,
       redirects: [],
-      lastRevId: 10,
-      lastImportedAt: '2026-09-01T00:00:00Z',
+      ...(options.neverImported === true
+        ? {}
+        : { lastRevId: 10, lastImportedAt: '2026-09-01T00:00:00Z' }),
     }],
   };
   const titleIndex = buildTitleIndex(registry);
@@ -182,6 +193,24 @@ describe('planSync', () => {
     expect(result.changes.map((c) => c.item.proposed)).toEqual([20_000_000]);
   });
 
+  it('compares a page with no known revision with the start of the period', async () => {
+    const template = 'Template:Kuro Tabs Top';
+    const edited = await plan({
+      pages: {
+        Kuro: [[10, '{{Kuro Tabs Top}}']],
+        [template]: [[20, kuro(NEW)], [21, `${kuro(NEW)} `]],
+      },
+      changed: [{ title: template, pageid: 2, old_revid: 20 }],
+    }, { neverImported: true });
+    // Our own bounty differs from the page's, and nobody changed it there.
+    expect([edited.problems, edited.changes]).toEqual([[], []]);
+    const protectedFirst = await plan({
+      pages: { Kuro: [[10, kuro(NEW)], [12, `${kuro(NEW)} `]] },
+      changed: [{ ...edit, type: 'edit' }, { ...edit, old_revid: 0, type: 'log' }],
+    }, { neverImported: true });
+    expect([protectedFirst.problems, protectedFirst.changes]).toEqual([[], []]);
+  });
+
   it('flags a rename, and reads the page under its new title', async () => {
     const result = await plan({
       pages: { Kuro: [[10, kuro(OLD)]] },
@@ -207,13 +236,23 @@ describe('planSync', () => {
         redirects: { Klahadore: 'Kuro' },
         changed: [{ ...edit, title: 'Klahadore' }],
       }, 'Klahadore'),
-    ).toEqual(['page_merged']);
+    ).toEqual(['other_page']);
+    // Our page moved away, and another took its title.
+    expect(
+      await why({
+        pages: { Other: [[1, 'x']], Kuro: [[10, kuro(OLD)], [12, kuro(NEW)]] },
+        changed: [edit],
+      }),
+    ).toEqual(['other_page']);
+    // The article calls a template that is gone.
+    expect(await why({ pages: { Kuro: [[10, '{{Kuro Tabs Top}}']] }, changed: [edit] }))
+      .toEqual(['infobox_gone']);
   });
 });
 
 describe('new chapters', () => {
   const box = (title: string): string =>
-    `{{Chapter Box\n| title = ${title}\n| ename = ${title}\n}}`;
+    `{{Chapter Box\n| title = ${title}\n| ename = ${title}\n| jname = TBA\n| rname = TBA\n}}`;
   // The page as Fandom renders it: the date is nowhere in the wikitext.
   const fixture = join(import.meta.dir, 'fixtures/rendered/Chapter_1044.infobox.html');
   const html = async (date: string): Promise<string> =>
@@ -236,6 +275,9 @@ describe('new chapters', () => {
     expect(change?.emit?.entity['properties']).toMatchObject({
       released_at: { value: '2026-12-07' },
     });
+    // The Japanese « TBA » is dropped, not written.
+    expect(change?.emit?.translations).toMatchObject({ ja: {}, 'ja-latn': {} });
+    expect(JSON.stringify(change?.emit)).not.toContain('TBA');
   });
 
   it('flags one still to come, and proposes one with no title yet', async () => {
@@ -266,6 +308,14 @@ describe('the feed and the flags', () => {
     const feed = await recentChanges(client, '2026-12-28T00:00:00Z');
     expect(feed.map((c) => c.title)).toEqual(['A', 'B']);
     expect(asked).toEqual(['first', 'B']);
+  });
+
+  it('refuses an answer with no list of changes', async () => {
+    const client = new FandomClient({
+      minDelayMs: 0,
+      fetchImpl: (() => Promise.resolve(new Response('{}'))) as unknown as typeof fetch,
+    });
+    await expect(recentChanges(client, '2026-12-28T00:00:00Z')).rejects.toThrow('without its list');
   });
 
   it('reads a day by default and refuses what the feed no longer holds', () => {
