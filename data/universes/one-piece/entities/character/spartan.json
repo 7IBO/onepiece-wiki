@@ -1,0 +1,23 @@
+{
+  "id": "character:spartan",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "spartan",
+  "canonical_name_key": "character.spartan.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.spartan.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:703"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:703"
+      }
+    ]
+  },
+  "relations": []
+}

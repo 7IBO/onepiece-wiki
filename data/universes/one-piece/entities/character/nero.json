@@ -1,0 +1,49 @@
+{
+  "id": "character:nero",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "nero",
+  "canonical_name_key": "character.nero.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.nero.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:362"
+      }
+    ],
+    "epithet": [
+      {
+        "value_key": "character.nero.epithet.nero-the-sea-weasel",
+        "since": "manga-chapter:369"
+      }
+    ],
+    "status": [
+      {
+        "value": "unknown"
+      }
+    ],
+    "height": [
+      {
+        "value": 202,
+        "source": "databook-card:0401"
+      }
+    ],
+    "birthday": {
+      "value": "01-26"
+    },
+    "blood_type": {
+      "value": "X"
+    }
+  },
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "organization:cp9",
+      "qualifiers": {
+        "since": "manga-chapter:362",
+        "until": "manga-chapter:373"
+      }
+    }
+  ]
+}

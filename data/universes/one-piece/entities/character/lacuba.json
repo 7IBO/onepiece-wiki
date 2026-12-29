@@ -1,0 +1,31 @@
+{
+  "id": "character:lacuba",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "lacuba",
+  "canonical_name_key": "character.lacuba.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.lacuba.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:502"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:502"
+      }
+    ],
+    "bounty": [
+      {
+        "value": 17000000
+      }
+    ],
+    "birthday": {
+      "value": "05-31"
+    }
+  },
+  "relations": []
+}

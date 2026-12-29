@@ -1,0 +1,38 @@
+{
+  "id": "character:poker",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "poker",
+  "canonical_name_key": "character.poker.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.poker.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:997"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:997"
+      }
+    ]
+  },
+  "relations": [
+    {
+      "type": "ate-fruit",
+      "target": "devil-fruit:smile",
+      "qualifiers": {
+        "since": "manga-chapter:997"
+      }
+    },
+    {
+      "type": "member-of",
+      "target": "crew:beasts-pirates",
+      "qualifiers": {
+        "since": "manga-chapter:997"
+      }
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "id": "character:marlon",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "marlon",
+  "canonical_name_key": "character.marlon.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.marlon.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:1155"
+      }
+    ],
+    "epithet": [
+      {
+        "value_key": "character.marlon.epithet.don-marlon",
+        "since": "manga-chapter:1155"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:1155"
+      },
+      {
+        "value": "dead",
+        "since": "manga-chapter:1159"
+      }
+    ]
+  },
+  "relations": [
+    {
+      "type": "resides-in",
+      "target": "location:hachinosu",
+      "qualifiers": {
+        "since": "manga-chapter:1156"
+      }
+    },
+    {
+      "type": "member-of",
+      "target": "crew:rocks-pirates",
+      "qualifiers": {
+        "since": "manga-chapter:1155",
+        "until": "manga-chapter:1155",
+        "loyalty_status": "former_member"
+      }
+    }
+  ]
+}

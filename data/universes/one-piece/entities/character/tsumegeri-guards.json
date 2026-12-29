@@ -1,0 +1,23 @@
+{
+  "id": "character:tsumegeri-guards",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "tsumegeri-guards",
+  "canonical_name_key": "character.tsumegeri-guards.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.tsumegeri-guards.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:196"
+      }
+    ],
+    "status": [
+      {
+        "value": "dead",
+        "since": "manga-chapter:196"
+      }
+    ]
+  },
+  "relations": []
+}

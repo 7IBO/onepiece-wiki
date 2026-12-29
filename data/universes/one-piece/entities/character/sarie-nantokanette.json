@@ -1,0 +1,26 @@
+{
+  "id": "character:sarie-nantokanette",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "sarie-nantokanette",
+  "canonical_name_key": "character.sarie-nantokanette.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.sarie-nantokanette.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:823"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:823"
+      }
+    ],
+    "birthday": {
+      "value": "07-31"
+    }
+  },
+  "relations": []
+}

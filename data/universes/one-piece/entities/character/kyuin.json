@@ -1,0 +1,41 @@
+{
+  "id": "character:kyuin",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "kyuin",
+  "canonical_name_key": "character.kyuin.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.kyuin.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:755"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:755"
+      }
+    ],
+    "age": [
+      {
+        "value": 20,
+        "since": "manga-chapter:755",
+        "source": "manga-chapter:755"
+      }
+    ],
+    "birthday": {
+      "value": "05-30"
+    }
+  },
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "crew:donquixote-pirates",
+      "qualifiers": {
+        "since": "manga-chapter:755"
+      }
+    }
+  ]
+}

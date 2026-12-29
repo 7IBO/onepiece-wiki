@@ -1,0 +1,23 @@
+{
+  "id": "character:kappa",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "kappa",
+  "canonical_name_key": "character.kappa.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.kappa.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:167"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:167"
+      }
+    ]
+  },
+  "relations": []
+}

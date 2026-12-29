@@ -1,0 +1,34 @@
+{
+  "id": "character:columbus",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "columbus",
+  "canonical_name_key": "character.columbus.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.columbus.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:906"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:906"
+      }
+    ],
+    "birthday": {
+      "value": "05-16"
+    }
+  },
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "crew:yonta-maria-grand-fleet",
+      "qualifiers": {
+        "since": "manga-chapter:906"
+      }
+    }
+  ]
+}

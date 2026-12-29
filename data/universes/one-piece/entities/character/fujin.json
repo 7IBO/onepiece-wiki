@@ -1,0 +1,57 @@
+{
+  "id": "character:fujin",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "fujin",
+  "canonical_name_key": "character.fujin.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.fujin.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:933"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:933"
+      }
+    ],
+    "age": [
+      {
+        "value": 45,
+        "source": "databook-card:1351"
+      }
+    ],
+    "height": [
+      {
+        "value": 200,
+        "source": "sbs:volume-97"
+      }
+    ],
+    "birthday": {
+      "value": "02-04"
+    },
+    "blood_type": {
+      "value": "X"
+    }
+  },
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "crew:beasts-pirates",
+      "qualifiers": {
+        "since": "manga-chapter:986"
+      }
+    },
+    {
+      "type": "member-of",
+      "target": "organization:orochi-oniwabanshu",
+      "qualifiers": {
+        "since": "manga-chapter:933",
+        "until": "manga-chapter:986"
+      }
+    }
+  ]
+}

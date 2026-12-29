@@ -1,0 +1,22 @@
+{
+  "id": "character:gorobe",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "gorobe",
+  "canonical_name_key": "character.gorobe.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.gorobe.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:924"
+      }
+    ],
+    "status": [
+      {
+        "value": "unknown"
+      }
+    ]
+  },
+  "relations": []
+}

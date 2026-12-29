@@ -1,0 +1,34 @@
+{
+  "id": "character:spoil",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "spoil",
+  "canonical_name_key": "character.spoil.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.spoil.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:449"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:449"
+      }
+    ],
+    "birthday": {
+      "value": "09-15"
+    }
+  },
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "organization:thriller-bark-victim-s-association",
+      "qualifiers": {
+        "since": "manga-chapter:486"
+      }
+    }
+  ]
+}

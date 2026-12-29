@@ -1,0 +1,23 @@
+{
+  "id": "character:uholisia",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "uholisia",
+  "canonical_name_key": "character.uholisia.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.uholisia.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:877"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:877"
+      }
+    ]
+  },
+  "relations": []
+}

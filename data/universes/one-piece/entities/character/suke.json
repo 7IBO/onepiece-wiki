@@ -1,0 +1,31 @@
+{
+  "id": "character:suke",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "suke",
+  "canonical_name_key": "character.suke.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.suke.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:927"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:927"
+      }
+    ]
+  },
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "organization:kyoshiro-family",
+      "qualifiers": {
+        "since": "manga-chapter:927"
+      }
+    }
+  ]
+}

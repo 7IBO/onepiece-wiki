@@ -1,0 +1,62 @@
+{
+  "id": "character:jorul",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "jorul",
+  "canonical_name_key": "character.jorul.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.jorul.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:866"
+      }
+    ],
+    "epithet": [
+      {
+        "value_key": "character.jorul.epithet.waterfall-beard-jorul",
+        "since": "manga-chapter:866"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:866"
+      },
+      {
+        "value": "dead",
+        "since": "manga-chapter:867"
+      }
+    ],
+    "height": [
+      {
+        "value": 2150,
+        "source": "databook-card:1113"
+      }
+    ],
+    "birthday": {
+      "value": "12-04"
+    },
+    "blood_type": {
+      "value": "F"
+    }
+  },
+  "relations": [
+    {
+      "type": "resides-in",
+      "target": "location:elbaph",
+      "qualifiers": {
+        "since": "manga-chapter:866"
+      }
+    },
+    {
+      "type": "member-of",
+      "target": "crew:giant-warrior-pirates",
+      "qualifiers": {
+        "since": "manga-chapter:866",
+        "until": "manga-chapter:866",
+        "loyalty_status": "former_member"
+      }
+    }
+  ]
+}

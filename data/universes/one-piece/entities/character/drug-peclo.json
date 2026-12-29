@@ -1,0 +1,32 @@
+{
+  "id": "character:drug-peclo",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "drug-peclo",
+  "canonical_name_key": "character.drug-peclo.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.drug-peclo.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:860"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:860"
+      }
+    ],
+    "birthday": {
+      "value": "09-29"
+    },
+    "epithet": [
+      {
+        "value_key": "character.drug-peclo.epithet.major-undertaker",
+        "since": "manga-chapter:860"
+      }
+    ]
+  },
+  "relations": []
+}

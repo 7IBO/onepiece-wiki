@@ -1,0 +1,32 @@
+{
+  "id": "character:tararan",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "tararan",
+  "canonical_name_key": "character.tararan.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.tararan.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:452"
+      }
+    ],
+    "status": [
+      {
+        "value": "dead",
+        "since": "manga-chapter:452"
+      }
+    ]
+  },
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "crew:thriller-bark-pirates",
+      "qualifiers": {
+        "since": "manga-chapter:455",
+        "until": "manga-chapter:483"
+      }
+    }
+  ]
+}

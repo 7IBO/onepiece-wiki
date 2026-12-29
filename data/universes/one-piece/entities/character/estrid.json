@@ -1,0 +1,27 @@
+{
+  "id": "character:estrid",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "estrid",
+  "canonical_name_key": "character.estrid.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.estrid.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:1153"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:1153"
+      },
+      {
+        "value": "dead",
+        "since": "manga-chapter:1154"
+      }
+    ]
+  },
+  "relations": []
+}

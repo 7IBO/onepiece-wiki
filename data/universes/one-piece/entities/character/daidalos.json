@@ -1,0 +1,23 @@
+{
+  "id": "character:daidalos",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "daidalos",
+  "canonical_name_key": "character.daidalos.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.daidalos.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:630"
+      }
+    ],
+    "status": [
+      {
+        "value": "dead",
+        "since": "manga-chapter:630"
+      }
+    ]
+  },
+  "relations": []
+}
