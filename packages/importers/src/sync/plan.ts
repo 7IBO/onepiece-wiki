@@ -1,8 +1,8 @@
 /**
- * One reading of Fandom, turned into a plan: for each page we follow that
- * moved in the period, every change since its import, each at its level, and the chapters and
- * episodes that came out. It writes nothing: the plan is what a later
- * step applies, and what a dry run shows.
+ * One reading of Fandom, turned into a plan: for each page it reads,
+ * every change since the import, each at its level, and the chapters and
+ * episodes that came out. It writes nothing: `apply.ts` does, and a dry
+ * run shows it.
  */
 import {
   type DecidableEntity,
@@ -18,11 +18,10 @@ import {
   readAt,
   readLatest,
   readRevisions,
-  type RecentChange,
   recentChanges,
 } from '../fandom/history.ts';
 import type { FandomPageLink, FandomRegistry } from '../fandom/registry.ts';
-import { joinTabsTop, tabsTopArticle, tabsTopTemplate } from '../fandom/tabs-top.ts';
+import { joinTabsTop, tabsTopTemplate } from '../fandom/tabs-top.ts';
 import { classify, type Level, type Units, type Verdict } from './classify.ts';
 import {
   compareFacts,
@@ -34,6 +33,7 @@ import {
 } from './facts.ts';
 import { newUnits, unitsWith } from './new-units.ts';
 import type { SyncRules } from './rules.ts';
+import { pagesBehind, touchedPages } from './touched.ts';
 
 export type SyncChange = {
   readonly entity: string;
@@ -42,16 +42,25 @@ export type SyncChange = {
   readonly rule?: string;
   /** The change as the review queue keeps it, whatever its level. */
   readonly item: QueueItem;
+  /** The entry as the mapper wrote it, for a change applied alone. */
+  readonly entry?: unknown;
   /** What the page stopped showing as this value came. */
   readonly left?: readonly unknown[];
   /** The language of a text that changed under the same value. */
   readonly locale?: SourceLocale;
-  /** The words behind a translation key, which the queue does not keep. */
-  readonly texts?: { readonly current?: Texts; readonly proposed?: Texts; };
   /** The source our own value is dated at. */
   readonly held_at?: string;
-  /** A new chapter or episode, ready to write. */
+  /** A new chapter or episode, ready to write, with its page's id. */
   readonly emit?: MapperEmit;
+  readonly pageId?: number;
+};
+
+/** A followed page read to the end: its changes are all in the plan. */
+export type JudgedPage = {
+  readonly entity: string;
+  readonly page: string;
+  readonly pageId: number;
+  readonly revision: number;
 };
 
 /** A page the run could not judge. Said, never taken as « no change ». */
@@ -77,6 +86,7 @@ export type SyncPlan = {
     readonly already_settled: number;
   };
   readonly changes: readonly SyncChange[];
+  readonly judged: readonly JudgedPage[];
   readonly problems: readonly SyncProblem[];
   /** What a mapper could not read in the new text of a page. */
   readonly unread: readonly { readonly entity: string; readonly note: string; }[];
@@ -98,40 +108,12 @@ export type SyncInput = {
   readonly rules: SyncRules;
   /** The review source every page read here belongs to. */
   readonly source: string;
+  /** The pages the feed names since `since`, or all those behind. */
+  readonly scope: 'period' | 'behind';
   readonly since: string;
   readonly now: string;
   readonly log?: (line: string) => void;
 };
-
-type Touched = { readonly link: FandomPageLink; readonly base: number | 'none' | 'at_start'; };
-
-/** The followed pages the feed names, by page id so a rename is seen,
- *  with the revision to compare from: the imported one, else the one
- *  before the period's first edit. With neither (only its template or a
- *  log moved), the page is read as it was when the period started. */
-export function touchedPages(
-  registry: FandomRegistry,
-  feed: readonly RecentChange[],
-): readonly Touched[] {
-  const byId = new Map<number, RecentChange[]>();
-  const byTitle = new Map<string, RecentChange[]>();
-  for (const change of feed) {
-    const title = tabsTopArticle(change.title) ?? change.title;
-    byTitle.set(title, [...byTitle.get(title) ?? [], change]);
-    if (change.pageId !== 0) {
-      byId.set(change.pageId, [...byId.get(change.pageId) ?? [], change]);
-    }
-  }
-  return registry.pages.flatMap((link) => {
-    const changes = [...byTitle.get(link.page) ?? [], ...byId.get(link.pageId) ?? []];
-    if (changes.length === 0) return [];
-    const own = changes.filter((c) => tabsTopArticle(c.title) === null)
-      .sort((a, b) => a.timestamp.localeCompare(b.timestamp));
-    const first = own.find((c) => c.created || c.oldRevId !== 0);
-    const base = link.lastRevId ?? (first?.created === true ? 'none' : first?.oldRevId);
-    return [{ link, base: base ?? 'at_start' }];
-  });
-}
 
 /** `character.<their slug>.name.x` under the entity's own slug: a page's
  *  name can give another slug than the id we settled on. */
@@ -172,7 +154,13 @@ function keep(
   judge: Judge,
   change: Omit<SyncChange, 'item' | 'level' | 'rule'> & { readonly revision: number; },
   verdict: Verdict,
-  item: { subject: unknown; current?: unknown; proposed?: unknown; since?: string; },
+  item: {
+    subject: unknown;
+    current?: unknown;
+    proposed?: unknown;
+    since?: string;
+    texts?: { current?: Texts; proposed?: Texts; };
+  },
 ): void {
   const { input } = judge;
   const { revision, ...rest } = change;
@@ -227,12 +215,7 @@ function keepFact(
       ...(change.locale === undefined ? {} : { locale: change.locale }),
       ...(heldAt === undefined ? {} : { held_at: heldAt }),
       ...(change.left === undefined ? {} : { left: change.left.map((f) => f.value) }),
-      ...(current === undefined && proposed === undefined ? {} : {
-        texts: {
-          ...(current === undefined ? {} : { current }),
-          ...(proposed === undefined ? {} : { proposed }),
-        },
-      }),
+      ...(verdict.level === 'applied' ? { entry: after?.entry } : {}),
     },
     verdict,
     {
@@ -240,6 +223,12 @@ function keepFact(
       ...(before === undefined ? {} : { current: before.value }),
       ...(after === undefined ? {} : { proposed: after.value }),
       ...(since === undefined ? {} : { since }),
+      ...(current === undefined && proposed === undefined ? {} : {
+        texts: {
+          ...(current === undefined ? {} : { current }),
+          ...(proposed === undefined ? {} : { proposed }),
+        },
+      }),
     },
   );
 }
@@ -273,12 +262,15 @@ export async function planSync(input: SyncInput): Promise<SyncPlan> {
   const { client, corpus, mappers } = input;
   const log = input.log ?? ((): void => {});
   const judge: Judge = { input, changes: [], problems: [], settled: 0 };
+  const judged: JudgedPage[] = [];
   const unread: { entity: string; note: string; }[] = [];
   let withoutInfobox = 0;
 
   const feed = await recentChanges(client, input.since);
-  const touched = touchedPages(input.registry, feed);
-  log(`${feed.length} change(s) since ${input.since}, ${touched.length} on pages we follow`);
+  const touched = input.scope === 'period'
+    ? touchedPages(input.registry, feed)
+    : await pagesBehind(client, input.registry, feed);
+  log(`${feed.length} change(s) since ${input.since}, ${touched.length} followed page(s) to read`);
 
   // New units first: a fact citing one is then placed by its date.
   const units = await newUnits(input);
@@ -290,7 +282,13 @@ export async function planSync(input: SyncInput): Promise<SyncPlan> {
   for (const unit of units) {
     keep(
       judge,
-      { entity: unit.emit.entity.id, page: unit.page, revision: unit.revision, emit: unit.emit },
+      {
+        entity: unit.emit.entity.id,
+        page: unit.page,
+        revision: unit.revision,
+        emit: unit.emit,
+        pageId: unit.pageId,
+      },
       unit.verdict,
       { subject: { entity: true } },
     );
@@ -359,8 +357,10 @@ export async function planSync(input: SyncInput): Promise<SyncPlan> {
     const after = map(read.live);
     const before = read.base === null ? null : map(read.base);
     if (after === null) {
-      if (before === null) withoutInfobox += 1;
-      else judge.problems.push({ ...at, why: 'infobox_gone' });
+      if (before === null) {
+        withoutInfobox += 1;
+        judged.push({ entity, page: link.page, pageId: live.pageId, revision: live.revId });
+      } else judge.problems.push({ ...at, why: 'infobox_gone' });
       continue;
     }
     // With no box to compare from, all of the page would pass for new.
@@ -371,6 +371,7 @@ export async function planSync(input: SyncInput): Promise<SyncPlan> {
     for (const note of after.warnings) {
       if (before?.warnings.includes(note) !== true) unread.push({ entity, note });
     }
+    judged.push({ entity, page: link.page, pageId: live.pageId, revision: live.revId });
     // eslint-disable-next-line no-await-in-loop
     const held = factsOf(stored, await corpus.texts(entity));
     for (
@@ -399,6 +400,7 @@ export async function planSync(input: SyncInput): Promise<SyncPlan> {
       already_settled: judge.settled,
     },
     changes: judge.changes,
+    judged,
     problems: judge.problems,
     unread,
   };

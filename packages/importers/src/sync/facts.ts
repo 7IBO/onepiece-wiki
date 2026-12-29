@@ -20,6 +20,8 @@ export type Fact = {
   readonly subject: FactSubject;
   /** The value, or its translation key. */
   readonly value: unknown;
+  /** The entry as written: its value, its sources, its qualifiers. */
+  readonly entry?: unknown;
   /** The texts behind the key, for a translated value. */
   readonly texts?: Texts;
   /** Every source the entry names, `since` and `source` alike. */
@@ -80,6 +82,7 @@ export function factsOf(
       add({
         subject: { property },
         value: entryValue(entry),
+        entry: raw,
         ...(typeof key === 'string' ? { texts: textsOf(key) } : {}),
         anchors: sourcesOf(entry),
         listed,

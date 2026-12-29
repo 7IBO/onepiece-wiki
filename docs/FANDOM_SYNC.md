@@ -14,7 +14,7 @@ reviewable loop instead of ad-hoc re-imports:
    period, each change sorted into applied alone, proposed or flagged
    (ADR-147).
 
-None of them writes wiki content. They emit reports into
+Only `data-sync --write` writes wiki content. They emit reports into
 `packages/importers/reports/` (gitignored build artifacts). All
 changes to `/data` still flow through the existing import → PR →
 admin-queue path (ADR-079 §4).
@@ -386,10 +386,13 @@ task.
 ```sh
 bun run data-sync \
   [--days N | --since ISO]  # default 1 day, at most 85
+  [--behind]                # every page behind Fandom, in place of a period
+  [--write]                 # the same pages, written to /data
   [--out DIR]               # default packages/importers/reports/
 ```
 
-It writes one report (`data-sync.json`) and nothing in `/data`. A week
+Without `--write` it writes one report (`data-sync.json`) and nothing in
+`/data`. A week
 takes about 25 seconds, 80 days about a minute and a half. The wiki keeps
 its feed of changes 90 days, hence the limit.
 
@@ -423,15 +426,38 @@ A page the run could not judge (deleted, merged into another, revision
 hidden, infobox gone) is listed under « not judged », never passed over.
 A value a mapper cannot read is in the report's `unread`.
 
-**Before anything writes from this plan**, the step that applies it must
-settle six things: a page's `lastRevId` may advance only once each of its
-changes is applied or queued; each run starts from the last one that
-finished, or a failed day is lost; the pages already behind before the
-first run (684 on 2026-12-29, 173 of them last edited more than 85 days
-ago) are caught up once, since only the feed names a page here; the queue keeps one item per subject, and
-has no field for a text that changed in one language; a run stops when
-Fandom refuses it or when more than 5 % of the facts would change; and an
-episode has no stored date, so its age is told by its rank.
+### Writing: `--write` and the `data-sync` workflow (ADR-148)
+
+`bun run data-sync --write` reads **every page behind Fandom**, not a
+period: 80 calls compare the ledger's revisions with the live ones, and
+the feed tells which « Tabs Top » templates moved. A day no run finished
+comes back by itself. `--behind` does the same reading and writes nothing.
+
+- What is applied alone goes into the entities, the rest into
+  `review-queue/`. Merging the pull request accepts nothing of the queue.
+- A page's revision moves on in the ledger only when none of its changes
+  waits. Until then each run reads it again: an item the page took back
+  leaves the queue, a recent spoiler becomes a proposal once its unit is
+  14 days old, and an item that did not change is not rewritten.
+- The queue keeps one item per subject. A second change on it, or an item
+  `check:review` would refuse (a source we do not hold), is listed as not
+  written and comes back at the next run.
+- A run writes nothing when Fandom refuses it, or when more than 5 % of
+  the pages we follow would change or could not be judged.
+- A unit still to come is only named in the pull request: the queue is
+  made of files beside an entity, and it has none yet.
+
+`.github/workflows/data-sync.yml` runs it, by hand only, from `main`. It
+checks the data, replaces the branch `data-sync` and opens or updates its
+one draft pull request, in the dashboard's queue (`via-dashboard`,
+`import`). It stops if the branch holds someone else's commit. A pull
+request GitHub Actions opens starts no CI: marking it ready does, and it
+goes back to draft before another run, whose push would start none.
+
+Known limits: an edit of a « Tabs Top » template older than the feed (90
+days) is not seen; an episode has no stored date, so its age is told by
+its rank; a text corrected in one language has no decision of its own to
+reject it yet.
 
 ## `fandom:updates`
 

@@ -22,9 +22,8 @@ here.
     whatever label the pull request carries.
 - **The R2 bucket** (images, `docs/IMAGES.md`): it is production storage.
   `bun run setup:r2-cors`, a bulk upload or a deletion there waits.
-- **Turning on a scheduled workflow**: `fandom-sync.yml` keeps its
-  `schedule:` commented out; enabling it writes to the repository on its
-  own.
+- **Turning on a scheduled workflow**: `data-sync.yml` is started by
+  hand; a schedule would make it write to the repository on its own.
 - **The board of a new page or a new design direction**, approved before
   it is coded (`docs/VISION.md`, `docs/DESIGN_PLAN.md`).
 
