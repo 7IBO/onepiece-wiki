@@ -15,7 +15,15 @@ this file is the current status + the open threads.
 > consciemment, pas à les interdire. Casser + migrer le corpus d'un
 > coup est le mode normal.
 
-**Last updated**: 2026-12-29 (le suivi de Fandom écrit, à la main)
+**Last updated**: 2026-12-29 (le suivi de Fandom, chaque jour)
+
+## 2026-12-29 : le suivi de Fandom, chaque jour
+
+- Un Schedule Vercel du dashboard appelle `/api/cron/sync` à 5 h 23 UTC,
+  qui lance `data-sync` avec l'App GitHub (ADR-149, `JOBS.md`). Sans
+  `CRON_SECRET` ni le droit `actions: write` de l'App, rien ne part.
+- `/api/health/jobs` répond 503 quand aucun run n'a réussi depuis 26 h ;
+  aucune sonde ne le lit encore.
 
 ## 2026-12-29 : le suivi de Fandom écrit, à la main
 
@@ -23,8 +31,7 @@ this file is the current status + the open threads.
   toutes les pages en retard sur Fandom, applique ce qui peut l'être seul,
   met le reste dans `review-queue/` et tient une seule PR de données
   (ADR-148). Il n'a pas encore tourné sur GitHub.
-- Reste à faire : l'allumer chaque jour, sur le mot de Thibault, et une
-  page de l'atelier pour répondre à la file.
+- Reste à faire : une page de l'atelier pour répondre à la file.
 
 ## 2026-12-29 : le suivi de Fandom, à blanc
 

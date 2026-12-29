@@ -450,13 +450,13 @@ comes back by itself. `--behind` does the same reading and writes nothing.
 - A unit still to come is only named in the pull request: the queue is
   made of files beside an entity, and it has none yet.
 
-`.github/workflows/data-sync.yml` runs it, by hand only, from `main`. It
+`.github/workflows/data-sync.yml` runs it from `main`, each day (`JOBS.md`) or by hand. It
 checks the data, replaces the branch `import/data-sync` and opens or updates its
 one draft pull request, in the dashboard's queue (`via-dashboard`,
 `import`), or closes it when Fandom took everything back. It stops if the
 branch holds someone else's commit: merge the pull request, or close it
-and delete the branch. Each run puts the pull request back to draft,
-because a push of GitHub Actions starts no CI: marking it ready does.
+and delete the branch. A run that proposes the same leaves the pull
+request alone; any other puts it back to draft, because a push of GitHub Actions starts no CI: marking it ready does.
 
 GitHub Actions may open a pull request only if the repository allows it
 (Settings, Actions, General, « Allow GitHub Actions to create and approve

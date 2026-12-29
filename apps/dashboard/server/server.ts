@@ -40,7 +40,8 @@
  * Admin endpoints (require GitHub session in ADMIN_GITHUB_USERNAMES):
  *   POST /api/admin/promote {prNumber}
  *   POST /api/admin/reject  {prNumber}
- * Monitoring (`monitoring.ts`): GET /api/health, POST /api/admin/console-test.
+ * Monitoring (`monitoring.ts`): GET /api/health, POST /api/admin/console-test,
+ *   GET /api/health/jobs, GET /api/cron/sync (`cron-sync.ts`).
  *
  * Listens on 127.0.0.1:4101. Vite proxies /api/*.
  */

@@ -80,6 +80,7 @@ If any task touches a specialized area, also read the relevant deep-dive doc:
 - `/docs/CANON_MODEL.md` for canon scopes (anime/films/SBS)
 - `/docs/BUILD_PIPELINE.md` for JSON → SQLite work
 - `/docs/DASHBOARD_ARCHITECTURE.md` for dashboard work
+- `/docs/JOBS.md` for what runs on its own, and how it is seen to stop
 - `/docs/I18N_STRATEGY.md` for any translation-related work
 - `/docs/IMAGES.md` for image entities, upload, R2 storage, licensing
 - `/docs/SEO.md` for titles, descriptions, canonical addresses, the sitemap and robots.txt

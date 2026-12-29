@@ -49,6 +49,7 @@ console; the probes see it as a timeout after 30 s, from four regions.
 - **Dashboard**, `GET /api/health` (`apps/dashboard/server/monitoring.ts`):
   `ok` while the GitHub App config loaded, since without it no
   contribution can be saved. It does not call GitHub.
+- **The daily sync**, `GET /api/health/jobs` on the dashboard: `JOBS.md`.
 
 ## 3. Errors to the console
 

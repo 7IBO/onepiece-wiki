@@ -8997,6 +8997,31 @@ the workflow stops when it finds one. Queue items carry the names behind
 a translated value (`DATA_MODEL.md`). `fandom-sync.yml`, which only
 counted the pages behind, is removed. The schedule is a separate step.
 
+## ADR-149: A Vercel Schedule starts the daily sync, GitHub runs it
+
+**Date**: 2026-12-29 (settled by Claude, Thibault can reopen it)
+
+**Context**: `data-sync` takes a few minutes, up to an hour, and pushes a
+branch. It must start each day on its own (ADR-148 left that aside).
+
+**Options**:
+
+- A: a `schedule:` in the workflow.
+- B: a Vercel Schedule that calls a route of the dashboard, which starts
+  the workflow as the GitHub App.
+- C: the whole sync inside a Vercel function.
+
+**Choice**: B.
+
+**Rationale**: GitHub skips scheduled runs without a word, which rules A
+out. C has neither the time nor a clone. B adds one short route and uses
+the App the dashboard already has.
+
+**Consequences**: the App needs `actions: write` and the dashboard a
+`CRON_SECRET`. `/api/health/jobs` says when no run succeeded for 26 hours.
+A run that proposes what the open pull request already proposes leaves it
+alone, so a review is not reset each morning (`JOBS.md`).
+
 ## Template for new entries
 
 ```

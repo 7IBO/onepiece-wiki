@@ -10,10 +10,12 @@ import {
   reportInBackground,
   reportToConsole,
 } from '@onepiece-wiki/console-errors';
+import type { GitHubAppConfig } from '@onepiece-wiki/github-client';
+import { cronSyncResponse, syncWorkflow } from './cron-sync.ts';
 
 type MonitoringContext = {
   /** The GitHub App config, null when it did not load: then no contribution can be saved. */
-  readonly config: unknown;
+  readonly config: GitHubAppConfig | null;
   readonly session: unknown;
   readonly isAdminSession: () => boolean;
 };
@@ -25,7 +27,8 @@ function reply(value: unknown, status: number): Response {
   });
 }
 
-/** Answers `/api/health` and `/api/admin/console-test`; null for any other route. */
+/** Answers `/api/health`, `/api/admin/console-test` and the daily sync's
+ *  routes (`cron-sync.ts`); null for any other route. */
 export async function monitoringResponse(
   req: Request,
   path: string,
@@ -49,7 +52,11 @@ export async function monitoringResponse(
     });
     return reply({ sent }, 200);
   }
-  return null;
+  return await cronSyncResponse(req, path, {
+    secret: process.env['CRON_SECRET'] || undefined,
+    workflow: syncWorkflow(ctx.config),
+    now: Date.now(),
+  });
 }
 
 export function reportApiError(err: unknown, path: string, method: string): void {
