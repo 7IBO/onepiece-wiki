@@ -1,0 +1,23 @@
+{
+  "id": "character:imu",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "imu",
+  "canonical_name_key": "character.imu.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.imu.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:908"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:908"
+      }
+    ]
+  },
+  "relations": []
+}

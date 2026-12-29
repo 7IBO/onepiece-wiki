@@ -1,0 +1,43 @@
+{
+  "id": "character:kalifa",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "kalifa",
+  "canonical_name_key": "character.kalifa.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.kalifa.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:345"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:345"
+      }
+    ],
+    "height": [
+      {
+        "value": 185,
+        "source": "databook-card:0375"
+      }
+    ],
+    "birthday": {
+      "value": "04-23"
+    },
+    "blood_type": {
+      "value": "XF"
+    }
+  },
+  "relations": [
+    {
+      "type": "ate-fruit",
+      "target": "devil-fruit:awa-awa-no-mi",
+      "qualifiers": {
+        "since": "manga-chapter:408"
+      }
+    }
+  ]
+}

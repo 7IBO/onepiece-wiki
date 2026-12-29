@@ -1,0 +1,42 @@
+{
+  "id": "character:monet",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "monet",
+  "canonical_name_key": "character.monet.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.monet.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:662"
+      }
+    ],
+    "status": [
+      {
+        "value": "dead"
+      }
+    ],
+    "height": [
+      {
+        "value": 227,
+        "source": "databook-card:0796"
+      }
+    ],
+    "birthday": {
+      "value": "08-27"
+    },
+    "blood_type": {
+      "value": "X"
+    }
+  },
+  "relations": [
+    {
+      "type": "ate-fruit",
+      "target": "devil-fruit:yuki-yuki-no-mi",
+      "qualifiers": {
+        "since": "manga-chapter:681"
+      }
+    }
+  ]
+}

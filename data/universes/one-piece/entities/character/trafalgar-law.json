@@ -1,0 +1,79 @@
+{
+  "id": "character:trafalgar-law",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "trafalgar-law",
+  "canonical_name_key": "character.trafalgar-law.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.trafalgar-law.name.trafalgar-law",
+        "name_type": "alias",
+        "since": "manga-chapter:498"
+      },
+      {
+        "value_key": "character.trafalgar-law.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:763"
+      }
+    ],
+    "epithet": [
+      {
+        "value_key": "character.trafalgar-law.epithet.surgeon-of-death",
+        "since": "manga-chapter:498"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:498"
+      }
+    ],
+    "bounty": [
+      {
+        "value": 200000000,
+        "since": "manga-chapter:498"
+      },
+      {
+        "value": 440000000,
+        "since": "manga-chapter:659"
+      },
+      {
+        "value": 500000000,
+        "since": "manga-chapter:801"
+      },
+      {
+        "value": 3000000000,
+        "since": "manga-chapter:1053"
+      }
+    ],
+    "height": [
+      {
+        "value": 191,
+        "source": "sbs:volume-68"
+      }
+    ],
+    "birthday": {
+      "value": "10-06"
+    },
+    "blood_type": {
+      "value": "F"
+    }
+  },
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "crew:heart-pirates",
+      "qualifiers": {
+        "since": "manga-chapter:498"
+      }
+    },
+    {
+      "type": "ate-fruit",
+      "target": "devil-fruit:ope-ope-no-mi",
+      "qualifiers": {
+        "since": "manga-chapter:661"
+      }
+    }
+  ]
+}

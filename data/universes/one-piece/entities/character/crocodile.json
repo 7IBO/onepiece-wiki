@@ -1,0 +1,59 @@
+{
+  "id": "character:crocodile",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "crocodile",
+  "canonical_name_key": "character.crocodile.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.crocodile.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:113"
+      }
+    ],
+    "epithet": [
+      {
+        "value_key": "character.crocodile.epithet.sir-crocodile",
+        "since": "manga-chapter:155"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:113"
+      }
+    ],
+    "bounty": [
+      {
+        "value": 81000000,
+        "since": "manga-chapter:155"
+      },
+      {
+        "value": 1965000000,
+        "since": "manga-chapter:1058"
+      }
+    ],
+    "height": [
+      {
+        "value": 253,
+        "source": "sbs:volume-58"
+      }
+    ],
+    "birthday": {
+      "value": "09-05"
+    },
+    "blood_type": {
+      "value": "S"
+    }
+  },
+  "relations": [
+    {
+      "type": "ate-fruit",
+      "target": "devil-fruit:suna-suna-no-mi",
+      "qualifiers": {
+        "since": "manga-chapter:127"
+      }
+    }
+  ]
+}

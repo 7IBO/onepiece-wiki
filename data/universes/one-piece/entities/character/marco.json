@@ -1,0 +1,49 @@
+{
+  "id": "character:marco",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "marco",
+  "canonical_name_key": "character.marco.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.marco.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:552"
+      }
+    ],
+    "epithet": [
+      {
+        "value_key": "character.marco.epithet.marco-the-phoenix",
+        "since": "manga-chapter:554"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:552"
+      }
+    ],
+    "height": [
+      {
+        "value": 203,
+        "source": "databook-card:0446"
+      }
+    ],
+    "birthday": {
+      "value": "10-05"
+    },
+    "blood_type": {
+      "value": "X"
+    }
+  },
+  "relations": [
+    {
+      "type": "ate-fruit",
+      "target": "devil-fruit:tori-tori-no-mi-model-phoenix",
+      "qualifiers": {
+        "since": "manga-chapter:553"
+      }
+    }
+  ]
+}

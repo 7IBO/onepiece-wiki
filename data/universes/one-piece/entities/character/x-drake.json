@@ -1,0 +1,62 @@
+{
+  "id": "character:x-drake",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "x-drake",
+  "canonical_name_key": "character.x-drake.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.x-drake.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:498"
+      }
+    ],
+    "epithet": [
+      {
+        "value_key": "character.x-drake.epithet.red-flag",
+        "since": "manga-chapter:498"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:498"
+      }
+    ],
+    "bounty": [
+      {
+        "value": 222000000,
+        "since": "manga-chapter:498"
+      }
+    ],
+    "height": [
+      {
+        "value": 233,
+        "source": "sbs:volume-68"
+      }
+    ],
+    "birthday": {
+      "value": "10-24"
+    },
+    "blood_type": {
+      "value": "X"
+    }
+  },
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "crew:drake-pirates",
+      "qualifiers": {
+        "since": "manga-chapter:498"
+      }
+    },
+    {
+      "type": "ate-fruit",
+      "target": "devil-fruit:ryu-ryu-no-mi-model-allosaurus",
+      "qualifiers": {
+        "since": "manga-chapter:509"
+      }
+    }
+  ]
+}

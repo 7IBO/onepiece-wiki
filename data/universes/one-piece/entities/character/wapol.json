@@ -1,0 +1,49 @@
+{
+  "id": "character:wapol",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "wapol",
+  "canonical_name_key": "character.wapol.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.wapol.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:131"
+      }
+    ],
+    "epithet": [
+      {
+        "value_key": "character.wapol.epithet.tin-plate-wapol",
+        "since": "manga-chapter:131"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:131"
+      }
+    ],
+    "height": [
+      {
+        "value": 207,
+        "source": "databook-card:0154"
+      }
+    ],
+    "birthday": {
+      "value": "08-09"
+    },
+    "blood_type": {
+      "value": "X"
+    }
+  },
+  "relations": [
+    {
+      "type": "ate-fruit",
+      "target": "devil-fruit:baku-baku-no-mi",
+      "qualifiers": {
+        "since": "manga-chapter:131"
+      }
+    }
+  ]
+}

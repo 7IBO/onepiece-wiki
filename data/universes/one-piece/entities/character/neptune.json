@@ -1,0 +1,47 @@
+{
+  "id": "character:neptune",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "neptune",
+  "canonical_name_key": "character.neptune.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.neptune.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:612"
+      }
+    ],
+    "epithet": [
+      {
+        "value_key": "character.neptune.epithet.sea-god",
+        "since": "manga-chapter:612"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:612"
+      }
+    ],
+    "age": [
+      {
+        "value": 70,
+        "source": "databook-card:0731"
+      }
+    ],
+    "height": [
+      {
+        "value": 1220,
+        "source": "databook-card:0731"
+      }
+    ],
+    "birthday": {
+      "value": "07-03"
+    },
+    "blood_type": {
+      "value": "X"
+    }
+  },
+  "relations": []
+}

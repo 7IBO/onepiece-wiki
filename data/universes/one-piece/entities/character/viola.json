@@ -1,0 +1,49 @@
+{
+  "id": "character:viola",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "viola",
+  "canonical_name_key": "character.viola.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.viola.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:728"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:728"
+      }
+    ],
+    "age": [
+      {
+        "value": 29,
+        "source": "sbs:volume-75"
+      }
+    ],
+    "height": [
+      {
+        "value": 178,
+        "source": "databook-card:0833"
+      }
+    ],
+    "birthday": {
+      "value": "04-30"
+    },
+    "blood_type": {
+      "value": "X"
+    }
+  },
+  "relations": [
+    {
+      "type": "ate-fruit",
+      "target": "devil-fruit:giro-giro-no-mi",
+      "qualifiers": {
+        "since": "manga-chapter:728"
+      }
+    }
+  ]
+}

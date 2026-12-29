@@ -1,0 +1,58 @@
+{
+  "id": "character:killer",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "killer",
+  "canonical_name_key": "character.killer.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.killer.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:498"
+      }
+    ],
+    "epithet": [
+      {
+        "value_key": "character.killer.epithet.massacre-soldier",
+        "since": "manga-chapter:498"
+      }
+    ],
+    "status": [
+      {
+        "value": "unknown"
+      }
+    ],
+    "bounty": [
+      {
+        "value": 162000000,
+        "since": "manga-chapter:498"
+      },
+      {
+        "value": 200000000,
+        "since": "manga-chapter:677"
+      }
+    ],
+    "height": [
+      {
+        "value": 195,
+        "source": "sbs:volume-68"
+      }
+    ],
+    "birthday": {
+      "value": "02-02"
+    },
+    "blood_type": {
+      "value": "X"
+    }
+  },
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "crew:kid-pirates",
+      "qualifiers": {
+        "since": "manga-chapter:498"
+      }
+    }
+  ]
+}

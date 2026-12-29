@@ -1,0 +1,42 @@
+{
+  "id": "character:kurozumi-orochi",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "kurozumi-orochi",
+  "canonical_name_key": "character.kurozumi-orochi.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.kurozumi-orochi.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:929"
+      }
+    ],
+    "status": [
+      {
+        "value": "dead"
+      }
+    ],
+    "height": [
+      {
+        "value": 350,
+        "source": "databook-card:1342"
+      }
+    ],
+    "birthday": {
+      "value": "09-23"
+    },
+    "blood_type": {
+      "value": "XF"
+    }
+  },
+  "relations": [
+    {
+      "type": "ate-fruit",
+      "target": "devil-fruit:hebi-hebi-no-mi-model-yamata-no-orochi",
+      "qualifiers": {
+        "since": "manga-chapter:929"
+      }
+    }
+  ]
+}

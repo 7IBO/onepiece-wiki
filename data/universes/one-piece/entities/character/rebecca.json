@@ -1,0 +1,47 @@
+{
+  "id": "character:rebecca",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "rebecca",
+  "canonical_name_key": "character.rebecca.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.rebecca.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:704"
+      }
+    ],
+    "epithet": [
+      {
+        "value_key": "character.rebecca.epithet.the-undefeated-woman",
+        "since": "manga-chapter:704"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:704"
+      }
+    ],
+    "age": [
+      {
+        "value": 16,
+        "source": "manga-chapter:739"
+      }
+    ],
+    "height": [
+      {
+        "value": 171,
+        "source": "databook-card:0850"
+      }
+    ],
+    "birthday": {
+      "value": "08-04"
+    },
+    "blood_type": {
+      "value": "S"
+    }
+  },
+  "relations": []
+}

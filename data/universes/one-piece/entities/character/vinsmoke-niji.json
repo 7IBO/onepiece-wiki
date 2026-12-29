@@ -1,0 +1,47 @@
+{
+  "id": "character:vinsmoke-niji",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "vinsmoke-niji",
+  "canonical_name_key": "character.vinsmoke-niji.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.vinsmoke-niji.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:838"
+      }
+    ],
+    "epithet": [
+      {
+        "value_key": "character.vinsmoke-niji.epithet.dengeki-blue",
+        "since": "manga-chapter:838"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:838"
+      }
+    ],
+    "age": [
+      {
+        "value": 21,
+        "source": "manga-chapter:833"
+      }
+    ],
+    "height": [
+      {
+        "value": 185,
+        "source": "sbs:volume-84"
+      }
+    ],
+    "birthday": {
+      "value": "03-02"
+    },
+    "blood_type": {
+      "value": "S"
+    }
+  },
+  "relations": []
+}

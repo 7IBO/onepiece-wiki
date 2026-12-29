@@ -1,0 +1,48 @@
+{
+  "id": "character:mr-3",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "mr-3",
+  "canonical_name_key": "character.mr-3.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.mr-3.name.mr-3",
+        "name_type": "alias",
+        "since": "manga-chapter:118"
+      },
+      {
+        "value_key": "character.mr-3.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:532"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:118"
+      }
+    ],
+    "height": [
+      {
+        "value": 179,
+        "source": "databook-card:0147"
+      }
+    ],
+    "birthday": {
+      "value": "03-03"
+    },
+    "blood_type": {
+      "value": "F"
+    }
+  },
+  "relations": [
+    {
+      "type": "ate-fruit",
+      "target": "devil-fruit:doru-doru-no-mi",
+      "qualifiers": {
+        "since": "manga-chapter:118"
+      }
+    }
+  ]
+}

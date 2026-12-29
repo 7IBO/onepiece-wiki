@@ -1,0 +1,47 @@
+{
+  "id": "character:denjiro",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "denjiro",
+  "canonical_name_key": "character.denjiro.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.denjiro.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:973"
+      }
+    ],
+    "epithet": [
+      {
+        "value_key": "character.denjiro.epithet.dozing-kyoshiro",
+        "since": "manga-chapter:973"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:973"
+      }
+    ],
+    "age": [
+      {
+        "value": 47,
+        "source": "databook-card:1290"
+      }
+    ],
+    "height": [
+      {
+        "value": 306,
+        "source": "sbs:volume-96"
+      }
+    ],
+    "birthday": {
+      "value": "10-26"
+    },
+    "blood_type": {
+      "value": "XF"
+    }
+  },
+  "relations": []
+}

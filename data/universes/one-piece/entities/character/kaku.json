@@ -1,0 +1,57 @@
+{
+  "id": "character:kaku",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "kaku",
+  "canonical_name_key": "character.kaku.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.kaku.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:345"
+      }
+    ],
+    "epithet": [
+      {
+        "value_key": "character.kaku.epithet.mountain-wind",
+        "since": "manga-chapter:345"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:345"
+      }
+    ],
+    "height": [
+      {
+        "value": 193,
+        "source": "databook-card:0371"
+      }
+    ],
+    "birthday": {
+      "value": "08-07"
+    },
+    "blood_type": {
+      "value": "X"
+    },
+    "occupation": [
+      {
+        "value": [
+          "shipwright"
+        ],
+        "since": "manga-chapter:345"
+      }
+    ]
+  },
+  "relations": [
+    {
+      "type": "ate-fruit",
+      "target": "devil-fruit:ushi-ushi-no-mi-model-giraffe",
+      "qualifiers": {
+        "since": "manga-chapter:401"
+      }
+    }
+  ]
+}

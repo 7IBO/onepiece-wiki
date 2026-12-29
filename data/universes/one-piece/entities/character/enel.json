@@ -1,0 +1,49 @@
+{
+  "id": "character:enel",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "enel",
+  "canonical_name_key": "character.enel.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.enel.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:254"
+      }
+    ],
+    "epithet": [
+      {
+        "value_key": "character.enel.epithet.god-enel",
+        "since": "manga-chapter:254"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:254"
+      }
+    ],
+    "height": [
+      {
+        "value": 266,
+        "source": "databook-card:0302"
+      }
+    ],
+    "birthday": {
+      "value": "05-06"
+    },
+    "blood_type": {
+      "value": "S"
+    }
+  },
+  "relations": [
+    {
+      "type": "ate-fruit",
+      "target": "devil-fruit:goro-goro-no-mi",
+      "qualifiers": {
+        "since": "manga-chapter:254"
+      }
+    }
+  ]
+}

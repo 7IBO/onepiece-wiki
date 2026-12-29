@@ -1,0 +1,35 @@
+{
+  "id": "character:lilith",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "lilith",
+  "canonical_name_key": "character.lilith.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.lilith.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:1062"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:1062"
+      }
+    ],
+    "height": [
+      {
+        "value": 204,
+        "source": "databook-card:1704"
+      }
+    ],
+    "birthday": {
+      "value": "03-22"
+    },
+    "blood_type": {
+      "value": "S"
+    }
+  },
+  "relations": []
+}

@@ -1,0 +1,47 @@
+{
+  "id": "character:koby",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "koby",
+  "canonical_name_key": "character.koby.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.koby.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:3"
+      }
+    ],
+    "epithet": [
+      {
+        "value_key": "character.koby.epithet.hero",
+        "since": "manga-chapter:1059"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:3"
+      }
+    ],
+    "bounty": [
+      {
+        "value": 500000000,
+        "since": "manga-chapter:1080"
+      }
+    ],
+    "height": [
+      {
+        "value": 167,
+        "source": "sbs:volume-110"
+      }
+    ],
+    "birthday": {
+      "value": "05-13"
+    },
+    "blood_type": {
+      "value": "F"
+    }
+  },
+  "relations": []
+}

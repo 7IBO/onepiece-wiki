@@ -1,0 +1,41 @@
+{
+  "id": "character:kyros",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "kyros",
+  "canonical_name_key": "character.kyros.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.kyros.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:739"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:739"
+      }
+    ],
+    "age": [
+      {
+        "value": 44,
+        "source": "manga-chapter:742"
+      }
+    ],
+    "height": [
+      {
+        "value": 298,
+        "source": "databook-card:0834"
+      }
+    ],
+    "birthday": {
+      "value": "09-22"
+    },
+    "blood_type": {
+      "value": "S"
+    }
+  },
+  "relations": []
+}

@@ -1,0 +1,35 @@
+{
+  "id": "character:helmeppo",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "helmeppo",
+  "canonical_name_key": "character.helmeppo.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.helmeppo.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:3"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:3"
+      }
+    ],
+    "height": [
+      {
+        "value": 179,
+        "source": "sbs:volume-110"
+      }
+    ],
+    "birthday": {
+      "value": "07-16"
+    },
+    "blood_type": {
+      "value": "S"
+    }
+  },
+  "relations": []
+}

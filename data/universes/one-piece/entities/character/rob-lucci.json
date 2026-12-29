@@ -1,0 +1,51 @@
+{
+  "id": "character:rob-lucci",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "rob-lucci",
+  "canonical_name_key": "character.rob-lucci.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.rob-lucci.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:327"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:327"
+      }
+    ],
+    "height": [
+      {
+        "value": 212,
+        "source": "databook-card:0377"
+      }
+    ],
+    "birthday": {
+      "value": "06-02"
+    },
+    "blood_type": {
+      "value": "XF"
+    },
+    "occupation": [
+      {
+        "value": [
+          "shipwright"
+        ],
+        "since": "manga-chapter:345"
+      }
+    ]
+  },
+  "relations": [
+    {
+      "type": "ate-fruit",
+      "target": "devil-fruit:neko-neko-no-mi-model-leopard",
+      "qualifiers": {
+        "since": "manga-chapter:348"
+      }
+    }
+  ]
+}

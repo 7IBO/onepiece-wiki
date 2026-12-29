@@ -1,0 +1,66 @@
+{
+  "id": "character:jewelry-bonney",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "jewelry-bonney",
+  "canonical_name_key": "character.jewelry-bonney.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.jewelry-bonney.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:498"
+      }
+    ],
+    "epithet": [
+      {
+        "value_key": "character.jewelry-bonney.epithet.big-eater",
+        "since": "manga-chapter:498"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:498"
+      }
+    ],
+    "bounty": [
+      {
+        "value": 140000000,
+        "since": "manga-chapter:498"
+      },
+      {
+        "value": 320000000,
+        "since": "manga-chapter:1060"
+      }
+    ],
+    "height": [
+      {
+        "value": 174,
+        "source": "sbs:volume-68"
+      }
+    ],
+    "birthday": {
+      "value": "09-01"
+    },
+    "blood_type": {
+      "value": "F"
+    }
+  },
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "crew:bonney-pirates",
+      "qualifiers": {
+        "since": "manga-chapter:498"
+      }
+    },
+    {
+      "type": "ate-fruit",
+      "target": "devil-fruit:toshi-toshi-no-mi",
+      "qualifiers": {
+        "since": "manga-chapter:499"
+      }
+    }
+  ]
+}

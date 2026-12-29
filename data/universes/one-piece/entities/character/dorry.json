@@ -1,0 +1,52 @@
+{
+  "id": "character:dorry",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "dorry",
+  "canonical_name_key": "character.dorry.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.dorry.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:117"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:117"
+      }
+    ],
+    "bounty": [
+      {
+        "value": 100000000,
+        "since": "manga-chapter:118"
+      },
+      {
+        "value": 1800000000,
+        "since": "manga-chapter:1130"
+      }
+    ],
+    "height": [
+      {
+        "value": 2260
+      }
+    ],
+    "birthday": {
+      "value": "10-02"
+    },
+    "blood_type": {
+      "value": "F"
+    }
+  },
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "crew:giant-warrior-pirates",
+      "qualifiers": {
+        "since": "manga-chapter:117"
+      }
+    }
+  ]
+}

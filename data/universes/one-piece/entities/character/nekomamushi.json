@@ -1,0 +1,47 @@
+{
+  "id": "character:nekomamushi",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "nekomamushi",
+  "canonical_name_key": "character.nekomamushi.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.nekomamushi.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:809"
+      }
+    ],
+    "epithet": [
+      {
+        "value_key": "character.nekomamushi.epithet.master-nekomamushi",
+        "since": "manga-chapter:809"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:809"
+      }
+    ],
+    "age": [
+      {
+        "value": 40,
+        "source": "databook-card:0971"
+      }
+    ],
+    "height": [
+      {
+        "value": 522,
+        "source": "sbs:volume-96"
+      }
+    ],
+    "birthday": {
+      "value": "11-22"
+    },
+    "blood_type": {
+      "value": "S"
+    }
+  },
+  "relations": []
+}

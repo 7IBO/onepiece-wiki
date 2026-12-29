@@ -1,0 +1,52 @@
+{
+  "id": "character:garp",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "garp",
+  "canonical_name_key": "character.garp.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.garp.name.garp",
+        "name_type": "alias",
+        "since": "manga-chapter:112"
+      },
+      {
+        "value_key": "character.garp.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:431"
+      }
+    ],
+    "epithet": [
+      {
+        "value_key": "character.garp.epithet.garp-the-fist",
+        "since": "manga-chapter:432"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:112"
+      }
+    ],
+    "bounty": [
+      {
+        "value": 3000000000,
+        "since": "manga-chapter:1087"
+      }
+    ],
+    "height": [
+      {
+        "value": 287,
+        "source": "databook-card:0445"
+      }
+    ],
+    "birthday": {
+      "value": "05-02"
+    },
+    "blood_type": {
+      "value": "F"
+    }
+  },
+  "relations": []
+}

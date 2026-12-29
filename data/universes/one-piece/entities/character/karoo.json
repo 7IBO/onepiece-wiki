@@ -1,0 +1,35 @@
+{
+  "id": "character:karoo",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "karoo",
+  "canonical_name_key": "character.karoo.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.karoo.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:109"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:109"
+      }
+    ],
+    "height": [
+      {
+        "value": 150,
+        "source": "databook-card:0138"
+      }
+    ],
+    "birthday": {
+      "value": "11-08"
+    },
+    "blood_type": {
+      "value": "F"
+    }
+  },
+  "relations": []
+}

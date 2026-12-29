@@ -1,0 +1,47 @@
+{
+  "id": "character:riku-doldo-iii",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "riku-doldo-iii",
+  "canonical_name_key": "character.riku-doldo-iii.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.riku-doldo-iii.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:726"
+      }
+    ],
+    "epithet": [
+      {
+        "value_key": "character.riku-doldo-iii.epithet.king-of-miracles",
+        "since": "manga-chapter:792"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:726"
+      }
+    ],
+    "age": [
+      {
+        "value": 60,
+        "source": "databook-card:0870"
+      }
+    ],
+    "height": [
+      {
+        "value": 261,
+        "source": "databook-card:0870"
+      }
+    ],
+    "birthday": {
+      "value": "06-27"
+    },
+    "blood_type": {
+      "value": "S"
+    }
+  },
+  "relations": []
+}

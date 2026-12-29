@@ -1,0 +1,49 @@
+{
+  "id": "character:kikunojo",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "kikunojo",
+  "canonical_name_key": "character.kikunojo.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.kikunojo.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:948"
+      }
+    ],
+    "epithet": [
+      {
+        "value_key": "character.kikunojo.epithet.kikunojo-of-the-lingering-snow",
+        "since": "manga-chapter:948"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:948"
+      }
+    ],
+    "height": [
+      {
+        "value": 287,
+        "source": "sbs:volume-96"
+      }
+    ],
+    "birthday": {
+      "value": "09-09"
+    },
+    "blood_type": {
+      "value": "XF"
+    },
+    "occupation": [
+      {
+        "value": [
+          "samurai"
+        ],
+        "since": "manga-chapter:1153"
+      }
+    ]
+  },
+  "relations": []
+}

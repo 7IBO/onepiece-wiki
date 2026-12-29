@@ -1,0 +1,88 @@
+{
+  "id": "character:big-mom",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "big-mom",
+  "canonical_name_key": "character.big-mom.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.big-mom.name.big-mom",
+        "name_type": "alias",
+        "since": "manga-chapter:581"
+      },
+      {
+        "value_key": "character.big-mom.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:829"
+      }
+    ],
+    "status": [
+      {
+        "value": "unknown"
+      }
+    ],
+    "bounty": [
+      {
+        "value": 50000000,
+        "since": "manga-chapter:868"
+      },
+      {
+        "value": 500000000,
+        "since": "manga-chapter:868"
+      },
+      {
+        "value": 4388000000,
+        "since": "manga-chapter:957"
+      }
+    ],
+    "age": [
+      {
+        "value": 68,
+        "source": "sbs:volume-85"
+      }
+    ],
+    "height": [
+      {
+        "value": 880,
+        "source": "sbs:volume-88"
+      }
+    ],
+    "birthday": {
+      "value": "02-15"
+    },
+    "blood_type": {
+      "value": "X"
+    }
+  },
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "crew:big-mom-pirates",
+      "qualifiers": {
+        "since": "manga-chapter:651"
+      }
+    },
+    {
+      "type": "member-of",
+      "target": "organization:charlotte-family",
+      "qualifiers": {
+        "since": "manga-chapter:812"
+      }
+    },
+    {
+      "type": "resides-in",
+      "target": "location:whole-cake-island",
+      "qualifiers": {
+        "since": "manga-chapter:651"
+      }
+    },
+    {
+      "type": "ate-fruit",
+      "target": "devil-fruit:soru-soru-no-mi",
+      "qualifiers": {
+        "since": "manga-chapter:651"
+      }
+    }
+  ]
+}

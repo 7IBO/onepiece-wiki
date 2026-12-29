@@ -10003,6 +10003,14 @@
       "lastImportedAt": "2026-09-10T02:15:53.065Z"
     },
     {
+      "entityId": "character:akainu",
+      "page": "Sakazuki",
+      "pageId": 1672,
+      "redirects": [],
+      "lastRevId": 2129695,
+      "lastImportedAt": "2026-12-29T21:17:41.840Z"
+    },
+    {
       "entityId": "character:akees",
       "page": "Akisu",
       "pageId": 3182,
@@ -10257,6 +10265,14 @@
       "redirects": [],
       "lastRevId": 1942904,
       "lastImportedAt": "2026-09-10T02:15:53.065Z"
+    },
+    {
+      "entityId": "character:aokiji",
+      "page": "Kuzan",
+      "pageId": 2160,
+      "redirects": [],
+      "lastRevId": 2124021,
+      "lastImportedAt": "2026-12-29T21:17:41.840Z"
     },
     {
       "entityId": "character:aphelandra",
@@ -10912,6 +10928,14 @@
       "lastImportedAt": "2026-09-10T02:15:53.065Z"
     },
     {
+      "entityId": "character:big-mom",
+      "page": "Charlotte Linlin",
+      "pageId": 32174,
+      "redirects": [],
+      "lastRevId": 2126115,
+      "lastImportedAt": "2026-12-29T21:17:41.840Z"
+    },
+    {
       "entityId": "character:bigalo",
       "page": "Bigalo",
       "pageId": 2557,
@@ -11032,6 +11056,14 @@
       "lastImportedAt": "2026-09-10T02:15:53.065Z"
     },
     {
+      "entityId": "character:blackbeard",
+      "page": "Marshall D. Teach",
+      "pageId": 1698,
+      "redirects": [],
+      "lastRevId": 2129711,
+      "lastImportedAt": "2026-12-29T21:17:41.840Z"
+    },
+    {
       "entityId": "character:blade",
       "page": "Blade",
       "pageId": 350595,
@@ -11126,6 +11158,14 @@
       "redirects": [],
       "lastRevId": 2122605,
       "lastImportedAt": "2026-09-10T02:15:53.065Z"
+    },
+    {
+      "entityId": "character:boa-hancock",
+      "page": "Boa Hancock",
+      "pageId": 10318,
+      "redirects": [],
+      "lastRevId": 2126794,
+      "lastImportedAt": "2026-12-29T21:17:41.840Z"
     },
     {
       "entityId": "character:boa-marigold",
@@ -11609,6 +11649,14 @@
       "redirects": [],
       "lastRevId": 2121930,
       "lastImportedAt": "2026-09-10T02:15:53.065Z"
+    },
+    {
+      "entityId": "character:caesar-clown",
+      "page": "Caesar Clown",
+      "pageId": 149327,
+      "redirects": [],
+      "lastRevId": 2128709,
+      "lastImportedAt": "2026-12-29T21:17:41.840Z"
     },
     {
       "entityId": "character:caiman-lady",
@@ -12581,6 +12629,14 @@
       "lastImportedAt": "2026-09-10T02:15:53.065Z"
     },
     {
+      "entityId": "character:chimney",
+      "page": "Chimney",
+      "pageId": 2139,
+      "redirects": [],
+      "lastRevId": 2064776,
+      "lastImportedAt": "2026-12-29T21:17:41.840Z"
+    },
+    {
       "entityId": "character:chip-dip",
       "page": "Chip and Dip",
       "pageId": 3138,
@@ -12845,6 +12901,14 @@
       "lastImportedAt": "2026-09-10T02:15:53.065Z"
     },
     {
+      "entityId": "character:crocodile",
+      "page": "Crocodile",
+      "pageId": 324831,
+      "redirects": [],
+      "lastRevId": 2129546,
+      "lastImportedAt": "2026-12-29T21:17:41.840Z"
+    },
+    {
       "entityId": "character:crocus",
       "page": "Crocus",
       "pageId": 2935,
@@ -13037,6 +13101,14 @@
       "lastImportedAt": "2026-09-10T02:15:53.065Z"
     },
     {
+      "entityId": "character:denjiro",
+      "page": "Denjiro",
+      "pageId": 310455,
+      "redirects": [],
+      "lastRevId": 2087016,
+      "lastImportedAt": "2026-12-29T21:17:41.840Z"
+    },
+    {
       "entityId": "character:dessin-croquis",
       "page": "Desan and Croquis",
       "pageId": 325619,
@@ -13061,6 +13133,14 @@
       "lastImportedAt": "2026-09-10T02:15:53.065Z"
     },
     {
+      "entityId": "character:diamante",
+      "page": "Diamante",
+      "pageId": 194013,
+      "redirects": [],
+      "lastRevId": 2130168,
+      "lastImportedAt": "2026-12-29T21:17:41.840Z"
+    },
+    {
       "entityId": "character:dice",
       "page": "Dice",
       "pageId": 283344,
@@ -13075,6 +13155,38 @@
       "redirects": [],
       "lastRevId": 2054901,
       "lastImportedAt": "2026-09-10T02:04:26.935Z"
+    },
+    {
+      "entityId": "character:donquixote-doflamingo",
+      "page": "Donquixote Doflamingo",
+      "pageId": 1837,
+      "redirects": [],
+      "lastRevId": 2125807,
+      "lastImportedAt": "2026-12-29T21:17:41.840Z"
+    },
+    {
+      "entityId": "character:dorry",
+      "page": "Dorry",
+      "pageId": 2090,
+      "redirects": [],
+      "lastRevId": 2130728,
+      "lastImportedAt": "2026-12-29T21:17:41.840Z"
+    },
+    {
+      "entityId": "character:dracule-mihawk",
+      "page": "Dracule Mihawk",
+      "pageId": 11821,
+      "redirects": [],
+      "lastRevId": 2126540,
+      "lastImportedAt": "2026-12-29T21:17:41.840Z"
+    },
+    {
+      "entityId": "character:dragon",
+      "page": "Monkey D. Dragon",
+      "pageId": 1813,
+      "redirects": [],
+      "lastRevId": 2127608,
+      "lastImportedAt": "2026-12-29T21:17:41.840Z"
     },
     {
       "entityId": "character:dumas-fayes",
@@ -13099,6 +13211,30 @@
       "redirects": [],
       "lastRevId": 1992646,
       "lastImportedAt": "2026-09-10T02:15:53.065Z"
+    },
+    {
+      "entityId": "character:emporio-ivankov",
+      "page": "Emporio Ivankov",
+      "pageId": 11838,
+      "redirects": [],
+      "lastRevId": 2127609,
+      "lastImportedAt": "2026-12-29T21:17:41.840Z"
+    },
+    {
+      "entityId": "character:enel",
+      "page": "Enel",
+      "pageId": 1957,
+      "redirects": [],
+      "lastRevId": 2125405,
+      "lastImportedAt": "2026-12-29T21:17:41.840Z"
+    },
+    {
+      "entityId": "character:eustass-kid",
+      "page": "Eustass Kid",
+      "pageId": 8550,
+      "redirects": [],
+      "lastRevId": 2121462,
+      "lastImportedAt": "2026-12-29T21:17:41.840Z"
     },
     {
       "entityId": "character:franky",
@@ -13132,6 +13268,38 @@
       "lastImportedAt": "2026-09-10T02:04:26.935Z"
     },
     {
+      "entityId": "character:gan-fall",
+      "page": "Gan Fall",
+      "pageId": 2678,
+      "redirects": [],
+      "lastRevId": 2129837,
+      "lastImportedAt": "2026-12-29T21:17:41.840Z"
+    },
+    {
+      "entityId": "character:garp",
+      "page": "Monkey D. Garp",
+      "pageId": 1703,
+      "redirects": [],
+      "lastRevId": 2125935,
+      "lastImportedAt": "2026-12-29T21:17:41.840Z"
+    },
+    {
+      "entityId": "character:gecko-moria",
+      "page": "Gecko Moria",
+      "pageId": 352569,
+      "redirects": [],
+      "lastRevId": 2124733,
+      "lastImportedAt": "2026-12-29T21:17:41.840Z"
+    },
+    {
+      "entityId": "character:gedatsu",
+      "page": "Gedatsu",
+      "pageId": 2679,
+      "redirects": [],
+      "lastRevId": 2121717,
+      "lastImportedAt": "2026-12-29T21:17:41.840Z"
+    },
+    {
       "entityId": "character:gion",
       "page": "Gion",
       "pageId": 248881,
@@ -13142,6 +13310,22 @@
       "lastImportedAt": "2026-09-10T02:04:26.935Z"
     },
     {
+      "entityId": "character:gold-roger",
+      "page": "Gol D. Roger",
+      "pageId": 1670,
+      "redirects": [],
+      "lastRevId": 2125932,
+      "lastImportedAt": "2026-12-29T21:17:41.840Z"
+    },
+    {
+      "entityId": "character:gonbe",
+      "page": "Gonbe",
+      "pageId": 2140,
+      "redirects": [],
+      "lastRevId": 2107613,
+      "lastImportedAt": "2026-12-29T21:17:41.840Z"
+    },
+    {
       "entityId": "character:grasshopper-man",
       "page": "Battaman",
       "pageId": 347912,
@@ -13150,12 +13334,60 @@
       "lastImportedAt": "2026-09-10T02:15:53.065Z"
     },
     {
+      "entityId": "character:hajrudin",
+      "page": "Hajrudin",
+      "pageId": 201951,
+      "redirects": [],
+      "lastRevId": 2130911,
+      "lastImportedAt": "2026-12-29T21:17:41.840Z"
+    },
+    {
+      "entityId": "character:hattori",
+      "page": "Hattori",
+      "pageId": 3123,
+      "redirects": [],
+      "lastRevId": 2093495,
+      "lastImportedAt": "2026-12-29T21:17:41.840Z"
+    },
+    {
       "entityId": "character:heercomes-dasun",
       "page": "Asahija",
       "pageId": 140398,
       "redirects": [],
       "lastRevId": 2040111,
       "lastImportedAt": "2026-09-10T02:15:53.065Z"
+    },
+    {
+      "entityId": "character:helmeppo",
+      "page": "Helmeppo",
+      "pageId": 1687,
+      "redirects": [],
+      "lastRevId": 2122195,
+      "lastImportedAt": "2026-12-29T21:17:41.840Z"
+    },
+    {
+      "entityId": "character:hody-jones",
+      "page": "Hody Jones",
+      "pageId": 56093,
+      "redirects": [],
+      "lastRevId": 2121870,
+      "lastImportedAt": "2026-12-29T21:17:41.840Z"
+    },
+    {
+      "entityId": "character:hyougoro",
+      "page": "Hyougoro",
+      "pageId": 312137,
+      "redirects": [],
+      "lastRevId": 2126911,
+      "lastImportedAt": "2026-12-29T21:17:41.840Z"
+    },
+    {
+      "entityId": "character:iceburg",
+      "page": "Iceburg",
+      "pageId": 2545,
+      "redirects": [],
+      "lastRevId": 2105773,
+      "lastImportedAt": "2026-12-29T21:17:41.840Z"
     },
     {
       "entityId": "character:ikaros-much",
@@ -13168,6 +13400,30 @@
       "lastImportedAt": "2026-09-10T02:04:26.935Z"
     },
     {
+      "entityId": "character:imu",
+      "page": "Nerona Imu",
+      "pageId": 308206,
+      "redirects": [],
+      "lastRevId": 2130793,
+      "lastImportedAt": "2026-12-29T21:17:41.840Z"
+    },
+    {
+      "entityId": "character:inuarashi",
+      "page": "Inuarashi",
+      "pageId": 279068,
+      "redirects": [],
+      "lastRevId": 2124005,
+      "lastImportedAt": "2026-12-29T21:17:41.840Z"
+    },
+    {
+      "entityId": "character:issho",
+      "page": "Issho",
+      "pageId": 194047,
+      "redirects": [],
+      "lastRevId": 2118807,
+      "lastImportedAt": "2026-12-29T21:17:41.840Z"
+    },
+    {
       "entityId": "character:iwatobi",
       "page": "Iwatobi",
       "pageId": 329398,
@@ -13176,6 +13432,38 @@
       ],
       "lastRevId": 2111996,
       "lastImportedAt": "2026-09-10T16:07:06.540Z"
+    },
+    {
+      "entityId": "character:jaygarcia-saturn",
+      "page": "Jaygarcia Saturn",
+      "pageId": 339396,
+      "redirects": [],
+      "lastRevId": 2130846,
+      "lastImportedAt": "2026-12-29T21:17:41.840Z"
+    },
+    {
+      "entityId": "character:jean-bart",
+      "page": "Jean Bart",
+      "pageId": 9354,
+      "redirects": [],
+      "lastRevId": 2086852,
+      "lastImportedAt": "2026-12-29T21:17:41.840Z"
+    },
+    {
+      "entityId": "character:jesus-burgess",
+      "page": "Jesus Burgess",
+      "pageId": 2086,
+      "redirects": [],
+      "lastRevId": 2124008,
+      "lastImportedAt": "2026-12-29T21:17:41.840Z"
+    },
+    {
+      "entityId": "character:jewelry-bonney",
+      "page": "Jewelry Bonney",
+      "pageId": 8549,
+      "redirects": [],
+      "lastRevId": 2130769,
+      "lastImportedAt": "2026-12-29T21:17:41.840Z"
     },
     {
       "entityId": "character:jinbe",
@@ -13200,12 +13488,60 @@
       "lastImportedAt": "2026-09-10T02:04:26.935Z"
     },
     {
+      "entityId": "character:kaidou",
+      "page": "Kaidou",
+      "pageId": 10603,
+      "redirects": [],
+      "lastRevId": 2124853,
+      "lastImportedAt": "2026-12-29T21:17:41.840Z"
+    },
+    {
+      "entityId": "character:kaku",
+      "page": "Kaku",
+      "pageId": 2078,
+      "redirects": [],
+      "lastRevId": 2102013,
+      "lastImportedAt": "2026-12-29T21:17:41.840Z"
+    },
+    {
+      "entityId": "character:kalifa",
+      "page": "Kalifa",
+      "pageId": 2687,
+      "redirects": [],
+      "lastRevId": 2122903,
+      "lastImportedAt": "2026-12-29T21:17:41.840Z"
+    },
+    {
       "entityId": "character:kandre",
       "page": "Candre",
       "pageId": 211389,
       "redirects": [],
       "lastRevId": 2113018,
       "lastImportedAt": "2026-09-10T02:15:53.065Z"
+    },
+    {
+      "entityId": "character:kanjuro",
+      "page": "Kurozumi Kanjuro",
+      "pageId": 194037,
+      "redirects": [],
+      "lastRevId": 2125976,
+      "lastImportedAt": "2026-12-29T21:17:41.840Z"
+    },
+    {
+      "entityId": "character:karoo",
+      "page": "Karoo",
+      "pageId": 2091,
+      "redirects": [],
+      "lastRevId": 2125431,
+      "lastImportedAt": "2026-12-29T21:17:41.840Z"
+    },
+    {
+      "entityId": "character:kashii",
+      "page": "Kashii",
+      "pageId": 2097,
+      "redirects": [],
+      "lastRevId": 2130731,
+      "lastImportedAt": "2026-12-29T21:17:41.840Z"
     },
     {
       "entityId": "character:kato",
@@ -13216,12 +13552,84 @@
       "lastImportedAt": "2026-09-10T02:15:53.065Z"
     },
     {
+      "entityId": "character:kawamatsu",
+      "page": "Kawamatsu",
+      "pageId": 310990,
+      "redirects": [],
+      "lastRevId": 2124013,
+      "lastImportedAt": "2026-12-29T21:17:41.840Z"
+    },
+    {
+      "entityId": "character:kikunojo",
+      "page": "Kikunojo",
+      "pageId": 309124,
+      "redirects": [],
+      "lastRevId": 2124015,
+      "lastImportedAt": "2026-12-29T21:17:41.840Z"
+    },
+    {
+      "entityId": "character:killer",
+      "page": "Killer",
+      "pageId": 312139,
+      "redirects": [],
+      "lastRevId": 2125454,
+      "lastImportedAt": "2026-12-29T21:17:41.840Z"
+    },
+    {
+      "entityId": "character:kin-emon",
+      "page": "Kin'emon",
+      "pageId": 324999,
+      "redirects": [],
+      "lastRevId": 2125547,
+      "lastImportedAt": "2026-12-29T21:17:41.840Z"
+    },
+    {
+      "entityId": "character:king",
+      "page": "King",
+      "pageId": 311916,
+      "redirects": [],
+      "lastRevId": 2124016,
+      "lastImportedAt": "2026-12-29T21:17:41.840Z"
+    },
+    {
+      "entityId": "character:koby",
+      "page": "Koby",
+      "pageId": 1686,
+      "redirects": [],
+      "lastRevId": 2128511,
+      "lastImportedAt": "2026-12-29T21:17:41.840Z"
+    },
+    {
+      "entityId": "character:kokoro",
+      "page": "Kokoro",
+      "pageId": 1691,
+      "redirects": [],
+      "lastRevId": 2122020,
+      "lastImportedAt": "2026-12-29T21:17:41.840Z"
+    },
+    {
       "entityId": "character:komille",
       "page": "Comil",
       "pageId": 1676,
       "redirects": [],
       "lastRevId": 2121728,
       "lastImportedAt": "2026-09-10T02:15:53.065Z"
+    },
+    {
+      "entityId": "character:kouzuki-hiyori",
+      "page": "Kouzuki Hiyori",
+      "pageId": 312347,
+      "redirects": [],
+      "lastRevId": 2126010,
+      "lastImportedAt": "2026-12-29T21:17:41.840Z"
+    },
+    {
+      "entityId": "character:kouzuki-oden",
+      "page": "Kouzuki Oden",
+      "pageId": 283205,
+      "redirects": [],
+      "lastRevId": 2129723,
+      "lastImportedAt": "2026-12-29T21:17:41.840Z"
     },
     {
       "entityId": "character:kuro",
@@ -13236,6 +13644,30 @@
       ]
     },
     {
+      "entityId": "character:kurozumi-orochi",
+      "page": "Kurozumi Orochi",
+      "pageId": 308530,
+      "redirects": [],
+      "lastRevId": 2125871,
+      "lastImportedAt": "2026-12-29T21:17:41.840Z"
+    },
+    {
+      "entityId": "character:kyros",
+      "page": "Kyros",
+      "pageId": 199974,
+      "redirects": [],
+      "lastRevId": 2127889,
+      "lastImportedAt": "2026-12-29T21:17:41.840Z"
+    },
+    {
+      "entityId": "character:leo",
+      "page": "Leo",
+      "pageId": 211604,
+      "redirects": [],
+      "lastRevId": 2098079,
+      "lastImportedAt": "2026-12-29T21:17:41.840Z"
+    },
+    {
       "entityId": "character:lil-bulbro",
       "page": "Bulototo",
       "pageId": 338144,
@@ -13244,12 +13676,52 @@
       "lastImportedAt": "2026-09-10T02:15:53.065Z"
     },
     {
+      "entityId": "character:lilith",
+      "page": "Vegapunk/Lilith",
+      "pageId": 337359,
+      "redirects": [],
+      "lastRevId": 2129564,
+      "lastImportedAt": "2026-12-29T21:17:41.840Z"
+    },
+    {
+      "entityId": "character:loki",
+      "page": "Loki",
+      "pageId": 87509,
+      "redirects": [],
+      "lastRevId": 2130891,
+      "lastImportedAt": "2026-12-29T21:17:41.840Z"
+    },
+    {
+      "entityId": "character:marco",
+      "page": "Polo Marco",
+      "pageId": 2240,
+      "redirects": [],
+      "lastRevId": 2125780,
+      "lastImportedAt": "2026-12-29T21:17:41.840Z"
+    },
+    {
       "entityId": "character:mecha-shark",
       "page": "Mecha-Shark",
       "pageId": 336984,
       "redirects": [],
       "lastRevId": 2106411,
       "lastImportedAt": "2026-09-10T02:04:26.935Z"
+    },
+    {
+      "entityId": "character:momonosuke",
+      "page": "Kouzuki Momonosuke",
+      "pageId": 140659,
+      "redirects": [],
+      "lastRevId": 2126017,
+      "lastImportedAt": "2026-12-29T21:17:41.840Z"
+    },
+    {
+      "entityId": "character:monet",
+      "page": "Monet",
+      "pageId": 146906,
+      "redirects": [],
+      "lastRevId": 2130868,
+      "lastImportedAt": "2026-12-29T21:17:41.840Z"
     },
     {
       "entityId": "character:monkey-d-luffy",
@@ -13303,6 +13775,14 @@
       "lastImportedAt": "2026-09-10T02:15:53.065Z"
     },
     {
+      "entityId": "character:mr-3",
+      "page": "Galdino",
+      "pageId": 2271,
+      "redirects": [],
+      "lastRevId": 2123993,
+      "lastImportedAt": "2026-12-29T21:17:41.840Z"
+    },
+    {
       "entityId": "character:mr-6",
       "page": "Mr. 6",
       "pageId": 3250,
@@ -13343,6 +13823,46 @@
       ]
     },
     {
+      "entityId": "character:napoleon",
+      "page": "Napoleon",
+      "pageId": 294178,
+      "redirects": [],
+      "lastRevId": 2091289,
+      "lastImportedAt": "2026-12-29T21:17:41.840Z"
+    },
+    {
+      "entityId": "character:nefertari-cobra",
+      "page": "Nefertari Cobra",
+      "pageId": 311540,
+      "redirects": [],
+      "lastRevId": 2125922,
+      "lastImportedAt": "2026-12-29T21:17:41.840Z"
+    },
+    {
+      "entityId": "character:nefertari-vivi",
+      "page": "Nefertari Vivi",
+      "pageId": 311539,
+      "redirects": [],
+      "lastRevId": 2130058,
+      "lastImportedAt": "2026-12-29T21:17:41.840Z"
+    },
+    {
+      "entityId": "character:nekomamushi",
+      "page": "Nekomamushi",
+      "pageId": 278402,
+      "redirects": [],
+      "lastRevId": 2124046,
+      "lastImportedAt": "2026-12-29T21:17:41.840Z"
+    },
+    {
+      "entityId": "character:neptune",
+      "page": "Neptune",
+      "pageId": 58053,
+      "redirects": [],
+      "lastRevId": 2127303,
+      "lastImportedAt": "2026-12-29T21:17:41.840Z"
+    },
+    {
       "entityId": "character:nico-robin",
       "page": "Nico Robin",
       "pageId": 1558,
@@ -13378,12 +13898,28 @@
       "lastImportedAt": "2026-09-10T02:15:53.065Z"
     },
     {
+      "entityId": "character:oimo",
+      "page": "Oimo",
+      "pageId": 2096,
+      "redirects": [],
+      "lastRevId": 2130730,
+      "lastImportedAt": "2026-12-29T21:17:41.840Z"
+    },
+    {
       "entityId": "character:oinkchuck",
       "page": "Buhichuck",
       "pageId": 7799,
       "redirects": [],
       "lastRevId": 2086467,
       "lastImportedAt": "2026-09-10T02:15:53.065Z"
+    },
+    {
+      "entityId": "character:pappag",
+      "page": "Pappag",
+      "pageId": 8165,
+      "redirects": [],
+      "lastRevId": 2127892,
+      "lastImportedAt": "2026-12-29T21:17:41.840Z"
     },
     {
       "entityId": "character:patty",
@@ -13396,12 +13932,36 @@
       "lastImportedAt": "2026-09-10T02:04:26.935Z"
     },
     {
+      "entityId": "character:paulie",
+      "page": "Paulie",
+      "pageId": 2691,
+      "redirects": [],
+      "lastRevId": 2113365,
+      "lastImportedAt": "2026-12-29T21:17:41.840Z"
+    },
+    {
+      "entityId": "character:pedro",
+      "page": "Pedro",
+      "pageId": 278026,
+      "redirects": [],
+      "lastRevId": 2121710,
+      "lastImportedAt": "2026-12-29T21:17:41.840Z"
+    },
+    {
       "entityId": "character:peekatha-krotch",
       "page": "Aremo Ganmi",
       "pageId": 242955,
       "redirects": [],
       "lastRevId": 2125950,
       "lastImportedAt": "2026-09-10T02:15:53.065Z"
+    },
+    {
+      "entityId": "character:perona",
+      "page": "Perona",
+      "pageId": 5485,
+      "redirects": [],
+      "lastRevId": 2124641,
+      "lastImportedAt": "2026-12-29T21:17:41.840Z"
     },
     {
       "entityId": "character:portgas-d-ace",
@@ -13421,12 +13981,28 @@
       ]
     },
     {
+      "entityId": "character:prometheus",
+      "page": "Prometheus",
+      "pageId": 291338,
+      "redirects": [],
+      "lastRevId": 2124600,
+      "lastImportedAt": "2026-12-29T21:17:41.840Z"
+    },
+    {
       "entityId": "character:qing-jiao-chin-jao",
       "page": "Chinjao",
       "pageId": 199905,
       "redirects": [],
       "lastRevId": 2113637,
       "lastImportedAt": "2026-09-10T02:15:53.065Z"
+    },
+    {
+      "entityId": "character:queen",
+      "page": "Queen",
+      "pageId": 311946,
+      "redirects": [],
+      "lastRevId": 2128383,
+      "lastImportedAt": "2026-12-29T21:17:41.840Z"
     },
     {
       "entityId": "character:ragnir",
@@ -13437,12 +14013,28 @@
       "lastImportedAt": "2026-09-10T02:04:26.935Z"
     },
     {
+      "entityId": "character:raizo",
+      "page": "Raizo",
+      "pageId": 277094,
+      "redirects": [],
+      "lastRevId": 2121702,
+      "lastImportedAt": "2026-12-29T21:17:41.840Z"
+    },
+    {
       "entityId": "character:ratherby-seifer",
       "page": "An Zengaiina",
       "pageId": 314793,
       "redirects": [],
       "lastRevId": 2125954,
       "lastImportedAt": "2026-09-10T02:15:53.065Z"
+    },
+    {
+      "entityId": "character:rebecca",
+      "page": "Rebecca",
+      "pageId": 199943,
+      "redirects": [],
+      "lastRevId": 2121768,
+      "lastImportedAt": "2026-12-29T21:17:41.840Z"
     },
     {
       "entityId": "character:rice-rice",
@@ -13453,6 +14045,22 @@
       ],
       "lastRevId": 2115701,
       "lastImportedAt": "2026-09-10T16:07:06.540Z"
+    },
+    {
+      "entityId": "character:riku-doldo-iii",
+      "page": "Riku Doldo III",
+      "pageId": 203411,
+      "redirects": [],
+      "lastRevId": 2115884,
+      "lastImportedAt": "2026-12-29T21:17:41.840Z"
+    },
+    {
+      "entityId": "character:rob-lucci",
+      "page": "Rob Lucci",
+      "pageId": 1528,
+      "redirects": [],
+      "lastRevId": 2130887,
+      "lastImportedAt": "2026-12-29T21:17:41.840Z"
     },
     {
       "entityId": "character:roronoa-zoro",
@@ -13478,6 +14086,14 @@
       ]
     },
     {
+      "entityId": "character:sai",
+      "page": "Sai",
+      "pageId": 199907,
+      "redirects": [],
+      "lastRevId": 2115933,
+      "lastImportedAt": "2026-12-29T21:17:41.840Z"
+    },
+    {
       "entityId": "character:sanji",
       "page": "Sanji",
       "pageId": 1621,
@@ -13488,6 +14104,22 @@
         "San-gorou",
         "Sangoro"
       ]
+    },
+    {
+      "entityId": "character:scratchmen-apoo",
+      "page": "Scratchmen Apoo",
+      "pageId": 8551,
+      "redirects": [],
+      "lastRevId": 2122238,
+      "lastImportedAt": "2026-12-29T21:17:41.840Z"
+    },
+    {
+      "entityId": "character:sengoku",
+      "page": "Sengoku",
+      "pageId": 1671,
+      "redirects": [],
+      "lastRevId": 2129335,
+      "lastImportedAt": "2026-12-29T21:17:41.840Z"
     },
     {
       "entityId": "character:shanks",
@@ -13502,12 +14134,60 @@
       ]
     },
     {
+      "entityId": "character:shinobu",
+      "page": "Shinobu",
+      "pageId": 310906,
+      "redirects": [],
+      "lastRevId": 2100420,
+      "lastImportedAt": "2026-12-29T21:17:41.840Z"
+    },
+    {
+      "entityId": "character:shirahoshi",
+      "page": "Shirahoshi",
+      "pageId": 17494,
+      "redirects": [],
+      "lastRevId": 2121159,
+      "lastImportedAt": "2026-12-29T21:17:41.840Z"
+    },
+    {
       "entityId": "character:shirano",
       "page": "Cyrano",
       "pageId": 12469,
       "redirects": [],
       "lastRevId": 2099080,
       "lastImportedAt": "2026-09-10T02:15:53.065Z"
+    },
+    {
+      "entityId": "character:silvers-rayleigh",
+      "page": "Silvers Rayleigh",
+      "pageId": 8693,
+      "redirects": [],
+      "lastRevId": 2130632,
+      "lastImportedAt": "2026-12-29T21:17:41.840Z"
+    },
+    {
+      "entityId": "character:smoker",
+      "page": "Smoker",
+      "pageId": 327207,
+      "redirects": [],
+      "lastRevId": 2129110,
+      "lastImportedAt": "2026-12-29T21:17:41.840Z"
+    },
+    {
+      "entityId": "character:spandam",
+      "page": "Spandam",
+      "pageId": 2671,
+      "redirects": [],
+      "lastRevId": 2127603,
+      "lastImportedAt": "2026-12-29T21:17:41.840Z"
+    },
+    {
+      "entityId": "character:tashigi",
+      "page": "Tashigi",
+      "pageId": 1684,
+      "redirects": [],
+      "lastRevId": 2121949,
+      "lastImportedAt": "2026-12-29T21:17:41.840Z"
     },
     {
       "entityId": "character:tony-tony-chopper",
@@ -13523,6 +14203,14 @@
       ],
       "lastRevId": 2130929,
       "lastImportedAt": "2026-12-29T18:10:06.378Z"
+    },
+    {
+      "entityId": "character:trafalgar-law",
+      "page": "Trafalgar D. Water Law",
+      "pageId": 8554,
+      "redirects": [],
+      "lastRevId": 2130440,
+      "lastImportedAt": "2026-12-29T21:17:41.840Z"
     },
     {
       "entityId": "character:usopp",
@@ -13541,12 +14229,28 @@
       "lastImportedAt": "2026-09-10T02:15:53.065Z"
     },
     {
+      "entityId": "character:vegapunk",
+      "page": "Vegapunk",
+      "pageId": 7898,
+      "redirects": [],
+      "lastRevId": 2126227,
+      "lastImportedAt": "2026-12-29T21:17:41.840Z"
+    },
+    {
       "entityId": "character:vence",
       "page": "Bens",
       "pageId": 338765,
       "redirects": [],
       "lastRevId": 2092493,
       "lastImportedAt": "2026-09-10T02:15:53.065Z"
+    },
+    {
+      "entityId": "character:vergo",
+      "page": "Vergo",
+      "pageId": 161463,
+      "redirects": [],
+      "lastRevId": 2121704,
+      "lastImportedAt": "2026-12-29T21:17:41.840Z"
     },
     {
       "entityId": "character:vice-admiral",
@@ -13557,12 +14261,68 @@
       "lastImportedAt": "2026-09-10T02:15:53.065Z"
     },
     {
+      "entityId": "character:vinsmoke-ichiji",
+      "page": "Vinsmoke Ichiji",
+      "pageId": 289748,
+      "redirects": [],
+      "lastRevId": 2125842,
+      "lastImportedAt": "2026-12-29T21:17:41.840Z"
+    },
+    {
+      "entityId": "character:vinsmoke-judge",
+      "page": "Vinsmoke Judge",
+      "pageId": 287673,
+      "redirects": [],
+      "lastRevId": 2128708,
+      "lastImportedAt": "2026-12-29T21:17:41.840Z"
+    },
+    {
+      "entityId": "character:vinsmoke-niji",
+      "page": "Vinsmoke Niji",
+      "pageId": 289749,
+      "redirects": [],
+      "lastRevId": 2125841,
+      "lastImportedAt": "2026-12-29T21:17:41.840Z"
+    },
+    {
+      "entityId": "character:vinsmoke-reiju",
+      "page": "Vinsmoke Reiju",
+      "pageId": 285757,
+      "redirects": [],
+      "lastRevId": 2130906,
+      "lastImportedAt": "2026-12-29T21:17:41.840Z"
+    },
+    {
+      "entityId": "character:vinsmoke-yonji",
+      "page": "Vinsmoke Yonji",
+      "pageId": 285759,
+      "redirects": [],
+      "lastRevId": 2125840,
+      "lastImportedAt": "2026-12-29T21:17:41.840Z"
+    },
+    {
+      "entityId": "character:viola",
+      "page": "Viola",
+      "pageId": 198819,
+      "redirects": [],
+      "lastRevId": 2122348,
+      "lastImportedAt": "2026-12-29T21:17:41.840Z"
+    },
+    {
       "entityId": "character:wanyudo",
       "page": "Wanyudo",
       "pageId": 329951,
       "redirects": [],
       "lastRevId": 2124727,
       "lastImportedAt": "2026-09-10T02:04:26.935Z"
+    },
+    {
+      "entityId": "character:wapol",
+      "page": "Wapol",
+      "pageId": 2095,
+      "redirects": [],
+      "lastRevId": 2130855,
+      "lastImportedAt": "2026-12-29T21:17:41.840Z"
     },
     {
       "entityId": "character:warden",
@@ -13581,6 +14341,14 @@
       "lastImportedAt": "2026-09-10T02:15:53.065Z"
     },
     {
+      "entityId": "character:whitebeard",
+      "page": "Edward Newgate",
+      "pageId": 327212,
+      "redirects": [],
+      "lastRevId": 2130726,
+      "lastImportedAt": "2026-12-29T21:17:41.840Z"
+    },
+    {
       "entityId": "character:who-s-who",
       "page": "Who's-Who",
       "pageId": 321781,
@@ -13597,6 +14365,38 @@
       "redirects": [],
       "lastRevId": 2115778,
       "lastImportedAt": "2026-09-10T16:07:06.540Z"
+    },
+    {
+      "entityId": "character:x-drake",
+      "page": "X Drake",
+      "pageId": 8547,
+      "redirects": [],
+      "lastRevId": 2128699,
+      "lastImportedAt": "2026-12-29T21:17:41.840Z"
+    },
+    {
+      "entityId": "character:yamato",
+      "page": "Yamato",
+      "pageId": 322112,
+      "redirects": [],
+      "lastRevId": 2124199,
+      "lastImportedAt": "2026-12-29T21:17:41.840Z"
+    },
+    {
+      "entityId": "character:zeff",
+      "page": "Zeff",
+      "pageId": 1825,
+      "redirects": [],
+      "lastRevId": 2128704,
+      "lastImportedAt": "2026-12-29T21:17:41.840Z"
+    },
+    {
+      "entityId": "character:zeus",
+      "page": "Zeus",
+      "pageId": 291337,
+      "redirects": [],
+      "lastRevId": 2130826,
+      "lastImportedAt": "2026-12-29T21:17:41.840Z"
     },
     {
       "entityId": "crew:a-o-pirates",

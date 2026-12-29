@@ -1,0 +1,55 @@
+{
+  "id": "character:hyougoro",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "hyougoro",
+  "canonical_name_key": "character.hyougoro.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.hyougoro.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:934"
+      }
+    ],
+    "epithet": [
+      {
+        "value_key": "character.hyougoro.epithet.hyougoro-of-the-flower",
+        "since": "manga-chapter:934"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:934"
+      }
+    ],
+    "age": [
+      {
+        "value": 70,
+        "source": "databook-card:1329"
+      }
+    ],
+    "height": [
+      {
+        "value": 100,
+        "source": "databook-card:1329"
+      }
+    ],
+    "birthday": {
+      "value": "02-14"
+    },
+    "blood_type": {
+      "value": "S"
+    }
+  },
+  "relations": [
+    {
+      "type": "resides-in",
+      "target": "location:flower-capital",
+      "qualifiers": {
+        "since": "manga-chapter:1117"
+      }
+    }
+  ]
+}

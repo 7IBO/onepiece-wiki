@@ -1,0 +1,46 @@
+{
+  "id": "character:pedro",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "pedro",
+  "canonical_name_key": "character.pedro.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.pedro.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:805"
+      }
+    ],
+    "epithet": [
+      {
+        "value_key": "character.pedro.epithet.pedro-of-the-treetops",
+        "since": "manga-chapter:814"
+      }
+    ],
+    "status": [
+      {
+        "value": "dead"
+      }
+    ],
+    "bounty": [
+      {
+        "value": 382000000,
+        "since": "manga-chapter:850"
+      }
+    ],
+    "height": [
+      {
+        "value": 233,
+        "source": "databook-card:0977"
+      }
+    ],
+    "birthday": {
+      "value": "06-16"
+    },
+    "blood_type": {
+      "value": "F"
+    }
+  },
+  "relations": []
+}

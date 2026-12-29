@@ -1,0 +1,69 @@
+{
+  "id": "character:caesar-clown",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "caesar-clown",
+  "canonical_name_key": "character.caesar-clown.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.caesar-clown.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:664"
+      }
+    ],
+    "epithet": [
+      {
+        "value_key": "character.caesar-clown.epithet.master",
+        "since": "manga-chapter:664"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:664"
+      }
+    ],
+    "bounty": [
+      {
+        "value": 300000000,
+        "since": "manga-chapter:664"
+      }
+    ],
+    "age": [
+      {
+        "value": 55,
+        "source": "databook-card:0797"
+      }
+    ],
+    "height": [
+      {
+        "value": 309,
+        "source": "databook-card:0797"
+      }
+    ],
+    "birthday": {
+      "value": "04-09"
+    },
+    "blood_type": {
+      "value": "X"
+    },
+    "occupation": [
+      {
+        "value": [
+          "scientist"
+        ],
+        "since": "manga-chapter:664"
+      }
+    ]
+  },
+  "relations": [
+    {
+      "type": "ate-fruit",
+      "target": "devil-fruit:gasu-gasu-no-mi",
+      "qualifiers": {
+        "since": "manga-chapter:664"
+      }
+    }
+  ]
+}

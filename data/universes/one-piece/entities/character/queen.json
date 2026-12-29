@@ -1,0 +1,68 @@
+{
+  "id": "character:queen",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "queen",
+  "canonical_name_key": "character.queen.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.queen.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:925"
+      }
+    ],
+    "epithet": [
+      {
+        "value_key": "character.queen.epithet.queen-the-plague",
+        "since": "manga-chapter:925"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:925"
+      }
+    ],
+    "bounty": [
+      {
+        "value": 1320000000,
+        "since": "manga-chapter:935"
+      }
+    ],
+    "age": [
+      {
+        "value": 56,
+        "source": "databook-card:1309"
+      }
+    ],
+    "height": [
+      {
+        "value": 612,
+        "source": "databook-card:1309"
+      }
+    ],
+    "birthday": {
+      "value": "07-13"
+    },
+    "blood_type": {
+      "value": "XF"
+    }
+  },
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "crew:beasts-pirates",
+      "qualifiers": {
+        "since": "manga-chapter:925"
+      }
+    },
+    {
+      "type": "ate-fruit",
+      "target": "devil-fruit:ryu-ryu-no-mi-model-brachiosaurus",
+      "qualifiers": {
+        "since": "manga-chapter:945"
+      }
+    }
+  ]
+}

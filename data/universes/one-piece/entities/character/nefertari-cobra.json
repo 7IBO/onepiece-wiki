@@ -1,0 +1,34 @@
+{
+  "id": "character:nefertari-cobra",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "nefertari-cobra",
+  "canonical_name_key": "character.nefertari-cobra.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.nefertari-cobra.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:142"
+      }
+    ],
+    "status": [
+      {
+        "value": "dead"
+      }
+    ],
+    "height": [
+      {
+        "value": 182,
+        "source": "databook-card:0170"
+      }
+    ],
+    "birthday": {
+      "value": "02-13"
+    },
+    "blood_type": {
+      "value": "F"
+    }
+  },
+  "relations": []
+}

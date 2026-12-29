@@ -1,0 +1,55 @@
+{
+  "id": "character:sai",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "sai",
+  "canonical_name_key": "character.sai.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.sai.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:715"
+      }
+    ],
+    "epithet": [
+      {
+        "value_key": "character.sai.epithet.don-sai",
+        "since": "manga-chapter:799"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:715"
+      }
+    ],
+    "age": [
+      {
+        "value": 28,
+        "source": "sbs:volume-83"
+      }
+    ],
+    "height": [
+      {
+        "value": 242,
+        "source": "databook-card:0839"
+      }
+    ],
+    "birthday": {
+      "value": "08-13"
+    },
+    "blood_type": {
+      "value": "F"
+    },
+    "occupation": [
+      {
+        "value": [
+          "martial_artist"
+        ],
+        "since": "manga-chapter:800"
+      }
+    ]
+  },
+  "relations": []
+}

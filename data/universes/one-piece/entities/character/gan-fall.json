@@ -1,0 +1,41 @@
+{
+  "id": "character:gan-fall",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "gan-fall",
+  "canonical_name_key": "character.gan-fall.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.gan-fall.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:244"
+      }
+    ],
+    "epithet": [
+      {
+        "value_key": "character.gan-fall.epithet.knight-of-the-sky",
+        "since": "manga-chapter:244"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:244"
+      }
+    ],
+    "height": [
+      {
+        "value": 180,
+        "source": "databook-card:0279"
+      }
+    ],
+    "birthday": {
+      "value": "12-22"
+    },
+    "blood_type": {
+      "value": "X"
+    }
+  },
+  "relations": []
+}

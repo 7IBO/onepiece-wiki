@@ -1,0 +1,59 @@
+{
+  "id": "character:boa-hancock",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "boa-hancock",
+  "canonical_name_key": "character.boa-hancock.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.boa-hancock.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:516"
+      }
+    ],
+    "epithet": [
+      {
+        "value_key": "character.boa-hancock.epithet.snake-princess",
+        "since": "manga-chapter:516"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:516"
+      }
+    ],
+    "bounty": [
+      {
+        "value": 80000000,
+        "since": "manga-chapter:522"
+      },
+      {
+        "value": 1659000000,
+        "since": "manga-chapter:1059"
+      }
+    ],
+    "height": [
+      {
+        "value": 191,
+        "source": "sbs:volume-58"
+      }
+    ],
+    "birthday": {
+      "value": "09-02"
+    },
+    "blood_type": {
+      "value": "S"
+    }
+  },
+  "relations": [
+    {
+      "type": "ate-fruit",
+      "target": "devil-fruit:mero-mero-no-mi",
+      "qualifiers": {
+        "since": "manga-chapter:516"
+      }
+    }
+  ]
+}

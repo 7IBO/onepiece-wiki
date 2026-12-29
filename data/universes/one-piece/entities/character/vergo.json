@@ -1,0 +1,48 @@
+{
+  "id": "character:vergo",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "vergo",
+  "canonical_name_key": "character.vergo.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.vergo.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:673"
+      }
+    ],
+    "epithet": [
+      {
+        "value_key": "character.vergo.epithet.demon-bamboo-vergo",
+        "since": "manga-chapter:680"
+      }
+    ],
+    "status": [
+      {
+        "value": "dead"
+      }
+    ],
+    "height": [
+      {
+        "value": 247,
+        "source": "databook-card:0804"
+      }
+    ],
+    "birthday": {
+      "value": "07-05"
+    },
+    "blood_type": {
+      "value": "X"
+    }
+  },
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "crew:donquixote-pirates",
+      "qualifiers": {
+        "since": "manga-chapter:673"
+      }
+    }
+  ]
+}

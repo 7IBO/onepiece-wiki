@@ -1,0 +1,47 @@
+{
+  "id": "character:shirahoshi",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "shirahoshi",
+  "canonical_name_key": "character.shirahoshi.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.shirahoshi.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:613"
+      }
+    ],
+    "epithet": [
+      {
+        "value_key": "character.shirahoshi.epithet.mermaid-princess",
+        "since": "manga-chapter:613"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:613"
+      }
+    ],
+    "age": [
+      {
+        "value": 16,
+        "source": "manga-chapter:621"
+      }
+    ],
+    "height": [
+      {
+        "value": 1187,
+        "source": "databook-card:0736"
+      }
+    ],
+    "birthday": {
+      "value": "04-04"
+    },
+    "blood_type": {
+      "value": "X"
+    }
+  },
+  "relations": []
+}

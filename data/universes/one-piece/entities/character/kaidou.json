@@ -1,0 +1,71 @@
+{
+  "id": "character:kaidou",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "kaidou",
+  "canonical_name_key": "character.kaidou.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.kaidou.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:456"
+      }
+    ],
+    "epithet": [
+      {
+        "value_key": "character.kaidou.epithet.kaidou-of-the-beasts",
+        "since": "manga-chapter:696"
+      }
+    ],
+    "status": [
+      {
+        "value": "unknown"
+      }
+    ],
+    "bounty": [
+      {
+        "value": 70000000,
+        "since": "manga-chapter:1049"
+      },
+      {
+        "value": 4611100000,
+        "since": "manga-chapter:957"
+      }
+    ],
+    "age": [
+      {
+        "value": 59,
+        "source": "databook-card:0944"
+      }
+    ],
+    "height": [
+      {
+        "value": 710,
+        "source": "databook-card:0944"
+      }
+    ],
+    "birthday": {
+      "value": "05-01"
+    },
+    "blood_type": {
+      "value": "F"
+    }
+  },
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "crew:beasts-pirates",
+      "qualifiers": {
+        "since": "manga-chapter:808"
+      }
+    },
+    {
+      "type": "ate-fruit",
+      "target": "devil-fruit:uo-uo-no-mi-model-seiryu",
+      "qualifiers": {
+        "since": "manga-chapter:921"
+      }
+    }
+  ]
+}

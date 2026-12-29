@@ -1,0 +1,56 @@
+{
+  "id": "character:diamante",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "diamante",
+  "canonical_name_key": "character.diamante.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.diamante.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:702"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:702"
+      }
+    ],
+    "age": [
+      {
+        "value": 45,
+        "source": "sbs:volume-75"
+      }
+    ],
+    "height": [
+      {
+        "value": 525,
+        "source": "databook-card:0908"
+      }
+    ],
+    "birthday": {
+      "value": "05-29"
+    },
+    "blood_type": {
+      "value": "S"
+    }
+  },
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "crew:donquixote-pirates",
+      "qualifiers": {
+        "since": "manga-chapter:702"
+      }
+    },
+    {
+      "type": "ate-fruit",
+      "target": "devil-fruit:hira-hira-no-mi",
+      "qualifiers": {
+        "since": "manga-chapter:736"
+      }
+    }
+  ]
+}
