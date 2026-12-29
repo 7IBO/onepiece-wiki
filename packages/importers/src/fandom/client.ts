@@ -12,10 +12,6 @@
  *    page title) so repeated runs are polite to Fandom and parser
  *    work is reproducible offline,
  *  - enforces a minimum delay between live requests (rate limiting).
- *
- * NOTE (environment): cloud Claude sessions currently deny
- * `onepiece.fandom.com` at the network policy — live fetches must run
- * locally/CI or after the domain is allowlisted. See ADR-079 §6.
  */
 
 export type FandomClientOptions = {
@@ -250,41 +246,24 @@ export class FandomClient {
   }
 
   /**
-   * Main-namespace pages changed since `sinceIso`
-   * (`action=query&list=recentchanges`) — the polling feed for "Fandom
-   * updated a page we imported". Newest first, capped at 500/call.
+   * One `action=query` call, its envelope parsed and its API error
+   * thrown. The readers of a page's history build on it (`history.ts`).
    */
-  async recentChangesSince(
-    sinceIso: string,
-  ): Promise<readonly { title: string; revId: number; timestamp: string; }[]> {
-    const params = new URLSearchParams({
+  async query(params: Readonly<Record<string, string>>): Promise<unknown> {
+    const search = new URLSearchParams({
       action: 'query',
-      list: 'recentchanges',
-      rcnamespace: '0',
-      rcprop: 'title|ids|timestamp',
-      rclimit: '500',
-      // MediaWiki lists newest→oldest; rcend bounds the OLD side.
-      rcend: sinceIso,
+      ...params,
       format: 'json',
       formatversion: '2',
     });
-    const raw = await this.fetchRaw(`${this.baseUrl}/api.php?${params.toString()}`);
-    const envelope = JSON.parse(raw) as {
-      query?: {
-        recentchanges?: readonly {
-          title?: string;
-          revid?: number;
-          timestamp?: string;
-        }[];
-      };
-    };
-    return (envelope.query?.recentchanges ?? [])
-      .filter((c) => c.title !== undefined)
-      .map((c) => ({
-        title: c.title ?? '',
-        revId: c.revid ?? 0,
-        timestamp: c.timestamp ?? '',
-      }));
+    const raw = await this.fetchRaw(`${this.baseUrl}/api.php?${search.toString()}`);
+    const envelope = JSON.parse(raw) as { error?: { code?: string; info?: string; }; };
+    if (envelope.error !== undefined) {
+      throw new Error(
+        `MediaWiki error: ${envelope.error.code ?? '?'}, ${envelope.error.info ?? 'no info'}`,
+      );
+    }
+    return envelope;
   }
 
   /**
@@ -577,16 +556,15 @@ export class FandomClient {
 
   /**
    * Wrap a transport-level fetch failure (DNS, refused CONNECT, TLS…)
-   * into an actionable message: in cloud sandboxes the proxy denies
-   * onepiece.fandom.com with CONNECT 403, and every CLI must fail FAST
-   * with a clear "Fandom unreachable" instead of a bare stack trace.
+   * into an actionable message: a network that does not allow
+   * onepiece.fandom.com refuses it at its proxy, and every CLI must fail
+   * FAST with a clear "Fandom unreachable" instead of a bare stack trace.
    */
   private unreachableError(err: unknown): Error {
     const detail = err instanceof Error ? err.message : String(err);
     return new Error(
-      `Fandom unreachable: ${detail} — ${this.baseUrl} needs direct egress; `
-        + 'cloud Claude sandboxes deny it at the proxy (CONNECT 403). '
-        + 'Run this from a machine or CI runner with egress (ADR-079 §6).',
+      `Fandom unreachable: ${detail}. Either Fandom refused the request, or this `
+        + `network does not allow ${this.baseUrl}.`,
     );
   }
 

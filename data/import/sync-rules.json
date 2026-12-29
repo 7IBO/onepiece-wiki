@@ -1,0 +1,10 @@
+{
+  "recent_days": 14,
+  "numbered": [
+    { "rule": "new-chapter", "entity_type": "manga-chapter", "page": "Chapter" },
+    { "rule": "new-episode", "entity_type": "anime-episode", "page": "Episode" }
+  ],
+  "applied": [
+    { "rule": "higher-cited-value", "entity_type": "character", "property": "bounty" }
+  ]
+}

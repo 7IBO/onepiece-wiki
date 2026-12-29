@@ -106,7 +106,7 @@ export function isSuspiciousSpread(episodes: readonly number[]): boolean {
  * The Japanese title as rendered. A ruby annotation flattens to
  * `BASE （ FURIGANA ）` in the html — the reading is a pronunciation
  * aid, not part of the title, so it is dropped the same way
- * `unwrapRuby` drops it on the wikitext side.
+ * `inlineRuby` drops it on the wikitext side.
  */
 export function stripFurigana(raw: string): string {
   return raw.replace(/\s*（[^）]*）\s*/g, ' ').replace(/\s+/g, ' ').trim();

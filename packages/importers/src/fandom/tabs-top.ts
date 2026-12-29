@@ -15,15 +15,23 @@ export function tabsTopTemplate(wikitext: string): string | null {
   return name === undefined ? null : `Template:${name.trim()}`;
 }
 
-/**
- * Fetch a page with its infobox, joining the « Tabs Top » template's
- * text to the page's own: the box cites references by name that only the
- * article defines. The page keeps its title, id and revision.
- */
+/** The article a « Tabs Top » template belongs to, from its title. */
+export function tabsTopArticle(templateTitle: string): string | null {
+  return /^Template:(.+) Tabs Top$/.exec(templateTitle)?.[1] ?? null;
+}
+
+/** The template's text before the article's own: the box cites
+ *  references by name that only the article defines. */
+export function joinTabsTop(template: string, article: string): string {
+  return `${template.replace(HIDDEN_ON_GALLERY, '')}\n${article}`;
+}
+
+/** Fetch a page with its infobox, joining the « Tabs Top » template when
+ *  it has one. The page keeps its title, id and revision. */
 export async function fetchWithInfobox(client: FandomClient, title: string): Promise<ParsedPage> {
   const page = await client.fetchParse(title);
   const template = tabsTopTemplate(page.wikitext);
   if (template === null) return page;
   const { wikitext } = await client.fetchParse(template);
-  return { ...page, wikitext: `${wikitext.replace(HIDDEN_ON_GALLERY, '')}\n${page.wikitext}` };
+  return { ...page, wikitext: joinTabsTop(wikitext, page.wikitext) };
 }

@@ -49,12 +49,12 @@ export type MapperKind =
   | 'saga'
   | 'island';
 
-type Mapper = (page: ParsedPage) => (MapperEmit & { warnings: readonly string[]; }) | null;
+export type Mapper = (page: ParsedPage) => (MapperEmit & { warnings: readonly string[]; }) | null;
 
 /** Mapper table bound to the run's resolution context — the character
  *  mapper resolves relation links via the registry's title index and
  *  occupations via the vocabulary map. */
-function buildMappers(
+export function buildMappers(
   ctx: CharacterMapContext,
   boxCtx: BoxMapContext,
 ): Record<MapperKind, Mapper> {

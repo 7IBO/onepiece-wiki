@@ -15,7 +15,20 @@ this file is the current status + the open threads.
 > consciemment, pas à les interdire. Casser + migrer le corpus d'un
 > coup est le mode normal.
 
-**Last updated**: 2026-12-29 (le statut de vérification)
+**Last updated**: 2026-12-29 (le suivi de Fandom, à blanc)
+
+## 2026-12-29 : le suivi de Fandom, à blanc
+
+- `bun run data-sync` lit ce que Fandom a changé sur nos pages et le classe
+  en trois niveaux : appliqué seul, proposé, signalé (ADR-147). Il n'écrit
+  rien dans `/data`. Reste à faire : appliquer le plan par une PR lancée à
+  la main, puis l'allumer chaque jour, sur le mot de Thibault.
+- Essai sur 80 jours de changements : 533 pages suivies touchées, une
+  trentaine de propositions, un chapitre annoncé signalé, rien d'appliqué
+  seul.
+- Un titre japonais à demi annoté était réduit à son mot annoté. La lecture
+  est corrigée ; une centaine d'épisodes portent encore le titre tronqué
+  (`translations/ja/anime-episode/`, par exemple 1180) et sont à réimporter.
 
 ## 2026-12-29 : le statut de vérification
 
