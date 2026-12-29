@@ -10,8 +10,8 @@ export type Locale = 'en' | 'fr';
 const STRINGS = {
   siteName: { en: 'onepiece.wiki', fr: 'onepiece.wiki' },
   searchPlaceholder: {
-    en: 'Search a character, a place, a chapter',
-    fr: 'Rechercher un personnage, un lieu, un chapitre',
+    en: 'Search the wiki',
+    fr: 'Rechercher dans le wiki',
   },
   search: { en: 'Search', fr: 'Rechercher' },
   searchNoResult: {

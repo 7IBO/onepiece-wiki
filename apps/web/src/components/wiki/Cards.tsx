@@ -1,11 +1,13 @@
 /**
  * A grid of pages. A card shows its image when it has one; without one
- * it is a full tile of colour that carries the name, so a missing
- * portrait never reads as a broken file.
+ * it is a full tile of colour that carries the name, with its Japanese
+ * drawn large (or its section's character when no source gives one), so
+ * a missing portrait never reads as a broken file.
  */
 import Link from 'next/link';
 import type { CSSProperties, ReactElement, ReactNode } from 'react';
 import type { ImageView } from '../../../server/views';
+import { sectionGlyph } from '../../lib/featured';
 import { hueStyle, pageHue } from '../../lib/hue';
 import { WORK_IMAGES_SHOWN } from '../../lib/images';
 import { largeName, letterCount } from '../../lib/native-name';
@@ -24,7 +26,7 @@ export function Card(
   { href, type, slug, name, detail = null, native, image: given = null }: CardProps,
 ): ReactElement {
   const image = WORK_IMAGES_SHOWN ? given : null;
-  const large = image === null ? largeName(native) : null;
+  const large = image === null ? largeName(native) ?? sectionGlyph(`/${href.split('/')[1]}`) : null;
   return (
     <Link
       className={image === null ? 'card nm hue' : 'card hue'}

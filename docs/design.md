@@ -10,7 +10,7 @@ This file covers `apps/web` only; the dashboard has no reference yet.
 
 | What                                         | Link                                              |
 | -------------------------------------------- | ------------------------------------------------- |
-| Design system                                | `docs/design-system.md` (ADR-141)                 |
+| Design system                                | `docs/design-system.md` (ADR-149)                 |
 | Canvas « OnePiece.wiki, design » (reference) | https://claude.ai/artifact/NDpNAphyctSRDeoyNFh2k2 |
 | Canvas « OnePiece.wiki, refonte » (boards)   | https://claude.ai/artifact/QtfEamJjNMgezNVMN2jbnB |
 | Archives 2026                                | Not made yet                                      |
@@ -48,8 +48,7 @@ A third argument, view ids separated by commas, captures those alone:
 start a few side by side to go faster, each with its own output folder.
 
 `apps/web/scripts/capture-reference.ts` holds the list of views. It
-captures in French (the home and the legal notice also in English), dark
-mode. Long pages are cut at 7000 px tall at 390 px and 5000 px at 1280 px; `meta.json` keeps each
+captures in French (the home and the legal notice also in English). Long pages are cut at 7000 px tall at 390 px and 5000 px at 1280 px; `meta.json` keeps each
 full height, and the canvas frame says where a page was cut. Without a
 position a page stops at its entity's first appearance, so the pages of one
 entity are captured for a reader who is up to date (`upToDate`).
@@ -70,7 +69,7 @@ waits for Thibault's approval on the board.
 ## Taste calibration
 
 Kept in `docs/VISION.md` §4 (nine iterations, seven rejected) and in
-`docs/REFONTE.md` part 1, « Ce qui est refusé ». Since ADR-141, the
+`docs/REFONTE.md` part 1, « Ce qui est refusé ». Since ADR-149, the
 note at the top of VISION §4 and `docs/design-system.md` win over the
 older lines of VISION §4 and over ADR-111 and ADR-112. A remark Thibault makes on a board is added
 to VISION §4 the same day.
@@ -90,19 +89,20 @@ cookies (`web_locale`, `web_progress`).
 
 ## Pages to look at
 
-`docs/look.json` is not written yet: it comes with the first board, which
-is when `look` runs.
+`docs/look.json` names the pages `look` opens with `--all`, the widths,
+and the exceptions with their reason.
 
 ## Pages × states
 
 « yes » is on the canvas; « no » is a state the page can have that is
-not captured; « n/a » cannot happen, with the reason below. The site is
-dark only, so every capture is dark.
+not captured; « n/a » cannot happen, with the reason below. The site has
+one light theme. The canvas still shows the dark site of `4913b07`,
+before ADR-149.
 
 | Page                                                            | Canvas page | Empty             | Few          | Many        | Incomplete | Loading | Error           | Position set                   | 390 | 1280 |
 | --------------------------------------------------------------- | ----------- | ----------------- | ------------ | ----------- | ---------- | ------- | --------------- | ------------------------------ | --- | ---- |
 | Home                                                            | Accueil     | n/a               | n/a          | yes         | n/a        | n/a     | n/a             | yes                            | yes | yes  |
-| Menu (at 1280 px, the rail)                                     | Accueil     | n/a               | n/a          | yes         | n/a        | n/a     | n/a             | n/a                            | yes | yes  |
+| Menu (below 1100 px)                                            | Accueil     | n/a               | n/a          | yes         | n/a        | n/a     | n/a             | n/a                            | yes | yes  |
 | `/design`                                                       | Accueil     | n/a               | n/a          | n/a         | n/a        | n/a     | n/a             | n/a                            | yes | yes  |
 | Position dialog                                                 | Accueil     | yes               | n/a          | n/a         | n/a        | n/a     | n/a             | no                             | yes | yes  |
 | Search palette                                                  | Accueil     | no                | yes          | no          | n/a        | no      | no              | no                             | yes | yes  |

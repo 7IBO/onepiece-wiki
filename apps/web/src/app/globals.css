@@ -1,5 +1,5 @@
 /*
- * The public site's design system (docs/design-system.md, ADR-147). A
+ * The public site's design system (docs/design-system.md, ADR-149). A
  * white page and one colour per page: only the hue moves (`--h`, set by
  * `lib/hue.ts`), its lightness and strength are fixed here so ink reads
  * on all of them. Yellow is the reader's position, the main action and a
@@ -146,6 +146,7 @@ a.ch:hover { color: var(--color-fg); }
 .tops a { display: flex; align-items: center; height: 44px; padding: 0 12px; border-radius: var(--radius-md); font-weight: 600; white-space: nowrap; transition: background-color var(--t1) var(--ease-out); }
 .tops a:hover { background: var(--color-bg-2); }
 .tops a[aria-current] { background: var(--color-active); }
+.tops a[aria-current]:hover { background: var(--color-line-2); }
 .hsearch { display: flex; align-items: center; gap: 10px; flex: 1; min-width: 0; height: 44px; padding: 0 10px 0 14px; border-radius: var(--radius-md); background: var(--color-bg-2); color: var(--color-fg-3); font-size: 16px; transition: background-color var(--t1) var(--ease-out); }
 .hsearch:hover { background: var(--color-hover); }
 .hsearch span { flex: 1; overflow: hidden; text-align: left; text-overflow: ellipsis; white-space: nowrap; }
@@ -219,7 +220,7 @@ a.ch:hover { color: var(--color-fg); }
 .tile { position: relative; display: block; min-height: 150px; padding: 22px 24px; border-radius: var(--radius-xl); background: var(--hero); overflow: hidden; transition: background-color var(--t1) var(--ease-out); }
 .tile:hover { background: var(--deep); }
 .tile b { position: relative; z-index: 1; display: block; font: 750 26px/1.1 var(--font-title); letter-spacing: -0.01em; }
-.tile span { position: relative; z-index: 1; display: block; margin-top: 6px; }
+.tile span { text-wrap: balance; position: relative; z-index: 1; display: block; margin-top: 6px; }
 .tile i { position: absolute; right: 16px; bottom: 6px; font-size: 92px; font-style: normal; font-weight: 700; line-height: 1; color: var(--deep); transition: color var(--t1) var(--ease-out); }
 .tile:hover i { color: var(--hero); }
 .steps { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; }
@@ -236,7 +237,7 @@ a.ch:hover { color: var(--color-fg); }
 .card .im img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: 50% 20%; }
 .card .tx { padding: 14px 16px 16px; }
 .card b { display: block; text-wrap: balance; font: 700 20px/1.2 var(--font-title); overflow-wrap: break-word; }
-.card .tx > span { display: block; margin-top: 4px; font-size: 15px; line-height: 1.35; color: var(--color-fg-2); }
+.card .tx > span { display: block; text-wrap: balance; margin-top: 4px; font-size: 15px; line-height: 1.35; color: var(--color-fg-2); }
 .card.nm { justify-content: space-between; gap: 16px; min-height: 184px; background: var(--hero); }
 .card.nm:hover { background: var(--deep); }
 .card.nm b { font-size: 23px; font-weight: 750; line-height: 1.12; }
@@ -340,7 +341,7 @@ a[aria-current] .cnt { color: var(--color-fg); }
 
 /* Missing facts, named */
 .missing { margin-top: 56px; padding: 16px 20px; border-radius: var(--radius-lg); background: var(--color-bg-2); }
-.missing p { font-size: 15px; color: var(--color-fg-2); }
+.missing p { text-wrap: balance; font-size: 15px; color: var(--color-fg-2); }
 .missing ul { display: flex; flex-wrap: wrap; gap: 6px 16px; margin-top: 8px; font-size: 15px; }
 .missing .btn { margin-top: 12px; }
 
@@ -362,6 +363,7 @@ a[aria-current] .cnt { color: var(--color-fg); }
 .posbar p b { color: var(--color-fg); font-weight: 500; }
 .posbar .acts { display: flex; gap: 8px; }
 .posbar .btn-2 { background: var(--color-bg); }
+.posbar .btn-2:hover { background: var(--color-active); }
 /* The title takes focus when the bar it was in goes: no ring for a heading. */
 .h1:focus { outline: none; }
 /* While the page is drawn again, the button holds a loading line at its foot. */

@@ -216,7 +216,10 @@ export default async function TypeListPage({ params, searchParams }: Props): Pro
                   href={`${base}/${item.slug}`}
                   name={item.name}
                   image={item.image}
-                  detail={[item.secondary, item.tag].filter((part) => part !== null).join(' · ')}
+                  // The number stands on the right already: it is not said twice.
+                  detail={[item.secondary, item.tag]
+                    .filter((part) => part !== null && part !== String(item.ordinal))
+                    .join(' · ')}
                   meta={ordinalLabel(view, item, locale)}
                 />
               ))}

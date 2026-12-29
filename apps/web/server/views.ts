@@ -2140,6 +2140,15 @@ function resolveEdgeLabel(edge: RelationRow, cat: ValidatedCatalogue, locale: Lo
   return edge.is_inferred ? pair.inverse : pair.active;
 }
 
+/** Members stand in the order they came, as a reader met them; the undated ones close the list. */
+function arrivalOrder(source: string | null): number {
+  return axisPointOf(source)?.n ?? Infinity;
+}
+
+function byArrival(a: number, b: number, nameA: string, nameB: string): number {
+  return a === b ? nameA.localeCompare(nameB) : a - b;
+}
+
 function memberThumb(
   target: EntityRow,
   note: string | null,
@@ -2215,21 +2224,18 @@ function buildCharacterTemplate(
     const crewRow = db.getEntityById(edge.target_entity_id);
     if (crewRow === null) continue;
     const schema = cat.relationTypes.get('member-of');
-    const members: MemberThumbView[] = [];
+    const members: { readonly thumb: MemberThumbView; readonly at: number; }[] = [];
     for (const memberEdge of db.listRelationsFrom(crewRow.id)) {
       if (memberEdge.relation_type !== 'member-of.inverse') continue;
       if (memberEdge.target_entity_id === row.id) continue;
       if (!isEdgeVisible(memberEdge, cursor)) continue;
       const target = db.getEntityById(memberEdge.target_entity_id);
       if (target === null) continue;
-      members.push(memberThumb(
-        target,
-        edgeQualifierLabel(memberEdge, 'role', schema, cat, locale, cursor),
-        cat,
-        locale,
-        cursor,
-        scope,
-      ));
+      const role = edgeQualifierLabel(memberEdge, 'role', schema, cat, locale, cursor);
+      members.push({
+        thumb: memberThumb(target, role, cat, locale, cursor, scope),
+        at: arrivalOrder(memberEdge.since_source),
+      });
     }
     crews.push({
       crew: chipForRow(crewRow, cat, locale, cursor),
@@ -2239,7 +2245,9 @@ function buildCharacterTemplate(
       until: edge.until_source !== null && edgeEnded(edge, cursor)
         ? chipFor(edge.until_source, cat, locale, cursor)
         : null,
-      members: members.sort((a, b) => a.chip.name.localeCompare(b.chip.name)),
+      members: members
+        .sort((a, b) => byArrival(a.at, b.at, a.thumb.chip.name, b.thumb.chip.name))
+        .map((member) => member.thumb),
     });
   }
   return { kind: 'character', crews };
@@ -2262,14 +2270,14 @@ function splitCurrentFormer(
     if (view === null) continue;
     (edgeEnded(edge, cursor) ? former : current).push(view);
   }
-  // In the order they came, as a reader met them; the undated ones close the list.
-  const joined = (view: MemberRowView): number =>
-    view.since === null ? Infinity : axisPointOf(view.since.id)?.n ?? Infinity;
-  const byArrival = (a: MemberRowView, b: MemberRowView): number => {
-    const [left, right] = [joined(a), joined(b)];
-    return left === right ? a.chip.name.localeCompare(b.chip.name) : left - right;
-  };
-  return { current: current.sort(byArrival), former: former.sort(byArrival) };
+  const order = (a: MemberRowView, b: MemberRowView): number =>
+    byArrival(
+      arrivalOrder(a.since?.id ?? null),
+      arrivalOrder(b.since?.id ?? null),
+      a.chip.name,
+      b.chip.name,
+    );
+  return { current: current.sort(order), former: former.sort(order) };
 }
 
 function buildCrewTemplate(
