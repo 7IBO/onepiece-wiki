@@ -28,8 +28,11 @@ export async function withBoundedBody(
   if (req.body === null) return req;
   const reader = req.body.getReader();
   const stop = (): void => void reader.cancel().catch(() => undefined);
-  const timer = setTimeout(stop, timeoutMs);
-  const started = Date.now();
+  let late = false;
+  const timer = setTimeout(() => {
+    late = true;
+    stop();
+  }, timeoutMs);
   const chunks: Uint8Array[] = [];
   let size = 0;
   try {
@@ -50,7 +53,7 @@ export async function withBoundedBody(
     clearTimeout(timer);
   }
   // A cancelled reader ends like a finished one.
-  if (Date.now() - started >= timeoutMs) return 'incomplete';
+  if (late) return 'incomplete';
   const body = new Uint8Array(size);
   let offset = 0;
   for (const chunk of chunks) {
