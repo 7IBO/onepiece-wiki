@@ -274,13 +274,14 @@ and review status").
 | `believed_by`      | array of entity_refs   | Characters who hold this belief                                |
 | `known_truth_by`   | array of entity_refs   | Characters who know the actual truth                           |
 | `assisted_by`      | string                 | AI agent that generated/last edited the value. Absent = human. |
-| `review_status`    | enum (review-statuses) | Human-review state. Defaults to `reviewed`.                    |
+| `review_status`    | enum (review-statuses) | Human-review state. Defaults to `auto_imported`.               |
 
 **Defaults and omission.** `epistemic_status` defaults to `true`;
-`review_status` defaults to `reviewed`; the others default to absent.
-Per `/docs/CONVENTIONS.md` § "Entity JSON", default-equal qualifiers
-MUST NOT appear in entity JSON. A typical human-edited value therefore
-carries none of these qualifiers; an AI-generated value awaiting review
+`review_status` defaults to `auto_imported`: a value that says nothing
+is never taken for a checked one. The others default to absent. Per
+`/docs/CONVENTIONS.md` § "Entity JSON", default-equal qualifiers are
+left out of entity JSON. A value a human has checked says
+`review_status: "reviewed"`; an AI-generated value awaiting review
 typically carries `assisted_by` and `review_status: "not_reviewed"`.
 
 Example: an AI-suggested epithet awaiting human review:

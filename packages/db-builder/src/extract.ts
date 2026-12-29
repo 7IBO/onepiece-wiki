@@ -322,7 +322,7 @@ function extractPropertyRows(entity: LoadedEntity): PropertyRow[] {
         since_source: asString(record['since']),
         until_source: asString(record['until']),
         epistemic_status: asString(record['epistemic_status']) ?? 'true',
-        review_status: asString(record['review_status']) ?? 'reviewed',
+        review_status: asString(record['review_status']) ?? 'auto_imported',
         assisted_by: asString(record['assisted_by']),
         canon_scope: asString(record['canon_scope']),
         event_id: asString(record['event']),
@@ -353,7 +353,7 @@ function relationLabel(
 }
 
 function edgeKey(relationType: string, sourceId: string, targetId: string): string {
-  return `${relationType} ${sourceId} ${targetId}`;
+  return `${relationType}\u0000${sourceId}\u0000${targetId}`;
 }
 
 function extractRelationRows(

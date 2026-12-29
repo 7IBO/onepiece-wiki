@@ -489,7 +489,8 @@ spec does not enforce.
   - `"epistemic_status": "true"`: omit on any property entry or relation
     qualifier; the default is `"true"`.
   - `"assisted_by"`: omit when absent (human-entered values).
-  - `"review_status": "reviewed"`: omit; the default is `"reviewed"`.
+  - `"review_status": "auto_imported"`: may be omitted, it is the
+    default. A checked value writes `"reviewed"` in full.
   - Any property-type-declared qualifier with a `default` value matching
     the entry (e.g. `"loyalty_status": "member"` on a `member-of`
     relation).

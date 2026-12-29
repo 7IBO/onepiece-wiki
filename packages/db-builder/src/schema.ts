@@ -26,7 +26,7 @@ export const DDL: readonly string[] = [
     since_source     TEXT,
     until_source     TEXT,
     epistemic_status TEXT NOT NULL DEFAULT 'true',
-    review_status    TEXT NOT NULL DEFAULT 'reviewed',
+    review_status    TEXT NOT NULL DEFAULT 'auto_imported',
     assisted_by      TEXT,
     canon_scope      TEXT,
     event_id         TEXT,

@@ -1254,23 +1254,23 @@ qualifier is declared in the **qualifier-type registry**
 dashboard derives its qualifier UI from the registry via
 `/api/schemas`: nothing is hardcoded.
 
-| Qualifier          | Value type                 | Default     | Meaning                                             |
-| ------------------ | -------------------------- | ----------- | --------------------------------------------------- |
-| `since`            | `source_ref`               | (required)  | When this value starts applying                     |
-| `attested_by`      | `entity_ref[]` (reference) | -           | External reference(s) attesting the value (ADR-093) |
-| `until`            | `source_ref`               | none        | When this value stops applying                      |
-| `source`           | `source_ref`               | = since     | Source citing the value                             |
-| `epistemic_status` | enum                       | `true`      | What kind of truth (see 5.1)                        |
-| `actual_value`     | same as value              | none        | The real truth when value is a false belief         |
-| `event`            | `entity_ref` (event)       | none        | The event that caused/revealed this value           |
-| `believed_by`      | `entity_ref[]`             | none        | Specific characters who hold this belief            |
-| `known_truth_by`   | `entity_ref[]`             | none        | Specific characters who know the actual truth       |
-| `canon_scope`      | enum                       | from source | Override the source's canon scope                   |
-| `in_universe_date` | `string`                   | none        | In-universe date when known                         |
-| `assisted_by`      | `string`                   | none        | AI agent that generated this value                  |
-| `review_status`    | enum                       | `reviewed`  | Human review state                                  |
-| `note_key`         | `i18n_key`                 | none        | Localized explanatory note                          |
-| `superseded_by`    | same as value              | none        | Replacement for retconned values                    |
+| Qualifier          | Value type                 | Default         | Meaning                                             |
+| ------------------ | -------------------------- | --------------- | --------------------------------------------------- |
+| `since`            | `source_ref`               | (required)      | When this value starts applying                     |
+| `attested_by`      | `entity_ref[]` (reference) | -               | External reference(s) attesting the value (ADR-093) |
+| `until`            | `source_ref`               | none            | When this value stops applying                      |
+| `source`           | `source_ref`               | = since         | Source citing the value                             |
+| `epistemic_status` | enum                       | `true`          | What kind of truth (see 5.1)                        |
+| `actual_value`     | same as value              | none            | The real truth when value is a false belief         |
+| `event`            | `entity_ref` (event)       | none            | The event that caused/revealed this value           |
+| `believed_by`      | `entity_ref[]`             | none            | Specific characters who hold this belief            |
+| `known_truth_by`   | `entity_ref[]`             | none            | Specific characters who know the actual truth       |
+| `canon_scope`      | enum                       | from source     | Override the source's canon scope                   |
+| `in_universe_date` | `string`                   | none            | In-universe date when known                         |
+| `assisted_by`      | `string`                   | none            | AI agent that generated this value                  |
+| `review_status`    | enum                       | `auto_imported` | Human review state                                  |
+| `note_key`         | `i18n_key`                 | none            | Localized explanatory note                          |
+| `superseded_by`    | same as value              | none            | Replacement for retconned values                    |
 
 ### 6.1 Universal relation qualifiers (ADR-037)
 

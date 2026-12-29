@@ -7205,6 +7205,9 @@ locally by the project maintainer. Writes JSON directly. `assisted_by`
 is set to `claude-<family>-<version>-via-cc` on every value Claude
 generates; `review_status` is `not_reviewed` until a follow-up commit
 either confirms the value (drops both qualifiers) or flags it.
+Changed on 29/12/2026 (Thibault can reopen it): confirming a value drops
+`assisted_by` and writes `review_status: "reviewed"`, because a missing
+status now reads `auto_imported` everywhere.
 
 **Migration path at scale**: when entry volume exceeds what
 human-supervised Claude Code can sustain, the same qualifiers cover a
