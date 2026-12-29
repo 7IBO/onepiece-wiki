@@ -960,7 +960,7 @@ Organization Box carries no type field)
 `ocean`, `sea`, `island`, `archipelago`, `kingdom`, `country`, `city`,
 `town`, `village`, `region`, `building`, `sky_island`, `undersea`,
 `fishman_district`, `ghost_island`, `floating_island`,
-`pirate_haven`, `marine_base`, `prison`
+`pirate_haven`, `marine_base`, `prison`, `natural_site`
 
 ### 5.14 `technique-types`
 

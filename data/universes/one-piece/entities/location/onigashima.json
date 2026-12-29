@@ -8,12 +8,17 @@
     "name": [
       {
         "value_key": "location.onigashima.name",
-        "since": "manga-chapter:793"
+        "since": "manga-chapter:920"
       }
     ],
     "location_subtype": {
       "value": "island"
     }
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "part-of-location",
+      "target": "location:wano-country"
+    }
+  ]
 }

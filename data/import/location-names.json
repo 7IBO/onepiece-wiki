@@ -1,0 +1,197 @@
+{
+  "locations": [
+    {
+      "page": "Scrap Island",
+      "since": "manga-chapter:353",
+      "why": "Franky builds his battleships there.",
+      "kind": "island",
+      "within": "location:water-7"
+    },
+    {
+      "page": "Dock 1",
+      "since": "manga-chapter:325",
+      "why": "Iceburg names it.",
+      "kind": "building",
+      "within": "location:water-7"
+    },
+    {
+      "page": "Cacao Island",
+      "since": "manga-chapter:827",
+      "why": "The crew lands there.",
+      "kind": "island",
+      "within": "location:totto-land"
+    },
+    {
+      "page": "Biscuits Island",
+      "since": "manga-chapter:828",
+      "why": "On the route Pudding gives.",
+      "kind": "island",
+      "within": "location:totto-land"
+    },
+    {
+      "page": "Candy Island",
+      "since": "manga-chapter:828",
+      "why": "On the route Pudding gives.",
+      "kind": "island",
+      "within": "location:totto-land"
+    },
+    {
+      "page": "Jam Island",
+      "since": "manga-chapter:829",
+      "why": "The crew comes near it.",
+      "kind": "island",
+      "within": "location:totto-land"
+    },
+    {
+      "page": "Nuts Island",
+      "since": "manga-chapter:874",
+      "why": "Its ships close the route.",
+      "kind": "island",
+      "within": "location:totto-land"
+    },
+    {
+      "page": "Flavor Island",
+      "since": "manga-chapter:874",
+      "why": "Mont-d'Or names it.",
+      "kind": "island",
+      "within": "location:totto-land"
+    },
+    {
+      "page": "Liqueur Island",
+      "since": "manga-chapter:874",
+      "why": "Mont-d'Or names it.",
+      "kind": "island",
+      "within": "location:totto-land"
+    },
+    {
+      "page": "Komugi Island",
+      "since": "manga-chapter:891",
+      "why": "Hakuriki Town is shown on it.",
+      "kind": "island",
+      "within": "location:totto-land"
+    },
+    {
+      "page": "Funwari Island",
+      "since": "manga-chapter:894",
+      "why": "Chiffon proposes to go there.",
+      "kind": "island",
+      "within": "location:totto-land"
+    },
+    {
+      "page": "Cheese Island",
+      "since": "manga-chapter:894",
+      "why": "On the map Chiffon uses.",
+      "kind": "island",
+      "within": "location:totto-land"
+    },
+    {
+      "page": "Fruits Island",
+      "since": "manga-chapter:894",
+      "why": "On the map Chiffon uses.",
+      "kind": "island",
+      "within": "location:totto-land"
+    },
+    {
+      "page": "Jelly Island",
+      "since": "manga-chapter:894",
+      "why": "On the map Chiffon uses.",
+      "kind": "island",
+      "within": "location:totto-land"
+    },
+    {
+      "page": "Milenge Island",
+      "since": "manga-chapter:894",
+      "why": "On the map Chiffon uses.",
+      "kind": "island",
+      "within": "location:totto-land"
+    },
+    {
+      "page": "Rokumitsu Island",
+      "since": "manga-chapter:894",
+      "why": "On the map Chiffon uses.",
+      "kind": "island",
+      "within": "location:totto-land"
+    },
+    {
+      "page": "Piepie Island",
+      "since": "manga-chapter:894",
+      "why": "On the map Chiffon uses.",
+      "kind": "island",
+      "within": "location:totto-land"
+    },
+    {
+      "page": "Potato Island",
+      "since": "manga-chapter:894",
+      "why": "Seen at 886; held until the map of Totto Land.",
+      "kind": "island",
+      "within": "location:totto-land"
+    },
+    {
+      "page": "Poripori Island",
+      "since": "manga-chapter:899",
+      "why": "Its people wait for the cake.",
+      "kind": "island",
+      "within": "location:totto-land"
+    },
+    {
+      "page": "Cutlery Island",
+      "since": "manga-chapter:899",
+      "why": "Its people wait for the cake.",
+      "kind": "island",
+      "within": "location:totto-land"
+    },
+    {
+      "page": "Ice Island",
+      "since": "manga-chapter:899",
+      "why": "Its people wait for the cake.",
+      "kind": "island",
+      "within": "location:totto-land"
+    },
+    {
+      "page": "Tajine Kingdom",
+      "since": "manga-chapter:905",
+      "why": "Its queen comes to the Levely.",
+      "kind": "kingdom"
+    },
+    {
+      "page": "Shishano Kingdom",
+      "since": "manga-chapter:905",
+      "why": "Its king comes to the Levely.",
+      "kind": "kingdom"
+    },
+    {
+      "page": "Kuri",
+      "since": "manga-chapter:911",
+      "why": "Tama says where she lives.",
+      "kind": "region",
+      "within": "location:wano-country"
+    },
+    {
+      "page": "Udon",
+      "since": "manga-chapter:924",
+      "why": "Luffy is held there.",
+      "kind": "region",
+      "within": "location:wano-country"
+    },
+    {
+      "page": "Ringo",
+      "since": "manga-chapter:934",
+      "why": "Its cemetery is shown.",
+      "kind": "region",
+      "within": "location:wano-country"
+    },
+    {
+      "page": "Hakumai",
+      "since": "manga-chapter:941",
+      "why": "Yasuie was its daimyo.",
+      "kind": "region",
+      "within": "location:wano-country"
+    },
+    {
+      "page": "G-4",
+      "since": "manga-chapter:1115",
+      "why": "A crew is held there.",
+      "kind": "marine_base"
+    }
+  ]
+}

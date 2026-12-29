@@ -8,12 +8,17 @@
     "name": [
       {
         "value_key": "location.flower-hill.name",
-        "since": "manga-chapter:701"
+        "since": "manga-chapter:717"
       }
     ],
     "location_subtype": {
-      "value": "island"
+      "value": "natural_site"
     }
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "part-of-location",
+      "target": "location:dressrosa"
+    }
+  ]
 }

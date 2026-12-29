@@ -8,11 +8,11 @@
     "name": [
       {
         "value_key": "location.birka.name",
-        "since": "manga-chapter:241"
+        "since": "manga-chapter:279"
       }
     ],
     "location_subtype": {
-      "value": "island"
+      "value": "sky_island"
     }
   },
   "relations": []

@@ -8,11 +8,11 @@
     "name": [
       {
         "value_key": "location.hachinosu.name",
-        "since": "manga-chapter:306"
+        "since": "manga-chapter:925"
       }
     ],
     "location_subtype": {
-      "value": "island"
+      "value": "pirate_haven"
     },
     "region": {
       "value": "new_world"

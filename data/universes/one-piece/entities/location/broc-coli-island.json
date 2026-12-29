@@ -18,5 +18,10 @@
       "value": "new_world"
     }
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "part-of-location",
+      "target": "location:totto-land"
+    }
+  ]
 }

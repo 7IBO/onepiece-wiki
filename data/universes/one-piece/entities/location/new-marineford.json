@@ -8,11 +8,11 @@
     "name": [
       {
         "value_key": "location.new-marineford.name",
-        "since": "manga-chapter:700"
+        "since": "manga-chapter:903"
       }
     ],
     "location_subtype": {
-      "value": "island"
+      "value": "marine_base"
     },
     "region": {
       "value": "new_world"

@@ -8,14 +8,14 @@
     "name": [
       {
         "value_key": "location.elbaph.name",
-        "since": "manga-chapter:865"
+        "since": "manga-chapter:116"
       }
     ],
     "location_subtype": {
-      "value": "island"
+      "value": "country"
     },
     "region": {
-      "value": "new_world"
+      "value": "grand_line"
     }
   },
   "relations": []

@@ -7,8 +7,7 @@
   "properties": {
     "name": [
       {
-        "value_key": "location.peak-ode-island.name",
-        "since": "manga-chapter:3"
+        "value_key": "location.peak-ode-island.name"
       }
     ],
     "location_subtype": {

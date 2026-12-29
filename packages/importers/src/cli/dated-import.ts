@@ -1,8 +1,8 @@
 /**
  * The loop of the imports dated by hand (`fandom:characters`,
- * `fandom:organizations`): each row of a table names a page of the copy, a
- * mapper turns it into an entity. A page already in the ledger is left as
- * it is.
+ * `fandom:organizations`, `fandom:locations`): each row of a table names a
+ * page of the copy, a mapper turns it into an entity. A page already in the
+ * ledger is left as it is.
  */
 import { join } from 'node:path';
 import { REPO_ROOT } from '../../../schema-engine/src/paths.ts';

@@ -8,11 +8,11 @@
     "name": [
       {
         "value_key": "location.kuen-village.name",
-        "since": "manga-chapter:771"
+        "since": "databook-card:0812"
       }
     ],
     "location_subtype": {
-      "value": "island"
+      "value": "village"
     },
     "region": {
       "value": "north_blue"

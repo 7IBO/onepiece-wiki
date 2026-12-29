@@ -13,6 +13,7 @@
     "town": { "labels": { "en": "Town", "fr": "Bourg" } },
     "village": { "labels": { "en": "Village", "fr": "Village" } },
     "region": { "labels": { "en": "Region", "fr": "Région" } },
+    "natural_site": { "labels": { "en": "Natural site", "fr": "Site naturel" } },
     "building": { "labels": { "en": "Building", "fr": "Bâtiment" } },
     "sky_island": { "labels": { "en": "Sky island", "fr": "Île céleste" } },
     "undersea": { "labels": { "en": "Undersea", "fr": "Sous-marin" } },

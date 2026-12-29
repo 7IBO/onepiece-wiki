@@ -8,12 +8,17 @@
     "name": [
       {
         "value_key": "location.carta.name",
-        "since": "manga-chapter:743"
+        "since": "manga-chapter:797"
       }
     ],
     "location_subtype": {
-      "value": "island"
+      "value": "town"
     }
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "part-of-location",
+      "target": "location:dressrosa"
+    }
+  ]
 }

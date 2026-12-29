@@ -103,6 +103,22 @@ date: Three Great Powers, Divine Squad, Kairiki Destroyers, Five Families
 of the West, Prison Escape Team, Small Bird Delivery, Girls Ship, Umit
 Shipping, and the Hyougoro, Kurokoma and Satchels families.
 
+### Locations
+
+`bun run fandom:locations <export.xml> [--stage]` reads
+`data/import/location-names.json`. A box dates a place at its first
+drawing (Pangaea Castle at chapter 142, named at 906), so the table gives
+the chapter that names it, its `kind` (a value of `location-subtypes`) and
+the place it is `within`. That link carries no chapter: it shows once both
+pages are open, so a containment told later stays out (Shandora in
+Skypiea). Left out: places seen only in a film, a game, a show or the
+anime, and the two islands of Totto Land named only in an SBS (Yakigashi,
+Kinko).
+
+The sea of a place (`region`) carries no chapter either, so it never names
+a half of the Grand Line the reader has not heard of: a page open before
+433 (New World) or 594 (Paradise) says `grand_line`.
+
 ## The loop
 
 ```

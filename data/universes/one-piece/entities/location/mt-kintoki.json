@@ -8,11 +8,11 @@
     "name": [
       {
         "value_key": "location.mt-kintoki.name",
-        "since": "manga-chapter:1091"
+        "since": "databook-card:0541"
       }
     ],
     "location_subtype": {
-      "value": "island"
+      "value": "natural_site"
     },
     "region": {
       "value": "grand_line"

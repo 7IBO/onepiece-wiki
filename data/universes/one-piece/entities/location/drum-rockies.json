@@ -12,8 +12,13 @@
       }
     ],
     "location_subtype": {
-      "value": "island"
+      "value": "natural_site"
     }
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "part-of-location",
+      "target": "location:drum-island"
+    }
+  ]
 }

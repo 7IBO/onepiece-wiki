@@ -1,0 +1,27 @@
+{
+  "id": "location:nuts-island",
+  "type": "location",
+  "schema_version": 1,
+  "slug": "nuts-island",
+  "canonical_name_key": "location.nuts-island.name",
+  "properties": {
+    "name": [
+      {
+        "value_key": "location.nuts-island.name",
+        "since": "manga-chapter:874"
+      }
+    ],
+    "location_subtype": {
+      "value": "island"
+    },
+    "region": {
+      "value": "new_world"
+    }
+  },
+  "relations": [
+    {
+      "type": "part-of-location",
+      "target": "location:totto-land"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "id": "location:shishano-kingdom",
+  "type": "location",
+  "schema_version": 1,
+  "slug": "shishano-kingdom",
+  "canonical_name_key": "location.shishano-kingdom.name",
+  "properties": {
+    "name": [
+      {
+        "value_key": "location.shishano-kingdom.name",
+        "since": "manga-chapter:905"
+      }
+    ],
+    "location_subtype": {
+      "value": "kingdom"
+    }
+  },
+  "relations": []
+}

@@ -8,11 +8,11 @@
     "name": [
       {
         "value_key": "location.totto-land.name",
-        "since": "manga-chapter:651"
+        "since": "manga-chapter:827"
       }
     ],
     "location_subtype": {
-      "value": "island"
+      "value": "archipelago"
     },
     "region": {
       "value": "new_world"

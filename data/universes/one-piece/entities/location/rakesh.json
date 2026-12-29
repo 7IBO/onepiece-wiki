@@ -8,11 +8,11 @@
     "name": [
       {
         "value_key": "location.rakesh.name",
-        "since": "manga-chapter:762"
+        "since": "anime-episode:701"
       }
     ],
     "location_subtype": {
-      "value": "island"
+      "value": "town"
     },
     "region": {
       "value": "north_blue"

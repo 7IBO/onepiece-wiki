@@ -12,11 +12,16 @@
       }
     ],
     "location_subtype": {
-      "value": "island"
+      "value": "country"
     },
     "region": {
       "value": "new_world"
     }
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "part-of-location",
+      "target": "location:zou"
+    }
+  ]
 }

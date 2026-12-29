@@ -8,12 +8,17 @@
     "name": [
       {
         "value_key": "location.third-research-institute.name",
-        "since": "manga-chapter:657"
+        "since": "manga-chapter:1035"
       }
     ],
     "location_subtype": {
-      "value": "island"
+      "value": "building"
     }
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "part-of-location",
+      "target": "location:punk-hazard"
+    }
+  ]
 }

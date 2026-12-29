@@ -1,0 +1,24 @@
+{
+  "id": "location:ice-island",
+  "type": "location",
+  "schema_version": 1,
+  "slug": "ice-island",
+  "canonical_name_key": "location.ice-island.name",
+  "properties": {
+    "name": [
+      {
+        "value_key": "location.ice-island.name",
+        "since": "manga-chapter:899"
+      }
+    ],
+    "location_subtype": {
+      "value": "island"
+    }
+  },
+  "relations": [
+    {
+      "type": "part-of-location",
+      "target": "location:totto-land"
+    }
+  ]
+}

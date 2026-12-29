@@ -12,8 +12,13 @@
       }
     ],
     "location_subtype": {
-      "value": "island"
+      "value": "village"
     }
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "part-of-location",
+      "target": "location:conomi-islands"
+    }
+  ]
 }

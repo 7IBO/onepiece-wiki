@@ -12,11 +12,16 @@
       }
     ],
     "location_subtype": {
-      "value": "island"
+      "value": "natural_site"
     },
     "region": {
       "value": "red_line"
     }
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "part-of-location",
+      "target": "location:red-line"
+    }
+  ]
 }

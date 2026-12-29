@@ -8,14 +8,14 @@
     "name": [
       {
         "value_key": "location.lulusia-kingdom.name",
-        "since": "manga-chapter:272"
+        "since": "manga-chapter:301"
       }
     ],
     "location_subtype": {
-      "value": "island"
+      "value": "kingdom"
     },
     "region": {
-      "value": "paradise"
+      "value": "grand_line"
     }
   },
   "relations": []

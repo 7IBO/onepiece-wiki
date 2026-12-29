@@ -8,12 +8,17 @@
     "name": [
       {
         "value_key": "location.primula.name",
-        "since": "manga-chapter:743"
+        "since": "manga-chapter:761"
       }
     ],
     "location_subtype": {
-      "value": "island"
+      "value": "town"
     }
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "part-of-location",
+      "target": "location:dressrosa"
+    }
+  ]
 }

@@ -12,10 +12,7 @@
       }
     ],
     "location_subtype": {
-      "value": "island"
-    },
-    "region": {
-      "value": "red_line"
+      "value": "city"
     }
   },
   "relations": []

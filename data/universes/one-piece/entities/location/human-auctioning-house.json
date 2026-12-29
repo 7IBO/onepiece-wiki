@@ -12,11 +12,16 @@
       }
     ],
     "location_subtype": {
-      "value": "island"
+      "value": "building"
     },
     "region": {
-      "value": "paradise"
+      "value": "grand_line"
     }
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "part-of-location",
+      "target": "location:sabaody-archipelago"
+    }
+  ]
 }

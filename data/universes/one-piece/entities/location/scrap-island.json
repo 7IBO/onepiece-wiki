@@ -1,0 +1,24 @@
+{
+  "id": "location:scrap-island",
+  "type": "location",
+  "schema_version": 1,
+  "slug": "scrap-island",
+  "canonical_name_key": "location.scrap-island.name",
+  "properties": {
+    "name": [
+      {
+        "value_key": "location.scrap-island.name",
+        "since": "manga-chapter:353"
+      }
+    ],
+    "location_subtype": {
+      "value": "island"
+    }
+  },
+  "relations": [
+    {
+      "type": "part-of-location",
+      "target": "location:water-7"
+    }
+  ]
+}
