@@ -74,7 +74,8 @@ characters: read the chapter in the copy, add their names, run without
   `trafalgar-law`, `mr-3`. Nothing on the page is dated before.
 - **The page goes by the last name** that is not marked `alias`.
 - **A fact without a chapter is left out**, a link too. A death with no
-  chapter stays undated, so only a reader at the end sees it.
+  chapter takes the one the table gives (`death`: shown or confirmed),
+  else it stays undated, so only a reader at the end sees it.
 - **A fruit is linked from the chapter that says who ate it** (`fruit` in
   the table, or the box's reference), never from its first use: a power
   is often shown long before it is explained. `without` refuses a fact.

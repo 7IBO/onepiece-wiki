@@ -25,7 +25,12 @@
     ],
     "status": [
       {
-        "value": "dead"
+        "value": "alive",
+        "since": "manga-chapter:700"
+      },
+      {
+        "value": "dead",
+        "since": "manga-chapter:1030"
       }
     ],
     "height": [

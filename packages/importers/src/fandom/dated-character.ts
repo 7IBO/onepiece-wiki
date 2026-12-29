@@ -33,6 +33,9 @@ export const CharacterNames = z.object({
     /** The chapter that says which fruit they ate. The first use of a power
      *  is often unexplained, so it dates nothing. */
     fruit: Chapter.optional(),
+    /** The chapter that shows or confirms their death, for a page that says
+     *  dead with no chapter. */
+    death: Chapter.optional(),
     /** Properties and relations a human judged told too early by the page. */
     without: z.array(z.string()).optional(),
   })),
@@ -117,12 +120,22 @@ function namesOf(slug: string, dated: DatedCharacter): {
 export type IsDated = (entityId: string) => boolean;
 
 /** A death or a doubt with no chapter stays undated: the site keeps it for
- *  a reader at the end. Alive says nothing, so it holds from the opening. */
-function statusOf(entries: readonly Entry[], opens: string): readonly Entry[] {
-  return entries.map((entry) => {
-    if (entry['value'] === 'alive') return { ...entry, since: opens };
+ *  a reader at the end. Alive says nothing, so it holds from the opening,
+ *  up to the death when that comes later. */
+function statusOf(
+  entries: readonly Entry[],
+  opens: string,
+  death: string | undefined,
+): readonly Entry[] {
+  return entries.flatMap((entry) => {
+    if (entry['value'] === 'alive') return [{ ...entry, since: opens }];
     const { since, ...bare } = entry;
-    return entry['value'] === 'unknown' || chapterOf(since) === null ? bare : entry;
+    if (entry['value'] === 'unknown') return [bare];
+    const told = death ?? since;
+    const at = chapterOf(told);
+    if (told === undefined || at === null) return [bare];
+    const dead = { ...bare, since: told };
+    return at > chapterOf(opens)! ? [{ value: 'alive', since: opens }, dead] : [dead];
   });
 }
 
@@ -155,15 +168,17 @@ export function mapDatedCharacter(
       continue;
     }
     const all = value as readonly Entry[];
-    const kept = (id === 'status' ? statusOf(all, first.since) : all).flatMap((entry) => {
-      if (entry.since === undefined) return [entry];
-      const at = chapterOf(entry.since);
-      if (at === null) {
-        warnings.push(`${id}: dated by ${entry.since} alone, left out`);
-        return [];
-      }
-      return [at < opens ? { ...entry, since: first.since } : entry];
-    });
+    const kept = (id === 'status' ? statusOf(all, first.since, dated.death) : all).flatMap(
+      (entry) => {
+        if (entry.since === undefined) return [entry];
+        const at = chapterOf(entry.since);
+        if (at === null) {
+          warnings.push(`${id}: dated by ${entry.since} alone, left out`);
+          return [];
+        }
+        return [at < opens ? { ...entry, since: first.since } : entry];
+      },
+    );
     if (kept.length > 0) properties[id] = kept;
   }
 

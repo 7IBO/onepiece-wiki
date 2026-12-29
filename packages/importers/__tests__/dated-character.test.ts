@@ -82,8 +82,19 @@ describe('mapDatedCharacter', () => {
     expect(read('| status = 2').properties['status']).toEqual([{ value: 'dead' }]);
     expect(read('| status = 1').properties['status']).toEqual([{ value: 'unknown' }]);
     expect(read(`| status = 2${cite(80)}`).properties['status']).toEqual([
+      { value: 'alive', since: 'manga-chapter:50' },
       { value: 'dead', since: 'manga-chapter:80' },
     ]);
+  });
+
+  it('dates a death by the table, with nothing before it at the opening', () => {
+    const status = (chapter: number): unknown =>
+      read('| status = 2', { ...DORA, death: `manga-chapter:${chapter}` }).properties['status'];
+    expect(status(90)).toEqual([
+      { value: 'alive', since: 'manga-chapter:50' },
+      { value: 'dead', since: 'manga-chapter:90' },
+    ]);
+    expect(status(50)).toEqual([{ value: 'dead', since: 'manga-chapter:50' }]);
   });
 
   it('leaves out what only the novels or the films say', () => {
