@@ -35,13 +35,15 @@
  *
  * ## Spoilers
  *
- * Nothing is filtered here. Visibility is enforced in SQL by the gate
- * predicate, in both passes and in the display-name lookup, so a
- * result that the reader must not see never enters this module — and
- * is never counted, teased or placeheld either.
+ * The gate predicate runs in SQL, in both passes and in the
+ * display-name lookup. What SQL cannot see is dropped here, before
+ * the count: a page dated by what it holds (`isEntityIdVisible`) and
+ * a title its page still holds back (`isTitleOpen`).
  */
+import type { ValidatedCatalogue } from '@onepiece-wiki/schema-engine';
 import {
   normalizeSearchText,
+  SEARCH_LOCALE_NEUTRAL,
   SEARCH_SLUG_FIELD,
   type SearchDocKind,
   searchTerms,
@@ -210,6 +212,40 @@ function qualityOf(
   };
 }
 
+/**
+ * The pages a query names by their type and number (« tome 103 »,
+ * « chapter 1044 »), the only name a page has while its title is held.
+ * No stored string says it, since the label is the schema's.
+ */
+function numberedHits(normalizedQuery: string, cat: ValidatedCatalogue): readonly Scored[] {
+  const [, label, number] = /^(.+) (\d+)$/.exec(normalizedQuery) ?? [];
+  if (label === undefined || number === undefined) return [];
+  const out: Scored[] = [];
+  for (const [type, { labels, short_labels }] of cat.entityTypes) {
+    const said = [...Object.values(labels), ...Object.values(short_labels ?? {})];
+    if (!said.some((text) => normalizeSearchText(text ?? '') === label)) continue;
+    const row = db.getEntityBySlug(type, number);
+    if (row === null) continue;
+    out.push({
+      hit: {
+        doc_id: 0,
+        entity_id: row.id,
+        entity_type: type,
+        slug: row.slug,
+        locale: SEARCH_LOCALE_NEUTRAL,
+        field: SEARCH_SLUG_FIELD,
+        kind: 'name',
+        text: row.slug,
+        bm25_score: null,
+        dice: null,
+      },
+      quality: QUALITY_EXACT,
+      fuzzy: false,
+    });
+  }
+  return out;
+}
+
 /** The final score of one hit: quality × string weight × type weight. */
 function scoreHit(scored: Scored, locale: Locale): number {
   const kind = KIND_WEIGHT[scored.hit.kind] ?? KIND_WEIGHT.text;
@@ -277,7 +313,6 @@ export async function buildSearchView(
   const open = (hit: SearchHitRow): boolean =>
     hit.kind !== 'name' || isTitleOpen(hit.entity_id, hit.entity_type, cursor);
   const lexical = db.searchLexical(match, cursor, LEXICAL_FETCH).filter(open);
-  const distinctLexicalEntities = new Set(lexical.map((hit) => hit.entity_id)).size;
 
   // bm25 is negative and unbounded; grade a hit by its RANK inside this
   // result set rather than by the raw figure, which keeps the tier
@@ -287,7 +322,9 @@ export async function buildSearchView(
     return { hit, ...qualityOf(hit, normalizedQuery, rank01) };
   });
 
-  if (distinctLexicalEntities < FUZZY_TRIGGER) {
+  scored.push(...numberedHits(normalizedQuery, cat));
+
+  if (scored.length < FUZZY_TRIGGER) {
     for (const hit of fuzzyPass(query, cursor).filter(open)) {
       scored.push({ hit, ...qualityOf(hit, normalizedQuery, 0) });
     }

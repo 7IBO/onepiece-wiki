@@ -166,8 +166,8 @@ Semantics (v1):
    reopen it): volume 103 is « Warrior of Liberation », the title of
    chapter 1044, and its page opens at chapter 1036. Until its last
    chapter it goes by its number, on its page, in its values, in the
-   lists, the links and the search, which does not find it by its title
-   either. Unlike the rest of the lists, this holds for a reader who gave
+   lists, the links and the search, which finds it by its number
+   (« tome 103 », `numberedHits`), not by its title. Unlike the rest of the lists, this holds for a reader who gave
    no position: 115 titles in a row tell the story. A page drawn at its
    first sight is « Tome 103 » too.
 

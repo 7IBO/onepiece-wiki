@@ -69,5 +69,23 @@ describe.skipIf(!hasArtifact)('a volume title waits for its last chapter', () =>
     expect(await found(EMPTY_CURSOR)).toBe(false);
     expect(await found(chapter(1045))).toBe(false);
     expect(await found(chapter(1046))).toBe(true);
+    // With a typo, the second pass finds nothing more.
+    const typo = await buildSearchView('warior of liberatoin', 'en', chapter(1043));
+    expect(typo.results.some((hit) => hit.id === 'volume:103')).toBe(false);
+  });
+
+  test('its number finds it at any time, in both languages, once its page is open', async () => {
+    const first = async (query: string, cursor: ProgressCursor): Promise<string | undefined> =>
+      (await buildSearchView(query, 'fr', cursor)).results[0]?.id;
+    expect(await first('tome 103', EMPTY_CURSOR)).toBe('volume:103');
+    expect(await first('Volume 103', chapter(1043))).toBe('volume:103');
+    expect(await first('chapitre 1044', EMPTY_CURSOR)).toBe('manga-chapter:1044');
+    expect(await first('tome 103', chapter(1000))).not.toBe('volume:103');
+  });
+
+  test('the appearances of a page are titled by their medium', async () => {
+    const luffy = await buildEntityView('character', 'monkey-d-luffy', 'fr', EMPTY_CURSOR);
+    const labels = luffy?.kind === 'entity' ? luffy.appearances.map((group) => group.label) : [];
+    expect([...labels].sort()).toEqual(['Chapitres', 'Épisodes']);
   });
 });

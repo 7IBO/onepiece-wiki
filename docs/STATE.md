@@ -23,6 +23,7 @@ this file is the current status + the open threads.
   partout, et aussi pour qui n'a pas donné de position ; la recherche ne
   le trouve pas non plus par ce titre (`isTitleOpen`, `WEB_APP.md`, règle
   8). Qui n'a rien donné trouve encore le chapitre 1044 par le sien.
+  « Tome 103 » ou « chapitre 1044 » trouvent la page de ce numéro.
 - Le choix de position dit où un arc commence, plus où il finit.
 - Une page SBS s'ouvre bien au premier chapitre de son tome : un test le
   tient.
