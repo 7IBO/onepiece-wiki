@@ -59,7 +59,6 @@ describe.skipIf(!hasArtifact)('reader view models (real artifact)', () => {
     // rule the unset home would hand out every title on the site.
     const { buildHomeView } = await import('../views.ts');
     const home = await buildHomeView('en', cursor());
-    expect(home.reading).toBeNull();
     expect(home.releases.length).toBeGreaterThan(0);
     for (const release of home.releases) {
       expect(release.title).toBeNull();
@@ -72,12 +71,7 @@ describe.skipIf(!hasArtifact)('reader view models (real artifact)', () => {
   test('with a progression, titles appear up to it and stop there', async () => {
     const { buildHomeView } = await import('../views.ts');
     const home = await buildHomeView('en', cursor(100));
-    expect(home.reading).not.toBeNull();
-    const manga = home.reading?.axes.find((a) => a.sourceType === 'manga-chapter');
-    expect(manga?.at).toBe(100);
-    // The denominator counts WORKS THAT EXIST (public), never withheld
-    // facts — so it exceeds the reader's own position.
-    expect(manga?.total).toBeGreaterThan(100);
+    expect(home.crossed[0]).toMatchObject({ sourceType: 'manga-chapter', number: 100 });
     for (const release of home.releases) {
       if (release.sourceType !== 'manga-chapter' || release.number === null) continue;
       if (release.number > 100) expect(release.title).toBeNull();

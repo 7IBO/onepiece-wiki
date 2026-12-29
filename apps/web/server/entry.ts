@@ -258,6 +258,25 @@ function tellsTheStory(type: string): boolean {
   return !NOTHING_OF_THE_STORY.has(type);
 }
 
+/**
+ * The types titled after something they hold: volume 103 bears the name
+ * of chapter 1044, eight chapters after its first. Named (an ADR-091
+ * binding): a type left out shows its title as soon as its page opens.
+ */
+const TITLED_BY_CONTENT: ReadonlySet<string> = new Set(['volume']);
+
+/**
+ * Whether a page's title shows at the position. A volume's waits for its
+ * last chapter, and until then it goes by its number, also for a reader
+ * who gave no position: the list of volumes would tell them the story.
+ */
+export function isTitleOpen(id: string, type: string, cursor: ProgressCursor): boolean {
+  if (!TITLED_BY_CONTENT.has(type)) return true;
+  if (!cursorActive(cursor)) return false;
+  const last = knownFrom(id);
+  return last === null ? atTheEnd(cursor) : isSourceVisible(last, cursor);
+}
+
 /** Whether the reader stands at the last chapter and the last episode the base holds. */
 function atTheEnd(cursor: ProgressCursor): boolean {
   memoFresh();

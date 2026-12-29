@@ -53,7 +53,7 @@ import { getCatalogue } from './catalogue.ts';
 // bun:sqlite-backed module.
 import * as db from './db.ts';
 import type { SearchHitRow } from './db.ts';
-import { isEntityIdVisible } from './entry.ts';
+import { isEntityIdVisible, isTitleOpen } from './entry.ts';
 import { EMPTY_CURSOR, type ProgressCursor } from './progress.ts';
 import { ftsMatchExpression } from './search-sql.ts';
 import { buildEntityCardView, type ImageView, type Locale, propertyLabel } from './views.ts';
@@ -273,7 +273,10 @@ export async function buildSearchView(
   const match = ftsMatchExpression(query);
   if (match === null) return { query, results: [], approximate: false, truncated: false };
 
-  const lexical = db.searchLexical(match, cursor, LEXICAL_FETCH);
+  // A title the page does not show yet must not be found by it either.
+  const open = (hit: SearchHitRow): boolean =>
+    hit.kind !== 'name' || isTitleOpen(hit.entity_id, hit.entity_type, cursor);
+  const lexical = db.searchLexical(match, cursor, LEXICAL_FETCH).filter(open);
   const distinctLexicalEntities = new Set(lexical.map((hit) => hit.entity_id)).size;
 
   // bm25 is negative and unbounded; grade a hit by its RANK inside this
@@ -285,7 +288,7 @@ export async function buildSearchView(
   });
 
   if (distinctLexicalEntities < FUZZY_TRIGGER) {
-    for (const hit of fuzzyPass(query, cursor)) {
+    for (const hit of fuzzyPass(query, cursor).filter(open)) {
       scored.push({ hit, ...qualityOf(hit, normalizedQuery, 0) });
     }
   }

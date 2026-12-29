@@ -57,7 +57,7 @@ The user's progression is a multi-dimensional cursor
 (`DATA_MODEL.md`): v1 axes are `manga_chapter` (number) and
 `anime_episode` (number). Stored in the `web_progress` cookie as JSON;
 absent cookie = **no filtering** on the home page, the lists and the
-search; an entity page without a cookie is drawn as at its first
+search, but for the titles of volumes (rule 8); an entity page without a cookie is drawn as at its first
 sight (`firstSightOf`: the page itself for a chapter or an episode,
 else its first appearance, else the earliest chapter or episode it is
 dated by or linked to, else only its undated facts), with a bar that
@@ -161,11 +161,21 @@ Semantics (v1):
    rendered (alt slot hidden entirely).
 7. **Names are gated like values.** See § Display names below: the one
    rule that used to have an exception, and no longer does.
+8. **A volume's title waits for its last chapter** (`isTitleOpen`,
+   `server/entry.ts`, an ADR-091 binding; settled on 29/12, Thibault can
+   reopen it): volume 103 is « Warrior of Liberation », the title of
+   chapter 1044, and its page opens at chapter 1036. Until its last
+   chapter it goes by its number, on its page, in its values, in the
+   lists, the links and the search, which does not find it by its title
+   either. Unlike the rest of the lists, this holds for a reader who gave
+   no position: 115 titles in a row tell the story. A page drawn at its
+   first sight is « Tome 103 » too.
 
 The cursor UI: the header button names the position the way a reader
 says it (« Ch. 1043 · Wano Country »), or « Dire où j'en suis » when
 there is none. It opens a sheet (`PositionSheet`): manga or anime, a
-number, the arc it falls in, « Je suis à jour » and « Oublier ma
+number, the arc it falls in and where it starts (« depuis le ch. 909 »,
+never where it ends: at a number inside it, it is not over), « Je suis à jour » and « Oublier ma
 position ». The cookie is written in the browser and the page is
 rendered again on the server (`router.refresh()`), so nothing past the
 position ever reaches the browser.

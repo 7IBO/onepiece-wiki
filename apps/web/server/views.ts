@@ -30,6 +30,7 @@ import {
   firstBesidesRow,
   isEdgeVisible,
   isEntityVisible,
+  isTitleOpen,
   isUndated,
 } from './entry.ts';
 import { buildFacts, type FactView } from './facts.ts';
@@ -128,35 +129,6 @@ export type TypeGroup = {
 };
 
 /**
- * One progression axis on the home page: where the reader is, and how
- * far the axis runs.
- *
- * `total` is the number of SOURCES that exist — not a count of hidden
- * content. The distinction is the whole anti-spoiler rule: "5 members
- * hidden by your progression" reveals that five more members exist and
- * is forbidden; "chapter 1044 of 1145" reveals nothing a bookshop
- * shelf does not, because the existence and numbering of published
- * chapters is public. Never put a count of WITHHELD FACTS here.
- */
-export type AxisView = {
-  readonly sourceType: string;
-  readonly label: string;
-  /** Where the reader says they are. */
-  readonly at: number;
-  /** How many of this source type the corpus holds. */
-  readonly total: number;
-  /** The next one, when it exists — the "resume" target. */
-  readonly next: { readonly slug: string; readonly number: number; } | null;
-};
-
-/** The reader's position, or `null` when they have declared none. */
-export type ReadingView = {
-  readonly axes: readonly AxisView[];
-  /** The axis to lead with: the one the reader has gone furthest on. */
-  readonly primary: AxisView | null;
-};
-
-/**
  * A recent release. The DATE is public — a magazine schedule is not a
  * spoiler — but the TITLE is withheld beyond the cursor, because a
  * chapter title tells you what happens in it. `title: null` means
@@ -201,8 +173,6 @@ export type CrossedView = {
 export type HomeView = {
   /** The works just behind the cursor; empty when none is declared. */
   readonly crossed: readonly CrossedView[];
-  /** Null when the reader has declared no progression at all. */
-  readonly reading: ReadingView | null;
   readonly releases: readonly ReleaseView[];
 };
 
@@ -744,14 +714,16 @@ function originalName(row: EntityRow, shown: string, locale: Locale): OriginalNa
  *    `translations`, exactly as before;
  * 2. the entity HAS names but the reader has reached none of them:
  *    degrade to the slug. Reaching for the raw key here is the leak.
+ *
+ * A volume's title waits for its last chapter (`isTitleOpen`).
  */
-
 export function resolveEntityName(
   row: EntityRow,
   cat: ValidatedCatalogue,
   locale: Locale,
   cursor: ProgressCursor,
 ): string {
+  if (!isTitleOpen(row.id, row.type, cursor)) return slugLabel(cat, row.type, row.slug, locale);
   const reached = db.displayNameAtCursor(row.id, cursor, locale);
   if (reached !== null) return reached;
   if (!db.hasDisplayName(row.id)) {
@@ -1466,7 +1438,7 @@ function buildCrossed(
   cat: ValidatedCatalogue,
   locale: Locale,
   cursor: ProgressCursor,
-  primary: AxisView | null,
+  primary: LeadingAxis | null,
 ): readonly CrossedView[] {
   if (primary === null) return [];
   const propertyId = ordinalPropertyOf(cat, primary.sourceType);
@@ -1492,46 +1464,26 @@ function buildCrossed(
   return out;
 }
 
+type LeadingAxis = { readonly sourceType: string; readonly at: number; };
+
 /**
- * The reader's position on every declared axis, plus the axis to lead
- * with. Built from `CURSOR_AXES`, so a third axis (live action, films)
- * appears here the day it is declared — nothing below names an axis.
- *
- * Returns `null` when the reader has declared nothing: the home page
- * then leads with the universe rather than with an empty progress bar.
+ * The axis the reader has gone furthest along, measured as a FRACTION:
+ * 400 episodes out of 1122 is less progress than 1044 chapters out of
+ * 1145, and the bigger raw number would mislead. Built from
+ * `CURSOR_AXES`, so nothing here names an axis; null without a position.
  */
-function buildReading(
-  cat: ValidatedCatalogue,
-  locale: Locale,
-  cursor: ProgressCursor,
-): ReadingView | null {
-  if (!cursorActive(cursor)) return null;
-  const axes: AxisView[] = [];
+function leadingAxisOf(cat: ValidatedCatalogue, cursor: ProgressCursor): LeadingAxis | null {
+  let best: (LeadingAxis & { readonly share: number; }) | null = null;
   for (const { axis, sourceType } of CURSOR_AXES) {
     const at = cursor[axis];
-    if (at === null) continue;
     const propertyId = ordinalPropertyOf(cat, sourceType);
-    if (propertyId === null) continue;
-    const index = ordinalIndexFor(sourceType, propertyId);
-    // The POPULATION of the axis, not a count of withheld facts — see
-    // the note on AxisView. A shelf of published volumes says as much.
-    const total = index.size;
+    if (at === null || propertyId === null) continue;
+    const total = ordinalIndexFor(sourceType, propertyId).size;
     if (total === 0) continue;
-    const after = index.get(at + 1);
-    axes.push({
-      sourceType,
-      label: entityTypeLabel(cat, sourceType, locale),
-      at,
-      total,
-      next: after === undefined ? null : { slug: after.slug, number: at + 1 },
-    });
+    const share = at / total;
+    if (best === null || share > best.share) best = { sourceType, at, share };
   }
-  if (axes.length === 0) return null;
-  // Lead with the axis the reader has gone furthest along, measured as
-  // a FRACTION: 400 episodes out of 1122 is less progress than 1044
-  // chapters out of 1145, and the bigger raw number would mislead.
-  const primary = axes.reduce((best, a) => (a.at / a.total > best.at / best.total ? a : best));
-  return { axes, primary };
+  return best;
 }
 
 /**
@@ -1650,9 +1602,8 @@ export async function buildTypeGroups(
 
 export async function buildHomeView(locale: Locale, cursor: ProgressCursor): Promise<HomeView> {
   const cat = await getCatalogue();
-  const reading = buildReading(cat, locale, cursor);
-  const crossed = buildCrossed(cat, locale, cursor, reading?.primary ?? null);
-  return { crossed, reading, releases: buildReleases(cat, locale, cursor) };
+  const crossed = buildCrossed(cat, locale, cursor, leadingAxisOf(cat, cursor));
+  return { crossed, releases: buildReleases(cat, locale, cursor) };
 }
 
 /**
@@ -2052,7 +2003,11 @@ function buildPropertyViews(
   }
   const views: PropertyView[] = [];
   const infobox: InfoboxRowView[] = [];
+  const heldTitle: readonly string[] = isTitleOpen(row.id, row.type, cursor)
+    ? []
+    : typeSchema?.display_name_properties ?? [];
   for (const [propertyId, entries] of byProperty) {
+    if (heldTitle.includes(propertyId)) continue;
     const schema = cat.propertyTypes.get(propertyId);
     const localQualifiers = schema?.allowed_qualifiers ?? [];
     const filtered = filterPropertyEntries(entries, isSensitive(cat, propertyId), cursor, scope);
@@ -2623,9 +2578,15 @@ function buildAppearances(
       });
     } else bucket.items.push(item);
   }
-  return [...groups.values()]
+  // Two groups of one relation differ by their medium: « Chapitres »,
+  // « Épisodes ». The relation names a group only when two share a type.
+  const list = [...groups.values()];
+  return list
     .map((group) => ({
       ...group,
+      label: list.some((other) => other !== group && other.type === group.type)
+        ? group.label
+        : entityTypePluralLabel(cat, group.type, locale),
       count: group.items.length,
       total: visiblePopulation(group.type, cursor),
       items: group.items.sort(byNumber),

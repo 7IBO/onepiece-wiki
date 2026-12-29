@@ -85,7 +85,7 @@ const STRINGS = {
     fr: 'Gardé sur cet appareil. Un lien partagé n’emporte jamais ta position.',
   },
   positionOutOf: { en: 'of {n}', fr: 'sur {n}' },
-  arcHint: { en: '{arc} arc, {unit} {from} to {to}', fr: 'Arc {arc}, {unit} {from} à {to}' },
+  arcHint: { en: '{arc} arc, {since}', fr: 'Arc {arc}, {since}' },
   unitChapter: { en: 'ch.', fr: 'ch.' },
   unitEpisode: { en: 'ep.', fr: 'ép.' },
   firstSightChapter: {
