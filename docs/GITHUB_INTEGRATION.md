@@ -269,62 +269,25 @@ For local development without hitting GitHub on every save:
 
 This keeps the inner loop fast.
 
-## Auto-merge for trusted dashboard PRs
+## Merging a dashboard PR
 
 The dashboard opens every edit as a labelled PR (`edit` + `via-dashboard`)
-authored by the GitHub App bot. The workflow at
-`.github/workflows/auto-merge-dashboard.yml` enables GitHub's native
-auto-merge (squash) on a dashboard PR when one of its commits carries a
-`Co-authored-by:` trailer whose login is in the `AUTO_MERGE_ADMINS` repo
-secret. GitHub then merges the PR the moment CI passes.
+authored by the GitHub App bot, and names the human in the PR body
+(ADR-016). An admin merges it from the moderation queue; an image
+promotion (`apps/dashboard/server/admin-promote.ts`) merges its own PR.
+Nothing merges by itself: a workflow that did, on a co-author trailer the
+dashboard no longer writes, was removed on 2026-12-29. Bringing
+auto-merge back needs a trust signal that the bot writes and a
+contributor cannot forge.
 
-Today it enables nothing. Since ADR-016 the save flow
-(`packages/github-client/src/save-flow.ts`) writes no trailer: the human
-is named in the PR body only. The one commit that carries a trailer is
-the admin queue's image promotion (`apps/dashboard/server/admin-promote.ts`),
-and that flow merges the PR itself. Dashboard PRs are therefore merged
-from the moderation queue. Bringing auto-merge back needs a trust signal
-that the bot writes and a contributor cannot forge.
+`pr-area-label.yml` listens to `pull_request` and skips forks: GitHub
+blocks `pull_request_target` by default in public repositories since
+2026-12-02.
 
-The workflow, like `pr-area-label.yml`, listens to `pull_request` and
-skips forks. GitHub blocks `pull_request_target` by default in public
-repositories since 2026-12-02: from 2026-12-09 to 2026-12-26 the pull
-request events of both workflows failed at startup, while this one's
-`check_suite` and `workflow_run` events kept running.
-
-### Setup
-
-1. **Repo Settings → Secrets and variables → Actions → New repository
-   secret.** Name: `AUTO_MERGE_ADMINS`, value: comma-separated GitHub
-   logins (e.g. `7IBO,other-trusted-user`). Logins are matched
-   case-insensitively against the `Co-authored-by` trailer.
-2. **Repo Settings → General → Pull Requests.** Enable both:
-   - **Allow auto-merge**
-   - **Allow squash merging**
-3. (Strongly recommended) **Repo Settings → Branches → Branch
-   protection rules → main.** Add the rule and tick **Require status
-   checks to pass before merging** → select `Lint, typecheck, validate,
-   test` (the CI job). Auto-merge will then wait for CI before merging,
-   so a broken edit can never reach `main`.
-
-### Trust model
-
-The workflow only auto-merges when **all** of:
-
-- PR carries the `via-dashboard` label (only the dashboard's save flow
-  applies it), AND
-- the PR is not a draft, AND
-- at least one commit has a `Co-authored-by:` trailer whose login is
-  in `AUTO_MERGE_ADMINS`, AND
-- CI eventually passes (enforced by branch protection: without it,
-  GitHub's auto-merge will fire as soon as merge is possible).
-
-External contributors editing via fork get the normal manual review
-flow. Removing a username from `AUTO_MERGE_ADMINS` revokes their
-auto-merge privilege immediately, without revoking their dashboard
-access (the two are separate: `ADMIN_GITHUB_USERNAMES` controls who can
-log into the dashboard; `AUTO_MERGE_ADMINS` controls whose PRs skip
-review).
+Every workflow names its actions by commit, with the version beside it:
+a tag can be moved, and several of these workflows write to the
+repository. Without a `bun-version`, `setup-bun` takes the one of
+`packageManager`.
 
 ## Local development
 

@@ -17,6 +17,14 @@ this file is the current status + the open threads.
 
 **Last updated**: 2026-12-29 (les dernières fuites de titres)
 
+## 2026-12-29 : des actions GitHub épinglées
+
+- Chaque workflow désigne ses actions par commit, sa version à côté : six
+  d'entre eux écrivent dans le dépôt.
+- `auto-merge-dashboard.yml` est retiré : il n'activait plus rien depuis
+  l'ADR-016 et gardait un droit d'écriture. Les PR du dashboard passent
+  par la file de modération (`GITHUB_INTEGRATION.md`).
+
 ## 2026-12-29 : des consignes périmées retirées
 
 - La skill du dashboard donnait des consignes de déploiement qui avaient
