@@ -150,8 +150,8 @@ to the entry. A value can simultaneously be:
 
 Spoiler filtering, narrative rendering, and inference rules read
 `epistemic_status` and ignore `review_status` entirely. `review_status`
-is read only by the dashboard's "needs attention" queue and by CI
-gates.
+is read by the dashboard's "needs attention" queue, by CI gates, and by
+the public site, which underlines a value still to verify.
 
 See `/docs/DATA_MODEL.md` § "Provenance and review status" for the full
 definition of `review_status` and its sibling qualifier `assisted_by`.

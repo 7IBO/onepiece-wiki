@@ -15,7 +15,17 @@ this file is the current status + the open threads.
 > consciemment, pas à les interdire. Casser + migrer le corpus d'un
 > coup est le mode normal.
 
-**Last updated**: 2026-12-29 (l'approbation des images)
+**Last updated**: 2026-12-29 (le statut de vérification)
+
+## 2026-12-29 : le statut de vérification
+
+- Une valeur sans `review_status` vaut « importée, non vérifiée » dans la
+  base construite comme sur le site ; la base disait « vérifiée ». Une
+  valeur vérifiée l'écrit en toutes lettres. Aucune donnée réécrite.
+- Relevé du jour : aucun nom ni surnom sans date ne dévoile l'histoire sur
+  une fiche datée, et le site retient déjà les valeurs sensibles sans date.
+  La migration de la v0 n'a donc plus rien d'urgent ; restent les quatre
+  axes sur les relations et les slugs à renommer.
 
 ## 2026-12-29 : l'approbation des images
 

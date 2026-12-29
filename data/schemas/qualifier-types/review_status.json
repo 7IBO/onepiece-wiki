@@ -9,8 +9,8 @@
     "fr": "Statut de relecture"
   },
   "descriptions": {
-    "en": "Human-review state. Defaults to \"reviewed\".",
-    "fr": "État de relecture humaine. Par défaut « reviewed »."
+    "en": "Human-review state. Left empty, the value counts as not checked.",
+    "fr": "État de relecture humaine. Laissé vide, la valeur compte comme non vérifiée."
   },
   "value_type": "enum",
   "enum_ref": "review-statuses"

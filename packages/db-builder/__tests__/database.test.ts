@@ -131,6 +131,13 @@ describe('populateDatabase (in-memory)', () => {
     expect(JSON.parse(row['value'] as string)['value']).toBe('dead');
   });
 
+  it('never stores a value without review_status as reviewed', () => {
+    const row = db
+      .prepare(`SELECT review_status FROM properties WHERE entity_id = ? AND property_id = ?`)
+      .get('character:monkey-d-luffy', 'status') as Record<string, unknown>;
+    expect(row['review_status']).toBe('auto_imported');
+  });
+
   it('stores translations keyed by (universe, locale, key)', () => {
     const row = db
       .prepare(`SELECT value FROM translations WHERE locale = ? AND key = ?`)

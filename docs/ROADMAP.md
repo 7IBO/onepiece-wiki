@@ -253,8 +253,8 @@ acts as a development sandbox for the dashboard.
    - Every value in every file carries either an `assisted_by`
      qualifier or a commit-history trail proving human review.
    - The maintainer has reviewed at least **3 of the 10** files,
-     dropping `assisted_by` and `review_status` (or flipping
-     `review_status` to a non-default value) to validate the
+     dropping `assisted_by` and writing
+     `review_status: "reviewed"`, to validate the
      human-review loop end-to-end.
    - A short retrospective is appended to ADR-010 capturing what the
      review pass surfaced (mismatches, gaps in the source data, prompt
@@ -474,7 +474,7 @@ GitHub PRs.
    - **Provenance**: accepted suggestions land as values with
      `assisted_by: "claude-<family>-<version>-via-dashboard"` and
      `review_status: "not_reviewed"` until a follow-up commit drops
-     both qualifiers.
+     `assisted_by` and writes `review_status: "reviewed"`.
    - **Deferred to a later phase**: replacing the manual paste-flow
      with a direct API call. Triggered by the criteria in the
      "AI scale-up criteria" section at the bottom of this file.

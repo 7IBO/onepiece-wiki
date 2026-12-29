@@ -48,6 +48,13 @@ describe('new Qref variants (real Char Box)', () => {
     });
   });
 
+  it('leaves a citation inside the quoted text out of the epithet', () => {
+    const n = parseNihongo(
+      '{{Nihongo|"Chesskippa the Hanger-on"{{Qref|name=id|data=blue deep|page=214}}|腰巾着|Koshiginchaku}}',
+    );
+    expect(n?.text).toBe('Chesskippa the Hanger-on');
+  });
+
   it('parses birthdays to the corpus MM-DD shape', () => {
     expect(parseBirthday('February 14th')).toBe('02-14');
     expect(parseBirthday('May 5')).toBe('05-05');
