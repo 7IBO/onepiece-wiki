@@ -77,6 +77,7 @@ import { fileURLToPath } from 'node:url';
 import { promoteAndMergePR, rejectAndCleanupPR } from './admin-promote.ts';
 import { buildAuditRow, sourceIdDisplay } from './audit.ts';
 import { type DashboardSession, readDashboardSession } from './auth.ts';
+import { MAX_BODY_BYTES, withBoundedBody } from './body-limit.ts';
 import { completenessExpectation, computeCompleteness } from './completeness.ts';
 import { dashboardDataSource } from './data-source.ts';
 import { classifyDataPath, diffEntityFile, diffTranslationFile } from './diff.ts';
@@ -203,10 +204,6 @@ function tooManyRequests(message: string): Response {
 function payloadTooLarge(message: string): Response {
   return json({ error: message }, 413);
 }
-
-// Largest JSON body accepted on a write. Entity payloads are small;
-// image bytes go straight to R2 via presigned PUT, never through here.
-const MAX_BODY_BYTES = 1_000_000;
 
 /**
  * Same-origin check for state-changing requests. The request's own
@@ -2309,7 +2306,8 @@ async function handleAdminReject(
  * is gated on `import.meta.main` so the file stays usable as a
  * standalone process for debug scripts.
  */
-export async function handleApiRequest(req: Request): Promise<Response> {
+export async function handleApiRequest(incoming: Request): Promise<Response> {
+  let req = incoming;
   const url = new URL(req.url);
   const path = url.pathname.replace(/\/+$/, '') || '/';
   const session = readDashboardSession(req);
@@ -2332,10 +2330,11 @@ export async function handleApiRequest(req: Request): Promise<Response> {
     if (origin !== null && !isAllowedOrigin(origin, url)) {
       return forbidden('Cross-site request blocked.');
     }
-    const declaredLength = Number(req.headers.get('content-length') ?? '0');
-    if (Number.isFinite(declaredLength) && declaredLength > MAX_BODY_BYTES) {
+    const bounded = await withBoundedBody(req, MAX_BODY_BYTES);
+    if (bounded === null) {
       return payloadTooLarge(`Request body exceeds ${MAX_BODY_BYTES} bytes.`);
     }
+    req = bounded;
   }
 
   // Anonymous abuse kill-switch — global, before any routing.
