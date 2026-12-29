@@ -22,8 +22,9 @@ here.
     whatever label the pull request carries.
 - **The R2 bucket** (images, `docs/IMAGES.md`): it is production storage.
   `bun run setup:r2-cors`, a bulk upload or a deletion there waits.
-- **Turning on a scheduled workflow**: `data-sync.yml` is started by
-  hand; a schedule would make it write to the repository on its own.
+- **Turning on a scheduled workflow**: it writes to the repository on its
+  own. For `data-sync.yml`, his go is the merge of its schedule
+  (`docs/JOBS.md`, « Turning it on »).
 - **The board of a new page or a new design direction**, approved before
   it is coded (`docs/VISION.md`, `docs/DESIGN_PLAN.md`).
 
@@ -86,8 +87,6 @@ publication, a spend, a bulk deletion), still waits.
 
 ## Dated gaps to the shared rules (2026-12-10)
 
-- The Fandom sync is designed for a CI schedule (`docs/FANDOM_SYNC.md`),
-  against the jobs rule; the choice is settled when it resumes.
 - Older docs (`docs/STATE.md`, `docs/DEPLOYMENT.md`, part of
   `docs/DESIGN_PLAN.md`) and older commits are in French; new ones are in
   English.

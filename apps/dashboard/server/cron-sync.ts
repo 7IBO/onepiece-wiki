@@ -11,9 +11,9 @@ const WORKFLOW = 'data-sync.yml';
 const HOUR = 3_600_000;
 /** Vercel may deliver a run twice: under this age, the last one counts. */
 const RECENT = 2 * HOUR;
-/** A day, the hour a run may take, and an hour of margin. */
-const LATE = 26 * HOUR;
-/** A probe must not spend the App's GitHub quota. */
+/** A day, the hour a run may take, the two above and an hour of margin. */
+const LATE = 28 * HOUR;
+/** Nobody may spend the App's GitHub quota here, least of all once GitHub refuses. */
 const HEALTH_CACHE = 5 * 60_000;
 
 export type SyncRun = {
@@ -32,9 +32,12 @@ type Context = {
   readonly secret: string | undefined;
   readonly workflow: SyncWorkflow | null;
   readonly now: number;
+  /** Tells the maintainer: a failed run on GitHub alerts nobody. */
+  readonly report: (error: Error) => void;
 };
 
-let health: { readonly at: number; readonly late: boolean; } | null = null;
+type Health = 'on time' | 'late' | 'unknown';
+let health: { readonly at: number; readonly state: Promise<Health>; } | null = null;
 
 function reply(value: unknown, status: number): Response {
   return new Response(JSON.stringify(value), {
@@ -49,24 +52,30 @@ function sameSecret(given: string, secret: string): boolean {
   return timingSafeEqual(digest(given), digest(secret));
 }
 
+async function readHealth(workflow: SyncWorkflow, now: number): Promise<Health> {
+  try {
+    const good = (await workflow.runs()).filter((r) => r.conclusion === 'success');
+    return good.some((r) => now - r.startedAt < LATE) ? 'on time' : 'late';
+  } catch {
+    return 'unknown';
+  }
+}
+
 /** Answers `/api/cron/sync` and `/api/health/jobs`; null for any other route. */
 export async function cronSyncResponse(
   req: Request,
   path: string,
-  { secret, workflow, now }: Context,
+  { secret, workflow, now, report }: Context,
 ): Promise<Response | null> {
   if (req.method !== 'GET') return null;
   if (path === '/api/health/jobs') {
     // Without its secret the schedule starts nothing: off is not late.
     if (secret === undefined || workflow === null) return reply({ ok: true, sync: 'off' }, 200);
     if (health === null || now - health.at > HEALTH_CACHE) {
-      const good = (await workflow.runs()).filter((r) => r.conclusion === 'success');
-      health = { at: now, late: !good.some((r) => now - r.startedAt < LATE) };
+      health = { at: now, state: readHealth(workflow, now) };
     }
-    return reply(
-      { ok: !health.late, sync: health.late ? 'late' : 'on time' },
-      health.late ? 503 : 200,
-    );
+    const sync = await health.state;
+    return reply({ ok: sync === 'on time', sync }, sync === 'on time' ? 200 : 503);
   }
   if (path !== '/api/cron/sync') return null;
   if (
@@ -82,6 +91,8 @@ export async function cronSyncResponse(
   if (runs.some((r) => r.conclusion === 'success' && now - r.startedAt < RECENT)) {
     return reply({ started: false, reason: 'a run just ended' }, 200);
   }
+  const last = runs[0]?.conclusion ?? 'success';
+  if (last !== 'success') report(new Error(`The last data-sync run on GitHub ended in: ${last}`));
   await workflow.start();
   return reply({ started: true }, 202);
 }

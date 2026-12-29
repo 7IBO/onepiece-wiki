@@ -33,12 +33,17 @@ const ran = (hoursAgo: number, conclusion: string | null = 'success'): SyncRun =
 function call(
   path: string,
   workflow: SyncWorkflow | null,
-  options: { auth?: string; secret?: string | undefined; now?: number; } = {},
+  options: { auth?: string; secret?: string | undefined; now?: number; reported?: string[]; } = {},
 ): Promise<Response | null> {
   const headers = { authorization: options.auth ?? `Bearer ${SECRET}` };
   const req = new Request(`https://dashboard.test${path}`, { headers });
   const secret = 'secret' in options ? options.secret : SECRET;
-  return cronSyncResponse(req, path, { secret, workflow, now: options.now ?? NOW });
+  return cronSyncResponse(req, path, {
+    secret,
+    workflow,
+    now: options.now ?? NOW,
+    report: (error) => options.reported?.push(error.message),
+  });
 }
 
 describe('the daily sync', () => {
@@ -65,21 +70,39 @@ describe('the daily sync', () => {
     }
   });
 
-  test('tries again after a failure', async () => {
+  test('tries again after a failure, and says so', async () => {
     const workflow = fake([ran(0.5, 'failure')]);
-    await call('/api/cron/sync', workflow);
+    const reported: string[] = [];
+    await call('/api/cron/sync', workflow, { reported });
     expect(workflow.started).toBe(1);
+    expect(reported).toEqual(['The last data-sync run on GitHub ended in: failure']);
   });
 
-  test('is late once no run succeeded for 26 hours, read from GitHub now and then', async () => {
+  test('is late once no run succeeded for 28 hours, read from GitHub now and then', async () => {
     const path = '/api/health/jobs';
     expect((await call(path, fake([]), { secret: undefined }))?.status).toBe(200);
     const fresh = fake([ran(1, 'failure'), ran(25)]);
     expect((await call(path, fresh))?.status).toBe(200);
     expect((await call(path, fresh, { now: NOW + 60_000 }))?.status).toBe(200);
     expect(fresh.read).toBe(1);
-    const later = NOW + 2 * HOUR;
+    const later = NOW + 4 * HOUR;
     expect((await call(path, fresh, { now: later }))?.status).toBe(503);
+  });
+
+  test('asks GitHub once in five minutes, even when it refuses', async () => {
+    const at = { now: NOW + 100 * HOUR };
+    let read = 0;
+    const down: SyncWorkflow = {
+      runs: () => {
+        read += 1;
+        return Promise.reject(new Error('quota'));
+      },
+      start: () => Promise.resolve(),
+    };
+    const path = '/api/health/jobs';
+    const answers = await Promise.all([call(path, down, at), call(path, down, at)]);
+    expect(answers.map((a) => a?.status)).toEqual([503, 503]);
+    expect(read).toBe(1);
   });
 
   test('is a schedule of a route that answers and a workflow that exists', async () => {

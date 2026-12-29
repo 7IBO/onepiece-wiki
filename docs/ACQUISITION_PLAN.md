@@ -101,7 +101,8 @@ aucune vraie image, toute l'illustration du site est générée.
 ### Rien n'avance tout seul
 
 Les six workflows sont en `workflow_dispatch` **manuel**.
-`data-sync.yml` n'a pas d'horaire non plus.
+Depuis le 29/12, `data-sync.yml` a le sien (`JOBS.md`) : il suit les pages
+déjà importées, il n'en prend pas de nouvelles.
 
 À 25 pages par run, les ~1 300 pages à mapper demandent **une
 cinquantaine de déclenchements à la main**.
@@ -146,8 +147,8 @@ montrer la frontière.
    combien Fandom en porte, combien on en a, quelle catégorie reprend
    et où. Sans lui, tout le reste reste manuel. Le registre
    (`fandom-pages.json`) porte déjà la moitié de l'information.
-2. **Un cron qui avance seul.** Planifier `data-sync` est un
-   geste de Thibault ; le vrai travail est un run périodique qui lit la frontière,
+2. **Un cron qui avance seul.** `data-sync` suit chaque jour les
+   pages déjà importées (`JOBS.md`) ; reste un run périodique qui lit la frontière,
    prend le prochain lot, et ouvre **une PR par lot** : assez petite
    pour être relue.
 3. **Le client TMDB.** C'est ce qui débloque les images et le

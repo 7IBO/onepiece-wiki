@@ -81,7 +81,9 @@ jobs:
           git checkout -B "$BRANCH"
           git add data/
           # A reviewer may be on it: the same proposals leave it alone.
-          if [ -n "$number" ] && git diff --cached --quiet "$BEFORE" -- data/universes; then
+          # Patches are compared, not trees: `main` moves under the branch.
+          patch() { git diff "$@" -- data/universes | git patch-id --stable | cut -d' ' -f1; }
+          if [ -n "$number" ] && [ "$(patch --cached)" = "$(patch "origin/main...$BEFORE")" ]; then
             echo "Pull request $number already proposes all of this." >> "$GITHUB_STEP_SUMMARY"
             exit 0
           fi

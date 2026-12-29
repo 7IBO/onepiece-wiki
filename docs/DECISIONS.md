@@ -9018,7 +9018,7 @@ out. C has neither the time nor a clone. B adds one short route and uses
 the App the dashboard already has.
 
 **Consequences**: the App needs `actions: write` and the dashboard a
-`CRON_SECRET`. `/api/health/jobs` says when no run succeeded for 26 hours.
+`CRON_SECRET`. `/api/health/jobs` says when no run succeeded for 28 hours.
 A run that proposes what the open pull request already proposes leaves it
 alone, so a review is not reset each morning (`JOBS.md`).
 

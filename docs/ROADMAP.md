@@ -8,7 +8,7 @@
 > 2. Every entity type, the timeline and the graph: done (29/12).
 > 3. The atelier, which replaces the dashboard.
 > 4. The migration of review statuses and link dates, the daily Fandom
->    sync (written by hand-started runs, ADR-148; its schedule is left), then the full import.
+>    sync (ADR-148, started each day by ADR-149), then the full import.
 >
 > `/docs/STATE.md` says where the current step stands. This order replaces
 > ADR-032's, the "Scheduling" lines of the phases below and the order of

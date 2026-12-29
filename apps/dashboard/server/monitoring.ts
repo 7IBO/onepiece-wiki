@@ -56,6 +56,7 @@ export async function monitoringResponse(
     secret: process.env['CRON_SECRET'] || undefined,
     workflow: syncWorkflow(ctx.config),
     now: Date.now(),
+    report: (error) => reportApiError(error, path, req.method),
   });
 }
 
