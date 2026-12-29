@@ -1,0 +1,20 @@
+{
+  "id": "organization:germa-66",
+  "type": "organization",
+  "schema_version": 1,
+  "slug": "germa-66",
+  "canonical_name_key": "organization.germa-66.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "organization.germa-66.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:815"
+      }
+    ],
+    "organization_type": {
+      "value": "military_unit"
+    }
+  },
+  "relations": []
+}

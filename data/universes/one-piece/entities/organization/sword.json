@@ -1,0 +1,28 @@
+{
+  "id": "organization:sword",
+  "type": "organization",
+  "schema_version": 1,
+  "slug": "sword",
+  "canonical_name_key": "organization.sword.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "organization.sword.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:956"
+      }
+    ],
+    "organization_type": {
+      "value": "marine"
+    }
+  },
+  "relations": [
+    {
+      "type": "subordinate-to",
+      "target": "organization:marines",
+      "qualifiers": {
+        "since": "manga-chapter:956"
+      }
+    }
+  ]
+}

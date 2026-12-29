@@ -1,0 +1,20 @@
+{
+  "id": "organization:inuarashi-musketeer-squad",
+  "type": "organization",
+  "schema_version": 1,
+  "slug": "inuarashi-musketeer-squad",
+  "canonical_name_key": "organization.inuarashi-musketeer-squad.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "organization.inuarashi-musketeer-squad.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:810"
+      }
+    ],
+    "organization_type": {
+      "value": "military_unit"
+    }
+  },
+  "relations": []
+}

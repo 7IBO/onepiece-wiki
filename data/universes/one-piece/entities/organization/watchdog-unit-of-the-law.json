@@ -1,0 +1,28 @@
+{
+  "id": "organization:watchdog-unit-of-the-law",
+  "type": "organization",
+  "schema_version": 1,
+  "slug": "watchdog-unit-of-the-law",
+  "canonical_name_key": "organization.watchdog-unit-of-the-law.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "organization.watchdog-unit-of-the-law.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:380"
+      }
+    ],
+    "organization_type": {
+      "value": "military_unit"
+    }
+  },
+  "relations": [
+    {
+      "type": "subordinate-to",
+      "target": "organization:world-government",
+      "qualifiers": {
+        "since": "manga-chapter:380"
+      }
+    }
+  ]
+}

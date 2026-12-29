@@ -1,0 +1,20 @@
+{
+  "id": "organization:bavette-family",
+  "type": "organization",
+  "schema_version": 1,
+  "slug": "bavette-family",
+  "canonical_name_key": "organization.bavette-family.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "organization.bavette-family.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:1160"
+      }
+    ],
+    "organization_type": {
+      "value": "family"
+    }
+  },
+  "relations": []
+}

@@ -1,0 +1,28 @@
+{
+  "id": "organization:five-elders",
+  "type": "organization",
+  "schema_version": 1,
+  "slug": "five-elders",
+  "canonical_name_key": "organization.five-elders.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "organization.five-elders.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:233"
+      }
+    ],
+    "organization_type": {
+      "value": "world_government_branch"
+    }
+  },
+  "relations": [
+    {
+      "type": "subordinate-to",
+      "target": "organization:world-government",
+      "qualifiers": {
+        "since": "manga-chapter:233"
+      }
+    }
+  ]
+}

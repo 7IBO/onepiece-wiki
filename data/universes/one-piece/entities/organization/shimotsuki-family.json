@@ -1,0 +1,20 @@
+{
+  "id": "organization:shimotsuki-family",
+  "type": "organization",
+  "schema_version": 1,
+  "slug": "shimotsuki-family",
+  "canonical_name_key": "organization.shimotsuki-family.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "organization.shimotsuki-family.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:965"
+      }
+    ],
+    "organization_type": {
+      "value": "family"
+    }
+  },
+  "relations": []
+}

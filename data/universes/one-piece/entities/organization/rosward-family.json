@@ -1,0 +1,20 @@
+{
+  "id": "organization:rosward-family",
+  "type": "organization",
+  "schema_version": 1,
+  "slug": "rosward-family",
+  "canonical_name_key": "organization.rosward-family.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "organization.rosward-family.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:660"
+      }
+    ],
+    "organization_type": {
+      "value": "family"
+    }
+  },
+  "relations": []
+}

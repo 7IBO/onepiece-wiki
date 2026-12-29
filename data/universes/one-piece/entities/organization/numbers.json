@@ -1,0 +1,28 @@
+{
+  "id": "organization:numbers",
+  "type": "organization",
+  "schema_version": 1,
+  "slug": "numbers",
+  "canonical_name_key": "organization.numbers.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "organization.numbers.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:954"
+      }
+    ],
+    "organization_type": {
+      "value": "military_unit"
+    }
+  },
+  "relations": [
+    {
+      "type": "subordinate-to",
+      "target": "crew:beasts-pirates",
+      "qualifiers": {
+        "since": "manga-chapter:954"
+      }
+    }
+  ]
+}

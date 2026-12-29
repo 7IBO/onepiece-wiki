@@ -1,0 +1,20 @@
+{
+  "id": "organization:orochi-oniwabanshu",
+  "type": "organization",
+  "schema_version": 1,
+  "slug": "orochi-oniwabanshu",
+  "canonical_name_key": "organization.orochi-oniwabanshu.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "organization.orochi-oniwabanshu.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:931"
+      }
+    ],
+    "organization_type": {
+      "value": "military_unit"
+    }
+  },
+  "relations": []
+}

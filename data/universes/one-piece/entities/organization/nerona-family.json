@@ -1,0 +1,20 @@
+{
+  "id": "organization:nerona-family",
+  "type": "organization",
+  "schema_version": 1,
+  "slug": "nerona-family",
+  "canonical_name_key": "organization.nerona-family.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "organization.nerona-family.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:1086"
+      }
+    ],
+    "organization_type": {
+      "value": "family"
+    }
+  },
+  "relations": []
+}

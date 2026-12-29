@@ -1,0 +1,28 @@
+{
+  "id": "organization:marines",
+  "type": "organization",
+  "schema_version": 1,
+  "slug": "marines",
+  "canonical_name_key": "organization.marines.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "organization.marines.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:3"
+      }
+    ],
+    "organization_type": {
+      "value": "marine"
+    }
+  },
+  "relations": [
+    {
+      "type": "subordinate-to",
+      "target": "organization:world-government",
+      "qualifiers": {
+        "since": "manga-chapter:96"
+      }
+    }
+  ]
+}

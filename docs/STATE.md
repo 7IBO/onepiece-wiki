@@ -17,6 +17,19 @@ this file is the current status + the open threads.
 
 **Last updated**: 2026-12-29 (une révélation ne se devine plus avant l'heure)
 
+## 2026-12-29 : 65 organisations ajoutées
+
+- Marine, Gouvernement mondial, Armée révolutionnaire, Doyens, Grands
+  Corsaires, CP0, SWORD, Cross Guild, familles de Wano : lues dans la copie
+  officielle (`fandom:organizations`), chacune ouverte au chapitre qui la
+  nomme. Le wiki en compte 82 ; neuf anciennes reçoivent leur type.
+- Cinq anciennes s'ouvraient trop tôt : CP9 et Cipher Pol passent à 343,
+  Baroque Works à 107, la famille Charlotte à 812, Buggy's Delivery à 803.
+- Neuf types ajoutés à `org-types` (gouvernement, famille, noblesse,
+  alliance, bande, force armée, entreprise, groupe de recherche, détenteurs d'un titre).
+- Reste à faire : relier les personnages à ces organisations. Onze
+  petits groupes du manga restent aussi à dater (liste dans `FANDOM_SYNC.md`).
+
 ## 2026-12-29 : une révélation ne se devine plus avant l'heure
 
 - Avant la révélation, une valeur fausse part comme une valeur simple :

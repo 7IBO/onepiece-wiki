@@ -1,0 +1,20 @@
+{
+  "id": "organization:kouzuki-family",
+  "type": "organization",
+  "schema_version": 1,
+  "slug": "kouzuki-family",
+  "canonical_name_key": "organization.kouzuki-family.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "organization.kouzuki-family.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:816"
+      }
+    ],
+    "organization_type": {
+      "value": "family"
+    }
+  },
+  "relations": []
+}

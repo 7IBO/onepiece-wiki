@@ -1,0 +1,20 @@
+{
+  "id": "organization:galleila",
+  "type": "organization",
+  "schema_version": 1,
+  "slug": "galleila",
+  "canonical_name_key": "organization.galleila.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "organization.galleila.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:1154"
+      }
+    ],
+    "organization_type": {
+      "value": "military_unit"
+    }
+  },
+  "relations": []
+}

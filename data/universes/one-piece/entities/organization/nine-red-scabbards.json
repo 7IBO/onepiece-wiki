@@ -1,0 +1,20 @@
+{
+  "id": "organization:nine-red-scabbards",
+  "type": "organization",
+  "schema_version": 1,
+  "slug": "nine-red-scabbards",
+  "canonical_name_key": "organization.nine-red-scabbards.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "organization.nine-red-scabbards.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:932"
+      }
+    ],
+    "organization_type": {
+      "value": "military_unit"
+    }
+  },
+  "relations": []
+}

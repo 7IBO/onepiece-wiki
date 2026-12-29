@@ -9,11 +9,11 @@
       {
         "value_key": "organization.cp9.name.common",
         "name_type": "common",
-        "since": "manga-chapter:325"
+        "since": "manga-chapter:343"
       }
     ],
     "organization_type": {
-      "value": "unknown"
+      "value": "cipher_pol"
     }
   },
   "relations": []
