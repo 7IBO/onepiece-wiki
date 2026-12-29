@@ -1,0 +1,32 @@
+{
+  "id": "character:ochoku",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "ochoku",
+  "canonical_name_key": "character.ochoku.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.ochoku.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:957"
+      }
+    ],
+    "status": [
+      {
+        "value": "unknown"
+      }
+    ]
+  },
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "crew:rocks-pirates",
+      "qualifiers": {
+        "since": "manga-chapter:957",
+        "until": "manga-chapter:957",
+        "loyalty_status": "former_member"
+      }
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "id": "character:spandine",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "spandine",
+  "canonical_name_key": "character.spandine.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.spandine.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:392"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:392"
+      }
+    ],
+    "height": [
+      {
+        "value": 275,
+        "source": "databook-card:0428"
+      }
+    ],
+    "birthday": {
+      "value": "01-19"
+    },
+    "blood_type": {
+      "value": "XF"
+    }
+  },
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "organization:cp9",
+      "qualifiers": {
+        "since": "manga-chapter:392",
+        "until": "manga-chapter:392",
+        "loyalty_status": "former_member"
+      }
+    }
+  ]
+}

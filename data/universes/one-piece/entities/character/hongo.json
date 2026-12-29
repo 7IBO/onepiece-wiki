@@ -1,0 +1,31 @@
+{
+  "id": "character:hongo",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "hongo",
+  "canonical_name_key": "character.hongo.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.hongo.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:1126"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:1126"
+      }
+    ]
+  },
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "crew:red-hair-pirates",
+      "qualifiers": {
+        "since": "manga-chapter:1126"
+      }
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "id": "character:ushiano",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "ushiano",
+  "canonical_name_key": "character.ushiano.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.ushiano.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:1082"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:1082"
+      }
+    ]
+  },
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "organization:revolutionary-army",
+      "qualifiers": {
+        "since": "manga-chapter:1082"
+      }
+    }
+  ]
+}

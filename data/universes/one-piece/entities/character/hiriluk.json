@@ -1,0 +1,39 @@
+{
+  "id": "character:hiriluk",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "hiriluk",
+  "canonical_name_key": "character.hiriluk.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.hiriluk.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:140"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:140"
+      },
+      {
+        "value": "dead",
+        "since": "manga-chapter:141"
+      }
+    ],
+    "height": [
+      {
+        "value": 213,
+        "source": "databook-card:0168"
+      }
+    ],
+    "birthday": {
+      "value": "01-12"
+    },
+    "blood_type": {
+      "value": "F"
+    }
+  },
+  "relations": []
+}

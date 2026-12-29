@@ -15,7 +15,31 @@ this file is the current status + the open threads.
 > consciemment, pas à les interdire. Casser + migrer le corpus d'un
 > coup est le mode normal.
 
-**Last updated**: 2026-12-29 (une révélation ne se devine plus avant l'heure)
+**Last updated**: 2026-12-30 (encore 118 personnages)
+
+## 2026-12-30 : encore 118 personnages
+
+- Fisher Tiger, Hiriluk, Tom, Nico Olvia, Makino, Woop Slap, Kalgara, Gaimon,
+  les Séraphins, les vice-amiraux du Buster Call : même méthode, chacun ouvert
+  au chapitre qui donne son nom. Le wiki compte 891 personnages.
+- Une identité cachée le reste : le gardien du pont est Gyukimaru jusqu'au
+  953, et le noble Mjosgard ne dit pas sa famille avant le 907.
+- Les primes du Cross Guild sur les vice-amiraux n'ont pas de chapitre dans
+  la copie : laissées de côté.
+
+## 2026-12-30 : les autres fiches prennent leur nom français
+
+- Arcs, sagas, équipages, organisations, navires, armes, fruits et
+  personnages prennent leur nom français quand il diffère de l'anglais :
+  Alabasta, Équipage de Barbe Noire, Vogue Merry, Hermep, Octo.
+- Un titre français qui dit une vraie identité n'est pas repris (Alber pour
+  King, Mikita pour Miss Valentine) : ces fiches gardent leur nom anglais.
+- 63 noms anglais de personnages perdent la mention d'édition que l'import y
+  avait laissée : « Charlotte Basans (WT100) » devient « Charlotte Basans ». Six d'entre eux
+  tenaient deux noms : le second devient un alias.
+- Lola ne s'appelle « Charlotte Lola » qu'au chapitre 835, qui dit sa famille.
+- Restent en anglais les noms sans lien français sûr, les titres de chapitres
+  et presque tous les surnoms.
 
 ## 2026-12-30 : 263 lieux en français
 
@@ -23,8 +47,7 @@ this file is the current status + the open threads.
   vers le wiki français : 160 changent (Pays des Wa, Village de Sirop, Cap
   des Jumeaux), les autres s'écrivent pareil dans les deux langues.
 - 101 lieux gardent leur nom anglais : 93 n'ont pas de lien français dans la
-  copie, les autres en ont un qui n'est pas un nom français sûr. Les arcs
-  restent presque tous en anglais.
+  copie, les autres en ont un qui n'est pas un nom français sûr.
 - Le filtre d'une liste trouve aussi une page par son nom anglais.
 - Des noms japonais coupés à l'import (Momoiro Island s'écrivait « 島 ») sont
   complétés, et les « N/A » retirés.

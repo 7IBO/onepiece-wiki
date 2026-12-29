@@ -1,0 +1,63 @@
+{
+  "id": "character:prince-grus",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "prince-grus",
+  "canonical_name_key": "character.prince-grus.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.prince-grus.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:1061"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:1061"
+      }
+    ],
+    "age": [
+      {
+        "value": 29,
+        "source": "sbs:volume-110"
+      }
+    ],
+    "height": [
+      {
+        "value": 205,
+        "source": "sbs:volume-110"
+      }
+    ],
+    "birthday": {
+      "value": "10-20"
+    },
+    "blood_type": {
+      "value": "X"
+    }
+  },
+  "relations": [
+    {
+      "type": "ate-fruit",
+      "target": "devil-fruit:gunyo-gunyo-no-mi",
+      "qualifiers": {
+        "since": "manga-chapter:1080"
+      }
+    },
+    {
+      "type": "member-of",
+      "target": "organization:marines",
+      "qualifiers": {
+        "since": "manga-chapter:1061"
+      }
+    },
+    {
+      "type": "member-of",
+      "target": "organization:sword",
+      "qualifiers": {
+        "since": "manga-chapter:1061"
+      }
+    }
+  ]
+}

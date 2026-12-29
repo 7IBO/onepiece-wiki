@@ -1,0 +1,31 @@
+{
+  "id": "character:gyogyo",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "gyogyo",
+  "canonical_name_key": "character.gyogyo.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.gyogyo.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:1097"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:1097"
+      }
+    ]
+  },
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "crew:bonney-pirates",
+      "qualifiers": {
+        "since": "manga-chapter:1097"
+      }
+    }
+  ]
+}

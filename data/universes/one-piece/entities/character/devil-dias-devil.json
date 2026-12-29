@@ -10,6 +10,11 @@
         "value_key": "character.devil-dias-devil.name.common",
         "name_type": "common",
         "since": "manga-chapter:497"
+      },
+      {
+        "value_key": "character.devil-dias-devil.name.devil",
+        "name_type": "alias",
+        "since": "manga-chapter:497"
       }
     ],
     "status": [

@@ -1,0 +1,41 @@
+{
+  "id": "character:kalgara",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "kalgara",
+  "canonical_name_key": "character.kalgara.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.kalgara.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:276"
+      }
+    ],
+    "epithet": [
+      {
+        "value_key": "character.kalgara.epithet.the-demon-of-shandora",
+        "since": "manga-chapter:286"
+      }
+    ],
+    "status": [
+      {
+        "value": "dead",
+        "since": "manga-chapter:276"
+      }
+    ],
+    "height": [
+      {
+        "value": 222,
+        "source": "databook-card:0317"
+      }
+    ],
+    "birthday": {
+      "value": "10-04"
+    },
+    "blood_type": {
+      "value": "X"
+    }
+  },
+  "relations": []
+}

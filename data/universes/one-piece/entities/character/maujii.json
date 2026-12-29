@@ -1,0 +1,23 @@
+{
+  "id": "character:maujii",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "maujii",
+  "canonical_name_key": "character.maujii.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.maujii.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:755"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:755"
+      }
+    ]
+  },
+  "relations": []
+}

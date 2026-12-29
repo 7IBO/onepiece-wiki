@@ -10,6 +10,11 @@
         "value_key": "character.charlotte-perospero-charlotte-perosperaw.name.common",
         "name_type": "common",
         "since": "manga-chapter:834"
+      },
+      {
+        "value_key": "character.charlotte-perospero-charlotte-perosperaw.name.charlotte-perosperaw",
+        "name_type": "alias",
+        "since": "manga-chapter:834"
       }
     ],
     "status": [

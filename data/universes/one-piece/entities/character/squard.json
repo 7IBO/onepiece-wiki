@@ -1,0 +1,56 @@
+{
+  "id": "character:squard",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "squard",
+  "canonical_name_key": "character.squard.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.squard.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:551"
+      }
+    ],
+    "epithet": [
+      {
+        "value_key": "character.squard.epithet.maelstrom-spider",
+        "since": "manga-chapter:551"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:551"
+      }
+    ],
+    "height": [
+      {
+        "value": 228,
+        "source": "databook-card:0600"
+      }
+    ],
+    "birthday": {
+      "value": "09-06"
+    },
+    "blood_type": {
+      "value": "F"
+    }
+  },
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "crew:maelstrom-spider-pirates",
+      "qualifiers": {
+        "since": "manga-chapter:551"
+      }
+    },
+    {
+      "type": "member-of",
+      "target": "crew:whitebeard-pirates",
+      "qualifiers": {
+        "since": "manga-chapter:551"
+      }
+    }
+  ]
+}

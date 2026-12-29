@@ -10,6 +10,11 @@
         "value_key": "character.qing-jiao-chin-jao.name.common",
         "name_type": "common",
         "since": "manga-chapter:704"
+      },
+      {
+        "value_key": "character.qing-jiao-chin-jao.name.chin-jao",
+        "name_type": "alias",
+        "since": "manga-chapter:704"
       }
     ],
     "epithet": [

@@ -1,0 +1,40 @@
+{
+  "id": "character:satori",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "satori",
+  "canonical_name_key": "character.satori.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.satori.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:246"
+      }
+    ],
+    "epithet": [
+      {
+        "value_key": "character.satori.epithet.satori-of-the-forest",
+        "since": "manga-chapter:246"
+      }
+    ],
+    "status": [
+      {
+        "value": "unknown"
+      }
+    ],
+    "height": [
+      {
+        "value": 179,
+        "source": "databook-card:0288"
+      }
+    ],
+    "birthday": {
+      "value": "03-10"
+    },
+    "blood_type": {
+      "value": "S"
+    }
+  },
+  "relations": []
+}

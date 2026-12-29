@@ -10,6 +10,11 @@
         "value_key": "character.agilia-acilia.name.common",
         "name_type": "common",
         "since": "manga-chapter:706"
+      },
+      {
+        "value_key": "character.agilia-acilia.name.acilia",
+        "name_type": "alias",
+        "since": "manga-chapter:706"
       }
     ],
     "status": [

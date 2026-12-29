@@ -1,0 +1,23 @@
+{
+  "id": "character:gancho",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "gancho",
+  "canonical_name_key": "character.gancho.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.gancho.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:713"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:713"
+      }
+    ]
+  },
+  "relations": []
+}

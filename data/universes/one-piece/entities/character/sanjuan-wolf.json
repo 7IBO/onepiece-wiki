@@ -1,0 +1,57 @@
+{
+  "id": "character:sanjuan-wolf",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "sanjuan-wolf",
+  "canonical_name_key": "character.sanjuan-wolf.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.sanjuan-wolf.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:538"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:538"
+      }
+    ],
+    "birthday": {
+      "value": "03-02"
+    },
+    "blood_type": {
+      "value": "S"
+    },
+    "epithet": [
+      {
+        "value_key": "character.sanjuan-wolf.epithet.colossal-battleship",
+        "since": "manga-chapter:538"
+      }
+    ]
+  },
+  "relations": [
+    {
+      "type": "resides-in",
+      "target": "location:hachinosu",
+      "qualifiers": {
+        "since": "manga-chapter:1059"
+      }
+    },
+    {
+      "type": "ate-fruit",
+      "target": "devil-fruit:deka-deka-no-mi",
+      "qualifiers": {
+        "since": "manga-chapter:1080"
+      }
+    },
+    {
+      "type": "member-of",
+      "target": "crew:blackbeard-pirates",
+      "qualifiers": {
+        "since": "manga-chapter:576"
+      }
+    }
+  ]
+}

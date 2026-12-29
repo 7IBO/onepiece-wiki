@@ -1,0 +1,37 @@
+{
+  "id": "character:ronja",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "ronja",
+  "canonical_name_key": "character.ronja.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.ronja.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:1148"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:1148"
+      }
+    ],
+    "age": [
+      {
+        "value": 27,
+        "source": "sbs:volume-115"
+      }
+    ]
+  },
+  "relations": [
+    {
+      "type": "resides-in",
+      "target": "location:elbaph",
+      "qualifiers": {
+        "since": "manga-chapter:1148"
+      }
+    }
+  ]
+}

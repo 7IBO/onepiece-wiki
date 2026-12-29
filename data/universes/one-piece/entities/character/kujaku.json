@@ -1,0 +1,63 @@
+{
+  "id": "character:kujaku",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "kujaku",
+  "canonical_name_key": "character.kujaku.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.kujaku.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:1080"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:1080"
+      }
+    ],
+    "age": [
+      {
+        "value": 26,
+        "source": "sbs:volume-110"
+      }
+    ],
+    "height": [
+      {
+        "value": 180,
+        "source": "sbs:volume-110"
+      }
+    ],
+    "birthday": {
+      "value": "09-18"
+    },
+    "blood_type": {
+      "value": "X"
+    }
+  },
+  "relations": [
+    {
+      "type": "ate-fruit",
+      "target": "devil-fruit:muchi-muchi-no-mi",
+      "qualifiers": {
+        "since": "manga-chapter:1080"
+      }
+    },
+    {
+      "type": "member-of",
+      "target": "organization:marines",
+      "qualifiers": {
+        "since": "manga-chapter:1080"
+      }
+    },
+    {
+      "type": "member-of",
+      "target": "organization:sword",
+      "qualifiers": {
+        "since": "manga-chapter:1082"
+      }
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "id": "character:scarlett",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "scarlett",
+  "canonical_name_key": "character.scarlett.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.scarlett.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:721"
+      }
+    ],
+    "status": [
+      {
+        "value": "dead",
+        "since": "manga-chapter:721"
+      }
+    ],
+    "birthday": {
+      "value": "10-28"
+    }
+  },
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "organization:riku-family",
+      "qualifiers": {
+        "since": "manga-chapter:735"
+      }
+    }
+  ]
+}

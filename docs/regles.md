@@ -1,6 +1,6 @@
 # Rules memo: what is OnePiece.wiki's own
 
-Written on 2026-12-09, gaps read again on 2026-12-10, merges on 2026-12-26. The rules shared by all of Thibault's
+Written on 2026-12-09, gaps read again on 2026-12-10, merges on 2026-12-26, legal texts on 2026-12-29. The rules shared by all of Thibault's
 apps are not copied here: they come with the common kit, a plugin of his
 Claude account (its floor at the start of each thread, `socle:rules` for a
 topic, `socle:traps` for the tools; without the kit, 7IBO/socle `code/`).
@@ -32,9 +32,12 @@ here.
 Vercel builds `main` at every push, so every merge is a production
 release. Without a migration, a thread merges on its own (ADR-139) once
 CI is green on the last commit and two independent reviews are answered
-in the pull request. That covers the deploy alone: whatever else the
-merge carries from the list above, or from the kit's (a legal text, a
-publication, a spend, a bulk deletion), still waits.
+in the pull request. That covers the deploy, and a change to the legal
+notice (`apps/web/src/lib/legal.ts`): it leaves after the same two reviews,
+and Thibault is told right after, in the thread and on its ticket (his
+rule of 2026-12-29, kit rule 3). Whatever else the merge carries from the
+list above, or from the kit's (a publication, such as a licence, even
+written in the legal notice, a spend, a bulk deletion), still waits.
 
 - **Deploy config** (`vercel.json`, `apps/web/next.config.ts`, the Node
   version of `apps/web/package.json`'s `engines`, the dashboard's nitro

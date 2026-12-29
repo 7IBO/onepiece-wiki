@@ -1,0 +1,43 @@
+{
+  "id": "character:haredas",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "haredas",
+  "canonical_name_key": "character.haredas.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.haredas.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:592"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:592"
+      }
+    ],
+    "height": [
+      {
+        "value": 253,
+        "source": "databook-card:0564"
+      }
+    ],
+    "birthday": {
+      "value": "10-14"
+    },
+    "blood_type": {
+      "value": "X"
+    }
+  },
+  "relations": [
+    {
+      "type": "resides-in",
+      "target": "location:weatheria",
+      "qualifiers": {
+        "since": "manga-chapter:592"
+      }
+    }
+  ]
+}

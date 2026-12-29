@@ -1,0 +1,23 @@
+{
+  "id": "character:farafra",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "farafra",
+  "canonical_name_key": "character.farafra.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.farafra.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:167"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:167"
+      }
+    ]
+  },
+  "relations": []
+}

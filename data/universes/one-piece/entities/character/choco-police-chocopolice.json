@@ -10,6 +10,11 @@
         "value_key": "character.choco-police-chocopolice.name.common",
         "name_type": "common",
         "since": "manga-chapter:827"
+      },
+      {
+        "value_key": "character.choco-police-chocopolice.name.chocopolice",
+        "name_type": "alias",
+        "since": "manga-chapter:827"
       }
     ],
     "status": [

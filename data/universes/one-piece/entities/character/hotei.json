@@ -1,0 +1,40 @@
+{
+  "id": "character:hotei",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "hotei",
+  "canonical_name_key": "character.hotei.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.hotei.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:986"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:986"
+      }
+    ]
+  },
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "crew:beasts-pirates",
+      "qualifiers": {
+        "since": "manga-chapter:986"
+      }
+    },
+    {
+      "type": "member-of",
+      "target": "organization:mimawarigumi",
+      "qualifiers": {
+        "since": "manga-chapter:986",
+        "until": "manga-chapter:986",
+        "loyalty_status": "former_member"
+      }
+    }
+  ]
+}

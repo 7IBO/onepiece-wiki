@@ -1,0 +1,34 @@
+{
+  "id": "character:yama",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "yama",
+  "canonical_name_key": "character.yama.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.yama.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:254"
+      }
+    ],
+    "status": [
+      {
+        "value": "unknown"
+      }
+    ],
+    "height": [
+      {
+        "value": 366,
+        "source": "databook-card:0301"
+      }
+    ],
+    "birthday": {
+      "value": "10-03"
+    },
+    "blood_type": {
+      "value": "F"
+    }
+  },
+  "relations": []
+}

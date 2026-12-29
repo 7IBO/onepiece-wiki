@@ -1,0 +1,41 @@
+{
+  "id": "character:lacroix",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "lacroix",
+  "canonical_name_key": "character.lacroix.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.lacroix.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:555"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:555"
+      }
+    ],
+    "birthday": {
+      "value": "06-08"
+    }
+  },
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "organization:marines",
+      "qualifiers": {
+        "since": "manga-chapter:555"
+      }
+    },
+    {
+      "type": "member-of",
+      "target": "organization:giant-squad",
+      "qualifiers": {
+        "since": "manga-chapter:555"
+      }
+    }
+  ]
+}

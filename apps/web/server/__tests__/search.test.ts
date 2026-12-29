@@ -103,8 +103,8 @@ describe.skipIf(!hasArtifact)('search (real artifact)', () => {
   // Accents and locales
 
   test('accent-insensitive: an unaccented query finds an accented name', async () => {
-    expect(await ids('equipage', 'fr')).toContain('crew:straw-hat-pirates');
-    expect(await ids('Équipage', 'fr')).toContain('crew:straw-hat-pirates');
+    expect(await ids('equipage chapeau', 'fr')).toContain('crew:straw-hat-pirates');
+    expect(await ids('Équipage Chapeau', 'fr')).toContain('crew:straw-hat-pirates');
     expect(await ids('revelation', 'fr')).toContain('event:nika-reveal');
   });
 

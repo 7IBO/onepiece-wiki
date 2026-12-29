@@ -1,0 +1,31 @@
+{
+  "id": "character:gambo",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "gambo",
+  "canonical_name_key": "character.gambo.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.gambo.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:1082"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:1082"
+      }
+    ]
+  },
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "organization:revolutionary-army",
+      "qualifiers": {
+        "since": "manga-chapter:1082"
+      }
+    }
+  ]
+}

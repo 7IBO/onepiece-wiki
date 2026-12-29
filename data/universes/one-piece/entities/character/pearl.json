@@ -1,0 +1,49 @@
+{
+  "id": "character:pearl",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "pearl",
+  "canonical_name_key": "character.pearl.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.pearl.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:54"
+      }
+    ],
+    "epithet": [
+      {
+        "value_key": "character.pearl.epithet.pearl-the-iron-wall",
+        "since": "manga-chapter:54"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:54"
+      }
+    ],
+    "height": [
+      {
+        "value": 239,
+        "source": "databook-card:0086"
+      }
+    ],
+    "birthday": {
+      "value": "07-11"
+    },
+    "blood_type": {
+      "value": "F"
+    }
+  },
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "crew:krieg-pirates",
+      "qualifiers": {
+        "since": "manga-chapter:54"
+      }
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "id": "character:uzu",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "uzu",
+  "canonical_name_key": "character.uzu.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.uzu.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:686"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:686"
+      }
+    ]
+  },
+  "relations": []
+}

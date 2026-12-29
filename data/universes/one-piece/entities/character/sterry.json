@@ -1,0 +1,35 @@
+{
+  "id": "character:sterry",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "sterry",
+  "canonical_name_key": "character.sterry.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.sterry.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:586"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:586"
+      }
+    ],
+    "height": [
+      {
+        "value": 180,
+        "source": "databook-card:0664"
+      }
+    ],
+    "birthday": {
+      "value": "03-12"
+    },
+    "blood_type": {
+      "value": "S"
+    }
+  },
+  "relations": []
+}

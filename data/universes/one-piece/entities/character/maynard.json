@@ -1,0 +1,40 @@
+{
+  "id": "character:maynard",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "maynard",
+  "canonical_name_key": "character.maynard.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.maynard.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:705"
+      }
+    ],
+    "epithet": [
+      {
+        "value_key": "character.maynard.epithet.maynard-the-pursuer",
+        "since": "manga-chapter:705"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:705"
+      }
+    ],
+    "birthday": {
+      "value": "05-07"
+    }
+  },
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "organization:marines",
+      "qualifiers": {
+        "since": "manga-chapter:705"
+      }
+    }
+  ]
+}
