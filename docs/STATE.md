@@ -17,7 +17,7 @@ this file is the current status + the open threads.
 
 **Last updated**: 2026-12-29 (une révélation ne se devine plus avant l'heure)
 
-## 2026-12-30 : 389 autres noms en français
+## 2026-12-30 : les autres fiches prennent leur nom français
 
 - Arcs, sagas, équipages, organisations, navires, armes, fruits et
   personnages prennent leur nom français quand il diffère de l'anglais :
@@ -25,7 +25,9 @@ this file is the current status + the open threads.
 - Un titre français qui dit une vraie identité n'est pas repris (Alber pour
   King, Mikita pour Miss Valentine) : ces fiches gardent leur nom anglais.
 - 63 noms anglais de personnages perdent la mention d'édition que l'import y
-  avait laissée : « Charlotte Basans (WT100) » devient « Charlotte Basans ».
+  avait laissée : « Charlotte Basans (WT100) » devient « Charlotte Basans ». Six d'entre eux
+  tenaient deux noms : le second devient un alias.
+- Lola ne s'appelle « Charlotte Lola » qu'au chapitre 835, qui dit sa famille.
 - Restent en anglais les noms sans lien français sûr, les titres de chapitres
   et presque tous les surnoms.
 

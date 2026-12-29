@@ -219,7 +219,7 @@ export function parseBirthday(value: string): string | null {
  * d'editeurs a maintenir.
  */
 export function stripEditionMarker(line: string): string {
-  return line.replace(/\s*\([^()]*\)\s*;?\s*$/, '').replace(/\s*;\s*$/, '').trim();
+  return line.replace(/\s*\([^()]*\)\s*[;,]?\s*$/, '').replace(/\s*;\s*$/, '').trim();
 }
 
 /**

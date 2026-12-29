@@ -7,9 +7,14 @@
   "properties": {
     "name": [
       {
+        "value_key": "character.charlotte-lola.name.lola",
+        "name_type": "alias",
+        "since": "manga-chapter:476"
+      },
+      {
         "value_key": "character.charlotte-lola.name.common",
         "name_type": "common",
-        "since": "manga-chapter:476"
+        "since": "manga-chapter:835"
       }
     ],
     "epithet": [

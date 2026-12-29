@@ -42,8 +42,9 @@ Examples: `monkey-d-luffy`, `gomu-gomu-no-mi` (not `gum-gum-fruit`,
 A parenthesis in a source name never carries the identity of the thing;
 it carries a qualifier: an edition (`Belle-Mère (VIZ Media)`), a
 disambiguator (`Zeus (Homies)`), a precision (`Mr. 3 (Galdino)`). It is
-stripped from the slug, and only from the slug: the DISPLAY name keeps
-what the source writes.
+stripped from the slug. The DISPLAY name keeps what the source writes,
+but for an edition mark: `Belle-Mère (VIZ Media)` displays "Belle-Mère",
+and each other edition's spelling is an alias.
 
     Mr. 3 (Galdino)   → id character:mr-3,      name "Mr. 3 (Galdino)"
     Belle-Mère (VIZ)  → id character:belle-mere
