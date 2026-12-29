@@ -83,6 +83,14 @@
       "qualifiers": {
         "since": "manga-chapter:835"
       }
+    },
+    {
+      "type": "member-of",
+      "target": "organization:four-emperors",
+      "qualifiers": {
+        "since": "manga-chapter:581",
+        "until": "manga-chapter:1053"
+      }
     }
   ]
 }

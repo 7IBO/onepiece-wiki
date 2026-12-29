@@ -45,6 +45,13 @@
     {
       "type": "ate-fruit",
       "target": "devil-fruit:hebi-hebi-no-mi-model-anaconda"
+    },
+    {
+      "type": "member-of",
+      "target": "organization:gorgon-sisters",
+      "qualifiers": {
+        "since": "manga-chapter:517"
+      }
     }
   ]
 }

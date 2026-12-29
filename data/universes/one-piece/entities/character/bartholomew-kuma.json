@@ -50,6 +50,33 @@
       "qualifiers": {
         "since": "manga-chapter:484"
       }
+    },
+    {
+      "type": "member-of",
+      "target": "organization:revolutionary-army",
+      "qualifiers": {
+        "since": "manga-chapter:1064",
+        "until": "manga-chapter:1064",
+        "loyalty_status": "former_member"
+      }
+    },
+    {
+      "type": "member-of",
+      "target": "organization:seven-warlords-of-the-sea",
+      "qualifiers": {
+        "since": "manga-chapter:233",
+        "until": "manga-chapter:956",
+        "departure_reason": "abolished"
+      }
+    },
+    {
+      "type": "member-of",
+      "target": "organization:freedom-fighters",
+      "qualifiers": {
+        "since": "manga-chapter:1097",
+        "until": "manga-chapter:1097",
+        "loyalty_status": "former_member"
+      }
     }
   ]
 }

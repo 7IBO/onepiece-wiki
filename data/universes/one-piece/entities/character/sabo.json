@@ -37,5 +37,22 @@
       }
     ]
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "organization:revolutionary-army",
+      "qualifiers": {
+        "since": "manga-chapter:744"
+      }
+    },
+    {
+      "type": "member-of",
+      "target": "organization:dadan-family",
+      "qualifiers": {
+        "since": "manga-chapter:583",
+        "until": "manga-chapter:583",
+        "loyalty_status": "former_member"
+      }
+    }
+  ]
 }

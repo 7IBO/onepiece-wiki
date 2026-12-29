@@ -44,6 +44,21 @@
       "qualifiers": {
         "since": "manga-chapter:12"
       }
+    },
+    {
+      "type": "member-of",
+      "target": "organization:buggy-s-delivery",
+      "qualifiers": {
+        "since": "manga-chapter:803",
+        "until": "manga-chapter:1058"
+      }
+    },
+    {
+      "type": "member-of",
+      "target": "organization:cross-guild",
+      "qualifiers": {
+        "since": "manga-chapter:1058"
+      }
     }
   ]
 }

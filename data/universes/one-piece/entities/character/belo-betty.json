@@ -47,6 +47,13 @@
     {
       "type": "ate-fruit",
       "target": "devil-fruit:kobu-kobu-no-mi"
+    },
+    {
+      "type": "member-of",
+      "target": "organization:revolutionary-army",
+      "qualifiers": {
+        "since": "manga-chapter:904"
+      }
     }
   ]
 }

@@ -31,5 +31,30 @@
       "value": "XF"
     }
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "organization:cp9",
+      "qualifiers": {
+        "since": "manga-chapter:358",
+        "until": "manga-chapter:801"
+      }
+    },
+    {
+      "type": "member-of",
+      "target": "organization:cp0",
+      "qualifiers": {
+        "since": "manga-chapter:801"
+      }
+    },
+    {
+      "type": "member-of",
+      "target": "organization:cp5",
+      "qualifiers": {
+        "since": "manga-chapter:358",
+        "until": "manga-chapter:358",
+        "loyalty_status": "former_member"
+      }
+    }
+  ]
 }

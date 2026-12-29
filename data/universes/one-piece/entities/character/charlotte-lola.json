@@ -43,5 +43,20 @@
       "value": "F"
     }
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "organization:charlotte-family",
+      "qualifiers": {
+        "since": "manga-chapter:835"
+      }
+    },
+    {
+      "type": "member-of",
+      "target": "organization:thriller-bark-victim-s-association",
+      "qualifiers": {
+        "since": "manga-chapter:486"
+      }
+    }
+  ]
 }

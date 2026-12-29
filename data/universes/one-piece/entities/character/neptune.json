@@ -43,5 +43,13 @@
       "value": "X"
     }
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "organization:neptune-family",
+      "qualifiers": {
+        "since": "manga-chapter:612"
+      }
+    }
+  ]
 }

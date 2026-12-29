@@ -19,10 +19,15 @@
       }
     ],
     "bounty": [
-      { "value": 550000000 }
+      {
+        "value": 550000000
+      }
     ],
     "status": [
-      { "value": "alive", "since": "manga-chapter:154" },
+      {
+        "value": "alive",
+        "since": "manga-chapter:154"
+      },
       {
         "value": "dead",
         "since": "manga-chapter:574",
@@ -44,12 +49,27 @@
     {
       "type": "family-of",
       "target": "character:monkey-d-luffy",
-      "qualifiers": { "relation_kind": "sworn_brother", "since": "manga-chapter:585" }
+      "qualifiers": {
+        "relation_kind": "sworn_brother",
+        "since": "manga-chapter:585"
+      }
     },
     {
       "type": "family-of",
       "target": "character:sabo",
-      "qualifiers": { "relation_kind": "sworn_brother", "since": "manga-chapter:585" }
+      "qualifiers": {
+        "relation_kind": "sworn_brother",
+        "since": "manga-chapter:585"
+      }
+    },
+    {
+      "type": "member-of",
+      "target": "organization:dadan-family",
+      "qualifiers": {
+        "since": "manga-chapter:582",
+        "until": "manga-chapter:582",
+        "loyalty_status": "former_member"
+      }
     }
   ]
 }

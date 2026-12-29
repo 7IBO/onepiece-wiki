@@ -48,6 +48,16 @@
       "qualifiers": {
         "since": "manga-chapter:673"
       }
+    },
+    {
+      "type": "member-of",
+      "target": "organization:marines",
+      "qualifiers": {
+        "since": "manga-chapter:673",
+        "until": "manga-chapter:698",
+        "loyalty_status": "undercover",
+        "departure_reason": "deceased"
+      }
     }
   ]
 }

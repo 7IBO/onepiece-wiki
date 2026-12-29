@@ -52,6 +52,21 @@
     {
       "type": "ate-fruit",
       "target": "devil-fruit:supa-supa-no-mi"
+    },
+    {
+      "type": "member-of",
+      "target": "organization:baroque-works",
+      "qualifiers": {
+        "since": "manga-chapter:160",
+        "until": "manga-chapter:211"
+      }
+    },
+    {
+      "type": "member-of",
+      "target": "organization:cross-guild",
+      "qualifiers": {
+        "since": "manga-chapter:1058"
+      }
     }
   ]
 }

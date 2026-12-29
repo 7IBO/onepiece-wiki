@@ -53,6 +53,13 @@
     {
       "type": "resides-in",
       "target": "location:kano-country"
+    },
+    {
+      "type": "member-of",
+      "target": "organization:chinjao-family",
+      "qualifiers": {
+        "since": "manga-chapter:704"
+      }
     }
   ]
 }

@@ -64,6 +64,14 @@
         "role": "helmsman",
         "since": "manga-chapter:976"
       }
+    },
+    {
+      "type": "member-of",
+      "target": "organization:seven-warlords-of-the-sea",
+      "qualifiers": {
+        "since": "manga-chapter:528",
+        "until": "manga-chapter:557"
+      }
     }
   ]
 }

@@ -40,5 +40,15 @@
       "value": "F"
     }
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "organization:marines",
+      "qualifiers": {
+        "since": "manga-chapter:396",
+        "until": "manga-chapter:396",
+        "loyalty_status": "former_member"
+      }
+    }
+  ]
 }

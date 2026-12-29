@@ -43,5 +43,13 @@
       "value": "XF"
     }
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "organization:inuarashi-musketeer-squad",
+      "qualifiers": {
+        "since": "manga-chapter:810"
+      }
+    }
+  ]
 }

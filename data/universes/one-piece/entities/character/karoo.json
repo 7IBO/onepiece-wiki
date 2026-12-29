@@ -31,5 +31,13 @@
       "value": "F"
     }
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "organization:super-spot-billed-duck-troops",
+      "qualifiers": {
+        "since": "manga-chapter:180"
+      }
+    }
+  ]
 }

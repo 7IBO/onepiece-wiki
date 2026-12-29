@@ -37,5 +37,20 @@
       "value": "XF"
     }
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "organization:kouzuki-family",
+      "qualifiers": {
+        "since": "manga-chapter:948"
+      }
+    },
+    {
+      "type": "member-of",
+      "target": "organization:nine-red-scabbards",
+      "qualifiers": {
+        "since": "manga-chapter:948"
+      }
+    }
+  ]
 }

@@ -44,6 +44,22 @@
       "qualifiers": {
         "since": "manga-chapter:538"
       }
+    },
+    {
+      "type": "member-of",
+      "target": "organization:revolutionary-army",
+      "qualifiers": {
+        "since": "manga-chapter:539"
+      }
+    },
+    {
+      "type": "member-of",
+      "target": "organization:freedom-fighters",
+      "qualifiers": {
+        "since": "manga-chapter:1097",
+        "until": "manga-chapter:1097",
+        "loyalty_status": "former_member"
+      }
     }
   ]
 }

@@ -38,6 +38,29 @@
       "qualifiers": {
         "since": "manga-chapter:408"
       }
+    },
+    {
+      "type": "member-of",
+      "target": "organization:cp9",
+      "qualifiers": {
+        "since": "manga-chapter:345",
+        "until": "manga-chapter:1083"
+      }
+    },
+    {
+      "type": "member-of",
+      "target": "organization:cp0",
+      "qualifiers": {
+        "since": "manga-chapter:1083"
+      }
+    },
+    {
+      "type": "member-of",
+      "target": "organization:galley-la-company",
+      "qualifiers": {
+        "since": "manga-chapter:345",
+        "until": "manga-chapter:345"
+      }
     }
   ]
 }

@@ -32,5 +32,13 @@
       }
     ]
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "organization:davy-family",
+      "qualifiers": {
+        "since": "manga-chapter:1159"
+      }
+    }
+  ]
 }

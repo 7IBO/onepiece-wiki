@@ -56,6 +56,22 @@
       "qualifiers": {
         "since": "manga-chapter:664"
       }
+    },
+    {
+      "type": "member-of",
+      "target": "organization:mads",
+      "qualifiers": {
+        "since": "manga-chapter:1068",
+        "until": "manga-chapter:1068",
+        "loyalty_status": "former_member"
+      }
+    },
+    {
+      "type": "member-of",
+      "target": "organization:neo-mads",
+      "qualifiers": {
+        "since": "manga-chapter:1078"
+      }
     }
   ]
 }

@@ -45,5 +45,38 @@
       }
     ]
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "organization:seven-warlords-of-the-sea",
+      "qualifiers": {
+        "since": "manga-chapter:700",
+        "until": "manga-chapter:956",
+        "departure_reason": "abolished"
+      }
+    },
+    {
+      "type": "member-of",
+      "target": "organization:four-emperors",
+      "qualifiers": {
+        "since": "manga-chapter:1053"
+      }
+    },
+    {
+      "type": "member-of",
+      "target": "organization:buggy-s-delivery",
+      "qualifiers": {
+        "since": "manga-chapter:803",
+        "until": "manga-chapter:1058",
+        "role": "leader"
+      }
+    },
+    {
+      "type": "member-of",
+      "target": "organization:cross-guild",
+      "qualifiers": {
+        "since": "manga-chapter:1056"
+      }
+    }
+  ]
 }

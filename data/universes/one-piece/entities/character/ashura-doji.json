@@ -46,5 +46,27 @@
       "value": "X"
     }
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "organization:kouzuki-family",
+      "qualifiers": {
+        "since": "manga-chapter:925"
+      }
+    },
+    {
+      "type": "member-of",
+      "target": "organization:nine-red-scabbards",
+      "qualifiers": {
+        "since": "manga-chapter:939"
+      }
+    },
+    {
+      "type": "member-of",
+      "target": "organization:mt-atama-thieves",
+      "qualifiers": {
+        "since": "manga-chapter:920"
+      }
+    }
+  ]
 }

@@ -19,5 +19,13 @@
       }
     ]
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "organization:cp8",
+      "qualifiers": {
+        "since": "manga-chapter:1100"
+      }
+    }
+  ]
 }

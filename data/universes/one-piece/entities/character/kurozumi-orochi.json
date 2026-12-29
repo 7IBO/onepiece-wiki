@@ -60,6 +60,13 @@
       "qualifiers": {
         "since": "manga-chapter:933"
       }
+    },
+    {
+      "type": "member-of",
+      "target": "organization:kurozumi-family",
+      "qualifiers": {
+        "since": "manga-chapter:935"
+      }
     }
   ]
 }

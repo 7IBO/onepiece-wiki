@@ -27,5 +27,13 @@
       "value": "12-10"
     }
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "organization:charlotte-family",
+      "qualifiers": {
+        "since": "manga-chapter:871"
+      }
+    }
+  ]
 }

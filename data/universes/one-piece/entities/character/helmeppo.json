@@ -31,5 +31,20 @@
       "value": "S"
     }
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "organization:marines",
+      "qualifiers": {
+        "since": "manga-chapter:83"
+      }
+    },
+    {
+      "type": "member-of",
+      "target": "organization:sword",
+      "qualifiers": {
+        "since": "manga-chapter:1061"
+      }
+    }
+  ]
 }

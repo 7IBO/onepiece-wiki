@@ -26,6 +26,20 @@
       "qualifiers": {
         "since": "manga-chapter:1086"
       }
+    },
+    {
+      "type": "member-of",
+      "target": "organization:five-elders",
+      "qualifiers": {
+        "since": "manga-chapter:1086"
+      }
+    },
+    {
+      "type": "member-of",
+      "target": "organization:world-nobles",
+      "qualifiers": {
+        "since": "manga-chapter:1086"
+      }
     }
   ]
 }

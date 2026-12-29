@@ -43,5 +43,28 @@
       "value": "XF"
     }
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "organization:kouzuki-family",
+      "qualifiers": {
+        "since": "manga-chapter:973"
+      }
+    },
+    {
+      "type": "member-of",
+      "target": "organization:nine-red-scabbards",
+      "qualifiers": {
+        "since": "manga-chapter:973"
+      }
+    },
+    {
+      "type": "member-of",
+      "target": "organization:kyoshiro-family",
+      "qualifiers": {
+        "since": "manga-chapter:973",
+        "role": "leader"
+      }
+    }
+  ]
 }

@@ -36,5 +36,15 @@
       "value": "X"
     }
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "organization:orochi-oniwabanshu",
+      "qualifiers": {
+        "since": "manga-chapter:931",
+        "until": "manga-chapter:986",
+        "role": "leader"
+      }
+    }
+  ]
 }

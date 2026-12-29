@@ -37,5 +37,13 @@
       "value": "X"
     }
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "organization:riku-family",
+      "qualifiers": {
+        "since": "manga-chapter:735"
+      }
+    }
+  ]
 }

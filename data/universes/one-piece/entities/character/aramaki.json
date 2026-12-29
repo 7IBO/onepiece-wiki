@@ -52,6 +52,13 @@
     {
       "type": "ate-fruit",
       "target": "devil-fruit:mori-mori-no-mi"
+    },
+    {
+      "type": "member-of",
+      "target": "organization:marines",
+      "qualifiers": {
+        "since": "manga-chapter:905"
+      }
     }
   ]
 }

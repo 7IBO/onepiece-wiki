@@ -50,6 +50,14 @@
     {
       "type": "resides-in",
       "target": "location:flower-capital"
+    },
+    {
+      "type": "member-of",
+      "target": "organization:orochi-oniwabanshu",
+      "qualifiers": {
+        "since": "manga-chapter:931",
+        "until": "manga-chapter:986"
+      }
     }
   ]
 }

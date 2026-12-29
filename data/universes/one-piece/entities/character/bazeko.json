@@ -23,6 +23,13 @@
     {
       "type": "resides-in",
       "target": "location:g-5"
+    },
+    {
+      "type": "member-of",
+      "target": "organization:marines",
+      "qualifiers": {
+        "since": "manga-chapter:668"
+      }
     }
   ]
 }
