@@ -45,6 +45,8 @@ import {
   EMPTY_CURSOR,
   givesAwayReveal,
   isDepartureVisible,
+  isLinkRevealed,
+  isRevealed,
   isSourceVisible,
   type ProgressCursor,
 } from './progress.ts';
@@ -1219,8 +1221,8 @@ function edgeQualifierLabel(
 /** Property entry kept after filtering, with reveal-safety metadata. */
 type FilteredEntry = {
   readonly row: PropertyRow;
-  /** A later entry of the same property is visible under the cursor. */
-  readonly hasLaterVisible: boolean;
+  /** The entries the reader sees hold its truth. */
+  readonly revealed: boolean;
 };
 
 function entryCanonScope(entry: PropertyRow): string | null {
@@ -1247,10 +1249,7 @@ function filterPropertyEntries(
     if (entryScope === null) return true;
     return scope === null ? DEFAULT_SCOPES.has(entryScope) : entryScope === scope;
   });
-  return visible.map((row) => ({
-    row,
-    hasLaterVisible: visible.some((other) => other.entry_index > row.entry_index),
-  }));
+  return visible.map((row) => ({ row, revealed: isRevealed(row, visible) }));
 }
 
 /**
@@ -1988,9 +1987,8 @@ function buildEntryView(
   const value = displayValue(entry.row.value, 'value', schema, cat, locale, cursor);
   // Epistemic non-leak (WEB_APP.md § spoiler gating, rule 4): with an
   // active cursor, the concealed truth (`actual_value`) is shown only
-  // once the revealing entry — by construction a LATER entry — is
-  // itself visible. Without a cursor the wiki default shows all.
-  const revealSafe = !cursorActive(cursor) || entry.hasLaterVisible;
+  // once the entry that reveals it is itself visible (`isRevealed`). Without a cursor the wiki default shows all.
+  const revealSafe = !cursorActive(cursor) || entry.revealed;
   const actual = revealSafe
     ? displayValue(entry.row.value, 'actual_value', schema, cat, locale, cursor)
     : null;
@@ -2098,8 +2096,8 @@ function buildRelationViews(
     const target = targetRow === null
       ? chipOrPlaceholder(rel.target_entity_id, cat, locale, cursor)
       : chipForRow(targetRow, cat, locale, cursor);
-    // No later entry reveals a link's truth: its end does.
-    const concealed = cursorActive(cursor) && !edgeEnded(rel, cursor)
+    const concealed = cursorActive(cursor)
+      && !isLinkRevealed(rel.qualifiers, rel.until_source, cursor)
       && givesAwayReveal(rel.epistemic_status, rel.qualifiers);
     const item: RelationItemView = {
       target,

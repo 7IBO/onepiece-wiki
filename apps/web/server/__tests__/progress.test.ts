@@ -10,6 +10,8 @@ import {
   gateCursor,
   givesAwayReveal,
   isDepartureVisible,
+  isLinkRevealed,
+  isRevealed,
   isSourceVisible,
   mangaReachedAt,
   parseProgressCookie,
@@ -230,11 +232,45 @@ describe('givesAwayReveal', () => {
     }
     expect(givesAwayReveal('rumored', { value: 'a', actual_value: 'b' })).toBe(true);
     expect(givesAwayReveal('rumored', { value_key: 'a', actual_value_key: 'b' })).toBe(true);
+    expect(givesAwayReveal('rumored', { value: 'a', known_truth_by: ['character:x'] })).toBe(true);
   });
 
   test('a status the story itself gives at that moment stays', () => {
     for (const status of ['true', 'confirmed', 'revealed_to_reader', 'rumored', 'implied']) {
       expect(givesAwayReveal(status, { value: 'a' })).toBe(false);
     }
+  });
+});
+
+describe('isRevealed', () => {
+  const entry = (entry_index: number, value: Record<string, unknown>, status = 'true') => ({
+    entry_index,
+    value,
+    epistemic_status: status,
+  });
+  const believed = entry(1, { value: 'dead', actual_value: 'alive' }, 'believed_by_world');
+
+  test('a later entry reveals only when it holds the truth or settles it', () => {
+    expect(isRevealed(believed, [entry(0, { value: 'alive' }), believed])).toBe(false);
+    expect(isRevealed(believed, [believed, entry(2, { value: 'missing' })])).toBe(false);
+    expect(isRevealed(believed, [believed, entry(2, { value: 'alive' })])).toBe(true);
+    expect(isRevealed(believed, [believed, entry(2, { value: 'hidden' }, 'confirmed')])).toBe(true);
+  });
+
+  test('a retconned value is revealed by its replacement, listed before or after', () => {
+    const retconned = entry(1, { value: 'foosha', superseded_by: 'goa' }, 'retconned');
+    expect(isRevealed(retconned, [retconned])).toBe(false);
+    expect(isRevealed(retconned, [entry(0, { value: 'goa' }), retconned])).toBe(true);
+  });
+});
+
+describe('isLinkRevealed', () => {
+  test('its reveal comes before its end, which stands in when there is none', () => {
+    const at = (manga: number) => ({ manga, anime: null });
+    const secret = { revealed_since: 'manga-chapter:593' };
+    expect(isLinkRevealed(secret, 'manga-chapter:100', at(592))).toBe(false);
+    expect(isLinkRevealed(secret, null, at(593))).toBe(true);
+    expect(isLinkRevealed(null, 'manga-chapter:100', at(100))).toBe(true);
+    expect(isLinkRevealed(null, null, at(9999))).toBe(false);
   });
 });
