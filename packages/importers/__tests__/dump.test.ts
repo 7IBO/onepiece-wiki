@@ -94,7 +94,7 @@ describe('readDump', () => {
   });
 
   it('drops the links an article makes to a member', async () => {
-    const text = '|translator=[[User:Some One|Some One]] of [[A Crew]]';
+    const text = '|translator=[[User_talk:Some One|Some One]] of [[A Crew]]';
     const dump = await read([{ title: 'Page', id: 1, text }]);
     expect(dump.pages.get('Page')?.wikitext).toBe('|translator= of [[A Crew]]');
   });

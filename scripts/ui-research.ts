@@ -6,7 +6,7 @@
  *
  * Le bac à sable de l'agent passe par une passerelle qui refuse tout
  * hôte non autorisé (403 sur le CONNECT), donc speedrun.com y est
- * injoignable ; Fandom est refusé partout (ADR-150). Les runners CI, eux, ont un egress normal — et
+ * injoignable ; Fandom est refusé partout (ADR-149). Les runners CI, eux, ont un egress normal — et
  * ta machine aussi. Ce script existe pour que la relève se fasse là où
  * le réseau existe, et que l'analyse se fasse ici sur son résultat.
  *
@@ -138,7 +138,7 @@ async function main(): Promise<void> {
     ...args.filter((a, i) => a.startsWith('http') && i !== cdpValueAt),
   ];
   if (urls.some(isFandom)) {
-    throw new Error("Fandom's terms forbid robots on its site (ADR-150).");
+    throw new Error("Fandom's terms forbid robots on its site (ADR-149).");
   }
   if (urls.length === 0) {
     process.stderr.write(

@@ -18,12 +18,12 @@ Only `data-sync --write` writes wiki content. They emit reports into
 changes to `/data` still flow through the existing import → PR →
 admin-queue path (ADR-079 §4).
 
-> **Since 29/12/2026 nothing here reads Fandom's site or API** (ADR-150):
+> **Since 29/12/2026 nothing here reads Fandom's site or API** (ADR-149):
 > its terms forbid robots. `FandomClient` refuses to send, so every
 > command below but `fandom:dump` stops with that message until it is
 > moved to the official copy or removed.
 
-## `fandom:dump`: the official copy (ADR-150)
+## `fandom:dump`: the official copy (ADR-149)
 
 Fandom publishes the wiki as one file. It is fetched, checked and
 extracted **outside the repository**, and deleted after use: it is
@@ -52,7 +52,7 @@ kind we do not have, then the missing characters by number of chapters.
   name's reveal first, else the first note giving the whole name. A note
   that presents the character or gives part of the name is a **hint**: it
   is shown to the human who dates the name, and an import must never take
-  it for a date. On that copy, 143 of the 1,134 missing characters seen in
+  it for a date. On that copy, 142 of the 1,134 missing characters seen in
   a chapter are dated, and 131 more have a hint.
 - **Refused**: a file cut short, or of another wiki.
 
@@ -169,7 +169,7 @@ and examples, page structure, then gaps), each ending in an explicit
   `--max-infoboxes` run: also lands here).
 
 Exit codes: `0` on success, `1` on bad flags or any error (including
-"Fandom unreachable").
+the refusal to read the live wiki).
 
 ### Running it from CI (the report loop)
 
@@ -547,12 +547,12 @@ not a failure). Bad flags or errors (e.g. no egress) exit `1`.
 
 ## Network / egress caveat
 
-No command reaches `onepiece.fandom.com` (ADR-150): they stop with a
-clear `Fandom unreachable: …` message instead of a stack trace. Fetching
+No command reaches `onepiece.fandom.com` (ADR-149): they stop with a
+message that says why instead of a stack trace. Fetching
 the copy needs `s3.amazonaws.com`. All tests run on recorded/hand-crafted
 fixtures: zero network.
 
-## Licensing rules (ADR-107, ADR-150)
+## Licensing rules (ADR-107, ADR-149)
 
 Fandom text is CC-BY-SA. We ingest **facts** (not copyrightable) into
 structured JSON: infobox metadata, numbers, titles, source refs.

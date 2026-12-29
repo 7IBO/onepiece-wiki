@@ -25,10 +25,13 @@ const NOT_THE_NAME =
 const NAME_GIVEN =
   /\bnames?\b.{0,40}\b(?:revealed|given|mentioned|stated|confirmed|shown|called)\b|\b(?:is|are|was|were) (?:first |finally )?named\b/i;
 /** A note that says what is NOT told. */
-const DENIED = /\b(?:not|never|unknown|unnamed|yet)\b/i;
+const DENIED = /\b(?:not|never|unknown|unnamed|yet)\b|n['’]t\b/i;
 /** The name behind the one used so far: the page is titled by it. */
 const FULL_NAME =
-  /\b(?:full|real|true|birth) (?:names?|identity)\b.{0,40}\b(?:revealed|given|stated|confirmed|shown)\b|\b(?:reveal|confirm|state|give|mention)\w*\b.{0,40}\b(?:full|real|true|birth) (?:name|identity)\b/i;
+  /\b(?:full|real|true|birth) (?:names?|identity)\b.{0,40}\b(?:revealed|given|stated|confirmed|shown)\b/i;
+/** « Kaku reveals his true identity »: who speaks is not who is named. */
+const TOLD_BY =
+  /\b(?:reveal|confirm|state|give|mention)\w*\b.{0,40}\b(?:full|real|true|birth) (?:name|identity)\b/i;
 const INTRODUCED =
   /\b(?:is|are|was|were) (?:first |finally |formally |officially )*introduced\b|\bintroduces? (?:him|her|them|it)self\b/i;
 
@@ -81,13 +84,19 @@ export function nameReveal(title: string, wikitext: string): NameReveal | null {
     if (template.name.toLowerCase() !== 'qref') continue;
     const note = cleanValue(template.positional.at(-1) ?? '');
     if (NOT_THE_NAME.test(note) || DENIED.test(note)) continue;
+    if (TOLD_BY.test(note)) {
+      hidden = true;
+      continue;
+    }
     const fullName = FULL_NAME.exec(note);
     const says = fullName ?? NAME_GIVEN.exec(note) ?? INTRODUCED.exec(note);
     if (says === null) continue;
     const before = note.slice(0, says.index);
     const source = sourceOf(template);
     if (fullName !== null) {
-      if (isSubject(before, words) && source !== null) full.push(source);
+      // An identity told is a whole name only when the name is one word.
+      const whole = words.size === 1 || !/\bidentity\b/i.test(fullName[0]);
+      if (whole && isSubject(before, words) && source !== null) full.push(source);
       else hidden = true;
       continue;
     }

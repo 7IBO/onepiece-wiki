@@ -66,7 +66,7 @@ apps/dashboard/.dev-session-secret
 # lives in data/import/; raw wikitext is NEVER committed.
 .cache/
 
-# The official copy of the wiki, never committed nor republished (ADR-150)
+# The official copy of the wiki, never committed nor republished (ADR-149)
 *_pages_current.xml*
 *_pages_full.xml*
 

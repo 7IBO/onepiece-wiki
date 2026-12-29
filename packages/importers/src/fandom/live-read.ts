@@ -1,6 +1,6 @@
 /**
  * Fandom's terms (14/10/2025) forbid any robot on its site or its API
- * without written permission (ADR-150), so no request leaves by default.
+ * without written permission (ADR-149), so no request leaves by default.
  */
 export class LiveReadRefused extends Error {
   constructor() {
@@ -20,6 +20,12 @@ export const refuseLiveRead =
 export function stopLiveRead(): void {
   process.stderr.write(`${new LiveReadRefused().message}\n`);
   process.exit(1);
+}
+
+/** No page can be read, as opposed to this one: a run must stop there. */
+export function isUnreachable(error: unknown): boolean {
+  return error instanceof LiveReadRefused
+    || (error instanceof Error && error.message.startsWith('Fandom unreachable'));
 }
 
 /** Fandom's hosts, for a script that opens the addresses it is given. */

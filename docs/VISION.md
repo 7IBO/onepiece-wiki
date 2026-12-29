@@ -229,7 +229,7 @@ d'images maison, TCG des personnages et concepts.
 - **Egress bloqué en sandbox** : `fandom.com`, `api-onepiece`, les CDN
   d'images, TMDB et `onenoobiece.fr` répondent tous 403 au CONNECT. Seul
   GitHub passe. Les importeurs se construisent et se testent sur fixtures ;
-  Fandom se lit dans sa copie officielle, hors ligne (ADR-150).
+  Fandom se lit dans sa copie officielle, hors ligne (ADR-149).
 - **Zéro image réelle** dans le corpus ; les trois entités image pointent
   vers un domaine fictif.
 - Le projet est en **bêta, zéro utilisateur** : casser et migrer d'un coup
@@ -254,7 +254,7 @@ en résumé :
   l'investissement et se déclenche sur l'extraction d'une part
   substantielle même de faits libres, et il n'a pas d'équivalent
   américain), et les CGU de Fandom. Nos garde-fous : aucun robot sur
-  Fandom, sa copie officielle seulement (ADR-150), et aucune
+  Fandom, sa copie officielle seulement (ADR-149), et aucune
   republication de cette copie.
 - **Sources primaires préférées** (l'œuvre, databooks, api-onepiece,
   TMDB) ; Fandom sert d'inventaire de ce qui existe plus que de corpus

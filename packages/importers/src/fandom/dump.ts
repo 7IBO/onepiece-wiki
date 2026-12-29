@@ -1,5 +1,5 @@
 /**
- * The official copy of the wiki (ADR-150): one MediaWiki export file,
+ * The official copy of the wiki (ADR-149): one MediaWiki export file,
  * read offline in place of the API, which Fandom's terms close to robots.
  *
  * Only articles and templates are kept. The file also holds user pages,
@@ -45,7 +45,8 @@ function decode(text: string): string {
 }
 
 /** Fandom's words for the pages of its members. */
-const MEMBER_LINK = /\[\[\s*:?\s*(?:User(?: talk| blog)?|Message Wall)\s*:[^\]]*\]\]/gi;
+const MEMBER_LINK =
+  /\[\[\s*:?\s*(?:User(?:[ _]talk|[ _]blog)?|Message[ _]Wall|Special)\s*:[^\]]*\]\]/gi;
 
 function tag(line: string, name: string): string | null {
   const open = `<${name}>`;
@@ -105,7 +106,7 @@ export async function readDump(lines: AsyncIterable<string>): Promise<WikiDump> 
     }
     if (line.includes('</page>')) {
       const { ns, ...kept } = page;
-      if (KEPT_NAMESPACES.has(ns)) {
+      if (KEPT_NAMESPACES.has(ns) && !kept.title.startsWith('Template:User:')) {
         pages.set(kept.title, kept);
         if (kept.timestamp > latest) latest = kept.timestamp;
       }

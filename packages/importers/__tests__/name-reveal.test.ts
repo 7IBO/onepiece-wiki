@@ -42,6 +42,8 @@ describe('nameReveal', () => {
         'The Kid Family is introduced.',
         'Kid is named after a bird.',
         "Kid's name is not revealed.",
+        "Kid's name isn't revealed.",
+        "Kid reveals Law's true name.",
         "His brother's name is revealed.",
         "Kid's brother's name is revealed.",
         'Kid is introduced, but his name is unknown.',

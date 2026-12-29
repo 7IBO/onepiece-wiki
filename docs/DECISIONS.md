@@ -1458,7 +1458,7 @@ _Text and structured data_
 3. **Primary sources win** wherever they cover the ground: the works
    themselves, official databooks, api-onepiece, TMDB. Fandom is used
    as a _checklist of what exists_ in preference to a corpus of record.
-4. _(Replaced by ADR-150.)_ **Extraction stays non-substantial and polite**: the 1 req/s rate
+4. _(Replaced by ADR-149.)_ **Extraction stays non-substantial and polite**: the 1 req/s rate
    limit in `FandomClient` is a licensing control, not just courtesy;
    crawls are bounded and resumable; we never mirror or republish a
    Fandom dump as-is.
@@ -8941,7 +8941,7 @@ is Thibault's to add (`IMAGES.md`).
 ## ADR-147: Fandom is followed by its own edits, and applied alone only to add
 
 **Date**: 2026-12-29 (settled by Claude, Thibault can reopen it; its
-reading of the API is stopped by ADR-150)
+reading of the API is stopped by ADR-149)
 
 **Context**: The daily sync has to tell what changed on Fandom without
 undoing human corrections, and decide what needs nobody. Comparing the
@@ -8973,7 +8973,7 @@ revision Fandom hides is said and not judged.
 ## ADR-148: The sync writes from `main` each time, and a page waits for its answers
 
 **Date**: 2026-12-29 (settled by Claude, Thibault can reopen it; its
-reading of the API is stopped by ADR-150)
+reading of the API is stopped by ADR-149)
 
 **Context**: `data-sync` has to write what it sorted (ADR-147) without
 losing a change: a run can fail, its pull request can stay open for
@@ -8999,7 +8999,7 @@ the workflow stops when it finds one. Queue items carry the names behind
 a translated value (`DATA_MODEL.md`). `fandom-sync.yml`, which only
 counted the pages behind, is removed. The schedule is a separate step.
 
-## ADR-150: Fandom is read from its official copy, never by a robot
+## ADR-149: Fandom is read from its official copy, never by a robot
 
 **Date**: 2026-12-29 (settled by Claude, Thibault can reopen it)
 
