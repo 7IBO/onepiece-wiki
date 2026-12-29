@@ -56,17 +56,21 @@ quotidien qui veut partager, commenter, échanger, découvrir.
 
 ## 4. Calibration du design : l'information la plus chère du projet
 
-> **Mise à jour du 16 au 26/12/2026 (ADR-141), qui prime sur le reste de
-> cette section.** Thibault a refusé la direction « produit officiel de
-> franchise » (ADR-111, ADR-112) : « ça fait pas du tout moderne ». Il
-> veut un wiki neuf, lu comme un article et structuré comme Wikipédia en
-> sombre, navigable comme une doc moderne (Vercel Docs pour le registre,
-> les wikis de jeux de wiki.gg pour la densité), avec le côté One Piece
-> porté par la donnée (noms japonais, affiches de prime, route des
-> mers), pas par le décor. Refusés : le bleu nuit, une couleur par fiche
-> ou par saga, les halos, les capitales espacées, les titres massifs
-> élargis. Le détail, avec ses mots et ses dates, est sur le canevas
-> « OnePiece.wiki, refonte » ; les valeurs sont `docs/design-system.md`.
+> **Mise à jour du 29/12/2026 (ADR-149), qui prime sur le reste de cette
+> section.** Thibault a trouvé le site sombre « fade », « couleur neutre
+> et "vide" », et demandé un « wiki moderne mais pas sombre et
+> accueillant », « bcp bcp bcp plus moderne que fandom », avec beaucoup
+> d'images et des « couleurs adaptés a chaque page ». Refusées le même
+> jour (« bcp trop bizarre ») : les trois directions illustrées, avec
+> portraits dessinés par nous, cases en biais et contours épais. Aimée :
+> la page de Luffy en version claire, fond blanc, bandeau de couleur,
+> nom japonais en grand, vraie image (« page luffy en tout cas est très
+> bien »). C'est la base de tout le site ; les valeurs sont dans
+> `docs/design-system.md`.
+>
+> Restent refusés depuis le 16/12 : la direction « produit officiel de
+> franchise » (ADR-111, ADR-112, « ça fait pas du tout moderne »), le
+> bleu nuit, les halos, les capitales espacées, les titres élargis.
 
 Neuf itérations, sept rejetées. Ce qui suit évite de refaire le chemin.
 
@@ -138,7 +142,7 @@ générée. D'où ADR-102.
   uniquement par variables CSS : inchangé par ADR-111, qui n'a touché
   qu'aux valeurs des neuf jetons.
 - **Pas de barre de progression dans le header** (rejetée explicitement).
-- Mode **sombre uniquement** pour l'instant.
+- ~~Mode **sombre uniquement**.~~ Remplacé par un thème clair (ADR-149).
 
 ### Couleurs One Piece : analysé, tranché (ADR-111)
 
@@ -229,7 +233,7 @@ d'images maison, TCG des personnages et concepts.
 - **Egress bloqué en sandbox** : `fandom.com`, `api-onepiece`, les CDN
   d'images, TMDB et `onenoobiece.fr` répondent tous 403 au CONNECT. Seul
   GitHub passe. Les importeurs se construisent et se testent sur fixtures ;
-  Fandom se lit dans sa copie officielle, hors ligne (ADR-149).
+  Fandom se lit dans sa copie officielle, hors ligne (ADR-150).
 - **Zéro image réelle** dans le corpus ; les trois entités image pointent
   vers un domaine fictif.
 - Le projet est en **bêta, zéro utilisateur** : casser et migrer d'un coup
@@ -254,7 +258,7 @@ en résumé :
   l'investissement et se déclenche sur l'extraction d'une part
   substantielle même de faits libres, et il n'a pas d'équivalent
   américain), et les CGU de Fandom. Nos garde-fous : aucun robot sur
-  Fandom, sa copie officielle seulement (ADR-149), et aucune
+  Fandom, sa copie officielle seulement (ADR-150), et aucune
   republication de cette copie.
 - **Sources primaires préférées** (l'œuvre, databooks, api-onepiece,
   TMDB) ; Fandom sert d'inventaire de ce qui existe plus que de corpus

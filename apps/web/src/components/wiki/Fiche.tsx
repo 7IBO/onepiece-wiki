@@ -16,6 +16,8 @@ import { type Locale, t, tf } from '../../lib/chrome';
 import { axisToFinish, loadFiche } from '../../lib/fiche';
 import { type FicheTab, ficheTabs, findTab, tabFallback } from '../../lib/fiche-tabs';
 import { pageHeading } from '../../lib/heading';
+import { hueStyle, pageHue } from '../../lib/hue';
+import { largeName } from '../../lib/native-name';
 import { buildNav } from '../../lib/nav';
 import { axisOf, readHere } from '../../lib/read-mark';
 import { readReader } from '../../lib/reader';
@@ -23,6 +25,7 @@ import { pathOf, SCOPE_PATTERN } from '../../lib/scope';
 import { canonicalUrl, pageMetadata, sectionDescription } from '../../lib/seo';
 import { isSlug } from '../../lib/slug';
 import { Overview, TabBody } from './FicheSections';
+import { Hero } from './Hero';
 import { Infobox } from './Infobox';
 import { PosBar } from './PosBar';
 
@@ -134,13 +137,21 @@ export async function Fiche({ params, section, search }: {
     nav.flatMap((group) => group.items).find((item) => item.href === `/${view.urlSegment}`)?.label
       ?? view.typeLabel;
   const heading = pageHeading(view, locale);
+  const hue = pageHue(view.type, view.slug);
+  const native = view.kind === 'entity' && view.original !== null ? view.original.ja : null;
+  // A chapter is known by its title; its number says where it stands.
   const head = (
-    <header className='ahead'>
-      <nav className='crumb' aria-label={t(locale, 'railLabel')}>
-        <Link href={`/${view.urlSegment}`}>{sectionLabel}</Link>
-      </nav>
-      <h1 className='h1' tabIndex={-1}>{heading ?? view.name}</h1>
-      {heading === null ? null : <p className='ttl'>{view.name}</p>}
+    <Hero
+      hue={hue}
+      title={view.name}
+      large={largeName(native)}
+      crumb={
+        <nav className='crumb' aria-label={t(locale, 'railLabel')}>
+          <Link href={`/${view.urlSegment}`}>{sectionLabel}</Link>
+        </nav>
+      }
+    >
+      {heading === null ? null : <p className='ttl'>{heading}</p>}
       {view.kind === 'entity' && view.original !== null
         ? (
           <p className='orig'>
@@ -149,7 +160,7 @@ export async function Fiche({ params, section, search }: {
           </p>
         )
         : null}
-    </header>
+    </Hero>
   );
 
   if (view.kind === 'gated') {
@@ -210,7 +221,7 @@ export async function Fiche({ params, section, search }: {
         )
         : null}
       <Tabs view={view} tabs={tabs} current={section} scope={scope} locale={locale} />
-      <div className={overview ? 'art' : 'art solo'}>
+      <div className={overview ? 'art hue' : 'art solo hue'} style={hueStyle(hue)}>
         {overview ? <Infobox view={view} locale={locale} /> : null}
         <article className='body'>
           {overview

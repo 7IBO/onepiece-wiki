@@ -1,5 +1,5 @@
 /**
- * How a numbered page is headed: « Chapitre 69 », its name under it. The
+ * How a numbered page is numbered: « Chapitre 69 », under its name. The
  * box and the pager then leave out what the head already says. Pure
  * functions of the view, so the components only lay them out.
  */
@@ -7,7 +7,7 @@ import type { EntityPageView, EntityView, InfoboxRowView } from '../../server/vi
 import { type Locale, t } from './chrome';
 import { numberedTitle } from './refs';
 
-/** « Chapitre 69 » for a numbered page, whose name then reads under it; null otherwise. */
+/** « Chapitre 69 » for a numbered page, which reads under its name; null otherwise. */
 export function pageHeading(view: EntityPageView, locale: Locale): string | null {
   if (view.kind !== 'entity' || view.sequence === null) return null;
   const title = numberedTitle(view.type, view.sequence.number, locale);

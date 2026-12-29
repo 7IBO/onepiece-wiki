@@ -16,7 +16,7 @@
  * report is a build artifact; run-to-run diffs, not commits, are how
  * Fandom-side structure changes surface).
  *
- * STOPPED since ADR-149: it reads the live wiki, which Fandom's terms
+ * STOPPED since ADR-150: it reads the live wiki, which Fandom's terms
  * close to robots, and exits 1 saying so (docs/FANDOM_SYNC.md).
  */
 import { join } from 'node:path';

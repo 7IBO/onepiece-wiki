@@ -2,6 +2,7 @@
 /** A page that failed to draw: the error is reported, and the reader can try again. */
 import Link from 'next/link';
 import { type ReactElement, useEffect } from 'react';
+import { Hero } from '../components/wiki/Hero';
 import { type Locale, t } from '../lib/chrome';
 import { reportClientError } from '../lib/client-errors';
 
@@ -14,16 +15,13 @@ export default function PageError(
     : 'en';
   return (
     <>
-      <header className='ahead'>
-        <h1 className='h1'>{t(locale, 'errorTitle')}</h1>
-        <p className='lead ttl'>{t(locale, 'errorLead')}</p>
-      </header>
-      <div className='hero'>
+      <Hero hue={232} title={t(locale, 'errorTitle')}>
+        <p className='lead'>{t(locale, 'errorLead')}</p>
         <div className='acts'>
           <button className='btn btn-1' type='button' onClick={reset}>{t(locale, 'retry')}</button>
           <Link className='btn btn-2' href='/'>{t(locale, 'backHome')}</Link>
         </div>
-      </div>
+      </Hero>
     </>
   );
 }

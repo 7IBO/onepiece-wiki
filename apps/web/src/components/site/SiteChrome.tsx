@@ -1,9 +1,9 @@
 'use client';
 /**
- * The frame of every page: the header (name, search, position), the
- * rail of sections, and the three sheets they open (search, position,
- * menu). The sheets live here once; a page's own buttons reach them
- * through `useChrome`.
+ * The frame of every page: the header (name, main sections, search,
+ * position), the foot with every section, and the three sheets they open
+ * (search, position, menu). The sheets live here once; a page's own
+ * buttons reach them through `useChrome`.
  */
 import Link from 'next/link';
 import { usePathname, useRouter } from 'next/navigation';
@@ -17,10 +17,12 @@ import {
   useTransition,
 } from 'react';
 import { type Locale, t, tf } from '../../lib/chrome';
+import { currentHref, headerSections } from '../../lib/featured';
 import type { NavGroup, PositionLabel } from '../../lib/nav';
-import { type Axis, type Position, writeLocale } from '../../lib/position';
-import { type ChromeApi, ChromeContext, useChrome } from './chrome-context';
+import type { Axis, Position } from '../../lib/position';
+import { type ChromeApi, ChromeContext } from './chrome-context';
 import { ChevronDownIcon, CloseIcon, MenuIcon, SearchIcon } from './icons';
+import { LanguageSwitch } from './LanguageSwitch';
 import { LoadingLine } from './LoadingLine';
 import { MenuSheet } from './MenuSheet';
 import { PositionSheet } from './PositionSheet';
@@ -35,72 +37,28 @@ type Props = {
   readonly children: ReactNode;
 };
 
-/** The rail's item that a path belongs to: the longest prefix wins, and `/` only matches itself. */
-export function currentHref(path: string, hrefs: readonly string[]): string | null {
-  let best: string | null = null;
-  for (const href of hrefs) {
-    const match = href === '/' ? path === '/' : path === href || path.startsWith(`${href}/`);
-    if (match && (best === null || href.length > best.length)) best = href;
-  }
-  return best;
-}
-
-export function Rail(
-  { locale, nav, path, onNavigate }: {
-    readonly locale: Locale;
-    readonly nav: readonly NavGroup[];
-    readonly path: string;
-    readonly onNavigate?: () => void;
-  },
+function Footer(
+  { locale, nav }: { readonly locale: Locale; readonly nav: readonly NavGroup[]; },
 ): ReactElement {
-  const hrefs = ['/', ...nav.flatMap((group) => group.items.map((item) => item.href))];
-  const current = currentHref(path, hrefs);
-  const item = (href: string, label: string): ReactElement => (
-    <Link
-      key={href}
-      className='ri'
-      href={href}
-      aria-current={href === current ? (href === path ? 'page' : 'true') : undefined}
-      onClick={onNavigate}
-    >
-      {label}
-    </Link>
-  );
   return (
-    <>
-      <div className='rnav'>
-        {item('/', t(locale, 'home'))}
+    <footer className='foot'>
+      <nav aria-label={t(locale, 'footerLabel')}>
         {nav.map((group) => (
-          <div key={group.label}>
-            <p className='sg'>{group.label}</p>
-            {group.items.map((entry) => item(entry.href, entry.label))}
+          <div key={group.id}>
+            <p>{group.label}</p>
+            <ul>
+              {group.items.map((item) => (
+                <li key={item.href}>
+                  <Link href={item.href} prefetch={false}>{item.label}</Link>
+                </li>
+              ))}
+            </ul>
           </div>
         ))}
-      </div>
-      <LanguageSwitch locale={locale} />
-    </>
-  );
-}
-
-/** The language of the interface, kept in a cookie; the data keep the names they have. */
-function LanguageSwitch({ locale }: { readonly locale: Locale; }): ReactElement {
-  const { refresh } = useChrome();
-  const choose = (next: Locale): void => {
-    if (next === locale) return;
-    writeLocale(next);
-    refresh();
-  };
-  return (
-    <div className='lang'>
-      <div className='seg' role='group' aria-label={t(locale, 'language')}>
-        <button type='button' aria-pressed={locale === 'fr'} onClick={() => choose('fr')} lang='fr'>
-          Français
-        </button>
-        <button type='button' aria-pressed={locale === 'en'} onClick={() => choose('en')} lang='en'>
-          English
-        </button>
-      </div>
-    </div>
+        <LanguageSwitch locale={locale} />
+      </nav>
+      <p className='note'>{t(locale, 'footerNote')} {t(locale, 'sourcesLine')}</p>
+    </footer>
   );
 }
 
@@ -155,6 +113,9 @@ export function SiteChrome(
   const [mac, setMac] = useState(false);
   useEffect(() => setMac(/Mac|iPhone|iPad/.test(navigator.platform)), []);
 
+  const sections = headerSections(nav);
+  const current = currentHref(path, sections.map((section) => section.href));
+
   const positionAria = position === null
     ? t(locale, 'positionNone')
     : tf(locale, 'positionAria', {
@@ -167,13 +128,26 @@ export function SiteChrome(
       <a className='skip' href='#main'>{t(locale, 'skip')}</a>
       <header className='hdr'>
         <Link className='brand' href='/'>{t(locale, 'siteName')}</Link>
+        <nav className='tops' aria-label={t(locale, 'railLabel')}>
+          {sections.map((section) => (
+            <Link
+              key={section.href}
+              href={section.href}
+              aria-current={section.href === current
+                ? (section.href === path ? 'page' : 'true')
+                : undefined}
+            >
+              {section.label}
+            </Link>
+          ))}
+        </nav>
         <button className='hsearch desk' type='button' onClick={() => openSearch()}>
           <SearchIcon />
           <span>{t(locale, 'searchPlaceholder')}</span>
           <kbd className='kbd'>{mac ? '⌘' : 'Ctrl'}</kbd>
           <kbd className='kbd'>K</kbd>
         </button>
-        <span className='grow' />
+        <span className='grow mob' />
         <button
           className='pos'
           type='button'
@@ -187,13 +161,7 @@ export function SiteChrome(
                 <span className='mob'>{t(locale, 'positionNoneShort')}</span>
               </>
             )
-            : (
-              <>
-                <span className='dot' />
-                <span className='tab'>{position.short}</span>
-                {position.arc === null ? null : <span className='f3 desk'>{position.arc}</span>}
-              </>
-            )}
+            : <span className='tab'>{position.short}</span>}
           <ChevronDownIcon />
         </button>
         <button
@@ -214,12 +182,8 @@ export function SiteChrome(
           {menu ? <CloseIcon /> : <MenuIcon />}
         </button>
       </header>
-      <div className='shell'>
-        <nav className='side' aria-label={t(locale, 'railLabel')}>
-          <Rail locale={locale} nav={nav} path={path} />
-        </nav>
-        <main id='main' className='main'>{children}</main>
-      </div>
+      <main id='main' className='main'>{children}</main>
+      <Footer locale={locale} nav={nav} />
       <SearchPalette
         locale={locale}
         positioned={position !== null}

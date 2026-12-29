@@ -1,5 +1,5 @@
 /**
- * The official copy of the wiki (ADR-149): one MediaWiki export file,
+ * The official copy of the wiki (ADR-150): one MediaWiki export file,
  * read offline in place of the API, which Fandom's terms close to robots.
  *
  * Only articles and templates are kept. The file also holds user pages,

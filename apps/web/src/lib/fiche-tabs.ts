@@ -20,7 +20,7 @@ export type FicheTab = {
 };
 
 /** Rows of a page's main list the overview shows before its tab takes over. */
-export const LIST_PREVIEW = 8;
+export const LIST_PREVIEW = 12;
 
 function membersTab(view: EntityView, locale: Locale): FicheTab | null {
   const template = view.template;

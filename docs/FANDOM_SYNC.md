@@ -18,12 +18,12 @@ Only `data-sync --write` writes wiki content. They emit reports into
 changes to `/data` still flow through the existing import → PR →
 admin-queue path (ADR-079 §4).
 
-> **Since 29/12/2026 nothing here reads Fandom's site or API** (ADR-149):
+> **Since 29/12/2026 nothing here reads Fandom's site or API** (ADR-150):
 > its terms forbid robots. `FandomClient` refuses to send, so every
 > command below but `fandom:dump` stops with that message until it is
 > moved to the official copy or removed.
 
-## `fandom:dump`: the official copy (ADR-149)
+## `fandom:dump`: the official copy (ADR-150)
 
 Fandom publishes the wiki as one file. It is fetched, checked and
 extracted **outside the repository**, and deleted after use: it is
@@ -547,12 +547,12 @@ not a failure). Bad flags or errors (e.g. no egress) exit `1`.
 
 ## Network / egress caveat
 
-No command reaches `onepiece.fandom.com` (ADR-149): they stop with a
+No command reaches `onepiece.fandom.com` (ADR-150): they stop with a
 message that says why instead of a stack trace. Fetching
 the copy needs `s3.amazonaws.com`. All tests run on recorded/hand-crafted
 fixtures: zero network.
 
-## Licensing rules (ADR-107, ADR-149)
+## Licensing rules (ADR-107, ADR-150)
 
 Fandom text is CC-BY-SA. We ingest **facts** (not copyrightable) into
 structured JSON: infobox metadata, numbers, titles, source refs.

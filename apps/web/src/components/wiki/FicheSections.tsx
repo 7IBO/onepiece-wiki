@@ -24,6 +24,7 @@ import type { Position } from '../../lib/position';
 import { readNext } from '../../lib/read-mark';
 import { hrefOf, refLabel } from '../../lib/refs';
 import { pathOf } from '../../lib/scope';
+import { Card, CardGrid } from './Cards';
 import { Credit } from './Credit';
 import { Dated, Value } from './Infobox';
 import { LinksTab } from './LinksTab';
@@ -58,47 +59,62 @@ function SeeAll(
   );
 }
 
-function MemberRows({ members, locale, limit }: {
+function MemberCards({ members, locale, limit }: {
   readonly members: readonly MemberRowView[];
   readonly locale: Locale;
   readonly limit?: number;
 }): ReactElement {
   const shown = limit === undefined ? members : members.slice(0, limit);
   return (
-    <RowList>
-      {shown.map((member) => (
-        <Row
-          key={member.chip.id}
-          href={hrefOf(member.chip)}
-          name={member.chip.name}
-          image={member.image}
-          detail={[member.role, member.rank, member.stat].filter((part) => part !== null).join(
-            ' · ',
-          ) || member.secondary}
-          meta={member.until !== null
-            ? <Dated locale={locale} keyName='until' chip={member.until} />
-            : member.since === null
+    <CardGrid>
+      {shown.map((member) => {
+        const said = [member.role, member.rank, member.stat?.replaceAll(' ', '\u00a0') ?? null]
+          .filter((part) => part !== null);
+        const identity = said.length === 0 ? member.secondary : said.join(', ');
+        const at = member.until === null
+          ? (member.since === null
             ? null
-            : <Ref chip={member.since} locale={locale} />}
-        />
-      ))}
-    </RowList>
+            : tf(locale, 'since', { ref: refLabel(member.since, locale) }))
+          : tf(locale, 'until', { ref: refLabel(member.until, locale) });
+        return (
+          <Card
+            key={member.chip.id}
+            href={hrefOf(member.chip)}
+            type={member.chip.type}
+            slug={member.chip.slug}
+            name={member.chip.name}
+            native={member.native}
+            image={member.image}
+            // On its own line: next to a bounty, the chapter they joined reads as the bounty's.
+            detail={
+              <>
+                {identity}
+                {at === null ? null : <small>{at}</small>}
+              </>
+            }
+          />
+        );
+      })}
+    </CardGrid>
   );
 }
 
-function ThumbRows({ members }: { readonly members: readonly MemberThumbView[]; }): ReactElement {
+function ThumbCards({ members }: { readonly members: readonly MemberThumbView[]; }): ReactElement {
   return (
-    <RowList>
+    <CardGrid>
       {members.map((member) => (
-        <Row
+        <Card
           key={member.chip.id}
           href={hrefOf(member.chip)}
+          type={member.chip.type}
+          slug={member.chip.slug}
           name={member.chip.name}
+          native={member.native}
           image={member.image}
           detail={member.note ?? member.secondary}
         />
       ))}
-    </RowList>
+    </CardGrid>
   );
 }
 
@@ -122,6 +138,45 @@ function SourceRows(
   );
 }
 
+/** The property shown as a sum with the ones before it (ADR-091: absent, nothing shows). */
+const BOUNTY = 'bounty';
+
+/** The bounty of today in large, the ones before it beside, newest first. */
+function Bounty(
+  { view, property, locale }: {
+    readonly view: EntityView;
+    readonly property: PropertyView;
+    readonly locale: Locale;
+  },
+): ReactElement | null {
+  const [last, ...before] = property.entries.toReversed();
+  if (last === undefined) return null;
+  return (
+    <Section title={property.label}>
+      <div className='sum'>
+        <p>
+          <span className='v'>
+            <Value view={view} label={property.label} entry={last} locale={locale} />
+          </span>
+          {last.since === null
+            ? null
+            : <Dated locale={locale} keyName='since' chip={last.since} />}
+        </p>
+        {before.length === 0 ? null : (
+          <ol>
+            {before.map((entry, index) => (
+              <li key={`${entry.display}:${entry.since?.id ?? index}`}>
+                <Value view={view} label={property.label} entry={entry} locale={locale} />
+                {entry.since === null ? null : <Ref chip={entry.since} locale={locale} />}
+              </li>
+            ))}
+          </ol>
+        )}
+      </div>
+    </Section>
+  );
+}
+
 /** A value that changed over the story (a bounty, a status) gets its whole dated history as a table. */
 function History(
   { view, property, locale }: {
@@ -130,6 +185,7 @@ function History(
     readonly locale: Locale;
   },
 ): ReactElement {
+  if (property.id === BOUNTY) return <Bounty view={view} property={property} locale={locale} />;
   const ends = property.entries.some((entry) => entry.until !== null);
   return (
     <Section title={property.label}>
@@ -194,6 +250,31 @@ export function Overview(
     tabs.find((candidate) => candidate.id === id) ?? null;
   const template = view.template;
   const next = readNext(view.type, view.sequence, position);
+  const histories = view.properties.filter((property) => property.entries.length > 1);
+  const history = (property: PropertyView): ReactElement => (
+    <History key={property.id} view={view} property={property} locale={locale} />
+  );
+  const crews = template.kind === 'character'
+    ? template.crews.map((crew) => (
+      <Section
+        key={crew.crew.id}
+        title={crew.crew.name}
+        aside={
+          <p>
+            <Link href={hrefOf(crew.crew)}>{crew.role ?? crew.label}</Link>
+            {crew.until === null ? null : (
+              <>
+                {' '}
+                <Dated locale={locale} keyName='until' chip={crew.until} />
+              </>
+            )}
+          </p>
+        }
+      >
+        {crew.members.length === 0 ? null : <ThumbCards members={crew.members} />}
+      </Section>
+    ))
+    : null;
   return (
     <>
       {view.narrative === null ? null : (
@@ -216,7 +297,7 @@ export function Overview(
               />
             }
           >
-            <MemberRows members={template.members} locale={locale} limit={LIST_PREVIEW} />
+            <MemberCards members={template.members} locale={locale} limit={LIST_PREVIEW} />
           </Section>
         )
         : null}
@@ -234,7 +315,7 @@ export function Overview(
               />
             }
           >
-            <MemberRows members={template.users} locale={locale} limit={LIST_PREVIEW} />
+            <MemberCards members={template.users} locale={locale} limit={LIST_PREVIEW} />
           </Section>
         )
         : null}
@@ -299,13 +380,15 @@ export function Overview(
           key={group.type}
           title={tf(locale, 'labelled', { label: t(locale, 'cast'), value: group.typeLabel })}
         >
-          <ThumbRows members={group.items} />
+          <ThumbCards members={group.items} />
         </Section>
       ))}
 
-      {view.properties.filter((property) => property.entries.length > 1).map((property) => (
-        <History key={property.id} view={view} property={property} locale={locale} />
-      ))}
+      {histories.filter((property) => property.id === BOUNTY).map(history)}
+
+      {crews}
+
+      {histories.filter((property) => property.id !== BOUNTY).map(history)}
 
       {view.availability.length === 0 ? null : (
         <Section title={t(locale, 'availableOn')}>
@@ -345,28 +428,6 @@ export function Overview(
           </nav>
         )}
 
-      {template.kind === 'character'
-        ? template.crews.map((crew) => (
-          <Section
-            key={crew.crew.id}
-            title={crew.crew.name}
-            aside={
-              <p>
-                <Link href={hrefOf(crew.crew)}>{crew.role ?? crew.label}</Link>
-                {crew.until === null ? null : (
-                  <>
-                    {' '}
-                    <Dated locale={locale} keyName='until' chip={crew.until} />
-                  </>
-                )}
-              </p>
-            }
-          >
-            {crew.members.length === 0 ? null : <ThumbRows members={crew.members} />}
-          </Section>
-        ))
-        : null}
-
       {view.missingProperties.length === 0 ? null : (
         <div className='missing'>
           <p>{t(locale, 'missingLead')}</p>
@@ -403,14 +464,14 @@ export function TabBody({ view, locale, tab, cursor }: Props & {
         <>
           {current.length === 0 ? null : (
             <Section title={tab.label}>
-              <MemberRows members={current} locale={locale} />
+              <MemberCards members={current} locale={locale} />
             </Section>
           )}
           {former.length === 0
             ? null
             : (
               <Section title={t(locale, tab.id === 'members' ? 'formerMembers' : 'formerUsers')}>
-                <MemberRows members={former} locale={locale} />
+                <MemberCards members={former} locale={locale} />
               </Section>
             )}
         </>

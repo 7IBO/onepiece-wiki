@@ -4,7 +4,7 @@
  * Reads an official copy of the wiki and reports what it holds that we do
  * not, missing characters first (`docs/FANDOM_SYNC.md`). No network, no
  * write to `/data`. The copy stays out of the repository: it is
- * republished nowhere (ADR-107, ADR-149).
+ * republished nowhere (ADR-107, ADR-150).
  */
 import { join } from 'node:path';
 import { REPO_ROOT } from '../../../schema-engine/src/paths.ts';

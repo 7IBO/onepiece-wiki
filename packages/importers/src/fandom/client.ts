@@ -1,7 +1,7 @@
 /**
  * MediaWiki content-API client for onepiece.fandom.com (ADR-079).
  *
- * It asks the official copy of the wiki, never the site (ADR-149). It:
+ * It asks the official copy of the wiki, never the site (ADR-150). It:
  *
  *  - builds the request URLs and parses the response envelopes,
  *  - takes an injectable `fetchImpl` so tests run on fixtures with

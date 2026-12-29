@@ -6,7 +6,7 @@
 # dashboard's admin moderation queue (list, in-app diff, Approve /
 # Reject). Nothing merges without a human.
 #
-# STOPPED since ADR-149: Fandom's terms forbid robots, so the run fails.
+# STOPPED since ADR-150: Fandom's terms forbid robots, so the run fails.
 name: fandom-import
 on:
   workflow_dispatch:

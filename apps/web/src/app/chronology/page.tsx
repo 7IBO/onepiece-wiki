@@ -6,10 +6,12 @@ import {
   type ChronologyArcView,
   type ChronologyAxis,
 } from '../../../server/chronology';
+import { Hero } from '../../components/wiki/Hero';
 import { PosBar } from '../../components/wiki/PosBar';
 import { type Locale, t, tf } from '../../lib/chrome';
 import { barOf, markAt, percent, scaleMarks } from '../../lib/chronology-scale';
 import { spanPieces } from '../../lib/chronology-text';
+import { sectionGlyph } from '../../lib/featured';
 import { progressPicker } from '../../lib/nav';
 import { readReader } from '../../lib/reader';
 import { canonicalUrl, pageMetadata } from '../../lib/seo';
@@ -80,12 +82,9 @@ export default async function ChronologyPage({ searchParams }: Props): Promise<R
     : t(locale, axis === 'manga' ? 'chronoLeadManga' : 'chronoLeadAnime');
   return (
     <>
-      <header className='ahead chead'>
-        <div>
-          <h1 className='h1'>{t(locale, 'chronology')}</h1>
-          <p className='lead'>{lead}</p>
-          {axis === 'anime' ? <p className='note'>{t(locale, 'chronoAnimeOnly')}</p> : null}
-        </div>
+      <Hero hue={95} title={t(locale, 'chronology')} large={sectionGlyph('/chronology')}>
+        <p className='lead'>{lead}</p>
+        {axis === 'anime' ? <p className='lead'>{t(locale, 'chronoAnimeOnly')}</p> : null}
         {view.axes.length < 2 || view.sagas.length === 0
           ? null
           : (
@@ -103,7 +102,7 @@ export default async function ChronologyPage({ searchParams }: Props): Promise<R
               ))}
             </div>
           )}
-      </header>
+      </Hero>
 
       {reader.positioned && view.sagas.length > 0 ? null : (
         <PosBar

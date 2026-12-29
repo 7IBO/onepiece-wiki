@@ -1458,7 +1458,7 @@ _Text and structured data_
 3. **Primary sources win** wherever they cover the ground: the works
    themselves, official databooks, api-onepiece, TMDB. Fandom is used
    as a _checklist of what exists_ in preference to a corpus of record.
-4. _(Replaced by ADR-149.)_ **Extraction stays non-substantial and polite**: the 1 req/s rate
+4. _(Replaced by ADR-150.)_ **Extraction stays non-substantial and polite**: the 1 req/s rate
    limit in `FandomClient` is a licensing control, not just courtesy;
    crawls are bounded and resumable; we never mirror or republish a
    Fandom dump as-is.
@@ -8941,7 +8941,7 @@ is Thibault's to add (`IMAGES.md`).
 ## ADR-147: Fandom is followed by its own edits, and applied alone only to add
 
 **Date**: 2026-12-29 (settled by Claude, Thibault can reopen it; its
-reading of the API is stopped by ADR-149)
+reading of the API is stopped by ADR-150)
 
 **Context**: The daily sync has to tell what changed on Fandom without
 undoing human corrections, and decide what needs nobody. Comparing the
@@ -8973,7 +8973,7 @@ revision Fandom hides is said and not judged.
 ## ADR-148: The sync writes from `main` each time, and a page waits for its answers
 
 **Date**: 2026-12-29 (settled by Claude, Thibault can reopen it; its
-reading of the API is stopped by ADR-149)
+reading of the API is stopped by ADR-150)
 
 **Context**: `data-sync` has to write what it sorted (ADR-147) without
 losing a change: a run can fail, its pull request can stay open for
@@ -8999,7 +8999,48 @@ the workflow stops when it finds one. Queue items carry the names behind
 a translated value (`DATA_MODEL.md`). `fandom-sync.yml`, which only
 counted the pages behind, is removed. The schedule is a separate step.
 
-## ADR-149: Fandom is read from its official copy, never by a robot
+## ADR-149: A light site, one hue per page, and its sections in the header
+
+**Date**: 2026-12-29 (settled by Claude on the direction Thibault liked,
+he can reopen it)
+
+**Context**: Thibault found the site of ADR-141 « fade », « couleur
+neutre et "vide" », and asked for a « wiki moderne mais pas sombre et
+accueillant », with « couleurs adaptés a chaque page ». Three illustrated
+directions were refused (« bcp trop bizarre »); a plain light one, on
+Luffy's page, was liked (« page luffy en tout cas est très bien »). Most
+pages have no image, and the import to come adds thousands of them.
+
+**Options**:
+
+- A: keep the dark theme and add images to it.
+- B: a light theme with one accent for the whole site.
+- C: a light theme where each page has its hue, at a fixed lightness and
+  strength.
+
+**Choice**: C. White page, ink text; a band, the cards and the box take
+the page's hue. A person, a crew or an organization draws its hue from
+its slug, among nine; any other page takes its type's. Yellow stays the
+reader's position, the main action and a bounty.
+
+**Rationale**: A keeps what he calls empty wherever an image is missing,
+which is most pages. B leaves a grid of a hundred cards in one colour. In
+C a card without an image is a full tile with the Japanese name drawn
+large, so the grid holds before the images come. Fixing the lightness
+keeps ink readable on every hue, and a test checks it on the whole wheel.
+The hue comes from the address, never from the data: it says nothing the
+reader has not reached.
+
+**Consequences**: replaces the look of ADR-141 (dark theme, Instrument
+Sans, « no colour per entity »), not its architecture. The rail is gone:
+five sections in the header, all of them in the menu and the footer, at
+every width.
+Titles are in Gabarito, text in Figtree (SIL OFL). Lists of the story's
+pages can be sorted by presence, arrival or name; presence counts the
+chapters up to the reader's position, never the whole story, and is not
+offered to a reader without one.
+
+## ADR-150: Fandom is read from its official copy, never by a robot
 
 **Date**: 2026-12-29 (settled by Claude, Thibault can reopen it)
 

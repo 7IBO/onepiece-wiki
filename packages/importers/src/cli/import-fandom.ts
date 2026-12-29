@@ -23,7 +23,7 @@
  * advances: chained bounded runs walk forward through a category
  * instead of re-fetching its first `limit` pages every time.
  *
- * STOPPED since ADR-149: it exits 1 at once.
+ * STOPPED since ADR-150: it exits 1 at once.
  */
 import { join } from 'node:path';
 import { REPO_ROOT } from '../../../schema-engine/src/paths.ts';

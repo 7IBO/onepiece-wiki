@@ -74,20 +74,20 @@ publication, a spend, a bulk deletion), still waits.
   `bun test`, `bun run format`, `bun run validate`; build:
   `bun run -F @onepiece-wiki/dashboard build`. The `toolchain` skill
   gives the full sequence before a push.
-- **Interface**: tokens in `apps/web/src/app/globals.css` (`@theme`), the
+- **Interface**: tokens in `apps/web/src/app/tokens.css` (`@theme`), the
   public site in `docs/WEB_APP.md`, taste and rejected directions in
   `docs/VISION.md`. UI in French and English (`web_locale` cookie); slugs
   and URLs in English.
 - **Jobs**: the Fandom pipeline, `docs/FANDOM_SYNC.md` and the
   `fandom-*.yml` and `data-sync.yml` workflows, started by hand, all
-  stopped since ADR-149 (no robot on Fandom).
+  stopped since ADR-150 (no robot on Fandom).
 - **Docs**: `docs/STATE.md` is read first by each thread; decisions are
   ADRs in `docs/DECISIONS.md`.
 
 ## Dated gaps to the shared rules (2026-12-10)
 
 - The Fandom sync was designed for a CI schedule, against the jobs rule;
-  nothing runs it since ADR-149.
+  nothing runs it since ADR-150.
 - Older docs (`docs/STATE.md`, `docs/DEPLOYMENT.md`, part of
   `docs/DESIGN_PLAN.md`) and older commits are in French; new ones are in
   English.

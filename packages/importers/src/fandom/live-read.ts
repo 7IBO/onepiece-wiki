@@ -1,6 +1,6 @@
 /**
  * Fandom's terms (14/10/2025) forbid any robot on its site or its API
- * without written permission (ADR-149), so no request leaves by default.
+ * without written permission (ADR-150), so no request leaves by default.
  */
 export class LiveReadRefused extends Error {
   constructor() {
