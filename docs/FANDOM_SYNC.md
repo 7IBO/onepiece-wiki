@@ -119,11 +119,21 @@ The sea of a place (`region`) carries no chapter either, so it never names
 a half of the Grand Line the reader has not heard of: a page open before
 433 (New World) or 594 (Paradise) says `grand_line`.
 
-The French name of a place is the title of its page on the French wiki, as
-the English page links it (`[[fr:…]]`, in the official copy). Seven are
-corrected by hand (a disambiguator, a missing word, a misspelling). A title
-that names another place, describes it, or is not French is left out, and a
-page with no link has no French name: none is made up.
+The French name of a page is the title of its page on the French wiki, as
+the English page links it (`[[fr:…]]`, in the official copy): places, arcs,
+sagas, crews, organizations, ships, weapons, fruits and characters. It is
+written only where it differs from the English one (places keep both), with
+some corrected by hand (a disambiguator, a missing word, a misspelling) and
+"L'Équipage" shortened to "Équipage". A title that names another thing,
+describes it, or is not French is left out, and a page with no link has no
+French name: none is made up, but for a few plain translations of a name
+the English page has ("Barbe Noire", the final saga).
+
+A French title can tell a character's true name sooner than the dated
+English one: "Alber" for King, "Mikita" for Miss Valentine, "Saint Nerona
+Imu" for Imu. Such a title is never copied. A name goes on the value it
+translates, so it opens at that value's chapter: Corazon stays Corazon until
+763, then "Don Quichotte Rossinante".
 
 ## The loop
 

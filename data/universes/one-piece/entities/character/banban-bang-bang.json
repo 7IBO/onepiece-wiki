@@ -10,6 +10,11 @@
         "value_key": "character.banban-bang-bang.name.common",
         "name_type": "common",
         "since": "anime-episode:319"
+      },
+      {
+        "value_key": "character.banban-bang-bang.name.bang-bang",
+        "name_type": "alias",
+        "since": "anime-episode:319"
       }
     ],
     "status": [

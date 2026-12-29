@@ -219,7 +219,7 @@ export function parseBirthday(value: string): string | null {
  * d'editeurs a maintenir.
  */
 export function stripEditionMarker(line: string): string {
-  return line.replace(/\s*\([^()]*\)\s*;?\s*$/, '').replace(/\s*;\s*$/, '').trim();
+  return line.replace(/\s*\([^()]*\)\s*[;,]?\s*$/, '').replace(/\s*;\s*$/, '').trim();
 }
 
 /**
@@ -344,7 +344,7 @@ export function mapCharacter(
   // le nom canonique n'apporte rien et est ecartee — ce qui couvre le
   // cas ordinaire, ou `ename` repete simplement le titre de page.
   for (const variantRaw of variantRaws) {
-    const variant = cleanValue(variantRaw);
+    const variant = stripEditionMarker(cleanValue(variantRaw));
     const variantSlug = slugify(variant);
     if (variant === '' || variantSlug === '' || variantSlug === slug) continue;
     const key = `character.${slug}.name.${variantSlug}`;

@@ -287,15 +287,15 @@ describe("`ename` multi-ligne : la mention d'edition n'est pas le nom", () => {
     expect(result!.entity.id).toBe('character:belle-mere');
   });
 
-  it("garde CHAQUE orthographe d'edition comme alias, telle quelle", () => {
+  it("garde CHAQUE orthographe d'edition comme alias, sans la mention d'edition", () => {
     const result = mapCharacter(page('Bell-mère', BELL_MERE));
     const names = result!.entity.properties['name'] as { name_type: string; value_key: string; }[];
     expect(names[0]).toMatchObject({ name_type: 'common' });
     const values = names
       .filter((n) => n.name_type === 'alias')
       .map((a) => result!.translations['en']?.[a.value_key]);
-    expect(values).toContain('Bellemere (Funimation);');
-    expect(values).toContain('Bell-mère (OPCG)');
+    expect(values).toContain('Bellemere');
+    expect(values).toContain('Bell-mère');
   });
 
   it('retire la parenthese du SLUG meme sur une seule ligne', () => {
