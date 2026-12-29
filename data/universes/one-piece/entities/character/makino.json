@@ -1,0 +1,43 @@
+{
+  "id": "character:makino",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "makino",
+  "canonical_name_key": "character.makino.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.makino.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:1"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:1"
+      }
+    ],
+    "height": [
+      {
+        "value": 166,
+        "source": "databook-card:0022"
+      }
+    ],
+    "birthday": {
+      "value": "02-23"
+    },
+    "blood_type": {
+      "value": "S"
+    }
+  },
+  "relations": [
+    {
+      "type": "resides-in",
+      "target": "location:foosha-village",
+      "qualifiers": {
+        "since": "manga-chapter:1"
+      }
+    }
+  ]
+}

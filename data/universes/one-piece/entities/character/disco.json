@@ -1,0 +1,32 @@
+{
+  "id": "character:disco",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "disco",
+  "canonical_name_key": "character.disco.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.disco.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:500"
+      }
+    ],
+    "epithet": [
+      {
+        "value_key": "character.disco.epithet.walking-super-bazaar",
+        "since": "manga-chapter:501"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:500"
+      }
+    ],
+    "birthday": {
+      "value": "06-12"
+    }
+  },
+  "relations": []
+}

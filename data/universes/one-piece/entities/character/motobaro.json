@@ -1,0 +1,34 @@
+{
+  "id": "character:motobaro",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "motobaro",
+  "canonical_name_key": "character.motobaro.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.motobaro.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:494"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:494"
+      }
+    ],
+    "birthday": {
+      "value": "08-19"
+    }
+  },
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "organization:flying-fish-riders",
+      "qualifiers": {
+        "since": "manga-chapter:494"
+      }
+    }
+  ]
+}

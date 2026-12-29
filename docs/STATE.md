@@ -15,7 +15,17 @@ this file is the current status + the open threads.
 > consciemment, pas à les interdire. Casser + migrer le corpus d'un
 > coup est le mode normal.
 
-**Last updated**: 2026-12-29 (une révélation ne se devine plus avant l'heure)
+**Last updated**: 2026-12-30 (encore 118 personnages)
+
+## 2026-12-30 : encore 118 personnages
+
+- Fisher Tiger, Hiriluk, Tom, Nico Olvia, Makino, Woop Slap, Kalgara, Gaimon,
+  les Séraphins, les vice-amiraux du Buster Call : même méthode, chacun ouvert
+  au chapitre qui donne son nom. Le wiki compte 891 personnages.
+- Une identité cachée le reste : le gardien du pont est Gyukimaru jusqu'au
+  953, et le noble Mjosgard ne dit pas sa famille avant le 907.
+- Les primes du Cross Guild sur les vice-amiraux n'ont pas de chapitre dans
+  la copie : laissées de côté.
 
 ## 2026-12-30 : les autres fiches prennent leur nom français
 

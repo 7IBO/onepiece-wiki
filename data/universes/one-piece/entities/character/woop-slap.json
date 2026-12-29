@@ -1,0 +1,34 @@
+{
+  "id": "character:woop-slap",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "woop-slap",
+  "canonical_name_key": "character.woop-slap.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.woop-slap.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:1"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:1"
+      }
+    ],
+    "birthday": {
+      "value": "02-28"
+    }
+  },
+  "relations": [
+    {
+      "type": "resides-in",
+      "target": "location:foosha-village",
+      "qualifiers": {
+        "since": "manga-chapter:1"
+      }
+    }
+  ]
+}

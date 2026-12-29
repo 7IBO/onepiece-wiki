@@ -1,0 +1,57 @@
+{
+  "id": "character:fisher-tiger",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "fisher-tiger",
+  "canonical_name_key": "character.fisher-tiger.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.fisher-tiger.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:521"
+      }
+    ],
+    "epithet": [
+      {
+        "value_key": "character.fisher-tiger.epithet.the-adventurer",
+        "since": "manga-chapter:521"
+      }
+    ],
+    "status": [
+      {
+        "value": "dead",
+        "since": "manga-chapter:521"
+      }
+    ],
+    "bounty": [
+      {
+        "value": 230000000,
+        "since": "manga-chapter:622"
+      }
+    ],
+    "height": [
+      {
+        "value": 520,
+        "source": "databook-card:0742"
+      }
+    ],
+    "birthday": {
+      "value": "11-05"
+    },
+    "blood_type": {
+      "value": "S"
+    }
+  },
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "crew:sun-pirates",
+      "qualifiers": {
+        "since": "manga-chapter:620",
+        "until": "manga-chapter:620",
+        "loyalty_status": "former_member"
+      }
+    }
+  ]
+}

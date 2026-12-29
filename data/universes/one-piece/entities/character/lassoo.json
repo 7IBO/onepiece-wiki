@@ -1,0 +1,42 @@
+{
+  "id": "character:lassoo",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "lassoo",
+  "canonical_name_key": "character.lassoo.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.lassoo.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:184"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:184"
+      }
+    ],
+    "birthday": {
+      "value": "01-04"
+    }
+  },
+  "relations": [
+    {
+      "type": "ate-fruit",
+      "target": "devil-fruit:inu-inu-no-mi-model-dachshund",
+      "qualifiers": {
+        "since": "manga-chapter:184"
+      }
+    },
+    {
+      "type": "member-of",
+      "target": "organization:baroque-works",
+      "qualifiers": {
+        "since": "manga-chapter:184",
+        "until": "manga-chapter:211"
+      }
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "id": "character:smiley",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "smiley",
+  "canonical_name_key": "character.smiley.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.smiley.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:673"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:673"
+      },
+      {
+        "value": "dead",
+        "since": "manga-chapter:676"
+      }
+    ],
+    "birthday": {
+      "value": "07-18"
+    }
+  },
+  "relations": [
+    {
+      "type": "ate-fruit",
+      "target": "devil-fruit:sara-sara-no-mi-model-axolotl",
+      "qualifiers": {
+        "since": "manga-chapter:673"
+      }
+    }
+  ]
+}

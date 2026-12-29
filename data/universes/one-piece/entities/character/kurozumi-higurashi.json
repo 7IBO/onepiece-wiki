@@ -1,0 +1,54 @@
+{
+  "id": "character:kurozumi-higurashi",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "kurozumi-higurashi",
+  "canonical_name_key": "character.kurozumi-higurashi.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.kurozumi-higurashi.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:969"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:969"
+      },
+      {
+        "value": "dead",
+        "since": "manga-chapter:972"
+      }
+    ],
+    "height": [
+      {
+        "value": 193,
+        "source": "databook-card:1513"
+      }
+    ],
+    "birthday": {
+      "value": "08-19"
+    },
+    "blood_type": {
+      "value": "F"
+    }
+  },
+  "relations": [
+    {
+      "type": "ate-fruit",
+      "target": "devil-fruit:mane-mane-no-mi",
+      "qualifiers": {
+        "since": "manga-chapter:970"
+      }
+    },
+    {
+      "type": "member-of",
+      "target": "organization:kurozumi-family",
+      "qualifiers": {
+        "since": "manga-chapter:969"
+      }
+    }
+  ]
+}

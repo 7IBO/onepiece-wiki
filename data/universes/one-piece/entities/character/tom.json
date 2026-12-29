@@ -1,0 +1,47 @@
+{
+  "id": "character:tom",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "tom",
+  "canonical_name_key": "character.tom.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.tom.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:346"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:346"
+      },
+      {
+        "value": "dead",
+        "since": "manga-chapter:358"
+      }
+    ],
+    "height": [
+      {
+        "value": 296,
+        "source": "databook-card:0389"
+      }
+    ],
+    "birthday": {
+      "value": "03-16"
+    },
+    "blood_type": {
+      "value": "F"
+    }
+  },
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "organization:tom-s-workers",
+      "qualifiers": {
+        "since": "manga-chapter:346"
+      }
+    }
+  ]
+}

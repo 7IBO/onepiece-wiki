@@ -1,0 +1,38 @@
+{
+  "id": "character:gazelleman",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "gazelleman",
+  "canonical_name_key": "character.gazelleman.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.gazelleman.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:914"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:914"
+      }
+    ]
+  },
+  "relations": [
+    {
+      "type": "ate-fruit",
+      "target": "devil-fruit:smile",
+      "qualifiers": {
+        "since": "manga-chapter:914"
+      }
+    },
+    {
+      "type": "member-of",
+      "target": "crew:beasts-pirates",
+      "qualifiers": {
+        "since": "manga-chapter:914"
+      }
+    }
+  ]
+}

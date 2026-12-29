@@ -1,0 +1,31 @@
+{
+  "id": "character:stainless",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "stainless",
+  "canonical_name_key": "character.stainless.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.stainless.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:956"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:956"
+      }
+    ]
+  },
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "organization:marines",
+      "qualifiers": {
+        "since": "manga-chapter:956"
+      }
+    }
+  ]
+}

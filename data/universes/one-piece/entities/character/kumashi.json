@@ -1,0 +1,35 @@
+{
+  "id": "character:kumashi",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "kumashi",
+  "canonical_name_key": "character.kumashi.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.kumashi.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:454"
+      }
+    ],
+    "status": [
+      {
+        "value": "dead",
+        "since": "manga-chapter:454"
+      }
+    ],
+    "birthday": {
+      "value": "09-04"
+    }
+  },
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "crew:thriller-bark-pirates",
+      "qualifiers": {
+        "since": "manga-chapter:455",
+        "until": "manga-chapter:483"
+      }
+    }
+  ]
+}

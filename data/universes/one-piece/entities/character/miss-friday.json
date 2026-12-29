@@ -1,0 +1,35 @@
+{
+  "id": "character:miss-friday",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "miss-friday",
+  "canonical_name_key": "character.miss-friday.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.miss-friday.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:105"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:105"
+      }
+    ],
+    "birthday": {
+      "value": "01-21"
+    }
+  },
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "organization:baroque-works",
+      "qualifiers": {
+        "since": "manga-chapter:107",
+        "until": "manga-chapter:211"
+      }
+    }
+  ]
+}

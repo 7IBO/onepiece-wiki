@@ -1,0 +1,37 @@
+{
+  "id": "character:randolph",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "randolph",
+  "canonical_name_key": "character.randolph.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.randolph.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:832"
+      }
+    ],
+    "epithet": [
+      {
+        "value_key": "character.randolph.epithet.crane-rider",
+        "since": "manga-chapter:832"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:832"
+      }
+    ]
+  },
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "crew:big-mom-pirates",
+      "qualifiers": {
+        "since": "manga-chapter:832"
+      }
+    }
+  ]
+}

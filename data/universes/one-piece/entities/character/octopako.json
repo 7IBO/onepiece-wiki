@@ -1,0 +1,26 @@
+{
+  "id": "character:octopako",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "octopako",
+  "canonical_name_key": "character.octopako.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.octopako.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:203"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:203"
+      }
+    ],
+    "birthday": {
+      "value": "08-05"
+    }
+  },
+  "relations": []
+}

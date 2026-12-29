@@ -1,0 +1,30 @@
+{
+  "id": "character:maha",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "maha",
+  "canonical_name_key": "character.maha.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.maha.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:1055"
+      }
+    ],
+    "status": [
+      {
+        "value": "unknown"
+      }
+    ]
+  },
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "organization:cp0",
+      "qualifiers": {
+        "since": "manga-chapter:1055"
+      }
+    }
+  ]
+}

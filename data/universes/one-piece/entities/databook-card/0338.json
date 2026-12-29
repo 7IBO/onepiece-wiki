@@ -1,0 +1,12 @@
+{
+  "id": "databook-card:0338",
+  "type": "databook-card",
+  "schema_version": 1,
+  "slug": "0338",
+  "properties": {
+    "card_number": {
+      "value": "0338"
+    }
+  },
+  "relations": []
+}

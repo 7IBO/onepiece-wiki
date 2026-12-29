@@ -1,0 +1,58 @@
+{
+  "id": "character:ginny",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "ginny",
+  "canonical_name_key": "character.ginny.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.ginny.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:1095"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:1095"
+      },
+      {
+        "value": "dead",
+        "since": "manga-chapter:1098"
+      }
+    ],
+    "height": [
+      {
+        "value": 174,
+        "source": "databook-card:1792"
+      }
+    ],
+    "birthday": {
+      "value": "10-21"
+    },
+    "blood_type": {
+      "value": "F"
+    }
+  },
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "organization:freedom-fighters",
+      "qualifiers": {
+        "since": "manga-chapter:1097",
+        "until": "manga-chapter:1097",
+        "loyalty_status": "former_member"
+      }
+    },
+    {
+      "type": "member-of",
+      "target": "organization:revolutionary-army",
+      "qualifiers": {
+        "since": "manga-chapter:1097",
+        "until": "manga-chapter:1097",
+        "loyalty_status": "former_member"
+      }
+    }
+  ]
+}

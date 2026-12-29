@@ -1,0 +1,26 @@
+{
+  "id": "character:domino",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "domino",
+  "canonical_name_key": "character.domino.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.domino.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:526"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:526"
+      }
+    ],
+    "birthday": {
+      "value": "10-30"
+    }
+  },
+  "relations": []
+}

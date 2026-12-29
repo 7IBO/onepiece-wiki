@@ -1,0 +1,30 @@
+{
+  "id": "character:lily",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "lily",
+  "canonical_name_key": "character.lily.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.lily.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:223"
+      }
+    ],
+    "status": [
+      {
+        "value": "unknown"
+      }
+    ]
+  },
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "crew:bellamy-pirates",
+      "qualifiers": {
+        "since": "manga-chapter:223"
+      }
+    }
+  ]
+}

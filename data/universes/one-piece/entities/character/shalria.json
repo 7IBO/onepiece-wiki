@@ -1,0 +1,57 @@
+{
+  "id": "character:shalria",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "shalria",
+  "canonical_name_key": "character.shalria.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.shalria.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:500"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:500"
+      }
+    ],
+    "height": [
+      {
+        "value": 178,
+        "source": "databook-card:0504"
+      }
+    ],
+    "birthday": {
+      "value": "03-29"
+    },
+    "blood_type": {
+      "value": "XF"
+    }
+  },
+  "relations": [
+    {
+      "type": "resides-in",
+      "target": "location:mary-geoise",
+      "qualifiers": {
+        "since": "manga-chapter:500"
+      }
+    },
+    {
+      "type": "member-of",
+      "target": "organization:rosward-family",
+      "qualifiers": {
+        "since": "manga-chapter:660"
+      }
+    },
+    {
+      "type": "member-of",
+      "target": "organization:world-nobles",
+      "qualifiers": {
+        "since": "manga-chapter:500"
+      }
+    }
+  ]
+}

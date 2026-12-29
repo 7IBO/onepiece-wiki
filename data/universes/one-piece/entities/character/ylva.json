@@ -1,0 +1,37 @@
+{
+  "id": "character:ylva",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "ylva",
+  "canonical_name_key": "character.ylva.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.ylva.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:1142"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:1142"
+      }
+    ],
+    "age": [
+      {
+        "value": 21,
+        "source": "sbs:volume-115"
+      }
+    ]
+  },
+  "relations": [
+    {
+      "type": "resides-in",
+      "target": "location:elbaph",
+      "qualifiers": {
+        "since": "manga-chapter:1142"
+      }
+    }
+  ]
+}

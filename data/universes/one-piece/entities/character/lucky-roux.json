@@ -1,0 +1,43 @@
+{
+  "id": "character:lucky-roux",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "lucky-roux",
+  "canonical_name_key": "character.lucky-roux.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.lucky-roux.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:1"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:1"
+      }
+    ],
+    "height": [
+      {
+        "value": 241,
+        "source": "databook-card:0018"
+      }
+    ],
+    "birthday": {
+      "value": "07-06"
+    },
+    "blood_type": {
+      "value": "F"
+    }
+  },
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "crew:red-hair-pirates",
+      "qualifiers": {
+        "since": "manga-chapter:1"
+      }
+    }
+  ]
+}

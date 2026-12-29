@@ -1,0 +1,52 @@
+{
+  "id": "character:gyukimaru",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "gyukimaru",
+  "canonical_name_key": "character.gyukimaru.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.gyukimaru.name.gyukimaru",
+        "name_type": "alias",
+        "since": "manga-chapter:937"
+      },
+      {
+        "value_key": "character.gyukimaru.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:953"
+      }
+    ],
+    "epithet": [
+      {
+        "value_key": "character.gyukimaru.epithet.gyukimaru-on-oihagi-bridge",
+        "since": "manga-chapter:938"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:937"
+      }
+    ],
+    "age": [
+      {
+        "value": 69,
+        "source": "databook-card:1368"
+      }
+    ],
+    "height": [
+      {
+        "value": 428,
+        "source": "databook-card:1368"
+      }
+    ],
+    "birthday": {
+      "value": "11-19"
+    },
+    "blood_type": {
+      "value": "X"
+    }
+  },
+  "relations": []
+}

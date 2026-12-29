@@ -1,0 +1,49 @@
+{
+  "id": "character:stansen",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "stansen",
+  "canonical_name_key": "character.stansen.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.stansen.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:897"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:897"
+      }
+    ],
+    "height": [
+      {
+        "value": 1950,
+        "source": "sbs:volume-112"
+      }
+    ],
+    "birthday": {
+      "value": "05-27"
+    }
+  },
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "organization:buggy-s-delivery",
+      "qualifiers": {
+        "since": "manga-chapter:897",
+        "until": "manga-chapter:897",
+        "loyalty_status": "former_member"
+      }
+    },
+    {
+      "type": "member-of",
+      "target": "crew:new-giant-warrior-pirates",
+      "qualifiers": {
+        "since": "manga-chapter:897"
+      }
+    }
+  ]
+}

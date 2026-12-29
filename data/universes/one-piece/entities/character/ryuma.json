@@ -1,0 +1,38 @@
+{
+  "id": "character:ryuma",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "ryuma",
+  "canonical_name_key": "character.ryuma.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.ryuma.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:450"
+      }
+    ],
+    "status": [
+      {
+        "value": "dead",
+        "since": "manga-chapter:450"
+      }
+    ],
+    "height": [
+      {
+        "value": 179,
+        "source": "databook-card:0475"
+      }
+    ]
+  },
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "crew:thriller-bark-pirates",
+      "qualifiers": {
+        "since": "manga-chapter:455",
+        "until": "manga-chapter:483"
+      }
+    }
+  ]
+}
