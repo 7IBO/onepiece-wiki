@@ -1170,10 +1170,13 @@ replaces the older. Each item has:
 - a `kind`, the `current` and `proposed` values, the `since` it is about
   (for a merge, `proposed` is the other entity's id; for a recent spoiler
   or an unreleased unit, `since` may name a unit not imported yet);
+- for a translated value, the `texts` behind its key before and after, by
+  language: a title corrected in one language keeps its key;
 - its `evidence`: for each external source, the `url`, the `revision`
   read, what the source `says` as a value of ours, and `read_at`.
 
-No words of a source are kept (ADR-107): evidence points at the page,
+No words of a source are kept (ADR-107) but the names `texts` holds, which
+are facts: evidence points at the page,
 it never quotes it, and `says` must be a value of the item's property. A comparison source gives its page alone, without
 `says`, and an item that only a comparison source supports proposes no
 value: it tells the human where to look.

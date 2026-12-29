@@ -16,6 +16,7 @@ import type { NumberedRule } from './rules.ts';
 
 export type NewUnit = {
   readonly page: string;
+  readonly pageId: number;
   readonly revision: number;
   readonly emit: MapperEmit;
   readonly verdict: Verdict;
@@ -87,7 +88,7 @@ async function nextOf(input: SyncInput, rule: NumberedRule): Promise<NewUnit[]> 
       translations: withoutPlaceholders(mapped.translations),
     };
     const verdict = judge(emit, rule, input.now.slice(0, 10));
-    out.push({ page: title, revision: page.revId, emit, verdict });
+    out.push({ page: title, pageId: page.pageId, revision: page.revId, emit, verdict });
   }
   return out;
 }

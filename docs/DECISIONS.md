@@ -8969,6 +8969,34 @@ accepted proposals a rule, and not by a change of code.
 applying it, and its schedule, are separate steps (`FANDOM_SYNC.md`). A
 revision Fandom hides is said and not judged.
 
+## ADR-148: The sync writes from `main` each time, and a page waits for its answers
+
+**Date**: 2026-12-29 (settled by Claude, Thibault can reopen it)
+
+**Context**: `data-sync` has to write what it sorted (ADR-147) without
+losing a change: a run can fail, its pull request can stay open for
+weeks, and a proposal can wait longer still.
+
+**Options**:
+
+- A: read the feed since the last finished run, kept in a state file, and
+  add commits to the open branch.
+- B: read every page whose revision is past the ledger's, start from
+  `main` at each run, and replace the branch.
+
+**Choice**: B. The ledger moves on for a page only when nothing of it
+waits for a human.
+
+**Rationale**: A has two states to keep true, the date and the branch, and
+loses a day when either is wrong. B has one, the ledger on `main`. It
+costs 80 calls a run and reads the waiting pages again, a few minutes, and
+the queue follows the page: what Fandom took back stops waiting.
+
+**Consequences**: a commit made by hand on `import/data-sync` would be lost, so
+the workflow stops when it finds one. Queue items carry the names behind
+a translated value (`DATA_MODEL.md`). `fandom-sync.yml`, which only
+counted the pages behind, is removed. The schedule is a separate step.
+
 ## Template for new entries
 
 ```

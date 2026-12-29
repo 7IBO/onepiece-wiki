@@ -22,9 +22,8 @@ here.
     whatever label the pull request carries.
 - **The R2 bucket** (images, `docs/IMAGES.md`): it is production storage.
   `bun run setup:r2-cors`, a bulk upload or a deletion there waits.
-- **Turning on a scheduled workflow**: `fandom-sync.yml` keeps its
-  `schedule:` commented out; enabling it writes to the repository on its
-  own.
+- **Turning on a scheduled workflow**: `data-sync.yml` is started by
+  hand; a schedule would make it write to the repository on its own.
 - **The board of a new page or a new design direction**, approved before
   it is coded (`docs/VISION.md`, `docs/DESIGN_PLAN.md`).
 
@@ -80,7 +79,7 @@ publication, a spend, a bulk deletion), still waits.
   `docs/VISION.md`. UI in French and English (`web_locale` cookie); slugs
   and URLs in English.
 - **Jobs**: the Fandom pipeline, `docs/FANDOM_SYNC.md` and the
-  `fandom-*.yml` workflows, started by hand.
+  `fandom-*.yml` and `data-sync.yml` workflows, started by hand.
 - **Docs**: `docs/STATE.md` is read first by each thread; decisions are
   ADRs in `docs/DECISIONS.md`.
 

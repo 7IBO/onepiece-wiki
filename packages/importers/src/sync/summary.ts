@@ -1,5 +1,6 @@
 /** The plan of a sync run, as a person reads it. */
 import type { ReviewSubject } from '@onepiece-wiki/schemas';
+import type { SyncWrites } from './apply.ts';
 import type { Level } from './classify.ts';
 import type { SyncChange, SyncPlan } from './plan.ts';
 
@@ -18,7 +19,8 @@ function shown(value: unknown, text: string | undefined): string {
 }
 
 function line(change: SyncChange, unread: ReadonlySet<string>): string {
-  const { item, texts, emit } = change;
+  const { item, emit } = change;
+  const { texts } = item;
   const locale = change.locale ?? 'en';
   const why = change.rule ?? item.kind;
   if (emit !== undefined) return `  ${change.entity} [${why}] new page "${change.page}"`;
@@ -39,6 +41,40 @@ function line(change: SyncChange, unread: ReadonlySet<string>): string {
     : `, and the page no longer shows ${change.left.map((v) => JSON.stringify(v)).join(', ')}`;
   return `  ${change.entity} [${why}] ${about(item.subject)}${inLocale}: `
     + `${before} -> ${after}${at}${left}`;
+}
+
+/** GitHub refuses a pull request text over 65,536 characters. */
+const MAX_BLOCK = 60_000;
+
+/** The plan and what was written, as the data pull request's text. The
+ *  wiki's words stay in a code block, where they can mention no one. */
+export function renderPullRequest(plan: SyncPlan, writes: SyncWrites): string {
+  const held = writes.held.map((h) => `  ${h.entity}: ${h.why}`);
+  const unread = plan.unread.map((u) => `  ${u.entity}: ${u.note}`);
+  const block = [
+    renderPlan(plan),
+    '',
+    `NOT WRITTEN (${held.length})`,
+    ...held,
+    '',
+    `NEW VALUES NO MAPPER COULD READ (${unread.length})`,
+    ...unread,
+  ].join('\n');
+  return [
+    'What Fandom changed on the pages we follow, compared with what we imported.',
+    '',
+    `- Applied alone: ${writes.applied}.`,
+    `- In the review queue: ${writes.queued}. Merging this pull request accepts none of them.`,
+    `- Not written this time, and read again by the next run: ${writes.held.length}.`,
+    '',
+    'Each run starts again from `main` and replaces this branch: put no commit of yours on it.',
+    'The levels are explained in `docs/FANDOM_SYNC.md`.',
+    '',
+    '```text',
+    block.replaceAll('```', "'''").slice(0, MAX_BLOCK),
+    '```',
+    '',
+  ].join('\n');
 }
 
 export function renderPlan(plan: SyncPlan): string {

@@ -5,7 +5,7 @@
  * None of them is read by the public site.
  */
 import { z } from 'zod';
-import { EntityId, IsoDate, Slug, SourceRef } from './primitives.ts';
+import { DataLocale, EntityId, IsoDate, Slug, SourceRef } from './primitives.ts';
 
 /** Where a source's pages start. Fandom's English and French wikis share
  *  one host, so a source is told by the start of its URLs, not its host. */
@@ -194,6 +194,15 @@ export const Evidence = z
   .strict();
 export type Evidence = z.infer<typeof Evidence>;
 
+const NamesByLocale = z.record(DataLocale, z.string().min(1));
+
+/** The names behind the translation keys of `current` and `proposed`: a
+ *  title corrected in one language keeps its key, so the key alone would
+ *  not say what changed. */
+const ItemTexts = z
+  .object({ current: NamesByLocale.optional(), proposed: NamesByLocale.optional() })
+  .strict();
+
 export const QueueItem = z
   .object({
     subject: ReviewSubject,
@@ -202,6 +211,7 @@ export const QueueItem = z
     current: JsonValue.optional(),
     proposed: JsonValue.optional(),
     since: SourceRef.optional(),
+    texts: ItemTexts.optional(),
     evidence: z.array(Evidence),
     created_at: z.string().datetime(),
   })

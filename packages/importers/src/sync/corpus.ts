@@ -56,3 +56,18 @@ export function corpusOnDisk(
     },
   };
 }
+
+/** Entities as their files hold them. The loaded ones went through the
+ *  schemas, which reorder keys and drop fields they do not know. */
+export async function entityFiles(
+  entities: ReadonlyMap<string, LoadedEntity>,
+  ids: readonly string[],
+): Promise<ReadonlyMap<string, DecidableEntity>> {
+  const files = new Map<string, DecidableEntity>();
+  for (const id of new Set(ids)) {
+    const path = entities.get(id)?.path;
+    // eslint-disable-next-line no-await-in-loop
+    if (path !== undefined) files.set(id, await Bun.file(path).json());
+  }
+  return files;
+}

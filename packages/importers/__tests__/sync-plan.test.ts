@@ -100,6 +100,7 @@ async function plan(
     latest?: number;
     page?: string;
     neverImported?: boolean;
+    scope?: 'period' | 'behind';
   } = {},
 ): Promise<SyncPlan> {
   const registry: FandomRegistry = {
@@ -133,6 +134,7 @@ async function plan(
       applied: [{ rule: 'higher-cited-value', entity_type: 'character', property: 'bounty' }],
     },
     source: 'fandom-en',
+    scope: options.scope ?? 'period',
     since: '2026-12-28T00:00:00.000Z',
     now: '2026-12-29T00:00:00.000Z',
   });
@@ -161,6 +163,34 @@ describe('planSync', () => {
       },
     });
     expect(renderPlan(result)).toContain('APPLIED (1)');
+  });
+
+  it('finds a page left behind that the feed no longer names', async () => {
+    const pages = { Kuro: [[10, kuro(OLD)], [12, kuro(`${OLD}<br>${NEW}`)]] } as const;
+    const late = await plan({ pages, changed: [] }, { scope: 'behind' });
+    expect(late.changes.map((c) => c.item.proposed)).toEqual([20_000_000]);
+    expect(late.judged).toEqual([
+      { entity: 'character:kuro', page: 'Kuro', pageId: 1, revision: 12 },
+    ]);
+    const same = await plan({ pages: { Kuro: [[10, kuro(OLD)]] }, changed: [] }, {
+      scope: 'behind',
+    });
+    expect(same.counts.pages_followed).toBe(0);
+    const never = await plan({ pages: { Kuro: [[10, kuro(NEW)]] }, changed: [] }, {
+      scope: 'behind',
+      neverImported: true,
+    });
+    expect(never.changes.map((c) => c.level)).not.toContain('applied');
+    expect(never.changes.map((c) => c.item.proposed)).toContain(20_000_000);
+    // Its box moved, and the ledger has no revision for a template.
+    const box = await plan({
+      pages: {
+        Kuro: [[10, '{{Kuro Tabs Top}}']],
+        'Template:Kuro Tabs Top': [[20, kuro(OLD)], [21, kuro(`${OLD}<br>${NEW}`)]],
+      },
+      changed: [{ title: 'Template:Kuro Tabs Top', pageid: 2, old_revid: 20 }],
+    }, { scope: 'behind' });
+    expect(box.changes.map((c) => c.item.proposed)).toEqual([20_000_000]);
   });
 
   it('leaves out what a human already settled', async () => {
@@ -344,7 +374,15 @@ describe('the feed and the flags', () => {
 
   it('reads a day by default and refuses what the feed no longer holds', () => {
     const now = new Date('2026-12-29T00:00:00Z');
-    expect(parseSyncArgs([], now)).toEqual({ since: new Date('2026-12-28T00:00:00Z'), out: null });
+    expect(parseSyncArgs([], now)).toEqual({
+      scope: 'period',
+      write: false,
+      since: new Date('2026-12-28T00:00:00Z'),
+      out: null,
+    });
+    expect(parseSyncArgs(['--write'], now)).toMatchObject({ scope: 'behind', write: true });
+    expect(parseSyncArgs(['--behind', '--out', '/x'], now))
+      .toMatchObject({ scope: 'behind', write: false, out: '/x' });
     expect(parseSyncArgs(['--days', '7', '--out', '/x'], now).out).toBe('/x');
     for (
       const bad of [
@@ -355,6 +393,7 @@ describe('the feed and the flags', () => {
         ['--since', '2027-01-01'],
         ['--days', '1', '--since', '2026-12-01'],
         ['--write', 'yes'],
+        ['--write', '--days', '1'],
         ['--out'],
       ]
     ) expect(() => parseSyncArgs(bad, now)).toThrow();

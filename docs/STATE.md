@@ -15,14 +15,22 @@ this file is the current status + the open threads.
 > consciemment, pas à les interdire. Casser + migrer le corpus d'un
 > coup est le mode normal.
 
-**Last updated**: 2026-12-29 (le suivi de Fandom, à blanc)
+**Last updated**: 2026-12-29 (le suivi de Fandom écrit, à la main)
+
+## 2026-12-29 : le suivi de Fandom écrit, à la main
+
+- Le workflow `data-sync` remplace `fandom-sync` : lancé à la main, il lit
+  toutes les pages en retard sur Fandom, applique ce qui peut l'être seul,
+  met le reste dans `review-queue/` et tient une seule PR de données
+  (ADR-148). Il n'a pas encore tourné sur GitHub.
+- Reste à faire : l'allumer chaque jour, sur le mot de Thibault, et une
+  page de l'atelier pour répondre à la file.
 
 ## 2026-12-29 : le suivi de Fandom, à blanc
 
 - `bun run data-sync` lit ce que Fandom a changé sur nos pages et le classe
-  en trois niveaux : appliqué seul, proposé, signalé (ADR-147). Il n'écrit
-  rien dans `/data`. Reste à faire : appliquer le plan par une PR lancée à
-  la main, puis l'allumer chaque jour, sur le mot de Thibault.
+  en trois niveaux : appliqué seul, proposé, signalé (ADR-147). Cette
+  commande seule n'écrit rien dans `/data`.
 - Essai sur 80 jours de changements : 533 pages suivies touchées, une
   trentaine de propositions, un chapitre annoncé signalé, rien d'appliqué
   seul.
