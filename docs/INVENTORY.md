@@ -950,7 +950,7 @@ excludes it.)
 
 `marine`, `world_government_branch`, `cipher_pol`, `revolutionary`,
 `secret_society`, `royal_court`, `merchant_guild`, `religious_order`,
-`family`, `nobility`, `alliance`, `gang`, `military_unit`, `company`,
+`governing_body`, `family`, `nobility`, `alliance`, `gang`, `military_unit`, `company`,
 `research_group`, `title_holders`,
 `unknown` (ADR-109: `organization_type` is required and the Fandom
 Organization Box carries no type field)

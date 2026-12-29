@@ -7,9 +7,14 @@
   "properties": {
     "name": [
       {
+        "value_key": "organization.flying-fish-riders.name.flying-fish-riders",
+        "name_type": "alias",
+        "since": "manga-chapter:491"
+      },
+      {
         "value_key": "organization.flying-fish-riders.name.common",
         "name_type": "common",
-        "since": "manga-chapter:491"
+        "since": "manga-chapter:496"
       }
     ],
     "organization_type": {

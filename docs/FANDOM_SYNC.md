@@ -96,8 +96,12 @@ from `data/import/organization-names.json`. A box dates a group at the
 first drawing of one member (the Vinsmoke Family at chapter 43, for Sanji),
 so the table gives the chapter that names it, its `kind` (a value of
 `org-types`) and, when the story says so, the body it is `under`. The page
-gives only the Japanese name. Left out: trades (bounty hunter, yakuza),
-real companies, and groups seen only in a game, a film or the anime.
+gives only the Japanese name; the French ones are written by hand. Left
+out for good: trades (bounty hunter, yakuza), real companies, and groups
+seen only in a game, a film or the anime. Left for later, small or hard to
+date: Three Great Powers, Divine Squad, Kairiki Destroyers, Five Families
+of the West, Prison Escape Team, Small Bird Delivery, Girls Ship, Umit
+Shipping, and the Hyougoro, Kurokoma and Satchels families.
 
 ## The loop
 

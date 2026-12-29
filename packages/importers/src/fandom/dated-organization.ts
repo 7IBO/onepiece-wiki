@@ -36,10 +36,13 @@ export const OrganizationNames = z.object({
     }).optional(),
   })),
 });
+/** Some groups, as the Seven Warlords, have the box of no type. */
+const BOXES = [...ORGANIZATION_INFOBOX_NAMES, 'Simple Box'];
+
 export type DatedOrganization = z.infer<typeof OrganizationNames>['organizations'][number];
 
 export function mapDatedOrganization(page: ParsedPage, row: DatedOrganization): DatedEmit | null {
-  const box = findTemplate(page.wikitext, ...ORGANIZATION_INFOBOX_NAMES);
+  const box = findTemplate(page.wikitext, ...BOXES);
   if (box === null) return null;
   const slug = slugify(row.names[0]!.text);
   const main = row.names.at(-1)!;

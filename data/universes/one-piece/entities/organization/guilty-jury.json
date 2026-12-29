@@ -16,5 +16,13 @@
       "value": "military_unit"
     }
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "subordinate-to",
+      "target": "organization:world-government",
+      "qualifiers": {
+        "since": "manga-chapter:384"
+      }
+    }
+  ]
 }

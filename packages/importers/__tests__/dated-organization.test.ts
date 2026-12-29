@@ -60,6 +60,13 @@ describe('mapDatedOrganization', () => {
     expect(mapDatedOrganization(PAGE, early)?.translations.ja).toBeUndefined();
   });
 
+  it('reads the box of no type, which some groups have', () => {
+    const wikitext = PAGE.wikitext.replace('Organization Box', 'Simple Box');
+    expect(mapDatedOrganization({ ...PAGE, wikitext }, ROW)?.entity.id).toBe(
+      'organization:guard-20',
+    );
+  });
+
   it('refuses a page with no organization box', () => {
     expect(mapDatedOrganization({ ...PAGE, wikitext: 'Prose.' }, ROW)).toBeNull();
   });

@@ -9,6 +9,12 @@
         "fr": "Marine"
       }
     },
+    "governing_body": {
+      "labels": {
+        "en": "Governing body",
+        "fr": "Gouvernement"
+      }
+    },
     "world_government_branch": {
       "labels": {
         "en": "World Government branch",

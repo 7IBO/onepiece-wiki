@@ -24,7 +24,44 @@
           "why": "Named for the first time."
         }
       ],
-      "kind": "world_government_branch"
+      "kind": "governing_body"
+    },
+    {
+      "page": "Seven Warlords of the Sea",
+      "names": [
+        {
+          "text": "Seven Warlords of the Sea",
+          "since": "manga-chapter:69",
+          "why": "Yosaku explains who they are."
+        }
+      ],
+      "kind": "title_holders"
+    },
+    {
+      "page": "CP0",
+      "names": [
+        {
+          "text": "CP0",
+          "since": "manga-chapter:705",
+          "why": "It arrives in Dressrosa."
+        }
+      ],
+      "kind": "cipher_pol",
+      "under": {
+        "target": "organization:cipher-pol",
+        "since": "manga-chapter:705"
+      }
+    },
+    {
+      "page": "Germa 66",
+      "names": [
+        {
+          "text": "Germa 66",
+          "since": "manga-chapter:815",
+          "why": "Pekoms tells what the Vinsmokes command."
+        }
+      ],
+      "kind": "military_unit"
     },
     {
       "page": "Four Emperors",
@@ -214,6 +251,11 @@
           "text": "Flying Fish Riders",
           "since": "manga-chapter:491",
           "why": "The chapter is titled by their name."
+        },
+        {
+          "text": "Rosy Life Riders",
+          "since": "manga-chapter:496",
+          "why": "Duval gives the gang its new name."
         }
       ],
       "kind": "gang"
@@ -250,7 +292,7 @@
         {
           "text": "First Twenty",
           "since": "manga-chapter:907",
-          "why": "The Five Elders name them."
+          "why": "Sterry is told of those who founded the World Government."
         }
       ],
       "kind": "alliance"
@@ -515,7 +557,11 @@
           "why": "They appear before the gate."
         }
       ],
-      "kind": "military_unit"
+      "kind": "military_unit",
+      "under": {
+        "target": "organization:world-government",
+        "since": "manga-chapter:380"
+      }
     },
     {
       "page": "Figarland Family",
@@ -556,7 +602,7 @@
         {
           "text": "Manmayer Family",
           "since": "manga-chapter:1137",
-          "why": "Gunko turns out to be one of them."
+          "why": "Gunko turns out to be one of them, in the volume."
         }
       ],
       "kind": "family"
@@ -577,8 +623,8 @@
       "names": [
         {
           "text": "Rosward Family",
-          "since": "manga-chapter:502",
-          "why": "The father and his children are seen together."
+          "since": "manga-chapter:660",
+          "why": "Smoker mentions it."
         }
       ],
       "kind": "family"
@@ -633,7 +679,7 @@
           "why": "Vivi becomes its second leader."
         }
       ],
-      "kind": "gang"
+      "kind": "unknown"
     },
     {
       "page": "Hound Pets",
@@ -677,7 +723,11 @@
           "why": "They are released."
         }
       ],
-      "kind": "military_unit"
+      "kind": "military_unit",
+      "under": {
+        "target": "organization:world-government",
+        "since": "manga-chapter:384"
+      }
     },
     {
       "page": "Galleila",
@@ -685,10 +735,10 @@
         {
           "text": "Galleila",
           "since": "manga-chapter:1154",
-          "why": "Jarul names it."
+          "why": "Jarul names these warrior shipwrights."
         }
       ],
-      "kind": "unknown"
+      "kind": "military_unit"
     },
     {
       "page": "God Guardians",
