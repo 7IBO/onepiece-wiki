@@ -17,15 +17,20 @@ import { Credit } from './Credit';
 import { Ref } from './Ref';
 import { type DetailRef, ValueDetail, type ValueRecord } from './ValueDetail';
 
-/** « depuis le ch. 598 » with the reference as a link, whatever side of it the language puts words. */
+/**
+ * « depuis le ch. 598 » with the reference as a link, whatever side of it
+ * the language puts words. A page named by its name (a databook card)
+ * is where the value comes from, not a moment: « d’après … ».
+ */
 export function Dated(
   { locale, keyName, chip }: {
     readonly locale: Locale;
-    readonly keyName: ChromeKey;
+    readonly keyName: 'since' | 'until';
     readonly chip: EntityChip;
   },
 ): ReactElement {
-  const [before = '', after = ''] = t(locale, keyName).split('{ref}');
+  const key: ChromeKey = isNumbered(chip) ? keyName : `${keyName}Named`;
+  const [before = '', after = ''] = t(locale, key).split('{ref}');
   return (
     <>
       {before}

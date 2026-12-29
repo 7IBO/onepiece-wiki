@@ -57,7 +57,8 @@ async function typeSegments(locale: Locale): Promise<ReadonlySet<string>> {
   const { groups } = await buildTypeGroups(locale, EMPTY_CURSOR);
   return new Set(groups.flatMap((group) => group.types.map((type) => type.urlSegment)));
 }
-/** A page's address; a redirect keeps the canon scope the reader asked for. */
+
+/** A page's address; a redirect and the tabs keep the canon scope the reader asked for. */
 function pathOf(
   view: { readonly urlSegment: string; readonly slug: string; },
   section: string,
@@ -91,10 +92,11 @@ export async function ficheMetadata(
   });
 }
 
-function Tabs({ view, tabs, current, locale }: {
+function Tabs({ view, tabs, current, scope, locale }: {
   readonly view: EntityView;
   readonly tabs: readonly FicheTab[];
   readonly current: string;
+  readonly scope: string | null;
   readonly locale: Locale;
 }): ReactElement {
   return (
@@ -102,7 +104,7 @@ function Tabs({ view, tabs, current, locale }: {
       {tabs.map((tab) => (
         <Link
           key={tab.id}
-          href={pathOf(view, tab.id)}
+          href={pathOf(view, tab.id, scope)}
           aria-current={tab.id === current ? 'page' : undefined}
           scroll={false}
         >
@@ -219,7 +221,7 @@ export async function Fiche({ params, section, search }: {
           />
         )
         : null}
-      <Tabs view={view} tabs={tabs} current={section} locale={locale} />
+      <Tabs view={view} tabs={tabs} current={section} scope={scope} locale={locale} />
       <div className={overview ? 'art' : 'art solo'}>
         {overview ? <Infobox view={view} locale={locale} /> : null}
         <article className='body'>

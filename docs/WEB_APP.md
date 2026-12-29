@@ -236,15 +236,13 @@ mirrors the two search cases: a later NAME, and a later EXISTENCE.
 
 Navigation carries an optional `scope` search param (e.g.
 `?scope=live_action`, values from the `canon-scopes` vocabulary).
-A page opened with it is drawn in that scope, and a redirect (old
-address, renamed tab) keeps it. Since the Next.js rebuild (26/12,
-ADR-141) the page's links do not carry it on yet: the view model still
-computes `propagateScope` (the scope an entity whose `canon_scope`
-latest value, or type `live-action-series` / `live-action-episode`,
-implies), and the links take it with step 2 of the rebuild. Settled on
-26/12, Thibault can reopen it: work images are hidden on the site
-(`WORK_IMAGES_SHOWN`), so only the flagged values below change with the
-scope, on a handful of live-action pages.
+A page opened with it is drawn in that scope, and its tabs and its
+redirects (old address, renamed tab) keep it. Links to other pages drop
+it (settled on 29/12, Thibault can reopen it): the view model computes
+`propagateScope` (the scope an entity whose `canon_scope` latest value,
+or type `live-action-series` / `live-action-episode`, implies), but no
+entity carries a live-action value yet, so there is nothing to carry it
+to. The links take it with the first live-action import.
 
 Effect on an entity page (v1 = images + flagged values):
 

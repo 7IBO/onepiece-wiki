@@ -1,6 +1,5 @@
 'use client';
 /** The home page's two buttons: set a position, or move it on by one. */
-import { useRouter } from 'next/navigation';
 import type { ReactElement } from 'react';
 import { type Locale, t } from '../../lib/chrome';
 import { type Axis, type Position, writePosition } from '../../lib/position';
@@ -15,11 +14,10 @@ type Props = {
 };
 
 export function HomeActions({ locale, cursor, extent, axis }: Props): ReactElement {
-  const router = useRouter();
-  const { openPosition } = useChrome();
+  const { openPosition, refresh } = useChrome();
   const save = (next: Position): void => {
     writePosition(next);
-    router.refresh();
+    refresh();
   };
   if (axis === null) {
     return (

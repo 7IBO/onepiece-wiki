@@ -6,7 +6,6 @@
  * ever sent. A card on a wide screen, a bottom sheet on a phone.
  */
 import { Dialog } from '@base-ui/react/dialog';
-import { useRouter } from 'next/navigation';
 import { type FormEvent, type ReactElement, useEffect, useId, useRef, useState } from 'react';
 import type { ProgressPickerView } from '../../../server/views';
 import { arcAt } from '../../lib/arcs';
@@ -19,6 +18,7 @@ import {
   type Position,
   writePosition,
 } from '../../lib/position';
+import { useChrome } from './chrome-context';
 
 type Props = {
   readonly locale: Locale;
@@ -43,7 +43,7 @@ function loadPicker(locale: Locale): Promise<ProgressPickerView> {
 export function PositionSheet(
   { locale, open, axis, cursor, extent, onOpenChange }: Props,
 ): ReactElement {
-  const router = useRouter();
+  const { refresh } = useChrome();
   const fieldId = useId();
   const inputRef = useRef<HTMLInputElement>(null);
   const [current, setCurrent] = useState<Axis>('manga');
@@ -76,7 +76,7 @@ export function PositionSheet(
     if (next === null) clearPosition();
     else writePosition(next);
     onOpenChange(false);
-    router.refresh();
+    refresh();
   };
 
   const onSubmit = (event: FormEvent<HTMLFormElement>): void => {

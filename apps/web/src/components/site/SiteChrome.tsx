@@ -14,12 +14,14 @@ import {
   useEffect,
   useMemo,
   useState,
+  useTransition,
 } from 'react';
 import { type Locale, t, tf } from '../../lib/chrome';
 import type { NavGroup, PositionLabel } from '../../lib/nav';
 import { type Axis, type Position, writeLocale } from '../../lib/position';
-import { type ChromeApi, ChromeContext } from './chrome-context';
+import { type ChromeApi, ChromeContext, useChrome } from './chrome-context';
 import { ChevronDownIcon, CloseIcon, MenuIcon, SearchIcon } from './icons';
+import { LoadingLine } from './LoadingLine';
 import { MenuSheet } from './MenuSheet';
 import { PositionSheet } from './PositionSheet';
 import { SearchPalette } from './SearchPalette';
@@ -80,11 +82,11 @@ export function Rail(
 
 /** The language of the interface, kept in a cookie; the data keep the names they have. */
 function LanguageSwitch({ locale }: { readonly locale: Locale; }): ReactElement {
-  const router = useRouter();
+  const { refresh } = useChrome();
   const choose = (next: Locale): void => {
     if (next === locale) return;
     writeLocale(next);
-    router.refresh();
+    refresh();
   };
   return (
     <div className='seg lang' role='group' aria-label={t(locale, 'language')}>
@@ -102,6 +104,8 @@ export function SiteChrome(
   { locale, nav, position, cursor, extent, children }: Props,
 ): ReactElement {
   const path = usePathname();
+  const router = useRouter();
+  const [refreshing, startRefresh] = useTransition();
   const [search, setSearch] = useState<{ open: boolean; query: string; }>({
     open: false,
     query: '',
@@ -120,7 +124,11 @@ export function SiteChrome(
     setMenu(false);
     setSheet({ open: true, axis: axis ?? null });
   }, []);
-  const api = useMemo<ChromeApi>(() => ({ openSearch, openPosition }), [openSearch, openPosition]);
+  const refresh = useCallback(() => startRefresh(() => router.refresh()), [router]);
+  const api = useMemo<ChromeApi>(
+    () => ({ openSearch, openPosition, refresh }),
+    [openSearch, openPosition, refresh],
+  );
 
   // ⌘K or Ctrl+K anywhere, and « / » outside a field, open the search.
   useEffect(() => {
@@ -151,6 +159,7 @@ export function SiteChrome(
 
   return (
     <ChromeContext.Provider value={api}>
+      <LoadingLine refreshing={refreshing} />
       <a className='skip' href='#main'>{t(locale, 'skip')}</a>
       <header className='hdr'>
         <Link className='brand' href='/'>{t(locale, 'siteName')}</Link>

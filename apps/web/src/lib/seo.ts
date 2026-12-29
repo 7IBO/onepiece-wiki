@@ -42,7 +42,7 @@ export function clipDescription(text: string, max: number = DESCRIPTION_MAX): st
 }
 
 /** French sets a space before a colon; English does not. */
-const COLON: Readonly<Record<Locale, string>> = { en: ': ', fr: ' : ' };
+const COLON: Readonly<Record<Locale, string>> = { en: ': ', fr: '\u00a0: ' };
 
 /**
  * An entity page: its name and type, then what the page holds. No
@@ -54,7 +54,10 @@ const COLON: Readonly<Record<Locale, string>> = { en: ': ', fr: ' : ' };
  */
 export function entityDescription(view: EntityPageView, locale: Locale): string {
   const opening = `${view.name} (${view.typeLabel}, One Piece)`;
-  const tail = view.kind === 'gated' ? t(locale, 'seoGated') : t(locale, 'seoEntity');
+  const tail = t(
+    locale,
+    view.kind === 'entity' ? 'seoEntity' : view.undated ? 'seoUndated' : 'seoGated',
+  );
   return clipDescription(`${opening}${COLON[locale]}${tail}`);
 }
 

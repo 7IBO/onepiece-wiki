@@ -189,7 +189,9 @@ const STRINGS = {
   between: { en: 'between {from} and {to}', fr: 'entre le {from} et le {to}' },
   betweenVowel: { en: 'between {from} and {to}', fr: 'entre l’{from} et l’{to}' },
   since: { en: 'since {ref}', fr: 'depuis le {ref}' },
+  sinceNamed: { en: 'from {ref}', fr: 'd’après {ref}' },
   until: { en: 'until {ref}', fr: 'jusqu’au {ref}' },
+  untilNamed: { en: 'until {ref}', fr: 'jusqu’à {ref}' },
   fromTo: { en: '{from} to {to}', fr: 'du {from} au {to}' },
   // Home
   homeTitle: { en: 'The One Piece wiki that waits for you', fr: 'Le wiki One Piece qui t’attend' },
@@ -399,6 +401,10 @@ const STRINGS = {
     fr:
       'faits, liens et apparitions, montrés seulement jusqu’au chapitre ou à l’épisode où tu en es.',
   },
+  seoUndated: {
+    en: 'not placed in the story yet.',
+    fr: 'pas encore placée dans l’histoire.',
+  },
   seoGated: {
     en: 'shown once your progress reaches this page.',
     fr: 'affichée quand ta progression atteint cette fiche.',
@@ -415,7 +421,13 @@ const STRINGS = {
 export type ChromeKey = keyof typeof STRINGS;
 
 export function t(locale: Locale, key: ChromeKey): string {
-  return STRINGS[key][locale];
+  const text = STRINGS[key][locale];
+  return locale === 'fr' ? frenchSpaces(text) : text;
+}
+
+/** No line starts with « : » or « ? »: the space before them, and inside « », does not break. */
+export function frenchSpaces(text: string): string {
+  return text.replace(/ (?=[:;?!»])/g, '\u00a0').replace(/« /g, '«\u00a0');
 }
 
 /** A string with `{name}` slots filled in. */
@@ -424,7 +436,7 @@ export function tf(
   key: ChromeKey,
   values: Readonly<Record<string, string | number>>,
 ): string {
-  return STRINGS[key][locale].replace(/\{(\w+)\}/g, (whole, name: string) => {
+  return t(locale, key).replace(/\{(\w+)\}/g, (whole, name: string) => {
     const value = values[name];
     return value === undefined ? whole : String(value);
   });

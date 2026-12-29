@@ -34,7 +34,8 @@
   unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+1E00-1E9F, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+A720-A7FF;
 }
 
-@theme {
+/* `static`: every token is served, also one no rule uses yet (`/design` shows them all). */
+@theme static {
   --color-bg: #0e0e0f;
   --color-bg-2: #161618;
   --color-bg-3: #1d1d20;
@@ -310,7 +311,7 @@ a[aria-current] .cnt { color: var(--color-fg); }
 .palette .opt { display: grid; grid-template-columns: minmax(0, 1fr) auto; grid-template-areas: "n m" "d m"; column-gap: 12px; align-items: center; min-height: 48px; padding: 6px 10px; border-radius: var(--radius-md); cursor: pointer; }
 .palette .opt[data-sel] { background: var(--color-active); }
 .palette .opt .n { grid-area: n; font-weight: 500; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
-.palette .opt .n mark { background: none; color: var(--color-fg); text-decoration: underline; text-decoration-color: var(--color-straw); text-underline-offset: 3px; }
+.palette .opt .n mark { background: none; color: var(--color-fg); text-decoration: underline; text-decoration-color: var(--color-fg-3); text-underline-offset: 3px; }
 .palette .opt .d { grid-area: d; font-size: 13px; color: var(--color-fg-3); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .palette .opt .m { grid-area: m; font-size: 13px; color: var(--color-fg-3); }
 .palette .hint { padding: 16px; font-size: 14px; color: var(--color-fg-3); }
@@ -318,6 +319,8 @@ a[aria-current] .cnt { color: var(--color-fg); }
 .palette .foot a { color: var(--color-fg-2); }
 .lline { height: 2px; overflow: hidden; position: relative; }
 .lline::before { content: ''; position: absolute; inset: 0 auto 0 0; width: 40%; background: var(--color-fg-3); transform: translateX(-100%); animation: lline 1.2s var(--ease-out) 300ms infinite; }
+@media (prefers-reduced-motion: reduce) { .lline::before { width: 100%; transform: none; } }
+.lline.top { position: fixed; top: 0; right: 0; left: 0; z-index: 60; }
 @keyframes lline { to { transform: translateX(250%); } }
 
 .psheet { position: fixed; top: 72px; right: 24px; z-index: 41; width: 360px; padding: 20px; border-radius: var(--radius-lg); background: var(--color-bg-2); border: 1px solid var(--color-line-2); box-shadow: 0 16px 48px rgba(0, 0, 0, 0.6); transition: opacity var(--t2) var(--ease-out); }
@@ -468,7 +471,7 @@ a[aria-current] .cnt { color: var(--color-fg); }
 .fld.wide { flex-basis: 560px; height: 44px; }
 .lsec .note + .list { margin-top: 12px; }
 /* The language switch closes the rail. */
-.lang { margin: 24px 12px 0; }
+.side .lang, .msheet .lang { position: sticky; bottom: -16px; margin: 24px 12px 0; box-shadow: inset 0 0 0 1px var(--color-line-2), 0 0 0 16px var(--color-bg); }
 
 /* ---------- Chronology: each arc on the scale of the reader's own chapters ---------- */
 .chead { display: flex; align-items: flex-end; justify-content: space-between; flex-wrap: wrap; gap: 16px 24px; }
@@ -554,3 +557,6 @@ a.nd:hover { background: var(--color-hover); }
   .lay { grid-template-columns: minmax(0, 1fr) 320px; }
   .lmap { position: sticky; top: calc(var(--hdr) + 76px); }
 }
+
+/* ---------- /design: the tokens at full size ---------- */
+.swatch { height: 56px; margin-bottom: 8px; border-radius: var(--radius-md); box-shadow: inset 0 0 0 1px var(--color-line-2); }

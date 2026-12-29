@@ -21,6 +21,7 @@ import { type Locale, t } from '../../lib/chrome';
 import { highlightRuns } from '../../lib/highlight';
 import { groupHits, type PaletteAnswer } from '../../lib/palette';
 import { CloseIcon, SearchIcon } from './icons';
+import { startLoading } from './LoadingLine';
 
 type Props = {
   readonly locale: Locale;
@@ -101,6 +102,7 @@ export function SearchPalette(
 
   const go = (href: string): void => {
     onOpenChange(false);
+    startLoading();
     router.push(href);
   };
 
