@@ -26,6 +26,7 @@ import react from '@vitejs/plugin-react';
 import { nitro } from 'nitro/vite';
 import path from 'node:path';
 import { defineConfig } from 'vite';
+import { SECURITY_HEADERS } from './server/security-headers.ts';
 
 // Deploy preset: Vercel auto-detects `VERCEL` in its build env.
 // Locally / on a VPS we fall back to Nitro's `node-server` so
@@ -50,7 +51,7 @@ export default defineConfig({
     nitro({
       config: {
         preset: nitroPreset,
-        routeRules: { '/**': { headers: preLaunchHeaders } },
+        routeRules: { '/**': { headers: { ...SECURITY_HEADERS, ...preLaunchHeaders } } },
       },
     }),
   ],

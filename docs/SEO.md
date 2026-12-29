@@ -7,19 +7,19 @@ journal of SEO changes.
 
 ## Where each item is written
 
-| Item                                              | Where                                                                                                                           |
-| ------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------- |
-| Title                                             | each page's `generateMetadata` in `apps/web/src/app/`, through `pageMetadata` (`src/lib/seo.ts`)                                |
-| Description                                       | `apps/web/src/lib/seo.ts`, called in `generateMetadata`; texts in `lib/chrome.ts` (`seo*` keys)                                 |
-| Canonical                                         | `apps/web/src/lib/seo.ts` (`SITE_ORIGIN`, `canonicalUrl`)                                                                       |
-| noindex                                           | `pageMetadata` in `lib/seo.ts`; which entity is open comes from `isEntityOpened` (`server/sitemap.ts`), read in `ficheMetadata` |
-| hreflang                                          | none (gap below)                                                                                                                |
-| Structured data (JSON-LD)                         | none yet (ROADMAP Phase 6.5)                                                                                                    |
-| Sitemap                                           | `apps/web/server/sitemap.ts`, served by `src/app/sitemap.xml/route.ts`                                                          |
-| robots.txt                                        | `renderRobots` in `server/sitemap.ts`, served by `src/app/robots.txt/route.ts`                                                  |
-| Share card (1200 × 630)                           | none yet (ROADMAP Phase 6.5)                                                                                                    |
-| Redirects of old addresses                        | `redirects()` in `apps/web/next.config.ts` (308, permanent)                                                                     |
-| The check that every public address still answers | none yet                                                                                                                        |
+| Item                                              | Where                                                                                                                                                                 |
+| ------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Title                                             | each page's `generateMetadata` in `apps/web/src/app/`, through `pageMetadata` (`src/lib/seo.ts`)                                                                      |
+| Description                                       | `apps/web/src/lib/seo.ts`, called in `generateMetadata`; texts in `lib/chrome.ts` (`seo*` keys)                                                                       |
+| Canonical                                         | `apps/web/src/lib/seo.ts` (`SITE_ORIGIN`, `canonicalUrl`)                                                                                                             |
+| noindex                                           | `pageMetadata` in `lib/seo.ts`; which entity is open comes from `isEntityOpened` (`server/sitemap.ts`), read in `ficheMetadata`                                       |
+| hreflang                                          | none (gap below)                                                                                                                                                      |
+| Structured data (JSON-LD)                         | none yet (ROADMAP Phase 6.5)                                                                                                                                          |
+| Sitemap                                           | `apps/web/server/sitemap.ts`, served by `src/app/sitemap.xml/route.ts`                                                                                                |
+| robots.txt                                        | `renderRobots` in `server/sitemap.ts`, served by `src/app/robots.txt/route.ts`; three groups: everyone, AI training robots (slowed), SEO tools and scrapers (refused) |
+| Share card (1200 × 630)                           | none yet (ROADMAP Phase 6.5)                                                                                                                                          |
+| Redirects of old addresses                        | `redirects()` in `apps/web/next.config.ts` (308, permanent)                                                                                                           |
+| The check that every public address still answers | none yet                                                                                                                                                              |
 
 ## What a page carries
 

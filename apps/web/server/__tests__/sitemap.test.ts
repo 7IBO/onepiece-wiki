@@ -46,6 +46,16 @@ describe('renderers', () => {
     expect(robots).toContain('Sitemap: https://example.test/sitemap.xml');
   });
 
+  test('robots.txt slows the training robots and refuses the SEO tools', () => {
+    const groups = renderRobots('https://example.test').trimEnd().split('\n\n');
+    const groupOf = (name: string): string | undefined =>
+      groups.find((group) => group.includes(`User-agent: ${name}\n`));
+    expect(groupOf('*')).toBe('User-agent: *\nAllow: /\nDisallow: /api/');
+    expect(groupOf('ClaudeBot')).toEndWith('Crawl-delay: 10\nDisallow: /api/');
+    expect(groupOf('AhrefsBot')).toEndWith('\nDisallow: /');
+    expect(groupOf('Googlebot')).toBeUndefined();
+  });
+
   test('the sitemap escapes what XML needs escaped', () => {
     const xml = renderSitemap(['/', '/a&b'], 'https://example.test');
     expect(xml).toStartWith('<?xml version="1.0" encoding="UTF-8"?>');

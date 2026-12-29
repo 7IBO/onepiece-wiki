@@ -69,16 +69,71 @@ export function renderSitemap(paths: readonly string[], origin: string = SITE_OR
   ].join('\n');
 }
 
+/** AI training robots: welcome, slowly. */
+const TRAINING_ROBOTS = [
+  'ClaudeBot',
+  'GPTBot',
+  'CCBot',
+  'Amazonbot',
+  'meta-externalagent',
+  'FacebookBot',
+  'cohere-ai',
+];
+
+/** SEO tools, Chinese engines and AI, scrapers: refused. */
+const REFUSED_ROBOTS = [
+  'AhrefsBot',
+  'AhrefsSiteAudit',
+  'SemrushBot',
+  'SiteAuditBot',
+  'MJ12bot',
+  'DotBot',
+  'BLEXBot',
+  'DataForSeoBot',
+  'serpstatbot',
+  'Barkrowler',
+  'SeekportBot',
+  'Screaming Frog SEO Spider',
+  'Bytespider',
+  'PetalBot',
+  'Baiduspider',
+  'Sogou web spider',
+  'YisouSpider',
+  '360Spider',
+  'ChatGLM-Spider',
+  'Diffbot',
+  'omgili',
+  'Timpibot',
+  'ImagesiftBot',
+];
+
+const CLOSED_PATHS = ['Disallow: /api/'];
+
 /**
  * Closed to robots: the data routes the pages call (`/api/`). The
  * search results stay open so robots read their `noindex`; the legacy
  * `/e/` and `/t/` prefixes stay open so robots follow their redirect.
+ * A robot named in a group ignores `*`, so the training group repeats
+ * the closed paths.
  */
 export function renderRobots(
   origin: string = SITE_ORIGIN,
   opening: SitemapOpening = SITEMAP_OPENING,
 ): string {
-  const lines = ['User-agent: *', 'Allow: /', 'Disallow: /api/', ''];
+  const agents = (names: readonly string[]): string[] => names.map((name) => `User-agent: ${name}`);
+  const lines = [
+    'User-agent: *',
+    'Allow: /',
+    ...CLOSED_PATHS,
+    '',
+    ...agents(TRAINING_ROBOTS),
+    'Crawl-delay: 10',
+    ...CLOSED_PATHS,
+    '',
+    ...agents(REFUSED_ROBOTS),
+    'Disallow: /',
+    '',
+  ];
   if (isSitemapOpen(opening)) lines.push(`Sitemap: ${origin}/sitemap.xml`, '');
   return lines.join('\n');
 }
