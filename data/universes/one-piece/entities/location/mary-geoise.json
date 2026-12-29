@@ -13,15 +13,7 @@
     ],
     "location_subtype": {
       "value": "city"
-    },
-    "region": {
-      "value": "red_line"
     }
   },
-  "relations": [
-    {
-      "type": "part-of-location",
-      "target": "location:red-line"
-    }
-  ]
+  "relations": []
 }

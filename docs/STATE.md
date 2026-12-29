@@ -22,14 +22,17 @@ this file is the current status + the open threads.
 - 19 îles de Totto Land, quatre régions de Wano, le Dock 1, Scrap Island,
   G-4, deux royaumes : lus dans la copie officielle (`fandom:locations`),
   chacun ouvert au chapitre qui le nomme. Le wiki compte 364 lieux.
-- 19 anciens lieux s'ouvraient à leur premier dessin, donc trop tôt :
-  Dawn Island passe de 1 à 589, Onigashima de 793 à 920, Pangaea Castle de
-  142 à 906. Elbaph s'ouvre plus tôt, à 116, où Dorry le nomme.
-- Quatre lieux de mangas dérivés portaient un chapitre du manga principal :
-  leur date est retirée.
-- Tous étaient marqués « île ». Ville, royaume, bâtiment, base… sont
-  corrigés, avec un type ajouté : `natural_site` (montagne, désert, rivière).
-- 98 lieux disent lequel les contient (`part-of-location`).
+- 40 anciens lieux s'ouvraient à leur premier dessin, donc trop tôt :
+  Dawn Island passe de 1 à 589, Onigashima de 793 à 920, Marineford de 94
+  à 490. Elbaph s'ouvre plus tôt, à 116, où Dorry le nomme.
+- Douze lieux que le manga ne nomme jamais perdent leur chapitre : ils
+  sont datés par une carte Vivre Card ou un épisode, ou laissés sans date.
+- Tous étaient marqués « île ». Environ 200 ont leur vrai type (ville,
+  royaume, bâtiment, base…), avec un type ajouté : `natural_site`
+  (montagne, désert, rivière). Le reste est une île ou n'a pas été relu.
+- 95 lieux disent lequel les contient (`part-of-location`).
+- 33 pages ouvertes avant le 433 ou le 594 disaient déjà « Nouveau Monde »
+  ou « Paradis » : elles disent « Grand Line ».
 - Reste : aucun lieu n'a de nom français.
 
 ## 2026-12-29 : 256 liens entre personnages et organisations

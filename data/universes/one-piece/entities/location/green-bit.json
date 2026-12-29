@@ -18,10 +18,5 @@
       "value": "new_world"
     }
   },
-  "relations": [
-    {
-      "type": "part-of-location",
-      "target": "location:dressrosa"
-    }
-  ]
+  "relations": []
 }

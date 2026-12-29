@@ -8,14 +8,14 @@
     "name": [
       {
         "value_key": "location.banaro-island.name",
-        "since": "manga-chapter:434"
+        "since": "manga-chapter:440"
       }
     ],
     "location_subtype": {
       "value": "island"
     },
     "region": {
-      "value": "paradise"
+      "value": "grand_line"
     }
   },
   "relations": []

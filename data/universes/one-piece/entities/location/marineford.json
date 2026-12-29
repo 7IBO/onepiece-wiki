@@ -8,14 +8,14 @@
     "name": [
       {
         "value_key": "location.marineford.name",
-        "since": "manga-chapter:94"
+        "since": "manga-chapter:490"
       }
     ],
     "location_subtype": {
       "value": "marine_base"
     },
     "region": {
-      "value": "paradise"
+      "value": "grand_line"
     }
   },
   "relations": []

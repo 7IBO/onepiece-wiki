@@ -15,13 +15,8 @@
       "value": "building"
     },
     "region": {
-      "value": "paradise"
+      "value": "grand_line"
     }
   },
-  "relations": [
-    {
-      "type": "part-of-location",
-      "target": "location:enies-lobby"
-    }
-  ]
+  "relations": []
 }

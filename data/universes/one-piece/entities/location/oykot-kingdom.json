@@ -7,8 +7,7 @@
   "properties": {
     "name": [
       {
-        "value_key": "location.oykot-kingdom.name",
-        "since": "manga-chapter:77"
+        "value_key": "location.oykot-kingdom.name"
       }
     ],
     "location_subtype": {

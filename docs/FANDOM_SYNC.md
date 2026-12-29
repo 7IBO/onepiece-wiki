@@ -115,6 +115,10 @@ Skypiea). Left out: places seen only in a film, a game, a show or the
 anime, and the two islands of Totto Land named only in an SBS (Yakigashi,
 Kinko).
 
+The sea of a place (`region`) carries no chapter either, so it never names
+a half of the Grand Line the reader has not heard of: a page open before
+433 (New World) or 594 (Paradise) says `grand_line`.
+
 ## The loop
 
 ```
