@@ -26,6 +26,9 @@ this file is the current status + the open threads.
 - À corriger ensuite : 53 personnages déjà importés sont notés vivants
   alors que leur page dit morts (22) ou de sort inconnu (31). L'import
   lit maintenant ce champ, les fiches restent à reprendre.
+- À redater : les fiches de fruit déjà en ligne qui s'ouvrent au premier
+  usage du pouvoir, avant que l'histoire le nomme (Ito Ito 234 au lieu de
+  724, Soru Soru 651 au lieu de 835, celui de Yamato 996 au lieu de 1020).
 - Reste à faire : les 1 870 autres personnages, les chapitres où chacun
   apparaît, puis les organisations, îles et arcs manquants.
 
