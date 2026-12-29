@@ -27,7 +27,7 @@ this file is the current status + the open threads.
   restent presque tous en anglais.
 - Le filtre d'une liste trouve aussi une page par son nom anglais.
 - Des noms japonais coupés à l'import (Momoiro Island s'écrivait « 島 ») sont
-  complétés, et cinq « N/A » retirés.
+  complétés, et les « N/A » retirés.
 
 ## 2026-12-29 : 118 personnages de plus
 
