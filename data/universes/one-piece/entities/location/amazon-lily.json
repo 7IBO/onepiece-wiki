@@ -18,13 +18,5 @@
       "value": "calm_belt"
     }
   },
-  "relations": [
-    {
-      "type": "ruled-by",
-      "target": "character:monkey-d-luffy",
-      "qualifiers": {
-        "since": "manga-chapter:514"
-      }
-    }
-  ]
+  "relations": []
 }
