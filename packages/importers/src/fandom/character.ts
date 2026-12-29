@@ -111,16 +111,17 @@ export type CharacterMapContext = {
 /**
  * `character-statuses` vocabulary mapping, longest-match first so
  * "Presumed Deceased" hits `presumed_dead` before `dead`. v1 emitted
- * the raw Fandom word "deceased", which the enum rejects.
+ * the raw Fandom word "deceased", which the enum rejects. The digits are
+ * the Char Box's own codes: `status = 2` is « Deceased » on the page.
  */
 const STATUS_PATTERNS: readonly (readonly [RegExp, string])[] = [
   [/presumed\s+(dead|deceased)/, 'presumed_dead'],
-  [/deceased|dead/, 'dead'],
+  [/deceased|dead|^2\b/, 'dead'],
   [/missing/, 'missing'],
   [/in\s+hiding/, 'in_hiding'],
   [/incapacitated/, 'incapacitated'],
-  [/unknown/, 'unknown'],
-  [/alive/, 'alive'],
+  [/unknown|^1\b/, 'unknown'],
+  [/alive|^[03]\b/, 'alive'],
 ];
 
 /** Split a raw param value on `<br>` variants (per-line sub-values —

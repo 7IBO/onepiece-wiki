@@ -13,6 +13,7 @@
     "fandom:analyze": "bun src/cli/analyze-fandom.ts",
     "fandom:updates": "bun src/cli/updates-fandom.ts",
     "fandom:dump": "bun src/cli/fandom-dump.ts",
+    "fandom:characters": "bun src/cli/fandom-characters.ts",
     "data-sync": "bun src/cli/data-sync.ts",
     "onepiece-api:import": "bun src/cli/import-onepiece-api.ts"
   },

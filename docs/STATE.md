@@ -15,7 +15,19 @@ this file is the current status + the open threads.
 > consciemment, pas à les interdire. Casser + migrer le corpus d'un
 > coup est le mode normal.
 
-**Last updated**: 2026-12-29 (Fandom lu dans sa copie officielle)
+**Last updated**: 2026-12-29 (cent personnages principaux ajoutés)
+
+## 2026-12-29 : cent personnages principaux ajoutés
+
+- Law, Vivi, Doflamingo, Crocodile, Kaidou, Garp et 94 autres, lus dans
+  la copie officielle de Fandom (`fandom:characters`, ADR-151). Chaque
+  page s'ouvre au chapitre qui donne le nom, avec la raison écrite dans
+  `data/import/character-names.json`.
+- À corriger ensuite : 53 personnages déjà importés sont notés vivants
+  alors que leur page dit morts (22) ou de sort inconnu (31). L'import
+  lit maintenant ce champ, les fiches restent à reprendre.
+- Reste à faire : les 1 870 autres personnages, les chapitres où chacun
+  apparaît, puis les organisations, îles et arcs manquants.
 
 ## 2026-12-29 : Fandom lu dans sa copie officielle
 
@@ -27,9 +39,7 @@ this file is the current status + the open threads.
   et liste ce qui nous manque : 1 970 personnages, dont 1 134 vus dans au
   moins un chapitre. La page de 142 d'entre eux dit où leur nom est
   donné. Le corpus n'a ni Law, ni Vivi, ni Doflamingo.
-- Reste à faire : importer ces fiches par lots, les plus présentes
-  d'abord, en datant à la main les noms que la page ne date pas ; passer
-  les autres imports à la copie, ou les retirer.
+- Reste à faire : passer les autres imports à la copie, ou les retirer.
 
 ## 2026-12-29 : le site public en clair
 
