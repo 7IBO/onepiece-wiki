@@ -17,13 +17,17 @@ this file is the current status + the open threads.
 
 **Last updated**: 2026-12-29 (une révélation ne se devine plus avant l'heure)
 
-## 2026-12-30 : 266 lieux en français
+## 2026-12-30 : 263 lieux en français
 
 - Le nom français vient du lien que chaque page de la copie officielle fait
-  vers le wiki français : 165 changent (Pays des Wa, Village de Sirop, Cap
+  vers le wiki français : 160 changent (Pays des Wa, Village de Sirop, Cap
   des Jumeaux), les autres s'écrivent pareil dans les deux langues.
-- 98 lieux n'ont pas de nom français dans la copie. Ils gardent leur nom
-  anglais.
+- 101 lieux gardent leur nom anglais : 93 n'ont pas de lien français dans la
+  copie, les autres en ont un qui n'est pas un nom français sûr. Les arcs
+  restent presque tous en anglais.
+- Le filtre d'une liste trouve aussi une page par son nom anglais.
+- Des noms japonais coupés à l'import (Momoiro Island s'écrivait « 島 ») sont
+  complétés, et cinq « N/A » retirés.
 
 ## 2026-12-29 : 118 personnages de plus
 

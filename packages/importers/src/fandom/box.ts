@@ -153,10 +153,9 @@ export function readJapaneseName(get: ParamReader): JapaneseName {
   const rRaw = get('rname', 'romaji', 'romanji');
   const ja = jRaw === undefined ? null : cleanValue(inlineRuby(jRaw));
   const jaLatn = rRaw === undefined ? null : cleanValue(rRaw);
-  return {
-    ja: ja === null || ja === '' ? null : ja,
-    jaLatn: jaLatn === null || jaLatn === '' ? null : jaLatn,
-  };
+  const known = (value: string | null): string | null =>
+    value === null || value === '' || value === 'N/A' ? null : value;
+  return { ja: known(ja), jaLatn: known(jaLatn) };
 }
 
 /** Wiki source pages a `first`-style param cites, in reading order. */

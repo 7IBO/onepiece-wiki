@@ -186,6 +186,8 @@ export type HomeView = {
 export type EntityListItem = {
   readonly slug: string;
   readonly name: string;
+  /** Its English name, which the name filter also finds. */
+  readonly english: string;
   /**
    * The entity's position on the axis its own type declares, when it
    * declares one (`number`, `arc_number`, …). Null for types with no
@@ -1931,6 +1933,7 @@ export async function buildTypeListView(
       return {
         slug: row.slug,
         name,
+        english: locale === 'en' ? name : resolveEntityName(row, cat, 'en', cursor),
         ordinal: ordinalOf(row, cat),
         facets: byRow.get(row.id) ?? {},
         image: resolveEntityImage(
