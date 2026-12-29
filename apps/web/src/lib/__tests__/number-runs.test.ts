@@ -2,6 +2,7 @@ import { describe, expect, test } from 'bun:test';
 import type { SourceItemView } from '../../../server/views';
 import { frenchSpaces, t } from '../chrome';
 import { numbersOf, runsOf } from '../number-runs';
+import { saidIn } from '../refs';
 
 const item = (n: number, over: Partial<SourceItemView> = {}): SourceItemView => ({
   chip: {
@@ -37,5 +38,15 @@ describe('French spacing', () => {
     expect(frenchSpaces('Où : « ici » ?')).toBe('Où\u00a0: «\u00a0ici\u00a0»\u00a0?');
     expect(t('fr', 'labelled')).toContain('\u00a0:');
     expect(t('en', 'labelled')).toBe('{label}: {value}');
+  });
+});
+
+describe('where a value was said', () => {
+  const chip = (type: string, slug: string) => ({ ...item(1).chip, type, slug, name: slug });
+  test('a databook card and an SBS are named as such, a chapter dates', () => {
+    expect(saidIn(chip('databook-card', '0559'), 'fr')).toBe('la fiche de databook 0559');
+    expect(saidIn(chip('sbs', 'volume-74'), 'fr')).toBe('le SBS du tome 74');
+    expect(saidIn(chip('manga-chapter', '74'), 'fr')).toBeNull();
+    expect(saidIn(chip('film', 'red'), 'fr')).toBe('red');
   });
 });

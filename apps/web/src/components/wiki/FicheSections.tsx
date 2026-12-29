@@ -23,6 +23,7 @@ import { around, NUMS_WINDOW } from '../../lib/nums';
 import type { Position } from '../../lib/position';
 import { readNext } from '../../lib/read-mark';
 import { hrefOf, refLabel } from '../../lib/refs';
+import { pathOf } from '../../lib/scope';
 import { Credit } from './Credit';
 import { Dated, Value } from './Infobox';
 import { LinksTab } from './LinksTab';
@@ -39,22 +40,19 @@ const STATUS_SHORT: Readonly<Record<ReviewStatusView, ChromeKey>> = {
   flagged: 'statusShortFlagged',
 };
 
-function tabHref(view: EntityView, id: string): string {
-  return id === '' ? `/${view.urlSegment}/${view.slug}` : `/${view.urlSegment}/${view.slug}/${id}`;
-}
-
 /** The link to a tab, shown only when the section holds less than the tab. */
 function SeeAll(
-  { view, tab, shown, locale }: {
+  { view, tab, shown, scope, locale }: {
     readonly view: EntityView;
     readonly tab: FicheTab | null;
     readonly shown: number;
+    readonly scope: string | null;
     readonly locale: Locale;
   },
 ): ReactNode {
   if (tab === null || (tab.count ?? 0) <= shown) return null;
   return (
-    <Link href={tabHref(view, tab.id)}>
+    <Link href={pathOf(view, tab.id, scope)}>
       {tf(locale, 'seeAll', { n: formatCount(locale, tab.count ?? 0) })}
     </Link>
   );
@@ -166,22 +164,30 @@ function History(
 }
 
 function SourcesLine(
-  { view, locale, withLink }: Props & { readonly withLink: boolean; },
+  { view, locale, withLink, scope = null }: Props & {
+    readonly withLink: boolean;
+    readonly scope?: string | null;
+  },
 ): ReactElement {
   return (
     <p className='src'>
       {t(locale, 'sourcesLine')} {withLink
-        ? <Link className='ln' href={tabHref(view, 'sources')}>{t(locale, 'sourcesAll')}</Link>
+        ? (
+          <Link className='ln' href={pathOf(view, 'sources', scope)}>
+            {t(locale, 'sourcesAll')}
+          </Link>
+        )
         : null}
     </p>
   );
 }
 
 export function Overview(
-  { view, locale, tabs, position }: Props & {
+  { view, locale, tabs, position, scope }: Props & {
     readonly tabs: readonly FicheTab[];
     /** The position as the reader gave it: the pager offers the next chapter from the reader's own. */
     readonly position: Position;
+    readonly scope: string | null;
   },
 ): ReactElement {
   const tab = (id: string): FicheTab | null =>
@@ -200,7 +206,15 @@ export function Overview(
         ? (
           <Section
             title={t(locale, 'members')}
-            aside={<SeeAll view={view} tab={tab('members')} shown={LIST_PREVIEW} locale={locale} />}
+            aside={
+              <SeeAll
+                view={view}
+                tab={tab('members')}
+                shown={LIST_PREVIEW}
+                scope={scope}
+                locale={locale}
+              />
+            }
           >
             <MemberRows members={template.members} locale={locale} limit={LIST_PREVIEW} />
           </Section>
@@ -210,7 +224,15 @@ export function Overview(
         ? (
           <Section
             title={t(locale, 'users')}
-            aside={<SeeAll view={view} tab={tab('users')} shown={LIST_PREVIEW} locale={locale} />}
+            aside={
+              <SeeAll
+                view={view}
+                tab={tab('users')}
+                shown={LIST_PREVIEW}
+                scope={scope}
+                locale={locale}
+              />
+            }
           >
             <MemberRows members={template.users} locale={locale} limit={LIST_PREVIEW} />
           </Section>
@@ -259,6 +281,7 @@ export function Overview(
                   view={view}
                   tab={tab(first.chip.urlSegment)}
                   shown={numbered ? NUMS_WINDOW : LIST_PREVIEW}
+                  scope={scope}
                   locale={locale}
                 />
               }
@@ -344,7 +367,7 @@ export function Overview(
         </div>
       )}
 
-      <SourcesLine view={view} locale={locale} withLink />
+      <SourcesLine view={view} locale={locale} scope={scope} withLink />
     </>
   );
 }

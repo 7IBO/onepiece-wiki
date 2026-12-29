@@ -42,7 +42,7 @@ export function clipDescription(text: string, max: number = DESCRIPTION_MAX): st
 }
 
 /** French sets a space before a colon; English does not. */
-const COLON: Readonly<Record<Locale, string>> = { en: ': ', fr: '\u00a0: ' };
+const COLON: Readonly<Record<Locale, string>> = { en: ': ', fr: ' : ' };
 
 /**
  * An entity page: its name and type, then what the page holds. No

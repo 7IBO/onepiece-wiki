@@ -5,7 +5,6 @@
  * the page lies past their position. It says so, with the ways out; on
  * a chapter or an episode, the first of them is « J'ai lu ce chapitre ».
  */
-import { useRouter } from 'next/navigation';
 import type { ReactElement } from 'react';
 import { type Locale, t } from '../../lib/chrome';
 import { type Axis, type Position, writePosition } from '../../lib/position';
@@ -31,8 +30,7 @@ type Props = {
 export function PosBar(
   { locale, lead, more, extent, position, mark, openAt = null }: Props,
 ): ReactElement {
-  const router = useRouter();
-  const { openPosition } = useChrome();
+  const { openPosition, refresh } = useChrome();
   const positioned = position.manga !== null || position.anime !== null;
   return (
     <div className='posbar' role='note'>
@@ -54,7 +52,7 @@ export function PosBar(
               type='button'
               onClick={() => {
                 writePosition(extent);
-                router.refresh();
+                refresh();
               }}
             >
               {t(locale, 'positionLatestShort')}

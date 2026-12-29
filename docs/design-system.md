@@ -33,9 +33,9 @@ Instrument Sans (SIL OFL, `public/fonts/`), one variable family:
 | ------- | ------------ | ------------------- | --------------------------------------------- |
 | `.h1`   | 40 px (32)   | 700, condensed 75 % | a page's name; the home's stays 40 on a phone |
 | `.ttl`  | 20 px        | 500                 | a numbered page's name, under its number      |
-| `.h2`   | 22 px        | 600                 | a section                                     |
+| `.h2`   | 22 px (20)   | 600                 | a section                                     |
 | `.h3`   | 17 px        | 600                 | a heading inside a text                       |
-| `.lead` | 17 px        | 400, `fg-2`         | the line under a title                        |
+| `.lead` | 17 px (16)   | 400, `fg-2`         | the line under a title                        |
 | body    | 16 px        | 400                 | text and row names                            |
 | second  | 14 px        | 400–500             | second lines, tabs, rail, notes               |
 
@@ -45,7 +45,7 @@ count in a pill). Japanese names use the system's Japanese face
 
 ## Seen at full size
 
-`/design` draws the tokens and the site's own components. No menu leads
+`/design` draws the tokens and the main components. No menu leads
 there and it answers `noindex`; a component that changes changes there
 too.
 
@@ -64,7 +64,7 @@ too.
 | Component      | Where                              | Rule                                                                                                                                                                                                                                                                                                                      |
 | -------------- | ---------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | Header         | `SiteChrome`                       | wordmark, search field (⌘K), the position button                                                                                                                                                                                                                                                                          |
-| Rail           | `SiteChrome` (`Rail`), `MenuSheet` | Accueil, then « Univers », « Histoire », « Le wiki », the language switch held at its foot, in view without scrolling                                                                                                                                                                                                     |
+| Rail           | `SiteChrome` (`Rail`), `MenuSheet` | Accueil, then « Univers », « Histoire », « Le wiki », the language switch held at its foot, under a hairline, in view without scrolling                                                                                                                                                                                   |
 | Palette        | `SearchPalette`                    | results as you type, grouped by type; full screen on a phone; the matched letters underlined in `fg-3`                                                                                                                                                                                                                    |
 | Position sheet | `PositionSheet`                    | manga or anime, a number, its arc; a bottom sheet on a phone                                                                                                                                                                                                                                                              |
 | Position bar   | `PosBar`                           | on a page without a position, or past it: what is shown and how to move; on a chapter or an episode, « J’ai lu ce chapitre » first                                                                                                                                                                                        |
@@ -72,7 +72,7 @@ too.
 | Box            | `Infobox`                          | image (when shown) with its credit (i); where the page sits, with its rank; dated rows; what it holds, with its span (« du ch. 69 au ch. 95 »); « Proposer une correction »                                                                                                                                               |
 | Value          | `ValueDetail`                      | dotted when checked, dashed when not, amber when flagged; detail on hover or tap                                                                                                                                                                                                                                          |
 | Row            | `Row`                              | two lines (name, then role); chapter or episode on the right, under the name on a phone; 44 px thumbnail                                                                                                                                                                                                                  |
-| Number strip   | `Nums`                             | an arc's or a volume's chapters, a window of 24 around the page's own; past 60 numbers, plain links drawn from their runs (`NumberGrid`)                                                                                                                                                                                  |
+| Number strip   | `Nums`                             | an arc's or a volume's chapters, a window of 24 around the page's own; past 60 numbers, plain links drawn from their runs (`NumberGrid`), without the page's name on hover                                                                                                                                                |
 | Table          | `.tbl` in `FicheSections`          | a value's history: value, since, until (when one ends)                                                                                                                                                                                                                                                                    |
 | Tiles          | home                               | the sections, with their page count                                                                                                                                                                                                                                                                                       |
 | Route          | home                               | the sagas up to the reader's position, the rest one unnamed stretch                                                                                                                                                                                                                                                       |

@@ -136,7 +136,8 @@ a.ch:hover { color: var(--color-fg); }
 
 /* ---------- Shell and rail ---------- */
 .shell { display: grid; grid-template-columns: var(--side) minmax(0, 1fr); background: linear-gradient(var(--color-line), var(--color-line)) calc(var(--side) - 1px) 0 / 1px 100% no-repeat; }
-.side { position: sticky; top: var(--hdr); height: calc(100vh - var(--hdr)); overflow: auto; padding: 16px 12px 32px; scrollbar-width: thin; }
+.side { position: sticky; top: var(--hdr); display: flex; flex-direction: column; height: calc(100vh - var(--hdr)); }
+.side .rnav { padding: 16px 12px; }
 .side a.ri, .msheet a.ri { display: flex; align-items: center; justify-content: space-between; gap: 8px; height: 32px; padding: 0 12px; border-radius: var(--radius-md); font-size: 14px; font-weight: 500; color: var(--color-fg-2); transition: color var(--t1) var(--ease-out), background-color var(--t1) var(--ease-out); }
 .side a.ri:hover, .msheet a.ri:hover { color: var(--color-fg); background: var(--color-hover); }
 .side a.ri[aria-current], .msheet a.ri[aria-current] { color: var(--color-fg); background: var(--color-active); }
@@ -196,6 +197,7 @@ a.ch:hover { color: var(--color-fg); }
 .route .lab .cur b { color: var(--color-fg); }
 
 /* ---------- Entity page ---------- */
+.ttl { font-size: 20px; font-weight: 500; line-height: 1.35; }
 .ahead .ttl { margin-top: 8px; font-size: 20px; font-weight: 500; line-height: 1.35; text-wrap: balance; }
 .stabs { position: sticky; top: var(--hdr); z-index: 4; display: flex; gap: 4px; height: 52px; margin-top: 28px; background: var(--color-bg); border-bottom: 1px solid var(--color-line); overflow-x: auto; scrollbar-width: none; }
 .stabs a { position: relative; display: inline-flex; align-items: center; gap: 8px; padding: 0 12px; font-size: 15px; font-weight: 500; color: var(--color-fg-2); white-space: nowrap; transition: color var(--t1) var(--ease-out); }
@@ -317,8 +319,8 @@ a[aria-current] .cnt { color: var(--color-fg); }
 .palette .hint { padding: 16px; font-size: 14px; color: var(--color-fg-3); }
 .palette .foot { display: flex; justify-content: space-between; gap: 12px; padding: 8px 14px; border-top: 1px solid var(--color-line); font-size: 13px; color: var(--color-fg-3); }
 .palette .foot a { color: var(--color-fg-2); }
-.lline { height: 2px; overflow: hidden; position: relative; }
-.lline::before { content: ''; position: absolute; inset: 0 auto 0 0; width: 40%; background: var(--color-fg-3); transform: translateX(-100%); animation: lline 1.2s var(--ease-out) 300ms infinite; }
+.lline { display: block; height: 2px; overflow: hidden; position: relative; }
+.lline::before { content: ''; position: absolute; inset: 0 auto 0 0; width: 40%; background: var(--color-fg-3); transform: translateX(-100%); animation: lline 1.2s var(--ease-out) infinite; }
 @media (prefers-reduced-motion: reduce) { .lline::before { width: 100%; transform: none; } }
 .lline.top { position: fixed; top: 0; right: 0; left: 0; z-index: 60; }
 @keyframes lline { to { transform: translateX(250%); } }
@@ -341,7 +343,9 @@ a[aria-current] .cnt { color: var(--color-fg); }
 .psheet .btn-1 { margin-top: 24px; }
 .psheet .note { margin-top: 16px; }
 
-.msheet { position: fixed; top: var(--hdr); left: 0; right: 0; bottom: 0; z-index: 41; overflow-y: auto; padding: 8px 16px 32px; background: var(--color-bg); }
+.msheet { position: fixed; top: var(--hdr); left: 0; right: 0; bottom: 0; z-index: 41; display: flex; flex-direction: column; padding: 8px 16px 0; background: var(--color-bg); }
+.msheet .hsearch { flex: none; }
+.msheet .rnav { margin-inline: -4px; padding: 0 4px 16px; }
 .msheet a.ri { height: 44px; font-size: 16px; }
 .msheet .sg { font-size: 14px; }
 
@@ -471,7 +475,8 @@ a[aria-current] .cnt { color: var(--color-fg); }
 .fld.wide { flex-basis: 560px; height: 44px; }
 .lsec .note + .list { margin-top: 12px; }
 /* The language switch closes the rail. */
-.side .lang, .msheet .lang { position: sticky; bottom: -16px; margin: 24px 12px 0; box-shadow: inset 0 0 0 1px var(--color-line-2), 0 0 0 16px var(--color-bg); }
+.rnav { flex: 0 1 auto; min-height: 0; overflow-y: auto; scrollbar-width: thin; }
+.lang { flex: none; padding: 16px 12px; border-top: 1px solid var(--color-line); }
 
 /* ---------- Chronology: each arc on the scale of the reader's own chapters ---------- */
 .chead { display: flex; align-items: flex-end; justify-content: space-between; flex-wrap: wrap; gap: 16px 24px; }

@@ -12,6 +12,7 @@ import { type Locale, t } from '../../lib/chrome';
 import { PROGRESS_COOKIE, writePosition } from '../../lib/position';
 import { movedTo, type ReadMark, type ReadNext } from '../../lib/read-mark';
 import { numberedTitle } from '../../lib/refs';
+import { LoadLine } from '../site/LoadLine';
 
 /**
  * Writes the position the cookie holds now, moved to `mark`: a page left
@@ -23,11 +24,6 @@ function writeMoved(mark: ReadMark): void {
   const raw = document.cookie.split('; ').find((part) => part.startsWith(`${PROGRESS_COOKIE}=`));
   const next = movedTo(parseProgressCookie(raw?.slice(PROGRESS_COOKIE.length + 1)), mark);
   if (next !== null) writePosition(next);
-}
-
-/** A thin line after 300 ms while the page is drawn again (REFONTE.md, « Vitesse »). */
-function Pending({ on }: { readonly on: boolean; }): ReactElement | null {
-  return on ? <span className='lline' aria-hidden='true' /> : null;
 }
 
 /** « J'ai lu ce chapitre », in the bar of a page the reader has not reached. */
@@ -50,7 +46,7 @@ export function ReadHereButton(
       }}
     >
       {t(locale, mark.axis === 'manga' ? 'readThisChapter' : 'readThisEpisode')}
-      <Pending on={pending} />
+      <LoadLine on={pending} />
     </button>
   );
 }
@@ -81,7 +77,7 @@ export function ReadNextButton(
     >
       <small>{t(locale, next.axis === 'manga' ? 'readNextChapter' : 'readNextEpisode')}</small>
       <span>{numberedTitle(type, next.n, locale) ?? next.n}</span>
-      <Pending on={pending} />
+      <LoadLine on={pending} />
     </button>
   );
 }

@@ -23,10 +23,11 @@ this file is the current status + the open threads.
   ou se redessine (position, langue). Pas de `loading.tsx` : il répondrait
   200 avant de savoir si la page existe.
 - Les apparitions de Luffy pèsent 84 ko au lieu de 566 (17 au lieu de 125
-  compressés) : au-delà de 60 numéros, la liste voyage en suites.
+  compressés) : au-delà de 60 numéros, la liste voyage en suites, sans le nom du chapitre au survol.
 - Le choix de langue reste visible en bas de la colonne et du menu.
 - Espaces insécables posées par `t()` ; onglets qui gardent `?scope=` ;
-  « d'après » pour une valeur datée par une fiche de databook ; page
+  « d'après la fiche de databook 0559 », « d'après le SBS du tome 74 » pour
+  une valeur dite hors de l'histoire ; page
   `/design`.
 - Mesuré et laissé tel quel : l'accueil affiche son titre en 1,6 s (4G
   lente, processeur bridé, en local, budget 2,5 s) et la recherche répond

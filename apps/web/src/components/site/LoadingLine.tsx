@@ -1,22 +1,27 @@
 'use client';
 /**
  * The thin line at the top of the window while the next page, or the
- * same one after the position or the language changed, is on its way. It
- * shows after 300 ms (globals.css, `.lline`). A `loading.tsx` would do it
+ * same one after the position or the language changed, is on its way. A `loading.tsx` would do it
  * too, but it answers 200 before the page is known: a missing page would
  * no longer be a 404, nor a moved one a redirect.
  */
 import { usePathname, useSearchParams } from 'next/navigation';
 import { type ReactElement, Suspense, useEffect, useState } from 'react';
 import { followed } from '../../lib/followed';
+import { LoadLine } from './LoadLine';
 
 const START = 'wiki:loading';
 /** A page that never comes (network lost) stops saying it is coming. */
 const GIVE_UP = 10_000;
 
+/** Whether an address is another page than the one on screen: going to the same one loads nothing. */
+function isAway(url: URL): boolean {
+  return url.pathname !== window.location.pathname || url.search !== window.location.search;
+}
+
 /** For a page opened by the code rather than a link. */
-export function startLoading(): void {
-  window.dispatchEvent(new Event(START));
+export function startLoading(href: string): void {
+  if (isAway(new URL(href, window.location.href))) window.dispatchEvent(new Event(START));
 }
 
 function Watch({ onChange }: { readonly onChange: (going: boolean) => void; }): null {
@@ -32,9 +37,8 @@ export function LoadingLine({ refreshing }: { readonly refreshing: boolean; }): 
     const start = (): void => setGoing(true);
     const onClick = (event: MouseEvent): void => {
       const url = followed(event);
-      const here = window.location;
-      if (url === null || (url.pathname === here.pathname && url.search === here.search)) return;
-      start();
+      // A click on the page itself drops the one that was on its way.
+      if (url !== null) setGoing(isAway(url));
     };
     document.addEventListener('click', onClick, true);
     window.addEventListener(START, start);
@@ -53,7 +57,7 @@ export function LoadingLine({ refreshing }: { readonly refreshing: boolean; }): 
       <Suspense fallback={null}>
         <Watch onChange={setGoing} />
       </Suspense>
-      {going || refreshing ? <div className='lline top' aria-hidden='true' /> : null}
+      <LoadLine on={going || refreshing} top />
     </>
   );
 }

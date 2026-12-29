@@ -236,7 +236,7 @@ mirrors the two search cases: a later NAME, and a later EXISTENCE.
 
 Navigation carries an optional `scope` search param (e.g.
 `?scope=live_action`, values from the `canon-scopes` vocabulary).
-A page opened with it is drawn in that scope, and its tabs and its
+A page opened with it is drawn in that scope, and the links to its tabs and its
 redirects (old address, renamed tab) keep it. Links to other pages drop
 it (settled on 29/12, Thibault can reopen it): the view model computes
 `propagateScope` (the scope an entity whose `canon_scope` latest value,
@@ -268,6 +268,7 @@ Effect on an entity page (v1 = images + flagged values):
 | `/search?q=`              | search results                                                                                                                                       |
 | `/chronology?axis=`       | every arc on the axis followed, up to the position (`server/chronology.ts`)                                                                          |
 | `/legal`                  | the legal notice (`src/lib/legal.ts`)                                                                                                                |
+| `/design`                 | the design system at full size, `noindex`, linked from nowhere (`docs/design-system.md`)                                                             |
 
 **Without a position**, an entity page opens as at its first
 appearance (the cursor set to that chapter or episode, or to the page's
@@ -518,7 +519,8 @@ place of the segment (`/character/…`) and redirects to it; the
 canonical address names the segment form (ADR-138, `docs/SEO.md`). The
 historical `/e/{type}/{slug}` and `/t/{type}` paths redirect
 permanently (308, `next.config.ts`). A static segment wins over a type
-segment, so no entity type may be named `search`, `legal` or `api`.
+segment, so no entity type may be named `search`, `legal`,
+`chronology`, `design` or `api`.
 
 ## Images
 

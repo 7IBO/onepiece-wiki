@@ -1,6 +1,6 @@
 /**
- * The design system at full size: every token and the site's own
- * components, not copies of them (docs/design-system.md). For whoever
+ * The design system at full size: every token, and the main components
+ * drawn with the site's own classes (docs/design-system.md). For whoever
  * works on the site: no menu leads here and search engines are told to
  * leave it out.
  */
@@ -14,7 +14,11 @@ import { readReader } from '../../lib/reader';
 
 const TITLE = 'Design system';
 
-export const metadata: Metadata = { title: TITLE, robots: { index: false, follow: false } };
+export const metadata: Metadata = {
+  title: TITLE,
+  description: 'The colours, type and components of the site, at full size.',
+  robots: { index: false, follow: false },
+};
 
 const COLOURS = [
   ['bg', 'page'],
@@ -38,9 +42,9 @@ const COLOURS = [
 const TYPE = [
   ['h1', '40 / 32'],
   ['ttl', '20'],
-  ['h2', '22'],
+  ['h2', '22 / 20'],
   ['h3', '17'],
-  ['lead', '17'],
+  ['lead', '17 / 16'],
   ['note', '14'],
 ] as const;
 
@@ -57,7 +61,7 @@ const record = (status: ValueRecord['status'], display: string): ValueRecord => 
   label: 'Age',
   display,
   status,
-  since: { label: 'ch. 1', href: '/chapters/1' },
+  since: { label: 'ch. 1', href: '/chapters/1', said: false },
   until: null,
   event: null,
   epistemic: null,
@@ -96,7 +100,9 @@ export default async function DesignPage(): Promise<ReactElement> {
     <div lang='en'>
       <header className='ahead'>
         <h1 className='h1'>{TITLE}</h1>
-        <p className='lead ttl'>The site’s own components, at the size readers see them.</p>
+        <p className='lead ttl'>
+          The site’s colours, type and main components, at the size readers see them.
+        </p>
       </header>
       <Section title='Colour'>
         <div className='grid grid-cols-2 gap-4 sm:grid-cols-4'>
@@ -110,16 +116,14 @@ export default async function DesignPage(): Promise<ReactElement> {
         </div>
       </Section>
       <Section title='Type'>
-        <RowList>
+        <div className='grid gap-6'>
           {TYPE.map(([name, size]) => (
-            <div key={name} className='it'>
-              <p className='n'>
-                <span className={name}>Monkey D. Luffy</span>
-              </p>
-              <span className='m'>.{name}, {size} px</span>
+            <div key={name}>
+              <p className={name}>Monkey D. Luffy</p>
+              <p className='note'>.{name}, {size} px</p>
             </div>
           ))}
-        </RowList>
+        </div>
       </Section>
       <Section title='Buttons'>
         <div className='flex gap-2'>
@@ -133,6 +137,37 @@ export default async function DesignPage(): Promise<ReactElement> {
           <button type='button' aria-pressed='true'>Manga</button>
           <button type='button' aria-pressed='false'>Anime</button>
         </div>
+      </Section>
+      <Section title='Tabs'>
+        <nav className='stabs' aria-label='Tabs' style={{ position: 'static' }}>
+          <a href='/design' aria-current='page'>Overview</a>
+          <a href='/design'>
+            Relations<span className='cnt'>8</span>
+          </a>
+        </nav>
+      </Section>
+      <Section title='Field'>
+        <input className='inp' aria-label='Chapter' defaultValue='1043' inputMode='numeric' />
+      </Section>
+      <Section title='Table'>
+        <table className='tbl'>
+          <thead>
+            <tr>
+              <th scope='col'>Value</th>
+              <th scope='col'>Since</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>30,000,000</td>
+              <td>ch. 96</td>
+            </tr>
+            <tr>
+              <td>100,000,000</td>
+              <td>ch. 213</td>
+            </tr>
+          </tbody>
+        </table>
       </Section>
       <Section title='Rows'>
         <RowList>
@@ -156,9 +191,6 @@ export default async function DesignPage(): Promise<ReactElement> {
             <button className='btn btn-1' type='button'>Set my position</button>
           </div>
         </div>
-      </Section>
-      <Section title='Loading line'>
-        <div className='lline' aria-hidden='true' />
       </Section>
     </div>
   );

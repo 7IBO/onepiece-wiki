@@ -19,7 +19,7 @@ import { pageHeading } from '../../lib/heading';
 import { buildNav } from '../../lib/nav';
 import { axisOf, readHere } from '../../lib/read-mark';
 import { readReader } from '../../lib/reader';
-import { SCOPE_PATTERN } from '../../lib/scope';
+import { pathOf, SCOPE_PATTERN } from '../../lib/scope';
 import { canonicalUrl, pageMetadata, sectionDescription } from '../../lib/seo';
 import { isSlug } from '../../lib/slug';
 import { Overview, TabBody } from './FicheSections';
@@ -56,18 +56,6 @@ const load = cache(async (type: string, slug: string, scope: string | null) => {
 async function typeSegments(locale: Locale): Promise<ReadonlySet<string>> {
   const { groups } = await buildTypeGroups(locale, EMPTY_CURSOR);
   return new Set(groups.flatMap((group) => group.types.map((type) => type.urlSegment)));
-}
-
-/** A page's address; a redirect and the tabs keep the canon scope the reader asked for. */
-function pathOf(
-  view: { readonly urlSegment: string; readonly slug: string; },
-  section: string,
-  scope: string | null = null,
-): string {
-  const path = section === ''
-    ? `/${view.urlSegment}/${view.slug}`
-    : `/${view.urlSegment}/${view.slug}/${section}`;
-  return scope === null ? path : `${path}?scope=${encodeURIComponent(scope)}`;
 }
 
 export async function ficheMetadata(
@@ -226,7 +214,15 @@ export async function Fiche({ params, section, search }: {
         {overview ? <Infobox view={view} locale={locale} /> : null}
         <article className='body'>
           {overview
-            ? <Overview view={view} locale={locale} tabs={tabs} position={reader.cursor} />
+            ? (
+              <Overview
+                view={view}
+                locale={locale}
+                tabs={tabs}
+                position={reader.cursor}
+                scope={scope}
+              />
+            )
             : <TabBody view={view} locale={locale} tab={tab} cursor={cursor} />}
         </article>
       </div>

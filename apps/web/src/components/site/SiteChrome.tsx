@@ -68,13 +68,15 @@ export function Rail(
   );
   return (
     <>
-      {item('/', t(locale, 'home'))}
-      {nav.map((group) => (
-        <div key={group.label}>
-          <p className='sg'>{group.label}</p>
-          {group.items.map((entry) => item(entry.href, entry.label))}
-        </div>
-      ))}
+      <div className='rnav'>
+        {item('/', t(locale, 'home'))}
+        {nav.map((group) => (
+          <div key={group.label}>
+            <p className='sg'>{group.label}</p>
+            {group.items.map((entry) => item(entry.href, entry.label))}
+          </div>
+        ))}
+      </div>
       <LanguageSwitch locale={locale} />
     </>
   );
@@ -89,13 +91,15 @@ function LanguageSwitch({ locale }: { readonly locale: Locale; }): ReactElement 
     refresh();
   };
   return (
-    <div className='seg lang' role='group' aria-label={t(locale, 'language')}>
-      <button type='button' aria-pressed={locale === 'fr'} onClick={() => choose('fr')} lang='fr'>
-        Français
-      </button>
-      <button type='button' aria-pressed={locale === 'en'} onClick={() => choose('en')} lang='en'>
-        English
-      </button>
+    <div className='lang'>
+      <div className='seg' role='group' aria-label={t(locale, 'language')}>
+        <button type='button' aria-pressed={locale === 'fr'} onClick={() => choose('fr')} lang='fr'>
+          Français
+        </button>
+        <button type='button' aria-pressed={locale === 'en'} onClick={() => choose('en')} lang='en'>
+          English
+        </button>
+      </div>
     </div>
   );
 }
