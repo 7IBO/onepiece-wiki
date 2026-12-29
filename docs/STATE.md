@@ -156,9 +156,9 @@ this file is the current status + the open threads.
 - Le site sait montrer une image en haut d'une fiche, dans les listes et
   dans la bande du bas, avec son crédit (ADR-152, `IMAGES.md`). `/credits`
   et `/takedown` sont en ligne avant la première image.
-- 636 portraits et 115 couvertures de tomes sont décrits et datés dans
+- 627 portraits et 115 couvertures de tomes sont décrits et datés dans
   `data/`, liste des fichiers dans `data/import/images.json`. Le réglage
-  passe à `on` dans cette PR (THI-3444), qui ne se fusionne qu'une fois
+  passe à `on` dans cette PR, qui ne se fusionne qu'une fois
   les fichiers présents dans R2.
 
 ## 2026-12-29 : le suivi de Fandom écrit, à la main

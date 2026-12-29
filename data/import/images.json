@@ -1,9 +1,4 @@
 {
-  "images/portrait-anjo-06ea09ae6539.webp": {
-    "source": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/anjo.webp",
-    "width": 230,
-    "height": 345
-  },
   "images/portrait-benn-beckman-a38ee6c80240.webp": {
     "source": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/benn-beckman.webp",
     "width": 640,
@@ -148,11 +143,6 @@
     "source": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/nico-robin.webp",
     "width": 460,
     "height": 995
-  },
-  "images/portrait-brogy-eb22c8bd004c.webp": {
-    "source": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/brogy.webp",
-    "width": 640,
-    "height": 681
   },
   "images/portrait-brontosaurus-b667a499e6da.webp": {
     "source": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/brontosaurus.webp",
@@ -2184,11 +2174,6 @@
     "width": 640,
     "height": 533
   },
-  "images/portrait-kaya-1a3515d6a88b.webp": {
-    "source": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/kaya.webp",
-    "width": 144,
-    "height": 514
-  },
   "images/portrait-kelly-funk-ee523d1bd488.webp": {
     "source": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/kelly-funk.webp",
     "width": 536,
@@ -2329,11 +2314,6 @@
     "width": 640,
     "height": 650
   },
-  "images/portrait-loki-5b540afd5bfd.webp": {
-    "source": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/loki.webp",
-    "width": 640,
-    "height": 360
-  },
   "images/portrait-lulu-d9e5545997cf.webp": {
     "source": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/peepley-lulu.webp",
     "width": 640,
@@ -2348,11 +2328,6 @@
     "source": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/macro.webp",
     "width": 230,
     "height": 360
-  },
-  "images/portrait-magellan-e2a6197d7b61.webp": {
-    "source": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/magellan.webp",
-    "width": 640,
-    "height": 543
   },
   "images/portrait-manboshi-159476737a54.webp": {
     "source": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/manboshi.webp",
@@ -2709,11 +2684,6 @@
     "width": 640,
     "height": 1191
   },
-  "images/portrait-rocks-a99a1c59c7cd.webp": {
-    "source": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/rocks-d-xebec.webp",
-    "width": 640,
-    "height": 593
-  },
   "images/portrait-roddy-79a46296a9c0.webp": {
     "source": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/roddy.webp",
     "width": 640,
@@ -2813,11 +2783,6 @@
     "source": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/shiki.webp",
     "width": 225,
     "height": 350
-  },
-  "images/portrait-shinobu-4589232940d9.webp": {
-    "source": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/shinobu.webp",
-    "width": 640,
-    "height": 1107
   },
   "images/portrait-shirahoshi-3cc84a0d67e5.webp": {
     "source": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/shirahoshi.webp",
@@ -3024,11 +2989,6 @@
     "width": 640,
     "height": 646
   },
-  "images/portrait-vander-decken-bdc016285ac6.webp": {
-    "source": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/vander-decken.webp",
-    "width": 592,
-    "height": 592
-  },
   "images/portrait-vegapunk-109840e625e8.webp": {
     "source": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/vegapunk.webp",
     "width": 451,
@@ -3088,11 +3048,6 @@
     "source": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/wanda.webp",
     "width": 373,
     "height": 720
-  },
-  "images/portrait-wapol-71d53bd6ff43.webp": {
-    "source": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/wapol.webp",
-    "width": 640,
-    "height": 714
   },
   "images/portrait-warden-0c6df93a2e0f.webp": {
     "source": "https://hlryizauzapedkefdviw.supabase.co/storage/v1/object/public/characters/chief.webp",

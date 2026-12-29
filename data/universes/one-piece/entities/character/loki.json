@@ -54,13 +54,6 @@
       "qualifiers": {
         "since": "manga-chapter:1175"
       }
-    },
-    {
-      "type": "depicted-by",
-      "target": "image:portrait-loki",
-      "qualifiers": {
-        "role": "primary_portrait"
-      }
     }
   ]
 }

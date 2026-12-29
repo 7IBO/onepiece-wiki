@@ -13,11 +13,16 @@ function textOf(data: unknown, property: string): string {
   return typeof value?.value === 'string' ? value.value.trim() : '';
 }
 
+/** The page links to it, so nothing but a web page passes. */
+function isWebAddress(value: string): boolean {
+  return URL.canParse(value) && /^https?:$/.test(new URL(value).protocol);
+}
+
 /** One line per fault; none for an image that may go online. */
 export function imageFaults(id: string, data: unknown): readonly string[] {
   const faults: string[] = [];
   if (textOf(data, 'rights_holder') === '') faults.push(`${id}: no rights_holder`);
-  if (!URL.canParse(textOf(data, 'source_url'))) faults.push(`${id}: no source_url`);
+  if (!isWebAddress(textOf(data, 'source_url'))) faults.push(`${id}: no source_url`);
   if (textOf(data, 'license') === STAGING_LICENSE) faults.push(`${id}: ${STAGING_LICENSE}`);
   return faults;
 }

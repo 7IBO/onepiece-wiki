@@ -22,13 +22,5 @@
       "value": "01-01"
     }
   },
-  "relations": [
-    {
-      "type": "depicted-by",
-      "target": "image:portrait-anjo",
-      "qualifiers": {
-        "role": "primary_portrait"
-      }
-    }
-  ]
+  "relations": []
 }

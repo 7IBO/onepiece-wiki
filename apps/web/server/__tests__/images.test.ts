@@ -47,11 +47,13 @@ describe.skipIf(!existsSync(DB_PATH))('images (real artifact)', () => {
   test('the switch sends no image and no address of one', async () => {
     process.env['WORK_IMAGES'] = 'off';
     const { buildTypeListView } = await import('../views.ts');
-    const { buildImageCredits } = await import('../images.ts');
+    const { buildImageCredits, homeImage } = await import('../images.ts');
+    const { getCatalogue } = await import('../catalogue.ts');
     const sent = JSON.stringify([
       await page('character', 'monkey-d-luffy', cursor(1100)),
       await buildTypeListView('characters', 'en', cursor(1100)),
       buildImageCredits(),
+      homeImage(await getCatalogue(), cursor(1100), 'en', String),
     ]);
     expect(sent).not.toContain(LUFFY);
     expect(sent).not.toContain('assets.one-piece.wiki');
@@ -110,7 +112,7 @@ describe.skipIf(!existsSync(DB_PATH))('images (real artifact)', () => {
     const cover = (at: ProgressCursor): string | undefined =>
       homeImage(cat, at, 'en', (n) => `Volume ${n}`)?.alt;
     expect(cover({ manga: null, anime: null })).toBe('Volume 1');
-    expect(cover(cursor(7))).toBeUndefined();
+    expect(cover(cursor(7))).toBe('Volume 1');
     expect(cover(cursor(602))).toBe('Volume 60');
     expect(cover(cursor(603))).toBe('Volume 61');
   });

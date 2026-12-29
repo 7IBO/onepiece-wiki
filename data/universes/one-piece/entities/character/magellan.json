@@ -38,13 +38,6 @@
       "qualifiers": {
         "since": "manga-chapter:534"
       }
-    },
-    {
-      "type": "depicted-by",
-      "target": "image:portrait-magellan",
-      "qualifiers": {
-        "role": "primary_portrait"
-      }
     }
   ]
 }

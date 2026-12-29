@@ -48,13 +48,6 @@
         "until": "manga-chapter:1159",
         "loyalty_status": "former_member"
       }
-    },
-    {
-      "type": "depicted-by",
-      "target": "image:portrait-rocks",
-      "qualifiers": {
-        "role": "primary_portrait"
-      }
     }
   ]
 }

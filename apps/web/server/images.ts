@@ -246,7 +246,7 @@ const FIRST_VOLUME: ProgressCursor = { manga: 8, anime: null };
 
 /**
  * The home's image: the cover of the last volume the reader has read
- * through, the first one's for a reader who gave no position.
+ * through, the first one's before that or without a position.
  */
 export function homeImage(
   cat: ValidatedCatalogue,
@@ -255,7 +255,16 @@ export function homeImage(
   nameOf: (n: number) => string,
 ): ImageView | null {
   if (!workImagesShown()) return null;
-  const at = cursorActive(cursor) ? cursor : FIRST_VOLUME;
+  return lastCover(cat, cursorActive(cursor) ? cursor : FIRST_VOLUME, locale, nameOf)
+    ?? lastCover(cat, FIRST_VOLUME, locale, nameOf);
+}
+
+function lastCover(
+  cat: ValidatedCatalogue,
+  at: ProgressCursor,
+  locale: Locale,
+  nameOf: (n: number) => string,
+): ImageView | null {
   let best: { readonly n: number; readonly view: ImageView; } | null = null;
   for (const row of db.listEntitiesByType('volume')) {
     const n = Number(row.slug);

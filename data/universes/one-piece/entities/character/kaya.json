@@ -38,13 +38,6 @@
       "qualifiers": {
         "since": "manga-chapter:23"
       }
-    },
-    {
-      "type": "depicted-by",
-      "target": "image:portrait-kaya",
-      "qualifiers": {
-        "role": "primary_portrait"
-      }
     }
   ]
 }

@@ -141,7 +141,7 @@ list and its file on R2. `bun run validate` refuses an image without a
 rights holder or a source (`packages/schema-engine/src/image-rights.ts`).
 
 **The home page** shows the cover of the last volume the reader has read
-through. A reader without a position gets the cover of volume 1, the only
+through. Before the end of volume 1, or without a position, it is volume 1's, the only
 cover shown without one.
 
 ## Upload workflow

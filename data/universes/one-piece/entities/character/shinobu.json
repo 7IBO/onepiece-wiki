@@ -44,13 +44,6 @@
       "qualifiers": {
         "since": "manga-chapter:970"
       }
-    },
-    {
-      "type": "depicted-by",
-      "target": "image:portrait-shinobu",
-      "qualifiers": {
-        "role": "primary_portrait"
-      }
     }
   ]
 }
