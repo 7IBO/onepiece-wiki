@@ -56,8 +56,9 @@ Deep dives (read when relevant):
 ## License
 
 The code is under the MIT License ([`LICENSE`](./LICENSE)). The data in
-`data/` is under CC BY-SA 4.0 ([`LICENSE-DATA`](./LICENSE-DATA)): credit
+`data/`, its migration scripts aside, is under CC BY-SA 4.0 ([`LICENSE-DATA`](./LICENSE-DATA)): credit
 "OnePiece.wiki contributors" with a link to https://onepiece.wiki.
 [`NOTICE`](./NOTICE) lists what neither licence covers: One Piece itself,
 which belongs to Eiichiro Oda, Shueisha and Toei Animation, the test
-extracts of Fandom (CC BY-SA 3.0) and the fonts (SIL OFL 1.1).
+extracts of Fandom (CC BY-SA 3.0), the fonts (SIL OFL 1.1) and the
+mockups of `design/`.
