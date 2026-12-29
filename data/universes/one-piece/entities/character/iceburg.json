@@ -45,6 +45,7 @@
       "target": "organization:tom-s-workers",
       "qualifiers": {
         "since": "manga-chapter:352",
+        "until": "manga-chapter:352",
         "loyalty_status": "former_member"
       }
     }

@@ -102,6 +102,15 @@
       "qualifiers": {
         "since": "manga-chapter:1053"
       }
+    },
+    {
+      "type": "member-of",
+      "target": "organization:dadan-family",
+      "qualifiers": {
+        "since": "manga-chapter:582",
+        "until": "manga-chapter:582",
+        "loyalty_status": "former_member"
+      }
     }
   ]
 }

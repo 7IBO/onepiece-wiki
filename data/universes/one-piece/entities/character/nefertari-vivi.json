@@ -39,9 +39,18 @@
   "relations": [
     {
       "type": "member-of",
+      "target": "organization:baroque-works",
+      "qualifiers": {
+        "since": "manga-chapter:110",
+        "until": "manga-chapter:110"
+      }
+    },
+    {
+      "type": "member-of",
       "target": "organization:sand-sand-clan",
       "qualifiers": {
         "since": "manga-chapter:163",
+        "until": "manga-chapter:163",
         "loyalty_status": "former_member"
       }
     }

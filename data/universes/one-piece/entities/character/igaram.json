@@ -50,5 +50,14 @@
       "value": "X"
     }
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "organization:baroque-works",
+      "qualifiers": {
+        "since": "manga-chapter:110",
+        "until": "manga-chapter:110"
+      }
+    }
+  ]
 }

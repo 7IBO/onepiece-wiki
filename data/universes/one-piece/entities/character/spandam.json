@@ -52,6 +52,7 @@
       "target": "organization:cp5",
       "qualifiers": {
         "since": "manga-chapter:358",
+        "until": "manga-chapter:358",
         "loyalty_status": "former_member"
       }
     }

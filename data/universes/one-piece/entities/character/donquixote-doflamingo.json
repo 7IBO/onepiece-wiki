@@ -58,6 +58,15 @@
         "since": "manga-chapter:303",
         "until": "manga-chapter:801"
       }
+    },
+    {
+      "type": "member-of",
+      "target": "organization:world-nobles",
+      "qualifiers": {
+        "since": "manga-chapter:763",
+        "until": "manga-chapter:763",
+        "loyalty_status": "former_member"
+      }
     }
   ]
 }

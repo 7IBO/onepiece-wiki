@@ -56,6 +56,7 @@
       "target": "organization:mads",
       "qualifiers": {
         "since": "manga-chapter:1072",
+        "until": "manga-chapter:1072",
         "loyalty_status": "former_member"
       }
     }

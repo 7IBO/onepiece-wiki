@@ -44,7 +44,9 @@
       "type": "member-of",
       "target": "organization:world-nobles",
       "qualifiers": {
-        "since": "manga-chapter:1073"
+        "since": "manga-chapter:1073",
+        "until": "manga-chapter:1125",
+        "departure_reason": "deceased"
       }
     }
   ]

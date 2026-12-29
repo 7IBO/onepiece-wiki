@@ -41,6 +41,7 @@
       "target": "organization:kouzuki-family",
       "qualifiers": {
         "since": "manga-chapter:943",
+        "until": "manga-chapter:943",
         "loyalty_status": "former_member"
       }
     }

@@ -65,7 +65,8 @@
       "type": "member-of",
       "target": "organization:nine-red-scabbards",
       "qualifiers": {
-        "since": "manga-chapter:932"
+        "since": "manga-chapter:932",
+        "role": "leader"
       }
     }
   ]

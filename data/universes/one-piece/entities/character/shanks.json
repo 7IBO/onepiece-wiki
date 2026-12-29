@@ -41,6 +41,14 @@
     },
     {
       "type": "member-of",
+      "target": "organization:knights-of-god",
+      "qualifiers": {
+        "since": "manga-chapter:1167",
+        "until": "manga-chapter:1168"
+      }
+    },
+    {
+      "type": "member-of",
       "target": "organization:figarland-family",
       "qualifiers": {
         "since": "manga-chapter:1138"

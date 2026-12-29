@@ -45,10 +45,28 @@
   "relations": [
     {
       "type": "member-of",
+      "target": "organization:marines",
+      "qualifiers": {
+        "since": "manga-chapter:1097",
+        "until": "manga-chapter:1097",
+        "loyalty_status": "former_member"
+      }
+    },
+    {
+      "type": "member-of",
       "target": "organization:revolutionary-army",
       "qualifiers": {
         "since": "manga-chapter:432",
         "role": "leader"
+      }
+    },
+    {
+      "type": "member-of",
+      "target": "organization:freedom-fighters",
+      "qualifiers": {
+        "since": "manga-chapter:1066",
+        "until": "manga-chapter:1066",
+        "loyalty_status": "former_member"
       }
     }
   ]

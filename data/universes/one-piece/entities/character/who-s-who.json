@@ -59,6 +59,7 @@
       "target": "organization:cp9",
       "qualifiers": {
         "since": "manga-chapter:1017",
+        "until": "manga-chapter:1017",
         "loyalty_status": "former_member"
       }
     }

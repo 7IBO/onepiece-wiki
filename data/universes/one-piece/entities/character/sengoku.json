@@ -42,9 +42,7 @@
       "type": "member-of",
       "target": "organization:marines",
       "qualifiers": {
-        "since": "manga-chapter:234",
-        "until": "manga-chapter:594",
-        "departure_reason": "resigned"
+        "since": "manga-chapter:234"
       }
     }
   ]

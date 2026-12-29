@@ -49,6 +49,15 @@
     {
       "type": "resides-in",
       "target": "location:cocoyasi-village"
+    },
+    {
+      "type": "member-of",
+      "target": "organization:marines",
+      "qualifiers": {
+        "since": "manga-chapter:77",
+        "until": "manga-chapter:77",
+        "loyalty_status": "former_member"
+      }
     }
   ]
 }

@@ -54,7 +54,9 @@
       "target": "organization:marines",
       "qualifiers": {
         "since": "manga-chapter:673",
-        "loyalty_status": "undercover"
+        "until": "manga-chapter:698",
+        "loyalty_status": "undercover",
+        "departure_reason": "deceased"
       }
     }
   ]
