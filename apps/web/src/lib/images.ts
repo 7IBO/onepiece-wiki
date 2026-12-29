@@ -1,5 +1,5 @@
 /**
- * The one switch for the images of the work (docs/IMAGES.md, ADR-150).
+ * The one switch for the images of the work (docs/IMAGES.md, ADR-152).
  * Off, the server sends no image and no address of one, and every page
  * goes back to its coloured tiles. `WORK_IMAGES` in the environment wins
  * over the default: `off` in Vercel and a redeploy take them all down

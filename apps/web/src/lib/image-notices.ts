@@ -1,4 +1,4 @@
-/** The two pages images go online with (ADR-107, ADR-150): who they belong to, and how to have one removed. */
+/** The two pages images go online with (ADR-107, ADR-152): who they belong to, and how to have one removed. */
 import type { Locale } from './chrome';
 import { CONTACT, type LegalNotice } from './legal';
 

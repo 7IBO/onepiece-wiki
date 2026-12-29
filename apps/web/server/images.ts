@@ -1,5 +1,5 @@
 /**
- * What pages show of the `image` entities (docs/IMAGES.md, ADR-150).
+ * What pages show of the `image` entities (docs/IMAGES.md, ADR-152).
  * Every image goes through this module, so two rules hold everywhere:
  * the address of a picture leaves the server only for a reader who has
  * reached it, and one switch (`workImagesShown`) sends none at all.

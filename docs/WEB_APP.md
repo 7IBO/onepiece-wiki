@@ -548,16 +548,18 @@ place of the segment (`/character/…`) and redirects to it; the
 canonical address names the segment form (ADR-138, `docs/SEO.md`). The
 historical `/e/{type}/{slug}` and `/t/{type}` paths redirect
 permanently (308, `next.config.ts`). A static segment wins over a type
-segment, so no entity type may be named `search`, `legal`,
-`chronology`, `design` or `api`.
+segment, so no entity type may be named `search`, `legal`, `credits`,
+`takedown`, `chronology`, `design` or `api`.
 
 ## Images
 
-None of the work in v0 (`src/lib/images.ts`, settled on 26/12 after
-the counter-analysis): the data keeps its images, the site shows them
-once their rights are decided (`docs/IMAGES.md`). The pieces are
-drawn for them: the box's image with its credit (i), a 44 px thumbnail
-in a row, the gallery tab.
+One switch, `src/lib/images.ts`, shows or hides every image of the work;
+what may be shown and how to take it down are in `docs/IMAGES.md`. The
+rules of choice are in `server/images.ts`: the top of the page, the cards
+and the rows take the best image the reader may see, and the page takes
+that image's hue. The band at the foot of a page (`PageImages`) lists its
+images and opens a window with their credit. There is no gallery tab: an
+old address with `tab=gallery` opens the page's first tab.
 
 ## i18n
 
