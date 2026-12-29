@@ -1,0 +1,40 @@
+{
+  "id": "character:s-snake",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "s-snake",
+  "canonical_name_key": "character.s-snake.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.s-snake.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:1068"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:1068"
+      }
+    ],
+    "height": [
+      {
+        "value": 208,
+        "source": "databook-card:1695"
+      }
+    ],
+    "blood_type": {
+      "value": "S"
+    }
+  },
+  "relations": [
+    {
+      "type": "resides-in",
+      "target": "location:egghead",
+      "qualifiers": {
+        "since": "manga-chapter:1068"
+      }
+    }
+  ]
+}

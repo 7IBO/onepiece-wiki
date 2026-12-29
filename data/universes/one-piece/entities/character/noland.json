@@ -1,0 +1,54 @@
+{
+  "id": "character:noland",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "noland",
+  "canonical_name_key": "character.noland.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.noland.name.noland",
+        "name_type": "alias",
+        "since": "manga-chapter:227"
+      },
+      {
+        "value_key": "character.noland.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:228"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:227"
+      },
+      {
+        "value": "dead",
+        "since": "manga-chapter:228"
+      }
+    ],
+    "height": [
+      {
+        "value": 220,
+        "source": "databook-card:0318"
+      }
+    ],
+    "birthday": {
+      "value": "10-09"
+    },
+    "blood_type": {
+      "value": "S"
+    }
+  },
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "organization:mont-blanc-family",
+      "qualifiers": {
+        "since": "manga-chapter:228",
+        "until": "manga-chapter:228",
+        "loyalty_status": "former_member"
+      }
+    }
+  ]
+}

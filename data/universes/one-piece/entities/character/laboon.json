@@ -1,0 +1,39 @@
+{
+  "id": "character:laboon",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "laboon",
+  "canonical_name_key": "character.laboon.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.laboon.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:103"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:103"
+      }
+    ],
+    "birthday": {
+      "value": "09-16"
+    },
+    "blood_type": {
+      "value": "F"
+    }
+  },
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "crew:rumbar-pirates",
+      "qualifiers": {
+        "since": "manga-chapter:486",
+        "until": "manga-chapter:486",
+        "loyalty_status": "former_member"
+      }
+    }
+  ]
+}

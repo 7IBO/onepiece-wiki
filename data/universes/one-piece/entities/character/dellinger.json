@@ -1,0 +1,49 @@
+{
+  "id": "character:dellinger",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "dellinger",
+  "canonical_name_key": "character.dellinger.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.dellinger.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:702"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:702"
+      }
+    ],
+    "age": [
+      {
+        "value": 16,
+        "source": "sbs:volume-75"
+      }
+    ],
+    "height": [
+      {
+        "value": 145,
+        "source": "databook-card:0902"
+      }
+    ],
+    "birthday": {
+      "value": "08-11"
+    },
+    "blood_type": {
+      "value": "S"
+    }
+  },
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "crew:donquixote-pirates",
+      "qualifiers": {
+        "since": "manga-chapter:702"
+      }
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "id": "character:kaya",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "kaya",
+  "canonical_name_key": "character.kaya.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.kaya.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:23"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:23"
+      }
+    ],
+    "height": [
+      {
+        "value": 169,
+        "source": "databook-card:0063"
+      }
+    ],
+    "birthday": {
+      "value": "08-24"
+    },
+    "blood_type": {
+      "value": "F"
+    }
+  },
+  "relations": [
+    {
+      "type": "resides-in",
+      "target": "location:syrup-village",
+      "qualifiers": {
+        "since": "manga-chapter:23"
+      }
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "id": "character:kuroobi",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "kuroobi",
+  "canonical_name_key": "character.kuroobi.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.kuroobi.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:75"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:75"
+      }
+    ],
+    "height": [
+      {
+        "value": 252,
+        "source": "databook-card:0103"
+      }
+    ],
+    "birthday": {
+      "value": "10-25"
+    },
+    "blood_type": {
+      "value": "S"
+    }
+  },
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "crew:arlong-pirates",
+      "qualifiers": {
+        "since": "manga-chapter:75"
+      }
+    },
+    {
+      "type": "member-of",
+      "target": "crew:sun-pirates",
+      "qualifiers": {
+        "since": "manga-chapter:620",
+        "until": "manga-chapter:620",
+        "loyalty_status": "former_member"
+      }
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "id": "character:sweet-pea",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "sweet-pea",
+  "canonical_name_key": "character.sweet-pea.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.sweet-pea.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:518"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:518"
+      }
+    ],
+    "birthday": {
+      "value": "01-14"
+    }
+  },
+  "relations": []
+}

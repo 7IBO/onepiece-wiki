@@ -1,0 +1,54 @@
+{
+  "id": "character:tenguyama-hitetsu",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "tenguyama-hitetsu",
+  "canonical_name_key": "character.tenguyama-hitetsu.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.tenguyama-hitetsu.name.tenguyama-hitetsu",
+        "name_type": "alias",
+        "since": "manga-chapter:912"
+      },
+      {
+        "value_key": "character.tenguyama-hitetsu.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:1053"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:912"
+      }
+    ],
+    "age": [
+      {
+        "value": 81,
+        "source": "databook-card:1260"
+      }
+    ],
+    "height": [
+      {
+        "value": 214,
+        "source": "databook-card:1260"
+      }
+    ],
+    "birthday": {
+      "value": "05-19"
+    },
+    "blood_type": {
+      "value": "F"
+    }
+  },
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "organization:kouzuki-family",
+      "qualifiers": {
+        "since": "manga-chapter:1053"
+      }
+    }
+  ]
+}

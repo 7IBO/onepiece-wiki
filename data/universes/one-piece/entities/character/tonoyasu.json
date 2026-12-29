@@ -1,0 +1,58 @@
+{
+  "id": "character:tonoyasu",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "tonoyasu",
+  "canonical_name_key": "character.tonoyasu.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.tonoyasu.name.tonoyasu",
+        "name_type": "alias",
+        "since": "manga-chapter:929"
+      },
+      {
+        "value_key": "character.tonoyasu.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:942"
+      }
+    ],
+    "epithet": [
+      {
+        "value_key": "character.tonoyasu.epithet.yasu-the-hedgehog",
+        "since": "manga-chapter:941"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:929"
+      },
+      {
+        "value": "dead",
+        "since": "manga-chapter:942"
+      }
+    ],
+    "height": [
+      {
+        "value": 155,
+        "source": "databook-card:1341"
+      }
+    ],
+    "birthday": {
+      "value": "04-02"
+    },
+    "blood_type": {
+      "value": "F"
+    }
+  },
+  "relations": [
+    {
+      "type": "resides-in",
+      "target": "location:flower-capital",
+      "qualifiers": {
+        "since": "manga-chapter:929"
+      }
+    }
+  ]
+}

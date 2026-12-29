@@ -1,0 +1,62 @@
+{
+  "id": "character:urouge",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "urouge",
+  "canonical_name_key": "character.urouge.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.urouge.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:498"
+      }
+    ],
+    "epithet": [
+      {
+        "value_key": "character.urouge.epithet.mad-monk",
+        "since": "manga-chapter:498"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:498"
+      }
+    ],
+    "bounty": [
+      {
+        "value": 108000000,
+        "since": "manga-chapter:498"
+      }
+    ],
+    "height": [
+      {
+        "value": 388,
+        "source": "sbs:volume-68"
+      }
+    ],
+    "birthday": {
+      "value": "08-01"
+    },
+    "blood_type": {
+      "value": "S"
+    }
+  },
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "crew:fallen-monk-pirates",
+      "qualifiers": {
+        "since": "manga-chapter:498"
+      }
+    },
+    {
+      "type": "resides-in",
+      "target": "location:ballon-terminal",
+      "qualifiers": {
+        "since": "manga-chapter:793"
+      }
+    }
+  ]
+}

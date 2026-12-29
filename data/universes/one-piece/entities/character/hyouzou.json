@@ -1,0 +1,49 @@
+{
+  "id": "character:hyouzou",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "hyouzou",
+  "canonical_name_key": "character.hyouzou.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.hyouzou.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:610"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:610"
+      }
+    ],
+    "age": [
+      {
+        "value": 39,
+        "source": "databook-card:0722"
+      }
+    ],
+    "height": [
+      {
+        "value": 327,
+        "source": "databook-card:0722"
+      }
+    ],
+    "birthday": {
+      "value": "04-18"
+    },
+    "blood_type": {
+      "value": "X"
+    }
+  },
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "crew:new-fish-man-pirates",
+      "qualifiers": {
+        "since": "manga-chapter:610"
+      }
+    }
+  ]
+}

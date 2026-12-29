@@ -1,0 +1,49 @@
+{
+  "id": "character:krieg",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "krieg",
+  "canonical_name_key": "character.krieg.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.krieg.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:44"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:44"
+      }
+    ],
+    "bounty": [
+      {
+        "value": 17000000,
+        "since": "manga-chapter:96"
+      }
+    ],
+    "height": [
+      {
+        "value": 243,
+        "source": "databook-card:0084"
+      }
+    ],
+    "birthday": {
+      "value": "09-19"
+    },
+    "blood_type": {
+      "value": "XF"
+    }
+  },
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "crew:krieg-pirates",
+      "qualifiers": {
+        "since": "manga-chapter:45"
+      }
+    }
+  ]
+}

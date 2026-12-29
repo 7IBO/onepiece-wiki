@@ -1,0 +1,22 @@
+{
+  "id": "character:emet",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "emet",
+  "canonical_name_key": "character.emet.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.emet.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:1119"
+      }
+    ],
+    "status": [
+      {
+        "value": "unknown"
+      }
+    ]
+  },
+  "relations": []
+}

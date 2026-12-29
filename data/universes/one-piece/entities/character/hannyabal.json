@@ -1,0 +1,35 @@
+{
+  "id": "character:hannyabal",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "hannyabal",
+  "canonical_name_key": "character.hannyabal.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.hannyabal.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:526"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:526"
+      }
+    ],
+    "height": [
+      {
+        "value": 309,
+        "source": "databook-card:0571"
+      }
+    ],
+    "birthday": {
+      "value": "08-28"
+    },
+    "blood_type": {
+      "value": "S"
+    }
+  },
+  "relations": []
+}

@@ -1,0 +1,26 @@
+{
+  "id": "character:goro",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "goro",
+  "canonical_name_key": "character.goro.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.goro.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:318"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:318"
+      }
+    ],
+    "birthday": {
+      "value": "11-26"
+    }
+  },
+  "relations": []
+}

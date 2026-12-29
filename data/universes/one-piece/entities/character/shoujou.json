@@ -1,0 +1,56 @@
+{
+  "id": "character:shoujou",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "shoujou",
+  "canonical_name_key": "character.shoujou.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.shoujou.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:226"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:226"
+      }
+    ],
+    "bounty": [
+      {
+        "value": 36000000,
+        "since": "manga-chapter:226"
+      }
+    ],
+    "height": [
+      {
+        "value": 351,
+        "source": "databook-card:0251"
+      }
+    ],
+    "birthday": {
+      "value": "05-08"
+    },
+    "blood_type": {
+      "value": "X"
+    }
+  },
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "crew:shoujou-pirates",
+      "qualifiers": {
+        "since": "manga-chapter:226"
+      }
+    },
+    {
+      "type": "member-of",
+      "target": "crew:saruyama-alliance",
+      "qualifiers": {
+        "since": "manga-chapter:227"
+      }
+    }
+  ]
+}

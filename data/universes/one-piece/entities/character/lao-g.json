@@ -1,0 +1,49 @@
+{
+  "id": "character:lao-g",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "lao-g",
+  "canonical_name_key": "character.lao-g.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.lao-g.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:702"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:702"
+      }
+    ],
+    "age": [
+      {
+        "value": 70,
+        "source": "sbs:volume-75"
+      }
+    ],
+    "height": [
+      {
+        "value": 157,
+        "source": "databook-card:0907"
+      }
+    ],
+    "birthday": {
+      "value": "10-07"
+    },
+    "blood_type": {
+      "value": "F"
+    }
+  },
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "crew:donquixote-pirates",
+      "qualifiers": {
+        "since": "manga-chapter:702"
+      }
+    }
+  ]
+}

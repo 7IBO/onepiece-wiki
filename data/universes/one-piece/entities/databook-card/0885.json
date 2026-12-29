@@ -1,0 +1,12 @@
+{
+  "id": "databook-card:0885",
+  "type": "databook-card",
+  "schema_version": 1,
+  "slug": "0885",
+  "properties": {
+    "card_number": {
+      "value": "0885"
+    }
+  },
+  "relations": []
+}

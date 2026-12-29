@@ -1,0 +1,77 @@
+{
+  "id": "character:kouzuki-toki",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "kouzuki-toki",
+  "canonical_name_key": "character.kouzuki-toki.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.kouzuki-toki.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:920"
+      }
+    ],
+    "status": [
+      {
+        "value": "dead",
+        "since": "manga-chapter:920"
+      }
+    ],
+    "height": [
+      {
+        "value": 190,
+        "source": "databook-card:1508"
+      }
+    ],
+    "birthday": {
+      "value": "01-19"
+    },
+    "blood_type": {
+      "value": "X"
+    }
+  },
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "organization:kouzuki-family",
+      "qualifiers": {
+        "since": "manga-chapter:920"
+      }
+    },
+    {
+      "type": "ate-fruit",
+      "target": "devil-fruit:toki-toki-no-mi",
+      "qualifiers": {
+        "since": "manga-chapter:920"
+      }
+    },
+    {
+      "type": "member-of",
+      "target": "crew:whitebeard-pirates",
+      "qualifiers": {
+        "since": "manga-chapter:965",
+        "until": "manga-chapter:965",
+        "loyalty_status": "former_member"
+      }
+    },
+    {
+      "type": "member-of",
+      "target": "crew:roger-pirates",
+      "qualifiers": {
+        "since": "manga-chapter:966",
+        "until": "manga-chapter:966",
+        "loyalty_status": "former_member"
+      }
+    },
+    {
+      "type": "member-of",
+      "target": "organization:amatsuki-family",
+      "qualifiers": {
+        "since": "manga-chapter:965",
+        "until": "manga-chapter:965",
+        "loyalty_status": "former_member"
+      }
+    }
+  ]
+}

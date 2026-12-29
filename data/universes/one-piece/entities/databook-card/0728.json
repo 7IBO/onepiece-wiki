@@ -1,0 +1,12 @@
+{
+  "id": "databook-card:0728",
+  "type": "databook-card",
+  "schema_version": 1,
+  "slug": "0728",
+  "properties": {
+    "card_number": {
+      "value": "0728"
+    }
+  },
+  "relations": []
+}

@@ -1,0 +1,31 @@
+{
+  "id": "character:nitro",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "nitro",
+  "canonical_name_key": "character.nitro.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.nitro.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:851"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:851"
+      }
+    ]
+  },
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "crew:big-mom-pirates",
+      "qualifiers": {
+        "since": "manga-chapter:851"
+      }
+    }
+  ]
+}

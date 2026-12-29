@@ -1,0 +1,32 @@
+{
+  "id": "character:nola",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "nola",
+  "canonical_name_key": "character.nola.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.nola.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:267"
+      }
+    ],
+    "epithet": [
+      {
+        "value_key": "character.nola.epithet.master-of-the-sky",
+        "since": "manga-chapter:267"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:267"
+      }
+    ],
+    "birthday": {
+      "value": "03-10"
+    }
+  },
+  "relations": []
+}

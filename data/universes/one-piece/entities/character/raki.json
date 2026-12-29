@@ -1,0 +1,35 @@
+{
+  "id": "character:raki",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "raki",
+  "canonical_name_key": "character.raki.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.raki.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:251"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:251"
+      }
+    ],
+    "height": [
+      {
+        "value": 179,
+        "source": "databook-card:0297"
+      }
+    ],
+    "birthday": {
+      "value": "07-07"
+    },
+    "blood_type": {
+      "value": "S"
+    }
+  },
+  "relations": []
+}

@@ -1,0 +1,50 @@
+{
+  "id": "character:killingham",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "killingham",
+  "canonical_name_key": "character.killingham.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.killingham.name.killingham",
+        "name_type": "alias",
+        "since": "manga-chapter:1140"
+      },
+      {
+        "value_key": "character.killingham.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:1151"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:1140"
+      }
+    ]
+  },
+  "relations": [
+    {
+      "type": "ate-fruit",
+      "target": "devil-fruit:ryu-ryu-no-mi-model-kirin",
+      "qualifiers": {
+        "since": "manga-chapter:1151"
+      }
+    },
+    {
+      "type": "member-of",
+      "target": "organization:knights-of-god",
+      "qualifiers": {
+        "since": "manga-chapter:1140"
+      }
+    },
+    {
+      "type": "member-of",
+      "target": "organization:rimoshifu-family",
+      "qualifiers": {
+        "since": "manga-chapter:1151"
+      }
+    }
+  ]
+}

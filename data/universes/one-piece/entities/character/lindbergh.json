@@ -1,0 +1,49 @@
+{
+  "id": "character:lindbergh",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "lindbergh",
+  "canonical_name_key": "character.lindbergh.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.lindbergh.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:904"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:904"
+      }
+    ],
+    "age": [
+      {
+        "value": 37,
+        "source": "databook-card:1188"
+      }
+    ],
+    "height": [
+      {
+        "value": 149,
+        "source": "databook-card:1188"
+      }
+    ],
+    "birthday": {
+      "value": "05-21"
+    },
+    "blood_type": {
+      "value": "F"
+    }
+  },
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "organization:revolutionary-army",
+      "qualifiers": {
+        "since": "manga-chapter:904"
+      }
+    }
+  ]
+}

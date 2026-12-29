@@ -1,0 +1,37 @@
+{
+  "id": "character:yomo",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "yomo",
+  "canonical_name_key": "character.yomo.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.yomo.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:822"
+      }
+    ],
+    "epithet": [
+      {
+        "value_key": "character.yomo.epithet.pastor-yomo",
+        "since": "manga-chapter:822"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:822"
+      }
+    ]
+  },
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "organization:inuarashi-musketeer-squad",
+      "qualifiers": {
+        "since": "manga-chapter:822"
+      }
+    }
+  ]
+}

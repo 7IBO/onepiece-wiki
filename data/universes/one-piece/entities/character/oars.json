@@ -1,0 +1,44 @@
+{
+  "id": "character:oars",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "oars",
+  "canonical_name_key": "character.oars.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.oars.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:456"
+      }
+    ],
+    "epithet": [
+      {
+        "value_key": "character.oars.epithet.devil",
+        "since": "manga-chapter:456"
+      }
+    ],
+    "status": [
+      {
+        "value": "dead",
+        "since": "manga-chapter:456"
+      }
+    ],
+    "birthday": {
+      "value": "10-04"
+    },
+    "blood_type": {
+      "value": "F"
+    }
+  },
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "crew:thriller-bark-pirates",
+      "qualifiers": {
+        "since": "manga-chapter:456",
+        "until": "manga-chapter:483"
+      }
+    }
+  ]
+}

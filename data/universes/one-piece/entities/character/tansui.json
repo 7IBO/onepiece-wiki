@@ -1,0 +1,40 @@
+{
+  "id": "character:tansui",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "tansui",
+  "canonical_name_key": "character.tansui.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.tansui.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:197"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:197"
+      }
+    ]
+  },
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "crew:macro-pirates",
+      "qualifiers": {
+        "since": "manga-chapter:197"
+      }
+    },
+    {
+      "type": "member-of",
+      "target": "crew:sun-pirates",
+      "qualifiers": {
+        "since": "manga-chapter:621",
+        "until": "manga-chapter:621",
+        "loyalty_status": "former_member"
+      }
+    }
+  ]
+}

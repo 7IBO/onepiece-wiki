@@ -1,0 +1,50 @@
+{
+  "id": "character:masira",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "masira",
+  "canonical_name_key": "character.masira.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.masira.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:219"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:219"
+      }
+    ],
+    "height": [
+      {
+        "value": 345,
+        "source": "databook-card:0235"
+      }
+    ],
+    "birthday": {
+      "value": "03-04"
+    },
+    "blood_type": {
+      "value": "F"
+    }
+  },
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "crew:masira-pirates",
+      "qualifiers": {
+        "since": "manga-chapter:219"
+      }
+    },
+    {
+      "type": "member-of",
+      "target": "crew:saruyama-alliance",
+      "qualifiers": {
+        "since": "manga-chapter:227"
+      }
+    }
+  ]
+}

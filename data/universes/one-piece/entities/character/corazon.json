@@ -1,0 +1,66 @@
+{
+  "id": "character:corazon",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "corazon",
+  "canonical_name_key": "character.corazon.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.corazon.name.corazon",
+        "name_type": "alias",
+        "since": "manga-chapter:749"
+      },
+      {
+        "value_key": "character.corazon.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:763"
+      }
+    ],
+    "status": [
+      {
+        "value": "dead",
+        "since": "manga-chapter:749"
+      }
+    ],
+    "height": [
+      {
+        "value": 293,
+        "source": "sbs:volume-79"
+      }
+    ],
+    "birthday": {
+      "value": "07-15"
+    },
+    "blood_type": {
+      "value": "S"
+    }
+  },
+  "relations": [
+    {
+      "type": "ate-fruit",
+      "target": "devil-fruit:nagi-nagi-no-mi",
+      "qualifiers": {
+        "since": "manga-chapter:764"
+      }
+    },
+    {
+      "type": "member-of",
+      "target": "crew:donquixote-pirates",
+      "qualifiers": {
+        "since": "manga-chapter:749",
+        "until": "manga-chapter:749",
+        "loyalty_status": "former_member"
+      }
+    },
+    {
+      "type": "member-of",
+      "target": "organization:marines",
+      "qualifiers": {
+        "since": "manga-chapter:764",
+        "until": "manga-chapter:764",
+        "loyalty_status": "former_member"
+      }
+    }
+  ]
+}

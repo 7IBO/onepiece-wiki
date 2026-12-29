@@ -1,0 +1,50 @@
+{
+  "id": "character:karasu",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "karasu",
+  "canonical_name_key": "character.karasu.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.karasu.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:904"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:904"
+      }
+    ],
+    "height": [
+      {
+        "value": 265,
+        "source": "databook-card:1189"
+      }
+    ],
+    "birthday": {
+      "value": "09-18"
+    },
+    "blood_type": {
+      "value": "S"
+    }
+  },
+  "relations": [
+    {
+      "type": "ate-fruit",
+      "target": "devil-fruit:susu-susu-no-mi",
+      "qualifiers": {
+        "since": "manga-chapter:1083"
+      }
+    },
+    {
+      "type": "member-of",
+      "target": "organization:revolutionary-army",
+      "qualifiers": {
+        "since": "manga-chapter:904"
+      }
+    }
+  ]
+}

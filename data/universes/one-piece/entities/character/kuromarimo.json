@@ -1,0 +1,44 @@
+{
+  "id": "character:kuromarimo",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "kuromarimo",
+  "canonical_name_key": "character.kuromarimo.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.kuromarimo.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:136"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:136"
+      }
+    ],
+    "height": [
+      {
+        "value": 186,
+        "source": "databook-card:0165"
+      }
+    ],
+    "birthday": {
+      "value": "01-26"
+    },
+    "blood_type": {
+      "value": "F"
+    }
+  },
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "crew:bliking-pirates",
+      "qualifiers": {
+        "since": "manga-chapter:136",
+        "until": "manga-chapter:153"
+      }
+    }
+  ]
+}

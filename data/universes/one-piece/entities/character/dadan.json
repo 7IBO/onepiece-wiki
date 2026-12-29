@@ -1,0 +1,48 @@
+{
+  "id": "character:dadan",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "dadan",
+  "canonical_name_key": "character.dadan.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.dadan.name.dadan",
+        "name_type": "alias",
+        "since": "manga-chapter:440"
+      },
+      {
+        "value_key": "character.dadan.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:582"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:440"
+      }
+    ],
+    "height": [
+      {
+        "value": 221,
+        "source": "databook-card:0656"
+      }
+    ],
+    "birthday": {
+      "value": "08-30"
+    },
+    "blood_type": {
+      "value": "X"
+    }
+  },
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "organization:dadan-family",
+      "qualifiers": {
+        "since": "manga-chapter:568"
+      }
+    }
+  ]
+}

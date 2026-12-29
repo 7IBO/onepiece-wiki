@@ -1,0 +1,63 @@
+{
+  "id": "character:shiryu",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "shiryu",
+  "canonical_name_key": "character.shiryu.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.shiryu.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:538"
+      }
+    ],
+    "epithet": [
+      {
+        "value_key": "character.shiryu.epithet.shiryu-of-the-rain",
+        "since": "manga-chapter:538"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:538"
+      }
+    ],
+    "height": [
+      {
+        "value": 340,
+        "source": "databook-card:0591"
+      }
+    ],
+    "birthday": {
+      "value": "06-11"
+    },
+    "blood_type": {
+      "value": "X"
+    }
+  },
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "crew:blackbeard-pirates",
+      "qualifiers": {
+        "since": "manga-chapter:549"
+      }
+    },
+    {
+      "type": "resides-in",
+      "target": "location:hachinosu",
+      "qualifiers": {
+        "since": "manga-chapter:925"
+      }
+    },
+    {
+      "type": "ate-fruit",
+      "target": "devil-fruit:suke-suke-no-mi",
+      "qualifiers": {
+        "since": "manga-chapter:925"
+      }
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "id": "character:gin",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "gin",
+  "canonical_name_key": "character.gin.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.gin.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:44"
+      }
+    ],
+    "epithet": [
+      {
+        "value_key": "character.gin.epithet.gin-the-man-demon",
+        "since": "manga-chapter:61"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:44"
+      }
+    ],
+    "height": [
+      {
+        "value": 186,
+        "source": "databook-card:0081"
+      }
+    ],
+    "birthday": {
+      "value": "04-07"
+    },
+    "blood_type": {
+      "value": "S"
+    }
+  },
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "crew:krieg-pirates",
+      "qualifiers": {
+        "since": "manga-chapter:45"
+      }
+    }
+  ]
+}

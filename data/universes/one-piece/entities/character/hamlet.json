@@ -1,0 +1,32 @@
+{
+  "id": "character:hamlet",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "hamlet",
+  "canonical_name_key": "character.hamlet.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.hamlet.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:994"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:994"
+      }
+    ]
+  },
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "crew:beasts-pirates",
+      "qualifiers": {
+        "since": "manga-chapter:994",
+        "until": "manga-chapter:1017"
+      }
+    }
+  ]
+}

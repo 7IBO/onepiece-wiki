@@ -1,0 +1,51 @@
+{
+  "id": "character:miss-doublefinger",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "miss-doublefinger",
+  "canonical_name_key": "character.miss-doublefinger.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.miss-doublefinger.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:160"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:160"
+      }
+    ],
+    "height": [
+      {
+        "value": 187,
+        "source": "databook-card:0181"
+      }
+    ],
+    "birthday": {
+      "value": "07-30"
+    },
+    "blood_type": {
+      "value": "X"
+    }
+  },
+  "relations": [
+    {
+      "type": "ate-fruit",
+      "target": "devil-fruit:toge-toge-no-mi",
+      "qualifiers": {
+        "since": "manga-chapter:190"
+      }
+    },
+    {
+      "type": "member-of",
+      "target": "organization:baroque-works",
+      "qualifiers": {
+        "since": "manga-chapter:160",
+        "until": "manga-chapter:211"
+      }
+    }
+  ]
+}

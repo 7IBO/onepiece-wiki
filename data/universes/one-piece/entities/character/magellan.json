@@ -1,0 +1,43 @@
+{
+  "id": "character:magellan",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "magellan",
+  "canonical_name_key": "character.magellan.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.magellan.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:526"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:526"
+      }
+    ],
+    "height": [
+      {
+        "value": 491,
+        "source": "databook-card:0575"
+      }
+    ],
+    "birthday": {
+      "value": "10-09"
+    },
+    "blood_type": {
+      "value": "X"
+    }
+  },
+  "relations": [
+    {
+      "type": "ate-fruit",
+      "target": "devil-fruit:doku-doku-no-mi",
+      "qualifiers": {
+        "since": "manga-chapter:534"
+      }
+    }
+  ]
+}

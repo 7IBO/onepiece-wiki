@@ -1,0 +1,71 @@
+{
+  "id": "character:streusen",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "streusen",
+  "canonical_name_key": "character.streusen.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.streusen.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:858"
+      }
+    ],
+    "epithet": [
+      {
+        "value_key": "character.streusen.epithet.gourmet-knight",
+        "since": "manga-chapter:858"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:858"
+      }
+    ],
+    "age": [
+      {
+        "value": 92,
+        "source": "databook-card:1066"
+      }
+    ],
+    "height": [
+      {
+        "value": 140,
+        "source": "databook-card:1066"
+      }
+    ],
+    "birthday": {
+      "value": "04-27"
+    },
+    "blood_type": {
+      "value": "S"
+    }
+  },
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "crew:big-mom-pirates",
+      "qualifiers": {
+        "since": "manga-chapter:858"
+      }
+    },
+    {
+      "type": "ate-fruit",
+      "target": "devil-fruit:kuku-kuku-no-mi",
+      "qualifiers": {
+        "since": "manga-chapter:868"
+      }
+    },
+    {
+      "type": "member-of",
+      "target": "crew:rocks-pirates",
+      "qualifiers": {
+        "since": "manga-chapter:1096",
+        "until": "manga-chapter:1096",
+        "loyalty_status": "former_member"
+      }
+    }
+  ]
+}

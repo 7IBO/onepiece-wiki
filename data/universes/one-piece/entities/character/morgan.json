@@ -1,0 +1,50 @@
+{
+  "id": "character:morgan",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "morgan",
+  "canonical_name_key": "character.morgan.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.morgan.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:3"
+      }
+    ],
+    "epithet": [
+      {
+        "value_key": "character.morgan.epithet.axe-hand-morgan",
+        "since": "manga-chapter:4"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:3"
+      }
+    ],
+    "height": [
+      {
+        "value": 285,
+        "source": "databook-card:0037"
+      }
+    ],
+    "birthday": {
+      "value": "04-13"
+    },
+    "blood_type": {
+      "value": "XF"
+    }
+  },
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "organization:marines",
+      "qualifiers": {
+        "since": "manga-chapter:3",
+        "until": "manga-chapter:7"
+      }
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "id": "character:marguerite",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "marguerite",
+  "canonical_name_key": "character.marguerite.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.marguerite.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:514"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:514"
+      }
+    ],
+    "height": [
+      {
+        "value": 178,
+        "source": "databook-card:0543"
+      }
+    ],
+    "birthday": {
+      "value": "04-09"
+    },
+    "blood_type": {
+      "value": "F"
+    }
+  },
+  "relations": []
+}

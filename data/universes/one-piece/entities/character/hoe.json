@@ -1,0 +1,26 @@
+{
+  "id": "character:hoe",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "hoe",
+  "canonical_name_key": "character.hoe.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.hoe.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:611"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:611"
+      }
+    ],
+    "birthday": {
+      "value": "09-13"
+    }
+  },
+  "relations": []
+}

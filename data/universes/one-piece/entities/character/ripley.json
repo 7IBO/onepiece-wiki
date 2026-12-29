@@ -1,0 +1,29 @@
+{
+  "id": "character:ripley",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "ripley",
+  "canonical_name_key": "character.ripley.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.ripley.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:1134"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:1134"
+      }
+    ],
+    "age": [
+      {
+        "value": 80,
+        "source": "manga-chapter:1139"
+      }
+    ]
+  },
+  "relations": []
+}

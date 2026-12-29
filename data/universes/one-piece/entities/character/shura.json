@@ -1,0 +1,40 @@
+{
+  "id": "character:shura",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "shura",
+  "canonical_name_key": "character.shura.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.shura.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:247"
+      }
+    ],
+    "epithet": [
+      {
+        "value_key": "character.shura.epithet.sky-rider",
+        "since": "manga-chapter:248"
+      }
+    ],
+    "status": [
+      {
+        "value": "unknown"
+      }
+    ],
+    "height": [
+      {
+        "value": 191,
+        "source": "databook-card:0290"
+      }
+    ],
+    "birthday": {
+      "value": "09-20"
+    },
+    "blood_type": {
+      "value": "S"
+    }
+  },
+  "relations": []
+}

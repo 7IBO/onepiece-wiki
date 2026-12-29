@@ -17,6 +17,19 @@ this file is the current status + the open threads.
 
 **Last updated**: 2026-12-29 (une révélation ne se devine plus avant l'heure)
 
+## 2026-12-29 : 118 personnages de plus
+
+- Rosinante, Magellan, Shiryu, Sugar, Otohime, les commandants
+  révolutionnaires, les satellites de Vegapunk, Rocks, Harald : lus dans la
+  copie officielle (`fandom:characters`), chacun ouvert au chapitre qui donne
+  son nom. Le wiki compte 773 personnages, reliés à leur équipage ou à leur
+  groupe.
+- Une identité cachée le reste : Tenguyama Hitetsu jusqu'au 1053, Tonoyasu
+  jusqu'au 942, Corazon jusqu'au 763. L'adresse garde le premier nom.
+- Shaka et Pythagoras passent pour morts de 1078 à 1125, Pagaya de 272 à 300.
+- Les primes du Cross Guild sur Tsuru, Momonga, Doberman et Strawberry n'ont
+  pas de chapitre dans la copie : elles sont laissées de côté.
+
 ## 2026-12-29 : 28 lieux ajoutés, les autres rangés
 
 - 19 îles de Totto Land, quatre régions de Wano, le Dock 1, Scrap Island,

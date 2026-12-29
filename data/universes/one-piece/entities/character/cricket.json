@@ -1,0 +1,55 @@
+{
+  "id": "character:cricket",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "cricket",
+  "canonical_name_key": "character.cricket.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.cricket.name.cricket",
+        "name_type": "alias",
+        "since": "manga-chapter:226"
+      },
+      {
+        "value_key": "character.cricket.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:227"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:226"
+      }
+    ],
+    "height": [
+      {
+        "value": 242,
+        "source": "databook-card:0252"
+      }
+    ],
+    "birthday": {
+      "value": "09-11"
+    },
+    "blood_type": {
+      "value": "S"
+    }
+  },
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "organization:mont-blanc-family",
+      "qualifiers": {
+        "since": "manga-chapter:228"
+      }
+    },
+    {
+      "type": "member-of",
+      "target": "crew:saruyama-alliance",
+      "qualifiers": {
+        "since": "manga-chapter:227"
+      }
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "id": "character:hanzo",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "hanzo",
+  "canonical_name_key": "character.hanzo.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.hanzo.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:933"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:933"
+      }
+    ],
+    "age": [
+      {
+        "value": 42,
+        "source": "databook-card:1352"
+      }
+    ],
+    "height": [
+      {
+        "value": 544,
+        "source": "sbs:volume-97"
+      }
+    ],
+    "birthday": {
+      "value": "08-03"
+    },
+    "blood_type": {
+      "value": "F"
+    }
+  },
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "crew:beasts-pirates",
+      "qualifiers": {
+        "since": "manga-chapter:986"
+      }
+    },
+    {
+      "type": "member-of",
+      "target": "organization:orochi-oniwabanshu",
+      "qualifiers": {
+        "since": "manga-chapter:933",
+        "until": "manga-chapter:986"
+      }
+    }
+  ]
+}

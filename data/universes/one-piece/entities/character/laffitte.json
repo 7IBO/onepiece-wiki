@@ -1,0 +1,56 @@
+{
+  "id": "character:laffitte",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "laffitte",
+  "canonical_name_key": "character.laffitte.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.laffitte.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:234"
+      }
+    ],
+    "epithet": [
+      {
+        "value_key": "character.laffitte.epithet.demon-sheriff",
+        "since": "manga-chapter:803"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:234"
+      }
+    ],
+    "height": [
+      {
+        "value": 340,
+        "source": "databook-card:0268"
+      }
+    ],
+    "birthday": {
+      "value": "03-13"
+    },
+    "blood_type": {
+      "value": "X"
+    }
+  },
+  "relations": [
+    {
+      "type": "resides-in",
+      "target": "location:hachinosu",
+      "qualifiers": {
+        "since": "manga-chapter:1059"
+      }
+    },
+    {
+      "type": "member-of",
+      "target": "crew:blackbeard-pirates",
+      "qualifiers": {
+        "since": "manga-chapter:234"
+      }
+    }
+  ]
+}

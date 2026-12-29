@@ -1,0 +1,34 @@
+{
+  "id": "character:itomimizu",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "itomimizu",
+  "canonical_name_key": "character.itomimizu.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.itomimizu.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:308"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:308"
+      }
+    ],
+    "birthday": {
+      "value": "01-11"
+    }
+  },
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "crew:foxy-pirates",
+      "qualifiers": {
+        "since": "manga-chapter:308"
+      }
+    }
+  ]
+}

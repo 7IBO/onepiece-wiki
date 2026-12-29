@@ -1,0 +1,26 @@
+{
+  "id": "character:toto",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "toto",
+  "canonical_name_key": "character.toto.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.toto.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:163"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:163"
+      }
+    ],
+    "birthday": {
+      "value": "06-17"
+    }
+  },
+  "relations": []
+}

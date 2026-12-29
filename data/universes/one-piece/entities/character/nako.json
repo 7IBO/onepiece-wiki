@@ -1,0 +1,34 @@
+{
+  "id": "character:nako",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "nako",
+  "canonical_name_key": "character.nako.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.nako.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:94"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:94"
+      }
+    ],
+    "birthday": {
+      "value": "07-01"
+    }
+  },
+  "relations": [
+    {
+      "type": "resides-in",
+      "target": "location:cocoyasi-village",
+      "qualifiers": {
+        "since": "manga-chapter:94"
+      }
+    }
+  ]
+}

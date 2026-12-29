@@ -1,0 +1,61 @@
+{
+  "id": "character:vander-decken",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "vander-decken",
+  "canonical_name_key": "character.vander-decken.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.vander-decken.name.vander-decken",
+        "name_type": "alias",
+        "since": "manga-chapter:606"
+      },
+      {
+        "value_key": "character.vander-decken.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:610"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:606"
+      }
+    ],
+    "age": [
+      {
+        "value": 35,
+        "source": "databook-card:0738"
+      }
+    ],
+    "height": [
+      {
+        "value": 352,
+        "source": "databook-card:0738"
+      }
+    ],
+    "birthday": {
+      "value": "08-22"
+    },
+    "blood_type": {
+      "value": "XF"
+    }
+  },
+  "relations": [
+    {
+      "type": "ate-fruit",
+      "target": "devil-fruit:mato-mato-no-mi",
+      "qualifiers": {
+        "since": "manga-chapter:613"
+      }
+    },
+    {
+      "type": "member-of",
+      "target": "crew:flying-pirates",
+      "qualifiers": {
+        "since": "manga-chapter:606"
+      }
+    }
+  ]
+}

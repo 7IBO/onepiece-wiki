@@ -1,0 +1,40 @@
+{
+  "id": "character:gyaro",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "gyaro",
+  "canonical_name_key": "character.gyaro.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.gyaro.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:197"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:197"
+      }
+    ]
+  },
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "crew:sun-pirates",
+      "qualifiers": {
+        "since": "manga-chapter:621",
+        "until": "manga-chapter:621",
+        "loyalty_status": "former_member"
+      }
+    },
+    {
+      "type": "member-of",
+      "target": "crew:macro-pirates",
+      "qualifiers": {
+        "since": "manga-chapter:197"
+      }
+    }
+  ]
+}

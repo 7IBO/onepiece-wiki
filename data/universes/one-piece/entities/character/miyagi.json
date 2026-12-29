@@ -1,0 +1,26 @@
+{
+  "id": "character:miyagi",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "miyagi",
+  "canonical_name_key": "character.miyagi.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.miyagi.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:807"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:807"
+      }
+    ],
+    "birthday": {
+      "value": "12-22"
+    }
+  },
+  "relations": []
+}

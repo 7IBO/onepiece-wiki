@@ -1,0 +1,48 @@
+{
+  "id": "character:stronger",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "stronger",
+  "canonical_name_key": "character.stronger.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.stronger.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:234"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:234"
+      }
+    ],
+    "birthday": {
+      "value": "04-16"
+    }
+  },
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "crew:blackbeard-pirates",
+      "qualifiers": {
+        "since": "manga-chapter:234"
+      }
+    },
+    {
+      "type": "resides-in",
+      "target": "location:hachinosu",
+      "qualifiers": {
+        "since": "manga-chapter:925"
+      }
+    },
+    {
+      "type": "ate-fruit",
+      "target": "devil-fruit:uma-uma-no-mi-model-pegasus",
+      "qualifiers": {
+        "since": "manga-chapter:1063"
+      }
+    }
+  ]
+}
