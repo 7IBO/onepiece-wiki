@@ -151,13 +151,15 @@ this file is the current status + the open threads.
   leurs crédits et leur retrait, les pages d'histoire, puis
   l'atelier.
 
-## 2026-12-29 : les images de l'œuvre, prêtes et éteintes
+## 2026-12-29 : les images de l'œuvre
 
 - Le site sait montrer une image en haut d'une fiche, dans les listes et
   dans la bande du bas, avec son crédit (ADR-152, `IMAGES.md`). `/credits`
   et `/takedown` sont en ligne avant la première image.
-- Le réglage est sur `off` : il passe à `on` avec les premières vraies
-  images (portraits et couvertures de tomes), dans la PR suivante.
+- 636 portraits et 115 couvertures de tomes sont décrits et datés dans
+  `data/`, liste des fichiers dans `data/import/images.json`. Le réglage
+  passe à `on` dans cette PR (THI-3444), qui ne se fusionne qu'une fois
+  les fichiers présents dans R2.
 
 ## 2026-12-29 : le suivi de Fandom écrit, à la main
 

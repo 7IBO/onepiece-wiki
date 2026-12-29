@@ -9181,7 +9181,8 @@ income, and one switch that takes everything down.
   `hasPublicPage` closes its address.
 - A reader without a position sees only the image of a page's first
   sight. A volume's cover, dated by its last chapter, waits for a
-  position, like its title.
+  position, like its title. One exception: the home shows volume 1's
+  cover to that reader.
 - `/credits` and `/takedown` go online before the first image, with the
   switch off. The build guard of ADR-107 (rights holder, source, no
   `unverified-external`) comes with the first images, which replace the
