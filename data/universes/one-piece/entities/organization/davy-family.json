@@ -1,0 +1,20 @@
+{
+  "id": "organization:davy-family",
+  "type": "organization",
+  "schema_version": 1,
+  "slug": "davy-family",
+  "canonical_name_key": "organization.davy-family.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "organization.davy-family.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:1159"
+      }
+    ],
+    "organization_type": {
+      "value": "family"
+    }
+  },
+  "relations": []
+}

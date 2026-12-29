@@ -1,0 +1,28 @@
+{
+  "id": "organization:ssg",
+  "type": "organization",
+  "schema_version": 1,
+  "slug": "ssg",
+  "canonical_name_key": "organization.ssg.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "organization.ssg.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:957"
+      }
+    ],
+    "organization_type": {
+      "value": "research_group"
+    }
+  },
+  "relations": [
+    {
+      "type": "subordinate-to",
+      "target": "organization:marines",
+      "qualifiers": {
+        "since": "manga-chapter:957"
+      }
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "id": "organization:hound-pets",
+  "type": "organization",
+  "schema_version": 1,
+  "slug": "hound-pets",
+  "canonical_name_key": "organization.hound-pets.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "organization.hound-pets.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:501"
+      }
+    ],
+    "organization_type": {
+      "value": "gang"
+    }
+  },
+  "relations": []
+}

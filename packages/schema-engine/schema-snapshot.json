@@ -4285,13 +4285,21 @@
       "thief"
     ],
     "org-types": [
+      "alliance",
       "cipher_pol",
+      "company",
+      "family",
+      "gang",
       "marine",
       "merchant_guild",
+      "military_unit",
+      "nobility",
       "religious_order",
+      "research_group",
       "revolutionary",
       "royal_court",
       "secret_society",
+      "title_holders",
       "unknown",
       "world_government_branch"
     ],

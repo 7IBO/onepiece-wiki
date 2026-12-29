@@ -1,0 +1,20 @@
+{
+  "id": "organization:neo-mads",
+  "type": "organization",
+  "schema_version": 1,
+  "slug": "neo-mads",
+  "canonical_name_key": "organization.neo-mads.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "organization.neo-mads.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:1078"
+      }
+    ],
+    "organization_type": {
+      "value": "research_group"
+    }
+  },
+  "relations": []
+}

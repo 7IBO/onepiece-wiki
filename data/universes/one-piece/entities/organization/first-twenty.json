@@ -1,0 +1,20 @@
+{
+  "id": "organization:first-twenty",
+  "type": "organization",
+  "schema_version": 1,
+  "slug": "first-twenty",
+  "canonical_name_key": "organization.first-twenty.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "organization.first-twenty.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:907"
+      }
+    ],
+    "organization_type": {
+      "value": "alliance"
+    }
+  },
+  "relations": []
+}

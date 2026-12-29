@@ -1,0 +1,20 @@
+{
+  "id": "organization:world-government",
+  "type": "organization",
+  "schema_version": 1,
+  "slug": "world-government",
+  "canonical_name_key": "organization.world-government.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "organization.world-government.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:96"
+      }
+    ],
+    "organization_type": {
+      "value": "world_government_branch"
+    }
+  },
+  "relations": []
+}

@@ -1,0 +1,20 @@
+{
+  "id": "organization:shepherd-family",
+  "type": "organization",
+  "schema_version": 1,
+  "slug": "shepherd-family",
+  "canonical_name_key": "organization.shepherd-family.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "organization.shepherd-family.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:1140"
+      }
+    ],
+    "organization_type": {
+      "value": "family"
+    }
+  },
+  "relations": []
+}

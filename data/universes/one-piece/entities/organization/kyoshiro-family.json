@@ -1,0 +1,20 @@
+{
+  "id": "organization:kyoshiro-family",
+  "type": "organization",
+  "schema_version": 1,
+  "slug": "kyoshiro-family",
+  "canonical_name_key": "organization.kyoshiro-family.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "organization.kyoshiro-family.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:927"
+      }
+    ],
+    "organization_type": {
+      "value": "gang"
+    }
+  },
+  "relations": []
+}

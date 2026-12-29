@@ -1,0 +1,20 @@
+{
+  "id": "organization:dadan-family",
+  "type": "organization",
+  "schema_version": 1,
+  "slug": "dadan-family",
+  "canonical_name_key": "organization.dadan-family.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "organization.dadan-family.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:582"
+      }
+    ],
+    "organization_type": {
+      "value": "gang"
+    }
+  },
+  "relations": []
+}

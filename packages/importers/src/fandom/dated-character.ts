@@ -14,7 +14,7 @@ import { CHARACTER_INFOBOX_NAMES, type CharacterMapContext, mapCharacter } from 
 import type { ParsedPage } from './client.ts';
 import { cleanValue, findTemplate } from './wikitext.ts';
 
-const Chapter = z.string().regex(/^manga-chapter:[1-9]\d*$/);
+export const Chapter = z.string().regex(/^manga-chapter:[1-9]\d*$/);
 
 export const CharacterNames = z.object({
   characters: z.array(z.object({

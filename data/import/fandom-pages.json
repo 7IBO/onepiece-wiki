@@ -30362,6 +30362,14 @@
       "lastImportedAt": "2026-09-10T02:15:53.065Z"
     },
     {
+      "entityId": "organization:amatsuki-family",
+      "page": "Amatsuki Family",
+      "pageId": 320200,
+      "redirects": [],
+      "lastRevId": 2044314,
+      "lastImportedAt": "2026-12-29T22:06:22.459Z"
+    },
+    {
       "entityId": "organization:ammo-knights",
       "page": "Ammo Knights",
       "pageId": 56128,
@@ -30384,6 +30392,14 @@
       "redirects": [],
       "lastRevId": 2130886,
       "lastImportedAt": "2026-09-10T02:15:53.065Z"
+    },
+    {
+      "entityId": "organization:bavette-family",
+      "page": "Bavette Family",
+      "pageId": 352703,
+      "redirects": [],
+      "lastRevId": 2127867,
+      "lastImportedAt": "2026-12-29T22:06:22.459Z"
     },
     {
       "entityId": "organization:black-kingdom",
@@ -30428,6 +30444,14 @@
       "lastImportedAt": "2026-09-10T02:15:53.065Z"
     },
     {
+      "entityId": "organization:chinjao-family",
+      "page": "Chinjao Family",
+      "pageId": 199951,
+      "redirects": [],
+      "lastRevId": 2037918,
+      "lastImportedAt": "2026-12-29T22:06:22.459Z"
+    },
+    {
       "entityId": "organization:cidre-guild",
       "page": "Cidre Guild",
       "pageId": 316893,
@@ -30452,6 +30476,22 @@
       "lastImportedAt": "2026-09-10T02:15:53.065Z"
     },
     {
+      "entityId": "organization:cp5",
+      "page": "CP5",
+      "pageId": 5409,
+      "redirects": [],
+      "lastRevId": 2070792,
+      "lastImportedAt": "2026-12-29T22:06:22.459Z"
+    },
+    {
+      "entityId": "organization:cp8",
+      "page": "CP8",
+      "pageId": 27296,
+      "redirects": [],
+      "lastRevId": 2114123,
+      "lastImportedAt": "2026-12-29T22:06:22.459Z"
+    },
+    {
       "entityId": "organization:cp9",
       "page": "CP9",
       "pageId": 1784,
@@ -30460,12 +30500,212 @@
       "lastImportedAt": "2026-09-10T02:15:53.065Z"
     },
     {
+      "entityId": "organization:cross-guild",
+      "page": "Cross Guild",
+      "pageId": 335580,
+      "redirects": [],
+      "lastRevId": 2127808,
+      "lastImportedAt": "2026-12-29T22:06:22.459Z"
+    },
+    {
+      "entityId": "organization:dadan-family",
+      "page": "Dadan Family",
+      "pageId": 40784,
+      "redirects": [],
+      "lastRevId": 2059062,
+      "lastImportedAt": "2026-12-29T22:06:22.459Z"
+    },
+    {
+      "entityId": "organization:davy-family",
+      "page": "Davy Family",
+      "pageId": 352616,
+      "redirects": [],
+      "lastRevId": 2105351,
+      "lastImportedAt": "2026-12-29T22:06:22.459Z"
+    },
+    {
+      "entityId": "organization:figarland-family",
+      "page": "Figarland Family",
+      "pageId": 335967,
+      "redirects": [],
+      "lastRevId": 2128998,
+      "lastImportedAt": "2026-12-29T22:06:22.459Z"
+    },
+    {
+      "entityId": "organization:first-twenty",
+      "page": "First Twenty",
+      "pageId": 341257,
+      "redirects": [],
+      "lastRevId": 2129800,
+      "lastImportedAt": "2026-12-29T22:06:22.459Z"
+    },
+    {
+      "entityId": "organization:five-elders",
+      "page": "Five Elders",
+      "pageId": 2150,
+      "redirects": [],
+      "lastRevId": 2130851,
+      "lastImportedAt": "2026-12-29T22:06:22.459Z"
+    },
+    {
+      "entityId": "organization:flying-fish-riders",
+      "page": "Rosy Life Riders",
+      "pageId": 8159,
+      "redirects": [],
+      "lastRevId": 2127882,
+      "lastImportedAt": "2026-12-29T22:06:22.459Z"
+    },
+    {
+      "entityId": "organization:four-emperors",
+      "page": "Four Emperors",
+      "pageId": 1857,
+      "redirects": [],
+      "lastRevId": 2130789,
+      "lastImportedAt": "2026-12-29T22:06:22.459Z"
+    },
+    {
+      "entityId": "organization:franky-family",
+      "page": "Franky Family",
+      "pageId": 1591,
+      "redirects": [],
+      "lastRevId": 2127812,
+      "lastImportedAt": "2026-12-29T22:06:22.459Z"
+    },
+    {
+      "entityId": "organization:freedom-fighters",
+      "page": "Freedom Fighters",
+      "pageId": 338044,
+      "redirects": [],
+      "lastRevId": 2127754,
+      "lastImportedAt": "2026-12-29T22:06:22.459Z"
+    },
+    {
+      "entityId": "organization:fugetsu-family",
+      "page": "Fugetsu Family",
+      "pageId": 320201,
+      "redirects": [],
+      "lastRevId": 2018219,
+      "lastImportedAt": "2026-12-29T22:06:22.459Z"
+    },
+    {
+      "entityId": "organization:galleila",
+      "page": "Galleila",
+      "pageId": 352072,
+      "redirects": [],
+      "lastRevId": 2127755,
+      "lastImportedAt": "2026-12-29T22:06:22.459Z"
+    },
+    {
+      "entityId": "organization:galley-la-company",
+      "page": "Galley-La Company",
+      "pageId": 1593,
+      "redirects": [],
+      "lastRevId": 2117288,
+      "lastImportedAt": "2026-12-29T22:06:22.459Z"
+    },
+    {
+      "entityId": "organization:giant-squad",
+      "page": "Giant Squad",
+      "pageId": 20315,
+      "redirects": [],
+      "lastRevId": 2127784,
+      "lastImportedAt": "2026-12-29T22:06:22.459Z"
+    },
+    {
+      "entityId": "organization:god-s-guards",
+      "page": "God's Guards",
+      "pageId": 354629,
+      "redirects": [],
+      "lastRevId": 2127703,
+      "lastImportedAt": "2026-12-29T22:06:22.459Z"
+    },
+    {
+      "entityId": "organization:gorgon-sisters",
+      "page": "Gorgon Sisters",
+      "pageId": 15716,
+      "redirects": [],
+      "lastRevId": 2121996,
+      "lastImportedAt": "2026-12-29T22:06:22.459Z"
+    },
+    {
+      "entityId": "organization:guardians",
+      "page": "Guardians",
+      "pageId": 279732,
+      "redirects": [],
+      "lastRevId": 2123996,
+      "lastImportedAt": "2026-12-29T22:06:22.459Z"
+    },
+    {
+      "entityId": "organization:guilty-jury",
+      "page": "Guilty Jury",
+      "pageId": 2092,
+      "redirects": [],
+      "lastRevId": 2092024,
+      "lastImportedAt": "2026-12-29T22:06:22.459Z"
+    },
+    {
+      "entityId": "organization:hound-pets",
+      "page": "Hound Pets",
+      "pageId": 9135,
+      "redirects": [],
+      "lastRevId": 2127814,
+      "lastImportedAt": "2026-12-29T22:06:22.459Z"
+    },
+    {
       "entityId": "organization:international-philanthropy-federation",
       "page": "International Philanthropy Federation",
       "pageId": 352394,
       "redirects": [],
       "lastRevId": 2079340,
       "lastImportedAt": "2026-09-10T16:07:06.540Z"
+    },
+    {
+      "entityId": "organization:inuarashi-musketeer-squad",
+      "page": "Inuarashi Musketeer Squad",
+      "pageId": 279392,
+      "redirects": [],
+      "lastRevId": 2088428,
+      "lastImportedAt": "2026-12-29T22:06:22.459Z"
+    },
+    {
+      "entityId": "organization:isshi-20",
+      "page": "Isshi-100",
+      "pageId": 2603,
+      "redirects": [],
+      "lastRevId": 2113896,
+      "lastImportedAt": "2026-12-29T22:06:22.459Z"
+    },
+    {
+      "entityId": "organization:knights-of-god",
+      "page": "Knights of God",
+      "pageId": 341157,
+      "redirects": [],
+      "lastRevId": 2127830,
+      "lastImportedAt": "2026-12-29T22:06:22.459Z"
+    },
+    {
+      "entityId": "organization:kouzuki-family",
+      "page": "Kouzuki Family",
+      "pageId": 282629,
+      "redirects": [],
+      "lastRevId": 2117918,
+      "lastImportedAt": "2026-12-29T22:06:22.459Z"
+    },
+    {
+      "entityId": "organization:kurozumi-family",
+      "page": "Kurozumi Family",
+      "pageId": 310457,
+      "redirects": [],
+      "lastRevId": 2107380,
+      "lastImportedAt": "2026-12-29T22:06:22.459Z"
+    },
+    {
+      "entityId": "organization:kyoshiro-family",
+      "page": "Kyoshiro Family",
+      "pageId": 312414,
+      "redirects": [],
+      "lastRevId": 2127818,
+      "lastImportedAt": "2026-12-29T22:06:22.459Z"
     },
     {
       "entityId": "organization:mads",
@@ -30478,12 +30718,268 @@
       "lastImportedAt": "2026-09-10T02:03:31.468Z"
     },
     {
+      "entityId": "organization:manmayer-family",
+      "page": "Manmayer Family",
+      "pageId": 343964,
+      "redirects": [],
+      "lastRevId": 2128999,
+      "lastImportedAt": "2026-12-29T22:06:22.459Z"
+    },
+    {
+      "entityId": "organization:marines",
+      "page": "Marines",
+      "pageId": 1524,
+      "redirects": [],
+      "lastRevId": 2129138,
+      "lastImportedAt": "2026-12-29T22:06:22.459Z"
+    },
+    {
+      "entityId": "organization:mimawarigumi",
+      "page": "Mimawarigumi",
+      "pageId": 317078,
+      "redirects": [],
+      "lastRevId": 2127760,
+      "lastImportedAt": "2026-12-29T22:06:22.459Z"
+    },
+    {
+      "entityId": "organization:mont-blanc-family",
+      "page": "Mont Blanc Family",
+      "pageId": 353227,
+      "redirects": [],
+      "lastRevId": 2088369,
+      "lastImportedAt": "2026-12-29T22:06:22.459Z"
+    },
+    {
+      "entityId": "organization:moulon-family",
+      "page": "Moulon Family",
+      "pageId": 355592,
+      "redirects": [],
+      "lastRevId": 2129276,
+      "lastImportedAt": "2026-12-29T22:06:22.459Z"
+    },
+    {
+      "entityId": "organization:mt-atama-thieves",
+      "page": "Mt. Atama Thieves",
+      "pageId": 311036,
+      "redirects": [],
+      "lastRevId": 2127704,
+      "lastImportedAt": "2026-12-29T22:06:22.459Z"
+    },
+    {
+      "entityId": "organization:neo-mads",
+      "page": "NEO MADS",
+      "pageId": 340385,
+      "redirects": [],
+      "lastRevId": 2127705,
+      "lastImportedAt": "2026-12-29T22:06:22.459Z"
+    },
+    {
+      "entityId": "organization:neptune-family",
+      "page": "Neptune Family",
+      "pageId": 309474,
+      "redirects": [],
+      "lastRevId": 2118687,
+      "lastImportedAt": "2026-12-29T22:06:22.459Z"
+    },
+    {
+      "entityId": "organization:nerona-family",
+      "page": "Nerona Family",
+      "pageId": 341505,
+      "redirects": [],
+      "lastRevId": 2130758,
+      "lastImportedAt": "2026-12-29T22:06:22.459Z"
+    },
+    {
+      "entityId": "organization:nine-red-scabbards",
+      "page": "Nine Red Scabbards",
+      "pageId": 313649,
+      "redirects": [],
+      "lastRevId": 2127706,
+      "lastImportedAt": "2026-12-29T22:06:22.459Z"
+    },
+    {
+      "entityId": "organization:ninja-pirate-mink-samurai-alliance",
+      "page": "Ninja-Pirate-Mink-Samurai Alliance",
+      "pageId": 284690,
+      "redirects": [],
+      "lastRevId": 2129140,
+      "lastImportedAt": "2026-12-29T22:06:22.459Z"
+    },
+    {
+      "entityId": "organization:numbers",
+      "page": "Numbers",
+      "pageId": 317605,
+      "redirects": [],
+      "lastRevId": 2102691,
+      "lastImportedAt": "2026-12-29T22:06:22.459Z"
+    },
+    {
+      "entityId": "organization:orochi-oniwabanshu",
+      "page": "Orochi Oniwabanshu",
+      "pageId": 313495,
+      "redirects": [],
+      "lastRevId": 2127762,
+      "lastImportedAt": "2026-12-29T22:06:22.459Z"
+    },
+    {
+      "entityId": "organization:revolutionary-army",
+      "page": "Revolutionary Army",
+      "pageId": 1666,
+      "redirects": [],
+      "lastRevId": 2117736,
+      "lastImportedAt": "2026-12-29T22:06:22.459Z"
+    },
+    {
+      "entityId": "organization:riku-family",
+      "page": "Riku Family",
+      "pageId": 228361,
+      "redirects": [],
+      "lastRevId": 2038641,
+      "lastImportedAt": "2026-12-29T22:06:22.459Z"
+    },
+    {
+      "entityId": "organization:rimoshifu-family",
+      "page": "Rimoshifu Family",
+      "pageId": 350412,
+      "redirects": [],
+      "lastRevId": 2127474,
+      "lastImportedAt": "2026-12-29T22:06:22.459Z"
+    },
+    {
+      "entityId": "organization:rosward-family",
+      "page": "Rosward Family",
+      "pageId": 353092,
+      "redirects": [],
+      "lastRevId": 2127349,
+      "lastImportedAt": "2026-12-29T22:06:22.459Z"
+    },
+    {
+      "entityId": "organization:sand-sand-clan",
+      "page": "Sand-Sand Clan",
+      "pageId": 2241,
+      "redirects": [],
+      "lastRevId": 2127763,
+      "lastImportedAt": "2026-12-29T22:06:22.459Z"
+    },
+    {
+      "entityId": "organization:shepherd-family",
+      "page": "Shepherd Family",
+      "pageId": 350410,
+      "redirects": [],
+      "lastRevId": 2127471,
+      "lastImportedAt": "2026-12-29T22:06:22.459Z"
+    },
+    {
+      "entityId": "organization:shimotsuki-family",
+      "page": "Shimotsuki Family",
+      "pageId": 317501,
+      "redirects": [],
+      "lastRevId": 2118056,
+      "lastImportedAt": "2026-12-29T22:06:22.459Z"
+    },
+    {
+      "entityId": "organization:ssg",
+      "page": "SSG",
+      "pageId": 318089,
+      "redirects": [],
+      "lastRevId": 2127790,
+      "lastImportedAt": "2026-12-29T22:06:22.459Z"
+    },
+    {
+      "entityId": "organization:super-spot-billed-duck-troops",
+      "page": "Super Spot-Billed Duck Troops",
+      "pageId": 5537,
+      "redirects": [],
+      "lastRevId": 2127708,
+      "lastImportedAt": "2026-12-29T22:06:22.459Z"
+    },
+    {
+      "entityId": "organization:sword",
+      "page": "SWORD",
+      "pageId": 317895,
+      "redirects": [],
+      "lastRevId": 2127791,
+      "lastImportedAt": "2026-12-29T22:06:22.459Z"
+    },
+    {
+      "entityId": "organization:thriller-bark-victim-s-association",
+      "page": "Thriller Bark Victim's Association",
+      "pageId": 9388,
+      "redirects": [],
+      "lastRevId": 2129870,
+      "lastImportedAt": "2026-12-29T22:06:22.459Z"
+    },
+    {
+      "entityId": "organization:tom-s-workers",
+      "page": "Tom's Workers",
+      "pageId": 6271,
+      "redirects": [],
+      "lastRevId": 2127766,
+      "lastImportedAt": "2026-12-29T22:06:22.459Z"
+    },
+    {
+      "entityId": "organization:uzuki-family",
+      "page": "Uzuki Family",
+      "pageId": 320202,
+      "redirects": [],
+      "lastRevId": 2080053,
+      "lastImportedAt": "2026-12-29T22:06:22.459Z"
+    },
+    {
+      "entityId": "organization:vinsmoke-family",
+      "page": "Vinsmoke Family",
+      "pageId": 281358,
+      "redirects": [],
+      "lastRevId": 2127823,
+      "lastImportedAt": "2026-12-29T22:06:22.459Z"
+    },
+    {
+      "entityId": "organization:watchdog-unit-of-the-law",
+      "page": "Watchdog Unit of the Law",
+      "pageId": 2106,
+      "redirects": [],
+      "lastRevId": 2089174,
+      "lastImportedAt": "2026-12-29T22:06:22.459Z"
+    },
+    {
       "entityId": "organization:wci-31",
       "page": "WCI 31",
       "pageId": 302763,
       "redirects": [],
       "lastRevId": 2127711,
       "lastImportedAt": "2026-09-10T02:15:53.065Z"
+    },
+    {
+      "entityId": "organization:white-berets",
+      "page": "God Guardians",
+      "pageId": 7694,
+      "redirects": [],
+      "lastRevId": 2109215,
+      "lastImportedAt": "2026-12-29T22:06:22.459Z"
+    },
+    {
+      "entityId": "organization:world-economy-news-paper",
+      "page": "World Economy News Paper",
+      "pageId": 316726,
+      "redirects": [],
+      "lastRevId": 2127712,
+      "lastImportedAt": "2026-12-29T22:06:22.459Z"
+    },
+    {
+      "entityId": "organization:world-government",
+      "page": "World Government",
+      "pageId": 1664,
+      "redirects": [],
+      "lastRevId": 2130803,
+      "lastImportedAt": "2026-12-29T22:06:22.459Z"
+    },
+    {
+      "entityId": "organization:world-nobles",
+      "page": "World Noble",
+      "pageId": 8473,
+      "redirects": [],
+      "lastRevId": 2128765,
+      "lastImportedAt": "2026-12-29T22:06:22.459Z"
     },
     {
       "entityId": "saga:arabasta",

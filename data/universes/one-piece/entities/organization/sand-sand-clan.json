@@ -1,0 +1,20 @@
+{
+  "id": "organization:sand-sand-clan",
+  "type": "organization",
+  "schema_version": 1,
+  "slug": "sand-sand-clan",
+  "canonical_name_key": "organization.sand-sand-clan.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "organization.sand-sand-clan.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:163"
+      }
+    ],
+    "organization_type": {
+      "value": "gang"
+    }
+  },
+  "relations": []
+}

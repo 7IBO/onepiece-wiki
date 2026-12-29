@@ -17,6 +17,17 @@ this file is the current status + the open threads.
 
 **Last updated**: 2026-12-29 (une révélation ne se devine plus avant l'heure)
 
+## 2026-12-29 : 62 organisations ajoutées
+
+- Marine, Gouvernement mondial, Armée révolutionnaire, Doyens, SWORD,
+  Cross Guild, familles de Wano et du Gouvernement mondial : lues dans la
+  copie officielle (`fandom:organizations`), chacune ouverte au chapitre
+  qui la nomme. Le wiki en compte 79, dont dix anciennes reçoivent leur type.
+- Huit types ajoutés à `org-types` (famille, noblesse, alliance, bande,
+  force armée, entreprise, groupe de recherche, détenteurs d'un titre).
+- Reste à faire : relier les personnages à ces organisations. Une trentaine
+  de pages de la copie sont laissées de côté (métiers, marques, jeux, anime).
+
 ## 2026-12-29 : une révélation ne se devine plus avant l'heure
 
 - Avant la révélation, une valeur fausse part comme une valeur simple :

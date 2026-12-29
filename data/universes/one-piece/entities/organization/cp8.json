@@ -1,0 +1,28 @@
+{
+  "id": "organization:cp8",
+  "type": "organization",
+  "schema_version": 1,
+  "slug": "cp8",
+  "canonical_name_key": "organization.cp8.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "organization.cp8.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:1068"
+      }
+    ],
+    "organization_type": {
+      "value": "cipher_pol"
+    }
+  },
+  "relations": [
+    {
+      "type": "subordinate-to",
+      "target": "organization:cipher-pol",
+      "qualifiers": {
+        "since": "manga-chapter:1068"
+      }
+    }
+  ]
+}

@@ -1,0 +1,727 @@
+{
+  "organizations": [
+    {
+      "page": "Marines",
+      "names": [
+        {
+          "text": "Marines",
+          "since": "manga-chapter:3",
+          "why": "The base of the Marines is reached."
+        }
+      ],
+      "kind": "marine",
+      "under": {
+        "target": "organization:world-government",
+        "since": "manga-chapter:96"
+      }
+    },
+    {
+      "page": "World Government",
+      "names": [
+        {
+          "text": "World Government",
+          "since": "manga-chapter:96",
+          "why": "Named for the first time."
+        }
+      ],
+      "kind": "world_government_branch"
+    },
+    {
+      "page": "Four Emperors",
+      "names": [
+        {
+          "text": "Four Emperors",
+          "since": "manga-chapter:432",
+          "why": "Garp explains who they are."
+        }
+      ],
+      "kind": "title_holders"
+    },
+    {
+      "page": "World Noble",
+      "names": [
+        {
+          "text": "World Nobles",
+          "since": "manga-chapter:496",
+          "why": "Hatchan warns the crew about them."
+        }
+      ],
+      "kind": "nobility"
+    },
+    {
+      "page": "Revolutionary Army",
+      "names": [
+        {
+          "text": "Revolutionary Army",
+          "since": "manga-chapter:432",
+          "why": "Garp names what Dragon leads."
+        }
+      ],
+      "kind": "revolutionary"
+    },
+    {
+      "page": "Five Elders",
+      "names": [
+        {
+          "text": "Five Elders",
+          "since": "manga-chapter:233",
+          "why": "They discuss Shanks's move."
+        }
+      ],
+      "kind": "world_government_branch",
+      "under": {
+        "target": "organization:world-government",
+        "since": "manga-chapter:233"
+      }
+    },
+    {
+      "page": "Ninja-Pirate-Mink-Samurai Alliance",
+      "names": [
+        {
+          "text": "Ninja-Pirate-Mink-Samurai Alliance",
+          "since": "manga-chapter:820",
+          "why": "The alliance is named and splits up."
+        }
+      ],
+      "kind": "alliance"
+    },
+    {
+      "page": "Vinsmoke Family",
+      "names": [
+        {
+          "text": "Vinsmoke Family",
+          "since": "manga-chapter:812",
+          "why": "The invitation tells Sanji's family."
+        }
+      ],
+      "kind": "family"
+    },
+    {
+      "page": "Kouzuki Family",
+      "names": [
+        {
+          "text": "Kouzuki Family",
+          "since": "manga-chapter:816",
+          "why": "The Minks tell whom they are allied with."
+        }
+      ],
+      "kind": "family"
+    },
+    {
+      "page": "Kurozumi Family",
+      "names": [
+        {
+          "text": "Kurozumi Family",
+          "since": "manga-chapter:935",
+          "why": "Shinobu names them."
+        }
+      ],
+      "kind": "family"
+    },
+    {
+      "page": "Nine Red Scabbards",
+      "names": [
+        {
+          "text": "Nine Red Scabbards",
+          "since": "manga-chapter:932",
+          "why": "Orochi fears their return."
+        }
+      ],
+      "kind": "military_unit"
+    },
+    {
+      "page": "Franky Family",
+      "names": [
+        {
+          "text": "Franky Family",
+          "since": "manga-chapter:325",
+          "why": "The chapter is titled by their name."
+        }
+      ],
+      "kind": "gang"
+    },
+    {
+      "page": "Galley-La Company",
+      "names": [
+        {
+          "text": "Galley-La Company",
+          "since": "manga-chapter:323",
+          "why": "The shipwrights are named."
+        }
+      ],
+      "kind": "company"
+    },
+    {
+      "page": "Knights of God",
+      "names": [
+        {
+          "text": "Knights of God",
+          "since": "manga-chapter:1054",
+          "why": "Their part in the Holy Land is told."
+        }
+      ],
+      "kind": "military_unit",
+      "under": {
+        "target": "organization:world-government",
+        "since": "manga-chapter:1054"
+      }
+    },
+    {
+      "page": "SSG",
+      "names": [
+        {
+          "text": "SSG",
+          "since": "manga-chapter:957",
+          "why": "Fujitora speaks of it to Sakazuki."
+        }
+      ],
+      "kind": "research_group",
+      "under": {
+        "target": "organization:marines",
+        "since": "manga-chapter:957"
+      }
+    },
+    {
+      "page": "SWORD",
+      "names": [
+        {
+          "text": "SWORD",
+          "since": "manga-chapter:956",
+          "why": "Drake turns out to lead this secret unit."
+        }
+      ],
+      "kind": "marine",
+      "under": {
+        "target": "organization:marines",
+        "since": "manga-chapter:956"
+      }
+    },
+    {
+      "page": "Cross Guild",
+      "names": [
+        {
+          "text": "Cross Guild",
+          "since": "manga-chapter:1056",
+          "why": "The chapter is titled by its name."
+        }
+      ],
+      "kind": "alliance"
+    },
+    {
+      "page": "Rosy Life Riders",
+      "names": [
+        {
+          "text": "Flying Fish Riders",
+          "since": "manga-chapter:491",
+          "why": "The chapter is titled by their name."
+        }
+      ],
+      "kind": "gang"
+    },
+    {
+      "page": "Orochi Oniwabanshu",
+      "names": [
+        {
+          "text": "Orochi Oniwabanshu",
+          "since": "manga-chapter:931",
+          "why": "They catch Robin."
+        }
+      ],
+      "kind": "military_unit"
+    },
+    {
+      "page": "Numbers",
+      "names": [
+        {
+          "text": "Numbers",
+          "since": "manga-chapter:954",
+          "why": "They reach Wano with Apoo."
+        }
+      ],
+      "kind": "military_unit",
+      "under": {
+        "target": "crew:beasts-pirates",
+        "since": "manga-chapter:954"
+      }
+    },
+    {
+      "page": "First Twenty",
+      "names": [
+        {
+          "text": "First Twenty",
+          "since": "manga-chapter:907",
+          "why": "The Five Elders name them."
+        }
+      ],
+      "kind": "alliance"
+    },
+    {
+      "page": "Guardians",
+      "names": [
+        {
+          "text": "Guardians",
+          "since": "manga-chapter:809",
+          "why": "They come with Nekomamushi."
+        }
+      ],
+      "kind": "military_unit"
+    },
+    {
+      "page": "Inuarashi Musketeer Squad",
+      "names": [
+        {
+          "text": "Inuarashi Musketeer Squad",
+          "since": "manga-chapter:810",
+          "why": "Their turn in the battle is told."
+        }
+      ],
+      "kind": "military_unit"
+    },
+    {
+      "page": "Neptune Family",
+      "names": [
+        {
+          "text": "Neptune Family",
+          "since": "manga-chapter:610",
+          "why": "The king and his sons are told."
+        }
+      ],
+      "kind": "family"
+    },
+    {
+      "page": "Riku Family",
+      "names": [
+        {
+          "text": "Riku Family",
+          "since": "manga-chapter:721",
+          "why": "The old rulers of Dressrosa are named."
+        }
+      ],
+      "kind": "family"
+    },
+    {
+      "page": "Super Spot-Billed Duck Troops",
+      "names": [
+        {
+          "text": "Super Spot-Billed Duck Troops",
+          "since": "manga-chapter:180",
+          "why": "They come to help the crew."
+        }
+      ],
+      "kind": "military_unit"
+    },
+    {
+      "page": "World Economy News Paper",
+      "names": [
+        {
+          "text": "World Economy News Paper",
+          "since": "manga-chapter:825",
+          "why": "Vito speaks of its comic strip."
+        }
+      ],
+      "kind": "company"
+    },
+    {
+      "page": "Tom's Workers",
+      "names": [
+        {
+          "text": "Tom's Workers",
+          "since": "manga-chapter:346",
+          "why": "The plans are signed by them."
+        }
+      ],
+      "kind": "company"
+    },
+    {
+      "page": "Dadan Family",
+      "names": [
+        {
+          "text": "Dadan Family",
+          "since": "manga-chapter:582",
+          "why": "Garp leaves Luffy with them."
+        }
+      ],
+      "kind": "gang"
+    },
+    {
+      "page": "Shimotsuki Family",
+      "names": [
+        {
+          "text": "Shimotsuki Family",
+          "since": "manga-chapter:965",
+          "why": "Named among the families of daimyo."
+        }
+      ],
+      "kind": "family"
+    },
+    {
+      "page": "Amatsuki Family",
+      "names": [
+        {
+          "text": "Amatsuki Family",
+          "since": "manga-chapter:965",
+          "why": "Named among the families of daimyo."
+        }
+      ],
+      "kind": "family"
+    },
+    {
+      "page": "Uzuki Family",
+      "names": [
+        {
+          "text": "Uzuki Family",
+          "since": "manga-chapter:965",
+          "why": "Named among the families of daimyo."
+        }
+      ],
+      "kind": "family"
+    },
+    {
+      "page": "Fugetsu Family",
+      "names": [
+        {
+          "text": "Fugetsu Family",
+          "since": "manga-chapter:965",
+          "why": "Named among the families of daimyo."
+        }
+      ],
+      "kind": "family"
+    },
+    {
+      "page": "Isshi-100",
+      "names": [
+        {
+          "text": "Isshi-20",
+          "since": "manga-chapter:136",
+          "why": "The king's doctors are named."
+        },
+        {
+          "text": "Isshi-100",
+          "since": "manga-chapter:637",
+          "why": "The cover shows them grown in number."
+        }
+      ],
+      "kind": "unknown"
+    },
+    {
+      "page": "Davy Family",
+      "names": [
+        {
+          "text": "Davy Family",
+          "since": "manga-chapter:1159",
+          "why": "Rocks tells of his blood."
+        }
+      ],
+      "kind": "family"
+    },
+    {
+      "page": "Kyoshiro Family",
+      "names": [
+        {
+          "text": "Kyoshiro Family",
+          "since": "manga-chapter:927",
+          "why": "Three of its men are introduced."
+        }
+      ],
+      "kind": "gang"
+    },
+    {
+      "page": "Gorgon Sisters",
+      "names": [
+        {
+          "text": "Gorgon Sisters",
+          "since": "manga-chapter:517",
+          "why": "Their nickname is told."
+        }
+      ],
+      "kind": "family"
+    },
+    {
+      "page": "Chinjao Family",
+      "names": [
+        {
+          "text": "Chinjao Family",
+          "since": "manga-chapter:704",
+          "why": "The three fighters are named."
+        }
+      ],
+      "kind": "family"
+    },
+    {
+      "page": "Mimawarigumi",
+      "names": [
+        {
+          "text": "Mimawarigumi",
+          "since": "manga-chapter:951",
+          "why": "Fukurokuju names them."
+        }
+      ],
+      "kind": "military_unit"
+    },
+    {
+      "page": "God's Guards",
+      "names": [
+        {
+          "text": "God's Guards",
+          "since": "manga-chapter:648",
+          "why": "The cover is titled by their name."
+        }
+      ],
+      "kind": "military_unit"
+    },
+    {
+      "page": "Freedom Fighters",
+      "names": [
+        {
+          "text": "Freedom Fighters",
+          "since": "manga-chapter:1066",
+          "why": "Dragon asks Vegapunk to join them."
+        }
+      ],
+      "kind": "revolutionary"
+    },
+    {
+      "page": "Mt. Atama Thieves",
+      "names": [
+        {
+          "text": "Mt. Atama Thieves",
+          "since": "manga-chapter:917",
+          "why": "The leader is named with them."
+        }
+      ],
+      "kind": "gang"
+    },
+    {
+      "page": "Giant Squad",
+      "names": [
+        {
+          "text": "Giant Squad",
+          "since": "manga-chapter:554",
+          "why": "They move forward."
+        }
+      ],
+      "kind": "marine",
+      "under": {
+        "target": "organization:marines",
+        "since": "manga-chapter:554"
+      }
+    },
+    {
+      "page": "Watchdog Unit of the Law",
+      "names": [
+        {
+          "text": "Watchdog Unit of the Law",
+          "since": "manga-chapter:380",
+          "why": "They appear before the gate."
+        }
+      ],
+      "kind": "military_unit"
+    },
+    {
+      "page": "Figarland Family",
+      "names": [
+        {
+          "text": "Figarland Family",
+          "since": "manga-chapter:1138",
+          "why": "Shamrock tells where Shanks was born."
+        }
+      ],
+      "kind": "family"
+    },
+    {
+      "page": "Shepherd Family",
+      "names": [
+        {
+          "text": "Shepherd Family",
+          "since": "manga-chapter:1140",
+          "why": "Sommers is summoned."
+        }
+      ],
+      "kind": "family"
+    },
+    {
+      "page": "Rimoshifu Family",
+      "names": [
+        {
+          "text": "Rimoshifu Family",
+          "since": "manga-chapter:1140",
+          "why": "Killingham is summoned."
+        }
+      ],
+      "kind": "family"
+    },
+    {
+      "page": "Manmayer Family",
+      "names": [
+        {
+          "text": "Manmayer Family",
+          "since": "manga-chapter:1137",
+          "why": "Gunko turns out to be one of them."
+        }
+      ],
+      "kind": "family"
+    },
+    {
+      "page": "Nerona Family",
+      "names": [
+        {
+          "text": "Nerona Family",
+          "since": "manga-chapter:1086",
+          "why": "Ivankov tells of a founder."
+        }
+      ],
+      "kind": "family"
+    },
+    {
+      "page": "Rosward Family",
+      "names": [
+        {
+          "text": "Rosward Family",
+          "since": "manga-chapter:502",
+          "why": "The father and his children are seen together."
+        }
+      ],
+      "kind": "family"
+    },
+    {
+      "page": "Thriller Bark Victim's Association",
+      "names": [
+        {
+          "text": "Thriller Bark Victim's Association",
+          "since": "manga-chapter:486",
+          "why": "They gather in the courtyard."
+        }
+      ],
+      "kind": "alliance"
+    },
+    {
+      "page": "CP5",
+      "names": [
+        {
+          "text": "CP5",
+          "since": "manga-chapter:355",
+          "why": "Tom is told of it."
+        }
+      ],
+      "kind": "cipher_pol",
+      "under": {
+        "target": "organization:cipher-pol",
+        "since": "manga-chapter:355"
+      }
+    },
+    {
+      "page": "CP8",
+      "names": [
+        {
+          "text": "CP8",
+          "since": "manga-chapter:1068",
+          "why": "Its ship has vanished."
+        }
+      ],
+      "kind": "cipher_pol",
+      "under": {
+        "target": "organization:cipher-pol",
+        "since": "manga-chapter:1068"
+      }
+    },
+    {
+      "page": "Sand-Sand Clan",
+      "names": [
+        {
+          "text": "Sand-Sand Clan",
+          "since": "manga-chapter:163",
+          "why": "Vivi becomes its second leader."
+        }
+      ],
+      "kind": "gang"
+    },
+    {
+      "page": "Hound Pets",
+      "names": [
+        {
+          "text": "Hound Pets",
+          "since": "manga-chapter:501",
+          "why": "Their base is told."
+        }
+      ],
+      "kind": "gang"
+    },
+    {
+      "page": "NEO MADS",
+      "names": [
+        {
+          "text": "NEO MADS",
+          "since": "manga-chapter:1078",
+          "why": "The cover shows it founded."
+        }
+      ],
+      "kind": "research_group"
+    },
+    {
+      "page": "Moulon Family",
+      "names": [
+        {
+          "text": "Moulon Family",
+          "since": "manga-chapter:1183",
+          "why": "Reuven recognises them."
+        }
+      ],
+      "kind": "gang"
+    },
+    {
+      "page": "Guilty Jury",
+      "names": [
+        {
+          "text": "Guilty Jury",
+          "since": "manga-chapter:384",
+          "why": "They are released."
+        }
+      ],
+      "kind": "military_unit"
+    },
+    {
+      "page": "Galleila",
+      "names": [
+        {
+          "text": "Galleila",
+          "since": "manga-chapter:1154",
+          "why": "Jarul names it."
+        }
+      ],
+      "kind": "unknown"
+    },
+    {
+      "page": "God Guardians",
+      "names": [
+        {
+          "text": "White Berets",
+          "since": "manga-chapter:242",
+          "why": "They try to arrest the crew."
+        }
+      ],
+      "kind": "military_unit"
+    },
+    {
+      "page": "Mont Blanc Family",
+      "names": [
+        {
+          "text": "Mont Blanc Family",
+          "since": "manga-chapter:228",
+          "why": "Cricket's ancestor is told."
+        }
+      ],
+      "kind": "family"
+    },
+    {
+      "page": "Bavette Family",
+      "names": [
+        {
+          "text": "Bavette Family",
+          "since": "manga-chapter:1160",
+          "why": "It is named before the competition."
+        }
+      ],
+      "kind": "family"
+    }
+  ]
+}

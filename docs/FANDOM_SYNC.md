@@ -89,6 +89,16 @@ characters: read the chapter in the copy, add their names, run without
 
 A character already in the base is left as it is.
 
+### Organizations
+
+`bun run fandom:organizations <export.xml> [--stage]` works the same way
+from `data/import/organization-names.json`. A box dates a group at the
+first drawing of one member (the Vinsmoke Family at chapter 43, for Sanji),
+so the table gives the chapter that names it, its `kind` (a value of
+`org-types`) and, when the story says so, the body it is `under`. The page
+gives only the Japanese name. Left out: trades (bounty hunter, yakuza),
+real companies, and groups seen only in a game, a film or the anime.
+
 ## The loop
 
 ```

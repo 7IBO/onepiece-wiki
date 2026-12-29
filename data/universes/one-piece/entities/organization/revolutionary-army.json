@@ -1,0 +1,20 @@
+{
+  "id": "organization:revolutionary-army",
+  "type": "organization",
+  "schema_version": 1,
+  "slug": "revolutionary-army",
+  "canonical_name_key": "organization.revolutionary-army.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "organization.revolutionary-army.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:432"
+      }
+    ],
+    "organization_type": {
+      "value": "revolutionary"
+    }
+  },
+  "relations": []
+}

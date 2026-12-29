@@ -1,0 +1,20 @@
+{
+  "id": "organization:mt-atama-thieves",
+  "type": "organization",
+  "schema_version": 1,
+  "slug": "mt-atama-thieves",
+  "canonical_name_key": "organization.mt-atama-thieves.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "organization.mt-atama-thieves.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:917"
+      }
+    ],
+    "organization_type": {
+      "value": "gang"
+    }
+  },
+  "relations": []
+}

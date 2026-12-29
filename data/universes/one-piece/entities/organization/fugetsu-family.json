@@ -1,0 +1,20 @@
+{
+  "id": "organization:fugetsu-family",
+  "type": "organization",
+  "schema_version": 1,
+  "slug": "fugetsu-family",
+  "canonical_name_key": "organization.fugetsu-family.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "organization.fugetsu-family.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:965"
+      }
+    ],
+    "organization_type": {
+      "value": "family"
+    }
+  },
+  "relations": []
+}

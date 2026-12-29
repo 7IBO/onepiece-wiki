@@ -1,0 +1,20 @@
+{
+  "id": "organization:ninja-pirate-mink-samurai-alliance",
+  "type": "organization",
+  "schema_version": 1,
+  "slug": "ninja-pirate-mink-samurai-alliance",
+  "canonical_name_key": "organization.ninja-pirate-mink-samurai-alliance.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "organization.ninja-pirate-mink-samurai-alliance.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:820"
+      }
+    ],
+    "organization_type": {
+      "value": "alliance"
+    }
+  },
+  "relations": []
+}

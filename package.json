@@ -43,6 +43,7 @@
     "import:fandom": "bun packages/importers/src/cli/import-fandom.ts",
     "fandom:dump": "bun packages/importers/src/cli/fandom-dump.ts",
     "fandom:characters": "bun packages/importers/src/cli/fandom-characters.ts",
+    "fandom:organizations": "bun packages/importers/src/cli/fandom-organizations.ts",
     "data-sync": "bun packages/importers/src/cli/data-sync.ts"
   },
   "devDependencies": {

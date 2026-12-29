@@ -1,0 +1,20 @@
+{
+  "id": "organization:super-spot-billed-duck-troops",
+  "type": "organization",
+  "schema_version": 1,
+  "slug": "super-spot-billed-duck-troops",
+  "canonical_name_key": "organization.super-spot-billed-duck-troops.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "organization.super-spot-billed-duck-troops.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:180"
+      }
+    ],
+    "organization_type": {
+      "value": "military_unit"
+    }
+  },
+  "relations": []
+}

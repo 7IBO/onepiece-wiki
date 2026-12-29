@@ -1,0 +1,20 @@
+{
+  "id": "organization:white-berets",
+  "type": "organization",
+  "schema_version": 1,
+  "slug": "white-berets",
+  "canonical_name_key": "organization.white-berets.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "organization.white-berets.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:242"
+      }
+    ],
+    "organization_type": {
+      "value": "military_unit"
+    }
+  },
+  "relations": []
+}

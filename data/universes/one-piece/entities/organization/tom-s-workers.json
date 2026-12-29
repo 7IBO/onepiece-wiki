@@ -1,0 +1,20 @@
+{
+  "id": "organization:tom-s-workers",
+  "type": "organization",
+  "schema_version": 1,
+  "slug": "tom-s-workers",
+  "canonical_name_key": "organization.tom-s-workers.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "organization.tom-s-workers.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:346"
+      }
+    ],
+    "organization_type": {
+      "value": "company"
+    }
+  },
+  "relations": []
+}

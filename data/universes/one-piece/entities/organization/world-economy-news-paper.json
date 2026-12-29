@@ -1,0 +1,20 @@
+{
+  "id": "organization:world-economy-news-paper",
+  "type": "organization",
+  "schema_version": 1,
+  "slug": "world-economy-news-paper",
+  "canonical_name_key": "organization.world-economy-news-paper.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "organization.world-economy-news-paper.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:825"
+      }
+    ],
+    "organization_type": {
+      "value": "company"
+    }
+  },
+  "relations": []
+}

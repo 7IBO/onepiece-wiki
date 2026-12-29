@@ -51,6 +51,54 @@
         "fr": "Ordre religieux"
       }
     },
+    "family": {
+      "labels": {
+        "en": "Family",
+        "fr": "Famille"
+      }
+    },
+    "nobility": {
+      "labels": {
+        "en": "Nobility",
+        "fr": "Noblesse"
+      }
+    },
+    "alliance": {
+      "labels": {
+        "en": "Alliance",
+        "fr": "Alliance"
+      }
+    },
+    "gang": {
+      "labels": {
+        "en": "Gang",
+        "fr": "Bande"
+      }
+    },
+    "military_unit": {
+      "labels": {
+        "en": "Armed force",
+        "fr": "Force armée"
+      }
+    },
+    "company": {
+      "labels": {
+        "en": "Company",
+        "fr": "Entreprise"
+      }
+    },
+    "research_group": {
+      "labels": {
+        "en": "Research group",
+        "fr": "Groupe de recherche"
+      }
+    },
+    "title_holders": {
+      "labels": {
+        "en": "Title holders",
+        "fr": "Détenteurs d'un titre"
+      }
+    },
     "unknown": {
       "labels": {
         "en": "Unknown",

@@ -1,0 +1,28 @@
+{
+  "id": "organization:knights-of-god",
+  "type": "organization",
+  "schema_version": 1,
+  "slug": "knights-of-god",
+  "canonical_name_key": "organization.knights-of-god.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "organization.knights-of-god.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:1054"
+      }
+    ],
+    "organization_type": {
+      "value": "military_unit"
+    }
+  },
+  "relations": [
+    {
+      "type": "subordinate-to",
+      "target": "organization:world-government",
+      "qualifiers": {
+        "since": "manga-chapter:1054"
+      }
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "id": "organization:thriller-bark-victim-s-association",
+  "type": "organization",
+  "schema_version": 1,
+  "slug": "thriller-bark-victim-s-association",
+  "canonical_name_key": "organization.thriller-bark-victim-s-association.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "organization.thriller-bark-victim-s-association.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:486"
+      }
+    ],
+    "organization_type": {
+      "value": "alliance"
+    }
+  },
+  "relations": []
+}
