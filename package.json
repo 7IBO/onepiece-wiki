@@ -41,6 +41,7 @@
     "setup:r2-cors": "bun scripts/setup-r2-cors.ts",
     "doctor": "react-doctor --no-dead-code",
     "import:fandom": "bun packages/importers/src/cli/import-fandom.ts",
+    "fandom:dump": "bun packages/importers/src/cli/fandom-dump.ts",
     "data-sync": "bun packages/importers/src/cli/data-sync.ts"
   },
   "devDependencies": {

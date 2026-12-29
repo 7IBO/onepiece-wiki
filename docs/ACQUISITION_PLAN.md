@@ -28,7 +28,9 @@ humain** (ADR-079 §4).
 
 Six workflows existent sur le même modèle : `fandom-import`,
 `data-sync` (qui remplace `fandom-sync` depuis le 29/12), `fandom-analyze`, `fandom-render`,
-`fandom-chapter-render`, `fandom-arc-edges`.
+`fandom-chapter-render`, `fandom-arc-edges`. **Tous arrêtés depuis le
+29/12 (ADR-150)** : les conditions de Fandom interdisent les robots, la
+suite se lit dans sa copie officielle (`fandom:dump`).
 
 ## 2. Ce qui manque, mesuré
 
@@ -146,10 +148,9 @@ montrer la frontière.
    combien Fandom en porte, combien on en a, quelle catégorie reprend
    et où. Sans lui, tout le reste reste manuel. Le registre
    (`fandom-pages.json`) porte déjà la moitié de l'information.
-2. **Un cron qui avance seul.** Planifier `data-sync` est un
-   geste de Thibault ; le vrai travail est un run périodique qui lit la frontière,
-   prend le prochain lot, et ouvre **une PR par lot** : assez petite
-   pour être relue.
+2. **Des lots depuis la copie officielle.** `fandom:dump` donne la
+   frontière (ADR-150) ; le vrai travail est de prendre le prochain lot
+   et d'ouvrir **une PR par lot** : assez petite pour être relue.
 3. **Le client TMDB.** C'est ce qui débloque les images et le
    français, les deux trous les plus visibles à l'écran. Le chemin
    est déjà spécifié (ROADMAP phase 3.5, tâche 3) : `external_refs`,

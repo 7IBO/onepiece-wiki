@@ -1458,7 +1458,7 @@ _Text and structured data_
 3. **Primary sources win** wherever they cover the ground: the works
    themselves, official databooks, api-onepiece, TMDB. Fandom is used
    as a _checklist of what exists_ in preference to a corpus of record.
-4. **Extraction stays non-substantial and polite**: the 1 req/s rate
+4. _(Replaced by ADR-150.)_ **Extraction stays non-substantial and polite**: the 1 req/s rate
    limit in `FandomClient` is a licensing control, not just courtesy;
    crawls are bounded and resumable; we never mirror or republish a
    Fandom dump as-is.
@@ -8996,6 +8996,52 @@ the queue follows the page: what Fandom took back stops waiting.
 the workflow stops when it finds one. Queue items carry the names behind
 a translated value (`DATA_MODEL.md`). `fandom-sync.yml`, which only
 counted the pages behind, is removed. The schedule is a separate step.
+
+## ADR-150: Fandom is read from its official copy, never by a robot
+
+**Date**: 2026-12-29 (settled by Claude, Thibault can reopen it)
+
+**Context**: Fandom's terms of 14/10/2025 forbid « any robot, spider,
+scraper or other automated means » on its services without written
+permission ([A] read in an archived copy: the live page refused the
+reading). Every importer since ADR-079 read `api.php`, at one request a
+second, which ADR-107 rule 4 took for enough. The corpus holds 460 of the
+wiki's 2,539 character pages, and Thibault wants all of it (29/12). Fandom
+also publishes each wiki as one export file, on its public storage; the
+last one of this wiki dates from 29/08/2026.
+
+**Options**:
+
+- A: keep reading the API, slowly.
+- B: write to Fandom for permission.
+- C: read the official export file, and close the API in the code.
+- D: import from onepieceapi.com, which has 1,535 characters.
+
+**Choice**: C.
+
+**Rationale**: A breaks a contract knowingly. B is ruled out by Thibault,
+who expects no answer. D is a comparison source (ADR-140), and it gives
+true names at the first appearance. C is what Fandom offers for this use,
+under CC BY-SA 3.0, and holds the text of every page. It lacks what the
+wiki computes: the rendered pages that gave a chapter its volume and its
+date (ADR-119, ADR-120).
+
+**Consequences**:
+
+- `FandomClient` sends nothing unless it is given what answers it. The
+  `fandom-*` and `data-sync` workflows, `fandom:analyze`,
+  `fandom:updates` and `import:fandom` stop with that message until each
+  is moved to the copy or removed.
+- Rule 4 of ADR-107 is replaced: the copy may be read whole, and still
+  never enters the repository nor is republished. Rules 1, 2 and 5 hold: facts
+  only, no sentence, the source credited. Remaining risk: the database
+  right (directive 96/9, [C]) covers a substantial extraction, and all
+  the characters is one; the licence of the file is what allows it.
+- Only articles and templates are read. User pages, discussions and
+  editors' names are skipped at reading.
+- A name is dated only where a reference of the page gives it
+  (`name-reveal.ts`); the others wait for a human.
+- The wiki follows Fandom at the pace of its copies, not every day.
 
 ## Template for new entries
 

@@ -19,6 +19,42 @@ Only `data-sync --write` writes wiki content. They emit reports into
 changes to `/data` still flow through the existing import → PR →
 admin-queue path (ADR-079 §4).
 
+> **Since 29/12/2026 nothing here reads Fandom's site or API** (ADR-150):
+> its terms forbid robots. `FandomClient` refuses to send, so every
+> command below but `fandom:dump` stops with that message until it is
+> moved to the official copy or removed.
+
+## `fandom:dump`: the official copy (ADR-150)
+
+Fandom publishes the wiki as one file. Fetch it, check it and extract it
+**outside the repository** (it is republished nowhere), then:
+
+```sh
+curl -O https://s3.amazonaws.com/wikia_xml_dumps/o/on/onepiece_pages_current.xml.7z
+7z x onepiece_pages_current.xml.7z
+bun run fandom:dump onepiece_pages_current.xml [--out DIR]
+```
+
+The copy of 29/08/2026 is 65 MB, 437 MB extracted, and reads in 15
+seconds. The command writes `fandom-dump.md` and `.json` into
+`packages/importers/reports/` and nothing into `/data`: the pages of each
+kind we do not have, then the missing characters by number of chapters.
+
+- **What is read**: articles and templates. User pages, discussions and
+  editors' names are skipped.
+- **What is not in the file**: anything the wiki computes. A chapter's
+  volume, date and episode, and an arc's range, come from rendered pages.
+- **When a name is given**: `name-reveal.ts` reads the notes of the page's
+  own references (« Law's full name is revealed », chapter 763). It takes
+  the full name's reveal first, then the first note giving the name, then
+  a presentation, for a one-word name not already long present. A page
+  that settles nothing answers « to date », and its character is not
+  imported on a guess. On that copy, 239 of the 1,134 missing
+  characters seen in a chapter are dated this way.
+- **Refused**: a file cut short, or of another wiki.
+
+`dumpClient` gives the importers a `FandomClient` answered by the copy.
+
 ## The loop
 
 ```
@@ -508,12 +544,10 @@ not a failure). Bad flags or errors (e.g. no egress) exit `1`.
 
 ## Network / egress caveat
 
-The CLIs need egress to `onepiece.fandom.com`. The project's cloud
-environment allows it since 2026-12-18; a CI runner has it too. Without
-egress the CLIs
-fail fast with a clear `Fandom unreachable: …` message instead of a
-stack trace. All tests run on recorded/hand-crafted fixtures: zero
-network.
+No command reaches `onepiece.fandom.com` (ADR-150): they stop with a
+clear `Fandom unreachable: …` message instead of a stack trace. Fetching
+the copy needs `s3.amazonaws.com`. All tests run on recorded/hand-crafted
+fixtures: zero network.
 
 ## Licensing rules (ADR-079 §5 recap)
 

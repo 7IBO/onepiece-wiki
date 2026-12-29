@@ -1,9 +1,8 @@
 /**
  * MediaWiki content-API client for onepiece.fandom.com (ADR-079).
  *
- * Plain page scraping is blocked by Fandom; the supported access path
- * is `api.php` (`action=parse` for wikitext, `action=query` for
- * metadata). This client:
+ * It speaks the API's language to the official copy of the wiki, never
+ * to the live site (ADR-150). This client:
  *
  *  - builds the request URLs and parses the response envelopes,
  *  - takes an injectable `fetchImpl` so tests run on fixtures with
@@ -14,10 +13,12 @@
  *  - enforces a minimum delay between live requests (rate limiting).
  */
 
+import { refuseLiveRead } from './live-read.ts';
+
 export type FandomClientOptions = {
   /** Wiki origin, default the One Piece wiki. */
   readonly baseUrl?: string;
-  /** Injectable fetch (tests pass a fixture-backed stub). */
+  /** What answers: the copy (`dump.ts`), or a test's fixture. */
   readonly fetchImpl?: typeof fetch;
   /** Directory for raw-response caching; omit to disable. */
   readonly cacheDir?: string;
@@ -88,7 +89,7 @@ export class FandomClient {
 
   constructor(options: FandomClientOptions = {}) {
     this.baseUrl = options.baseUrl ?? DEFAULT_BASE;
-    this.fetchImpl = options.fetchImpl ?? fetch;
+    this.fetchImpl = options.fetchImpl ?? refuseLiveRead;
     this.cacheDir = options.cacheDir;
     this.minDelayMs = options.minDelayMs ?? 1000;
   }
