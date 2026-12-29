@@ -23,19 +23,17 @@ image store, never into its files (511 files per version).
 
 ## Last recapture
 
-Last recapture: `89b4354` (11/12/2026)
+Last recapture: `4913b07` (29/12/2026)
 Interface folders: `apps/web/src/`, `apps/web/server/`
 
 The script `reference.mjs` of the skill reads these two lines: keep their
 words.
 
-`89b4354` is the head of `main` after the merges of 11/12/2026 (#180,
-#182 to #185 and #188 to #192), which Vercel deployed to production.
-Since then, #194 changed only a comment in `apps/web/src/lib/legal.ts`:
-the pages it renders are the same. The previous capture was
-`c2ba690` (09/12/2026). The cloud container cannot reach the live site,
-so the capture runs a production build of that commit, with the SQLite
-artifact built from the same commit's `/data`: same code, same data.
+`4913b07` is the head of `main` after #214, the end of the redesign's
+second step, which Vercel deployed to production. The previous capture was
+`89b4354` (11/12/2026), the site before the redesign. The cloud container
+cannot reach the live site, so the capture runs a production build of the
+same code, with the SQLite artifact built from the same `/data`.
 
 ## How to recapture
 
@@ -46,11 +44,15 @@ bun run -F @onepiece-wiki/web start &   # port 4200
 bun run -F @onepiece-wiki/web reference:capture http://localhost:4200 dist/reference
 ```
 
-`apps/web/scripts/capture-reference.ts` holds the list of views, in the
-order of the grid below. It captures in French (the home and the legal notice also in
-English), dark mode. Long pages are cut at
-7000 px tall at 390 px and 5000 px at 1280 px; `meta.json` keeps each
-full height, and the canvas frame says where a page was cut.
+A third argument, view ids separated by commas, captures those alone:
+start a few side by side to go faster, each with its own output folder.
+
+`apps/web/scripts/capture-reference.ts` holds the list of views. It
+captures in French (the home and the legal notice also in English), dark
+mode. Long pages are cut at 7000 px tall at 390 px and 5000 px at 1280 px; `meta.json` keeps each
+full height, and the canvas frame says where a page was cut. Without a
+position a page stops at its entity's first appearance, so the pages of one
+entity are captured for a reader who is up to date (`upToDate`).
 
 A recapture uploads the new images, points each frame to its new
 address, then updates the commit above. The old images stay: the
@@ -82,7 +84,7 @@ cookies (`web_locale`, `web_progress`).
   affiliations, tabs).
 - Almost empty entity: `character:bit`, `devil-fruit:nibi-nibi-no-mi`.
   Nothing dates either, so with a position both are closed until the
-  last chapter and episode (ADR-142): capture them without one.
+  last chapter and episode (ADR-142): capture them up to date.
 - Declared position: manga chapter 50 (`web_progress={"manga":50}`),
   before Sabo's real first appearance.
 
@@ -97,32 +99,33 @@ is when `look` runs.
 not captured; « n/a » cannot happen, with the reason below. The site is
 dark only, so every capture is dark.
 
-| Page                                                            | Canvas page | Empty             | Few         | Many        | Incomplete | Loading | Error           | Position set     | 390 | 1280 |
-| --------------------------------------------------------------- | ----------- | ----------------- | ----------- | ----------- | ---------- | ------- | --------------- | ---------------- | --- | ---- |
-| Home                                                            | Accueil     | n/a               | n/a         | yes         | n/a        | n/a     | n/a             | yes              | yes | yes  |
-| Home, first visit                                               | Accueil     | n/a               | n/a         | yes         | n/a        | n/a     | n/a             | n/a              | yes | yes  |
-| Position dialog                                                 | Accueil     | yes               | n/a         | n/a         | n/a        | n/a     | n/a             | no               | yes | yes  |
-| Search palette                                                  | Accueil     | no                | yes         | no          | n/a        | no      | n/a             | no               | yes | yes  |
-| Legal notice (French, English)                                  | Accueil     | n/a               | n/a         | n/a         | n/a        | n/a     | n/a             | n/a              | yes | yes  |
-| Type list (10 types)                                            | Listes      | no                | yes (sagas) | yes         | n/a        | n/a     | n/a             | yes (characters) | yes | yes  |
-| Character sheet                                                 | Fiches      | n/a               | yes (Bit)   | yes (Luffy) | yes        | n/a     | n/a             | yes              | yes | yes  |
-| Character sub-pages                                             | Fiches      | no                | yes         | no          | n/a        | n/a     | n/a             | no               | yes | yes  |
-| Devil fruit sheet                                               | Fiches      | n/a               | yes         | yes         | yes        | n/a     | n/a             | no               | yes | yes  |
-| Crew sheet and former members                                   | Fiches      | n/a               | n/a         | yes         | n/a        | n/a     | n/a             | no               | yes | yes  |
-| Location, organisation, ship, weapon, event, document, platform | Fiches      | n/a               | yes         | n/a         | yes        | n/a     | n/a             | no               | yes | yes  |
-| Arc, saga, volume                                               | Histoire    | n/a               | yes         | n/a         | n/a        | n/a     | n/a             | no               | yes | yes  |
-| Chapter, episode                                                | Histoire    | n/a               | yes         | n/a         | n/a        | n/a     | n/a             | no               | yes | yes  |
-| SBS, databook card                                              | Histoire    | n/a               | yes         | n/a         | n/a        | n/a     | n/a             | no               | yes | yes  |
-| Chronology (manga, anime)                                       | Histoire    | n/a               | no          | yes         | n/a        | n/a     | n/a             | yes              | yes | yes  |
-| Closed page: past the position, or not placed in the story yet  | Fiches      | n/a               | n/a         | n/a         | n/a        | n/a     | n/a             | yes              | no  | no   |
-| Search results                                                  | Recherche   | yes (empty query) | no          | yes         | n/a        | n/a     | yes (no result) | no               | yes | yes  |
-| Not found (type, entity)                                        | Recherche   | n/a               | n/a         | n/a         | n/a        | n/a     | yes             | n/a              | yes | yes  |
+| Page                                                            | Canvas page | Empty             | Few          | Many        | Incomplete | Loading | Error           | Position set                   | 390 | 1280 |
+| --------------------------------------------------------------- | ----------- | ----------------- | ------------ | ----------- | ---------- | ------- | --------------- | ------------------------------ | --- | ---- |
+| Home                                                            | Accueil     | n/a               | n/a          | yes         | n/a        | n/a     | n/a             | yes                            | yes | yes  |
+| Menu (at 1280 px, the rail)                                     | Accueil     | n/a               | n/a          | yes         | n/a        | n/a     | n/a             | n/a                            | yes | yes  |
+| `/design`                                                       | Accueil     | n/a               | n/a          | n/a         | n/a        | n/a     | n/a             | n/a                            | yes | yes  |
+| Position dialog                                                 | Accueil     | yes               | n/a          | n/a         | n/a        | n/a     | n/a             | no                             | yes | yes  |
+| Search palette                                                  | Accueil     | no                | yes          | no          | n/a        | no      | no              | no                             | yes | yes  |
+| Legal notice (French, English)                                  | Accueil     | n/a               | n/a          | n/a         | n/a        | n/a     | n/a             | n/a                            | yes | yes  |
+| Type list (10 types)                                            | Listes      | no                | yes (sagas)  | yes         | n/a        | n/a     | n/a             | yes (characters)               | yes | yes  |
+| Character sheet                                                 | Fiches      | n/a               | yes (Bit)    | yes (Luffy) | yes        | n/a     | n/a             | yes (none, ch. 50, up to date) | yes | yes  |
+| Character sub-pages (relations, appearances)                    | Fiches      | no                | yes          | yes         | n/a        | n/a     | n/a             | no                             | yes | yes  |
+| Devil fruit sheet                                               | Fiches      | n/a               | yes          | yes         | yes        | n/a     | n/a             | no                             | yes | yes  |
+| Crew sheet                                                      | Fiches      | n/a               | n/a          | yes         | n/a        | n/a     | n/a             | no                             | yes | yes  |
+| Location, organisation, ship, weapon, event, document, platform | Fiches      | n/a               | yes          | n/a         | yes        | n/a     | n/a             | no                             | yes | yes  |
+| Arc, saga, volume                                               | Histoire    | n/a               | yes          | n/a         | n/a        | n/a     | n/a             | no                             | yes | yes  |
+| Chapter, episode                                                | Histoire    | n/a               | yes          | n/a         | n/a        | n/a     | n/a             | no                             | yes | yes  |
+| SBS, databook card                                              | Histoire    | n/a               | yes          | n/a         | n/a        | n/a     | n/a             | no                             | yes | yes  |
+| Chronology (manga, anime)                                       | Histoire    | n/a               | yes (ch. 50) | yes         | n/a        | n/a     | n/a             | yes                            | yes | yes  |
+| Closed page: past the position, or not placed in the story yet  | Fiches      | n/a               | n/a          | n/a         | n/a        | n/a     | n/a             | yes                            | yes | yes  |
+| Search results                                                  | Recherche   | yes (empty query) | no           | yes         | n/a        | n/a     | yes (no result) | no                             | yes | yes  |
+| Not found (type, entity)                                        | Recherche   | n/a               | n/a          | n/a         | n/a        | n/a     | yes             | n/a                            | yes | yes  |
 
 Why « n/a »:
 
-- Loading: pages are rendered on the server and arrive whole; the site
-  shows no waiting state. The redesign adds one (REFONTE part 2,
-  « Vitesse »), drawn on its boards.
+- Loading: pages are rendered on the server and arrive whole. A thin line
+  at the top says a page is on its way after 300 ms, too short for a
+  capture (`docs/design-system.md`).
 - Server error: no view triggers one without breaking the code.
   `/sitemap.xml` answers 404 until launch on purpose (#189, #192).
 - Chronology, empty: only a cookie written by hand at chapter 0 reaches it;
@@ -134,8 +137,3 @@ Why « n/a »:
 - Both 404 views render the same page.
 - Legal notice: static text, the same for every reader, whatever their
   position.
-
-Seen in the reference, already planned elsewhere: with a position at
-chapter 50, Sabo's sheet still opens and says « Première apparition ·
-Romance Dawn » (REFONTE part 4, step 5); interface labels in spaced
-capitals and long dashes (REFONTE part 4, step 6).

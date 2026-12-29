@@ -10,7 +10,7 @@
  * MAX_HEIGHT; the full height is written beside each file in meta.json.
  * The position cookie is set per view and never shared between views.
  */
-import { mkdirSync, writeFileSync } from 'node:fs';
+import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { resolve } from 'node:path';
 import { chromium } from 'playwright';
 
@@ -19,6 +19,8 @@ interface View {
   readonly path: string;
   /** Reader position in manga chapters, or none declared. */
   readonly chapter?: number;
+  /** Reader who has seen everything: without a position a page stops at its entity's first appearance. */
+  readonly upToDate?: boolean;
   readonly locale?: 'fr' | 'en';
   /** Open an overlay before the capture; captures the first screen only. */
   readonly open?: 'progress' | 'search' | 'menu';
@@ -45,31 +47,41 @@ const VIEWS: readonly View[] = [
   { id: 'list-manga-chapter', path: '/manga-chapter' },
   { id: 'list-anime-episode', path: '/anime-episode' },
   { id: 'list-weapon', path: '/weapon' },
-  { id: 'character-full', path: '/character/monkey-d-luffy' },
+  { id: 'character-full', path: '/character/monkey-d-luffy', upToDate: true },
+  { id: 'character-first-visit', path: '/character/monkey-d-luffy' },
   { id: 'character-full-ch50', path: '/character/monkey-d-luffy', chapter: 50 },
   { id: 'character-sabo-ch50', path: '/character/sabo', chapter: 50 },
-  { id: 'character-sparse', path: '/character/bit' },
-  { id: 'character-relations', path: '/character/monkey-d-luffy/relations' },
-  { id: 'character-appearances', path: '/character/monkey-d-luffy/appearances' },
-  { id: 'devil-fruit', path: '/devil-fruit/gomu-gomu-no-mi' },
-  { id: 'devil-fruit-sparse', path: '/devil-fruit/nibi-nibi-no-mi' },
-  { id: 'crew', path: '/crew/straw-hat-pirates' },
+  { id: 'character-sparse', path: '/character/bit', upToDate: true },
+  { id: 'character-unplaced-ch50', path: '/character/bit', chapter: 50 },
+  { id: 'character-relations', path: '/character/monkey-d-luffy/relations', upToDate: true },
+  { id: 'character-appearances', path: '/character/monkey-d-luffy/appearances', upToDate: true },
+  { id: 'devil-fruit', path: '/devil-fruit/gomu-gomu-no-mi', upToDate: true },
+  { id: 'devil-fruit-sparse', path: '/devil-fruit/nibi-nibi-no-mi', upToDate: true },
+  { id: 'crew', path: '/crew/straw-hat-pirates', upToDate: true },
   { id: 'menu', path: '/', open: 'menu' },
-  { id: 'location', path: '/location/karai-bari-island' },
-  { id: 'organization', path: '/organization/international-philanthropy-federation' },
-  { id: 'ship', path: '/ship/sleeping-white-horse-of-the-forest' },
-  { id: 'weapon', path: '/weapon/royal-drum-crown-7-shot-bliking-cannon' },
-  { id: 'arc', path: '/arc/sabaody-archipelago' },
-  { id: 'saga', path: '/saga/whole-cake-island' },
-  { id: 'volume', path: '/volume/1' },
-  { id: 'manga-chapter', path: '/manga-chapter/1' },
-  { id: 'manga-chapter-latest', path: '/manga-chapter/1192' },
-  { id: 'anime-episode', path: '/anime-episode/1' },
-  { id: 'event', path: '/event/battle-of-marineford' },
-  { id: 'sbs', path: '/sbs/volume-110' },
-  { id: 'databook-card', path: '/databook-card/0073' },
-  { id: 'document', path: '/document/luffy-first-wanted-poster' },
-  { id: 'streaming-platform', path: '/streaming-platform/netflix' },
+  { id: 'design', path: '/design' },
+  { id: 'location', path: '/location/karai-bari-island', upToDate: true },
+  {
+    id: 'organization',
+    path: '/organization/international-philanthropy-federation',
+    upToDate: true,
+  },
+  { id: 'ship', path: '/ship/sleeping-white-horse-of-the-forest', upToDate: true },
+  { id: 'weapon', path: '/weapon/royal-drum-crown-7-shot-bliking-cannon', upToDate: true },
+  { id: 'chronology', path: '/chronology' },
+  { id: 'chronology-anime', path: '/chronology?axis=anime' },
+  { id: 'chronology-ch50', path: '/chronology', chapter: 50 },
+  { id: 'arc', path: '/arc/sabaody-archipelago', upToDate: true },
+  { id: 'saga', path: '/saga/whole-cake-island', upToDate: true },
+  { id: 'volume', path: '/volume/1', upToDate: true },
+  { id: 'manga-chapter', path: '/manga-chapter/1', upToDate: true },
+  { id: 'manga-chapter-latest', path: '/manga-chapter/1192', upToDate: true },
+  { id: 'anime-episode', path: '/anime-episode/1', upToDate: true },
+  { id: 'event', path: '/event/battle-of-marineford', upToDate: true },
+  { id: 'sbs', path: '/sbs/volume-110', upToDate: true },
+  { id: 'databook-card', path: '/databook-card/0073', upToDate: true },
+  { id: 'document', path: '/document/luffy-first-wanted-poster', upToDate: true },
+  { id: 'streaming-platform', path: '/streaming-platform/netflix', upToDate: true },
   { id: 'search-results', path: '/search?q=luffy' },
   { id: 'search-empty-query', path: '/search?q=' },
   { id: 'search-no-result', path: '/search?q=zzqx' },
@@ -94,16 +106,33 @@ interface Captured {
   readonly height: number;
 }
 
+function isHealthy(value: unknown): value is { chapters: number; episodes: number; } {
+  return typeof value === 'object' && value !== null
+    && 'chapters' in value && typeof value.chapters === 'number'
+    && 'episodes' in value && typeof value.episodes === 'number';
+}
+
 async function main(): Promise<void> {
   const base = process.argv[2] ?? 'http://localhost:3100';
   const out = resolve(process.argv[3] ?? 'dist/reference');
+  /** Only these views, by id and separated by commas; every view when absent. */
+  const only = process.argv[4]?.split(',').map((id) => id.trim());
+  const unknown = only?.filter((id) => !VIEWS.some((view) => view.id === id)) ?? [];
+  if (unknown.length > 0) throw new Error(`No view named ${unknown.join(', ')}`);
   mkdirSync(out, { recursive: true });
+  // The last chapter and episode the data holds, where every page is open.
+  const health: unknown = await (await fetch(`${base}/api/health`)).json();
+  if (!isHealthy(health)) {
+    throw new Error(`${base}/api/health does not give the last chapter and episode`);
+  }
+  const last = { manga: health.chapters, anime: health.episodes };
   const browser = await chromium.launch();
   const captured: Captured[] = [];
   const wrong: string[] = [];
   try {
     for (const viewport of VIEWPORTS) {
       for (const view of VIEWS) {
+        if (only !== undefined && !only.includes(view.id)) continue;
         const context = await browser.newContext({
           viewport,
           deviceScaleFactor: 1,
@@ -112,10 +141,15 @@ async function main(): Promise<void> {
         const cookies: { name: string; value: string; url: string; }[] = [
           { name: 'web_locale', value: view.locale ?? 'fr', url: base },
         ];
-        if (view.chapter !== undefined) {
+        const position = view.upToDate === true
+          ? last
+          : view.chapter === undefined
+          ? undefined
+          : { manga: view.chapter };
+        if (position !== undefined) {
           cookies.push({
             name: 'web_progress',
-            value: encodeURIComponent(JSON.stringify({ manga: view.chapter })),
+            value: encodeURIComponent(JSON.stringify(position)),
             url: base,
           });
         }
@@ -163,7 +197,15 @@ async function main(): Promise<void> {
   } finally {
     await browser.close();
   }
-  writeFileSync(`${out}/meta.json`, `${JSON.stringify(captured, null, 1)}\n`);
+  // A run of a few views keeps what the folder already says of the others.
+  const metaFile = `${out}/meta.json`;
+  const before = only !== undefined && existsSync(metaFile)
+    ? JSON.parse(readFileSync(metaFile, 'utf8')) as Captured[]
+    : [];
+  const kept = before.filter((old) =>
+    !captured.some((shot) => shot.id === old.id && shot.width === old.width)
+  );
+  writeFileSync(metaFile, `${JSON.stringify([...kept, ...captured], null, 1)}\n`);
   // oxlint-disable-next-line no-console
   console.log(`${captured.length} captures in ${out}`);
   if (wrong.length > 0) {
