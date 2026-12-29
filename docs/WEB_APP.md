@@ -108,9 +108,15 @@ Semantics (v1):
 4. Epistemic reveals: an entry whose `epistemic_status` is a
    believed-state with `actual_value` shows ONLY the believed value
    until the revealing source (the entry carrying the revealed state)
-   is within the cursor. Handled naturally by (1) since reveals are
-   later entries.
-5. Relation edges carry `since` too: same rule as (1). An edge to a
+   is within the cursor. Until then the entry goes out as a plain
+   value: neither its status (« believed by the world ») nor its
+   qualifiers (`believed_by`, `known_truth_by`) reach the browser, since
+   either tells the reader the value is false (`givesAwayReveal`,
+   `server/views.ts`). A `retconned` entry follows the same rule; a
+   status the story gives at that moment (`rumored`, `implied`) shows. A
+   link has no later entry: its `until` plays the reveal.
+5. Relation edges carry `since` too: same rule as (1). An `until` past
+   the cursor, on a link or a value, is withheld. An edge to a
    page the reader has not met (its first appearance is beyond the
    cursor) is withheld as well, whatever its own date.
    A page its data does not date on an axis (a volume, a saga, an SBS,

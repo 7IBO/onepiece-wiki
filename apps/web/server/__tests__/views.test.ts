@@ -180,16 +180,22 @@ describe.skipIf(!hasArtifact)('reader view models (real artifact)', () => {
     expect(status?.entries).toHaveLength(2);
     const believed = status?.entries[1];
     expect(believed?.display).toBe('Presumed dead');
-    expect(believed?.epistemic).not.toBeNull();
-    expect(believed?.actualDisplay).toBeNull(); // ← the non-leak
+    // « Believed by… » would tell the reader it is false: nothing of it goes out.
+    expect(believed?.epistemic).toBeNull();
+    expect(believed?.qualifiers).toEqual([]);
+    expect(believed?.actualDisplay).toBeNull();
     const infoboxStatus = mid.infobox.find((row) => row.id === 'status');
     expect(infoboxStatus?.entry.display).toBe('Presumed dead');
     expect(infoboxStatus?.entry.actualDisplay).toBeNull();
+    expect(infoboxStatus?.entry.epistemic).toBeNull();
+    expect(JSON.stringify(mid)).not.toMatch(/believed/i);
     // Once the revealing entry is within the cursor, truth may show.
     const late = await entity('character', 'sabo', 'en', cursor(731));
     const lateStatus = late.properties.find((p) => p.id === 'status');
     expect(lateStatus?.entries).toHaveLength(3);
     expect(lateStatus?.entries[1]?.actualDisplay).toBe('Alive');
+    expect(lateStatus?.entries[1]?.epistemic?.status).toBe('believed_by_characters');
+    expect(lateStatus?.entries[1]?.qualifiers.map((q) => q.label)).toContain('Believed by');
     const lateInfobox = late.infobox.find((row) => row.id === 'status');
     expect(lateInfobox?.entry.display).toBe('Alive');
   });
@@ -200,6 +206,8 @@ describe.skipIf(!hasArtifact)('reader view models (real artifact)', () => {
     expect(classification?.entries).toHaveLength(1);
     expect(classification?.entries[0]?.display).toBe('Paramecia');
     expect(classification?.entries[0]?.actualDisplay).toBeNull();
+    expect(classification?.entries[0]?.epistemic).toBeNull();
+    expect(JSON.stringify(fruit)).not.toMatch(/believed/i);
     expect(fruit.properties.some((p) => p.id === 'zoan_model')).toBe(false);
     const name = fruit.properties.find((p) => p.id === 'name');
     expect(name?.entries).toHaveLength(1);

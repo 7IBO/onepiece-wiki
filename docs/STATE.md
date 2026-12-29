@@ -15,7 +15,16 @@ this file is the current status + the open threads.
 > consciemment, pas à les interdire. Casser + migrer le corpus d'un
 > coup est le mode normal.
 
-**Last updated**: 2026-12-29 (Fandom lu dans sa copie officielle)
+**Last updated**: 2026-12-29 (une révélation ne se devine plus avant l'heure)
+
+## 2026-12-29 : une révélation ne se devine plus avant l'heure
+
+- Avant la révélation, une valeur fausse part comme une valeur simple :
+  ni « cru par le monde », ni « cru par » (Sabo du ch. 585 au 730, le
+  fruit de Luffy jusqu'au 1043). La fin d'un lien attend elle aussi le
+  lecteur (`docs/WEB_APP.md`, règles 4 et 5).
+- La limite d'envois de l'atelier suit l'adresse IP d'un anonyme, plus
+  son pseudo. Le compteur reste en mémoire, donc un par instance.
 
 ## 2026-12-29 : Fandom lu dans sa copie officielle
 

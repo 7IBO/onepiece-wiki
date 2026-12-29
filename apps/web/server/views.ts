@@ -694,6 +694,20 @@ function epistemicView(
   return { status, label: vocabValueLabel(cat, 'epistemic-statuses', status, locale) };
 }
 
+/** Statuses that say, on their own, that the value will turn out false. */
+const FALSE_VALUE_STATUSES = new Set(['believed_by_world', 'believed_by_characters', 'retconned']);
+
+/**
+ * Does the status, or a truth stored beside the value, tell a reader
+ * who has not reached the reveal that there is one? Such an entry then
+ * goes out as a plain value, without its status or its qualifiers
+ * (« believed by », « known truth by »).
+ */
+function givesAwayReveal(status: string, payload: Record<string, unknown> | null): boolean {
+  return FALSE_VALUE_STATUSES.has(status)
+    || (payload?.['actual_value'] ?? payload?.['actual_value_key'] ?? null) !== null;
+}
+
 // ---------------------------------------------------------------------------
 // Entity name resolution
 
@@ -1276,6 +1290,18 @@ function latestForInfobox(
  */
 function edgeEnded(edge: RelationRow, cursor: ProgressCursor): boolean {
   return isDepartureVisible(edge.until_source, cursor);
+}
+
+/** The source where a value or a link ends, once the reader has reached it. */
+function untilChip(
+  untilSource: string | null,
+  cat: ValidatedCatalogue,
+  locale: Locale,
+  cursor: ProgressCursor,
+): EntityChip | null {
+  return untilSource !== null && isDepartureVisible(untilSource, cursor)
+    ? chipFor(untilSource, cat, locale, cursor)
+    : null;
 }
 
 // ---------------------------------------------------------------------------
@@ -1981,6 +2007,7 @@ function buildEntryView(
   const actual = revealSafe
     ? displayValue(entry.row.value, 'actual_value', schema, cat, locale, cursor)
     : null;
+  const concealed = !revealSafe && givesAwayReveal(entry.row.epistemic_status, entry.row.value);
   const reviewStatus = readReviewStatus(entry.row.value['review_status']);
   return {
     display: value?.display ?? '—',
@@ -1988,13 +2015,13 @@ function buildEntryView(
     since: entry.row.since_source === null
       ? null
       : chipFor(entry.row.since_source, cat, locale, cursor),
-    until: entry.row.until_source === null
-      ? null
-      : chipFor(entry.row.until_source, cat, locale, cursor),
-    epistemic: epistemicView(cat, entry.row.epistemic_status, locale),
+    until: untilChip(entry.row.until_source, cat, locale, cursor),
+    epistemic: concealed ? null : epistemicView(cat, entry.row.epistemic_status, locale),
     actualDisplay: actual?.display ?? null,
     event: entry.row.event_id === null ? null : chipFor(entry.row.event_id, cat, locale, cursor),
-    qualifiers: collectQualifiers(entry.row.value, localQualifiers, cat, locale, cursor),
+    qualifiers: concealed
+      ? []
+      : collectQualifiers(entry.row.value, localQualifiers, cat, locale, cursor),
     reviewStatus,
   };
 }
@@ -2084,6 +2111,9 @@ function buildRelationViews(
     const target = targetRow === null
       ? chipOrPlaceholder(rel.target_entity_id, cat, locale, cursor)
       : chipForRow(targetRow, cat, locale, cursor);
+    // No later entry reveals a link's truth: its end does.
+    const concealed = cursorActive(cursor) && !edgeEnded(rel, cursor)
+      && givesAwayReveal(rel.epistemic_status, rel.qualifiers);
     const item: RelationItemView = {
       target,
       image: targetRow === null ? null : resolveEntityImage(
@@ -2097,9 +2127,9 @@ function buildRelationViews(
       ),
       secondary: targetRow === null ? null : cardSecondary(targetRow, cat, locale, cursor),
       since: rel.since_source === null ? null : chipFor(rel.since_source, cat, locale, cursor),
-      until: rel.until_source === null ? null : chipFor(rel.until_source, cat, locale, cursor),
-      epistemic: epistemicView(cat, rel.epistemic_status, locale),
-      qualifiers: rel.qualifiers === null
+      until: untilChip(rel.until_source, cat, locale, cursor),
+      epistemic: concealed ? null : epistemicView(cat, rel.epistemic_status, locale),
+      qualifiers: concealed || rel.qualifiers === null
         ? []
         : collectQualifiers(rel.qualifiers, schema?.qualifiers ?? [], cat, locale, cursor),
     };
@@ -2187,9 +2217,7 @@ function memberRow(
     role: edgeQualifierLabel(edge, 'role', schema, cat, locale, cursor),
     rank: edgeQualifierLabel(edge, 'held_rank', schema, cat, locale, cursor),
     since: edge.since_source === null ? null : chipFor(edge.since_source, cat, locale, cursor),
-    until: edge.until_source === null || !isSourceVisible(edge.until_source, cursor)
-      ? null
-      : chipFor(edge.until_source, cat, locale, cursor),
+    until: untilChip(edge.until_source, cat, locale, cursor),
     stat: withStat ? cardStat(target, cat, locale, cursor) : null,
   };
 }
@@ -2226,9 +2254,7 @@ function buildCharacterTemplate(
       label: resolveEdgeLabel(edge, cat, locale),
       role: edgeQualifierLabel(edge, 'role', schema, cat, locale, cursor),
       rank: edgeQualifierLabel(edge, 'held_rank', schema, cat, locale, cursor),
-      until: edge.until_source !== null && edgeEnded(edge, cursor)
-        ? chipFor(edge.until_source, cat, locale, cursor)
-        : null,
+      until: untilChip(edge.until_source, cat, locale, cursor),
       members: members
         .sort((a, b) => byArrival(a.at, b.at, a.thumb.chip.name, b.thumb.chip.name))
         .map((member) => member.thumb),
