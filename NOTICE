@@ -1,0 +1,32 @@
+OnePiece.wiki
+Copyright (c) 2026 Thibault Fayard
+
+What each part of this repository is licensed under:
+
+- The code is under the MIT License, in LICENSE. That is everything outside
+  the folders listed below, and the migration scripts in data/migrations/.
+- The data and the texts we wrote, in data/ (its migration scripts aside), are
+  under the Creative Commons Attribution-ShareAlike 4.0 International License,
+  in LICENSE-DATA. Credit "OnePiece.wiki contributors" with a link to
+  https://onepiece.wiki. Each value names its source, and
+  data/universes/one-piece/external-sources.json gives each source's own
+  licence: keep that credit with the values you reuse.
+  This licenses our own compilation and writing. It grants nothing on facts,
+  which belong to no one, nor on anyone else's rights.
+
+Not covered by either licence:
+
+- One Piece, its characters, names, story and images belong to Eiichiro Oda,
+  Shueisha and Toei Animation. This is a fan project, not affiliated with
+  them. Images are not stored in this repository.
+- packages/importers/__tests__/fixtures/ holds short extracts of One Piece
+  Wiki pages (https://onepiece.fandom.com, the page named in each file), used
+  as test inputs. Their text is under CC BY-SA 3.0 Unported
+  (https://creativecommons.org/licenses/by-sa/3.0/), by the contributors of
+  each page, whose history is on the page itself. Its onepiece-api/ folder
+  holds responses of https://api.api-onepiece.com, which publishes no
+  licence: all rights stay with its authors.
+- apps/web/public/fonts/ holds Instrument Sans, under the SIL Open Font
+  License 1.1 (OFL.txt beside it), by its authors.
+- design/ holds design mockups that embed third-party fonts and bundled
+  libraries, each under its own terms. We license nothing in that folder.

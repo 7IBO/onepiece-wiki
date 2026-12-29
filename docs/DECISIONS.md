@@ -1502,6 +1502,11 @@ _Images_
   and no-spoil variants of our own prose. Any future proposal to have a
   model summarise a Fandom article is refused by this ADR without
   further discussion.
+- Rule 6 applied on 2026-12-29: `LICENSE` (MIT, the code),
+  `LICENSE-DATA` (CC BY-SA 4.0, `data/` but its migration scripts) and
+  `NOTICE` (what neither covers: One Piece itself, the Fandom test
+  extracts under CC BY-SA 3.0, the api-onepiece responses, the fonts under
+  OFL 1.1, the mockups of `design/`).
 
 ---
 
