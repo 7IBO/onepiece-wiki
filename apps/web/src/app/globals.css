@@ -531,3 +531,26 @@ a[aria-current] .cnt { color: var(--color-fg); }
   .arcs > li.now::before { bottom: auto; height: 21px; }
   .cend { font-size: 14px; }
 }
+
+/* ---------- Link map: beside the list when there is room, over it when there is less, never on a phone ---------- */
+.lbox { container-type: inline-size; }
+.lay { display: grid; gap: 32px 40px; align-items: start; }
+.lgrp { margin-bottom: 8px; font-size: 14px; font-weight: 500; line-height: 20px; color: var(--color-fg-2); }
+.lgroups > section + section { margin-top: 28px; }
+.lmap { display: none; }
+.lmap .fr { position: relative; }
+.lmap svg { position: absolute; inset: 0; width: 100%; height: 100%; fill: none; stroke: var(--color-fg-3); stroke-width: 1; pointer-events: none; }
+.lmap path { vector-effect: non-scaling-stroke; }
+.lmap .dash { stroke-dasharray: 3 4; }
+.nd { position: absolute; display: flex; flex-direction: column; justify-content: center; max-width: 168px; min-height: 48px; padding: 5px 12px; border-radius: var(--radius-md); background: var(--color-bg-2); font-size: 14px; font-weight: 500; line-height: 18px; transform: translateY(-50%); transition: background-color var(--t1) var(--ease-out); }
+a.nd:hover { background: var(--color-hover); }
+.nd span { display: -webkit-box; overflow: hidden; -webkit-box-orient: vertical; -webkit-line-clamp: 2; }
+.nd small { overflow: hidden; font-size: 13px; font-weight: 400; color: var(--color-fg-3); text-overflow: ellipsis; white-space: nowrap; }
+.nd.top, .nd.bottom, .nd.me { max-width: 264px; transform: translate(-50%, -50%); }
+.nd.me { top: 50%; left: 50%; max-width: 168px; background: var(--color-fg); color: var(--color-bg); font-weight: 600; text-align: center; }
+.lmap .note { margin-top: 16px; }
+@container (min-width: 600px) { .lmap { display: block; } }
+@container (min-width: 900px) {
+  .lay { grid-template-columns: minmax(0, 1fr) 320px; }
+  .lmap { position: sticky; top: calc(var(--hdr) + 76px); }
+}

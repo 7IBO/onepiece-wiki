@@ -29,6 +29,8 @@ export type FicheLoad = {
    * reaches (`gateFor`), so the bar names what the page really shows.
    */
   readonly drawnBoth: ProgressCursor | null;
+  /** The position the page is drawn at: what its links are gated by. */
+  readonly cursor: ProgressCursor;
   /** True when the reader has no position: the page says so and offers one. */
   readonly unpositioned: boolean;
 };
@@ -44,7 +46,8 @@ export async function loadFiche(
 ): Promise<FicheLoad | null> {
   if (reader.positioned) {
     const view = await buildEntityView(type, slug, reader.locale, reader.gate, scope);
-    return view === null ? null : { view, drawnAt: null, drawnBoth: null, unpositioned: false };
+    if (view === null) return null;
+    return { view, drawnAt: null, drawnBoth: null, cursor: reader.gate, unpositioned: false };
   }
   const sight = await firstSightOf(type, slug);
   const besides = sight === null || sight === 'undated' ? null : sight.besides;
@@ -55,7 +58,9 @@ export async function loadFiche(
     : unpositioned(atBoth(gateFor(cursorAtPoint(sight)), besides));
   const view = await buildEntityView(type, slug, reader.locale, at, scope);
   const drawnBoth = besides === null ? null : at;
-  return view === null ? null : { view, drawnAt: sight, drawnBoth, unpositioned: true };
+  return view === null
+    ? null
+    : { view, drawnAt: sight, drawnBoth, cursor: at, unpositioned: true };
 }
 
 function unpositioned(cursor: ProgressCursor): UnpositionedCursor {

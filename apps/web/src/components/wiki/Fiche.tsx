@@ -132,7 +132,7 @@ export async function Fiche({ params, section, search }: {
   const scope = scopeOf(search);
   const loaded = await load(params.type, params.slug, scope);
   if (loaded === null) notFound();
-  const { view, reader, drawnAt, drawnBoth, unpositioned } = loaded;
+  const { view, reader, drawnAt, drawnBoth, cursor, unpositioned } = loaded;
   const { locale } = reader;
   // A type named by its id (`/character/…`) or an old slug answers at its canonical address.
   if (params.type !== view.urlSegment || params.slug !== view.slug) {
@@ -225,7 +225,7 @@ export async function Fiche({ params, section, search }: {
         <article className='body'>
           {overview
             ? <Overview view={view} locale={locale} tabs={tabs} position={reader.cursor} />
-            : <TabBody view={view} locale={locale} tab={tab} />}
+            : <TabBody view={view} locale={locale} tab={tab} cursor={cursor} />}
         </article>
       </div>
     </>

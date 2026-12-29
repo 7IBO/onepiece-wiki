@@ -352,6 +352,7 @@ export type CrewSectionView = {
   readonly label: string;
   readonly role: string | null;
   readonly rank: string | null;
+  readonly since: EntityChip | null;
   /** The OTHER members of the same crew, for the affiliation section. */
   readonly members: readonly MemberThumbView[];
 };
@@ -2096,9 +2097,7 @@ function buildRelationViews(
     if (consumed.has(rel.relation_type)) continue;
     const baseType = rel.relation_type.replace(/\.inverse$/, '');
     const schema: RelationType | undefined = cat.relationTypes.get(baseType);
-    // Direction label comes from the artifact's `label` column
-    // (ADR-086: stored rows carry `active` labels, materialized
-    // inverses carry `inverse` labels). Schema fallback for older DBs.
+    // The label is the artifact's (ADR-086), the schema's in an older one.
     const fallback = schema === undefined
       ? humanize(baseType)
       : rel.is_inferred
@@ -2254,6 +2253,7 @@ function buildCharacterTemplate(
       label: resolveEdgeLabel(edge, cat, locale),
       role: edgeQualifierLabel(edge, 'role', schema, cat, locale, cursor),
       rank: edgeQualifierLabel(edge, 'held_rank', schema, cat, locale, cursor),
+      since: edge.since_source === null ? null : chipFor(edge.since_source, cat, locale, cursor),
       members: members.sort((a, b) => a.chip.name.localeCompare(b.chip.name)),
     });
   }

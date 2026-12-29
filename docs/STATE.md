@@ -15,7 +15,22 @@ this file is the current status + the open threads.
 > consciemment, pas à les interdire. Casser + migrer le corpus d'un
 > coup est le mode normal.
 
-**Last updated**: 2026-12-27 (étape 2 : la page Chronologie)
+**Last updated**: 2026-12-29 (étape 2 : la carte des liens)
+
+## 2026-12-29 : la carte des liens (étape 2, septième PR)
+
+- L'onglet Relations liste tous les liens de la fiche, équipage et fruit
+  compris, et dessine à côté une carte : la fiche au centre, douze
+  voisines au plus, un pointillé entre deux voisines liées. Règles dans
+  `docs/WEB_APP.md`, « Relations ».
+- La carte n'apparaît que sur 8 fiches (Luffy, Ace, Amazon Lily,
+  Marineford…) : la base n'a que trois liens de famille et aucun allié,
+  ami, rival ni ennemi. Elle se remplira avec l'import des liens.
+- Écarts avec la planche, voulus : la relation est écrite au-dessus du nom
+  et non sur le trait, où douze mots se chevauchaient ; pas de portrait ni
+  de caractère japonais (images coupées). « Frère juré » n'est pas écrit :
+  rien ne date cette précision, qui se sait au ch. 585.
+- À corriger à l'import : le nom « Bacura (VIZ, Funimation), ».
 
 ## 2026-12-27 : la page Chronologie (étape 2, sixième PR)
 

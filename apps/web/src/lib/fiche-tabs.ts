@@ -10,6 +10,7 @@
 import type { EntityView } from '../../server/views';
 import { type Locale, t } from './chrome';
 import { WORK_IMAGES_SHOWN } from './images';
+import { linkCount, pageLinks } from './page-links';
 
 export type FicheTab = {
   /** The address segment after the page's; '' for the overview. */
@@ -55,7 +56,7 @@ export function ficheTabs(view: EntityView, locale: Locale): readonly FicheTab[]
   const members = membersTab(view, locale);
   if (members !== null) tabs.push(members);
   tabs.push(...contentTabs(view));
-  const related = view.relations.reduce((sum, group) => sum + group.items.length, 0);
+  const related = linkCount(pageLinks(view));
   if (related > 0) tabs.push({ id: 'relations', label: t(locale, 'tabRelations'), count: related });
   const appearances = view.appearances.reduce((sum, group) => sum + group.count, 0);
   if (appearances > 0) {

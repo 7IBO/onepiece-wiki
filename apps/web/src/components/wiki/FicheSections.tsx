@@ -5,6 +5,7 @@
  */
 import Link from 'next/link';
 import type { ReactElement, ReactNode } from 'react';
+import type { ProgressCursor } from '../../../server/progress';
 import type {
   EntityView,
   MemberRowView,
@@ -24,6 +25,7 @@ import { readNext } from '../../lib/read-mark';
 import { hrefOf, refLabel } from '../../lib/refs';
 import { Credit } from './Credit';
 import { Dated, Value } from './Infobox';
+import { LinksTab } from './LinksTab';
 import { ReadNextButton } from './ReadMark';
 import { Ref } from './Ref';
 import { Nums, Row, RowList, Section } from './Rows';
@@ -347,7 +349,11 @@ export function Overview(
   );
 }
 
-export function TabBody({ view, locale, tab }: Props & { readonly tab: FicheTab; }): ReactElement {
+export function TabBody({ view, locale, tab, cursor }: Props & {
+  readonly tab: FicheTab;
+  /** The position the page is drawn at. */
+  readonly cursor: ProgressCursor;
+}): ReactElement {
   const template = view.template;
   switch (tab.id) {
     case 'members':
@@ -378,26 +384,7 @@ export function TabBody({ view, locale, tab }: Props & { readonly tab: FicheTab;
       );
     }
     case 'relations':
-      return (
-        <>
-          {view.relations.map((group) => (
-            <Section key={group.key} title={group.label}>
-              <RowList>
-                {group.items.map((item) => (
-                  <Row
-                    key={item.target.id}
-                    href={hrefOf(item.target)}
-                    name={item.target.name}
-                    image={item.image}
-                    detail={item.epistemic?.label ?? item.secondary}
-                    meta={item.since === null ? null : <Ref chip={item.since} locale={locale} />}
-                  />
-                ))}
-              </RowList>
-            </Section>
-          ))}
-        </>
-      );
+      return <LinksTab view={view} locale={locale} cursor={cursor} />;
     case 'appearances':
       return (
         <>
