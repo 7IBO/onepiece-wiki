@@ -44,7 +44,8 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 
 /** « ch. 1 » for a chapter, « ép. 1 » for an episode: the number a reader looks for in those lists. */
 function ordinalLabel(view: TypeListView, item: EntityListItem, locale: Locale): string | null {
-  if (item.ordinal === null) return null;
+  // « Tome 103 » already says its number.
+  if (item.ordinal === null || item.name.endsWith(` ${item.ordinal}`)) return null;
   if (view.type === 'manga-chapter') return tf(locale, 'chapterShort', { n: item.ordinal });
   if (view.type === 'anime-episode') return tf(locale, 'episodeShort', { n: item.ordinal });
   return String(item.ordinal);

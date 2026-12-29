@@ -15,7 +15,21 @@ this file is the current status + the open threads.
 > consciemment, pas à les interdire. Casser + migrer le corpus d'un
 > coup est le mode normal.
 
-**Last updated**: 2026-12-29 (« affiliation » d'un lieu n'est pas « gouverne »)
+**Last updated**: 2026-12-29 (les dernières fuites de titres)
+
+## 2026-12-29 : les dernières fuites de titres
+
+- Le titre d'un tome attend son dernier chapitre (« Tome 103 » avant),
+  partout, et aussi pour qui n'a pas donné de position ; la recherche ne
+  le trouve pas non plus par ce titre (`isTitleOpen`, `WEB_APP.md`, règle
+  8). Qui n'a rien donné trouve encore le chapitre 1044 par le sien.
+  « Tome 103 » ou « chapitre 1044 » trouvent la page de ce numéro.
+- Le choix de position dit où un arc commence, plus où il finit.
+- Une page SBS s'ouvre bien au premier chapitre de son tome : un test le
+  tient.
+- Sur téléphone, une ligne sans second texte garde sa date à côté du nom.
+  L'onglet Apparitions titre ses bandes « Chapitres » et « Épisodes ».
+  L'accueil ne calcule plus la progression qu'il n'affichait plus.
 
 ## 2026-12-29 : une affiliation n'est pas un dirigeant
 
@@ -27,7 +41,7 @@ this file is the current status + the open threads.
   quatre îles du jeu Unlimited Cruise. Plus aucun lieu n'a de dirigeant ;
   ceux qui en ont un (Boa Hancock à Amazon Lily) sont à écrire à la main
   ou depuis une source qui le dit. De même pour Buggy's Delivery, dont
-  Karai Bari est la base (`based-in`).
+  Karai Bari était la base (`based-in`).
 
 ## 2026-12-29 : les finitions (étape 2, huitième PR)
 

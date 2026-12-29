@@ -65,11 +65,10 @@ export function PositionSheet(
   const n = parseOrdinal(value, max);
   const arc = picker !== null && n !== null ? arcAt(picker, current, n) : null;
   const range = arc?.range[current] ?? null;
+  // Where the arc starts, never where it ends: at that number it is not over.
   const hint = arc === null || range === null ? null : tf(locale, 'arcHint', {
     arc: arc.name,
-    unit: t(locale, current === 'manga' ? 'unitChapter' : 'unitEpisode'),
-    from: range[0],
-    to: range[1],
+    since: tf(locale, current === 'manga' ? 'sinceChapter' : 'sinceEpisode', { n: range[0] }),
   });
 
   const finish = (next: Position | null): void => {

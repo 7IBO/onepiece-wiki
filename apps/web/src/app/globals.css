@@ -406,6 +406,9 @@ a[aria-current] .cnt { color: var(--color-fg); }
   .sech a { min-height: 44px; }
   .it { grid-template-areas: "n n" "d m"; align-items: baseline; min-height: 64px; column-gap: 12px; }
   .it.av { grid-template-areas: "im n n" "im d m"; }
+  /* With no second text, the date keeps the name's line rather than one of its own. */
+  .it:not(:has(> .d)) { grid-template-areas: "n m"; }
+  .it.av:not(:has(> .d)) { grid-template-areas: "im n m"; }
   .it > .th { align-self: start; }
   .it > .n { font-size: 16px; }
   .it > .d, .it > .m { margin-top: 2px; }
