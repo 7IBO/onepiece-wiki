@@ -101,8 +101,8 @@ The architecture optimizes for three properties, in order:
 | UI primitives      | Base UI                                                                       |
 | Styling            | Tailwind CSS v4 with `@theme` CSS-first config                                |
 | Validation         | Zod                                                                           |
-| Forms              | React Hook Form + `@hookform/resolvers/zod`                                   |
-| Server state       | TanStack Query                                                                |
+| Forms              | React state + generated Zod schemas (no form library)                         |
+| Server state       | `useApiResource` hook (no query library)                                      |
 | Build DB           | SQLite via `bun:sqlite` (write); `node:sqlite` read-side under Node (ADR-141) |
 | GitHub integration | Octokit with GitHub App                                                       |
 | Linter             | oxlint                                                                        |

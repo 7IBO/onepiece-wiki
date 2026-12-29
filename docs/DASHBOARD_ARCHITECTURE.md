@@ -93,7 +93,7 @@ at entry:
 1. User opens `/dashboard/character/monkey-d-luffy/edit`
 2. Server loader fetches the entity + its type schema
 3. Form generator renders a form tree from the schema
-4. User edits → React Hook Form holds state, Zod validates on blur
+4. User edits → the form holds its state in React, Zod validates it
 5. Auto-save to IndexedDB on every change
 6. User clicks "Submit"
 7. Client calls `submitEditFn` with the new entity and the base SHA
@@ -151,7 +151,7 @@ All value inputs receive:
 - `onChange(newValue)`: update callback
 - `error`: optional Zod error to display
 
-They never touch global state directly. The form library (React Hook Form)
+They never touch global state directly. `EntityForm` holds the draft and
 manages submission.
 
 ## Historical value editor

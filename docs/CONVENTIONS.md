@@ -284,13 +284,13 @@ export function EntityEditor(props: EntityEditorProps): JSX.Element {
   passing dozens of props
 - Accessibility-first; never break Base UI's a11y defaults
 
-## Forms (React Hook Form + Zod)
+## Forms (React state + Zod)
 
-- Always use `zodResolver` from `@hookform/resolvers/zod` with the
-  appropriate generated schema
-- Validation is **on blur** by default, with **on submit** double-check
-- Field errors are localized via the i18n layer (Zod error map)
-- The form state is the source of truth; do not duplicate into `useState`
+- No form library: `apps/dashboard/src/form/EntityForm.tsx` holds the
+  draft in React state and generates its fields from the schema
+- Validate with the generated Zod schema of the entity type, in the
+  browser and again on the server
+- The draft is the source of truth; do not copy it into another state
 
 ## File header convention
 
