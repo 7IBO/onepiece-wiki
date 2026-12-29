@@ -1,0 +1,35 @@
+{
+  "id": "character:chimney",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "chimney",
+  "canonical_name_key": "character.chimney.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.chimney.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:322"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:322"
+      }
+    ],
+    "height": [
+      {
+        "value": 115,
+        "source": "databook-card:0359"
+      }
+    ],
+    "birthday": {
+      "value": "06-02"
+    },
+    "blood_type": {
+      "value": "S"
+    }
+  },
+  "relations": []
+}

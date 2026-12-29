@@ -1,0 +1,76 @@
+{
+  "id": "character:blackbeard",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "blackbeard",
+  "canonical_name_key": "character.blackbeard.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.blackbeard.name.blackbeard",
+        "name_type": "alias",
+        "since": "manga-chapter:236"
+      },
+      {
+        "value_key": "character.blackbeard.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:474"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:236"
+      }
+    ],
+    "bounty": [
+      {
+        "value": 0,
+        "since": "manga-chapter:474"
+      },
+      {
+        "value": 2247600000,
+        "since": "manga-chapter:925"
+      },
+      {
+        "value": 3996000000,
+        "since": "manga-chapter:1059"
+      }
+    ],
+    "height": [
+      {
+        "value": 344,
+        "source": "sbs:volume-58"
+      }
+    ],
+    "birthday": {
+      "value": "08-03"
+    },
+    "blood_type": {
+      "value": "F"
+    }
+  },
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "crew:blackbeard-pirates",
+      "qualifiers": {
+        "since": "manga-chapter:236"
+      }
+    },
+    {
+      "type": "resides-in",
+      "target": "location:hachinosu",
+      "qualifiers": {
+        "since": "manga-chapter:925"
+      }
+    },
+    {
+      "type": "ate-fruit",
+      "target": "devil-fruit:yami-yami-no-mi",
+      "qualifiers": {
+        "since": "manga-chapter:440"
+      }
+    }
+  ]
+}

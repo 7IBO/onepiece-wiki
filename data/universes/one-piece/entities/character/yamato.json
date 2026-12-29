@@ -1,0 +1,55 @@
+{
+  "id": "character:yamato",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "yamato",
+  "canonical_name_key": "character.yamato.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.yamato.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:984"
+      }
+    ],
+    "epithet": [
+      {
+        "value_key": "character.yamato.epithet.oni-princess",
+        "since": "manga-chapter:1024"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:984"
+      }
+    ],
+    "age": [
+      {
+        "value": 28,
+        "source": "manga-chapter:985"
+      }
+    ],
+    "height": [
+      {
+        "value": 263,
+        "source": "sbs:volume-99"
+      }
+    ],
+    "birthday": {
+      "value": "11-03"
+    },
+    "blood_type": {
+      "value": "F"
+    }
+  },
+  "relations": [
+    {
+      "type": "ate-fruit",
+      "target": "devil-fruit:inu-inu-no-mi-model-okuchi-no-makami",
+      "qualifiers": {
+        "since": "manga-chapter:1020"
+      }
+    }
+  ]
+}

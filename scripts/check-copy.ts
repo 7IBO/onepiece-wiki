@@ -139,7 +139,8 @@ if (import.meta.main) {
   const files = execFileSync(
     'git',
     ['ls-files', '-z'],
-    { encoding: 'utf8' },
+    // The list of files passed the default of 1 MiB.
+    { encoding: 'utf8', maxBuffer: 64 * 1024 * 1024 },
   )
     .split('\0')
     .filter((f) => f && !EXEMPT.some((re) => re.test(f)))

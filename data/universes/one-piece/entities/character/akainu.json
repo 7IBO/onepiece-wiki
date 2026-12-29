@@ -1,0 +1,53 @@
+{
+  "id": "character:akainu",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "akainu",
+  "canonical_name_key": "character.akainu.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.akainu.name.akainu",
+        "name_type": "alias",
+        "since": "manga-chapter:319"
+      },
+      {
+        "value_key": "character.akainu.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:700"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:319"
+      }
+    ],
+    "bounty": [
+      {
+        "value": 5000000000
+      }
+    ],
+    "height": [
+      {
+        "value": 306,
+        "source": "databook-card:0595"
+      }
+    ],
+    "birthday": {
+      "value": "08-16"
+    },
+    "blood_type": {
+      "value": "F"
+    }
+  },
+  "relations": [
+    {
+      "type": "ate-fruit",
+      "target": "devil-fruit:magu-magu-no-mi",
+      "qualifiers": {
+        "since": "manga-chapter:573"
+      }
+    }
+  ]
+}

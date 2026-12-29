@@ -1,0 +1,12 @@
+{
+  "id": "databook-card:1004",
+  "type": "databook-card",
+  "schema_version": 1,
+  "slug": "1004",
+  "properties": {
+    "card_number": {
+      "value": "1004"
+    }
+  },
+  "relations": []
+}

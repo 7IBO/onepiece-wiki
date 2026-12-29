@@ -1,0 +1,47 @@
+{
+  "id": "character:vinsmoke-judge",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "vinsmoke-judge",
+  "canonical_name_key": "character.vinsmoke-judge.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.vinsmoke-judge.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:832"
+      }
+    ],
+    "epithet": [
+      {
+        "value_key": "character.vinsmoke-judge.epithet.garuda",
+        "since": "manga-chapter:833"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:832"
+      }
+    ],
+    "age": [
+      {
+        "value": 56,
+        "source": "databook-card:1004"
+      }
+    ],
+    "height": [
+      {
+        "value": 272,
+        "source": "databook-card:1004"
+      }
+    ],
+    "birthday": {
+      "value": "05-12"
+    },
+    "blood_type": {
+      "value": "S"
+    }
+  },
+  "relations": []
+}

@@ -1,0 +1,40 @@
+{
+  "id": "character:nefertari-vivi",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "nefertari-vivi",
+  "canonical_name_key": "character.nefertari-vivi.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.nefertari-vivi.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:110"
+      },
+      {
+        "value_key": "character.nefertari-vivi.name.miss-wednesday",
+        "name_type": "alias",
+        "since": "manga-chapter:110"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:110"
+      }
+    ],
+    "height": [
+      {
+        "value": 169,
+        "source": "databook-card:0013"
+      }
+    ],
+    "birthday": {
+      "value": "02-02"
+    },
+    "blood_type": {
+      "value": "F"
+    }
+  },
+  "relations": []
+}

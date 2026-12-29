@@ -20,7 +20,7 @@ admin-queue path (ADR-079 §4).
 
 > **Since 29/12/2026 nothing here reads Fandom's site or API** (ADR-150):
 > its terms forbid robots. `FandomClient` refuses to send, so every
-> command below but `fandom:dump` stops with that message until it is
+> command below but `fandom:dump` and `fandom:characters` stops with that message until it is
 > moved to the official copy or removed.
 
 ## `fandom:dump`: the official copy (ADR-150)
@@ -57,6 +57,32 @@ kind we do not have, then the missing characters by number of chapters.
 - **Refused**: a file cut short, or of another wiki.
 
 `dumpClient` gives the importers a `FandomClient` answered by the copy.
+
+## `fandom:characters`: the characters dated by hand (ADR-151)
+
+```sh
+bun run fandom:characters ~/fandom-copy/onepiece_pages_current.xml [--stage]
+```
+
+It imports from the copy the characters listed in
+`data/import/character-names.json`, and only them. The table says, for
+each name, the chapter that gives it and what that chapter shows. To add
+characters: read the chapter in the copy, add their names, run without
+`--stage`, read the report, then run with it.
+
+- **The page opens at the first name**, and its address is made from it:
+  `trafalgar-law`, `mr-3`. Nothing on the page is dated before.
+- **The page goes by the last name** that is not marked `alias`.
+- **A fact without a chapter is left out**, a link too. A death with no
+  chapter stays undated, so only a reader at the end sees it.
+- **A fruit is linked from the chapter that says who ate it** (`fruit` in
+  the table, or the box's reference), never from its first use: a power
+  is often shown long before it is explained. `without` refuses a fact.
+- **Left out for now**: occupations (the box mixes covers, past and
+  present jobs), ended memberships, and which chapters a character appears in. A chapter's
+  list names people behind a mask, so it waits for its own review.
+
+A character already in the base is left as it is.
 
 ## The loop
 

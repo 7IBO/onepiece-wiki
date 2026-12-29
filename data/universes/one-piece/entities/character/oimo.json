@@ -1,0 +1,35 @@
+{
+  "id": "character:oimo",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "oimo",
+  "canonical_name_key": "character.oimo.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.oimo.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:377"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:377"
+      }
+    ],
+    "height": [
+      {
+        "value": 1600,
+        "source": "databook-card:0411"
+      }
+    ],
+    "birthday": {
+      "value": "01-06"
+    },
+    "blood_type": {
+      "value": "F"
+    }
+  },
+  "relations": []
+}

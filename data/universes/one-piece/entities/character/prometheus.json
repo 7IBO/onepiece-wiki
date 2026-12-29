@@ -1,0 +1,39 @@
+{
+  "id": "character:prometheus",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "prometheus",
+  "canonical_name_key": "character.prometheus.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.prometheus.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:853"
+      }
+    ],
+    "status": [
+      {
+        "value": "unknown"
+      }
+    ],
+    "height": [
+      {
+        "value": 239,
+        "source": "databook-card:1059"
+      }
+    ],
+    "birthday": {
+      "value": "07-19"
+    }
+  },
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "crew:big-mom-pirates",
+      "qualifiers": {
+        "since": "manga-chapter:853"
+      }
+    }
+  ]
+}

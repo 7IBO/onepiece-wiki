@@ -1,0 +1,41 @@
+{
+  "id": "character:hajrudin",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "hajrudin",
+  "canonical_name_key": "character.hajrudin.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.hajrudin.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:714"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:714"
+      }
+    ],
+    "age": [
+      {
+        "value": 81,
+        "source": "sbs:volume-83"
+      }
+    ],
+    "height": [
+      {
+        "value": 2200,
+        "source": "databook-card:0861"
+      }
+    ],
+    "birthday": {
+      "value": "08-12"
+    },
+    "blood_type": {
+      "value": "XF"
+    }
+  },
+  "relations": []
+}

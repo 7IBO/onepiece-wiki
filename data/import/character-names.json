@@ -1,0 +1,1106 @@
+{
+  "characters": [
+    {
+      "page": "Trafalgar D. Water Law",
+      "names": [
+        {
+          "text": "Trafalgar Law",
+          "since": "manga-chapter:498",
+          "why": "Presented with the other rookies."
+        },
+        {
+          "text": "Trafalgar D. Water Law",
+          "since": "manga-chapter:763",
+          "why": "His whole name is told."
+        }
+      ]
+    },
+    {
+      "page": "Kin'emon",
+      "names": [
+        {
+          "text": "Kin'emon",
+          "since": "manga-chapter:664",
+          "why": "The samurai's name is told."
+        }
+      ],
+      "fruit": "manga-chapter:921"
+    },
+    {
+      "page": "Nefertari Vivi",
+      "names": [
+        {
+          "text": "Nefertari Vivi",
+          "since": "manga-chapter:110",
+          "why": "Two agents tell who she is."
+        },
+        {
+          "text": "Miss Wednesday",
+          "since": "manga-chapter:110",
+          "why": "The name she used until then.",
+          "alias": true
+        }
+      ]
+    },
+    {
+      "page": "Charlotte Linlin",
+      "names": [
+        {
+          "text": "Big Mom",
+          "since": "manga-chapter:581",
+          "why": "Kid gives the nickname of the last Emperor."
+        },
+        {
+          "text": "Charlotte Linlin",
+          "since": "manga-chapter:829",
+          "why": "The chapter is titled by her name."
+        }
+      ],
+      "fruit": "manga-chapter:835"
+    },
+    {
+      "page": "Kouzuki Momonosuke",
+      "names": [
+        {
+          "text": "Momonosuke",
+          "since": "manga-chapter:685",
+          "why": "The chapter is titled by his name."
+        },
+        {
+          "text": "Kouzuki Momonosuke",
+          "since": "manga-chapter:817",
+          "why": "His family is told."
+        }
+      ]
+    },
+    {
+      "page": "Donquixote Doflamingo",
+      "names": [
+        {
+          "text": "Donquixote Doflamingo",
+          "since": "manga-chapter:303",
+          "why": "Named when he punishes Bellamy."
+        }
+      ],
+      "fruit": "manga-chapter:724"
+    },
+    {
+      "page": "Rob Lucci",
+      "names": [
+        {
+          "text": "Rob Lucci",
+          "since": "manga-chapter:327",
+          "why": "His pigeon introduces him."
+        }
+      ],
+      "fruit": "manga-chapter:349"
+    },
+    {
+      "page": "Hattori",
+      "names": [
+        {
+          "text": "Hattori",
+          "since": "manga-chapter:327",
+          "why": "He introduces himself."
+        }
+      ]
+    },
+    {
+      "page": "Kaku",
+      "names": [
+        {
+          "text": "Kaku",
+          "since": "manga-chapter:345",
+          "why": "Named in 325, held until he is known as a member of CP9."
+        }
+      ],
+      "fruit": "manga-chapter:402"
+    },
+    {
+      "page": "Kalifa",
+      "names": [
+        {
+          "text": "Kalifa",
+          "since": "manga-chapter:345",
+          "why": "Named in 323, held until she is known as a member of CP9."
+        }
+      ],
+      "fruit": "manga-chapter:408"
+    },
+    {
+      "page": "Napoleon",
+      "names": [
+        {
+          "text": "Napoleon",
+          "since": "manga-chapter:853",
+          "why": "Big Mom names her homies."
+        }
+      ]
+    },
+    {
+      "page": "Zeus",
+      "names": [
+        {
+          "text": "Zeus",
+          "since": "manga-chapter:853",
+          "why": "Big Mom names her homies."
+        }
+      ],
+      "without": [
+        "member-of"
+      ]
+    },
+    {
+      "page": "Prometheus",
+      "names": [
+        {
+          "text": "Prometheus",
+          "since": "manga-chapter:853",
+          "why": "Big Mom names her homies."
+        }
+      ]
+    },
+    {
+      "page": "Crocodile",
+      "names": [
+        {
+          "text": "Crocodile",
+          "since": "manga-chapter:113",
+          "why": "The boss of Baroque Works is named."
+        }
+      ],
+      "fruit": "manga-chapter:170"
+    },
+    {
+      "page": "Yamato",
+      "names": [
+        {
+          "text": "Yamato",
+          "since": "manga-chapter:984",
+          "why": "He gives his name to Luffy."
+        }
+      ],
+      "fruit": "manga-chapter:1020"
+    },
+    {
+      "page": "Kaidou",
+      "names": [
+        {
+          "text": "Kaidou",
+          "since": "manga-chapter:456",
+          "why": "Moria names the Emperor who beat him."
+        }
+      ],
+      "fruit": "manga-chapter:999"
+    },
+    {
+      "page": "Caesar Clown",
+      "names": [
+        {
+          "text": "Caesar Clown",
+          "since": "manga-chapter:664",
+          "why": "The chapter is titled by his name."
+        }
+      ],
+      "fruit": "manga-chapter:664"
+    },
+    {
+      "page": "Eustass Kid",
+      "names": [
+        {
+          "text": "Eustass Kid",
+          "since": "manga-chapter:498",
+          "why": "Presented with the other rookies."
+        }
+      ]
+    },
+    {
+      "page": "Jewelry Bonney",
+      "names": [
+        {
+          "text": "Jewelry Bonney",
+          "since": "manga-chapter:498",
+          "why": "Presented with the other rookies."
+        }
+      ]
+    },
+    {
+      "page": "Scratchmen Apoo",
+      "names": [
+        {
+          "text": "Scratchmen Apoo",
+          "since": "manga-chapter:498",
+          "why": "Presented with the other rookies."
+        }
+      ]
+    },
+    {
+      "page": "X Drake",
+      "names": [
+        {
+          "text": "X Drake",
+          "since": "manga-chapter:498",
+          "why": "Presented with the other rookies."
+        }
+      ],
+      "fruit": "manga-chapter:929"
+    },
+    {
+      "page": "Killer",
+      "names": [
+        {
+          "text": "Killer",
+          "since": "manga-chapter:498",
+          "why": "Presented with the other rookies."
+        }
+      ]
+    },
+    {
+      "page": "Smoker",
+      "names": [
+        {
+          "text": "Smoker",
+          "since": "manga-chapter:98",
+          "why": "Formally introduced."
+        }
+      ],
+      "fruit": "manga-chapter:100"
+    },
+    {
+      "page": "Tashigi",
+      "names": [
+        {
+          "text": "Tashigi",
+          "since": "manga-chapter:98",
+          "why": "Formally introduced and named."
+        }
+      ]
+    },
+    {
+      "page": "Inuarashi",
+      "names": [
+        {
+          "text": "Inuarashi",
+          "since": "manga-chapter:808",
+          "why": "Named with his musketeers."
+        }
+      ]
+    },
+    {
+      "page": "Nekomamushi",
+      "names": [
+        {
+          "text": "Nekomamushi",
+          "since": "manga-chapter:809",
+          "why": "Introduced under his title."
+        }
+      ]
+    },
+    {
+      "page": "Raizo",
+      "names": [
+        {
+          "text": "Raizo",
+          "since": "manga-chapter:817",
+          "why": "The chapter is titled by his name."
+        }
+      ]
+    },
+    {
+      "page": "Kikunojo",
+      "names": [
+        {
+          "text": "Kikunojo",
+          "since": "manga-chapter:948",
+          "why": "She takes back her name before the prisoners."
+        }
+      ]
+    },
+    {
+      "page": "Kouzuki Oden",
+      "names": [
+        {
+          "text": "Kouzuki Oden",
+          "since": "manga-chapter:818",
+          "why": "Named as the last of his family to read the stones."
+        }
+      ]
+    },
+    {
+      "page": "Kawamatsu",
+      "names": [
+        {
+          "text": "Kawamatsu",
+          "since": "manga-chapter:948",
+          "why": "The chapter is titled by his name."
+        }
+      ]
+    },
+    {
+      "page": "Kurozumi Kanjuro",
+      "names": [
+        {
+          "text": "Kanjuro",
+          "since": "manga-chapter:700",
+          "why": "The captive samurai is named."
+        },
+        {
+          "text": "Kurozumi Kanjuro",
+          "since": "manga-chapter:974",
+          "why": "He tells the family he was born to."
+        }
+      ]
+    },
+    {
+      "page": "Monkey D. Garp",
+      "names": [
+        {
+          "text": "Garp",
+          "since": "manga-chapter:112",
+          "why": "Named when he takes Koby and Helmeppo."
+        },
+        {
+          "text": "Monkey D. Garp",
+          "since": "manga-chapter:431",
+          "why": "Told to be Luffy's grandfather."
+        }
+      ]
+    },
+    {
+      "page": "Monkey D. Dragon",
+      "names": [
+        {
+          "text": "Dragon",
+          "since": "manga-chapter:100",
+          "why": "Named when he stops Smoker."
+        },
+        {
+          "text": "Monkey D. Dragon",
+          "since": "manga-chapter:432",
+          "why": "Garp gives his full name."
+        }
+      ]
+    },
+    {
+      "page": "Hajrudin",
+      "names": [
+        {
+          "text": "Hajrudin",
+          "since": "manga-chapter:714",
+          "why": "The announcer names him."
+        }
+      ]
+    },
+    {
+      "page": "Edward Newgate",
+      "names": [
+        {
+          "text": "Whitebeard",
+          "since": "manga-chapter:233",
+          "why": "Named as the Emperor Shanks writes to."
+        },
+        {
+          "text": "Edward Newgate",
+          "since": "manga-chapter:552",
+          "why": "Named as the one who ate the Gura Gura no Mi."
+        }
+      ],
+      "fruit": "manga-chapter:552"
+    },
+    {
+      "page": "Marshall D. Teach",
+      "names": [
+        {
+          "text": "Blackbeard",
+          "since": "manga-chapter:236",
+          "why": "The man who comes for Luffy is known as Blackbeard."
+        },
+        {
+          "text": "Marshall D. Teach",
+          "since": "manga-chapter:474",
+          "why": "Named as the newest Warlord."
+        }
+      ],
+      "fruit": "manga-chapter:440"
+    },
+    {
+      "page": "Rebecca",
+      "names": [
+        {
+          "text": "Rebecca",
+          "since": "manga-chapter:704",
+          "why": "The gladiator is named."
+        }
+      ]
+    },
+    {
+      "page": "Emporio Ivankov",
+      "names": [
+        {
+          "text": "Emporio Ivankov",
+          "since": "manga-chapter:537",
+          "why": "Introduced."
+        }
+      ],
+      "fruit": "manga-chapter:538"
+    },
+    {
+      "page": "Karoo",
+      "names": [
+        {
+          "text": "Karoo",
+          "since": "manga-chapter:109",
+          "why": "Miss Wednesday names her duck."
+        }
+      ]
+    },
+    {
+      "page": "Polo Marco",
+      "names": [
+        {
+          "text": "Marco",
+          "since": "manga-chapter:552",
+          "why": "Ace talks to him by name."
+        }
+      ]
+    },
+    {
+      "page": "Leo",
+      "names": [
+        {
+          "text": "Leo",
+          "since": "manga-chapter:710",
+          "why": "He gives his name."
+        }
+      ]
+    },
+    {
+      "page": "Enel",
+      "names": [
+        {
+          "text": "Enel",
+          "since": "manga-chapter:254",
+          "why": "Introduced."
+        }
+      ],
+      "fruit": "manga-chapter:266"
+    },
+    {
+      "page": "Kyros",
+      "names": [
+        {
+          "text": "Kyros",
+          "since": "manga-chapter:739",
+          "why": "The soldier's identity is told."
+        }
+      ]
+    },
+    {
+      "page": "Shinobu",
+      "names": [
+        {
+          "text": "Shinobu",
+          "since": "manga-chapter:921",
+          "why": "The kunoichi is named."
+        }
+      ]
+    },
+    {
+      "page": "Queen",
+      "names": [
+        {
+          "text": "Queen",
+          "since": "manga-chapter:925",
+          "why": "Introduced."
+        }
+      ]
+    },
+    {
+      "page": "King",
+      "names": [
+        {
+          "text": "King",
+          "since": "manga-chapter:925",
+          "why": "Introduced."
+        }
+      ]
+    },
+    {
+      "page": "Boa Hancock",
+      "names": [
+        {
+          "text": "Boa Hancock",
+          "since": "manga-chapter:516",
+          "why": "The chapter is titled by her name."
+        }
+      ],
+      "fruit": "manga-chapter:521"
+    },
+    {
+      "page": "Koby",
+      "names": [
+        {
+          "text": "Koby",
+          "since": "manga-chapter:2",
+          "why": "He gives his name to Luffy."
+        }
+      ]
+    },
+    {
+      "page": "Helmeppo",
+      "names": [
+        {
+          "text": "Helmeppo",
+          "since": "manga-chapter:3",
+          "why": "Named when he meets Luffy."
+        }
+      ]
+    },
+    {
+      "page": "Dorry",
+      "names": [
+        {
+          "text": "Dorry",
+          "since": "manga-chapter:117",
+          "why": "The chapter is titled by his name."
+        }
+      ]
+    },
+    {
+      "page": "Paulie",
+      "names": [
+        {
+          "text": "Paulie",
+          "since": "manga-chapter:324",
+          "why": "The crowd names him."
+        }
+      ]
+    },
+    {
+      "page": "Iceburg",
+      "names": [
+        {
+          "text": "Iceburg",
+          "since": "manga-chapter:326",
+          "why": "He introduces himself."
+        }
+      ]
+    },
+    {
+      "page": "Denjiro",
+      "names": [
+        {
+          "text": "Denjiro",
+          "since": "manga-chapter:973",
+          "why": "Told to be the man known as Kyoshiro."
+        }
+      ]
+    },
+    {
+      "page": "Galdino",
+      "names": [
+        {
+          "text": "Mr. 3",
+          "since": "manga-chapter:118",
+          "why": "His name as an agent."
+        },
+        {
+          "text": "Galdino",
+          "since": "manga-chapter:532",
+          "why": "His real name is told."
+        }
+      ],
+      "fruit": "manga-chapter:120"
+    },
+    {
+      "page": "Pappag",
+      "names": [
+        {
+          "text": "Pappag",
+          "since": "manga-chapter:490",
+          "why": "The starfish is named."
+        }
+      ]
+    },
+    {
+      "page": "Jaygarcia Saturn",
+      "names": [
+        {
+          "text": "Jaygarcia Saturn",
+          "since": "manga-chapter:1073",
+          "why": "The first Elder to be named."
+        }
+      ]
+    },
+    {
+      "page": "Kokoro",
+      "names": [
+        {
+          "text": "Kokoro",
+          "since": "manga-chapter:322",
+          "why": "She introduces herself."
+        }
+      ]
+    },
+    {
+      "page": "Chimney",
+      "names": [
+        {
+          "text": "Chimney",
+          "since": "manga-chapter:322",
+          "why": "Her grandmother introduces her."
+        }
+      ]
+    },
+    {
+      "page": "Gonbe",
+      "names": [
+        {
+          "text": "Gonbe",
+          "since": "manga-chapter:322",
+          "why": "Introduced."
+        }
+      ]
+    },
+    {
+      "page": "Kuzan",
+      "names": [
+        {
+          "text": "Aokiji",
+          "since": "manga-chapter:303",
+          "why": "Named as an Admiral."
+        },
+        {
+          "text": "Kuzan",
+          "since": "manga-chapter:393",
+          "why": "The young Aokiji is seen under this name."
+        }
+      ],
+      "fruit": "manga-chapter:319",
+      "without": [
+        "resides-in"
+      ]
+    },
+    {
+      "page": "Sakazuki",
+      "names": [
+        {
+          "text": "Akainu",
+          "since": "manga-chapter:319",
+          "why": "Named as one of the three Admirals."
+        },
+        {
+          "text": "Sakazuki",
+          "since": "manga-chapter:700",
+          "why": "Named as the head of the Marines."
+        }
+      ],
+      "fruit": "manga-chapter:573"
+    },
+    {
+      "page": "Riku Doldo III",
+      "names": [
+        {
+          "text": "Riku Doldo III",
+          "since": "manga-chapter:726",
+          "why": "The old gladiator gives his identity."
+        }
+      ]
+    },
+    {
+      "page": "Silvers Rayleigh",
+      "names": [
+        {
+          "text": "Silvers Rayleigh",
+          "since": "manga-chapter:500",
+          "why": "Presented as the first mate of Roger."
+        }
+      ]
+    },
+    {
+      "page": "Hyougoro",
+      "names": [
+        {
+          "text": "Hyougoro",
+          "since": "manga-chapter:934",
+          "why": "The old prisoner gives his name."
+        }
+      ]
+    },
+    {
+      "page": "Sengoku",
+      "names": [
+        {
+          "text": "Sengoku",
+          "since": "manga-chapter:234",
+          "why": "Named when he gathers the Warlords."
+        }
+      ]
+    },
+    {
+      "page": "Pedro",
+      "names": [
+        {
+          "text": "Pedro",
+          "since": "manga-chapter:805",
+          "why": "The jaguar mink is named."
+        }
+      ]
+    },
+    {
+      "page": "Viola",
+      "names": [
+        {
+          "text": "Viola",
+          "since": "manga-chapter:728",
+          "why": "The woman known as Violet is named."
+        }
+      ]
+    },
+    {
+      "page": "Kouzuki Hiyori",
+      "names": [
+        {
+          "text": "Kouzuki Hiyori",
+          "since": "manga-chapter:938",
+          "why": "She gives her name."
+        }
+      ]
+    },
+    {
+      "page": "Sai",
+      "names": [
+        {
+          "text": "Sai",
+          "since": "manga-chapter:715",
+          "why": "Introduced as the head of his navy."
+        }
+      ]
+    },
+    {
+      "page": "Shirahoshi",
+      "names": [
+        {
+          "text": "Shirahoshi",
+          "since": "manga-chapter:613",
+          "why": "She introduces herself."
+        }
+      ]
+    },
+    {
+      "page": "Vegapunk",
+      "names": [
+        {
+          "text": "Vegapunk",
+          "since": "manga-chapter:433",
+          "why": "Koby and Helmeppo name the scientist."
+        }
+      ],
+      "fruit": "manga-chapter:1067"
+    },
+    {
+      "page": "Wapol",
+      "names": [
+        {
+          "text": "Wapol",
+          "since": "manga-chapter:131",
+          "why": "The chapter is titled by his name."
+        }
+      ]
+    },
+    {
+      "page": "Vinsmoke Reiju",
+      "names": [
+        {
+          "text": "Vinsmoke Reiju",
+          "since": "manga-chapter:826",
+          "why": "She tells of her family."
+        }
+      ]
+    },
+    {
+      "page": "Vinsmoke Yonji",
+      "names": [
+        {
+          "text": "Vinsmoke Yonji",
+          "since": "manga-chapter:826",
+          "why": "He introduces himself."
+        }
+      ]
+    },
+    {
+      "page": "Vinsmoke Ichiji",
+      "names": [
+        {
+          "text": "Vinsmoke Ichiji",
+          "since": "manga-chapter:838",
+          "why": "His return to the kingdom is celebrated."
+        }
+      ]
+    },
+    {
+      "page": "Vinsmoke Niji",
+      "names": [
+        {
+          "text": "Vinsmoke Niji",
+          "since": "manga-chapter:838",
+          "why": "His return to the kingdom is celebrated."
+        }
+      ]
+    },
+    {
+      "page": "Vinsmoke Judge",
+      "names": [
+        {
+          "text": "Vinsmoke Judge",
+          "since": "manga-chapter:832",
+          "why": "Introduced."
+        }
+      ]
+    },
+    {
+      "page": "Kashii",
+      "names": [
+        {
+          "text": "Kashii",
+          "since": "manga-chapter:377",
+          "why": "The gatekeepers are named."
+        }
+      ]
+    },
+    {
+      "page": "Oimo",
+      "names": [
+        {
+          "text": "Oimo",
+          "since": "manga-chapter:377",
+          "why": "The gatekeepers are named."
+        }
+      ]
+    },
+    {
+      "page": "Issho",
+      "names": [
+        {
+          "text": "Issho",
+          "since": "manga-chapter:705",
+          "why": "His real name is told."
+        }
+      ]
+    },
+    {
+      "page": "Nefertari Cobra",
+      "names": [
+        {
+          "text": "Nefertari Cobra",
+          "since": "manga-chapter:142",
+          "why": "Introduced as the king of Arabasta."
+        }
+      ]
+    },
+    {
+      "page": "Dracule Mihawk",
+      "names": [
+        {
+          "text": "Dracule Mihawk",
+          "since": "manga-chapter:50",
+          "why": "The man with hawk eyes is named."
+        }
+      ]
+    },
+    {
+      "page": "Kurozumi Orochi",
+      "names": [
+        {
+          "text": "Kurozumi Orochi",
+          "since": "manga-chapter:929",
+          "why": "The chapter is titled by his name."
+        }
+      ],
+      "fruit": "manga-chapter:933"
+    },
+    {
+      "page": "Neptune",
+      "names": [
+        {
+          "text": "Neptune",
+          "since": "manga-chapter:612",
+          "why": "Named as the king."
+        }
+      ]
+    },
+    {
+      "page": "Gecko Moria",
+      "names": [
+        {
+          "text": "Gecko Moria",
+          "since": "manga-chapter:450",
+          "why": "Luffy calls him by his name."
+        }
+      ],
+      "fruit": "manga-chapter:455"
+    },
+    {
+      "page": "Vegapunk/Lilith",
+      "names": [
+        {
+          "text": "Lilith",
+          "since": "manga-chapter:1062",
+          "why": "The woman is named."
+        }
+      ]
+    },
+    {
+      "page": "Gan Fall",
+      "names": [
+        {
+          "text": "Gan Fall",
+          "since": "manga-chapter:255",
+          "why": "The Knight of the Sky gives his name."
+        }
+      ]
+    },
+    {
+      "page": "Jesus Burgess",
+      "names": [
+        {
+          "text": "Jesus Burgess",
+          "since": "manga-chapter:704",
+          "why": "He takes off the bag over his head."
+        }
+      ],
+      "fruit": "manga-chapter:1063"
+    },
+    {
+      "page": "Loki",
+      "names": [
+        {
+          "text": "Loki",
+          "since": "manga-chapter:858",
+          "why": "Named as the prince Lola was to marry."
+        }
+      ],
+      "fruit": "manga-chapter:1175"
+    },
+    {
+      "page": "Jean Bart",
+      "names": [
+        {
+          "text": "Jean Bart",
+          "since": "manga-chapter:505",
+          "why": "The captive is named."
+        }
+      ]
+    },
+    {
+      "page": "Nerona Imu",
+      "names": [
+        {
+          "text": "Imu",
+          "since": "manga-chapter:908",
+          "why": "The Elders name who sits on the throne."
+        }
+      ],
+      "without": [
+        "ate-fruit"
+      ]
+    },
+    {
+      "page": "Spandam",
+      "names": [
+        {
+          "text": "Spandam",
+          "since": "manga-chapter:358",
+          "why": "Introduced."
+        }
+      ]
+    },
+    {
+      "page": "Diamante",
+      "names": [
+        {
+          "text": "Diamante",
+          "since": "manga-chapter:702",
+          "why": "Named as the hero of the Colosseum."
+        }
+      ]
+    },
+    {
+      "page": "Gedatsu",
+      "names": [
+        {
+          "text": "Gedatsu",
+          "since": "manga-chapter:254",
+          "why": "Introduced."
+        }
+      ]
+    },
+    {
+      "page": "Gol D. Roger",
+      "names": [
+        {
+          "text": "Gold Roger",
+          "since": "manga-chapter:1",
+          "why": "The story opens on his name."
+        },
+        {
+          "text": "Gol D. Roger",
+          "since": "manga-chapter:154",
+          "why": "His real name is told."
+        }
+      ]
+    },
+    {
+      "page": "Zeff",
+      "names": [
+        {
+          "text": "Zeff",
+          "since": "manga-chapter:47",
+          "why": "Introduced."
+        }
+      ]
+    },
+    {
+      "page": "Perona",
+      "names": [
+        {
+          "text": "Perona",
+          "since": "manga-chapter:449",
+          "why": "Introduced."
+        }
+      ],
+      "fruit": "manga-chapter:461"
+    },
+    {
+      "page": "Hody Jones",
+      "names": [
+        {
+          "text": "Hody Jones",
+          "since": "manga-chapter:611",
+          "why": "Introduced."
+        }
+      ]
+    },
+    {
+      "page": "Vergo",
+      "names": [
+        {
+          "text": "Vergo",
+          "since": "manga-chapter:673",
+          "why": "His name is told."
+        }
+      ]
+    },
+    {
+      "page": "Monet",
+      "names": [
+        {
+          "text": "Monet",
+          "since": "manga-chapter:662",
+          "why": "Introduced."
+        }
+      ],
+      "fruit": "manga-chapter:685"
+    }
+  ]
+}

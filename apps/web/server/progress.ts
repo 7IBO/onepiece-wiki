@@ -130,7 +130,7 @@ type Payload = Readonly<Record<string, unknown>>;
 /** Statuses that say, on their own, that the value will turn out false. */
 const FALSE_VALUE_STATUSES = new Set(['believed_by_world', 'believed_by_characters', 'retconned']);
 /** Fields that say the same whatever the status. */
-const TRUTH_FIELDS = ['actual_value', 'actual_value_key', 'known_truth_by', 'superseded_by'];
+const TRUTH_FIELDS = ['actual_value', 'actual_value_key', 'superseded_by'];
 /** Statuses of an entry that settles an earlier one. */
 const REVEALING_STATUSES = new Set(['confirmed', 'revealed_to_reader']);
 
@@ -156,8 +156,10 @@ type Entry = {
  * other reveal comes later, and holds the truth or settles the matter.
  */
 export function isRevealed(entry: Entry, visible: readonly Entry[]): boolean {
+  // A value can be a list: compared by content.
   const holds = (other: Entry, truth: unknown): boolean =>
-    truth === other.value['value'] || truth === other.value['value_key'];
+    [other.value['value'], other.value['value_key']]
+      .some((value) => JSON.stringify(value) === JSON.stringify(truth));
   const replacement = entry.value['superseded_by'] ?? null;
   if (replacement !== null) return visible.some((other) => holds(other, replacement));
   const truth = entry.value['actual_value'] ?? entry.value['actual_value_key'] ?? null;

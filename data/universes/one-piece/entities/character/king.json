@@ -1,0 +1,62 @@
+{
+  "id": "character:king",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "king",
+  "canonical_name_key": "character.king.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.king.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:925"
+      }
+    ],
+    "epithet": [
+      {
+        "value_key": "character.king.epithet.king-the-conflagration",
+        "since": "manga-chapter:925"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:925"
+      }
+    ],
+    "age": [
+      {
+        "value": 47,
+        "source": "databook-card:1308"
+      }
+    ],
+    "height": [
+      {
+        "value": 613,
+        "source": "databook-card:1308"
+      }
+    ],
+    "birthday": {
+      "value": "12-01"
+    },
+    "blood_type": {
+      "value": "S"
+    }
+  },
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "crew:beasts-pirates",
+      "qualifiers": {
+        "since": "manga-chapter:925"
+      }
+    },
+    {
+      "type": "resides-in",
+      "target": "location:wano-country",
+      "qualifiers": {
+        "since": "manga-chapter:925"
+      }
+    }
+  ]
+}

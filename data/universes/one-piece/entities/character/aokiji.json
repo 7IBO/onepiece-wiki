@@ -1,0 +1,48 @@
+{
+  "id": "character:aokiji",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "aokiji",
+  "canonical_name_key": "character.aokiji.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.aokiji.name.aokiji",
+        "name_type": "alias",
+        "since": "manga-chapter:303"
+      },
+      {
+        "value_key": "character.aokiji.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:393"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:303"
+      }
+    ],
+    "height": [
+      {
+        "value": 298,
+        "source": "databook-card:0357"
+      }
+    ],
+    "birthday": {
+      "value": "09-21"
+    },
+    "blood_type": {
+      "value": "F"
+    }
+  },
+  "relations": [
+    {
+      "type": "ate-fruit",
+      "target": "devil-fruit:hie-hie-no-mi",
+      "qualifiers": {
+        "since": "manga-chapter:319"
+      }
+    }
+  ]
+}

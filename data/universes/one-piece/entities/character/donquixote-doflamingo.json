@@ -1,0 +1,55 @@
+{
+  "id": "character:donquixote-doflamingo",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "donquixote-doflamingo",
+  "canonical_name_key": "character.donquixote-doflamingo.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.donquixote-doflamingo.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:303"
+      }
+    ],
+    "epithet": [
+      {
+        "value_key": "character.donquixote-doflamingo.epithet.heavenly-yaksha",
+        "since": "manga-chapter:700"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:303"
+      }
+    ],
+    "bounty": [
+      {
+        "value": 340000000,
+        "since": "manga-chapter:303"
+      }
+    ],
+    "height": [
+      {
+        "value": 305,
+        "source": "sbs:volume-58"
+      }
+    ],
+    "birthday": {
+      "value": "10-23"
+    },
+    "blood_type": {
+      "value": "X"
+    }
+  },
+  "relations": [
+    {
+      "type": "ate-fruit",
+      "target": "devil-fruit:ito-ito-no-mi",
+      "qualifiers": {
+        "since": "manga-chapter:724"
+      }
+    }
+  ]
+}

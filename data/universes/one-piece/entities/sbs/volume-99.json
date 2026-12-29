@@ -1,0 +1,17 @@
+{
+  "id": "sbs:volume-99",
+  "type": "sbs",
+  "schema_version": 1,
+  "slug": "volume-99",
+  "properties": {
+    "canon_scope": {
+      "value": "sbs"
+    }
+  },
+  "relations": [
+    {
+      "type": "part-of-volume",
+      "target": "volume:99"
+    }
+  ]
+}

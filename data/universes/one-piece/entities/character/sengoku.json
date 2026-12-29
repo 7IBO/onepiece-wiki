@@ -1,0 +1,41 @@
+{
+  "id": "character:sengoku",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "sengoku",
+  "canonical_name_key": "character.sengoku.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.sengoku.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:234"
+      }
+    ],
+    "epithet": [
+      {
+        "value_key": "character.sengoku.epithet.sengoku-the-buddha",
+        "since": "manga-chapter:234"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:234"
+      }
+    ],
+    "height": [
+      {
+        "value": 278,
+        "source": "databook-card:0265"
+      }
+    ],
+    "birthday": {
+      "value": "05-09"
+    },
+    "blood_type": {
+      "value": "F"
+    }
+  },
+  "relations": []
+}

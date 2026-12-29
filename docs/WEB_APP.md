@@ -375,8 +375,10 @@ its rank there (« 5ᵉ arc de la saga »), the span of its chapters and
 episodes (« du ch. 69 au ch. 95 », « 27 chapitres » under it) and the
 volumes they sit in; a saga the same spans, through its arcs; a volume
 the arcs of its chapters; a crew of more than eight members its size,
-after its captain. A first appearance a row already names is not
-repeated. A page's first appearance gives the chapter and the episode
+after its captain. The first appearance reads « Connu à partir de »
+(`Known from`): the page opens where the story gives the name, which can
+come after the character is first seen (ADR-151). One a row already names
+is not repeated. A page's first appearance gives the chapter and the episode
 side by side (« ch. 551 · ép. 460 », the chapter's title then left out)
 when the page has that second debut (`debutBesides`, above) and the
 reader has reached it (`EntityView.firstBesides`); never taken from the

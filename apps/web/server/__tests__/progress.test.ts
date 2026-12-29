@@ -232,7 +232,6 @@ describe('givesAwayReveal', () => {
     }
     expect(givesAwayReveal('rumored', { value: 'a', actual_value: 'b' })).toBe(true);
     expect(givesAwayReveal('rumored', { value_key: 'a', actual_value_key: 'b' })).toBe(true);
-    expect(givesAwayReveal('rumored', { value: 'a', known_truth_by: ['character:x'] })).toBe(true);
   });
 
   test('a status the story itself gives at that moment stays', () => {
@@ -255,6 +254,11 @@ describe('isRevealed', () => {
     expect(isRevealed(believed, [believed, entry(2, { value: 'missing' })])).toBe(false);
     expect(isRevealed(believed, [believed, entry(2, { value: 'alive' })])).toBe(true);
     expect(isRevealed(believed, [believed, entry(2, { value: 'hidden' }, 'confirmed')])).toBe(true);
+  });
+
+  test('a truth that is a list is compared by content', () => {
+    const list = entry(0, { value: ['a'], actual_value: ['b'] }, 'believed_by_world');
+    expect(isRevealed(list, [list, entry(1, { value: ['b'] })])).toBe(true);
   });
 
   test('a retconned value is revealed by its replacement, listed before or after', () => {

@@ -1,0 +1,35 @@
+{
+  "id": "character:paulie",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "paulie",
+  "canonical_name_key": "character.paulie.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.paulie.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:324"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:324"
+      }
+    ],
+    "height": [
+      {
+        "value": 195,
+        "source": "databook-card:0376"
+      }
+    ],
+    "birthday": {
+      "value": "07-08"
+    },
+    "blood_type": {
+      "value": "S"
+    }
+  },
+  "relations": []
+}

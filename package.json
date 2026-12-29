@@ -42,6 +42,7 @@
     "doctor": "react-doctor --no-dead-code",
     "import:fandom": "bun packages/importers/src/cli/import-fandom.ts",
     "fandom:dump": "bun packages/importers/src/cli/fandom-dump.ts",
+    "fandom:characters": "bun packages/importers/src/cli/fandom-characters.ts",
     "data-sync": "bun packages/importers/src/cli/data-sync.ts"
   },
   "devDependencies": {

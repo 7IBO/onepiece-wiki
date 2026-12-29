@@ -1,0 +1,46 @@
+{
+  "id": "character:dragon",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "dragon",
+  "canonical_name_key": "character.dragon.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.dragon.name.dragon",
+        "name_type": "alias",
+        "since": "manga-chapter:100"
+      },
+      {
+        "value_key": "character.dragon.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:432"
+      }
+    ],
+    "epithet": [
+      {
+        "value_key": "character.dragon.epithet.rebellious-dragon",
+        "since": "manga-chapter:1054"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:100"
+      }
+    ],
+    "height": [
+      {
+        "value": 256,
+        "source": "databook-card:0125"
+      }
+    ],
+    "birthday": {
+      "value": "10-05"
+    },
+    "blood_type": {
+      "value": "F"
+    }
+  },
+  "relations": []
+}

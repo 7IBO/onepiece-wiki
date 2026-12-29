@@ -1,0 +1,17 @@
+{
+  "id": "sbs:volume-82",
+  "type": "sbs",
+  "schema_version": 1,
+  "slug": "volume-82",
+  "properties": {
+    "canon_scope": {
+      "value": "sbs"
+    }
+  },
+  "relations": [
+    {
+      "type": "part-of-volume",
+      "target": "volume:82"
+    }
+  ]
+}

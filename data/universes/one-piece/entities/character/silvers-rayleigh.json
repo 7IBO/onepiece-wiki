@@ -1,0 +1,40 @@
+{
+  "id": "character:silvers-rayleigh",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "silvers-rayleigh",
+  "canonical_name_key": "character.silvers-rayleigh.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.silvers-rayleigh.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:500"
+      }
+    ],
+    "epithet": [
+      {
+        "value_key": "character.silvers-rayleigh.epithet.dark-king",
+        "since": "manga-chapter:501"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:500"
+      }
+    ],
+    "height": [
+      {
+        "value": 188
+      }
+    ],
+    "birthday": {
+      "value": "05-13"
+    },
+    "blood_type": {
+      "value": "XF"
+    }
+  },
+  "relations": []
+}

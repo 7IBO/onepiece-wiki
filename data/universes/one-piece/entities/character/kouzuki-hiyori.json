@@ -1,0 +1,41 @@
+{
+  "id": "character:kouzuki-hiyori",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "kouzuki-hiyori",
+  "canonical_name_key": "character.kouzuki-hiyori.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.kouzuki-hiyori.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:938"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:938"
+      }
+    ],
+    "age": [
+      {
+        "value": 26,
+        "source": "manga-chapter:928"
+      }
+    ],
+    "height": [
+      {
+        "value": 170,
+        "source": "databook-card:1334"
+      }
+    ],
+    "birthday": {
+      "value": "12-23"
+    },
+    "blood_type": {
+      "value": "XF"
+    }
+  },
+  "relations": []
+}

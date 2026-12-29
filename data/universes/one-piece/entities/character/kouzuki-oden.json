@@ -1,0 +1,40 @@
+{
+  "id": "character:kouzuki-oden",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "kouzuki-oden",
+  "canonical_name_key": "character.kouzuki-oden.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.kouzuki-oden.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:818"
+      }
+    ],
+    "epithet": [
+      {
+        "value_key": "character.kouzuki-oden.epithet.idiot-lord",
+        "since": "manga-chapter:819"
+      }
+    ],
+    "status": [
+      {
+        "value": "dead"
+      }
+    ],
+    "height": [
+      {
+        "value": 382,
+        "source": "sbs:volume-96"
+      }
+    ],
+    "birthday": {
+      "value": "02-22"
+    },
+    "blood_type": {
+      "value": "F"
+    }
+  },
+  "relations": []
+}

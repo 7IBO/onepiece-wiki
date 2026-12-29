@@ -9098,6 +9098,48 @@ its volume and its date (ADR-119, ADR-120).
   the others wait for a human.
 - The wiki follows Fandom at the pace of its copies, not every day.
 
+## ADR-151: A character opens at the chapter that names them
+
+**Date**: 2026-12-29
+
+**Context**: 1,970 characters of the wiki are missing here (ADR-150). A
+page of the wiki is titled by the name known today, and its box dates the
+character at their first drawing: Rayleigh is drawn in chapter 19 and named
+in chapter 500. When no name is reached, the site shows the address in its
+place, so an address can spoil as much as a name.
+
+**Options**:
+
+- A: date every name at the debut, as the first imports did.
+- B: date the names by hand, open the page at the debut with a neutral
+  label until then.
+- C: date the names by hand, open the page at the first of them, and make
+  the address from that name.
+
+**Choice**: C.
+
+**Rationale**: A tells a new reader who a hidden figure is. B needs a label
+the site does not have, and its address would still give the name. C keeps
+every surface silent with the rules that exist: a page not opened is in no
+list, search or link.
+
+**Consequences**:
+
+- `data/import/character-names.json` holds the names, their chapter and the
+  reason, and `fandom:characters` imports from it. When the evidence is
+  thin the later chapter is taken: a name late hides a page a little
+  longer, a name early spoils.
+- An address can differ from the title of the wiki's page
+  (`trafalgar-law`, `whitebeard`, `mr-3`). The ledger keeps the pair.
+- A page can open long after the character is drawn (Rayleigh: 500, drawn
+  in 19). The box's « First appearance » would be false, so the site says
+  « Known from », on every page.
+- A fruit is linked from the chapter that says who ate it, never from its
+  first use, and occupations are left out: the box mixes covers with jobs.
+- The box writes a status as a digit since the first imports, which read
+  it as alive. The mapper now reads it; the characters already imported
+  keep the wrong value until they are corrected in their own change.
+
 ## Template for new entries
 
 ```

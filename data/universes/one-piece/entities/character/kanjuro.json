@@ -1,0 +1,45 @@
+{
+  "id": "character:kanjuro",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "kanjuro",
+  "canonical_name_key": "character.kanjuro.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.kanjuro.name.kanjuro",
+        "name_type": "alias",
+        "since": "manga-chapter:700"
+      },
+      {
+        "value_key": "character.kanjuro.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:974"
+      }
+    ],
+    "epithet": [
+      {
+        "value_key": "character.kanjuro.epithet.evening-shower",
+        "since": "manga-chapter:754"
+      }
+    ],
+    "status": [
+      {
+        "value": "dead"
+      }
+    ],
+    "height": [
+      {
+        "value": 347,
+        "source": "databook-card:0917"
+      }
+    ],
+    "birthday": {
+      "value": "07-21"
+    },
+    "blood_type": {
+      "value": "X"
+    }
+  },
+  "relations": []
+}

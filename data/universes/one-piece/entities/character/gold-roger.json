@@ -1,0 +1,59 @@
+{
+  "id": "character:gold-roger",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "gold-roger",
+  "canonical_name_key": "character.gold-roger.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.gold-roger.name.gold-roger",
+        "name_type": "alias",
+        "since": "manga-chapter:1"
+      },
+      {
+        "value_key": "character.gold-roger.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:154"
+      }
+    ],
+    "epithet": [
+      {
+        "value_key": "character.gold-roger.epithet.pirate-king",
+        "since": "manga-chapter:1"
+      }
+    ],
+    "status": [
+      {
+        "value": "dead"
+      }
+    ],
+    "bounty": [
+      {
+        "value": 5564800000,
+        "since": "manga-chapter:957"
+      }
+    ],
+    "height": [
+      {
+        "value": 274,
+        "source": "databook-card:0014"
+      }
+    ],
+    "birthday": {
+      "value": "12-31"
+    },
+    "blood_type": {
+      "value": "S"
+    }
+  },
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "crew:roger-pirates",
+      "qualifiers": {
+        "since": "manga-chapter:1"
+      }
+    }
+  ]
+}
