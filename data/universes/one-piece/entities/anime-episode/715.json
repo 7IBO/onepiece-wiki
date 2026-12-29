@@ -27,6 +27,10 @@
     {
       "type": "features",
       "target": "character:bomba"
+    },
+    {
+      "type": "features",
+      "target": "character:franky"
     }
   ],
   "slug_history": [

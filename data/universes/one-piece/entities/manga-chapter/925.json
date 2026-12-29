@@ -65,6 +65,17 @@
     {
       "type": "features",
       "target": "character:carrot"
+    },
+    {
+      "type": "features",
+      "target": "character:tony-tony-chopper"
+    },
+    {
+      "type": "features",
+      "target": "character:sabo",
+      "qualifiers": {
+        "appearance_type": "silhouette"
+      }
     }
   ],
   "slug_history": [

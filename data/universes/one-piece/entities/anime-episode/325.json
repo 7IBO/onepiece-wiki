@@ -15,6 +15,10 @@
     {
       "type": "part-of-arc",
       "target": "arc:post-enies-lobby"
+    },
+    {
+      "type": "features",
+      "target": "character:portgas-d-ace"
     }
   ],
   "slug_history": [

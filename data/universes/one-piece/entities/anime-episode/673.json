@@ -27,6 +27,18 @@
     {
       "type": "features",
       "target": "character:buffalo"
+    },
+    {
+      "type": "features",
+      "target": "character:roronoa-zoro"
+    },
+    {
+      "type": "features",
+      "target": "character:nico-robin"
+    },
+    {
+      "type": "features",
+      "target": "character:usopp"
     }
   ],
   "slug_history": [

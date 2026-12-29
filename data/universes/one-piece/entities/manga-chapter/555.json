@@ -42,6 +42,14 @@
     {
       "type": "features",
       "target": "character:bastille"
+    },
+    {
+      "type": "features",
+      "target": "character:nami"
+    },
+    {
+      "type": "features",
+      "target": "character:portgas-d-ace"
     }
   ],
   "slug_history": [

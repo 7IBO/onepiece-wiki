@@ -19,6 +19,10 @@
     {
       "type": "features",
       "target": "character:bunny-joe"
+    },
+    {
+      "type": "features",
+      "target": "character:sabo"
     }
   ],
   "slug_history": [

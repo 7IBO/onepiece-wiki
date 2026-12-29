@@ -8,7 +8,7 @@
   "properties": {
     "name": [
       {
-        "since": "manga-chapter:1",
+        "since": "manga-chapter:9",
         "assisted_by": "claude-opus-4.7-via-cc",
         "review_status": "auto_imported",
         "value_key": "character.buggy.name.common"
@@ -16,7 +16,7 @@
     ],
     "epithet": [
       {
-        "since": "manga-chapter:1",
+        "since": "manga-chapter:9",
         "assisted_by": "claude-opus-4.7-via-cc",
         "review_status": "auto_imported",
         "value_key": "character.buggy.epithet.clown"
@@ -30,7 +30,7 @@
         "value": 15000000
       },
       {
-        "since": "manga-chapter:1053",
+        "since": "manga-chapter:1058",
         "assisted_by": "claude-opus-4.7-via-cc",
         "review_status": "auto_imported",
         "value": 3189000000
@@ -38,7 +38,7 @@
     ],
     "status": [
       {
-        "since": "manga-chapter:1",
+        "since": "manga-chapter:9",
         "assisted_by": "claude-opus-4.7-via-cc",
         "review_status": "auto_imported",
         "value": "alive"

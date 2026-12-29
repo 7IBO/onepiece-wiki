@@ -1,0 +1,87 @@
+{
+  "id": "manga-chapter:1198",
+  "type": "manga-chapter",
+  "schema_version": 1,
+  "slug": "1198",
+  "properties": {
+    "number": {
+      "value": 1198
+    },
+    "title_key": {
+      "value_key": "manga-chapter.1198.title"
+    },
+    "page_count": {
+      "value": 17
+    },
+    "released_at": {
+      "value": "2026-11-09",
+      "territory": "jp"
+    }
+  },
+  "relations": [
+    {
+      "type": "part-of-arc",
+      "target": "arc:elbaph"
+    },
+    {
+      "type": "features",
+      "target": "character:monkey-d-luffy"
+    },
+    {
+      "type": "features",
+      "target": "character:roronoa-zoro"
+    },
+    {
+      "type": "features",
+      "target": "character:nami"
+    },
+    {
+      "type": "features",
+      "target": "character:usopp"
+    },
+    {
+      "type": "features",
+      "target": "character:sanji"
+    },
+    {
+      "type": "features",
+      "target": "character:jinbe"
+    },
+    {
+      "type": "features",
+      "target": "character:charlotte-brulee",
+      "qualifiers": {
+        "appearance_type": "cover_story"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:charlotte-pudding",
+      "qualifiers": {
+        "appearance_type": "cover_story"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:charlotte-flampe",
+      "qualifiers": {
+        "appearance_type": "cover_story"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:charlotte-anana",
+      "qualifiers": {
+        "appearance_type": "cover_story"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:collun"
+    },
+    {
+      "type": "features",
+      "target": "character:bjorn"
+    }
+  ]
+}

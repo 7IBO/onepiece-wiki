@@ -8,34 +8,56 @@
     "name": [
       {
         "value_key": "character.roronoa-zoro.name.common",
-        "since": "manga-chapter:1",
+        "since": "manga-chapter:3",
         "name_type": "common"
       }
     ],
     "epithet": [
       {
         "value_key": "character.roronoa-zoro.epithet.pirate-hunter",
-        "since": "manga-chapter:1"
+        "since": "manga-chapter:3"
       }
     ],
     "bounty": [
-      { "value": 60000000, "since": "manga-chapter:96" },
-      { "value": 1111000000, "since": "manga-chapter:1053" }
+      {
+        "value": 60000000,
+        "since": "manga-chapter:213"
+      },
+      {
+        "value": 120000000,
+        "since": "manga-chapter:435"
+      },
+      {
+        "value": 320000000,
+        "since": "manga-chapter:801"
+      },
+      {
+        "value": 1111000000,
+        "since": "manga-chapter:1058"
+      }
     ],
     "status": [
-      { "value": "alive", "since": "manga-chapter:1" }
+      {
+        "value": "alive",
+        "since": "manga-chapter:3"
+      }
     ]
   },
   "relations": [
     {
       "type": "member-of",
       "target": "crew:straw-hat-pirates",
-      "qualifiers": { "role": "first_mate", "since": "manga-chapter:6" }
+      "qualifiers": {
+        "role": "first_mate",
+        "since": "manga-chapter:6"
+      }
     },
     {
       "type": "depicted-by",
       "target": "image:straw-hats-group",
-      "qualifiers": { "role": "group_photo" }
+      "qualifiers": {
+        "role": "group_photo"
+      }
     }
   ]
 }

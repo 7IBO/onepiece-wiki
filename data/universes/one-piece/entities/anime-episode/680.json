@@ -39,6 +39,14 @@
     {
       "type": "features",
       "target": "character:cavendish"
+    },
+    {
+      "type": "features",
+      "target": "character:nico-robin"
+    },
+    {
+      "type": "features",
+      "target": "character:sabo"
     }
   ],
   "slug_history": [

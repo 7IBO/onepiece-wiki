@@ -59,9 +59,9 @@ describe.skipIf(!existsSync(DB_PATH))('the links of a page', () => {
     expect(await amongAt(ids, LATEST)).toEqual([
       { from: 'character:portgas-d-ace', to: 'character:sabo', label: 'Family of' },
     ]);
-    // Sabo is met at chapter 583; Ace long before.
+    // Ace is met long before Sabo; they are sworn brothers from chapter 585.
     expect(await amongAt(ids, { manga: 582, anime: null })).toEqual([]);
-    expect(await amongAt([...ids].reverse(), { manga: 582, anime: null })).toEqual([]);
-    expect(await amongAt(ids, { manga: 583, anime: null })).toHaveLength(1);
+    expect(await amongAt([...ids].reverse(), { manga: 584, anime: null })).toEqual([]);
+    expect(await amongAt(ids, { manga: 585, anime: null })).toHaveLength(1);
   });
 });

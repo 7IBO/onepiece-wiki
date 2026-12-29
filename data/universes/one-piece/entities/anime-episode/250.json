@@ -23,6 +23,18 @@
     {
       "type": "features",
       "target": "character:blueno"
+    },
+    {
+      "type": "features",
+      "target": "character:roronoa-zoro"
+    },
+    {
+      "type": "features",
+      "target": "character:franky"
+    },
+    {
+      "type": "features",
+      "target": "character:usopp"
     }
   ],
   "slug_history": [

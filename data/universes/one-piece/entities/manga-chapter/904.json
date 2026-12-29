@@ -38,6 +38,10 @@
     {
       "type": "features",
       "target": "character:belo-betty"
+    },
+    {
+      "type": "features",
+      "target": "character:sabo"
     }
   ],
   "slug_history": [

@@ -60,6 +60,24 @@
     {
       "type": "features",
       "target": "character:carne"
+    },
+    {
+      "type": "features",
+      "target": "character:roronoa-zoro",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:buggy",
+      "qualifiers": {
+        "appearance_type": "cover_story"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:sanji"
     }
   ],
   "slug_history": [

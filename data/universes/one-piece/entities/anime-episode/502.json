@@ -23,6 +23,14 @@
     {
       "type": "features",
       "target": "character:bluejam"
+    },
+    {
+      "type": "features",
+      "target": "character:portgas-d-ace"
+    },
+    {
+      "type": "features",
+      "target": "character:sabo"
     }
   ],
   "slug_history": [

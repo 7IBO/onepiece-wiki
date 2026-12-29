@@ -350,7 +350,17 @@ export function Overview(
           <Section
             key={crew.crew.id}
             title={crew.crew.name}
-            aside={<Link href={hrefOf(crew.crew)}>{crew.role ?? crew.label}</Link>}
+            aside={
+              <p>
+                <Link href={hrefOf(crew.crew)}>{crew.role ?? crew.label}</Link>
+                {crew.until === null ? null : (
+                  <>
+                    {' '}
+                    <Dated locale={locale} keyName='until' chip={crew.until} />
+                  </>
+                )}
+              </p>
+            }
           >
             {crew.members.length === 0 ? null : <ThumbRows members={crew.members} />}
           </Section>

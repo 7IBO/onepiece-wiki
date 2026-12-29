@@ -1,0 +1,71 @@
+{
+  "id": "character:tony-tony-chopper",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "tony-tony-chopper",
+  "canonical_name_key": "character.tony-tony-chopper.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.tony-tony-chopper.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:134"
+      }
+    ],
+    "epithet": [
+      {
+        "value_key": "character.tony-tony-chopper.epithet.cotton-candy-lover",
+        "since": "manga-chapter:435"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:134"
+      }
+    ],
+    "bounty": [
+      {
+        "value": 50,
+        "since": "manga-chapter:435"
+      },
+      {
+        "value": 100,
+        "since": "manga-chapter:801"
+      },
+      {
+        "value": 1000,
+        "since": "manga-chapter:1058"
+      }
+    ],
+    "height": [
+      {
+        "value": 90,
+        "source": "sbs:volume-69"
+      }
+    ],
+    "birthday": {
+      "value": "12-24"
+    },
+    "blood_type": {
+      "value": "X"
+    }
+  },
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "crew:straw-hat-pirates",
+      "qualifiers": {
+        "role": "doctor",
+        "since": "manga-chapter:153"
+      }
+    },
+    {
+      "type": "ate-fruit",
+      "target": "devil-fruit:hito-hito-no-mi",
+      "qualifiers": {
+        "since": "manga-chapter:139"
+      }
+    }
+  ]
+}

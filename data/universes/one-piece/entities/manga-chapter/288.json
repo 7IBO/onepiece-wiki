@@ -34,6 +34,13 @@
     {
       "type": "features",
       "target": "character:coburn"
+    },
+    {
+      "type": "features",
+      "target": "character:portgas-d-ace",
+      "qualifiers": {
+        "appearance_type": "cover_story"
+      }
     }
   ],
   "slug_history": [

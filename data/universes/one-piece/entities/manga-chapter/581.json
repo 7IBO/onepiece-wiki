@@ -58,6 +58,18 @@
     {
       "type": "features",
       "target": "character:brannew"
+    },
+    {
+      "type": "features",
+      "target": "character:shanks"
+    },
+    {
+      "type": "features",
+      "target": "character:buggy"
+    },
+    {
+      "type": "features",
+      "target": "character:jinbe"
     }
   ],
   "slug_history": [

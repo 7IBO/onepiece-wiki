@@ -38,6 +38,18 @@
     {
       "type": "features",
       "target": "character:chess"
+    },
+    {
+      "type": "features",
+      "target": "character:nami"
+    },
+    {
+      "type": "features",
+      "target": "character:sanji"
+    },
+    {
+      "type": "features",
+      "target": "character:tony-tony-chopper"
     }
   ],
   "slug_history": [

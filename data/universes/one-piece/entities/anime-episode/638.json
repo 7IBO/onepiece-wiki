@@ -31,6 +31,10 @@
     {
       "type": "features",
       "target": "character:blue-gilly"
+    },
+    {
+      "type": "features",
+      "target": "character:franky"
     }
   ],
   "slug_history": [

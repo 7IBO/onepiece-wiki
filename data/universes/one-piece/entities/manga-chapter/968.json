@@ -53,6 +53,14 @@
       "qualifiers": {
         "appearance_type": "cover_story"
       }
+    },
+    {
+      "type": "features",
+      "target": "character:shanks"
+    },
+    {
+      "type": "features",
+      "target": "character:buggy"
     }
   ],
   "slug_history": [

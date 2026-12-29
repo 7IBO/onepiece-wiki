@@ -30,6 +30,13 @@
     {
       "type": "adapted-by",
       "target": "anime-episode:704"
+    },
+    {
+      "type": "features",
+      "target": "character:jinbe",
+      "qualifiers": {
+        "appearance_type": "cover_story"
+      }
     }
   ],
   "slug_history": [

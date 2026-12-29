@@ -59,6 +59,10 @@
     {
       "type": "features",
       "target": "character:charlotte-marble"
+    },
+    {
+      "type": "features",
+      "target": "character:sanji"
     }
   ],
   "slug_history": [

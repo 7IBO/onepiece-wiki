@@ -38,6 +38,10 @@
     {
       "type": "features",
       "target": "character:bogard"
+    },
+    {
+      "type": "features",
+      "target": "character:shanks"
     }
   ],
   "slug_history": [

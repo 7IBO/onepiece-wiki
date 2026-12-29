@@ -219,6 +219,10 @@ reached. Ordering mirrors what the builder recorded in `name_rank`:
 `display_name_properties` in order, latest entry winning, reader locale
 as the last tiebreak.
 
+The infobox's name row says the same name as the title: a later alias
+(Brook, « Demon King Satan-sama » from chapter 592) is in the history of
+names, never in the box.
+
 Because the gate sits in the WHERE clause, a canonical name the reader
 has not reached does not exist for that query, and resolution falls
 through to the name that WAS in force at the cursor.
@@ -483,7 +487,11 @@ Two distinct cases, both covered:
 - **The entity exists, a LATER NAME is the spoiler.** Luffy exists from
   chapter 1; "Straw Hat" is his epithet only from chapter 96. At cursor
   50, searching "Straw Hat" does not return him, but "Luffy" does, and
-  the crew _named_ "Straw Hat Pirates" since chapter 1 still shows up.
+  the crew _named_ "Straw Hat Pirates" since chapter 1 still shows up. The
+  slug spells the canonical name, so it waits for that name as well:
+  « robin » does not find « Miss All Sunday » before chapter 177. Known
+  limit: her address says `nico-robin` from chapter 114, since a page
+  has one slug.
   The rule gates strings, not words. Likewise the Gomu Gomu no Mi is
   findable under its old name at cursor 100 and not under "Hito Hito no
   Mi, Model: Nika".

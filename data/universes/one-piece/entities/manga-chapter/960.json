@@ -49,6 +49,10 @@
     {
       "type": "features",
       "target": "character:banzaburo"
+    },
+    {
+      "type": "features",
+      "target": "character:usopp"
     }
   ],
   "slug_history": [

@@ -71,6 +71,10 @@
     {
       "type": "features",
       "target": "character:charlotte-nougat"
+    },
+    {
+      "type": "features",
+      "target": "character:sanji"
     }
   ],
   "slug_history": [

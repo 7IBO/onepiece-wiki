@@ -42,6 +42,10 @@
     {
       "type": "features",
       "target": "character:carne"
+    },
+    {
+      "type": "features",
+      "target": "character:sanji"
     }
   ],
   "slug_history": [

@@ -30,6 +30,17 @@
     {
       "type": "adapted-by",
       "target": "anime-episode:1132"
+    },
+    {
+      "type": "features",
+      "target": "character:brook",
+      "qualifiers": {
+        "appearance_type": "cover_story"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:sabo"
     }
   ],
   "slug_history": [

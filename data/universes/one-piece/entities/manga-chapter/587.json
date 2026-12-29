@@ -50,6 +50,14 @@
     {
       "type": "features",
       "target": "character:dumas-fayes"
+    },
+    {
+      "type": "features",
+      "target": "character:portgas-d-ace"
+    },
+    {
+      "type": "features",
+      "target": "character:sabo"
     }
   ],
   "slug_history": [

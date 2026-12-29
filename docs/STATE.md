@@ -15,7 +15,37 @@ this file is the current status + the open threads.
 > consciemment, pas à les interdire. Casser + migrer le corpus d'un
 > coup est le mode normal.
 
-**Last updated**: 2026-12-29 (actions GitHub épinglées)
+**Last updated**: 2026-12-29 (l'équipage et ses dates)
+
+## 2026-12-29 : l'équipage et ses dates
+
+- Robin, Franky, Brook, Jinbe et Chopper ont leur fiche. L'import les
+  sautait : Fandom range l'encadré des grands personnages dans un modèle
+  à part (`{{Nico Robin Tabs Top}}`), que `tabs-top.ts` lit maintenant.
+  Le Chopper d'avant (`character:chopper`) est un personnage parodique,
+  gardé tel quel. Robin est « Miss All Sunday » jusqu'au ch. 177, Kuro
+  « Klahadore » jusqu'au ch. 26.
+- Primes, surnoms et débuts de Luffy, Zoro, Nami, Usopp, Sanji, Shanks,
+  Baggy et Kuro corrigés page par page (Sanji était daté du ch. 1, il
+  arrive au ch. 43). La première prime de Jinbe (76 M) manque : elle est
+  connue au ch. 622, après celle de 250 M, et la fiche lit les primes
+  dans l'ordre où l'histoire les donne.
+- Chapitres 1193 à 1202 et épisodes 1179 et 1180 ajoutés ; 12 582
+  apparitions de plus dans les chapitres et les épisodes, relevées des
+  listes de Fandom, sans qu'aucune donnée d'avant ne change.
+- L'encadré d'une fiche porte le même nom que son titre : un surnom venu
+  plus tard (« Demon King Satan-sama » pour Brook) reste dans
+  l'historique (`WEB_APP.md`, « Display names »).
+- Ace et Luffy sont frères à partir du ch. 159, frères jurés avec Sabo à
+  partir du ch. 585, et non plus dès leur première page.
+- La recherche ne trouve plus une fiche par son adresse avant le chapitre
+  qui donne ce nom (« robin » livrait « Miss All Sunday » au ch. 114).
+  L'adresse elle-même garde le nom final : limite connue.
+- Une fiche dit quand un personnage a quitté un groupe (« jusqu'au
+  ch. 218 » pour Robin et Baroque Works).
+- Reste : l'import complet attend toujours une réponse de Thibault. Les
+  métiers, genres et anniversaires des premiers personnages manquent, et
+  les noms français de plusieurs surnoms aussi.
 
 ## 2026-12-29 : les en-têtes de sécurité et les robots
 

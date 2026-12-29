@@ -42,6 +42,10 @@
     {
       "type": "features",
       "target": "character:choo"
+    },
+    {
+      "type": "features",
+      "target": "character:jinbe"
     }
   ],
   "slug_history": [

@@ -38,6 +38,10 @@
     {
       "type": "features",
       "target": "character:aladdin"
+    },
+    {
+      "type": "features",
+      "target": "character:jinbe"
     }
   ],
   "slug_history": [

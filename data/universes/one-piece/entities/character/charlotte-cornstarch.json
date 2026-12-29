@@ -8,24 +8,14 @@
     "name": [
       {
         "value_key": "character.charlotte-cornstarch.name.common",
-        "name_type": "common"
-      },
-      {
-        "value_key": "character.charlotte-cornstarch.name.first-chapter-865-episode-841",
-        "name_type": "alias"
-      },
-      {
-        "value_key": "character.charlotte-cornstarch.name.affiliation-charlotte-family-big-mom-pirates",
-        "name_type": "alias"
-      },
-      {
-        "value_key": "character.charlotte-cornstarch.name.occupation-pirate-big-mom-pirates-officers",
-        "name_type": "alias"
+        "name_type": "common",
+        "since": "manga-chapter:865"
       }
     ],
     "status": [
       {
-        "value": "alive"
+        "value": "alive",
+        "since": "manga-chapter:865"
       }
     ]
   },

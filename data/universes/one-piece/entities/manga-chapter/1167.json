@@ -38,6 +38,14 @@
     {
       "type": "features",
       "target": "character:boa-marigold"
+    },
+    {
+      "type": "features",
+      "target": "character:buggy"
+    },
+    {
+      "type": "features",
+      "target": "character:shanks"
     }
   ],
   "slug_history": [

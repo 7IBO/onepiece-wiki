@@ -1,0 +1,92 @@
+{
+  "id": "character:nico-robin",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "nico-robin",
+  "canonical_name_key": "character.nico-robin.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.nico-robin.name.miss-all-sunday",
+        "name_type": "alias",
+        "since": "manga-chapter:114"
+      },
+      {
+        "value_key": "character.nico-robin.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:177"
+      }
+    ],
+    "epithet": [
+      {
+        "value_key": "character.nico-robin.epithet.devil-child",
+        "since": "manga-chapter:435"
+      },
+      {
+        "value_key": "character.nico-robin.epithet.light-of-the-revolution",
+        "since": "manga-chapter:593"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:114"
+      }
+    ],
+    "bounty": [
+      {
+        "value": 79000000,
+        "since": "manga-chapter:201"
+      },
+      {
+        "value": 80000000,
+        "since": "manga-chapter:435"
+      },
+      {
+        "value": 130000000,
+        "since": "manga-chapter:801"
+      },
+      {
+        "value": 930000000,
+        "since": "manga-chapter:1058"
+      }
+    ],
+    "height": [
+      {
+        "value": 188,
+        "source": "sbs:volume-37"
+      }
+    ],
+    "birthday": {
+      "value": "02-06"
+    },
+    "blood_type": {
+      "value": "S"
+    }
+  },
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "crew:straw-hat-pirates",
+      "qualifiers": {
+        "role": "archaeologist",
+        "since": "manga-chapter:218"
+      }
+    },
+    {
+      "type": "member-of",
+      "target": "organization:baroque-works",
+      "qualifiers": {
+        "since": "manga-chapter:114",
+        "until": "manga-chapter:218"
+      }
+    },
+    {
+      "type": "ate-fruit",
+      "target": "devil-fruit:hana-hana-no-mi",
+      "qualifiers": {
+        "since": "manga-chapter:114"
+      }
+    }
+  ]
+}

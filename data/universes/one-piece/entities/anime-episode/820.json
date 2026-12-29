@@ -38,6 +38,14 @@
     {
       "type": "features",
       "target": "character:charlotte-pudding"
+    },
+    {
+      "type": "features",
+      "target": "character:sanji"
+    },
+    {
+      "type": "features",
+      "target": "character:brook"
     }
   ],
   "slug_history": [

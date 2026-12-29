@@ -42,6 +42,10 @@
     {
       "type": "features",
       "target": "character:ahiru"
+    },
+    {
+      "type": "features",
+      "target": "character:sabo"
     }
   ],
   "slug_history": [

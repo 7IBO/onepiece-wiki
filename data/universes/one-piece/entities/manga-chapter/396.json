@@ -34,6 +34,10 @@
     {
       "type": "features",
       "target": "character:clou-d-clover"
+    },
+    {
+      "type": "features",
+      "target": "character:nico-robin"
     }
   ],
   "slug_history": [

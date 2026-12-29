@@ -42,6 +42,14 @@
     {
       "type": "features",
       "target": "character:charlotte-cracker"
+    },
+    {
+      "type": "features",
+      "target": "character:nami"
+    },
+    {
+      "type": "features",
+      "target": "character:sanji"
     }
   ],
   "slug_history": [

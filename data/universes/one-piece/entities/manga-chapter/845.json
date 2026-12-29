@@ -126,6 +126,14 @@
     {
       "type": "features",
       "target": "character:charlotte-anana"
+    },
+    {
+      "type": "features",
+      "target": "character:nami"
+    },
+    {
+      "type": "features",
+      "target": "character:sanji"
     }
   ],
   "slug_history": [

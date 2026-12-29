@@ -23,6 +23,13 @@
     {
       "type": "features",
       "target": "character:ashura-doji"
+    },
+    {
+      "type": "features",
+      "target": "character:shanks",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
     }
   ],
   "slug_history": [

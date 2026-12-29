@@ -54,6 +54,13 @@
     {
       "type": "features",
       "target": "character:brannew"
+    },
+    {
+      "type": "features",
+      "target": "character:tony-tony-chopper",
+      "qualifiers": {
+        "appearance_type": "cover_story"
+      }
     }
   ],
   "slug_history": [

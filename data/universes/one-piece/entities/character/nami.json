@@ -8,7 +8,7 @@
     "name": [
       {
         "value_key": "character.nami.name.common",
-        "since": "manga-chapter:1",
+        "since": "manga-chapter:8",
         "name_type": "common",
         "assisted_by": "claude-opus-4.7-via-cc",
         "review_status": "auto_imported"
@@ -17,7 +17,7 @@
     "epithet": [
       {
         "value_key": "character.nami.epithet.cat-burglar",
-        "since": "manga-chapter:96",
+        "since": "manga-chapter:435",
         "assisted_by": "claude-opus-4.7-via-cc",
         "review_status": "auto_imported"
       }
@@ -25,21 +25,26 @@
     "bounty": [
       {
         "value": 16000000,
-        "since": "manga-chapter:432",
+        "since": "manga-chapter:435",
         "assisted_by": "claude-opus-4.7-via-cc",
         "review_status": "auto_imported"
       },
       {
         "value": 66000000,
-        "since": "manga-chapter:1053",
+        "since": "manga-chapter:801",
         "assisted_by": "claude-opus-4.7-via-cc",
         "review_status": "auto_imported"
+      },
+      {
+        "review_status": "auto_imported",
+        "value": 366000000,
+        "since": "manga-chapter:1058"
       }
     ],
     "status": [
       {
         "value": "alive",
-        "since": "manga-chapter:1",
+        "since": "manga-chapter:8",
         "assisted_by": "claude-opus-4.7-via-cc",
         "review_status": "auto_imported"
       }
