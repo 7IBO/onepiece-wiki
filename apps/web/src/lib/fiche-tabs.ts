@@ -9,7 +9,6 @@
  */
 import type { EntityView } from '../../server/views';
 import { type Locale, t } from './chrome';
-import { WORK_IMAGES_SHOWN } from './images';
 import { linkCount, pageLinks } from './page-links';
 
 export type FicheTab = {
@@ -61,9 +60,6 @@ export function ficheTabs(view: EntityView, locale: Locale): readonly FicheTab[]
   const appearances = view.appearances.reduce((sum, group) => sum + group.count, 0);
   if (appearances > 0) {
     tabs.push({ id: 'appearances', label: t(locale, 'tabAppearances'), count: appearances });
-  }
-  if (WORK_IMAGES_SHOWN && view.gallery.length > 0) {
-    tabs.push({ id: 'gallery', label: t(locale, 'tabGallery'), count: view.gallery.length });
   }
   tabs.push({ id: 'sources', label: t(locale, 'tabSources'), count: null });
   return tabs;

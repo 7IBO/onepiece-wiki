@@ -8,15 +8,19 @@
     "fr": "Images"
   },
   "url_segment": "images",
+  "public_listing": false,
   "properties": [
     { "id": "url", "required": true, "historical": true, "localizable": false },
     { "id": "caption_key", "required": false, "historical": true, "localizable": true },
     { "id": "alt_text_key", "required": true, "historical": true, "localizable": true },
     { "id": "license", "required": true, "historical": false, "localizable": false },
     { "id": "attribution", "required": true, "historical": false, "localizable": false },
+    { "id": "rights_holder", "required": false, "historical": false, "localizable": false },
+    { "id": "source_url", "required": false, "historical": false, "localizable": false },
     { "id": "source_origin", "required": false, "historical": false, "localizable": false },
     { "id": "image_width", "required": false, "historical": false, "localizable": false },
     { "id": "image_height", "required": false, "historical": false, "localizable": false },
+    { "id": "image_hue", "required": false, "historical": false, "localizable": false },
     { "id": "format", "required": true, "historical": false, "localizable": false },
     { "id": "spoiler_since", "required": true, "historical": false, "localizable": false }
   ],

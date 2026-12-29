@@ -7,7 +7,6 @@ import { cache } from 'react';
 import { buildProgressPicker, buildTypeGroups, type ProgressPickerView } from '../../server/views';
 import { arcAt } from './arcs';
 import { type Locale, t, tf } from './chrome';
-import { WORK_IMAGES_SHOWN } from './images';
 import { leadingAxis } from './position';
 import type { Reader } from './reader';
 
@@ -43,7 +42,6 @@ export const buildNav = cache(async (reader: Reader): Promise<readonly NavGroup[
   const story: NavItem[] = [];
   const wiki: NavItem[] = [];
   for (const group of groups) {
-    if (group.id === 'media' && !WORK_IMAGES_SHOWN) continue;
     const into = STORY_GROUPS.has(group.id) ? story : WIKI_GROUPS.has(group.id) ? wiki : world;
     for (const type of group.types) {
       into.push({ href: `/${type.urlSegment}`, label: type.label, count: type.count });
@@ -51,6 +49,8 @@ export const buildNav = cache(async (reader: Reader): Promise<readonly NavGroup[
   }
   // The chronology reads the works and their arcs: it opens the story's group.
   story.unshift({ href: '/chronology', label: t(reader.locale, 'chronology'), count: null });
+  wiki.push({ href: '/credits', label: t(reader.locale, 'credits'), count: null });
+  wiki.push({ href: '/takedown', label: t(reader.locale, 'takedown'), count: null });
   wiki.push({ href: '/legal', label: t(reader.locale, 'legal'), count: null });
   const out: NavGroup[] = [];
   if (world.length > 0) {

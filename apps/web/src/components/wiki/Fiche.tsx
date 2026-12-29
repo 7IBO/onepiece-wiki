@@ -27,6 +27,7 @@ import { isSlug } from '../../lib/slug';
 import { Overview, TabBody } from './FicheSections';
 import { Hero } from './Hero';
 import { Infobox } from './Infobox';
+import { PageImages } from './PageImages';
 import { PosBar } from './PosBar';
 
 /** What a page nothing dates says it waits for: one medium, or both. */
@@ -137,7 +138,8 @@ export async function Fiche({ params, section, search }: {
     nav.flatMap((group) => group.items).find((item) => item.href === `/${view.urlSegment}`)?.label
       ?? view.typeLabel;
   const heading = pageHeading(view, locale);
-  const hue = pageHue(view.type, view.slug);
+  const image = view.kind === 'entity' ? view.image : null;
+  const hue = pageHue(view.type, view.slug, image?.hue ?? null);
   const native = view.kind === 'entity' && view.original !== null ? view.original.ja : null;
   // A chapter is known by its title; its number says where it stands.
   const head = (
@@ -145,6 +147,7 @@ export async function Fiche({ params, section, search }: {
       hue={hue}
       title={view.name}
       large={largeName(native)}
+      image={image}
       crumb={
         <nav className='crumb' aria-label={t(locale, 'railLabel')}>
           <Link href={`/${view.urlSegment}`}>{sectionLabel}</Link>
@@ -237,6 +240,7 @@ export async function Fiche({ params, section, search }: {
             : <TabBody view={view} locale={locale} tab={tab} cursor={cursor} />}
         </article>
       </div>
+      {overview ? <PageImages images={view.images} locale={locale} /> : null}
     </>
   );
 }

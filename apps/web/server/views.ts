@@ -34,6 +34,14 @@ import {
   isUndated,
 } from './entry.ts';
 import { buildFacts, type FactView } from './facts.ts';
+import {
+  hasPublicPage,
+  type ImageView,
+  LIVE_ACTION_SCOPE,
+  pageImages,
+  type PageImageView,
+  resolveEntityImage,
+} from './images.ts';
 import { type LinkTemplateEntry, resolveAvailabilityUrl } from './links.ts';
 import { arrivalOrder, byArrival, chapterOf, presenceOf } from './order.ts';
 import {
@@ -92,28 +100,6 @@ export type LabelledValue = {
   readonly value: string;
   /** Present when the qualifier value is itself an entity reference. */
   readonly chip?: EntityChip;
-};
-
-/**
- * A spoiler-checked, display-ready image slot.
- *
- * It carries the FACTS about its own shape — the intrinsic pixel
- * dimensions the `image` entity declares, and the depiction `role`
- * that says what kind of picture it is. Turning those into an aspect
- * ratio is a presentation decision and lives in
- * `src/lib/image-ratio.ts`; both are null far more often than not, and
- * every consumer degrades to its own frame (ADR-091).
- */
-export type ImageView = {
-  readonly url: string;
-  readonly alt: string;
-  readonly attribution: string | null;
-  /** Intrinsic width in pixels (`image_width`), when declared. */
-  readonly width: number | null;
-  /** Intrinsic height in pixels (`image_height`), when declared. */
-  readonly height: number | null;
-  /** `depicted-by` role — a `depiction-roles` vocabulary value. */
-  readonly role: string | null;
 };
 
 // ---------------------------------------------------------------------------
@@ -509,7 +495,7 @@ export type EntityView = {
   readonly firstBesides: EntityChip | null;
   readonly image: ImageView | null;
   /** Every OTHER visible depiction — episode stills, covers, plates. */
-  readonly gallery: readonly ImageView[];
+  readonly images: readonly PageImageView[];
   /** Place on the type's ordinal axis (prev/next), when it has one. */
   readonly sequence: SequenceView | null;
   /** Entities this one features (`features`), grouped by their type. */
@@ -564,20 +550,12 @@ export type EntityPageView = EntityView | GatedEntityView;
 // Presentation bindings (ADR-091) — every binding degrades to the
 // generic template when the id is absent from the catalogue or data.
 
-const LIVE_ACTION_SCOPE = 'live_action';
 const LIVE_ACTION_TYPES: ReadonlySet<string> = new Set([
   'live-action-series',
   'live-action-episode',
 ]);
 /** Default-scope preference: unqualified + these canon scopes. */
 const DEFAULT_SCOPES: ReadonlySet<string> = new Set(['manga', 'anime']);
-/** depicted-by role ranking for the infobox portrait slot. */
-const ROLE_PRIORITY: Readonly<Record<string, number>> = {
-  primary_portrait: 0,
-  cover: 1,
-  group_photo: 2,
-  secondary_portrait: 3,
-};
 /** Relation ids surfaced as infobox rows, per entity type. */
 const INFOBOX_RELATIONS: Readonly<Record<string, readonly string[]>> = {
   character: ['ate-fruit'],
@@ -1290,105 +1268,6 @@ function untilChip(
     : null;
 }
 
-// ---------------------------------------------------------------------------
-// Images (depicted-by → image entities, spoiler + scope aware)
-
-function imageOrigin(image: EntityRow): string | null {
-  const value = lastRawValue(image, 'source_origin');
-  return typeof value === 'string' ? value : null;
-}
-
-function buildImageView(
-  image: EntityRow,
-  cat: ValidatedCatalogue,
-  cursor: ProgressCursor,
-  locale: Locale,
-  fallbackAlt: string,
-): ImageView | null {
-  const urls = visibleRawEntries(image, 'url', cat, cursor);
-  const url = urls[urls.length - 1]?.['value'];
-  if (typeof url !== 'string' || url === '') return null;
-  const altKeyEntry = rawPropertyEntries(image, 'alt_text_key')[0]?.['value_key'];
-  const alt = typeof altKeyEntry === 'string'
-    ? db.getTranslation(locale, altKeyEntry) ?? fallbackAlt
-    : fallbackAlt;
-  const attribution = latestRawValue(image, 'attribution', cat, cursor);
-  const width = lastRawValue(image, 'image_width');
-  const height = lastRawValue(image, 'image_height');
-  return {
-    url,
-    alt,
-    attribution: typeof attribution === 'string' ? attribution : null,
-    // Intrinsic dimensions are read WITHOUT the cursor, like ordinals:
-    // a file's pixel size is not a story fact and cannot spoil.
-    width: typeof width === 'number' && Number.isFinite(width) ? width : null,
-    height: typeof height === 'number' && Number.isFinite(height) ? height : null,
-    // Filled by the caller, which is the one holding the edge.
-    role: null,
-  };
-}
-
-/**
- * Rank the entity's visible `depicted-by` depictions, best first:
- * spoiler-hidden images (`spoiler_since` beyond cursor) are excluded,
- * the active canon scope steers `source_origin` preference
- * (live_action scope prefers live_action origins; default prefers
- * everything else), then the depiction `role` ranks candidates.
- * The head is the display image; the tail is the page gallery
- * (episode stills, covers, plates). Empty = no visible depiction, and
- * the UI renders generated artwork instead of an empty frame.
- */
-function resolveEntityImages(
-  row: EntityRow,
-  edges: readonly RelationRow[],
-  cat: ValidatedCatalogue,
-  cursor: ProgressCursor,
-  scope: string | null,
-  locale: Locale,
-  name: string,
-): readonly ImageView[] {
-  type Candidate = { view: ImageView; originScore: number; roleScore: number; };
-  const candidates: Candidate[] = [];
-  for (const edge of edges) {
-    if (edge.relation_type !== 'depicted-by') continue;
-    if (!isSourceVisible(edge.since_source, cursor)) continue;
-    const image = db.getEntityById(edge.target_entity_id);
-    if (image === null) continue;
-    const spoilerSince = lastRawValue(image, 'spoiler_since');
-    if (typeof spoilerSince === 'string' && !isSourceVisible(spoilerSince, cursor)) continue;
-    const view = buildImageView(image, cat, cursor, locale, name);
-    if (view === null) continue;
-    const origin = imageOrigin(image);
-    const originScore = scope === LIVE_ACTION_SCOPE
-      ? (origin === LIVE_ACTION_SCOPE ? 0 : 1)
-      : (origin === LIVE_ACTION_SCOPE ? 1 : 0);
-    const role = edge.qualifiers?.['role'];
-    const roleScore = typeof role === 'string' ? ROLE_PRIORITY[role] ?? 4 : 5;
-    candidates.push({
-      // The depiction role is what says WHAT the picture is, hence the
-      // ratio it must be displayed at (`src/lib/image-ratio.ts`).
-      view: typeof role === 'string' ? { ...view, role } : view,
-      originScore,
-      roleScore,
-    });
-  }
-  candidates.sort((a, b) => a.originScore - b.originScore || a.roleScore - b.roleScore);
-  return candidates.map((candidate) => candidate.view);
-}
-
-/** The single display image (the best-ranked depiction), or null. */
-function resolveEntityImage(
-  row: EntityRow,
-  edges: readonly RelationRow[],
-  cat: ValidatedCatalogue,
-  cursor: ProgressCursor,
-  scope: string | null,
-  locale: Locale,
-  name: string,
-): ImageView | null {
-  return resolveEntityImages(row, edges, cat, cursor, scope, locale, name)[0] ?? null;
-}
-
 /**
  * Everything a RESULT CARD needs about one entity, resolved exactly
  * like a listing card is (same image ranking, same `spoiler_since`
@@ -1420,7 +1299,6 @@ export function buildEntityCardView(
   return {
     chip,
     image: resolveEntityImage(
-      row,
       db.listRelationsFrom(row.id),
       cat,
       cursor,
@@ -1915,6 +1793,7 @@ export async function buildTypeListView(
 ): Promise<TypeListView | null> {
   const cat = await getCatalogue();
   const resolved = resolveTypeSegment(cat, type);
+  if (!hasPublicPage(resolved)) return null;
   const all = db.listEntitiesByType(resolved);
   if (all.length === 0 && !cat.entityTypes.has(resolved)) return null;
   // The listing stops at the reader's position. Facets are computed on
@@ -1934,7 +1813,6 @@ export async function buildTypeListView(
         ordinal: ordinalOf(row, cat),
         facets: byRow.get(row.id) ?? {},
         image: resolveEntityImage(
-          row,
           db.listRelationsFrom(row.id),
           cat,
           cursor,
@@ -2102,7 +1980,6 @@ function buildRelationViews(
     const item: RelationItemView = {
       target,
       image: targetRow === null ? null : resolveEntityImage(
-        targetRow,
         db.listRelationsFrom(targetRow.id),
         cat,
         cursor,
@@ -2161,7 +2038,6 @@ function memberThumb(
     chip,
     native: originalName(target, chip.name, locale)?.ja ?? null,
     image: resolveEntityImage(
-      target,
       db.listRelationsFrom(target.id),
       cat,
       cursor,
@@ -2190,7 +2066,6 @@ function memberRow(
     chip,
     native: originalName(target, chip.name, locale)?.ja ?? null,
     image: resolveEntityImage(
-      target,
       db.listRelationsFrom(target.id),
       cat,
       cursor,
@@ -2351,7 +2226,7 @@ function appearanceItem(
   const edges = db.listRelationsFrom(target.id);
   return {
     ...base,
-    image: resolveEntityImage(target, edges, cat, cursor, scope, locale, base.chip.name),
+    image: resolveEntityImage(edges, cat, cursor, scope, locale, base.chip.name),
     context: containerChip(edges, cat, locale, cursor),
   };
 }
@@ -2859,6 +2734,22 @@ export async function firstSightOf(
   return own === null ? 'undated' : { ...own, besides: debutBesides(row.id, own) };
 }
 
+/** The pages whose portrait this one shows beside its own: its fruit, its crew. */
+function shownBeside(
+  template: TemplateView,
+  rows: readonly InfoboxRelationRowView[],
+): readonly EntityChip[] {
+  const facts = rows.flatMap((row) => row.chips);
+  switch (template.kind) {
+    case 'character':
+      return [...facts, ...template.crews.flatMap((crew) => crew.members.map((m) => m.chip))];
+    case 'crew':
+      return [...facts, ...template.members.map((member) => member.chip)];
+    default:
+      return facts;
+  }
+}
+
 export async function buildEntityView(
   type: string,
   slug: string,
@@ -2868,7 +2759,7 @@ export async function buildEntityView(
 ): Promise<EntityPageView | null> {
   const cat = await getCatalogue();
   const row = db.getEntityBySlug(resolveTypeSegment(cat, type), slug);
-  if (row === null) return null;
+  if (row === null || !hasPublicPage(row.type)) return null;
   const typeLabel = entityTypeLabel(cat, row.type, locale);
   const name = resolveEntityName(row, cat, locale, cursor);
 
@@ -2918,7 +2809,8 @@ export async function buildEntityView(
   const firstAppearance = row.first_appearance_source === null
     ? null
     : chipFor(row.first_appearance_source, cat, locale, cursor);
-  const images = resolveEntityImages(row, edges, cat, cursor, scope, locale, name);
+  const image = resolveEntityImage(edges, cat, cursor, scope, locale, name);
+  const infoboxRelations = buildInfoboxRelations(row, edges, cat, locale, cursor);
   const besides = firstBesidesRow(row, cursor);
   return {
     kind: 'entity',
@@ -2931,14 +2823,22 @@ export async function buildEntityView(
     original: originalName(row, name, locale),
     firstAppearance,
     firstBesides: besides === null ? null : chipForRow(besides, cat, locale, cursor),
-    image: images[0] ?? null,
-    gallery: images.slice(1),
+    image,
+    images: pageImages({
+      page: { chip: chipForRow(row, cat, locale, cursor), edges },
+      linked: shownBeside(template, infoboxRelations),
+      cat,
+      cursor,
+      scope,
+      locale,
+      chip: (id) => chipFor(id, cat, locale, cursor),
+    }),
     sequence: buildSequence(row, cat, locale, cursor),
     cast: buildCast(edges, cat, locale, cursor, scope),
     availability: buildAvailability(edges, cat, locale, cursor),
     appearances,
     infobox,
-    infoboxRelations: buildInfoboxRelations(row, edges, cat, locale, cursor),
+    infoboxRelations,
     facts,
     properties,
     relations: buildRelationViews(edges, cat, locale, consumed, cursor, scope),

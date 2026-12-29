@@ -1,0 +1,17 @@
+{
+  "$schema": "../../../packages/schema-engine/meta-schemas/property-type.schema.json",
+  "id": "rights_holder",
+  "schema_version": 1,
+  "labels": {
+    "en": "Rights holder",
+    "fr": "Ayant droit"
+  },
+  "value_type": "string",
+  "historical": false,
+  "localizable": false,
+  "factual": true,
+  "spoiler_sensitive": false,
+  "applies_to_entity_types": [
+    "image"
+  ]
+}

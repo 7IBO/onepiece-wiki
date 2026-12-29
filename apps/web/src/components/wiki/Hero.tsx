@@ -1,9 +1,12 @@
 /**
  * The coloured band at the top of a page: its name, what says who or
- * what it is, and the Japanese name drawn large beside it. The large
- * name is decoration; the readable one stands under the title.
+ * what it is, and beside it the page's image when it has one, else the
+ * Japanese name drawn large. The large name is decoration; the readable
+ * one stands under the title. A portrait melts into the band; a cover
+ * is an object, shown whole.
  */
 import type { CSSProperties, ReactElement, ReactNode } from 'react';
+import type { ImageView } from '../../../server/images';
 import { hueStyle } from '../../lib/hue';
 import { letterCount } from '../../lib/native-name';
 
@@ -11,21 +14,36 @@ type Props = {
   readonly hue: number;
   readonly title: string;
   readonly large?: string | null;
+  readonly image?: ImageView | null;
   readonly crumb?: ReactNode;
   readonly children?: ReactNode;
 };
 
 export function Hero(
-  { hue, title, large = null, crumb = null, children }: Props,
+  { hue, title, large = null, image = null, crumb = null, children }: Props,
 ): ReactElement {
+  const whole = image?.role === 'cover';
+  const classes = ['hero', 'hue', image === null ? '' : whole ? 'cover' : 'face']
+    .filter((name) => name !== '').join(' ');
   return (
-    <header className='hero hue' style={hueStyle(hue)}>
+    <header className={classes} style={hueStyle(hue)}>
       <div className='ht'>
         {crumb}
         <h1 className='h1' tabIndex={-1}>{title}</h1>
         {children}
       </div>
-      {large === null ? null : (
+      {image === null ? null : (
+        <img
+          className='pic'
+          src={image.url}
+          alt={image.alt}
+          width={image.width ?? undefined}
+          height={image.height ?? undefined}
+          decoding='async'
+          fetchPriority='high'
+        />
+      )}
+      {image !== null || large === null ? null : (
         <span
           className='big jp'
           lang='ja'

@@ -5,8 +5,8 @@
  */
 import Link from 'next/link';
 import type { ReactElement, ReactNode } from 'react';
-import type { ImageView, SourceItemView } from '../../../server/views';
-import { WORK_IMAGES_SHOWN } from '../../lib/images';
+import type { ImageView } from '../../../server/images';
+import type { SourceItemView } from '../../../server/views';
 import { runsOf } from '../../lib/number-runs';
 import { hrefOf } from '../../lib/refs';
 import { NumberGrid } from './NumberGrid';
@@ -22,9 +22,8 @@ type RowProps = {
 };
 
 export function Row(
-  { href, name, detail, meta, image: given = null, here = false }: RowProps,
+  { href, name, detail, meta, image = null, here = false }: RowProps,
 ): ReactElement {
-  const image = WORK_IMAGES_SHOWN ? given : null;
   const classes = ['it', image === null ? '' : 'av', here ? 'here' : ''].filter((c) => c !== '')
     .join(' ');
   return (

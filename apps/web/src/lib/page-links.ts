@@ -8,7 +8,8 @@
  * The relation ids are presentation bindings (ADR-091): without them the
  * groups stay as the schema gives them.
  */
-import type { EntityChip, EntityView, ImageView, RelationItemView } from '../../server/views';
+import type { ImageView } from '../../server/images';
+import type { EntityChip, EntityView, RelationItemView } from '../../server/views';
 
 export type PageLink = {
   readonly target: EntityChip;

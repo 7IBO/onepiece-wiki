@@ -215,12 +215,8 @@ a[aria-current] .cnt { color: var(--color-fg); }
 
 .ibox { padding: 8px 10px; border-radius: var(--radius-xl); background: var(--soft, var(--color-bg-2)); }
 .ibox dl > div, .ibox .ft { border-color: var(--edge, var(--color-line)); }
-.ibox .pic { position: relative; aspect-ratio: 4 / 5; background: var(--color-bg-3); border-radius: var(--radius-lg) var(--radius-lg) 0 0; overflow: hidden; }
-.ibox .pic img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 15%; display: block; }
-.ibox .pcap { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; padding: 10px 14px; border-bottom: 1px solid var(--color-line); font-size: 14px; color: var(--color-fg-3); }
 .ibox dl > div { position: relative; display: grid; grid-template-columns: minmax(0, 1fr); padding: 12px 14px; border-top: 1px solid var(--color-line); }
 .ibox dl > div:first-child { border-top: 0; }
-.ibox .pcap + dl > div:first-child { border-top: 0; }
 .ibox dt { font-size: 15px; line-height: 20px; color: var(--color-fg-3); }
 .ibox dd { min-width: 0; display: flex; flex-direction: column; align-items: flex-start; font-size: 17px; font-weight: 650; line-height: 24px; overflow-wrap: anywhere; text-wrap: pretty; }
 .ibox dd .when { font-size: 15px; font-weight: 400; line-height: 1.4; color: var(--color-fg-2); }
@@ -249,9 +245,6 @@ a[aria-current] .cnt { color: var(--color-fg); }
 .dpop[data-starting-style], .dpop[data-ending-style] { opacity: 0; }
 .dpop { transition: opacity var(--t1) var(--ease-out); }
 
-/* Credit of an image: a small (i) on its corner, the credit on hover or tap. */
-.credit { position: absolute; top: 8px; right: 8px; display: grid; place-items: center; width: 28px; height: 28px; border-radius: 50%; background: rgba(12, 38, 53, 0.75); color: #ffffff; transition: background-color var(--t1) var(--ease-out); }
-.credit:hover { background: var(--color-fg); }
 
 /* Tables */
 .tbl { width: 100%; border-collapse: collapse; font-size: 15px; font-variant-numeric: tabular-nums; }
@@ -264,12 +257,6 @@ a[aria-current] .cnt { color: var(--color-fg); }
 .nums a { display: inline-grid; place-items: center; min-width: 44px; height: 32px; padding: 0 8px; border-radius: var(--radius-sm); background: var(--color-bg-2); font-size: 14px; color: var(--color-fg-2); font-variant-numeric: tabular-nums; transition: background-color var(--t1) var(--ease-out), color var(--t1) var(--ease-out); }
 .nums a:hover { background: var(--color-hover); color: var(--color-fg); }
 .nums a[aria-current] { background: var(--color-fg); color: var(--color-bg); }
-
-/* Gallery */
-.gallery { display: grid; grid-template-columns: repeat(auto-fill, minmax(180px, 1fr)); gap: 12px; }
-.gallery figure { position: relative; border-radius: var(--radius-lg); overflow: hidden; background: var(--color-bg-2); }
-.gallery img { width: 100%; height: auto; display: block; }
-.gallery figcaption { padding: 8px 12px; font-size: 14px; color: var(--color-fg-3); }
 
 /* Missing facts, named */
 .missing { margin-top: 56px; padding: 16px 20px; border-radius: var(--radius-lg); background: var(--color-bg-2); }
@@ -407,7 +394,7 @@ a[aria-current] .cnt { color: var(--color-fg); }
   .stabs { height: 52px; margin: 0 -16px; padding: 0 16px; gap: 0; scroll-padding-inline: 16px; }
   .art { margin-top: 28px; }
   .ibox dl > div { grid-template-columns: 112px minmax(0, 1fr); column-gap: 12px; }
-  .ibox dt, .ibox .pcap, .ibox dd .when, .ibox .ft { font-size: 15px; }
+  .ibox dt, .ibox dd .when, .ibox .ft { font-size: 15px; }
   .ibox dd { font-size: 16px; }
   .ibox dd a, .ibox dd .val, .crumb a, .sech a { position: relative; }
   .it > .m a::after { content: ''; position: absolute; left: -8px; right: -8px; top: 50%; height: 44px; transform: translateY(-50%); }
@@ -448,13 +435,11 @@ a[aria-current] .cnt { color: var(--color-fg); }
   /* Two equal halves; one under the other when they do not fit. */
   .posbar .btn { flex: 1 1 0; min-width: max-content; }
   .route .lab, .note, .tbl, .dpop, .crumb, .orig { font-size: 15px; }
-  .credit { width: 36px; height: 36px; }
-  .credit::after { content: ''; position: absolute; inset: -4px; }
   .ibox .ft a { min-height: 44px; }
   .tbl td { padding-block: 12px; }
   .tbl td > .val, .tbl td > .ch { position: relative; }
   .tbl td > .val::after, .tbl td > .ch::after { content: ''; position: absolute; left: 50%; top: 50%; width: max(100%, 44px); height: 44px; transform: translate(-50%, -50%); }
-  .tbl th, .pager small, .nums a, .gallery figcaption { font-size: 15px; }
+  .tbl th, .pager small, .nums a { font-size: 15px; }
   .dpop { width: auto; max-width: calc(100vw - 32px); font-size: 15px; }
   .dpop .acts2 a { min-height: 44px; }
   .nums a { min-width: 48px; height: 44px; }

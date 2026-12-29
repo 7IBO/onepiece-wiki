@@ -1,8 +1,12 @@
 /**
- * Whether the site shows images of the work (portraits, covers,
- * screenshots). Off in v0: settled on 26/12 after the counter-analysis,
- * no image of the work is shown before its rights are decided
- * (docs/IMAGES.md, « What the public site shows »). The data keeps its
- * images; turning this on shows them everywhere at once.
+ * The one switch for the images of the work (docs/IMAGES.md, ADR-150).
+ * Off, the server sends no image and no address of one, and every page
+ * goes back to its coloured tiles. `WORK_IMAGES` in the environment wins
+ * over the default: `off` in Vercel and a redeploy take them all down
+ * without a line of code.
  */
-export const WORK_IMAGES_SHOWN: boolean = false;
+const DEFAULT = 'off';
+
+export function workImagesShown(): boolean {
+  return (process.env['WORK_IMAGES'] ?? DEFAULT) === 'on';
+}

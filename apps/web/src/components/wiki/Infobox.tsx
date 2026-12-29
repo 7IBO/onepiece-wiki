@@ -11,9 +11,7 @@ import { type Locale, t } from '../../lib/chrome';
 import { dashboardEntityUrl } from '../../lib/dashboard';
 import { LIST_PREVIEW } from '../../lib/fiche-tabs';
 import { saidAbove } from '../../lib/heading';
-import { WORK_IMAGES_SHOWN } from '../../lib/images';
 import { countLabel, hrefOf, isNumbered, rankLabel, refLabel, saidIn } from '../../lib/refs';
-import { Credit } from './Credit';
 import { Ref } from './Ref';
 import { type DetailRef, ValueDetail, type ValueRecord } from './ValueDetail';
 
@@ -277,25 +275,10 @@ export function Infobox(
       </div>,
     );
   }
-  const image = WORK_IMAGES_SHOWN ? view.image : null;
-  if (image === null && rows.length === 0) return null;
+  if (rows.length === 0) return null;
   return (
     <aside className='ibox' aria-label={t(locale, 'infobox')}>
-      {image === null ? null : (
-        <div className='pic'>
-          <img
-            src={image.url}
-            alt={image.alt}
-            width={image.width ?? undefined}
-            height={image.height ?? undefined}
-            decoding='async'
-          />
-          {image.attribution === null ? null : <Credit locale={locale} text={image.attribution} />}
-        </div>
-      )}
-      {rows.length === 0
-        ? null
-        : <dl>{rows.map((row) => <Fragment key={row.key}>{row}</Fragment>)}</dl>}
+      <dl>{rows.map((row) => <Fragment key={row.key}>{row}</Fragment>)}</dl>
       <p className='ft'>
         <a href={dashboardEntityUrl(view.type, view.slug)} rel='noreferrer'>
           {t(locale, 'suggestFix')}
