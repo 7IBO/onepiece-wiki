@@ -669,6 +669,9 @@ CI runs validate + build on every PR; if it fails, the PR shows red.
 
 - Validation errors are shown inline in the form
 - Network errors are toasted with retry options
+- A write whose body is over 256 kB is refused with 413 on every route,
+  before it is parsed, whether it announces its size or not
+  (`server/body-limit.ts`; the largest entity weighs a few kB)
 - PR creation errors (rate limit, auth) surface a help message
 - The build step in CI is the final gate; if a PR breaks the build, it
   cannot be merged
