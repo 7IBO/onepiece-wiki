@@ -26,7 +26,8 @@ Le `vercel.json` de la racine du dépôt n'est lu par aucun des deux.
 Les deux installent avec la version de Bun du dépôt et sans toucher au
 lockfile (`bunx bun@<version> install --frozen-lockfile`) : Vercel ignore
 `packageManager` et prend sinon son propre Bun. La version se change au
-même moment dans `package.json`, `ci.yml` et ces deux fichiers. Elle ne
+même moment dans `package.json` (`@types/bun` compris), `ci.yml` et ces
+deux fichiers. Elle ne
 vaut que pour l'installation : la construction garde le Bun de Vercel.
 
 ## 2. Le runtime : Node, depuis Next.js
