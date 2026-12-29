@@ -50,7 +50,16 @@ const MAX_BLOCK = 60_000;
  *  wiki's words stay in a code block, where they can mention no one. */
 export function renderPullRequest(plan: SyncPlan, writes: SyncWrites): string {
   const held = writes.held.map((h) => `  ${h.entity}: ${h.why}`);
-  const block = [renderPlan(plan), '', `NOT WRITTEN (${held.length})`, ...held].join('\n');
+  const unread = plan.unread.map((u) => `  ${u.entity}: ${u.note}`);
+  const block = [
+    renderPlan(plan),
+    '',
+    `NOT WRITTEN (${held.length})`,
+    ...held,
+    '',
+    `NEW VALUES NO MAPPER COULD READ (${unread.length})`,
+    ...unread,
+  ].join('\n');
   return [
     'What Fandom changed on the pages we follow, compared with what we imported.',
     '',

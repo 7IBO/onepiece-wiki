@@ -45,7 +45,8 @@ export function touchedPages(
  * The followed pages behind Fandom, whenever they changed: a day no run
  * finished, or a page left behind because its changes wait for a human,
  * comes back by itself. The feed only tells which templates moved, since
- * the ledger keeps no revision for them.
+ * the ledger keeps no revision for them. A page never imported is compared
+ * with nothing: all it says that we do not hold is proposed.
  */
 export async function pagesBehind(
   client: FandomClient,
@@ -66,5 +67,5 @@ export async function pagesBehind(
       behind.has(link.entityId)
       || (boxMoved.get(link.page) ?? '') > (link.lastImportedAt ?? '')
     )
-    .map((link) => ({ link, base: link.lastRevId ?? 'at_start' }));
+    .map((link) => ({ link, base: link.lastRevId ?? 'none' }));
 }

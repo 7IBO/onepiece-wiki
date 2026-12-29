@@ -21,6 +21,7 @@ import type { SyncChange, SyncPlan } from './plan.ts';
 export type ApplyState = {
   readonly universe: string;
   readonly registry: FandomRegistry;
+  /** The entity's file as it is written: a parsed one lost some fields. */
   readonly entity: (id: string) => DecidableEntity | undefined;
   readonly queue: (id: string) => QueueFile | undefined;
   /** Why `check:review` would refuse this item, or null. */
@@ -41,14 +42,6 @@ export type SyncWrites = {
  *  mapper that broke or a mass edit, not a day of corrections. */
 const MAX_SHARE = 0.05;
 
-/** Why nothing of this plan may be written, or null. */
-export function tooMuch(plan: SyncPlan, followed: number): string | null {
-  const moved = new Set([...plan.changes, ...plan.problems].map((c) => c.entity)).size;
-  if (moved <= followed * MAX_SHARE) return null;
-  return `${moved} of the ${followed} pages we follow would change or could not be judged, `
-    + `more than ${MAX_SHARE * 100} %. Nothing was written.`;
-}
-
 function json(value: unknown): string {
   return `${JSON.stringify(value, null, 2)}\n`;
 }
@@ -64,8 +57,30 @@ function asks(item: QueueItem): string {
   return canonicalJson(rest);
 }
 
+/** Kinds another tool or a person queues, never this one. */
+const NOT_OURS: ReadonlySet<QueueItem['kind']> = new Set(['merge', 'appearance_type', 'name']);
+
 function isOurs(item: QueueItem, source: string): boolean {
-  return item.evidence.length > 0 && item.evidence.every((e) => e.source === source);
+  return !NOT_OURS.has(item.kind) && item.evidence.length > 0
+    && item.evidence.every((e) => e.source === source);
+}
+
+/** Why nothing of this plan may be written, or null. What already waits
+ *  does not count, or a long queue would stop every run; a page that
+ *  lost its infobox does, since a broken detector reads them all so. */
+export function tooMuch(
+  plan: SyncPlan,
+  followed: number,
+  queue: ApplyState['queue'],
+): string | null {
+  const waits = ({ entity, item }: SyncChange): boolean =>
+    queue(entity)?.items.some((i) => asks(i) === asks(item)) ?? false;
+  const fresh = plan.changes.filter((c) => !waits(c));
+  const moved = new Set([...fresh, ...plan.problems].map((c) => c.entity)).size
+    + plan.counts.pages_without_infobox;
+  if (moved <= followed * MAX_SHARE) return null;
+  return `${moved} of the ${followed} pages we follow would change or could not be judged, `
+    + `more than ${MAX_SHARE * 100} %. Nothing was written.`;
 }
 
 /** The page's items as the queue keeps them, one per subject: a flagged

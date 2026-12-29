@@ -8992,7 +8992,7 @@ loses a day when either is wrong. B has one, the ledger on `main`. It
 costs 80 calls a run and reads the waiting pages again, a few minutes, and
 the queue follows the page: what Fandom took back stops waiting.
 
-**Consequences**: a commit made by hand on `data-sync` would be lost, so
+**Consequences**: a commit made by hand on `import/data-sync` would be lost, so
 the workflow stops when it finds one. Queue items carry the names behind
 a translated value (`DATA_MODEL.md`). `fandom-sync.yml`, which only
 counted the pages behind, is removed. The schedule is a separate step.

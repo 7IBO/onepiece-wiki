@@ -1,7 +1,9 @@
 import { type DecidableEntity, EntityId, QueueFile, QueueItem } from '@onepiece-wiki/schemas';
 import { describe, expect, it } from 'bun:test';
+import { loadCorpusOrExit } from '../../schema-engine/src/cli/load-corpus.ts';
 import type { FandomRegistry } from '../src/fandom/registry.ts';
 import { applyPlan, type ApplyState, type SyncWrites, tooMuch } from '../src/sync/apply.ts';
+import { entityFiles } from '../src/sync/corpus.ts';
 import type { SyncChange, SyncPlan } from '../src/sync/plan.ts';
 import { renderPullRequest } from '../src/sync/summary.ts';
 
@@ -94,6 +96,24 @@ describe('applyPlan', () => {
     expect([writes.applied, writes.queued, revision(writes)]).toEqual([1, 0, 12]);
   });
 
+  it('changes nothing else of a real entity file', async () => {
+    const { entities } = await loadCorpusOrExit();
+    const path = entities.get(KURO)?.path ?? '';
+    const files = await entityFiles(entities, [KURO]);
+    const entry = { value: 20, since: 'manga-chapter:30' };
+    const bounty = item({ subject: { property: 'bounty' }, kind: 'new_value', proposed: 20 });
+    const writes = applyPlan(planOf([change(bounty, { level: 'applied', entry })]), {
+      universe: 'one-piece',
+      registry,
+      entity: (id) => files.get(id),
+      queue: () => undefined,
+      refusal: () => null,
+    }, 'fandom-en');
+    const before = await Bun.file(path).json();
+    before.properties.bounty.push(entry);
+    expect(writes.files.get(ENTITY)).toBe(`${JSON.stringify(before, null, 2)}\n`);
+  });
+
   it('queues the rest, touches no entity, and keeps the page behind', () => {
     const writes = apply(planOf([change(item())]));
     expect([...writes.files.keys()]).toEqual([QUEUE]);
@@ -125,6 +145,11 @@ describe('applyPlan', () => {
     expect(writes.files.size).toBe(0);
     expect(writes.held).toHaveLength(1);
     expect(revision(writes)).toBe(10);
+  });
+
+  it('never removes an item another tool queued from the same source', () => {
+    const merge = item({ subject: { entity: true }, kind: 'merge', proposed: 'character:other' });
+    expect(apply(planOf([]), [merge]).files.size).toBe(0);
   });
 
   it('keeps one item a subject, the flagged one, and says what waits', () => {
@@ -183,11 +208,20 @@ describe('applyPlan', () => {
 });
 
 describe('the stop and the text', () => {
+  const none = (): undefined => undefined;
+
   it('refuses a run that would move more than 5 % of the pages', () => {
     const many = (n: number): SyncPlan =>
       planOf(Array.from({ length: n }, (_, i) => change(item(), { entity: `character:c${i}` })));
-    expect(tooMuch(many(5), 100)).toBeNull();
-    expect(tooMuch(many(6), 100)).toContain('Nothing was written');
+    expect(tooMuch(many(5), 100, none)).toBeNull();
+    expect(tooMuch(many(6), 100, none)).toContain('Nothing was written');
+    // What waits already is no news, and must not lock the sync.
+    const waiting = (id: string): QueueFile => ({ entity: EntityId.parse(id), items: [item()] });
+    expect(tooMuch(many(6), 100, waiting)).toBeNull();
+    // A broken detector finds no infobox anywhere, before or after.
+    const blind = planOf([]);
+    const counts = { ...blind.counts, pages_without_infobox: 6 };
+    expect(tooMuch({ ...blind, counts }, 100, none)).toContain('Nothing was written');
   });
 
   it("keeps the wiki's words inside the code block", () => {

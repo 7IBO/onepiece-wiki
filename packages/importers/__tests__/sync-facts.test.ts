@@ -97,6 +97,15 @@ describe('compareFacts: only what the page itself changed', () => {
     expect(change).toMatchObject({ how: 'changed', locale: 'ja' });
   });
 
+  it('sees it under a name whose English text we corrected', () => {
+    const changes = compareFacts(
+      named('Nami', 'なみ'),
+      named('Nami', 'ナミ'),
+      named('Nami the Cat Burglar', 'なみ'),
+    );
+    expect(changes).toMatchObject([{ how: 'changed', locale: 'ja' }]);
+  });
+
   it('sees a link that came and one that left', () => {
     const link = (target: string): FactGroups =>
       character({}, [{ type: 'member-of', target }] as unknown as DecidableEntity['relations']);

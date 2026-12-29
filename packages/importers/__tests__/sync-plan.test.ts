@@ -176,6 +176,12 @@ describe('planSync', () => {
       scope: 'behind',
     });
     expect(same.counts.pages_followed).toBe(0);
+    const never = await plan({ pages: { Kuro: [[10, kuro(NEW)]] }, changed: [] }, {
+      scope: 'behind',
+      neverImported: true,
+    });
+    expect(never.changes.map((c) => c.level)).not.toContain('applied');
+    expect(never.changes.map((c) => c.item.proposed)).toContain(20_000_000);
     // Its box moved, and the ledger has no revision for a template.
     const box = await plan({
       pages: {

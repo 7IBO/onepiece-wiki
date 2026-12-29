@@ -79,7 +79,7 @@ publication, a spend, a bulk deletion), still waits.
   `docs/VISION.md`. UI in French and English (`web_locale` cookie); slugs
   and URLs in English.
 - **Jobs**: the Fandom pipeline, `docs/FANDOM_SYNC.md` and the
-  `fandom-*.yml` workflows, started by hand.
+  `fandom-*.yml` and `data-sync.yml` workflows, started by hand.
 - **Docs**: `docs/STATE.md` is read first by each thread; decisions are
   ADRs in `docs/DECISIONS.md`.
 

@@ -443,21 +443,31 @@ comes back by itself. `--behind` does the same reading and writes nothing.
   `check:review` would refuse (a source we do not hold), is listed as not
   written and comes back at the next run.
 - A run writes nothing when Fandom refuses it, or when more than 5 % of
-  the pages we follow would change or could not be judged.
+  the pages we follow would change or could not be judged. What already
+  waits in the queue does not count.
+- A page never imported (12 on 2026-12-29, the main characters among them)
+  is compared with nothing, so all it says that we lack is proposed.
 - A unit still to come is only named in the pull request: the queue is
   made of files beside an entity, and it has none yet.
 
 `.github/workflows/data-sync.yml` runs it, by hand only, from `main`. It
-checks the data, replaces the branch `data-sync` and opens or updates its
+checks the data, replaces the branch `import/data-sync` and opens or updates its
 one draft pull request, in the dashboard's queue (`via-dashboard`,
-`import`). It stops if the branch holds someone else's commit. A pull
-request GitHub Actions opens starts no CI: marking it ready does, and it
-goes back to draft before another run, whose push would start none.
+`import`), or closes it when Fandom took everything back. It stops if the
+branch holds someone else's commit: merge the pull request, or close it
+and delete the branch. Each run puts the pull request back to draft,
+because a push of GitHub Actions starts no CI: marking it ready does.
+
+GitHub Actions may open a pull request only if the repository allows it
+(Settings, Actions, General, « Allow GitHub Actions to create and approve
+pull requests ») or if the secret `IMPORT_PR_TOKEN` exists. Without
+either, the run pushes the branch, fails and gives the link to open it.
 
 Known limits: an edit of a « Tabs Top » template older than the feed (90
 days) is not seen; an episode has no stored date, so its age is told by
 its rank; a text corrected in one language has no decision of its own to
-reject it yet.
+reject it yet, and one the page removed is not reported; a rename waits
+until the page's title is changed by hand in `fandom-pages.json`.
 
 ## `fandom:updates`
 

@@ -7,7 +7,7 @@
  * reading whatever it found; 1 on a bad flag, an unreachable wiki, a
  * malformed file or too many changes at once, with nothing written.
  */
-import { type DecidableEntity, EntityId } from '@onepiece-wiki/schemas';
+import { EntityId, type QueueFile } from '@onepiece-wiki/schemas';
 import { join } from 'node:path';
 import { loadCorpusOrExit } from '../../../schema-engine/src/cli/load-corpus.ts';
 import { REPO_ROOT, UNIVERSES_DIR } from '../../../schema-engine/src/paths.ts';
@@ -18,7 +18,7 @@ import { buildTitleIndex, type FandomRegistry } from '../fandom/registry.ts';
 import { loadVocabularyIndexes } from '../fandom/vocabulary.ts';
 import { applyPlan, tooMuch } from '../sync/apply.ts';
 import { parseSyncArgs, type SyncArgs } from '../sync/args.ts';
-import { corpusOnDisk } from '../sync/corpus.ts';
+import { corpusOnDisk, entityFiles } from '../sync/corpus.ts';
 import { planSync } from '../sync/plan.ts';
 import { SyncRules } from '../sync/rules.ts';
 import { renderPlan, renderPullRequest } from '../sync/summary.ts';
@@ -63,21 +63,24 @@ async function run(args: SyncArgs, now: Date): Promise<void> {
   process.stdout.write(`\n${renderPlan(plan)}\n\nwrote ${join(out, 'data-sync.json')}\n`);
   if (!args.write) return;
 
-  const refused = tooMuch(plan, registry.pages.length);
+  const queue = (id: string): QueueFile | undefined => {
+    const file = review.files.queue.get(id);
+    return file === undefined ? undefined : { entity: file.entity, items: file.items };
+  };
+  const refused = tooMuch(plan, registry.pages.length, queue);
   if (refused !== null) throw new Error(refused);
+  const alone = plan.changes.filter((c) => c.level === 'applied').map((c) => c.entity);
+  const files = await entityFiles(entities, alone);
   const writes = applyPlan(plan, {
     universe: UNIVERSE,
     registry,
-    entity: (id) => entities.get(id)?.data as DecidableEntity | undefined,
-    queue: (id) => {
-      const file = review.files.queue.get(id);
-      return file === undefined ? undefined : { entity: file.entity, items: file.items };
-    },
+    entity: (id) => files.get(id),
+    queue,
     refusal: (id, item) => {
       const file = { entity: EntityId.parse(id), items: [item], path: id };
-      const queue = new Map([[id, file]]);
-      const files = { sources: review.files.sources, decisions: new Map(), queue };
-      return checkReviewFiles(files, entities, validated, UNIVERSE)
+      const alongside = new Map([[id, file]]);
+      const one = { sources: review.files.sources, decisions: new Map(), queue: alongside };
+      return checkReviewFiles(one, entities, validated, UNIVERSE)
         .find((f) => f.path === id)?.message ?? null;
     },
   }, SOURCE);

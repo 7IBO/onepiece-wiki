@@ -156,7 +156,9 @@ function textChanges(
   const out: FactChange[] = [];
   for (const after of live) {
     const was = base.find((b) => same(b, after));
-    const held = stored.find((s) => sameValue(s, after));
+    // Under its key too: a human may have corrected its English text here.
+    const held = stored.find((s) => sameValue(s, after))
+      ?? stored.find((s) => s.value === after.value);
     if (after.texts === undefined || was === undefined || held === undefined) continue;
     for (const locale of SOURCE_LOCALES) {
       const text = after.texts[locale];
