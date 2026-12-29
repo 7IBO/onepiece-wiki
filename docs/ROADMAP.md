@@ -5,7 +5,7 @@
 > redesign goes ahead of the remaining phases.
 >
 > 1. The whole public site on Next.js: done (ADR-141).
-> 2. Every entity type, the timeline and the graph: in progress.
+> 2. Every entity type, the timeline and the graph: done (29/12).
 > 3. The atelier, which replaces the dashboard.
 > 4. The migration of review statuses and link dates, the daily Fandom
 >    sync, then the full import.
