@@ -17,15 +17,13 @@
  * auto-detects the infobox, so a category run needs no kind.
  *
  * `check-updates` compares the live revisions of every ledger page
- * (data/import/fandom-pages.json) and lists the stale ones — the CI
- * sync workflow runs exactly this.
+ * (data/import/fandom-pages.json) and lists the stale ones.
  *
  * Any run that STAGES also writes the ledger back, so `--skip-known`
  * advances: chained bounded runs walk forward through a category
  * instead of re-fetching its first `limit` pages every time.
  *
- * NETWORK: needs egress to onepiece.fandom.com (blocked in cloud
- * Claude sandboxes; fine locally and on CI runners — ADR-079 §6).
+ * STOPPED since ADR-150: it exits 1 at once.
  */
 import { join } from 'node:path';
 import { REPO_ROOT } from '../../../schema-engine/src/paths.ts';
@@ -56,6 +54,7 @@ import { mapCrew } from '../fandom/crew.ts';
 import { mapDevilFruit } from '../fandom/devil-fruit.ts';
 import { mapEpisode } from '../fandom/episode.ts';
 import { mapIsland } from '../fandom/island.ts';
+import { stopLiveRead } from '../fandom/live-read.ts';
 import { mapOrganization } from '../fandom/organization.ts';
 import {
   buildTitleIndex,
@@ -202,6 +201,7 @@ async function buildMappers(): Promise<
   };
 }
 
+stopLiveRead();
 const args = process.argv.slice(2);
 /** Le rang injecte dans l'entite mappee, sans muter la sortie du mapper. */
 function withSagaNumber<T extends MapperEmit>(emit: T, sagaNumber: number): T {

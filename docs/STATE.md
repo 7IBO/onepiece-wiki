@@ -15,7 +15,21 @@ this file is the current status + the open threads.
 > consciemment, pas à les interdire. Casser + migrer le corpus d'un
 > coup est le mode normal.
 
-**Last updated**: 2026-12-29 (le site public en clair)
+**Last updated**: 2026-12-29 (Fandom lu dans sa copie officielle)
+
+## 2026-12-29 : Fandom lu dans sa copie officielle
+
+- Les conditions de Fandom interdisent les robots, API comprise : plus
+  aucune commande ne lit le site (ADR-150). Les workflows `fandom-*` et
+  `data-sync` s'arrêtent sur ce message ; le suivi quotidien ne sera donc
+  pas allumé.
+- `bun run fandom:dump` lit la copie officielle (29/08/2026) sans réseau
+  et liste ce qui nous manque : 1 970 personnages, dont 1 134 vus dans au
+  moins un chapitre. La page de 142 d'entre eux dit où leur nom est
+  donné. Le corpus n'a ni Law, ni Vivi, ni Doflamingo.
+- Reste à faire : importer ces fiches par lots, les plus présentes
+  d'abord, en datant à la main les noms que la page ne date pas ; passer
+  les autres imports à la copie, ou les retirer.
 
 ## 2026-12-29 : le site public en clair
 
@@ -32,9 +46,9 @@ this file is the current status + the open threads.
 - Le workflow `data-sync` remplace `fandom-sync` : lancé à la main, il lit
   toutes les pages en retard sur Fandom, applique ce qui peut l'être seul,
   met le reste dans `review-queue/` et tient une seule PR de données
-  (ADR-148). Il n'a pas encore tourné sur GitHub.
-- Reste à faire : l'allumer chaque jour, sur le mot de Thibault, et une
-  page de l'atelier pour répondre à la file.
+  (ADR-148). Il n'a jamais tourné sur GitHub, et ne tournera pas sous
+  cette forme (ADR-150, ci-dessus).
+- Reste à faire : une page de l'atelier pour répondre à la file.
 
 ## 2026-12-29 : le suivi de Fandom, à blanc
 

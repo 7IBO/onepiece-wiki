@@ -1,9 +1,7 @@
 /**
  * MediaWiki content-API client for onepiece.fandom.com (ADR-079).
  *
- * Plain page scraping is blocked by Fandom; the supported access path
- * is `api.php` (`action=parse` for wikitext, `action=query` for
- * metadata). This client:
+ * It asks the official copy of the wiki, never the site (ADR-150). It:
  *
  *  - builds the request URLs and parses the response envelopes,
  *  - takes an injectable `fetchImpl` so tests run on fixtures with
@@ -14,10 +12,12 @@
  *  - enforces a minimum delay between live requests (rate limiting).
  */
 
+import { LiveReadRefused, refuseLiveRead } from './live-read.ts';
+
 export type FandomClientOptions = {
   /** Wiki origin, default the One Piece wiki. */
   readonly baseUrl?: string;
-  /** Injectable fetch (tests pass a fixture-backed stub). */
+  /** What answers: the copy (`dump.ts`), or a test's fixture. */
   readonly fetchImpl?: typeof fetch;
   /** Directory for raw-response caching; omit to disable. */
   readonly cacheDir?: string;
@@ -88,7 +88,7 @@ export class FandomClient {
 
   constructor(options: FandomClientOptions = {}) {
     this.baseUrl = options.baseUrl ?? DEFAULT_BASE;
-    this.fetchImpl = options.fetchImpl ?? fetch;
+    this.fetchImpl = options.fetchImpl ?? refuseLiveRead;
     this.cacheDir = options.cacheDir;
     this.minDelayMs = options.minDelayMs ?? 1000;
   }
@@ -555,12 +555,11 @@ export class FandomClient {
   }
 
   /**
-   * Wrap a transport-level fetch failure (DNS, refused CONNECT, TLS…)
-   * into an actionable message: a network that does not allow
-   * onepiece.fandom.com refuses it at its proxy, and every CLI must fail
-   * FAST with a clear "Fandom unreachable" instead of a bare stack trace.
+   * Wrap a transport-level fetch failure (DNS, refused CONNECT, TLS)
+   * into a message that says what to do, not a bare stack trace.
    */
   private unreachableError(err: unknown): Error {
+    if (err instanceof LiveReadRefused) return err;
     const detail = err instanceof Error ? err.message : String(err);
     return new Error(
       `Fandom unreachable: ${detail}. Either Fandom refused the request, or this `

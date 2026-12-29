@@ -1458,7 +1458,7 @@ _Text and structured data_
 3. **Primary sources win** wherever they cover the ground: the works
    themselves, official databooks, api-onepiece, TMDB. Fandom is used
    as a _checklist of what exists_ in preference to a corpus of record.
-4. **Extraction stays non-substantial and polite**: the 1 req/s rate
+4. _(Replaced by ADR-150.)_ **Extraction stays non-substantial and polite**: the 1 req/s rate
    limit in `FandomClient` is a licensing control, not just courtesy;
    crawls are bounded and resumable; we never mirror or republish a
    Fandom dump as-is.
@@ -8940,7 +8940,8 @@ is Thibault's to add (`IMAGES.md`).
 
 ## ADR-147: Fandom is followed by its own edits, and applied alone only to add
 
-**Date**: 2026-12-29 (settled by Claude, Thibault can reopen it)
+**Date**: 2026-12-29 (settled by Claude, Thibault can reopen it; its
+reading of the API is stopped by ADR-150)
 
 **Context**: The daily sync has to tell what changed on Fandom without
 undoing human corrections, and decide what needs nobody. Comparing the
@@ -8971,7 +8972,8 @@ revision Fandom hides is said and not judged.
 
 ## ADR-148: The sync writes from `main` each time, and a page waits for its answers
 
-**Date**: 2026-12-29 (settled by Claude, Thibault can reopen it)
+**Date**: 2026-12-29 (settled by Claude, Thibault can reopen it; its
+reading of the API is stopped by ADR-150)
 
 **Context**: `data-sync` has to write what it sorted (ADR-147) without
 losing a change: a run can fail, its pull request can stay open for
@@ -9037,6 +9039,64 @@ Titles are in Gabarito, text in Figtree (SIL OFL). Lists of the story's
 pages can be sorted by presence, arrival or name; presence counts the
 chapters up to the reader's position, never the whole story, and is not
 offered to a reader without one.
+
+## ADR-150: Fandom is read from its official copy, never by a robot
+
+**Date**: 2026-12-29 (settled by Claude, Thibault can reopen it)
+
+**Context**: Fandom's terms of 14/10/2025 forbid « any robot, spider,
+scraper or other automated means » on its services without written
+permission ([A] read in an archived copy: the live page refused the
+reading). Every importer since ADR-079 read `api.php`, at one request a
+second, which ADR-107 rule 4 took for enough. The corpus holds 460 of the
+wiki's 2,430 characters, and Thibault wants all of it (29/12). Fandom
+also publishes each wiki as one export file, on its public storage; the
+last one of this wiki dates from 29/08/2026.
+
+**Options**:
+
+- A: keep reading the API, slowly.
+- B: write to Fandom for permission.
+- C: read the official export file, and close the API in the code.
+- D: import from onepieceapi.com, which has 1,535 characters.
+
+**Choice**: C.
+
+**Rationale**: A breaks a contract knowingly. B is ruled out by Thibault,
+who expects no answer. D is a comparison source (ADR-140), and it gives
+true names at the first appearance. C is the file each wiki links for its
+readers on its « Special:Statistics » page ([B]: Archive Team's page on
+Fandom, read 29/12), under CC BY-SA 3.0, and holds the text of every
+page. One person fetching one offered file is not a robot walking the
+site; the terms do not name these files, so that reading is ours. The
+copy lacks what the wiki computes: the rendered pages that gave a chapter
+its volume and its date (ADR-119, ADR-120).
+
+**Consequences**:
+
+- `FandomClient` sends nothing unless it is given what answers it, and
+  `ui-research` refuses Fandom's addresses. The `fandom-*` and `data-sync`
+  workflows, `fandom:analyze`, `fandom:updates` and `import:fandom` stop
+  with an error until each is moved to the copy or removed. The daily
+  sync of ADR-147 and ADR-148 is not turned on; its sorting still holds
+  between two copies.
+- Rule 4 of ADR-107 is replaced: the copy may be read whole, and still
+  never enters the repository nor is republished. Rules 1, 2 and 5 hold:
+  facts only, no sentence, the source credited.
+- The database right: directive 96/9 gives it to makers who are nationals
+  or residents of a member state, or companies formed and established
+  there (art. 11, [A] on legislation.gov.uk). Fandom is an American
+  company ([C]), so it should not hold it. CC BY-SA 3.0 is not what allows
+  the extraction: 4.0 is the first version to address that right
+  ([A], Creative Commons wiki). Remaining risk: a European maker behind
+  part of the wiki, or a judge who sees the choice of pages otherwise.
+- Only articles and templates are kept, without their links to members.
+  Editors' names, user pages and discussions never leave the file, which
+  is deleted after use.
+- A name is dated only where a reference of the page gives it
+  (`name-reveal.ts`); a presentation or part of the name is a hint, and
+  the others wait for a human.
+- The wiki follows Fandom at the pace of its copies, not every day.
 
 ## Template for new entries
 

@@ -40,6 +40,7 @@ import {
   EPISODE_INFOBOX_NAMES,
 } from './episode.ts';
 import { describeShape, type FieldShape, profileField } from './field-shape.ts';
+import { isUnreachable } from './live-read.ts';
 import {
   ORGANIZATION_HANDLED_PARAMS,
   ORGANIZATION_IGNORED_PARAMS,
@@ -394,8 +395,7 @@ export async function analyzeWiki(
     try {
       transcluders = await client.embeddedIn(template);
     } catch (err) {
-      // A transport failure must still fail FAST — only rethrow those.
-      if (err instanceof Error && err.message.startsWith('Fandom unreachable')) throw err;
+      if (isUnreachable(err)) throw err;
       log(`embeddedin "${template}" failed: ${err instanceof Error ? err.message : String(err)}`);
       continue;
     }
@@ -408,7 +408,7 @@ export async function analyzeWiki(
       try {
         wikitext = (await client.fetchParse(title)).wikitext;
       } catch (err) {
-        if (err instanceof Error && err.message.startsWith('Fandom unreachable')) throw err;
+        if (isUnreachable(err)) throw err;
         log(`sample "${title}" failed: ${err instanceof Error ? err.message : String(err)}`);
         continue;
       }

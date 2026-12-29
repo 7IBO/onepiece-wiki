@@ -6,7 +6,7 @@
 # dashboard's admin moderation queue (list, in-app diff, Approve /
 # Reject). Nothing merges without a human.
 #
-# CI runners have normal egress — no sandbox allowlist needed.
+# STOPPED since ADR-150: Fandom's terms forbid robots, so the run fails.
 name: fandom-import
 on:
   workflow_dispatch:

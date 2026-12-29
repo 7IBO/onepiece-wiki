@@ -66,6 +66,10 @@ apps/dashboard/.dev-session-secret
 # lives in data/import/; raw wikitext is NEVER committed.
 .cache/
 
+# The official copy of the wiki, never committed nor republished (ADR-150)
+*_pages_current.xml*
+*_pages_full.xml*
+
 # Canevas de design assemblé (payload de ~2,5 Mo régénéré à la demande
 # depuis design/*.dc.html + design/canvas.json — cf. design/README.md).
 /design/*-directions.html
