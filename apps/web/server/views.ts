@@ -714,8 +714,6 @@ function originalName(row: EntityRow, shown: string, locale: Locale): OriginalNa
  *    `translations`, exactly as before;
  * 2. the entity HAS names but the reader has reached none of them:
  *    degrade to the slug. Reaching for the raw key here is the leak.
- *
- * A volume's title waits for its last chapter (`isTitleOpen`).
  */
 export function resolveEntityName(
   row: EntityRow,
