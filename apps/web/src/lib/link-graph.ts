@@ -7,6 +7,7 @@
  * even number, the others down each side, so no two names ever overlap.
  */
 import type { EntityChip } from '../../server/views';
+import { type Box, boxSize, FRAME, type Point, route } from './link-route';
 import type { PageLinkGroup } from './page-links';
 
 /** Two neighbours linked to each other. */
@@ -47,8 +48,9 @@ const LAST_ROW = 92;
 const ROUND = 12;
 /** From a name's edge to where its line ends, under the name. */
 const REACH = 6;
-
-type Point = { readonly x: number; readonly y: number; };
+/** The widest a name goes, in pixels: down a side or in the middle, then alone on its row. */
+const NARROW = 168;
+const WIDE = 264;
 
 /** The pages around this one, each once, with the relations that lead there. */
 export function neighboursOf(
@@ -78,30 +80,34 @@ function place(index: number, count: number): Pick<GraphNode, 'side' | 'y' | 'in
   return { side: right ? 'right' : 'left', y, inset: ROUND * bend * bend };
 }
 
-function anchor(node: GraphNode): Point {
-  if (node.side === 'left') return { x: node.inset + REACH, y: node.y };
-  if (node.side === 'right') return { x: 100 - node.inset - REACH, y: node.y };
-  return { x: 50, y: node.y };
+/** A name's box in the narrowest frame, in pixels. */
+function boxOf(
+  node: Pick<GraphNode, 'label' | 'side' | 'y' | 'inset'> & { readonly name: string; },
+  height: number,
+): Box {
+  const { side, name, label } = node;
+  const size = boxSize(name, label, side === 'top' || side === 'bottom' ? WIDE : NARROW);
+  const inset = node.inset / 100 * FRAME;
+  const middle = node.y / 100 * height;
+  const left = side === 'left'
+    ? inset
+    : side === 'right'
+    ? FRAME - inset - size.width
+    : (FRAME - size.width) / 2;
+  return {
+    left,
+    right: left + size.width,
+    top: middle - size.height / 2,
+    bottom: middle + size.height / 2,
+  };
 }
 
-const figure = (n: number): string => String(Math.round(n * 10) / 10);
-
-/**
- * The line between two neighbours, bent clear of the names: outwards
- * between two that stand side by side on the ring, inwards past the
- * names between two others, and around the middle when it would cross it.
- */
-function chord(a: Point, b: Point, adjacent: boolean): string {
-  const middle = { x: (a.x + b.x) / 2 - 50, y: (a.y + b.y) / 2 - 50 };
-  const length = Math.hypot(b.x - a.x, b.y - a.y);
-  const across = Math.hypot(middle.x, middle.y) < 12;
-  const bend = adjacent
-    ? { x: middle.x * 1.35, y: middle.y * 1.35 }
-    : across
-    ? { x: (a.y - b.y) / length * 60, y: (b.x - a.x) / length * 60 }
-    : { x: middle.x * 0.15, y: middle.y * 0.8 };
-  const control = `${figure(50 + bend.x)} ${figure(50 + bend.y)}`;
-  return `M${figure(a.x)} ${figure(a.y)}Q${control} ${figure(b.x)} ${figure(b.y)}`;
+/** Where a line ends, under the name: close to its side, which holds in a wider frame too. */
+function anchor(node: GraphNode, height: number): Point {
+  const y = node.y / 100 * height;
+  if (node.side === 'left') return { x: (node.inset + REACH) / 100 * FRAME, y };
+  if (node.side === 'right') return { x: (100 - node.inset - REACH) / 100 * FRAME, y };
+  return { x: FRAME / 2, y };
 }
 
 /**
@@ -111,6 +117,7 @@ function chord(a: Point, b: Point, adjacent: boolean): string {
 export function buildLinkGraph(
   groups: readonly PageLinkGroup[],
   links: readonly NeighbourLink[],
+  name: string,
 ): LinkGraph | null {
   const all = neighboursOf(groups);
   if (all.length < GRAPH_MIN) return null;
@@ -119,7 +126,24 @@ export function buildLinkGraph(
     ...entry,
     ...place(index, shown.length),
   }));
-  const at = new Map(nodes.map((node, index) => [node.target.id, { index, ...anchor(node) }]));
+  const height = Math.max(300, 120 + (Math.floor(shown.length / 2) + 1) * 60);
+  const boxes = nodes.map((node) => boxOf({ ...node, name: node.target.name }, height));
+  const centre = boxOf({ name, label: '', side: 'left', y: 50, inset: 0 }, height);
+  const shift = (FRAME - centre.right) / 2;
+  const me: Box = { ...centre, left: shift, right: shift + centre.right };
+  const at = new Map(nodes.map((node, index) => [node.target.id, index]));
+  const line = (from: number | null, to: number): string => {
+    const ends = [from === null ? me : boxes[from], boxes[to]].filter((box) => box !== undefined);
+    const start = from === null ? undefined : nodes[from];
+    const end = nodes[to];
+    return route(
+      start === undefined ? { x: FRAME / 2, y: height / 2 } : anchor(start, height),
+      end === undefined ? { x: FRAME / 2, y: height / 2 } : anchor(end, height),
+      height,
+      ends,
+      [me, ...boxes].filter((box) => !ends.includes(box)),
+    );
+  };
   const pairs = new Set<string>();
   const between: NeighbourLink[] = [];
   const chords: string[] = [];
@@ -131,18 +155,14 @@ export function buildLinkGraph(
     between.push(link);
     if (pairs.has(pair)) continue;
     pairs.add(pair);
-    const apart = Math.abs(a.index - b.index);
-    chords.push(chord(a, b, apart === 1 || apart === nodes.length - 1));
+    chords.push(line(a, b));
   }
   if (groups.length < 2 && chords.length === 0) return null;
   return {
     nodes,
     left: all.length - shown.length,
-    height: Math.max(300, 120 + (Math.floor(shown.length / 2) + 1) * 60),
-    spokes: nodes.map((node) => {
-      const { x, y } = anchor(node);
-      return `M50 50L${figure(x)} ${figure(y)}`;
-    }),
+    height,
+    spokes: nodes.map((_, index) => line(null, index)),
     chords,
     between,
   };

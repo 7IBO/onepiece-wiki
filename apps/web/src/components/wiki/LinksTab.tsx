@@ -69,8 +69,7 @@ function LinkMap({ graph, view, locale }: {
           </Link>
         ))}
       </div>
-      <p className='note'>{notes.join(' ')}</p>
-      <Between graph={graph} locale={locale} />
+      <p className='note' aria-hidden='true'>{notes.join(' ')}</p>
     </div>
   );
 }
@@ -90,7 +89,11 @@ function Between({ graph, locale }: {
       <ul>
         {graph.between.map((link) => (
           <li key={`${link.from} ${link.label} ${link.to}`}>
-            {`${names.get(link.from)?.name}, ${link.label} ${names.get(link.to)?.name}`}
+            {tf(locale, 'graphPair', {
+              from: names.get(link.from)?.name ?? '',
+              label: link.label.toLocaleLowerCase(locale),
+              to: names.get(link.to)?.name ?? '',
+            })}
           </li>
         ))}
       </ul>
@@ -130,14 +133,18 @@ export function LinksTab({ view, locale, cursor }: {
   readonly locale: Locale;
   readonly cursor: ProgressCursor;
 }): ReactElement {
-  const groups = pageLinks(view);
+  // Both ways of a family link read as one group, so its title takes no side.
+  const groups = pageLinks(view).map((group) =>
+    group.key === 'family-of' ? { ...group, label: t(locale, 'linkFamily') } : group
+  );
   const ids = neighboursOf(groups).slice(0, GRAPH_MAX).map((entry) => entry.target.id);
-  const graph = buildLinkGraph(groups, linksAmong(ids, locale, cursor));
+  const graph = buildLinkGraph(groups, linksAmong(ids, locale, cursor), view.name);
   return (
     <div className='lbox'>
       <div className={graph === null ? undefined : 'lay'}>
         {graph === null ? null : <LinkMap graph={graph} view={view} locale={locale} />}
         <Groups groups={groups} locale={locale} />
+        {graph === null ? null : <Between graph={graph} locale={locale} />}
       </div>
     </div>
   );

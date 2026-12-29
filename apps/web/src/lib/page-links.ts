@@ -56,7 +56,8 @@ function overviewGroups(view: EntityView): PageLinkGroup[] {
         target: crew.crew,
         image: null,
         detail: [crew.role, crew.rank].filter((part) => part !== null).join(' · ') || null,
-        since: crew.since,
+        // The dates of the crews are an import's default, not yet checked.
+        since: null,
       };
       const known = groups[0];
       if (known === undefined) groups.push({ key: 'member-of', label: crew.label, items: [item] });

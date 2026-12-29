@@ -322,7 +322,9 @@ the list is whole. It does not exist when the overview shows them all. The two
 directions of a mutual relation (family, ally, friend, rival, enemy) are
 one group, and « holds » is left out for the fruit « ate » already
 names. A link's qualifiers are not shown when nothing dates them (« sworn
-brother », « killed »): they can tell more than the link does. A crew's
+brother », « killed »): they can tell more than the link does. The role
+and the rank in a crew are, as the overview already shows them; the date
+of joining is not, until the import's default dates are checked. A crew's
 members and a fruit's users keep their own tab.
 
 Beside the list, a map draws the page and its first twelve neighbours,
@@ -332,6 +334,9 @@ list: three neighbours at least, and either two relations or one link
 between neighbours. On 29/12 that is 8 pages; the imports of links will
 bring the others. Both ends of a dashed link are gated like any link
 (`linksAmong`). A phone gets the list alone.
+Each line is bent clear of the names it does not join
+(`src/lib/link-route.ts`); in a frame full of names on two lines, some
+pairs have no clear way and keep the least bad.
 
 **The box** (`server/facts.ts`, settled on 27/12, Thibault can reopen
 it): beside the page's own values, rows read off its links. A numbered

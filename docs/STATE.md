@@ -30,7 +30,13 @@ this file is the current status + the open threads.
   et non sur le trait, où douze mots se chevauchaient ; pas de portrait ni
   de caractère japonais (images coupées). « Frère juré » n'est pas écrit :
   rien ne date cette précision, qui se sait au ch. 585.
-- À corriger à l'import : le nom « Bacura (VIZ, Funimation), ».
+  Pas de panneau derrière la carte, et le centre est plein et non cerclé.
+- À corriger à l'import : le nom « Bacura (VIZ, Funimation), » ; la date
+  d'entrée de Cabaji dans ses trois groupes (ch. 1058, valeur par défaut,
+  alors qu'il paraît au ch. 9), donc aucune date d'équipage n'est montrée ;
+  les trois liens de famille, sans date : Ace et Sabo se lisent liés dès le
+  ch. 583, la planche dit 585. Avant d'importer des liens faux ou finis, la
+  carte devra lire leur statut et leur fin.
 
 ## 2026-12-27 : la page Chronologie (étape 2, sixième PR)
 
