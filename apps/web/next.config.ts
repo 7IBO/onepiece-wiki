@@ -8,6 +8,7 @@
  */
 import type { NextConfig } from 'next';
 import { resolve } from 'node:path';
+import { SECURITY_HEADERS } from './src/lib/security-headers.ts';
 
 const repoRoot = resolve(import.meta.dirname, '..', '..');
 
@@ -32,7 +33,13 @@ const config: NextConfig = {
   ],
   poweredByHeader: false,
   typedRoutes: false,
-  headers: async () => [{ source: '/:path*', headers: preLaunchHeaders }],
+  headers: async () => [{
+    source: '/:path*',
+    headers: [
+      ...Object.entries(SECURITY_HEADERS).map(([key, value]) => ({ key, value })),
+      ...preLaunchHeaders,
+    ],
+  }],
   // Addresses of the first version of the site: old links and bookmarks
   // keep working. A permanent redirect keeps its query string (`?scope=`).
   redirects: async () => [

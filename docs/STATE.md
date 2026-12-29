@@ -17,6 +17,13 @@ this file is the current status + the open threads.
 
 **Last updated**: 2026-12-29 (actions GitHub épinglées)
 
+## 2026-12-29 : les en-têtes de sécurité et les robots
+
+- Le site et le dashboard envoient les mêmes en-têtes de sécurité sur
+  chaque réponse (`DEPLOYMENT.md`, §5).
+- `robots.txt` du site ralentit les robots d'IA et refuse les outils SEO.
+  L'indexation reste fermée jusqu'au lancement.
+
 ## 2026-12-29 : l'installation figée sur Vercel
 
 - Les deux projets Vercel installent avec le Bun du dépôt (1.3.6) et le

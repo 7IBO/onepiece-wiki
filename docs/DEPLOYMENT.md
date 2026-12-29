@@ -174,7 +174,8 @@ Pas de `sitemap.xml` sur le site : tant que `SITEMAP_OPENING.start`
 (`apps/web/server/sitemap.ts`) vaut `null`, l'adresse répond 404 et
 `robots.txt` ne nomme aucun sitemap.
 
-Le jour du lancement : retirer la `routeRules` du site, donner à
+Le jour du lancement : retirer le `noindex` de `next.config.ts` (les
+en-têtes de sécurité y restent), donner à
 `SITEMAP_OPENING.start` la date du jour (les fiches s'ouvrent alors par
 paliers, `docs/SEO.md`), ajouter la propriété Search Console et y
 envoyer le sitemap.
@@ -183,14 +184,27 @@ Vérifier après chaque déploiement :
 `curl -sI https://onepiece.wiki/ | grep -i x-robots` et
 `curl -s https://onepiece.wiki/robots.txt`.
 
+### En-têtes de sécurité
+
+Les deux applications envoient les mêmes sur chaque réponse : pas de
+devinette du type de fichier, pas de cadre, caméra, micro et position
+fermés, l'adresse d'origine seule vers un autre site, et une politique de
+contenu réduite à `object-src`, `base-uri` et `frame-ancestors`. Elle ne
+limite pas les scripts : Next et TanStack Start écrivent les leurs dans la
+page. La liste est dans `security-headers.ts` de chaque application, et
+un test compare les deux. HSTS vient de Vercel. Seule exception, lue sur
+l'aperçu du 29/12 : les fichiers `/assets/` du dashboard n'ont que leur
+règle de cache, que nitro écrit avant la nôtre.
+
 ### Journal SEO
 
 Une ligne par variable changée, avec la date et la valeur avant et après.
 
-| Date  | Variable                  | Avant                   | Après                           |
-| ----- | ------------------------- | ----------------------- | ------------------------------- |
-| 10/12 | Indexation (deux projets) | ouverte, robots.txt 500 | `noindex, nofollow`, robots 200 |
-| 13/12 | robots.txt du dashboard   | `Allow: /`              | `Disallow: /`                   |
+| Date  | Variable                  | Avant                   | Après                                    |
+| ----- | ------------------------- | ----------------------- | ---------------------------------------- |
+| 10/12 | Indexation (deux projets) | ouverte, robots.txt 500 | `noindex, nofollow`, robots 200          |
+| 13/12 | robots.txt du dashboard   | `Allow: /`              | `Disallow: /`                            |
+| 29/12 | robots.txt du site        | un seul groupe          | robots d'IA ralentis, outils SEO refusés |
 
 ## 6. Contrainte de fond à garder en tête
 
