@@ -1,0 +1,49 @@
+{
+  "id": "character:dosun",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "dosun",
+  "canonical_name_key": "character.dosun.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.dosun.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:616"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:616"
+      }
+    ],
+    "age": [
+      {
+        "value": 30,
+        "source": "databook-card:0726"
+      }
+    ],
+    "height": [
+      {
+        "value": 418,
+        "source": "databook-card:0726"
+      }
+    ],
+    "birthday": {
+      "value": "10-09"
+    },
+    "blood_type": {
+      "value": "S"
+    }
+  },
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "crew:new-fish-man-pirates",
+      "qualifiers": {
+        "since": "manga-chapter:616"
+      }
+    }
+  ]
+}

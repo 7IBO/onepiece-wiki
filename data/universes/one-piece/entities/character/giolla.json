@@ -1,0 +1,56 @@
+{
+  "id": "character:giolla",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "giolla",
+  "canonical_name_key": "character.giolla.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.giolla.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:714"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:714"
+      }
+    ],
+    "age": [
+      {
+        "value": 61,
+        "source": "sbs:volume-75"
+      }
+    ],
+    "height": [
+      {
+        "value": 221,
+        "source": "databook-card:0885"
+      }
+    ],
+    "birthday": {
+      "value": "01-25"
+    },
+    "blood_type": {
+      "value": "S"
+    }
+  },
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "crew:donquixote-pirates",
+      "qualifiers": {
+        "since": "manga-chapter:714"
+      }
+    },
+    {
+      "type": "ate-fruit",
+      "target": "devil-fruit:ato-ato-no-mi",
+      "qualifiers": {
+        "since": "manga-chapter:718"
+      }
+    }
+  ]
+}

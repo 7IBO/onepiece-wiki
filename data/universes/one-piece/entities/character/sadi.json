@@ -1,0 +1,35 @@
+{
+  "id": "character:sadi",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "sadi",
+  "canonical_name_key": "character.sadi.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.sadi.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:531"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:531"
+      }
+    ],
+    "height": [
+      {
+        "value": 183,
+        "source": "databook-card:0582"
+      }
+    ],
+    "birthday": {
+      "value": "03-05"
+    },
+    "blood_type": {
+      "value": "S"
+    }
+  },
+  "relations": []
+}

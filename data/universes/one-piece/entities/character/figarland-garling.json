@@ -1,0 +1,53 @@
+{
+  "id": "character:figarland-garling",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "figarland-garling",
+  "canonical_name_key": "character.figarland-garling.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.figarland-garling.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:1086"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:1086"
+      }
+    ]
+  },
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "organization:five-elders",
+      "qualifiers": {
+        "since": "manga-chapter:1125"
+      }
+    },
+    {
+      "type": "member-of",
+      "target": "organization:knights-of-god",
+      "qualifiers": {
+        "since": "manga-chapter:1086",
+        "until": "manga-chapter:1125"
+      }
+    },
+    {
+      "type": "member-of",
+      "target": "organization:world-nobles",
+      "qualifiers": {
+        "since": "manga-chapter:1086"
+      }
+    },
+    {
+      "type": "member-of",
+      "target": "organization:figarland-family",
+      "qualifiers": {
+        "since": "manga-chapter:1138"
+      }
+    }
+  ]
+}

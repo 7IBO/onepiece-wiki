@@ -1,0 +1,31 @@
+{
+  "id": "character:mckinley",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "mckinley",
+  "canonical_name_key": "character.mckinley.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.mckinley.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:241"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:241"
+      }
+    ]
+  },
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "organization:white-berets",
+      "qualifiers": {
+        "since": "manga-chapter:241"
+      }
+    }
+  ]
+}

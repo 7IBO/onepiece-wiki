@@ -32,7 +32,8 @@
     "age": [
       {
         "value": 77,
-        "source": "manga-chapter:1183"
+        "source": "manga-chapter:1183",
+        "since": "manga-chapter:1183"
       }
     ]
   },

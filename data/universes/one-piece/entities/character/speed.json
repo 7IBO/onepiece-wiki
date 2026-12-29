@@ -1,0 +1,50 @@
+{
+  "id": "character:speed",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "speed",
+  "canonical_name_key": "character.speed.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.speed.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:914"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:914"
+      }
+    ],
+    "age": [
+      {
+        "value": 24,
+        "source": "databook-card:1284"
+      }
+    ],
+    "height": [
+      {
+        "value": 298,
+        "source": "databook-card:1284"
+      }
+    ],
+    "birthday": {
+      "value": "12-11"
+    },
+    "blood_type": {
+      "value": "X"
+    }
+  },
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "crew:beasts-pirates",
+      "qualifiers": {
+        "since": "manga-chapter:914",
+        "until": "manga-chapter:919"
+      }
+    }
+  ]
+}

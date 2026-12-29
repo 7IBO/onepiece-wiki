@@ -1,0 +1,12 @@
+{
+  "id": "databook-card:1740",
+  "type": "databook-card",
+  "schema_version": 1,
+  "slug": "1740",
+  "properties": {
+    "card_number": {
+      "value": "1740"
+    }
+  },
+  "relations": []
+}

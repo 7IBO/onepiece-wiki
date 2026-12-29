@@ -21,7 +21,8 @@
     "age": [
       {
         "value": 20,
-        "source": "manga-chapter:1139"
+        "source": "manga-chapter:1139",
+        "since": "manga-chapter:1139"
       }
     ]
   },

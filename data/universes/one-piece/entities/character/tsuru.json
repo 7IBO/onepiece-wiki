@@ -1,0 +1,43 @@
+{
+  "id": "character:tsuru",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "tsuru",
+  "canonical_name_key": "character.tsuru.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.tsuru.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:234"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:234"
+      }
+    ],
+    "height": [
+      {
+        "value": 204,
+        "source": "databook-card:0262"
+      }
+    ],
+    "birthday": {
+      "value": "03-26"
+    },
+    "blood_type": {
+      "value": "X"
+    }
+  },
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "organization:marines",
+      "qualifiers": {
+        "since": "manga-chapter:234"
+      }
+    }
+  ]
+}

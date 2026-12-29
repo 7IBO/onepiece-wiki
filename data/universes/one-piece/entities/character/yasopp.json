@@ -1,0 +1,43 @@
+{
+  "id": "character:yasopp",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "yasopp",
+  "canonical_name_key": "character.yasopp.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.yasopp.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:25"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:25"
+      }
+    ],
+    "height": [
+      {
+        "value": 183,
+        "source": "databook-card:0019"
+      }
+    ],
+    "birthday": {
+      "value": "08-02"
+    },
+    "blood_type": {
+      "value": "S"
+    }
+  },
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "crew:red-hair-pirates",
+      "qualifiers": {
+        "since": "manga-chapter:25"
+      }
+    }
+  ]
+}

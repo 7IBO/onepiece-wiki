@@ -1,0 +1,69 @@
+{
+  "id": "character:coribou",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "coribou",
+  "canonical_name_key": "character.coribou.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.coribou.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:598"
+      }
+    ],
+    "epithet": [
+      {
+        "value_key": "character.coribou.epithet.blood-splatterer-coribou",
+        "since": "manga-chapter:600"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:598"
+      }
+    ],
+    "bounty": [
+      {
+        "value": 190000000,
+        "since": "manga-chapter:600"
+      }
+    ],
+    "age": [
+      {
+        "value": 29,
+        "source": "databook-card:0692"
+      }
+    ],
+    "height": [
+      {
+        "value": 250,
+        "source": "databook-card:0692"
+      }
+    ],
+    "birthday": {
+      "value": "05-02"
+    },
+    "blood_type": {
+      "value": "XF"
+    }
+  },
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "crew:caribou-pirates",
+      "qualifiers": {
+        "since": "manga-chapter:600"
+      }
+    },
+    {
+      "type": "member-of",
+      "target": "crew:fake-straw-hat-crew",
+      "qualifiers": {
+        "since": "manga-chapter:600",
+        "until": "manga-chapter:601"
+      }
+    }
+  ]
+}

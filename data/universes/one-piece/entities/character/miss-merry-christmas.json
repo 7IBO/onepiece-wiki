@@ -1,0 +1,51 @@
+{
+  "id": "character:miss-merry-christmas",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "miss-merry-christmas",
+  "canonical_name_key": "character.miss-merry-christmas.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.miss-merry-christmas.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:160"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:160"
+      }
+    ],
+    "height": [
+      {
+        "value": 156,
+        "source": "databook-card:0179"
+      }
+    ],
+    "birthday": {
+      "value": "12-25"
+    },
+    "blood_type": {
+      "value": "S"
+    }
+  },
+  "relations": [
+    {
+      "type": "ate-fruit",
+      "target": "devil-fruit:mogu-mogu-no-mi",
+      "qualifiers": {
+        "since": "manga-chapter:186"
+      }
+    },
+    {
+      "type": "member-of",
+      "target": "organization:baroque-works",
+      "qualifiers": {
+        "since": "manga-chapter:160",
+        "until": "manga-chapter:211"
+      }
+    }
+  ]
+}

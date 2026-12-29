@@ -1,0 +1,26 @@
+{
+  "id": "character:dirt-boss",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "dirt-boss",
+  "canonical_name_key": "character.dirt-boss.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.dirt-boss.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:326"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:326"
+      }
+    ],
+    "birthday": {
+      "value": "08-04"
+    }
+  },
+  "relations": []
+}

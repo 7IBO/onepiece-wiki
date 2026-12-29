@@ -1,0 +1,55 @@
+{
+  "id": "character:suleiman",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "suleiman",
+  "canonical_name_key": "character.suleiman.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.suleiman.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:704"
+      }
+    ],
+    "epithet": [
+      {
+        "value_key": "character.suleiman.epithet.suleiman-the-beheader",
+        "since": "manga-chapter:704"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:704"
+      }
+    ],
+    "age": [
+      {
+        "value": 40,
+        "source": "databook-card:0845"
+      }
+    ],
+    "height": [
+      {
+        "value": 240,
+        "source": "databook-card:0845"
+      }
+    ],
+    "birthday": {
+      "value": "01-30"
+    },
+    "blood_type": {
+      "value": "S"
+    }
+  },
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "crew:beautiful-pirates",
+      "qualifiers": {
+        "since": "manga-chapter:799"
+      }
+    }
+  ]
+}

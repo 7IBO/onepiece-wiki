@@ -1,0 +1,41 @@
+{
+  "id": "character:tsurujo",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "tsurujo",
+  "canonical_name_key": "character.tsurujo.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.tsurujo.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:914"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:914"
+      }
+    ],
+    "age": [
+      {
+        "value": 55,
+        "source": "databook-card:1266"
+      }
+    ],
+    "height": [
+      {
+        "value": 191,
+        "source": "databook-card:1266"
+      }
+    ],
+    "birthday": {
+      "value": "09-15"
+    },
+    "blood_type": {
+      "value": "F"
+    }
+  },
+  "relations": []
+}

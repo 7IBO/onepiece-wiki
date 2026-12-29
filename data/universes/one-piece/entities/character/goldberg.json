@@ -1,0 +1,63 @@
+{
+  "id": "character:goldberg",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "goldberg",
+  "canonical_name_key": "character.goldberg.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.goldberg.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:866"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:866"
+      }
+    ],
+    "age": [
+      {
+        "value": 63,
+        "since": "manga-chapter:866",
+        "source": "manga-chapter:866"
+      }
+    ],
+    "height": [
+      {
+        "value": 2100,
+        "source": "sbs:volume-112"
+      }
+    ],
+    "birthday": {
+      "value": "05-11"
+    }
+  },
+  "relations": [
+    {
+      "type": "resides-in",
+      "target": "location:elbaph",
+      "qualifiers": {
+        "since": "manga-chapter:866"
+      }
+    },
+    {
+      "type": "member-of",
+      "target": "crew:new-giant-warrior-pirates",
+      "qualifiers": {
+        "since": "manga-chapter:899"
+      }
+    },
+    {
+      "type": "member-of",
+      "target": "organization:buggy-s-delivery",
+      "qualifiers": {
+        "since": "manga-chapter:899",
+        "until": "manga-chapter:899",
+        "loyalty_status": "former_member"
+      }
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "id": "character:ninjin",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "ninjin",
+  "canonical_name_key": "character.ninjin.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.ninjin.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:23"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:23"
+      }
+    ],
+    "height": [
+      {
+        "value": 127,
+        "source": "databook-card:0059"
+      }
+    ],
+    "birthday": {
+      "value": "02-02"
+    },
+    "blood_type": {
+      "value": "X"
+    }
+  },
+  "relations": []
+}

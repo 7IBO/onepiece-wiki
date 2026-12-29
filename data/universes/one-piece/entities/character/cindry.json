@@ -1,0 +1,53 @@
+{
+  "id": "character:cindry",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "cindry",
+  "canonical_name_key": "character.cindry.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.cindry.name.cindry",
+        "name_type": "alias",
+        "since": "manga-chapter:446"
+      },
+      {
+        "value_key": "character.cindry.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:448"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:446"
+      },
+      {
+        "value": "dead",
+        "since": "manga-chapter:448"
+      }
+    ],
+    "height": [
+      {
+        "value": 188,
+        "source": "databook-card:0462"
+      }
+    ],
+    "birthday": {
+      "value": "05-04"
+    },
+    "blood_type": {
+      "value": "F"
+    }
+  },
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "crew:thriller-bark-pirates",
+      "qualifiers": {
+        "since": "manga-chapter:455",
+        "until": "manga-chapter:483"
+      }
+    }
+  ]
+}

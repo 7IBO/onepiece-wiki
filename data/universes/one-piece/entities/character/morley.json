@@ -1,0 +1,56 @@
+{
+  "id": "character:morley",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "morley",
+  "canonical_name_key": "character.morley.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.morley.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:904"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:904"
+      }
+    ],
+    "age": [
+      {
+        "value": 160,
+        "source": "sbs:volume-91"
+      }
+    ],
+    "height": [
+      {
+        "value": 1253,
+        "source": "databook-card:1186"
+      }
+    ],
+    "birthday": {
+      "value": "09-11"
+    },
+    "blood_type": {
+      "value": "F"
+    }
+  },
+  "relations": [
+    {
+      "type": "ate-fruit",
+      "target": "devil-fruit:oshi-oshi-no-mi",
+      "qualifiers": {
+        "since": "manga-chapter:904"
+      }
+    },
+    {
+      "type": "member-of",
+      "target": "organization:revolutionary-army",
+      "qualifiers": {
+        "since": "manga-chapter:904"
+      }
+    }
+  ]
+}

@@ -27,7 +27,8 @@
     "age": [
       {
         "value": 28,
-        "source": "manga-chapter:985"
+        "source": "manga-chapter:985",
+        "since": "manga-chapter:985"
       }
     ],
     "height": [

@@ -1,0 +1,29 @@
+{
+  "id": "character:tsunagoro",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "tsunagoro",
+  "canonical_name_key": "character.tsunagoro.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.tsunagoro.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:952"
+      }
+    ],
+    "epithet": [
+      {
+        "value_key": "character.tsunagoro.epithet.broken-hat-tsunagoro",
+        "since": "manga-chapter:952"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:952"
+      }
+    ]
+  },
+  "relations": []
+}

@@ -1,0 +1,44 @@
+{
+  "id": "character:shaka",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "shaka",
+  "canonical_name_key": "character.shaka.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.shaka.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:1062"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:1062"
+      },
+      {
+        "value": "presumed_dead",
+        "since": "manga-chapter:1077",
+        "epistemic_status": "believed_by_world"
+      },
+      {
+        "value": "alive",
+        "since": "manga-chapter:1125"
+      }
+    ],
+    "height": [
+      {
+        "value": 220,
+        "source": "databook-card:1713"
+      }
+    ],
+    "birthday": {
+      "value": "03-22"
+    },
+    "blood_type": {
+      "value": "S"
+    }
+  },
+  "relations": []
+}

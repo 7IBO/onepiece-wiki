@@ -1,0 +1,43 @@
+{
+  "id": "character:vista",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "vista",
+  "canonical_name_key": "character.vista.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.vista.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:561"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:561"
+      }
+    ],
+    "height": [
+      {
+        "value": 328,
+        "source": "databook-card:0606"
+      }
+    ],
+    "birthday": {
+      "value": "02-05"
+    },
+    "blood_type": {
+      "value": "X"
+    }
+  },
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "crew:whitebeard-pirates",
+      "qualifiers": {
+        "since": "manga-chapter:561"
+      }
+    }
+  ]
+}

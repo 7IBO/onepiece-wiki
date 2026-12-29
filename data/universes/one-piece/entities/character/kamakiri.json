@@ -1,0 +1,43 @@
+{
+  "id": "character:kamakiri",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "kamakiri",
+  "canonical_name_key": "character.kamakiri.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.kamakiri.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:253"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:253"
+      }
+    ],
+    "height": [
+      {
+        "value": 214,
+        "source": "databook-card:0293"
+      }
+    ],
+    "birthday": {
+      "value": "07-10"
+    },
+    "blood_type": {
+      "value": "F"
+    }
+  },
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "organization:god-s-guards",
+      "qualifiers": {
+        "since": "manga-chapter:648"
+      }
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "id": "character:duval",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "duval",
+  "canonical_name_key": "character.duval.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.duval.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:491"
+      }
+    ],
+    "epithet": [
+      {
+        "value_key": "character.duval.epithet.iron-mask-duval",
+        "since": "manga-chapter:492"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:491"
+      }
+    ],
+    "height": [
+      {
+        "value": 470,
+        "source": "databook-card:0496"
+      }
+    ],
+    "birthday": {
+      "value": "08-11"
+    },
+    "blood_type": {
+      "value": "S"
+    }
+  },
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "organization:flying-fish-riders",
+      "qualifiers": {
+        "since": "manga-chapter:492"
+      }
+    }
+  ]
+}

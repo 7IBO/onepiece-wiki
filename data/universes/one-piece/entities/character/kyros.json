@@ -21,7 +21,8 @@
     "age": [
       {
         "value": 44,
-        "source": "manga-chapter:742"
+        "source": "manga-chapter:742",
+        "since": "manga-chapter:742"
       }
     ],
     "height": [

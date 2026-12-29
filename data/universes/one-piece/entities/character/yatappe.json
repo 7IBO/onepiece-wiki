@@ -1,0 +1,29 @@
+{
+  "id": "character:yatappe",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "yatappe",
+  "canonical_name_key": "character.yatappe.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.yatappe.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:952"
+      }
+    ],
+    "epithet": [
+      {
+        "value_key": "character.yatappe.epithet.snake-eyes-yatappe",
+        "since": "manga-chapter:952"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:952"
+      }
+    ]
+  },
+  "relations": []
+}

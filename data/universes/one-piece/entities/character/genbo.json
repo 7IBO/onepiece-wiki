@@ -1,0 +1,43 @@
+{
+  "id": "character:genbo",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "genbo",
+  "canonical_name_key": "character.genbo.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.genbo.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:257"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:257"
+      }
+    ],
+    "height": [
+      {
+        "value": 193,
+        "source": "databook-card:0295"
+      }
+    ],
+    "birthday": {
+      "value": "02-09"
+    },
+    "blood_type": {
+      "value": "S"
+    }
+  },
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "organization:god-s-guards",
+      "qualifiers": {
+        "since": "manga-chapter:648"
+      }
+    }
+  ]
+}

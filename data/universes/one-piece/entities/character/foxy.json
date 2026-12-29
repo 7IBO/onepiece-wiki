@@ -1,0 +1,56 @@
+{
+  "id": "character:foxy",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "foxy",
+  "canonical_name_key": "character.foxy.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.foxy.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:304"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:304"
+      }
+    ],
+    "bounty": [
+      {
+        "value": 24000000,
+        "since": "manga-chapter:305"
+      }
+    ],
+    "height": [
+      {
+        "value": 180,
+        "source": "databook-card:0342"
+      }
+    ],
+    "birthday": {
+      "value": "04-04"
+    },
+    "blood_type": {
+      "value": "S"
+    }
+  },
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "crew:foxy-pirates",
+      "qualifiers": {
+        "since": "manga-chapter:305"
+      }
+    },
+    {
+      "type": "ate-fruit",
+      "target": "devil-fruit:noro-noro-no-mi",
+      "qualifiers": {
+        "since": "manga-chapter:309"
+      }
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "id": "character:rocks",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "rocks",
+  "canonical_name_key": "character.rocks.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.rocks.name.rocks",
+        "name_type": "alias",
+        "since": "manga-chapter:957"
+      },
+      {
+        "value_key": "character.rocks.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:957"
+      }
+    ],
+    "status": [
+      {
+        "value": "dead",
+        "since": "manga-chapter:957"
+      }
+    ],
+    "height": [
+      {
+        "value": 435,
+        "source": "sbs:volume-115"
+      }
+    ]
+  },
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "crew:rocks-pirates",
+      "qualifiers": {
+        "since": "manga-chapter:957",
+        "until": "manga-chapter:957",
+        "loyalty_status": "former_member"
+      }
+    },
+    {
+      "type": "member-of",
+      "target": "organization:davy-family",
+      "qualifiers": {
+        "since": "manga-chapter:1159",
+        "until": "manga-chapter:1159",
+        "loyalty_status": "former_member"
+      }
+    }
+  ]
+}

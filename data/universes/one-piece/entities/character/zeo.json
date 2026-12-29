@@ -1,0 +1,55 @@
+{
+  "id": "character:zeo",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "zeo",
+  "canonical_name_key": "character.zeo.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.zeo.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:611"
+      }
+    ],
+    "epithet": [
+      {
+        "value_key": "character.zeo.epithet.noble-of-the-fish-man-district",
+        "since": "manga-chapter:630"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:611"
+      }
+    ],
+    "age": [
+      {
+        "value": 30,
+        "source": "databook-card:0727"
+      }
+    ],
+    "height": [
+      {
+        "value": 325,
+        "source": "databook-card:0727"
+      }
+    ],
+    "birthday": {
+      "value": "11-11"
+    },
+    "blood_type": {
+      "value": "X"
+    }
+  },
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "crew:new-fish-man-pirates",
+      "qualifiers": {
+        "since": "manga-chapter:611"
+      }
+    }
+  ]
+}

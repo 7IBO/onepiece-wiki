@@ -426,7 +426,8 @@ export function mapCharacter(
     const age = parseLooseNumber(ageRaw);
     const src = sourceOf(ageRaw);
     if (age !== null) {
-      properties['age'] = [{ value: age, ...(src !== null ? { source: src } : {}) }];
+      const since = src?.startsWith('manga-chapter:') === true ? { since: src } : {};
+      properties['age'] = [{ value: age, ...since, ...(src !== null ? { source: src } : {}) }];
       if (src?.startsWith('databook-card:') === true) {
         warnings.push(`age sourced to ${src} — the databook-card entity must exist before merge`);
       }

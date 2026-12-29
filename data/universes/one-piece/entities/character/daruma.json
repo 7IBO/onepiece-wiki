@@ -1,0 +1,49 @@
+{
+  "id": "character:daruma",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "daruma",
+  "canonical_name_key": "character.daruma.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.daruma.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:613"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:613"
+      }
+    ],
+    "age": [
+      {
+        "value": 30,
+        "source": "databook-card:0728"
+      }
+    ],
+    "height": [
+      {
+        "value": 122,
+        "source": "databook-card:0728"
+      }
+    ],
+    "birthday": {
+      "value": "07-08"
+    },
+    "blood_type": {
+      "value": "F"
+    }
+  },
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "crew:new-fish-man-pirates",
+      "qualifiers": {
+        "since": "manga-chapter:613"
+      }
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "id": "character:kelly-funk",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "kelly-funk",
+  "canonical_name_key": "character.kelly-funk.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.kelly-funk.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:706"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:706"
+      }
+    ],
+    "age": [
+      {
+        "value": 36,
+        "source": "databook-card:0841"
+      }
+    ],
+    "height": [
+      {
+        "value": 168,
+        "source": "databook-card:0841"
+      }
+    ],
+    "birthday": {
+      "value": "12-09"
+    },
+    "blood_type": {
+      "value": "X"
+    }
+  },
+  "relations": [
+    {
+      "type": "ate-fruit",
+      "target": "devil-fruit:jake-jake-no-mi",
+      "qualifiers": {
+        "since": "manga-chapter:716"
+      }
+    }
+  ]
+}

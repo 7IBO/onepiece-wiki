@@ -1,0 +1,51 @@
+{
+  "id": "character:pound",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "pound",
+  "canonical_name_key": "character.pound.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.pound.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:836"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:836"
+      }
+    ],
+    "age": [
+      {
+        "value": 48,
+        "source": "databook-card:1000"
+      }
+    ],
+    "height": [
+      {
+        "value": 731,
+        "source": "databook-card:1000"
+      }
+    ],
+    "birthday": {
+      "value": "08-21"
+    },
+    "blood_type": {
+      "value": "F"
+    }
+  },
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "organization:charlotte-family",
+      "qualifiers": {
+        "since": "manga-chapter:836",
+        "until": "manga-chapter:836",
+        "loyalty_status": "former_member"
+      }
+    }
+  ]
+}

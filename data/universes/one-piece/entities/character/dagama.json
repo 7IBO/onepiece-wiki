@@ -1,0 +1,26 @@
+{
+  "id": "character:dagama",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "dagama",
+  "canonical_name_key": "character.dagama.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.dagama.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:704"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:704"
+      }
+    ],
+    "birthday": {
+      "value": "09-26"
+    }
+  },
+  "relations": []
+}

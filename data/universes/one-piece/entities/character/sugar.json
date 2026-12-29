@@ -1,0 +1,50 @@
+{
+  "id": "character:sugar",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "sugar",
+  "canonical_name_key": "character.sugar.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.sugar.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:718"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:718"
+      }
+    ],
+    "height": [
+      {
+        "value": 110,
+        "source": "databook-card:0903"
+      }
+    ],
+    "birthday": {
+      "value": "10-22"
+    },
+    "blood_type": {
+      "value": "XF"
+    }
+  },
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "crew:donquixote-pirates",
+      "qualifiers": {
+        "since": "manga-chapter:718"
+      }
+    },
+    {
+      "type": "ate-fruit",
+      "target": "devil-fruit:hobi-hobi-no-mi",
+      "qualifiers": {
+        "since": "manga-chapter:731"
+      }
+    }
+  ]
+}

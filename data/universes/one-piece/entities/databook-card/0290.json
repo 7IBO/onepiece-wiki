@@ -1,0 +1,12 @@
+{
+  "id": "databook-card:0290",
+  "type": "databook-card",
+  "schema_version": 1,
+  "slug": "0290",
+  "properties": {
+    "card_number": {
+      "value": "0290"
+    }
+  },
+  "relations": []
+}

@@ -1,0 +1,56 @@
+{
+  "id": "character:sasaki",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "sasaki",
+  "canonical_name_key": "character.sasaki.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.sasaki.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:978"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:978"
+      }
+    ],
+    "age": [
+      {
+        "value": 34,
+        "source": "sbs:volume-97"
+      }
+    ],
+    "height": [
+      {
+        "value": 318,
+        "source": "sbs:volume-97"
+      }
+    ],
+    "birthday": {
+      "value": "02-03"
+    },
+    "blood_type": {
+      "value": "XF"
+    }
+  },
+  "relations": [
+    {
+      "type": "ate-fruit",
+      "target": "devil-fruit:ryu-ryu-no-mi-model-triceratops",
+      "qualifiers": {
+        "since": "manga-chapter:998"
+      }
+    },
+    {
+      "type": "member-of",
+      "target": "crew:beasts-pirates",
+      "qualifiers": {
+        "since": "manga-chapter:978"
+      }
+    }
+  ]
+}

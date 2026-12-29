@@ -1,0 +1,45 @@
+{
+  "id": "character:otohime",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "otohime",
+  "canonical_name_key": "character.otohime.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.otohime.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:615"
+      }
+    ],
+    "status": [
+      {
+        "value": "dead",
+        "since": "manga-chapter:615"
+      }
+    ],
+    "height": [
+      {
+        "value": 224,
+        "source": "databook-card:0744"
+      }
+    ],
+    "birthday": {
+      "value": "01-10"
+    },
+    "blood_type": {
+      "value": "S"
+    }
+  },
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "organization:neptune-family",
+      "qualifiers": {
+        "since": "manga-chapter:616",
+        "until": "manga-chapter:616",
+        "loyalty_status": "former_member"
+      }
+    }
+  ]
+}

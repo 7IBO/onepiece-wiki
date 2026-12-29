@@ -1,0 +1,46 @@
+{
+  "id": "character:kingbaum",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "kingbaum",
+  "canonical_name_key": "character.kingbaum.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.kingbaum.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:836"
+      }
+    ],
+    "status": [
+      {
+        "value": "unknown"
+      }
+    ],
+    "height": [
+      {
+        "value": 2340,
+        "source": "databook-card:1012"
+      }
+    ],
+    "birthday": {
+      "value": "07-13"
+    }
+  },
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "organization:charlotte-family",
+      "qualifiers": {
+        "since": "manga-chapter:836"
+      }
+    },
+    {
+      "type": "member-of",
+      "target": "crew:big-mom-pirates",
+      "qualifiers": {
+        "since": "manga-chapter:836"
+      }
+    }
+  ]
+}

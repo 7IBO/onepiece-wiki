@@ -1,0 +1,29 @@
+{
+  "id": "character:omasa",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "omasa",
+  "canonical_name_key": "character.omasa.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.omasa.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:952"
+      }
+    ],
+    "epithet": [
+      {
+        "value_key": "character.omasa.epithet.blood-writing-omasa",
+        "since": "manga-chapter:952"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:952"
+      }
+    ]
+  },
+  "relations": []
+}

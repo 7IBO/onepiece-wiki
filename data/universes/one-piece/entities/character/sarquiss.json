@@ -1,0 +1,54 @@
+{
+  "id": "character:sarquiss",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "sarquiss",
+  "canonical_name_key": "character.sarquiss.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.sarquiss.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:222"
+      }
+    ],
+    "epithet": [
+      {
+        "value_key": "character.sarquiss.epithet.big-knife-sarquiss",
+        "since": "manga-chapter:223"
+      }
+    ],
+    "status": [
+      {
+        "value": "unknown"
+      }
+    ],
+    "bounty": [
+      {
+        "value": 38000000,
+        "since": "manga-chapter:223"
+      }
+    ],
+    "height": [
+      {
+        "value": 228,
+        "source": "databook-card:0240"
+      }
+    ],
+    "birthday": {
+      "value": "07-12"
+    },
+    "blood_type": {
+      "value": "F"
+    }
+  },
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "crew:bellamy-pirates",
+      "qualifiers": {
+        "since": "manga-chapter:223"
+      }
+    }
+  ]
+}

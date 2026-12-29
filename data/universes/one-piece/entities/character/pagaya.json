@@ -1,0 +1,44 @@
+{
+  "id": "character:pagaya",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "pagaya",
+  "canonical_name_key": "character.pagaya.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.pagaya.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:239"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:239"
+      },
+      {
+        "value": "presumed_dead",
+        "since": "manga-chapter:272",
+        "epistemic_status": "believed_by_world"
+      },
+      {
+        "value": "alive",
+        "since": "manga-chapter:300"
+      }
+    ],
+    "height": [
+      {
+        "value": 179,
+        "source": "databook-card:0285"
+      }
+    ],
+    "birthday": {
+      "value": "08-17"
+    },
+    "blood_type": {
+      "value": "F"
+    }
+  },
+  "relations": []
+}

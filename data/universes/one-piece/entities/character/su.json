@@ -1,0 +1,26 @@
+{
+  "id": "character:su",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "su",
+  "canonical_name_key": "character.su.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.su.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:239"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:239"
+      }
+    ],
+    "birthday": {
+      "value": "09-24"
+    }
+  },
+  "relations": []
+}

@@ -1,0 +1,48 @@
+{
+  "id": "character:john",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "john",
+  "canonical_name_key": "character.john.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.john.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:451"
+      }
+    ],
+    "status": [
+      {
+        "value": "dead",
+        "since": "manga-chapter:451"
+      }
+    ]
+  },
+  "relations": [
+    {
+      "type": "ate-fruit",
+      "target": "devil-fruit:jiki-jiki-no-mi",
+      "qualifiers": {
+        "since": "manga-chapter:1163"
+      }
+    },
+    {
+      "type": "member-of",
+      "target": "crew:rocks-pirates",
+      "qualifiers": {
+        "since": "manga-chapter:957",
+        "until": "manga-chapter:957",
+        "loyalty_status": "former_member"
+      }
+    },
+    {
+      "type": "member-of",
+      "target": "crew:thriller-bark-pirates",
+      "qualifiers": {
+        "since": "manga-chapter:455",
+        "until": "manga-chapter:483"
+      }
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "id": "character:harald",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "harald",
+  "canonical_name_key": "character.harald.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.harald.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:1130"
+      }
+    ],
+    "status": [
+      {
+        "value": "dead",
+        "since": "manga-chapter:1130"
+      }
+    ]
+  },
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "organization:knights-of-god",
+      "qualifiers": {
+        "since": "manga-chapter:1167",
+        "until": "manga-chapter:1167",
+        "loyalty_status": "former_member"
+      }
+    }
+  ]
+}

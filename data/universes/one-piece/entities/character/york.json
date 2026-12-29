@@ -1,0 +1,43 @@
+{
+  "id": "character:york",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "york",
+  "canonical_name_key": "character.york.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.york.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:1062"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:1062"
+      }
+    ],
+    "height": [
+      {
+        "value": 482,
+        "source": "databook-card:1740"
+      }
+    ],
+    "birthday": {
+      "value": "03-22"
+    },
+    "blood_type": {
+      "value": "S"
+    }
+  },
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "organization:world-government",
+      "qualifiers": {
+        "since": "manga-chapter:1089"
+      }
+    }
+  ]
+}

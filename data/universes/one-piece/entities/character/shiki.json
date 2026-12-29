@@ -1,0 +1,42 @@
+{
+  "id": "character:shiki",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "shiki",
+  "canonical_name_key": "character.shiki.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.shiki.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:957"
+      }
+    ],
+    "epithet": [
+      {
+        "value_key": "character.shiki.epithet.shiki-the-golden-lion",
+        "since": "manga-chapter:957"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:957"
+      }
+    ],
+    "birthday": {
+      "value": "03-20"
+    }
+  },
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "crew:rocks-pirates",
+      "qualifiers": {
+        "since": "manga-chapter:957",
+        "until": "manga-chapter:957",
+        "loyalty_status": "former_member"
+      }
+    }
+  ]
+}

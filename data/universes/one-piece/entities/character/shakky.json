@@ -1,0 +1,40 @@
+{
+  "id": "character:shakky",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "shakky",
+  "canonical_name_key": "character.shakky.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.shakky.name.shakky",
+        "name_type": "alias",
+        "since": "manga-chapter:498"
+      },
+      {
+        "value_key": "character.shakky.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:1059"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:498"
+      }
+    ],
+    "height": [
+      {
+        "value": 186,
+        "source": "databook-card:0509"
+      }
+    ],
+    "birthday": {
+      "value": "05-08"
+    },
+    "blood_type": {
+      "value": "X"
+    }
+  },
+  "relations": []
+}

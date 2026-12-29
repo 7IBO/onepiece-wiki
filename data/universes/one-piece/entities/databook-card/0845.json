@@ -1,0 +1,12 @@
+{
+  "id": "databook-card:0845",
+  "type": "databook-card",
+  "schema_version": 1,
+  "slug": "0845",
+  "properties": {
+    "card_number": {
+      "value": "0845"
+    }
+  },
+  "relations": []
+}

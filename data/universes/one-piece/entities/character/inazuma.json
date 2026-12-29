@@ -1,0 +1,50 @@
+{
+  "id": "character:inazuma",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "inazuma",
+  "canonical_name_key": "character.inazuma.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.inazuma.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:537"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:537"
+      }
+    ],
+    "height": [
+      {
+        "value": 228,
+        "source": "databook-card:0588"
+      }
+    ],
+    "birthday": {
+      "value": "08-03"
+    },
+    "blood_type": {
+      "value": "F"
+    }
+  },
+  "relations": [
+    {
+      "type": "ate-fruit",
+      "target": "devil-fruit:choki-choki-no-mi",
+      "qualifiers": {
+        "since": "manga-chapter:540"
+      }
+    },
+    {
+      "type": "member-of",
+      "target": "organization:revolutionary-army",
+      "qualifiers": {
+        "since": "manga-chapter:539"
+      }
+    }
+  ]
+}

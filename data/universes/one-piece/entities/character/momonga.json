@@ -1,0 +1,43 @@
+{
+  "id": "character:momonga",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "momonga",
+  "canonical_name_key": "character.momonga.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.momonga.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:427"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:427"
+      }
+    ],
+    "height": [
+      {
+        "value": 251,
+        "source": "databook-card:0437"
+      }
+    ],
+    "birthday": {
+      "value": "06-06"
+    },
+    "blood_type": {
+      "value": "F"
+    }
+  },
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "organization:marines",
+      "qualifiers": {
+        "since": "manga-chapter:427"
+      }
+    }
+  ]
+}
