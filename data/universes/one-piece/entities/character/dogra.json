@@ -29,6 +29,13 @@
       "qualifiers": {
         "since": "manga-chapter:589"
       }
+    },
+    {
+      "type": "resides-in",
+      "target": "location:mt-colubo",
+      "qualifiers": {
+        "since": "manga-chapter:589"
+      }
     }
   ]
 }

@@ -22,5 +22,13 @@
       "value": "01-22"
     }
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "resides-in",
+      "target": "location:syrup-village",
+      "qualifiers": {
+        "since": "manga-chapter:27"
+      }
+    }
+  ]
 }

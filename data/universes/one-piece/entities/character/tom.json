@@ -9,13 +9,13 @@
       {
         "value_key": "character.tom.name.common",
         "name_type": "common",
-        "since": "manga-chapter:350"
+        "since": "manga-chapter:346"
       }
     ],
     "status": [
       {
         "value": "alive",
-        "since": "manga-chapter:350"
+        "since": "manga-chapter:346"
       },
       {
         "value": "dead",
@@ -40,7 +40,7 @@
       "type": "member-of",
       "target": "organization:tom-s-workers",
       "qualifiers": {
-        "since": "manga-chapter:352"
+        "since": "manga-chapter:346"
       }
     }
   ]

@@ -31,8 +31,8 @@
       "type": "member-of",
       "target": "crew:rocks-pirates",
       "qualifiers": {
-        "since": "manga-chapter:1163",
-        "until": "manga-chapter:1163",
+        "since": "manga-chapter:1155",
+        "until": "manga-chapter:1155",
         "loyalty_status": "former_member"
       }
     }

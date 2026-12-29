@@ -9,13 +9,13 @@
       {
         "value_key": "character.hiramera.name.common",
         "name_type": "common",
-        "since": "manga-chapter:612"
+        "since": "manga-chapter:647"
       }
     ],
     "status": [
       {
         "value": "alive",
-        "since": "manga-chapter:612"
+        "since": "manga-chapter:647"
       }
     ]
   },

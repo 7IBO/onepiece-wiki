@@ -3511,7 +3511,7 @@
           "why": "Hancock names the one who freed her."
         }
       ],
-      "death": "manga-chapter:609"
+      "death": "manga-chapter:521"
     },
     {
       "page": "Hiriluk",
@@ -3529,8 +3529,8 @@
       "names": [
         {
           "text": "Tom",
-          "since": "manga-chapter:350",
-          "why": "The great shipwright is named."
+          "since": "manga-chapter:346",
+          "why": "A paper is signed by his company."
         }
       ],
       "death": "manga-chapter:358"
@@ -3879,7 +3879,7 @@
           "why": "Meets the three in the forest."
         }
       ],
-      "death": "manga-chapter:444"
+      "death": "manga-chapter:448"
     },
     {
       "page": "Motobaro",
@@ -3990,7 +3990,8 @@
           "since": "manga-chapter:538",
           "why": "Named among the prisoners who left."
         }
-      ]
+      ],
+      "fruit": "manga-chapter:1080"
     },
     {
       "page": "Squard",
@@ -4123,8 +4124,8 @@
       "names": [
         {
           "text": "Hiramera",
-          "since": "manga-chapter:612",
-          "why": "Speaks to the crowd."
+          "since": "manga-chapter:647",
+          "why": "The SBS of volume 65 names her, dated at the last chapter of the volume."
         }
       ]
     },
@@ -4159,8 +4160,8 @@
       "names": [
         {
           "text": "Scotch",
-          "since": "manga-chapter:666",
-          "why": "One of the two brothers is named."
+          "since": "manga-chapter:713",
+          "why": "A cover is titled by his name."
         }
       ]
     },
@@ -4268,7 +4269,7 @@
           "why": "Rebecca remembers her mother."
         }
       ],
-      "death": "manga-chapter:739"
+      "death": "manga-chapter:721"
     },
     {
       "page": "Farul",
@@ -4467,8 +4468,8 @@
       "names": [
         {
           "text": "Maha",
-          "since": "manga-chapter:1018",
-          "why": "An agent speaks."
+          "since": "manga-chapter:1055",
+          "why": "The SBS of volume 104 names him, dated at the last chapter of the volume."
         }
       ]
     },
@@ -4477,8 +4478,8 @@
       "names": [
         {
           "text": "Joseph",
-          "since": "manga-chapter:1018",
-          "why": "An agent speaks."
+          "since": "manga-chapter:1055",
+          "why": "The SBS of volume 104 names him, dated at the last chapter of the volume."
         }
       ]
     },
@@ -4487,11 +4488,11 @@
       "names": [
         {
           "text": "Guernika",
-          "since": "manga-chapter:1028",
-          "why": "Reports to Lucci."
+          "since": "manga-chapter:1053",
+          "why": "A marine names him."
         }
       ],
-      "death": "manga-chapter:1043"
+      "death": "manga-chapter:1053"
     },
     {
       "page": "Inbi",
@@ -4579,7 +4580,8 @@
           "since": "manga-chapter:1068",
           "why": "The Seraphim are named."
         }
-      ]
+      ],
+      "fruit": "manga-chapter:1076"
     },
     {
       "page": "Kujaku",

@@ -20,12 +20,8 @@
     ],
     "status": [
       {
-        "value": "alive",
-        "since": "manga-chapter:521"
-      },
-      {
         "value": "dead",
-        "since": "manga-chapter:609"
+        "since": "manga-chapter:521"
       }
     ],
     "bounty": [

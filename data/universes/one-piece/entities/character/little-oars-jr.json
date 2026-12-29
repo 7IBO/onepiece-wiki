@@ -31,6 +31,13 @@
       "qualifiers": {
         "since": "manga-chapter:554"
       }
+    },
+    {
+      "type": "member-of",
+      "target": "crew:little-pirates",
+      "qualifiers": {
+        "since": "manga-chapter:554"
+      }
     }
   ]
 }

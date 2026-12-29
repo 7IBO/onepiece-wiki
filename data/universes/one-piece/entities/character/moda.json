@@ -29,6 +29,14 @@
       "qualifiers": {
         "since": "manga-chapter:1082"
       }
+    },
+    {
+      "type": "resides-in",
+      "target": "location:lulusia-kingdom",
+      "qualifiers": {
+        "since": "manga-chapter:904",
+        "until": "manga-chapter:1060"
+      }
     }
   ]
 }

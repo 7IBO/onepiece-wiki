@@ -45,6 +45,13 @@
       "qualifiers": {
         "since": "manga-chapter:500"
       }
+    },
+    {
+      "type": "resides-in",
+      "target": "location:mary-geoise",
+      "qualifiers": {
+        "since": "manga-chapter:500"
+      }
     }
   ]
 }

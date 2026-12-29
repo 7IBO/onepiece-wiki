@@ -9,13 +9,13 @@
       {
         "value_key": "character.joseph.name.common",
         "name_type": "common",
-        "since": "manga-chapter:1018"
+        "since": "manga-chapter:1055"
       }
     ],
     "status": [
       {
         "value": "alive",
-        "since": "manga-chapter:1018"
+        "since": "manga-chapter:1055"
       }
     ]
   },
@@ -24,7 +24,7 @@
       "type": "member-of",
       "target": "organization:cp0",
       "qualifiers": {
-        "since": "manga-chapter:1018"
+        "since": "manga-chapter:1055"
       }
     }
   ]

@@ -15,7 +15,7 @@ this file is the current status + the open threads.
 > consciemment, pas à les interdire. Casser + migrer le corpus d'un
 > coup est le mode normal.
 
-**Last updated**: 2026-12-29 (une révélation ne se devine plus avant l'heure)
+**Last updated**: 2026-12-30 (encore 118 personnages)
 
 ## 2026-12-30 : encore 118 personnages
 

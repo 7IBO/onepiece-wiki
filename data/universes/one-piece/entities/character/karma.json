@@ -25,7 +25,7 @@
   "relations": [
     {
       "type": "member-of",
-      "target": "crew:whitebeard-pirates",
+      "target": "crew:takotopus-pirates",
       "qualifiers": {
         "since": "manga-chapter:964"
       }

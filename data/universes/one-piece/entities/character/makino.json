@@ -31,5 +31,13 @@
       "value": "S"
     }
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "resides-in",
+      "target": "location:foosha-village",
+      "qualifiers": {
+        "since": "manga-chapter:1"
+      }
+    }
+  ]
 }

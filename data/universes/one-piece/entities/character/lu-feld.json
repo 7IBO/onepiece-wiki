@@ -27,5 +27,15 @@
       "value": "12-29"
     }
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "organization:mads",
+      "qualifiers": {
+        "since": "manga-chapter:1069",
+        "until": "manga-chapter:1069",
+        "loyalty_status": "former_member"
+      }
+    }
+  ]
 }

@@ -26,6 +26,15 @@
       "qualifiers": {
         "since": "manga-chapter:986"
       }
+    },
+    {
+      "type": "member-of",
+      "target": "organization:mimawarigumi",
+      "qualifiers": {
+        "since": "manga-chapter:986",
+        "until": "manga-chapter:986",
+        "loyalty_status": "former_member"
+      }
     }
   ]
 }
