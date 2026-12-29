@@ -17,7 +17,7 @@
     "packages/github-client/src/save-flow.ts": 709,
     "packages/importers/src/cli/import-fandom.ts": 932,
     "packages/importers/src/fandom/analyze.ts": 744,
-    "packages/importers/src/fandom/client.ts": 671,
+    "packages/importers/src/fandom/client.ts": 654,
     "packages/schema-engine/src/coherence.ts": 611
   },
   "comments": {
@@ -154,7 +154,7 @@
     "packages/importers/src/fandom/vocabulary.ts": [13],
     "packages/importers/src/fandom/volume.ts": [22],
     "packages/importers/src/fandom/weapon.ts": [17],
-    "packages/importers/src/fandom/wikitext.ts": [21, 16],
+    "packages/importers/src/fandom/wikitext.ts": [16, 14],
     "packages/importers/src/onepiece-api/characters.ts": [20],
     "packages/importers/src/onepiece-api/client.ts": [21],
     "packages/importers/src/onepiece-api/common.ts": [20],

@@ -20,9 +20,9 @@ import { readOrdinalTitle } from './ordinal-title.ts';
 import {
   cleanValue,
   findTemplate,
+  inlineRuby,
   parseLooseDate,
   parseLooseNumber,
-  unwrapRuby,
 } from './wikitext.ts';
 
 export type ChapterEntity = {
@@ -147,8 +147,9 @@ export function mapChapter(page: ParsedPage): ChapterMapResult | null {
   const ja: Record<string, string> = {};
   const jnameRaw = get('jname');
   if (jnameRaw !== undefined) {
-    const plain = jnameRaw.includes('{{') ? unwrapRuby(jnameRaw) : cleanValue(jnameRaw);
-    if (plain !== null && plain !== '') ja[key] = plain;
+    const inlined = inlineRuby(jnameRaw);
+    const plain = cleanValue(inlined);
+    if (plain !== '' && !inlined.includes('{{')) ja[key] = plain;
     else warnings.push(`unreadable Japanese title: "${jnameRaw.slice(0, 60)}"`);
   }
 

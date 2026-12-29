@@ -175,24 +175,15 @@ export function findTemplate(
  * *is* a template must be handled by the caller before cleaning).
  */
 /**
- * Unwrap `{{Ruby|base|reading}}` to its BASE text.
+ * Every `{{Ruby|base|reading}}` replaced by its base, in place.
  *
- * Fandom writes Japanese chapter titles inside this template — the
- * survey shows `jname` filled at 100% and shaped `template`, e.g.
- * `{{Ruby|MONSTER TIME|モンスター タイム}}`. `cleanValue` drops
- * templates wholesale, so without this the field reads as empty and a
- * 100%-filled column looks like a 0%-filled one.
- *
- * The first argument is the text that DISPLAYS; the second is the
- * furigana printed above it. We keep the first and drop the reading:
- * a reading is a pronunciation aid, not the title. Anything that is
- * not a two-argument Ruby is left alone for the caller to warn about
- * rather than being guessed at.
+ * Japanese titles are written with it, whole or in part, and
+ * `cleanValue` drops templates with their content. The base is the text
+ * that displays; the reading is the furigana above it, a pronunciation
+ * aid. A Ruby with no reading is left for the caller to warn about.
  */
-export function unwrapRuby(value: string): string | null {
-  const match = /^\s*\{\{\s*Ruby\s*\|([^|}]*)\|([^|}]*)\}\}\s*$/i.exec(value);
-  const base = match?.[1]?.trim();
-  return base === undefined || base === '' ? null : base;
+export function inlineRuby(value: string): string {
+  return value.replace(/\{\{\s*Ruby\s*\|([^{}|]*)\|[^{}]*\}\}/gi, (_, base: string) => base.trim());
 }
 
 /**

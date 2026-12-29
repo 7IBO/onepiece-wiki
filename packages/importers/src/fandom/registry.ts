@@ -11,7 +11,7 @@
  *     set per page lets `resolveTitle` map ANY inbound link to our
  *     entity id without a network round-trip.
  *  3. **Update detection** — comparing the live `lastrevid`
- *     (client.queryInfo / recentChangesSince) against `lastRevId`
+ *     (client.queryInfo / history.ts) against `lastRevId`
  *     yields the stale set to re-import.
  *
  * The ledger lives at `data/import/fandom-pages.json` (committed —

@@ -16,8 +16,9 @@ import { mapArc } from '../src/fandom/arc.ts';
 import {
   type BoxMapContext,
   matchVocabulary,
-  parseRuby,
+  paramReader,
   parseSourceRefs,
+  readJapaneseName,
   slugify,
   splitSegments,
 } from '../src/fandom/box.ts';
@@ -76,8 +77,11 @@ async function zod(name: string): Promise<{
 
 describe('shared "* Box" helpers', () => {
   it('reads {{Ruby|base|reading}} as the written Japanese name', () => {
-    expect(parseRuby('{{Ruby|秋水|しゅうすい}}')).toBe('秋水');
-    expect(parseRuby('ワノ国編')).toBeNull();
+    const name = (jname: string): string | null => readJapaneseName(paramReader({ jname })).ja;
+    expect(name('{{Ruby|秋水|しゅうすい}}')).toBe('秋水');
+    expect(name('ワノ国編')).toBe('ワノ国編');
+    // Part of a title: the words around it stay.
+    expect(name('悪魔の契約〝{{Ruby|黒転支配|ドミ・リバーシ}}〟')).toBe('悪魔の契約〝黒転支配〟');
   });
 
   it('parses `first` wikilink lists into source ids, manga first', () => {

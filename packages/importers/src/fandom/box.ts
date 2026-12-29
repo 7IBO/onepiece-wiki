@@ -21,7 +21,7 @@
  */
 import { slugify } from '../slug.ts';
 import { resolveTitle, type TitleIndex } from './registry.ts';
-import { cleanValue, parseQrefs, parseTemplates, type QrefSource } from './wikitext.ts';
+import { cleanValue, inlineRuby, parseQrefs, type QrefSource } from './wikitext.ts';
 
 export { slugify, stripParentheticals } from '../slug.ts';
 
@@ -144,20 +144,6 @@ export type JapaneseName = {
 };
 
 /**
- * `{{Ruby|base|reading}}` → the base. The survey found `jname` wrapped
- * in Ruby on ~10 boxes: the base is the written form (kanji), the
- * second parameter its furigana gloss. The written form is the name;
- * the romanization comes from `rname` (which romanizes the READING,
- * which is why we never derive one from the other).
- */
-export function parseRuby(value: string): string | null {
-  const t = parseTemplates(value).find((x) => x.name.toLowerCase() === 'ruby');
-  if (t === undefined) return null;
-  const base = (t.positional[0] ?? '').trim();
-  return base === '' ? null : base;
-}
-
-/**
  * The `jname`/`rname` pair → the two Japanese data locales of ADR-095.
  * Never a plain string property: a Japanese name is a translation of
  * the entity's `name`, not a second property.
@@ -165,7 +151,7 @@ export function parseRuby(value: string): string | null {
 export function readJapaneseName(get: ParamReader): JapaneseName {
   const jRaw = get('jname');
   const rRaw = get('rname', 'romaji', 'romanji');
-  const ja = jRaw === undefined ? null : (parseRuby(jRaw) ?? cleanValue(jRaw));
+  const ja = jRaw === undefined ? null : cleanValue(inlineRuby(jRaw));
   const jaLatn = rRaw === undefined ? null : cleanValue(rRaw);
   return {
     ja: ja === null || ja === '' ? null : ja,

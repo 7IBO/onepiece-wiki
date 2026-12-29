@@ -8938,6 +8938,37 @@ another's image would have erased its only copy.
 Staged files stay in `pending/` until the bucket has a purge rule, which
 is Thibault's to add (`IMAGES.md`).
 
+## ADR-147: Fandom is followed by its own edits, and applied alone only to add
+
+**Date**: 2026-12-29 (settled by Claude, Thibault can reopen it)
+
+**Context**: The daily sync has to tell what changed on Fandom without
+undoing human corrections, and decide what needs nobody. Comparing the
+live page with our entity reports every difference each day, including
+the values we corrected on purpose.
+
+**Options**:
+
+- A: compare the live page with our entity.
+- B: compare the live page with the text saved at the import, committed
+  to the repository.
+- C: compare two revisions of the page, the imported one and the live
+  one, with the same mapper, then look at our entity.
+
+**Choice**: C. What is applied alone is limited to additions: a chapter or
+episode out and titled, a higher bounty cited to a unit out for 14 days or
+more. The list is data (`data/import/sync-rules.json`).
+
+**Rationale**: A never goes quiet. B commits Fandom's prose, which ADR-107
+forbids, and the wiki keeps its revisions anyway. An addition can be
+removed without loss; a replaced value or an earlier first appearance can
+spoil a reader. The list is data because it grows by measure, about 150
+accepted proposals a rule, and not by a change of code.
+
+**Consequences**: `bun run data-sync` prints the plan and writes nothing;
+applying it, and its schedule, are separate steps (`FANDOM_SYNC.md`). A
+revision Fandom hides is said and not judged.
+
 ## Template for new entries
 
 ```

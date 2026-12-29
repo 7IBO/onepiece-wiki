@@ -1,7 +1,7 @@
 # Fandom continuous sync (ADR-092)
 
 How the wiki keeps up with onepiece.fandom.com after the one-shot
-importers of ADR-079 and the sync registry of ADR-081. Two CLIs in
+importers of ADR-079 and the sync registry of ADR-081. Three CLIs in
 `packages/importers` make "keeping up with Fandom" a scheduled,
 reviewable loop instead of ad-hoc re-imports:
 
@@ -10,8 +10,11 @@ reviewable loop instead of ad-hoc re-imports:
    and how all of it maps onto our schema catalogue and mappers.
 2. **`fandom:updates`**, DATA delta detection: which already-imported
    pages changed, were renamed, or vanished since our last import.
+3. **`data-sync`**, FACT by fact: what changed on those pages in a
+   period, each change sorted into applied alone, proposed or flagged
+   (ADR-147).
 
-Neither CLI writes wiki content. Both emit reports into
+None of them writes wiki content. They emit reports into
 `packages/importers/reports/` (gitignored build artifacts). All
 changes to `/data` still flow through the existing import → PR →
 admin-queue path (ADR-079 §4).
@@ -38,7 +41,7 @@ admin-queue path (ADR-079 §4).
   on gaps in schema-first order: new concepts go into
   `/docs/DATA_MODEL.md` and the schema catalogue before any mapper
   learns the field (CLAUDE.md rule).
-- **Data**: run `fandom:updates` (e.g. on a CI schedule). Every
+- **Data**: run `fandom:updates`. Every
   `changed` entry is re-imported page-by-page through the existing
   `bun run import:fandom` flow, which ends in a labelled PR reviewed
   in the dashboard admin queue. `redirected` entries additionally
@@ -380,6 +383,53 @@ articles one or two levels down, hence `depth: 2`):
 a location-modelling ADR first (ADR-109 §scope) and is not a mapper
 task.
 
+## `data-sync`: one period, fact by fact (ADR-147)
+
+```sh
+bun run data-sync \
+  [--days N | --since ISO]  # default 1 day, at most 85
+  [--out DIR]               # default packages/importers/reports/
+```
+
+It writes one report (`data-sync.json`) and nothing in `/data`. A week
+takes about 25 seconds, 80 days about a minute and a half. The wiki keeps
+its feed of changes 90 days, hence the limit.
+
+1. **Read.** `list=recentchanges` for the period, articles and templates.
+   Only the pages of the ledger are kept, matched by title and by page id,
+   so a rename is seen. A « … Tabs Top » template counts for its article.
+2. **Compare.** The page as it was imported (the ledger's `lastRevId`, or
+   the revision before the period's first change), the page now, and our
+   entity. Both revisions go through today's mapper, so a mapper that
+   learned a field does not pass for an edit, and a value corrected here
+   is not reported because Fandom still disagrees. Values a human settled
+   (`decisions/`) are left out and counted.
+3. **Look for new units.** The five titles after our last chapter and our
+   last episode are asked for by name. The rendered page gives the date.
+4. **Sort.** Flagged is judged first:
+
+| Level    | What goes there                                                                                                           |
+| -------- | ------------------------------------------------------------------------------------------------------------------------- |
+| flagged  | a fact cited to a unit unreleased or out for less than 14 days, a value that contradicts ours, a page renamed             |
+| applied  | a chapter or episode out and titled; a bounty higher and later than all of ours, cited to a unit out for 14 days or more  |
+| proposed | everything else: corrections, withdrawals, links, any fact dated before the entity's first appearance, any fact not dated |
+
+What is applied alone only ever **adds**. It never replaces or removes a
+value, and never moves a first appearance. The rules are in
+`data/import/sync-rules.json`: a new one enters once a human accepted
+about 150 of its proposals.
+
+A page the run could not judge (deleted, merged into another, revision
+hidden, infobox gone) is listed under « not judged », never passed over.
+A value a mapper cannot read is in the report's `unread`.
+
+**Before anything writes from this plan**, the step that applies it must
+settle four things: a page's `lastRevId` may advance only once each of its
+changes is applied or queued; the queue keeps one item per subject, and
+has no field for a text that changed in one language; a run stops when
+Fandom refuses it or when more than 5 % of the facts would change; and an
+episode has no stored date, so its age is told by its rank.
+
 ## `fandom:updates`
 
 ```sh
@@ -419,9 +469,9 @@ not a failure). Bad flags or errors (e.g. no egress) exit `1`.
 
 ## Network / egress caveat
 
-Both CLIs need egress to `onepiece.fandom.com`. **The cloud Claude
-sandbox proxy denies it (CONNECT 403)**, so live runs happen locally
-or on a CI runner with egress (ADR-079 §6). Without egress the CLIs
+The CLIs need egress to `onepiece.fandom.com`. The project's cloud
+environment allows it since 2026-12-18; a CI runner has it too. Without
+egress the CLIs
 fail fast with a clear `Fandom unreachable: …` message instead of a
 stack trace. All tests run on recorded/hand-crafted fixtures: zero
 network.
@@ -453,8 +503,8 @@ value it states, never its words (ADR-140).
   on `{{Nico Robin Tabs Top}}` and the Char Box is in that template.
   `fetchWithInfobox` (`src/fandom/tabs-top.ts`) joins the two; a new
   command that maps a page fetches it that way. The registry keeps the
-  article's revision alone: an edit of the template (a new bounty) is
-  not reported as an update.
+  article's revision alone: `fandom:updates` does not report an edit of
+  the template (a new bounty), `data-sync` does.
 - **New category correspondence**: add a row to
   `CATEGORY_ENTITY_TYPES` in `src/fandom/analyze.ts` (data maintained
   in code: the report tells you which categories need it).

@@ -159,7 +159,7 @@ describe('update detection', () => {
     expect(moved?.lastRevId).toBe(200);
   });
 
-  it('client.queryInfo parses info+redirects; recentChangesSince parses the feed', async () => {
+  it('client.queryInfo parses info and redirects', async () => {
     const infoRaw = JSON.stringify({
       query: {
         pages: [{
@@ -170,22 +170,12 @@ describe('update detection', () => {
         }, { title: 'Gone Page', missing: true }],
       },
     });
-    const rcRaw = JSON.stringify({
-      query: {
-        recentchanges: [
-          { title: 'Chapter 1044', revid: 999, timestamp: '2026-06-14T10:00:00Z' },
-        ],
-      },
-    });
     let calls = 0;
     const client = new FandomClient({
       minDelayMs: 0,
-      fetchImpl: ((url: string | URL | Request) => {
+      fetchImpl: (() => {
         calls += 1;
-        const s = String(url);
-        return Promise.resolve(
-          new Response(s.includes('recentchanges') ? rcRaw : infoRaw, { status: 200 }),
-        );
+        return Promise.resolve(new Response(infoRaw, { status: 200 }));
       }) as typeof fetch,
     });
     const info = await client.queryInfo(['Monkey D. Luffy', 'Gone Page']);
@@ -195,11 +185,7 @@ describe('update detection', () => {
       redirects: ['Straw Hat Luffy', 'Luffy'],
     });
     expect(info.has('Gone Page')).toBe(false);
-    const changes = await client.recentChangesSince('2026-06-13T00:00:00Z');
-    expect(changes).toEqual([
-      { title: 'Chapter 1044', revId: 999, timestamp: '2026-06-14T10:00:00Z' },
-    ]);
-    expect(calls).toBe(2);
+    expect(calls).toBe(1);
   });
 });
 
