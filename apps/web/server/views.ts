@@ -323,6 +323,8 @@ export type CrewSectionView = {
   readonly label: string;
   readonly role: string | null;
   readonly rank: string | null;
+  /** When they left, once the reader is past it; null while they belong. */
+  readonly until: EntityChip | null;
   /** The OTHER members of the same crew, for the affiliation section. */
   readonly members: readonly MemberThumbView[];
 };
@@ -2206,6 +2208,9 @@ function buildCharacterTemplate(
       label: resolveEdgeLabel(edge, cat, locale),
       role: edgeQualifierLabel(edge, 'role', schema, cat, locale, cursor),
       rank: edgeQualifierLabel(edge, 'held_rank', schema, cat, locale, cursor),
+      until: edge.until_source !== null && edgeEnded(edge, cursor)
+        ? chipFor(edge.until_source, cat, locale, cursor)
+        : null,
       members: members.sort((a, b) => a.chip.name.localeCompare(b.chip.name)),
     });
   }

@@ -669,7 +669,7 @@ if (kind === 'crawl') {
     let page: ParsedPage;
     try {
       // eslint-disable-next-line no-await-in-loop
-      page = await client.fetchParse(entry.page);
+      page = await fetchWithInfobox(client, entry.page);
     } catch (error) {
       failures.push(`${entry.page}: ${error instanceof Error ? error.message : String(error)}`);
       continue;

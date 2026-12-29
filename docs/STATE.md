@@ -36,8 +36,13 @@ this file is the current status + the open threads.
 - L'encadré d'une fiche porte le même nom que son titre : un surnom venu
   plus tard (« Demon King Satan-sama » pour Brook) reste dans
   l'historique (`WEB_APP.md`, « Display names »).
-- Ace, Luffy et Sabo sont frères jurés à partir du ch. 585, et non plus
-  dès leur première page.
+- Ace et Luffy sont frères à partir du ch. 159, frères jurés avec Sabo à
+  partir du ch. 585, et non plus dès leur première page.
+- La recherche ne trouve plus une fiche par son adresse avant le chapitre
+  qui donne ce nom (« robin » livrait « Miss All Sunday » au ch. 114).
+  L'adresse elle-même garde le nom final : limite connue.
+- Une fiche dit quand un personnage a quitté un groupe (« jusqu'au
+  ch. 218 » pour Robin et Baroque Works).
 - Reste : l'import complet attend toujours une réponse de Thibault. Les
   métiers, genres et anniversaires des premiers personnages manquent, et
   les noms français de plusieurs surnoms aussi.

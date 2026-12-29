@@ -6,6 +6,7 @@
 import { describe, expect, test } from 'bun:test';
 import { existsSync } from 'node:fs';
 import { resolve } from 'node:path';
+import { buildSearchView } from '../search.ts';
 import { buildEntityView, EMPTY_CURSOR } from '../views.ts';
 
 const hasArtifact = existsSync(resolve(import.meta.dir, '../../../../dist/onepiece.db'));
@@ -24,6 +25,15 @@ describe.skipIf(!hasArtifact)('the crew, as the story tells it', () => {
     expect(before.name).toBe('Miss All Sunday');
     expect(JSON.stringify(before.view?.infobox)).not.toContain('Nico Robin');
     expect((await characterAt('nico-robin', 177)).name).toBe('Nico Robin');
+  });
+
+  test('the search does not find them by a name to come', async () => {
+    const found = async (query: string, manga: number): Promise<string> =>
+      JSON.stringify(await buildSearchView(query, 'en', { manga, anime: null }));
+    expect(await found('robin', 176)).not.toContain('character:nico-robin');
+    expect(await found('robin', 177)).toContain('character:nico-robin');
+    expect(await found('kuro', 25)).not.toContain('character:kuro');
+    expect(await found('klahadore', 25)).toContain('character:kuro');
   });
 
   test('Kuro is Klahadore until chapter 26', async () => {

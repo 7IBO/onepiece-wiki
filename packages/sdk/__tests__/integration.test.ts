@@ -74,11 +74,13 @@ describe('Phase 2 end-to-end', () => {
   it('exposes the historisable bounty as one row per entry', () => {
     const properties = client.getProperties('character:monkey-d-luffy');
     const bounty = properties.filter((p) => p.property_id === 'bounty');
-    expect(bounty.length).toBe(4);
     expect(bounty.map((b) => b.since_source)).toEqual([
       'manga-chapter:96',
-      'manga-chapter:432',
-      'manga-chapter:1043',
+      'manga-chapter:213',
+      'manga-chapter:435',
+      'manga-chapter:601',
+      'manga-chapter:800',
+      'manga-chapter:903',
       'manga-chapter:1053',
     ]);
   });

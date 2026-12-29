@@ -452,7 +452,9 @@ value it states, never its words (ADR-140).
 - **A main character's box is not on their page**: « Nico Robin » opens
   on `{{Nico Robin Tabs Top}}` and the Char Box is in that template.
   `fetchWithInfobox` (`src/fandom/tabs-top.ts`) joins the two; a new
-  command that maps a page fetches it that way.
+  command that maps a page fetches it that way. The registry keeps the
+  article's revision alone: an edit of the template (a new bounty) is
+  not reported as an update.
 - **New category correspondence**: add a row to
   `CATEGORY_ENTITY_TYPES` in `src/fandom/analyze.ts` (data maintained
   in code: the report tells you which categories need it).

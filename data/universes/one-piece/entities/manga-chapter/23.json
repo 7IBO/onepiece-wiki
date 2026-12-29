@@ -45,7 +45,8 @@
     },
     {
       "type": "features",
-      "target": "character:kuro"
+      "target": "character:kuro",
+      "qualifiers": { "appearance_type": "silhouette" }
     },
     {
       "type": "features",

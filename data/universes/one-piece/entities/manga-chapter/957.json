@@ -100,7 +100,8 @@
     },
     {
       "type": "features",
-      "target": "character:shanks"
+      "target": "character:shanks",
+      "qualifiers": { "appearance_type": "photograph" }
     }
   ],
   "slug_history": [

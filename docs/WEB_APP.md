@@ -487,7 +487,11 @@ Two distinct cases, both covered:
 - **The entity exists, a LATER NAME is the spoiler.** Luffy exists from
   chapter 1; "Straw Hat" is his epithet only from chapter 96. At cursor
   50, searching "Straw Hat" does not return him, but "Luffy" does, and
-  the crew _named_ "Straw Hat Pirates" since chapter 1 still shows up.
+  the crew _named_ "Straw Hat Pirates" since chapter 1 still shows up. The
+  slug spells the canonical name, so it waits for that name as well:
+  « robin » does not find « Miss All Sunday » before chapter 177. Known
+  limit: her address says `nico-robin` from chapter 114, since a page
+  has one slug.
   The rule gates strings, not words. Likewise the Gomu Gomu no Mi is
   findable under its old name at cursor 100 and not under "Hito Hito no
   Mi, Model: Nika".

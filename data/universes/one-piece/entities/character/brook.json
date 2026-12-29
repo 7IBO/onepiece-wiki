@@ -51,6 +51,11 @@
       {
         "value": 266,
         "source": "sbs:volume-51"
+      },
+      {
+        "value": 277,
+        "since": "manga-chapter:598",
+        "source": "sbs:volume-69"
       }
     ],
     "birthday": {
@@ -73,7 +78,7 @@
       "type": "ate-fruit",
       "target": "devil-fruit:yomi-yomi-no-mi",
       "qualifiers": {
-        "since": "manga-chapter:442"
+        "since": "manga-chapter:443"
       }
     }
   ]
