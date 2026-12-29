@@ -26,6 +26,10 @@
       {
         "value": "alive",
         "since": "manga-chapter:77"
+      },
+      {
+        "value": "dead",
+        "since": "manga-chapter:78"
       }
     ],
     "height": [

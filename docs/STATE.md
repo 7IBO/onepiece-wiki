@@ -32,9 +32,10 @@ this file is the current status + the open threads.
   la copie officielle de Fandom (`fandom:characters`, ADR-151). Chaque
   page s'ouvre au chapitre qui donne le nom, avec la raison écrite dans
   `data/import/character-names.json`.
-- À corriger ensuite : 53 personnages déjà importés sont notés vivants
-  alors que leur page dit morts (22) ou de sort inconnu (31). L'import
-  lit maintenant ce champ, les fiches restent à reprendre.
+- Corrigé le même jour : 54 personnages déjà importés avaient un statut
+  faux, l'ancien import prenant le code de Fandom (1 inconnu, 2 mort) pour
+  « vivant ». Douze morts sont datées au chapitre qui les montre, les dix
+  autres et les 32 sorts inconnus restent sans date (ADR-143).
 - À redater : les fiches de fruit déjà en ligne qui s'ouvrent au premier
   usage du pouvoir, avant que l'histoire le nomme (Ito Ito 234 au lieu de
   724, Soru Soru 651 au lieu de 835, celui de Yamato 996 au lieu de 1020).
