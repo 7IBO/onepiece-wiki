@@ -125,6 +125,61 @@ export function isDepartureVisible(
   return untilSource !== null && isSourceVisible(untilSource, cursor);
 }
 
+type Payload = Readonly<Record<string, unknown>>;
+
+/** Statuses that say, on their own, that the value will turn out false. */
+const FALSE_VALUE_STATUSES = new Set(['believed_by_world', 'believed_by_characters', 'retconned']);
+/** Fields that say the same whatever the status. */
+const TRUTH_FIELDS = ['actual_value', 'actual_value_key', 'superseded_by'];
+/** Statuses of an entry that settles an earlier one. */
+const REVEALING_STATUSES = new Set(['confirmed', 'revealed_to_reader']);
+
+/**
+ * Does the status, or a field beside the value, tell a reader who has
+ * not reached the reveal that there is one? Such an entry then goes out
+ * as a plain value, without its status or any qualifier.
+ */
+export function givesAwayReveal(status: string, payload: Payload | null): boolean {
+  return FALSE_VALUE_STATUSES.has(status)
+    || TRUTH_FIELDS.some((field) => (payload?.[field] ?? null) !== null);
+}
+
+type Entry = {
+  readonly value: Payload;
+  readonly epistemic_status: string;
+  readonly entry_index: number;
+};
+
+/**
+ * Do the entries the reader can see hold the truth of this one? The
+ * value that replaces a retconned one may be listed before it; any
+ * other reveal comes later, and holds the truth or settles the matter.
+ */
+export function isRevealed(entry: Entry, visible: readonly Entry[]): boolean {
+  // A value can be a list: compared by content.
+  const holds = (other: Entry, truth: unknown): boolean =>
+    [other.value['value'], other.value['value_key']]
+      .some((value) => JSON.stringify(value) === JSON.stringify(truth));
+  const replacement = entry.value['superseded_by'] ?? null;
+  if (replacement !== null) return visible.some((other) => holds(other, replacement));
+  const truth = entry.value['actual_value'] ?? entry.value['actual_value_key'] ?? null;
+  return visible.some((other) =>
+    other.entry_index > entry.entry_index
+    && (truth === null || holds(other, truth) || REVEALING_STATUSES.has(other.epistemic_status))
+  );
+}
+
+/** A link's truth is known at its `revealed_since`, else at its end. */
+export function isLinkRevealed(
+  payload: Payload | null,
+  untilSource: string | null,
+  cursor: ProgressCursor,
+): boolean {
+  const raw = payload?.['revealed_since'];
+  const revealed: unknown = Array.isArray(raw) ? raw[0] : raw;
+  return isDepartureVisible(typeof revealed === 'string' ? revealed : untilSource, cursor);
+}
+
 /**
  * Is a source anchor (`manga-chapter:1044`, `anime-episode:12`, …)
  * within the reader's progression? `null`/`undefined` anchors are

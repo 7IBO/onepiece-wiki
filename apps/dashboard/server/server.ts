@@ -2345,14 +2345,11 @@ export async function handleApiRequest(incoming: Request): Promise<Response> {
   }
 
   /**
-   * Stable rate-limit bucket key: the GitHub login, else the
-   * self-chosen nickname (a stable pseudo keeps its bucket), else the
-   * IP for read-only traffic with no session.
+   * Rate-limit bucket key: the GitHub login, else the IP. A nickname
+   * is changed at will, and would open a new bucket each time.
    */
   function rateLimitKey(): string {
-    if (session === null) return `ip:${ip}`;
-    if (session.kind === 'github') return `gh:${session.login.toLowerCase()}`;
-    return `anon:${session.nickname.toLowerCase()}`;
+    return session?.kind === 'github' ? `gh:${session.login.toLowerCase()}` : `ip:${ip}`;
   }
 
   function isAdminSession(): boolean {

@@ -43,7 +43,10 @@ import {
   cursorActive,
   earliestPoint,
   EMPTY_CURSOR,
+  givesAwayReveal,
   isDepartureVisible,
+  isLinkRevealed,
+  isRevealed,
   isSourceVisible,
   type ProgressCursor,
 } from './progress.ts';
@@ -1218,8 +1221,8 @@ function edgeQualifierLabel(
 /** Property entry kept after filtering, with reveal-safety metadata. */
 type FilteredEntry = {
   readonly row: PropertyRow;
-  /** A later entry of the same property is visible under the cursor. */
-  readonly hasLaterVisible: boolean;
+  /** The entries the reader sees hold its truth. */
+  readonly revealed: boolean;
 };
 
 function entryCanonScope(entry: PropertyRow): string | null {
@@ -1246,10 +1249,7 @@ function filterPropertyEntries(
     if (entryScope === null) return true;
     return scope === null ? DEFAULT_SCOPES.has(entryScope) : entryScope === scope;
   });
-  return visible.map((row) => ({
-    row,
-    hasLaterVisible: visible.some((other) => other.entry_index > row.entry_index),
-  }));
+  return visible.map((row) => ({ row, revealed: isRevealed(row, visible) }));
 }
 
 /**
@@ -1276,6 +1276,18 @@ function latestForInfobox(
  */
 function edgeEnded(edge: RelationRow, cursor: ProgressCursor): boolean {
   return isDepartureVisible(edge.until_source, cursor);
+}
+
+/** The source where a value or a link ends, once the reader has reached it. */
+function untilChip(
+  untilSource: string | null,
+  cat: ValidatedCatalogue,
+  locale: Locale,
+  cursor: ProgressCursor,
+): EntityChip | null {
+  return untilSource !== null && isDepartureVisible(untilSource, cursor)
+    ? chipFor(untilSource, cat, locale, cursor)
+    : null;
 }
 
 // ---------------------------------------------------------------------------
@@ -1975,12 +1987,12 @@ function buildEntryView(
   const value = displayValue(entry.row.value, 'value', schema, cat, locale, cursor);
   // Epistemic non-leak (WEB_APP.md § spoiler gating, rule 4): with an
   // active cursor, the concealed truth (`actual_value`) is shown only
-  // once the revealing entry — by construction a LATER entry — is
-  // itself visible. Without a cursor the wiki default shows all.
-  const revealSafe = !cursorActive(cursor) || entry.hasLaterVisible;
+  // once the entry that reveals it is itself visible (`isRevealed`). Without a cursor the wiki default shows all.
+  const revealSafe = !cursorActive(cursor) || entry.revealed;
   const actual = revealSafe
     ? displayValue(entry.row.value, 'actual_value', schema, cat, locale, cursor)
     : null;
+  const concealed = !revealSafe && givesAwayReveal(entry.row.epistemic_status, entry.row.value);
   const reviewStatus = readReviewStatus(entry.row.value['review_status']);
   return {
     display: value?.display ?? '—',
@@ -1988,13 +2000,13 @@ function buildEntryView(
     since: entry.row.since_source === null
       ? null
       : chipFor(entry.row.since_source, cat, locale, cursor),
-    until: entry.row.until_source === null
-      ? null
-      : chipFor(entry.row.until_source, cat, locale, cursor),
-    epistemic: epistemicView(cat, entry.row.epistemic_status, locale),
+    until: untilChip(entry.row.until_source, cat, locale, cursor),
+    epistemic: concealed ? null : epistemicView(cat, entry.row.epistemic_status, locale),
     actualDisplay: actual?.display ?? null,
     event: entry.row.event_id === null ? null : chipFor(entry.row.event_id, cat, locale, cursor),
-    qualifiers: collectQualifiers(entry.row.value, localQualifiers, cat, locale, cursor),
+    qualifiers: concealed
+      ? []
+      : collectQualifiers(entry.row.value, localQualifiers, cat, locale, cursor),
     reviewStatus,
   };
 }
@@ -2084,6 +2096,9 @@ function buildRelationViews(
     const target = targetRow === null
       ? chipOrPlaceholder(rel.target_entity_id, cat, locale, cursor)
       : chipForRow(targetRow, cat, locale, cursor);
+    const concealed = cursorActive(cursor)
+      && !isLinkRevealed(rel.qualifiers, rel.until_source, cursor)
+      && givesAwayReveal(rel.epistemic_status, rel.qualifiers);
     const item: RelationItemView = {
       target,
       image: targetRow === null ? null : resolveEntityImage(
@@ -2097,9 +2112,9 @@ function buildRelationViews(
       ),
       secondary: targetRow === null ? null : cardSecondary(targetRow, cat, locale, cursor),
       since: rel.since_source === null ? null : chipFor(rel.since_source, cat, locale, cursor),
-      until: rel.until_source === null ? null : chipFor(rel.until_source, cat, locale, cursor),
-      epistemic: epistemicView(cat, rel.epistemic_status, locale),
-      qualifiers: rel.qualifiers === null
+      until: untilChip(rel.until_source, cat, locale, cursor),
+      epistemic: concealed ? null : epistemicView(cat, rel.epistemic_status, locale),
+      qualifiers: concealed || rel.qualifiers === null
         ? []
         : collectQualifiers(rel.qualifiers, schema?.qualifiers ?? [], cat, locale, cursor),
     };
@@ -2187,9 +2202,7 @@ function memberRow(
     role: edgeQualifierLabel(edge, 'role', schema, cat, locale, cursor),
     rank: edgeQualifierLabel(edge, 'held_rank', schema, cat, locale, cursor),
     since: edge.since_source === null ? null : chipFor(edge.since_source, cat, locale, cursor),
-    until: edge.until_source === null || !isSourceVisible(edge.until_source, cursor)
-      ? null
-      : chipFor(edge.until_source, cat, locale, cursor),
+    until: untilChip(edge.until_source, cat, locale, cursor),
     stat: withStat ? cardStat(target, cat, locale, cursor) : null,
   };
 }
@@ -2226,9 +2239,7 @@ function buildCharacterTemplate(
       label: resolveEdgeLabel(edge, cat, locale),
       role: edgeQualifierLabel(edge, 'role', schema, cat, locale, cursor),
       rank: edgeQualifierLabel(edge, 'held_rank', schema, cat, locale, cursor),
-      until: edge.until_source !== null && edgeEnded(edge, cursor)
-        ? chipFor(edge.until_source, cat, locale, cursor)
-        : null,
+      until: untilChip(edge.until_source, cat, locale, cursor),
       members: members
         .sort((a, b) => byArrival(a.at, b.at, a.thumb.chip.name, b.thumb.chip.name))
         .map((member) => member.thumb),

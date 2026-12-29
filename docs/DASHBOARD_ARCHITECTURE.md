@@ -508,8 +508,8 @@ The four tiers:
 | Tier            | Identity                                 | Writes         | PR attribution                           | Rate-limit handle |
 | --------------- | ---------------------------------------- | -------------- | ---------------------------------------- | ----------------- |
 | **Visitor**     | no session                               | none (browse)  | n/a                                      | n/a               |
-| **Anonymous**   | better-auth anonymous session            | yes            | bold `**Pseudo**` plain text in PR body  | session userId    |
-| **Contributor** | GitHub login, not admin                  | yes            | `@login` mention in PR body Contributors | session userId    |
+| **Anonymous**   | better-auth anonymous session            | yes            | bold `**Pseudo**` plain text in PR body  | IP address        |
+| **Contributor** | GitHub login, not admin                  | yes            | `@login` mention in PR body Contributors | GitHub login      |
 | **Admin**       | GitHub login in `ADMIN_GITHUB_USERNAMES` | yes            | `@login` mention in PR body Contributors | exempt            |
 | **Moderator**   | same login, calling `/api/admin/*`       | merge / reject | n/a                                      | exempt            |
 
@@ -521,7 +521,9 @@ In code:
   public.
 - **Admin endpoints (`/api/admin/promote`, `/api/admin/reject`)**
   require `session.kind === 'github' && isAdmin(cfg, session.githubLogin)`.
-- **No `Co-authored-by` trailer** is emitted, regardless of tier.
+- **No `Co-authored-by` trailer** is emitted for a contributor,
+  regardless of tier (the one that promotes a staged image names the
+  admin who approved it, `docs/IMAGES.md`).
   The bot is the sole listed commit author; the human is named once
   in the PR body's `Contributors` section (ADR-016). This means
   authenticated users no longer see PR commits on their GitHub
@@ -537,12 +539,12 @@ In code:
 
 Anti-abuse surface:
 
-- **Per-session rate-limit** (in-memory token bucket keyed on the
-  session identity: login for GitHub, pseudo for anonymous;
-  falls back to IP for visitors who somehow hit the rate-limit
-  code path). Tunable env vars:
-  - `ANON_WRITE_LIMIT_PER_HOUR=10` (PR opens per session per hour)
-  - `ANON_UPLOAD_LIMIT_PER_HOUR=20` (R2 presigns per session per hour)
+- **Rate limit** (hourly counter in memory, so one per server
+  instance, keyed on the GitHub login, or on the IP address for an
+  anonymous session: a pseudo is changed at will). People behind one
+  address share its counter. Tunable env vars:
+  - `ANON_WRITE_LIMIT_PER_HOUR=10` (PR opens per key per hour)
+  - `ANON_UPLOAD_LIMIT_PER_HOUR=20` (R2 presigns per key per hour)
   - Admins are exempt.
 - **`BLOCKED_GITHUB_USERNAMES`** blocks authenticated trolls: the
   session cookie still issues but every write returns 403.
@@ -550,7 +552,7 @@ Anti-abuse surface:
   Matched against the `X-Forwarded-For` first-hop or the connecting
   socket address.
 - **Captcha** (Cloudflare Turnstile or similar) is deferred until
-  the per-session rate-limit demonstrably stops being enough.
+  the rate limit demonstrably stops being enough.
 
 ## "Your open contributions" panel (home page)
 
