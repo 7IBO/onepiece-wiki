@@ -162,18 +162,21 @@ Mechanism:
 - **Promotion is dashboard-driven, not workflow-driven** (see ADR-015
   "Promotion path — revised"). The admin clicks Approve in the
   queue UI (Phase 7.3) → `POST /api/admin/promote { prNumber }` →
-  `apps/dashboard/server/admin-promote.ts` runs the full sequence in
-  one transaction:
+  `apps/dashboard/server/admin-promote.ts` runs the sequence:
   1. Read PR + every changed image entity file from the PR head.
   2. Collect all `staging://pending/<key>` references.
   3. S3-copy each `pending/<key>` → `images/<key>` on R2.
   4. Push a single rewrite commit per touched file on the PR head
      branch (Co-authored-by the approver).
-  5. Squash-merge the PR via the GitHub API.
-  6. Best-effort delete the `pending/` sources.
+  5. Best-effort delete the `pending/` sources.
+  6. Stop: the rewrite is a new commit, and `main` waits for its
+     checks. The queue says so; a second Approve, once they pass, finds
+     nothing staged and squash-merges the PR (as the first one does for
+     a PR with no staged image).
 - **Reject path**: `POST /api/admin/reject { prNumber }` →
   `rejectAndCleanupPR()` closes the PR + deletes the staged
-  objects it introduced.
+  objects it introduced. A PR rejected between the two approvals leaves
+  its public copy in `images/`, which no page names.
 - An R2 bucket lifecycle rule deletes anything in `pending/` older
   than 14 days, covering abandoned uploads, race-deleted sources,
   and any pending PRs the admin neither approves nor rejects.

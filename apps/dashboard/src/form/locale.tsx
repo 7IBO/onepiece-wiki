@@ -142,6 +142,11 @@ const UI_STRINGS = {
   queueReject: { en: 'Reject', fr: 'Rejeter' },
   queueWorking: { en: 'Working…', fr: 'En cours…' },
   queueApproved: { en: 'PR #{n} merged.', fr: 'PR #{n} fusionnée.' },
+  queuePromoted: {
+    en: 'Images of PR #{n} published. Its checks run again: approve once more when they pass.',
+    fr:
+      'Images de la PR #{n} publiées. Ses contrôles repassent : approuve encore une fois quand ils sont verts.',
+  },
   queueRejected: { en: 'PR #{n} closed.', fr: 'PR #{n} fermée.' },
   queueOpenOnGithub: { en: 'Open on GitHub', fr: 'Ouvrir sur GitHub' },
   queueConfirmApproveTitle: {

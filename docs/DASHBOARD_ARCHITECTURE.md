@@ -607,9 +607,9 @@ preview thumbnails for any staged image referenced via the
 
 Actions delegate to the GitHub API server-side:
 
-- **Approve & merge** → squash-merge. Triggers `promote-images.yml`
-  which copies referenced `pending/` keys to `images/` and opens a
-  follow-up commit rewriting `staging://` URLs.
+- **Approve & merge** → squash-merge. With a staged image, the first
+  approval copies it to `images/` and rewrites its address on the
+  branch; a second one merges, once the checks pass (`IMAGES.md`).
 - **Request changes** → comment + mark PR as draft.
 - **Close** → close without merge; R2 lifecycle purges the staged
   bytes after 14 days.

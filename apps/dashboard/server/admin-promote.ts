@@ -12,10 +12,12 @@
  *  4. Pushes a single commit on the PR head branch that rewrites
  *     `staging://...` URLs in those files to the canonical
  *     `${R2_PUBLIC_BASE_URL}/<key>` URLs.
- *  5. Squash-merges the PR.
- *  6. Best-effort deletes the now-redundant `pending/` source
+ *  5. Best-effort deletes the now-redundant `pending/` source
  *     objects. The R2 lifecycle rule (auto-purge > 14 days) is
  *     the safety net.
+ *  6. Stops there when it pushed a commit: `main` only takes a PR
+ *     whose checks pass on its last commit, and that commit is new.
+ *     A second approval finds nothing staged, and squash-merges.
  *
  * "Reject" flow (separate function): close the PR + best-effort
  * delete the staged sources.
@@ -69,11 +71,17 @@ async function r2Client(cfg: R2Config): Promise<S3Client> {
   });
 }
 
+/** GitHub gives a path from the root of the repository, with no leading slash. */
+export function isImageEntityPath(path: string): boolean {
+  return /^data\/universes\/[^/]+\/entities\/image\/[^/]+\.json$/.test(path);
+}
+
 const STAGING_RE = /staging:\/\/(pending\/[A-Za-z0-9._\-/]+)/g;
 
 export type PromoteOutcome = {
   readonly prNumber: number;
-  readonly mergedSha: string;
+  /** Null when the images were promoted and the PR waits for its checks. */
+  readonly mergedSha: string | null;
   readonly promoted: readonly { stagingKey: string; publicKey: string; }[];
   readonly rewrittenPaths: readonly string[];
 };
@@ -106,7 +114,7 @@ export async function promoteAndMergePR(args: {
   // narrow the scan to those so we don't pay for every changed
   // JSON file in a large PR.
   const imageFiles = pr.files.filter((f) =>
-    /\/data\/universes\/[^/]+\/entities\/image\//.test(f.path)
+    isImageEntityPath(f.path)
     && (f.status === 'added' || f.status === 'modified')
   );
 
@@ -176,15 +184,6 @@ export async function promoteAndMergePR(args: {
     rewrittenPaths.push(path);
   }
 
-  // All cleaned up — merge.
-  const merge = await mergePullRequest(args.octokit, args.cfg, args.prNumber, {
-    title: pr.title,
-    message: `Approved by @${args.approverLogin} via dashboard admin queue.`,
-  });
-  if (!merge.merged) {
-    throw new Error(`Merge call returned merged=false for PR #${args.prNumber}.`);
-  }
-
   // Best-effort cleanup of the now-redundant pending/ source objects.
   // R2 lifecycle (14d) is the safety net if any delete fails.
   for (const { stagingKey } of promoted) {
@@ -198,6 +197,18 @@ export async function promoteAndMergePR(args: {
         }\n`,
       );
     }
+  }
+
+  if (rewrittenPaths.length > 0) {
+    return { prNumber: args.prNumber, mergedSha: null, promoted, rewrittenPaths };
+  }
+
+  const merge = await mergePullRequest(args.octokit, args.cfg, args.prNumber, {
+    title: pr.title,
+    message: `Approved by @${args.approverLogin} via dashboard admin queue.`,
+  });
+  if (!merge.merged) {
+    throw new Error(`Merge call returned merged=false for PR #${args.prNumber}.`);
   }
 
   return {
@@ -223,9 +234,7 @@ export async function rejectAndCleanupPR(args: {
   if (pr.state !== 'open') {
     throw new Error(`PR #${args.prNumber} is not open (state=${pr.state}).`);
   }
-  const imageFiles = pr.files.filter((f) =>
-    /\/data\/universes\/[^/]+\/entities\/image\//.test(f.path)
-  );
+  const imageFiles = pr.files.filter((f) => isImageEntityPath(f.path));
   const stagingKeys = new Set<string>();
   for (const f of imageFiles) {
     // eslint-disable-next-line no-await-in-loop

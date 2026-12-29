@@ -885,8 +885,12 @@ export const api = {
   async adminPullDetail(prNumber: number): Promise<PullDetail> {
     return getJson(`/api/admin/pulls/${prNumber}/detail`);
   },
-  /** Approve: promote staged images (if any) + squash-merge. Admin-only. */
-  async adminPromote(prNumber: number): Promise<unknown> {
+  /**
+   * Approve: promote staged images (if any), else squash-merge. A null
+   * `mergedSha` means the images moved and the checks run again: approve
+   * once more when they pass. Admin-only.
+   */
+  async adminPromote(prNumber: number): Promise<{ readonly mergedSha: string | null; }> {
     return postJson('/api/admin/promote', { prNumber });
   },
   /** Reject: close the PR + delete its staged R2 objects. Admin-only. */
