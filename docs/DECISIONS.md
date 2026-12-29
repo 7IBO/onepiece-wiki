@@ -8882,6 +8882,33 @@ alone holds (a filler arc) keeps its episode.
 - `bun run check:compat` passes: the flag is not part of the contract it
   compares, and no relation type loses or changes a field.
 
+## ADR-145: The dashboard keeps its own form and its own API hook
+
+**Date**: 2026-12-29
+
+**Context**: the stack in `CLAUDE.md` imposed React Hook Form and
+TanStack Query. No `package.json` installs either: the form generator
+was written on React state and the generated Zod schemas, and pages read
+the API through a small hook (`use-api-resource.ts`).
+
+**Options**:
+
+- A: Write down what the code does.
+- B: Bring both libraries in, and rewrite the form generator on them.
+
+**Choice**: A.
+
+**Rationale**: the dashboard is to be replaced by the workshop inside
+the public site (`ROADMAP.md`). Rewriting its forms now buys nothing a
+reader or an editor would see, and a rule nothing follows misleads
+whoever reads it first.
+
+**Consequences**: `CLAUDE.md`, `ARCHITECTURE.md`, `CONVENTIONS.md`,
+`DASHBOARD_ARCHITECTURE.md` and the dashboard skill say what is there.
+Older entries that mention either library describe an intent, not the
+code. The workshop chooses its own form library, if it needs one, when it is
+drawn.
+
 ## Template for new entries
 
 ```

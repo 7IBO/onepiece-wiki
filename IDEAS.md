@@ -257,7 +257,7 @@ do NOT want to break the existing entity edit flow for them:
   unchanged.
 - The "Apparitions" surface on the entity edit page must NOT
   render for entities whose type is in `SOURCE_TYPE_IDS` (already
-  defined in `apps/dashboard/api/server.ts`). Sources are the
+  defined in `apps/dashboard/server/server.ts`). Sources are the
   destinations of apparitions, never the origin: `appears-in`
   isn't even a valid relation from a source type per the schema's
   `valid_from_types`. Showing an "Apparitions: 0" empty state on

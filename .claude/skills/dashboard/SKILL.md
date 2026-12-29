@@ -6,16 +6,18 @@ version: "1.0.0"
 
 # Dashboard (TanStack Start)
 
-Admin editing app. Reads via server functions; writes open GitHub PRs.
+Admin editing app. Reads through `/api/*`; writes open GitHub PRs.
 Full architecture: `/docs/DASHBOARD_ARCHITECTURE.md`, ADR-018/019.
 
 ## Stack & patterns
 
 - **TanStack Start** (file-based routing + server routes), **Base UI**
-  with **Tailwind v4**, **React Hook Form** + the zod resolver, and
-  **TanStack Query** for server state.
+  with **Tailwind v4**. No form or query library: `EntityForm` keeps
+  its draft in React state, pages read the API through
+  `src/hooks/use-api-resource.ts`, the schemas through the cached
+  `use-schema-catalogue.ts` (ADR-145).
 - **API**: every `/api/*` request goes through the splat server route
-  `src/routes/api/$.ts` → `handleApiRequest` in `api/server.ts`. Add a
+  `src/routes/api/$.ts` → `handleApiRequest` in `server/server.ts`. Add a
   new endpoint to that route table: do not scatter one file per
   endpoint.
 - **Forms are 100% schema-driven**: no per-entity-type form code. If
@@ -30,22 +32,30 @@ Full architecture: `/docs/DASHBOARD_ARCHITECTURE.md`, ADR-018/019.
 
 Under `apps/dashboard/src/**`, import WITHOUT `.ts`/`.tsx` extensions
 (Vite resolves; `bun run check:frontend-extensions` enforces it). The
-`api/` and `packages/` trees DO use explicit extensions.
+`server/` and `packages/` trees DO use explicit extensions.
 
 ## Deploy: do NOT regress (ADR / PR #23)
 
-The nitro **`vercel`** preset (active when `VERCEL` is set) emits the
-**Vercel Build Output API** to `apps/dashboard/.vercel/output/`:
-`config.json` routes `/(.*) → /__server` plus the serverless function
-in `functions/__server.func/`.
+The Vercel project's Root Directory is `apps/dashboard`, with the
+`tanstack-start` framework set in the project. The nitro **`vercel`**
+preset (active when `VERCEL` is set) writes `.vercel/output` there, and
+Vercel reads it in place: nothing is moved or declared by hand.
 
-- `vercel.json` must **NOT** declare a static `outputDirectory` /
-  `framework`: that makes Vercel serve `.output` statically and never
-  deploy the function, 404-ing **every** `/api/*` route (and SSR) while
-  the static shell still loads.
-- The Vercel project Root Directory is the repo root, so the
-  `buildCommand` relocates `apps/dashboard/.vercel/output` →
-  repo-root `.vercel/output` where Vercel reads the Build Output API.
+- The repo-root `vercel.json` is **not read** by this project. Do not
+  « fix » it, and do not move `.vercel/output` in a build command: both
+  were tried and broke the build or the preview (`docs/STATE.md`, « Dead
+  ends »). For the same reason, add no `apps/dashboard/vercel.json` with
+  `framework`, `outputDirectory` or `buildCommand`: it would be read, and
+  would win over the project's settings, which work.
+- No directory named `api/` at the root of `apps/dashboard`: Vercel turns
+  each of its files into a function and takes all of `/api/*` away from
+  the app. The server code lives in `server/`.
+- Under Node the server hands over its own request wrapper, which
+  `new Request(req, …)` refuses. Tests run under Bun and do not see it:
+  try a write on the built server (`node .output/server/index.mjs`, after
+  a build without `VERCEL`).
 
-Symptom to recognise: app shell loads but `/api/schemas`,
-`/api/auth/me`, … return 404 in production only.
+Symptom to recognise: the app shell loads but `/api/schemas`,
+`/api/auth/me`, … return 404 in production only. After a deploy that touches
+this, `/api/schemas` must answer 200 (read it signed in to Vercel: the
+project protects every deployment).

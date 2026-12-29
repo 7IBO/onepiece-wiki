@@ -18,7 +18,7 @@ everything is driven by schemas read at runtime.
 │                                     │
 │  Reads:                             │
 │    - Schemas (from /data/schemas/)  │
-│    - Entities (from SQLite)         │
+│    - Entities (from /data JSON)     │
 │                                     │
 │  Renders:                           │
 │    - Dynamic forms from schema      │
@@ -51,53 +51,25 @@ everything is driven by schemas read at runtime.
 
 ## Components of the dashboard
 
-### Pages (TanStack Router file-based routes)
-
-```
-apps/dashboard/app/routes/
-├── __root.tsx
-├── index.tsx                       # /
-├── _auth/
-│   ├── login.tsx                   # /login
-│   └── callback.tsx                # /auth/callback
-├── _app/                           # auth-gated
-│   ├── index.tsx                   # /dashboard
-│   ├── $type/
-│   │   ├── index.tsx               # /dashboard/$type
-│   │   ├── new.tsx                 # /dashboard/$type/new
-│   │   └── $id/
-│   │       ├── index.tsx           # /dashboard/$type/$id
-│   │       └── edit.tsx            # /dashboard/$type/$id/edit
-│   ├── schema/
-│   │   ├── index.tsx               # /dashboard/schema
-│   │   └── $type.tsx               # /dashboard/schema/$type (phase 5)
-│   └── vocabulary/
-│       └── $id.tsx                 # /dashboard/vocabulary/$id (phase 5)
-```
-
-### Server functions
-
-All write paths are server functions (TanStack Start), validated with Zod
-at entry:
-
-- `loadSchemasFn()`: returns the loaded, validated schemas
-- `getEntityFn(id)`: reads an entity from SQLite
-- `listEntitiesFn(type, query)`: list with pagination and search
-- `submitEditFn({ entityId, changes, baseSha, message })`: opens a PR
-- `submitNewEntityFn({ type, data })`: opens a PR creating a new entity
-- `getDraftsFn()`: lists user's drafts from server-side store
-  (phase 1: no server store; drafts are client-only)
+- **Pages**: `apps/dashboard/src/routes/`, file-based (TanStack Router).
+- **API**: every `/api/*` request goes through the splat route
+  `src/routes/api/$.ts` to `handleApiRequest` (`server/server.ts`),
+  whose header lists the endpoints. Writes are validated with Zod there
+  and open a pull request.
+- **Reads in the pages**: `useApiResource` for a resource, and
+  `useSchemaCatalogue` for the schemas, which it keeps in a cache.
+- **Drafts**: in the browser only (IndexedDB).
 
 ### Core data flow for editing
 
 1. User opens `/dashboard/character/monkey-d-luffy/edit`
-2. Server loader fetches the entity + its type schema
+2. The page fetches the entity and its type schema from the API
 3. Form generator renders a form tree from the schema
-4. User edits → React Hook Form holds state, Zod validates on blur
+4. User edits → the form holds its state in React, Zod validates it
 5. Auto-save to IndexedDB on every change
 6. User clicks "Submit"
-7. Client calls `submitEditFn` with the new entity and the base SHA
-8. Server function validates again with Zod, opens a PR via Octokit
+7. Client posts the new entity and the base SHA to `/api/entities/…`
+8. The server validates again with Zod, opens a PR via Octokit
 9. UI shows "Submitted! PR opened, waiting for review"
 
 ## Form generator
@@ -151,7 +123,7 @@ All value inputs receive:
 - `onChange(newValue)`: update callback
 - `error`: optional Zod error to display
 
-They never touch global state directly. The form library (React Hook Form)
+They never touch global state directly. `EntityForm` holds the draft and
 manages submission.
 
 ## Historical value editor
