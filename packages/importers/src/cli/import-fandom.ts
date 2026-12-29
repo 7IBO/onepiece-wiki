@@ -71,6 +71,7 @@ import { parseOrdinalRange, parseRenderedInfobox } from '../fandom/rendered-box.
 import { orderSagas, type SagaChainLink } from '../fandom/saga-order.ts';
 import { mapSaga } from '../fandom/saga.ts';
 import { mapShip } from '../fandom/ship.ts';
+import { fetchWithInfobox } from '../fandom/tabs-top.ts';
 import { loadVocabularyIndexes } from '../fandom/vocabulary.ts';
 import { mapVolume } from '../fandom/volume.ts';
 import { mapWeapon } from '../fandom/weapon.ts';
@@ -883,7 +884,7 @@ if (kind === 'crawl') {
   let failures = 0;
   for (const page of pages) {
     // eslint-disable-next-line no-await-in-loop
-    const parsed = await client.fetchParse(page);
+    const parsed = await fetchWithInfobox(client, page);
     const result = mapper(parsed);
     if (result === null) {
       process.stderr.write(`SKIP "${page}": no mappable infobox.\n`);
