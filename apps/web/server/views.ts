@@ -43,6 +43,7 @@ import {
   cursorActive,
   earliestPoint,
   EMPTY_CURSOR,
+  givesAwayReveal,
   isDepartureVisible,
   isSourceVisible,
   type ProgressCursor,
@@ -692,20 +693,6 @@ function epistemicView(
 ): { status: string; label: string; } | null {
   if (status === 'true') return null;
   return { status, label: vocabValueLabel(cat, 'epistemic-statuses', status, locale) };
-}
-
-/** Statuses that say, on their own, that the value will turn out false. */
-const FALSE_VALUE_STATUSES = new Set(['believed_by_world', 'believed_by_characters', 'retconned']);
-
-/**
- * Does the status, or a truth stored beside the value, tell a reader
- * who has not reached the reveal that there is one? Such an entry then
- * goes out as a plain value, without its status or its qualifiers
- * (« believed by », « known truth by »).
- */
-function givesAwayReveal(status: string, payload: Record<string, unknown> | null): boolean {
-  return FALSE_VALUE_STATUSES.has(status)
-    || (payload?.['actual_value'] ?? payload?.['actual_value_key'] ?? null) !== null;
 }
 
 // ---------------------------------------------------------------------------

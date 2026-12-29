@@ -8,6 +8,7 @@ import { resolveAvailabilityUrl } from '../links.ts';
 import {
   EMPTY_CURSOR,
   gateCursor,
+  givesAwayReveal,
   isDepartureVisible,
   isSourceVisible,
   mangaReachedAt,
@@ -219,5 +220,21 @@ describe('an episode reaches the chapters it adapts', () => {
     expect(gateCursor({ manga: 40, anime: null }, rows)).toEqual({ manga: 40, anime: null });
     expect(gateCursor({ manga: 40, anime: 5 }, rows)).toEqual({ manga: 40, anime: 5 });
     expect(gateCursor(EMPTY_CURSOR, rows)).toBe(EMPTY_CURSOR);
+  });
+});
+
+describe('givesAwayReveal', () => {
+  test('a status that says the value is false, or a truth beside it', () => {
+    for (const status of ['believed_by_world', 'believed_by_characters', 'retconned']) {
+      expect(givesAwayReveal(status, null)).toBe(true);
+    }
+    expect(givesAwayReveal('rumored', { value: 'a', actual_value: 'b' })).toBe(true);
+    expect(givesAwayReveal('rumored', { value_key: 'a', actual_value_key: 'b' })).toBe(true);
+  });
+
+  test('a status the story itself gives at that moment stays', () => {
+    for (const status of ['true', 'confirmed', 'revealed_to_reader', 'rumored', 'implied']) {
+      expect(givesAwayReveal(status, { value: 'a' })).toBe(false);
+    }
   });
 });

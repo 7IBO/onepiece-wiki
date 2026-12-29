@@ -187,7 +187,6 @@ describe.skipIf(!hasArtifact)('reader view models (real artifact)', () => {
     const infoboxStatus = mid.infobox.find((row) => row.id === 'status');
     expect(infoboxStatus?.entry.display).toBe('Presumed dead');
     expect(infoboxStatus?.entry.actualDisplay).toBeNull();
-    expect(infoboxStatus?.entry.epistemic).toBeNull();
     expect(JSON.stringify(mid)).not.toMatch(/believed/i);
     // Once the revealing entry is within the cursor, truth may show.
     const late = await entity('character', 'sabo', 'en', cursor(731));

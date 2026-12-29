@@ -112,7 +112,7 @@ Semantics (v1):
    value: neither its status (« believed by the world ») nor its
    qualifiers (`believed_by`, `known_truth_by`) reach the browser, since
    either tells the reader the value is false (`givesAwayReveal`,
-   `server/views.ts`). A `retconned` entry follows the same rule; a
+   `server/progress.ts`). A `retconned` entry follows the same rule; a
    status the story gives at that moment (`rumored`, `implied`) shows. A
    link has no later entry: its `until` plays the reveal.
 5. Relation edges carry `since` too: same rule as (1). An `until` past
