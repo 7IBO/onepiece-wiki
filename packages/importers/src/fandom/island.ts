@@ -51,6 +51,7 @@ import {
   PRESENTATION_PARAMS,
   readJapaneseName,
   slugify,
+  splitSegments,
 } from './box.ts';
 import type { ParsedPage } from './client.ts';
 import { buildQrefTable, cleanValue, findTemplate, parseLooseNumber } from './wikitext.ts';
@@ -239,12 +240,13 @@ export function mapIsland(page: ParsedPage, ctx: BoxMapContext = {}): IslandMapR
 
   // `affiliation` ne dit pas qui gouverne : Fandom y range tout ce qui
   // est lié au lieu (Amazon Lily y a les Kuja et Luffy, leur ami, mais
-  // pas l'impératrice). Aucune relation d'un lieu ne porte ce sens, donc
-  // le champ est signalé et n'écrit pas de lien.
+  // pas l'impératrice). Le champ est donc signalé, sans lien : `ruled-by`,
+  // `controls-territory` ou `based-in` se choisissent en lisant la page.
   const affiliationRaw = get('affiliation');
   if (affiliationRaw !== undefined) {
+    const names = splitSegments(affiliationRaw).map(cleanValue).filter((name) => name !== '');
     warnings.push(
-      `affiliation: "${cleanValue(affiliationRaw)}" — lié au lieu, sans dire s'il le gouverne ; `
+      `affiliation: "${names.join(', ')}" — lié au lieu, sans dire s'il le gouverne ; `
         + 'aucun lien écrit',
     );
   }

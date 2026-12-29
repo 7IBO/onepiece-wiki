@@ -26,7 +26,8 @@ this file is the current status + the open threads.
   relecture de leur page : Amazon Lily, Karai Bari, Cactus Island et les
   quatre îles du jeu Unlimited Cruise. Plus aucun lieu n'a de dirigeant ;
   ceux qui en ont un (Boa Hancock à Amazon Lily) sont à écrire à la main
-  ou depuis une source qui le dit.
+  ou depuis une source qui le dit. De même pour Buggy's Delivery, dont
+  Karai Bari est la base (`based-in`).
 
 ## 2026-12-29 : les finitions (étape 2, huitième PR)
 

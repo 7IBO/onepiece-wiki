@@ -113,7 +113,9 @@ describe('mapIsland', () => {
     );
     expect(result?.entity.relations).toEqual([]);
     expect(
-      result?.warnings.some((w) => w.startsWith('affiliation:') && w.includes('Monkey D. Luffy')),
+      result?.warnings.some((w) =>
+        w.startsWith('affiliation: "Kuja, Kuja Pirates, Monkey D. Luffy"')
+      ),
     ).toBe(true);
   });
 
