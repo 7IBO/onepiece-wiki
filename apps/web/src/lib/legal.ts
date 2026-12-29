@@ -52,7 +52,7 @@ const NOTICES: Record<Locale, LegalNotice> = {
         title: 'Cookies et données',
         lines: [
           'Le wiki ne demande aucun compte et ne mesure pas son audience. Comme tout hébergeur, Vercel garde un temps les journaux techniques des requêtes, adresse IP comprise.',
-          'Il dépose trois cookies techniques, gardés un an sur ton appareil : ta progression dans l’œuvre, ta langue, et le fait d’avoir vu le message d’accueil. Ils ne servent qu’à afficher les pages.',
+          'Le wiki dépose deux cookies techniques, gardés jusqu’à un an sur ton appareil : ta progression dans l’œuvre et ta langue. Ils ne servent qu’à afficher les pages.',
         ],
       },
     ],
@@ -86,7 +86,7 @@ const NOTICES: Record<Locale, LegalNotice> = {
         title: 'Cookies and data',
         lines: [
           'The wiki asks for no account and does not measure its audience. Like any host, Vercel keeps the technical request logs for a while, IP address included.',
-          'It sets three technical cookies, kept for a year on your device: your progress in the story, your language, and whether you have seen the welcome message. They are only used to display the pages.',
+          'The wiki sets two technical cookies, kept for up to a year on your device: your progress in the story and your language. They are only used to display the pages.',
         ],
       },
     ],
