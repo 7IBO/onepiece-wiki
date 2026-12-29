@@ -850,7 +850,8 @@ See ADR-015 for the decision detail.
   max P files per PR), `BLOCKED_GITHUB_USERNAMES` env var to revoke
   abusive accounts without code changes.
 - Auto-merge workflow only auto-merges PRs co-authored by an admin;
-  contributor PRs always wait for explicit admin merge.
+  contributor PRs always wait for explicit admin merge (the workflow
+  was removed on 2026-12-29, `GITHUB_INTEGRATION.md`).
 
 ### Sub-phases
 

@@ -9,8 +9,8 @@
  *
  * Save inside the drawer opens its own PR (via the same `api.saveEntity`
  * flow as the full-page editor). Multiple PRs from the same editing
- * session are fine — each is a separate review unit, and a maintainer
- * with auto-merge privileges will see them all land in seconds.
+ * session are fine — each is a separate review unit in the moderation
+ * queue.
  *
  * Implementation: plain controlled portal (not Base UI's Dialog). The
  * Dialog primitive added focus-trap + scroll-lock side effects that

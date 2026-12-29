@@ -15,7 +15,7 @@ this file is the current status + the open threads.
 > consciemment, pas à les interdire. Casser + migrer le corpus d'un
 > coup est le mode normal.
 
-**Last updated**: 2026-12-29 (l'installation figée sur Vercel)
+**Last updated**: 2026-12-29 (actions GitHub épinglées)
 
 ## 2026-12-29 : les en-têtes de sécurité et les robots
 
@@ -32,6 +32,14 @@ this file is the current status + the open threads.
 - `@base-ui-components/react`, renommé par ses auteurs, est retiré ; la
   case à cocher vient de `@base-ui/react`, comme le reste. `nitro`, en
   bêta, est en version exacte.
+
+## 2026-12-29 : des actions GitHub épinglées
+
+- Chaque workflow désigne ses actions par commit, sa version à côté : six
+  d'entre eux écrivent dans le dépôt.
+- `auto-merge-dashboard.yml` est retiré : il n'activait plus rien depuis
+  l'ADR-016 et gardait un droit d'écriture. Les PR du dashboard passent
+  par la file de modération (`GITHUB_INTEGRATION.md`).
 
 ## 2026-12-29 : des consignes périmées retirées
 
