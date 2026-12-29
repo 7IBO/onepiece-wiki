@@ -119,6 +119,11 @@ The sea of a place (`region`) carries no chapter either, so it never names
 a half of the Grand Line the reader has not heard of: a page open before
 433 (New World) or 594 (Paradise) says `grand_line`.
 
+The French name of a place is the title of its page on the French wiki, as
+the English page links it (`[[fr:…]]`, in the official copy). A title that
+names another place or carries a disambiguator is corrected by hand; a page
+with no such link has no French name, and none is made up.
+
 ## The loop
 
 ```

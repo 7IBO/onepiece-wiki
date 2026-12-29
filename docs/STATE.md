@@ -17,6 +17,14 @@ this file is the current status + the open threads.
 
 **Last updated**: 2026-12-29 (une révélation ne se devine plus avant l'heure)
 
+## 2026-12-30 : 266 lieux en français
+
+- Le nom français vient du lien que chaque page de la copie officielle fait
+  vers le wiki français : 165 changent (Pays des Wa, Village de Sirop, Cap
+  des Jumeaux), les autres s'écrivent pareil dans les deux langues.
+- 98 lieux n'ont pas de nom français dans la copie. Ils gardent leur nom
+  anglais.
+
 ## 2026-12-29 : 118 personnages de plus
 
 - Rosinante, Magellan, Shiryu, Sugar, Otohime, les commandants
