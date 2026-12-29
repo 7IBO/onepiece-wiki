@@ -21,8 +21,8 @@ this file is the current status + the open threads.
 
 - La skill du dashboard donnait des consignes de déploiement qui avaient
   déjà cassé la construction ; elle dit maintenant ce que fait Vercel.
-- React Hook Form et TanStack Query ne sont plus imposés : le dashboard
-  ne les a jamais installés (ADR-145).
+- React Hook Form et TanStack Query ne sont plus imposés : le dépôt
+  n'installe ni l'un ni l'autre (ADR-145).
 - Le fil « `apps/web` n'est déployé nulle part » est clos : le site est
   en production sous Next.js depuis l'ADR-141.
 

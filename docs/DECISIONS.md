@@ -8905,7 +8905,8 @@ whoever reads it first.
 
 **Consequences**: `CLAUDE.md`, `ARCHITECTURE.md`, `CONVENTIONS.md`,
 `DASHBOARD_ARCHITECTURE.md` and the dashboard skill say what is there.
-The workshop chooses its own form library, if it needs one, when it is
+Older entries that mention either library describe an intent, not the
+code. The workshop chooses its own form library, if it needs one, when it is
 drawn.
 
 ## Template for new entries

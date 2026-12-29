@@ -81,7 +81,7 @@ When a slug changes (rename, disambiguation), the old slug is appended to
 - **Component files**: PascalCase (`EntityEditor.tsx`)
 - **Other files**: kebab-case (`entity-editor.ts`, `use-form-state.ts`)
 - **Hooks**: `use-` prefix in file name, `use` prefix in export
-- **Server functions**: suffix `Fn` in name (`getEntityFn`, `saveEntityFn`)
+- **Server functions** (`createServerFn`): suffix `Fn` in name
 
 ### Folders
 
