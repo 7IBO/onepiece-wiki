@@ -1,8 +1,7 @@
 /**
  * MediaWiki content-API client for onepiece.fandom.com (ADR-079).
  *
- * It speaks the API's language to the official copy of the wiki, never
- * to the live site (ADR-150). This client:
+ * It asks the official copy of the wiki, never the site (ADR-150). It:
  *
  *  - builds the request URLs and parses the response envelopes,
  *  - takes an injectable `fetchImpl` so tests run on fixtures with
