@@ -39,9 +39,11 @@ publication, a spend, a bulk deletion), still waits.
 
 - **Deploy config** (`vercel.json`, `apps/web/next.config.ts`, the Node
   version of `apps/web/package.json`'s `engines`, the dashboard's nitro
-  preset and `NITRO_PRESET`) cannot be verified locally, and pull requests get no preview
-  deployment. The pull request says so; the thread checks both sites in
-  production right after the merge, and reverts at once if one fails.
+  preset and `NITRO_PRESET`) cannot be verified locally, and a pull request gets no
+  preview deployment by itself. The thread starts one by hand for each
+  project (Vercel's `create_deployment`, on the commit) and reads its
+  pages; it checks both sites in production right after the merge, and
+  reverts at once if one fails.
 - **Pull requests labelled `via-dashboard` or `import`** keep their own
   path: an admin in the moderation queue (ADR-079);
   `auto-merge-dashboard.yml` enables nothing on them today

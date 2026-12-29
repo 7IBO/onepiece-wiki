@@ -15,7 +15,16 @@ this file is the current status + the open threads.
 > consciemment, pas à les interdire. Casser + migrer le corpus d'un
 > coup est le mode normal.
 
-**Last updated**: 2026-12-29 (les dernières fuites de titres)
+**Last updated**: 2026-12-29 (l'installation figée sur Vercel)
+
+## 2026-12-29 : l'installation figée sur Vercel
+
+- Les deux projets Vercel installent avec le Bun du dépôt (1.3.6) et le
+  lockfile tel quel (`DEPLOYMENT.md`, §1). Bun passera à la 1.5.1 à sa
+  sortie : la 1.5.0 attend un correctif.
+- `@base-ui-components/react`, renommé par ses auteurs, est retiré ; la
+  case à cocher vient de `@base-ui/react`, comme le reste. `nitro`, en
+  bêta, est en version exacte.
 
 ## 2026-12-29 : des consignes périmées retirées
 

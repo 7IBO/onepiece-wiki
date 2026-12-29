@@ -8,7 +8,6 @@
     "@types/diff",
     "@types/react-dom",
     "react-dom",
-    "@base-ui-components/react",
     "lefthook",
     "shadcn",
     "jscpd"

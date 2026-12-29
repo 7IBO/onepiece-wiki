@@ -44,9 +44,10 @@ Vercel reads it in place: nothing is moved or declared by hand.
 - The repo-root `vercel.json` is **not read** by this project. Do not
   « fix » it, and do not move `.vercel/output` in a build command: both
   were tried and broke the build or the preview (`docs/STATE.md`, « Dead
-  ends »). For the same reason, add no `apps/dashboard/vercel.json` with
-  `framework`, `outputDirectory` or `buildCommand`: it would be read, and
-  would win over the project's settings, which work.
+  ends »). `apps/dashboard/vercel.json` is read,
+  and sets the install command alone: add no `framework`,
+  `outputDirectory` or `buildCommand` there, they would win over the
+  project's settings, which work.
 - No directory named `api/` at the root of `apps/dashboard`: Vercel turns
   each of its files into a function and takes all of `/api/*` away from
   the app. The server code lives in `server/`.
