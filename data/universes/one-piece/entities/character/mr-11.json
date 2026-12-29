@@ -16,6 +16,10 @@
       {
         "value": "alive",
         "since": "manga-chapter:128"
+      },
+      {
+        "value": "dead",
+        "since": "manga-chapter:159"
       }
     ],
     "birthday": {
