@@ -86,11 +86,22 @@ function anchor(node: GraphNode): Point {
 
 const figure = (n: number): string => String(Math.round(n * 10) / 10);
 
-/** A line bent towards the middle, so two names on one side do not hide it. */
-function chord(a: Point, b: Point): string {
-  const x = 50 + ((a.x + b.x) / 2 - 50) * 0.15;
-  const y = 50 + ((a.y + b.y) / 2 - 50) * 0.8;
-  return `M${figure(a.x)} ${figure(a.y)}Q${figure(x)} ${figure(y)} ${figure(b.x)} ${figure(b.y)}`;
+/**
+ * The line between two neighbours, bent clear of the names: outwards
+ * between two that stand side by side on the ring, inwards past the
+ * names between two others, and around the middle when it would cross it.
+ */
+function chord(a: Point, b: Point, adjacent: boolean): string {
+  const middle = { x: (a.x + b.x) / 2 - 50, y: (a.y + b.y) / 2 - 50 };
+  const length = Math.hypot(b.x - a.x, b.y - a.y);
+  const across = Math.hypot(middle.x, middle.y) < 12;
+  const bend = adjacent
+    ? { x: middle.x * 1.35, y: middle.y * 1.35 }
+    : across
+    ? { x: (a.y - b.y) / length * 60, y: (b.x - a.x) / length * 60 }
+    : { x: middle.x * 0.15, y: middle.y * 0.8 };
+  const control = `${figure(50 + bend.x)} ${figure(50 + bend.y)}`;
+  return `M${figure(a.x)} ${figure(a.y)}Q${control} ${figure(b.x)} ${figure(b.y)}`;
 }
 
 /**
@@ -108,7 +119,7 @@ export function buildLinkGraph(
     ...entry,
     ...place(index, shown.length),
   }));
-  const at = new Map(nodes.map((node) => [node.target.id, anchor(node)]));
+  const at = new Map(nodes.map((node, index) => [node.target.id, { index, ...anchor(node) }]));
   const pairs = new Set<string>();
   const between: NeighbourLink[] = [];
   const chords: string[] = [];
@@ -120,7 +131,8 @@ export function buildLinkGraph(
     between.push(link);
     if (pairs.has(pair)) continue;
     pairs.add(pair);
-    chords.push(chord(a, b));
+    const apart = Math.abs(a.index - b.index);
+    chords.push(chord(a, b, apart === 1 || apart === nodes.length - 1));
   }
   if (groups.length < 2 && chords.length === 0) return null;
   return {

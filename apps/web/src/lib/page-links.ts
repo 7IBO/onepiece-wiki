@@ -41,7 +41,8 @@ function fromItem(item: RelationItemView): PageLink {
   return {
     target: item.target,
     image: item.image,
-    detail: item.epistemic?.label ?? item.secondary,
+    // An arc's second line is its bare number: it says nothing beside a name.
+    detail: item.epistemic?.label ?? (/^\d+$/.test(item.secondary ?? '') ? null : item.secondary),
     since: item.since,
   };
 }
