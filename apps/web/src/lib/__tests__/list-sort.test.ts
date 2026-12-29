@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'bun:test';
 import type { EntityListItem } from '../../../server/views';
-import { listHref, readListQuery, sortItems, sortsOf } from '../list-query';
+import { applyListQuery, listHref, readListQuery, sortItems, sortsOf } from '../list-query';
 
 function item(
   slug: string,
@@ -11,6 +11,7 @@ function item(
   return {
     slug,
     name: slug,
+    english: slug,
     ordinal,
     facets: {},
     image: null,
@@ -61,5 +62,23 @@ describe('the order of a list', () => {
     expect(listHref('/characters', query, { sort: 'arrival' })).toBe('/characters?sort=arrival');
     expect(listHref('/characters', query, { page: 2 })).toBe('/characters?sort=name&page=2');
     expect(readListQuery({ sort: 'bounty' }, []).sort).toBeNull();
+  });
+});
+
+describe('the name filter', () => {
+  const places = [
+    { ...item('wano-country', 0, 909), name: 'Pays des Wa', english: 'Wano Country' },
+    { ...item('arabasta-kingdom', 0, 155), name: "Royaume d'Alabasta", english: 'Arabasta' },
+  ];
+  const found = (q: string): readonly string[] =>
+    slugs(applyListQuery(places, readListQuery({ q }, [])));
+
+  it('finds a page by the name shown and by its English name', () => {
+    expect(found('pays')).toEqual(['wano-country']);
+    expect(found('wano')).toEqual(['wano-country']);
+  });
+
+  it('takes a curly apostrophe for a straight one', () => {
+    expect(found('d’alabasta')).toEqual(['arabasta-kingdom']);
   });
 });

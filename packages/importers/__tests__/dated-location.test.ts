@@ -30,6 +30,12 @@ describe('mapDatedLocation', () => {
     expect(out?.translations.ja).toEqual({ 'location.salt-tower.name': '塩' });
   });
 
+  it('gives no Japanese name when the box says N/A', () => {
+    const { wikitext, ...rest } = page('New World');
+    const out = mapDatedLocation({ ...rest, wikitext: wikitext.replace('塩', 'N/A') }, ROW);
+    expect(out?.translations).not.toHaveProperty('ja');
+  });
+
   it('gives no sea when the box names another place', () => {
     const out = mapDatedLocation(page('Salt Island'), ROW);
     expect(out?.entity['properties']).not.toHaveProperty('region');

@@ -50,7 +50,8 @@ export function isFiltered(query: ListQuery): boolean {
 }
 
 function fold(value: string): string {
-  return value.normalize('NFD').replace(/\p{Diacritic}/gu, '').toLocaleLowerCase();
+  return value.normalize('NFD').replace(/\p{Diacritic}/gu, '').replaceAll('’', "'")
+    .toLocaleLowerCase();
 }
 
 export function applyListQuery(
@@ -62,7 +63,7 @@ export function applyListQuery(
     for (const [facet, value] of Object.entries(query.facets)) {
       if (item.facets[facet] !== value) return false;
     }
-    return needle === '' || fold(item.name).includes(needle);
+    return needle === '' || [item.name, item.english].some((name) => fold(name).includes(needle));
   });
 }
 
