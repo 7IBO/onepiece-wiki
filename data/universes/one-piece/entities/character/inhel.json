@@ -1,0 +1,23 @@
+{
+  "id": "character:inhel",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "inhel",
+  "canonical_name_key": "character.inhel.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.inhel.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:750"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:750"
+      }
+    ]
+  },
+  "relations": []
+}

@@ -1,0 +1,53 @@
+{
+  "id": "character:t-bone",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "t-bone",
+  "canonical_name_key": "character.t-bone.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.t-bone.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:366"
+      }
+    ],
+    "epithet": [
+      {
+        "value_key": "character.t-bone.epithet.ship-cutter",
+        "since": "manga-chapter:371"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:366"
+      },
+      {
+        "value": "dead",
+        "since": "manga-chapter:1082"
+      }
+    ],
+    "height": [
+      {
+        "value": 200,
+        "source": "databook-card:0399"
+      }
+    ],
+    "birthday": {
+      "value": "09-10"
+    },
+    "blood_type": {
+      "value": "X"
+    }
+  },
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "organization:marines",
+      "qualifiers": {
+        "since": "manga-chapter:366"
+      }
+    }
+  ]
+}

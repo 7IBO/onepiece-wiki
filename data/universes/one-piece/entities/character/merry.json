@@ -1,0 +1,26 @@
+{
+  "id": "character:merry",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "merry",
+  "canonical_name_key": "character.merry.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.merry.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:27"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:27"
+      }
+    ],
+    "birthday": {
+      "value": "01-22"
+    }
+  },
+  "relations": []
+}

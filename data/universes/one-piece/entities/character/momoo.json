@@ -1,0 +1,38 @@
+{
+  "id": "character:momoo",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "momoo",
+  "canonical_name_key": "character.momoo.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.momoo.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:73"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:73"
+      }
+    ],
+    "birthday": {
+      "value": "04-09"
+    },
+    "blood_type": {
+      "value": "S"
+    }
+  },
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "crew:arlong-pirates",
+      "qualifiers": {
+        "since": "manga-chapter:73",
+        "until": "manga-chapter:94"
+      }
+    }
+  ]
+}

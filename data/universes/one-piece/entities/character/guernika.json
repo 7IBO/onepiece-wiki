@@ -1,0 +1,47 @@
+{
+  "id": "character:guernika",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "guernika",
+  "canonical_name_key": "character.guernika.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.guernika.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:1028"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:1028"
+      },
+      {
+        "value": "dead",
+        "since": "manga-chapter:1043"
+      }
+    ],
+    "height": [
+      {
+        "value": 243,
+        "source": "databook-card:0855"
+      }
+    ],
+    "birthday": {
+      "value": "10-25"
+    },
+    "blood_type": {
+      "value": "F"
+    }
+  },
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "organization:cp0",
+      "qualifiers": {
+        "since": "manga-chapter:1028"
+      }
+    }
+  ]
+}

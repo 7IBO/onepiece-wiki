@@ -1,0 +1,63 @@
+{
+  "id": "character:vasco-shot",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "vasco-shot",
+  "canonical_name_key": "character.vasco-shot.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.vasco-shot.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:538"
+      }
+    ],
+    "epithet": [
+      {
+        "value_key": "character.vasco-shot.epithet.heavy-drinker-vasco-shot",
+        "since": "manga-chapter:538"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:538"
+      }
+    ],
+    "height": [
+      {
+        "value": 573,
+        "source": "databook-card:0649"
+      }
+    ],
+    "birthday": {
+      "value": "08-05"
+    },
+    "blood_type": {
+      "value": "X"
+    }
+  },
+  "relations": [
+    {
+      "type": "resides-in",
+      "target": "location:hachinosu",
+      "qualifiers": {
+        "since": "manga-chapter:925"
+      }
+    },
+    {
+      "type": "ate-fruit",
+      "target": "devil-fruit:gabu-gabu-no-mi",
+      "qualifiers": {
+        "since": "manga-chapter:1080"
+      }
+    },
+    {
+      "type": "member-of",
+      "target": "crew:blackbeard-pirates",
+      "qualifiers": {
+        "since": "manga-chapter:576"
+      }
+    }
+  ]
+}

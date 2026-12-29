@@ -1,0 +1,31 @@
+{
+  "id": "character:lu-feld",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "lu-feld",
+  "canonical_name_key": "character.lu-feld.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.lu-feld.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:860"
+      }
+    ],
+    "epithet": [
+      {
+        "value_key": "character.lu-feld.epithet.god-of-fortune",
+        "since": "manga-chapter:860"
+      }
+    ],
+    "status": [
+      {
+        "value": "unknown"
+      }
+    ],
+    "birthday": {
+      "value": "12-29"
+    }
+  },
+  "relations": []
+}

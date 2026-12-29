@@ -1,0 +1,47 @@
+{
+  "id": "character:s-shark",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "s-shark",
+  "canonical_name_key": "character.s-shark.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.s-shark.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:1065"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:1065"
+      }
+    ],
+    "height": [
+      {
+        "value": 320,
+        "source": "databook-card:1737"
+      }
+    ],
+    "blood_type": {
+      "value": "F"
+    }
+  },
+  "relations": [
+    {
+      "type": "resides-in",
+      "target": "location:egghead",
+      "qualifiers": {
+        "since": "manga-chapter:1065"
+      }
+    },
+    {
+      "type": "ate-fruit",
+      "target": "devil-fruit:sui-sui-no-mi",
+      "qualifiers": {
+        "since": "manga-chapter:1070"
+      }
+    }
+  ]
+}

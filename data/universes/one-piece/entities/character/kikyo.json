@@ -1,0 +1,26 @@
+{
+  "id": "character:kikyo",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "kikyo",
+  "canonical_name_key": "character.kikyo.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.kikyo.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:515"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:515"
+      }
+    ],
+    "birthday": {
+      "value": "07-27"
+    }
+  },
+  "relations": []
+}

@@ -1,0 +1,23 @@
+{
+  "id": "character:doran",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "doran",
+  "canonical_name_key": "character.doran.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.doran.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:686"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:686"
+      }
+    ]
+  },
+  "relations": []
+}

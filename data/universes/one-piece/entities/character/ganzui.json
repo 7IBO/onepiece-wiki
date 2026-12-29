@@ -1,0 +1,40 @@
+{
+  "id": "character:ganzui",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "ganzui",
+  "canonical_name_key": "character.ganzui.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.ganzui.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:1155"
+      }
+    ],
+    "status": [
+      {
+        "value": "dead",
+        "since": "manga-chapter:1155"
+      }
+    ]
+  },
+  "relations": [
+    {
+      "type": "ate-fruit",
+      "target": "devil-fruit:bomu-bomu-no-mi",
+      "qualifiers": {
+        "since": "manga-chapter:1163"
+      }
+    },
+    {
+      "type": "member-of",
+      "target": "crew:rocks-pirates",
+      "qualifiers": {
+        "since": "manga-chapter:1163",
+        "until": "manga-chapter:1163",
+        "loyalty_status": "former_member"
+      }
+    }
+  ]
+}

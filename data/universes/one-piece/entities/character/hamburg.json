@@ -1,0 +1,40 @@
+{
+  "id": "character:hamburg",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "hamburg",
+  "canonical_name_key": "character.hamburg.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.hamburg.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:305"
+      }
+    ],
+    "epithet": [
+      {
+        "value_key": "character.hamburg.epithet.four-footed-dash-freak",
+        "since": "manga-chapter:309"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:305"
+      }
+    ],
+    "birthday": {
+      "value": "02-22"
+    }
+  },
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "crew:foxy-pirates",
+      "qualifiers": {
+        "since": "manga-chapter:305"
+      }
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "id": "character:tonjit",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "tonjit",
+  "canonical_name_key": "character.tonjit.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.tonjit.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:304"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:304"
+      }
+    ],
+    "height": [
+      {
+        "value": 118,
+        "source": "databook-card:0338"
+      }
+    ],
+    "birthday": {
+      "value": "10-02"
+    },
+    "blood_type": {
+      "value": "F"
+    }
+  },
+  "relations": []
+}

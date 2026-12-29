@@ -1,0 +1,50 @@
+{
+  "id": "character:jigoro",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "jigoro",
+  "canonical_name_key": "character.jigoro.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.jigoro.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:452"
+      }
+    ],
+    "epithet": [
+      {
+        "value_key": "character.jigoro.epithet.jigoro-of-the-wind",
+        "since": "manga-chapter:452"
+      }
+    ],
+    "status": [
+      {
+        "value": "dead",
+        "since": "manga-chapter:452"
+      }
+    ],
+    "height": [
+      {
+        "value": 238,
+        "source": "databook-card:0480"
+      }
+    ],
+    "birthday": {
+      "value": "02-21"
+    },
+    "blood_type": {
+      "value": "S"
+    }
+  },
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "crew:thriller-bark-pirates",
+      "qualifiers": {
+        "since": "manga-chapter:455",
+        "until": "manga-chapter:483"
+      }
+    }
+  ]
+}

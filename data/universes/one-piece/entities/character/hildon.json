@@ -1,0 +1,32 @@
+{
+  "id": "character:hildon",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "hildon",
+  "canonical_name_key": "character.hildon.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.hildon.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:444"
+      }
+    ],
+    "status": [
+      {
+        "value": "dead",
+        "since": "manga-chapter:444"
+      }
+    ]
+  },
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "crew:thriller-bark-pirates",
+      "qualifiers": {
+        "since": "manga-chapter:455",
+        "until": "manga-chapter:483"
+      }
+    }
+  ]
+}

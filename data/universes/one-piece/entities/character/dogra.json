@@ -1,0 +1,34 @@
+{
+  "id": "character:dogra",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "dogra",
+  "canonical_name_key": "character.dogra.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.dogra.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:589"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:589"
+      }
+    ],
+    "birthday": {
+      "value": "12-19"
+    }
+  },
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "organization:dadan-family",
+      "qualifiers": {
+        "since": "manga-chapter:589"
+      }
+    }
+  ]
+}

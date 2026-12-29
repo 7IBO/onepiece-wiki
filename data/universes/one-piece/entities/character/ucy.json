@@ -1,0 +1,32 @@
+{
+  "id": "character:ucy",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "ucy",
+  "canonical_name_key": "character.ucy.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.ucy.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:714"
+      }
+    ],
+    "epithet": [
+      {
+        "value_key": "character.ucy.epithet.brutal-bull",
+        "since": "manga-chapter:714"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:714"
+      }
+    ],
+    "birthday": {
+      "value": "04-21"
+    }
+  },
+  "relations": []
+}

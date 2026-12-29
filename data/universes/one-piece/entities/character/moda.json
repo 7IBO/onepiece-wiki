@@ -1,0 +1,34 @@
+{
+  "id": "character:moda",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "moda",
+  "canonical_name_key": "character.moda.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.moda.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:280"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:280"
+      }
+    ],
+    "birthday": {
+      "value": "06-01"
+    }
+  },
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "organization:revolutionary-army",
+      "qualifiers": {
+        "since": "manga-chapter:1082"
+      }
+    }
+  ]
+}

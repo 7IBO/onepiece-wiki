@@ -1,0 +1,34 @@
+{
+  "id": "character:porche",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "porche",
+  "canonical_name_key": "character.porche.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.porche.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:305"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:305"
+      }
+    ],
+    "birthday": {
+      "value": "11-16"
+    }
+  },
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "crew:foxy-pirates",
+      "qualifiers": {
+        "since": "manga-chapter:305"
+      }
+    }
+  ]
+}

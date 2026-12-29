@@ -1,0 +1,37 @@
+{
+  "id": "character:olav",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "olav",
+  "canonical_name_key": "character.olav.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.olav.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:1147"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:1147"
+      }
+    ],
+    "age": [
+      {
+        "value": 19,
+        "source": "sbs:volume-115"
+      }
+    ]
+  },
+  "relations": [
+    {
+      "type": "resides-in",
+      "target": "location:elbaph",
+      "qualifiers": {
+        "since": "manga-chapter:1147"
+      }
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "id": "character:hihimaru",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "hihimaru",
+  "canonical_name_key": "character.hihimaru.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.hihimaru.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:911"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:911"
+      }
+    ]
+  },
+  "relations": []
+}

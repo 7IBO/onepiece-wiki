@@ -1,0 +1,26 @@
+{
+  "id": "character:kinderella",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "kinderella",
+  "canonical_name_key": "character.kinderella.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.kinderella.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:906"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:906"
+      }
+    ],
+    "birthday": {
+      "value": "01-20"
+    }
+  },
+  "relations": []
+}

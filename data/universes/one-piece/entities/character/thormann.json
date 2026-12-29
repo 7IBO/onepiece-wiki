@@ -1,0 +1,38 @@
+{
+  "id": "character:thormann",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "thormann",
+  "canonical_name_key": "character.thormann.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.thormann.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:1151"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:1151"
+      }
+    ]
+  },
+  "relations": [
+    {
+      "type": "resides-in",
+      "target": "location:elbaph",
+      "qualifiers": {
+        "since": "manga-chapter:1151"
+      }
+    },
+    {
+      "type": "member-of",
+      "target": "crew:giant-warrior-pirates",
+      "qualifiers": {
+        "since": "manga-chapter:1151"
+      }
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "id": "character:mjosgard",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "mjosgard",
+  "canonical_name_key": "character.mjosgard.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.mjosgard.name.mjosgard",
+        "name_type": "alias",
+        "since": "manga-chapter:625"
+      },
+      {
+        "value_key": "character.mjosgard.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:907"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:625"
+      },
+      {
+        "value": "dead",
+        "since": "manga-chapter:1086"
+      }
+    ],
+    "height": [
+      {
+        "value": 211,
+        "source": "databook-card:0767"
+      }
+    ],
+    "birthday": {
+      "value": "12-13"
+    },
+    "blood_type": {
+      "value": "X"
+    }
+  },
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "organization:world-nobles",
+      "qualifiers": {
+        "since": "manga-chapter:625"
+      }
+    }
+  ]
+}

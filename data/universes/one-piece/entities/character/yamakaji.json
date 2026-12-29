@@ -1,0 +1,34 @@
+{
+  "id": "character:yamakaji",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "yamakaji",
+  "canonical_name_key": "character.yamakaji.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.yamakaji.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:1059"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:1059"
+      }
+    ],
+    "birthday": {
+      "value": "04-05"
+    }
+  },
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "organization:marines",
+      "qualifiers": {
+        "since": "manga-chapter:1059"
+      }
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "id": "character:rosward",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "rosward",
+  "canonical_name_key": "character.rosward.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.rosward.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:500"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:500"
+      }
+    ],
+    "height": [
+      {
+        "value": 215,
+        "source": "databook-card:0505"
+      }
+    ],
+    "birthday": {
+      "value": "06-28"
+    },
+    "blood_type": {
+      "value": "XF"
+    }
+  },
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "organization:rosward-family",
+      "qualifiers": {
+        "since": "manga-chapter:660"
+      }
+    },
+    {
+      "type": "member-of",
+      "target": "organization:world-nobles",
+      "qualifiers": {
+        "since": "manga-chapter:500"
+      }
+    }
+  ]
+}

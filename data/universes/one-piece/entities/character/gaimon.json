@@ -1,0 +1,35 @@
+{
+  "id": "character:gaimon",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "gaimon",
+  "canonical_name_key": "character.gaimon.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.gaimon.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:22"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:22"
+      }
+    ],
+    "height": [
+      {
+        "value": 130,
+        "source": "databook-card:0057"
+      }
+    ],
+    "birthday": {
+      "value": "08-05"
+    },
+    "blood_type": {
+      "value": "X"
+    }
+  },
+  "relations": []
+}

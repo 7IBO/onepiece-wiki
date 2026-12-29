@@ -1,0 +1,34 @@
+{
+  "id": "character:curiel",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "curiel",
+  "canonical_name_key": "character.curiel.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.curiel.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:562"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:562"
+      }
+    ],
+    "birthday": {
+      "value": "09-12"
+    }
+  },
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "crew:whitebeard-pirates",
+      "qualifiers": {
+        "since": "manga-chapter:562"
+      }
+    }
+  ]
+}

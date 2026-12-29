@@ -1,0 +1,34 @@
+{
+  "id": "character:karma",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "karma",
+  "canonical_name_key": "character.karma.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.karma.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:964"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:964"
+      }
+    ],
+    "birthday": {
+      "value": "06-06"
+    }
+  },
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "crew:whitebeard-pirates",
+      "qualifiers": {
+        "since": "manga-chapter:964"
+      }
+    }
+  ]
+}

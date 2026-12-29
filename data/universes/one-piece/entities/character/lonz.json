@@ -1,0 +1,41 @@
+{
+  "id": "character:lonz",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "lonz",
+  "canonical_name_key": "character.lonz.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.lonz.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:556"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:556"
+      }
+    ],
+    "birthday": {
+      "value": "06-02"
+    }
+  },
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "organization:marines",
+      "qualifiers": {
+        "since": "manga-chapter:556"
+      }
+    },
+    {
+      "type": "member-of",
+      "target": "organization:giant-squad",
+      "qualifiers": {
+        "since": "manga-chapter:556"
+      }
+    }
+  ]
+}

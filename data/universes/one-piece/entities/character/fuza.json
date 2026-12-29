@@ -1,0 +1,26 @@
+{
+  "id": "character:fuza",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "fuza",
+  "canonical_name_key": "character.fuza.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.fuza.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:250"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:250"
+      }
+    ],
+    "birthday": {
+      "value": "02-03"
+    }
+  },
+  "relations": []
+}

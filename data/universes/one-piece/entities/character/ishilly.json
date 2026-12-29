@@ -1,0 +1,26 @@
+{
+  "id": "character:ishilly",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "ishilly",
+  "canonical_name_key": "character.ishilly.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.ishilly.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:610"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:610"
+      }
+    ],
+    "birthday": {
+      "value": "05-04"
+    }
+  },
+  "relations": []
+}

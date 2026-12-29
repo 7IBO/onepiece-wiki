@@ -1,0 +1,45 @@
+{
+  "id": "character:gambia",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "gambia",
+  "canonical_name_key": "character.gambia.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.gambia.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:705"
+      }
+    ],
+    "epithet": [
+      {
+        "value_key": "character.gambia.epithet.the-missionary",
+        "since": "manga-chapter:705"
+      }
+    ],
+    "status": [
+      {
+        "value": "unknown"
+      }
+    ],
+    "bounty": [
+      {
+        "value": 67000000,
+        "since": "manga-chapter:705"
+      }
+    ],
+    "birthday": {
+      "value": "02-18"
+    }
+  },
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "crew:barto-club",
+      "qualifiers": {
+        "since": "manga-chapter:705"
+      }
+    }
+  ]
+}

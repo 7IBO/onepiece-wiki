@@ -1,0 +1,26 @@
+{
+  "id": "character:seto",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "seto",
+  "canonical_name_key": "character.seto.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.seto.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:287"
+      }
+    ],
+    "status": [
+      {
+        "value": "dead",
+        "since": "manga-chapter:287"
+      }
+    ],
+    "birthday": {
+      "value": "07-16"
+    }
+  },
+  "relations": []
+}
