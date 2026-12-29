@@ -71,7 +71,8 @@ last change.
 One line per SEO change: date, variable, before → after. One variable
 per release.
 
-| Date       | Variable                                                                                                                                                                | Before → after                                                |
-| ---------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------- |
-| 2026-12-09 | First SEO release: robots.txt, sitemap and opening from 2026-12-15 at 250 entity pages a day, a description and a canonical per page, `noindex` on search and sub-pages | none (robots.txt and sitemap answered 500) → as written above |
-| 2026-12-10 | `SITEMAP_OPENING.start`, while the site is closed until launch                                                                                                          | 2026-12-15 → `null` (no sitemap, robots.txt names none)       |
+| Date       | Variable                                                                                                                                                                | Before → after                                                             |
+| ---------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------- |
+| 2026-12-09 | First SEO release: robots.txt, sitemap and opening from 2026-12-15 at 250 entity pages a day, a description and a canonical per page, `noindex` on search and sub-pages | none (robots.txt and sitemap answered 500) → as written above              |
+| 2026-12-10 | `SITEMAP_OPENING.start`, while the site is closed until launch                                                                                                          | 2026-12-15 → `null` (no sitemap, robots.txt names none)                    |
+| 2026-12-29 | Groups of robots.txt, while the site is closed                                                                                                                          | everyone alike → AI training robots slowed, SEO tools and scrapers refused |

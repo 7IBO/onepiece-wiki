@@ -198,10 +198,11 @@ un test compare les deux. HSTS vient de Vercel.
 
 Une ligne par variable changée, avec la date et la valeur avant et après.
 
-| Date  | Variable                  | Avant                   | Après                           |
-| ----- | ------------------------- | ----------------------- | ------------------------------- |
-| 10/12 | Indexation (deux projets) | ouverte, robots.txt 500 | `noindex, nofollow`, robots 200 |
-| 13/12 | robots.txt du dashboard   | `Allow: /`              | `Disallow: /`                   |
+| Date  | Variable                  | Avant                   | Après                                    |
+| ----- | ------------------------- | ----------------------- | ---------------------------------------- |
+| 10/12 | Indexation (deux projets) | ouverte, robots.txt 500 | `noindex, nofollow`, robots 200          |
+| 13/12 | robots.txt du dashboard   | `Allow: /`              | `Disallow: /`                            |
+| 29/12 | robots.txt du site        | un seul groupe          | robots d'IA ralentis, outils SEO refusés |
 
 ## 6. Contrainte de fond à garder en tête
 

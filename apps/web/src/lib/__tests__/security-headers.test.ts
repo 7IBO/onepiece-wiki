@@ -4,6 +4,8 @@ import { SECURITY_HEADERS as DASHBOARD } from '../../../../dashboard/server/secu
 import config from '../../../next.config.ts';
 import { SECURITY_HEADERS } from '../security-headers.ts';
 
+const DASHBOARD_CONFIG = new URL('../../../../dashboard/vite.config.ts', import.meta.url);
+
 describe('security headers', () => {
   test('every response of the site carries them, and stays out of search engines', async () => {
     const rules = await config.headers?.() ?? [];
@@ -21,7 +23,9 @@ describe('security headers', () => {
     });
   });
 
-  test('the dashboard sends the same list', () => {
+  test('the dashboard sends the same list', async () => {
     expect(DASHBOARD).toEqual(SECURITY_HEADERS);
+    const rule = await Bun.file(DASHBOARD_CONFIG).text();
+    expect(rule).toContain("'/**': { headers: { ...SECURITY_HEADERS, ...preLaunchHeaders } }");
   });
 });
