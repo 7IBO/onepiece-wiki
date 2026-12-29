@@ -52,6 +52,13 @@
         "until": "manga-chapter:650",
         "departure_reason": "resigned"
       }
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-aokiji",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

@@ -1,0 +1,44 @@
+{
+  "id": "image:portrait-conney",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-conney",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-conney-44279196af47.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/746155fc-1a48-4a42-9c4b-025fbfec6eae"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 626
+    },
+    "image_height": {
+      "value": 861
+    },
+    "image_hue": {
+      "value": 43
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:1099"
+    }
+  },
+  "relations": []
+}

@@ -1,0 +1,44 @@
+{
+  "id": "image:portrait-nojiko",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-nojiko",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-nojiko-615bf6581858.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/c072a442-dbdb-4d7a-b55f-d8c5149f75fd"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 202
+    },
+    "image_height": {
+      "value": 724
+    },
+    "image_hue": {
+      "value": 259
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:70"
+    }
+  },
+  "relations": []
+}

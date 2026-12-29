@@ -68,6 +68,13 @@
     {
       "type": "ate-fruit",
       "target": "devil-fruit:mira-mira-no-mi"
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-charlotte-brulee",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

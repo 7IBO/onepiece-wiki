@@ -1,0 +1,41 @@
+{
+  "id": "image:portrait-gerd",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-gerd",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-gerd-a7b2ce32dbc5.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/c013d2fb-00df-48c9-baa5-29bd24c8fa62"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 515
+    },
+    "image_height": {
+      "value": 990
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:866"
+    }
+  },
+  "relations": []
+}

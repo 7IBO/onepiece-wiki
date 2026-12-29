@@ -11,7 +11,15 @@
       "value_key": "volume.40.title"
     }
   },
-  "relations": [],
+  "relations": [
+    {
+      "type": "depicted-by",
+      "target": "image:cover-volume-40",
+      "qualifiers": {
+        "role": "cover"
+      }
+    }
+  ],
   "slug_history": [
     "volume-40"
   ]

@@ -1,0 +1,41 @@
+{
+  "id": "image:portrait-agushily",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-agushily",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-agushily-081ef4dd8a18.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/bf906f50-488d-4fc2-b05b-28ab622544ab"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 385
+    },
+    "image_height": {
+      "value": 295
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:578"
+    }
+  },
+  "relations": []
+}

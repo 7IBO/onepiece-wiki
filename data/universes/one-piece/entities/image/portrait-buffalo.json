@@ -1,0 +1,44 @@
+{
+  "id": "image:portrait-buffalo",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-buffalo",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-buffalo-28d68fec9d3a.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/5ff41420-7b50-4a6c-a9d6-9ec64f774b6a"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 640
+    },
+    "image_height": {
+      "value": 393
+    },
+    "image_hue": {
+      "value": 260
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:692"
+    }
+  },
+  "relations": []
+}

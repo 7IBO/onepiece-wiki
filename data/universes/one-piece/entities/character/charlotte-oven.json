@@ -61,6 +61,13 @@
     {
       "type": "ate-fruit",
       "target": "devil-fruit:netsu-netsu-no-mi"
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-charlotte-oven",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

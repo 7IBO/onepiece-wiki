@@ -52,6 +52,13 @@
     {
       "type": "resides-in",
       "target": "location:elbaph"
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-brogy",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

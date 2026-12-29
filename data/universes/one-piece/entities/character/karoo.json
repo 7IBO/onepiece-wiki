@@ -38,6 +38,13 @@
       "qualifiers": {
         "since": "manga-chapter:180"
       }
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-karoo",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

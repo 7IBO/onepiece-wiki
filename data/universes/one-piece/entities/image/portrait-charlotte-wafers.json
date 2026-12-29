@@ -1,0 +1,41 @@
+{
+  "id": "image:portrait-charlotte-wafers",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-charlotte-wafers",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-charlotte-wafers-346d42d5e584.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/6966616d-dcde-4173-86f5-e430ce40613e"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 493
+    },
+    "image_height": {
+      "value": 611
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:845"
+    }
+  },
+  "relations": []
+}

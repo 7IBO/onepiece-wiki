@@ -11,7 +11,15 @@
       "value_key": "volume.32.title"
     }
   },
-  "relations": [],
+  "relations": [
+    {
+      "type": "depicted-by",
+      "target": "image:cover-volume-32",
+      "qualifiers": {
+        "role": "cover"
+      }
+    }
+  ],
   "slug_history": [
     "volume-32"
   ]

@@ -44,6 +44,13 @@
     {
       "type": "ate-fruit",
       "target": "devil-fruit:kuri-kuri-no-mi"
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-charlotte-opera",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

@@ -1,0 +1,44 @@
+{
+  "id": "image:portrait-ban-dedessinee",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-ban-dedessinee",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-ban-dedessinee-bd0f6bac6024.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/4332ea7c-808e-45a2-9b83-fee3a8216d15"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 640
+    },
+    "image_height": {
+      "value": 654
+    },
+    "image_hue": {
+      "value": 307
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:823"
+    }
+  },
+  "relations": []
+}

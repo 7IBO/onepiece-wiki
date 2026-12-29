@@ -58,6 +58,13 @@
         "loyalty_status": "undercover",
         "departure_reason": "deceased"
       }
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-vergo",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

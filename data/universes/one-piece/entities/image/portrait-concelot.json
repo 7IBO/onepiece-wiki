@@ -1,0 +1,41 @@
+{
+  "id": "image:portrait-concelot",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-concelot",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-concelot-4334ce758145.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/b820c44b-a1eb-4e15-89f9-4d719db73e92"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 609
+    },
+    "image_height": {
+      "value": 1175
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:809"
+    }
+  },
+  "relations": []
+}

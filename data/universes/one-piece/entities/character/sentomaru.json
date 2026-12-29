@@ -39,6 +39,13 @@
         "since": "manga-chapter:508",
         "until": "manga-chapter:1069"
       }
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-sentomaru",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

@@ -1,0 +1,44 @@
+{
+  "id": "image:portrait-roddy",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-roddy",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-roddy-79a46296a9c0.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/99fb5d29-b12f-415d-ac45-2218758029e7"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 640
+    },
+    "image_height": {
+      "value": 597
+    },
+    "image_hue": {
+      "value": 134
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:805"
+    }
+  },
+  "relations": []
+}

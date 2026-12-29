@@ -1,0 +1,44 @@
+{
+  "id": "image:portrait-koby",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-koby",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-koby-24e5c5137065.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/16598850-bfd5-4439-8a10-58bf81525167"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 640
+    },
+    "image_height": {
+      "value": 853
+    },
+    "image_hue": {
+      "value": 226
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:903"
+    }
+  },
+  "relations": []
+}

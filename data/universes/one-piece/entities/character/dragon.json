@@ -68,6 +68,13 @@
         "until": "manga-chapter:1066",
         "loyalty_status": "former_member"
       }
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-dragon",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

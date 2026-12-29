@@ -1,0 +1,44 @@
+{
+  "id": "image:portrait-wapol",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-wapol",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-wapol-71d53bd6ff43.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/9a8c536f-e34b-4f93-80b0-1849d8d33979"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 640
+    },
+    "image_height": {
+      "value": 714
+    },
+    "image_hue": {
+      "value": 250
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:131"
+    }
+  },
+  "relations": []
+}

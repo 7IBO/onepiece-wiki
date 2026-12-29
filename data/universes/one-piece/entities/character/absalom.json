@@ -57,6 +57,13 @@
     {
       "type": "ate-fruit",
       "target": "devil-fruit:suke-suke-no-mi"
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-absalom",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

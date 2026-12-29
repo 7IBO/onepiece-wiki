@@ -31,6 +31,13 @@
       "qualifiers": {
         "since": "manga-chapter:101"
       }
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-birdy",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

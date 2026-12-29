@@ -1,0 +1,41 @@
+{
+  "id": "image:portrait-blue-gilly",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-blue-gilly",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-blue-gilly-e82c1322e54d.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/a0ea011c-8723-4f4c-88b1-9ab4438d0fc9"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 422
+    },
+    "image_height": {
+      "value": 1200
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:706"
+    }
+  },
+  "relations": []
+}

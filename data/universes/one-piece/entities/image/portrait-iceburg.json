@@ -1,0 +1,44 @@
+{
+  "id": "image:portrait-iceburg",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-iceburg",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-iceburg-498aa65c73a2.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/09ee4e44-c149-4e73-a49a-7910e513f020"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 640
+    },
+    "image_height": {
+      "value": 789
+    },
+    "image_hue": {
+      "value": 254
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:326"
+    }
+  },
+  "relations": []
+}

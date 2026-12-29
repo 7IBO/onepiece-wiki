@@ -1,0 +1,44 @@
+{
+  "id": "image:portrait-jaguar-d-saul",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-jaguar-d-saul",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-jaguar-d-saul-9b50d41a5448.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/6f892379-1610-4a8f-8086-42bbf1681b87"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 640
+    },
+    "image_height": {
+      "value": 963
+    },
+    "image_hue": {
+      "value": 238
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:1134"
+    }
+  },
+  "relations": []
+}

@@ -1,0 +1,44 @@
+{
+  "id": "image:portrait-agotogi",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-agotogi",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-agotogi-8ab34f8b72ee.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/3e838a31-1856-4172-bfaa-2ec45f8723e5"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 225
+    },
+    "image_height": {
+      "value": 350
+    },
+    "image_hue": {
+      "value": 212
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:163"
+    }
+  },
+  "relations": []
+}

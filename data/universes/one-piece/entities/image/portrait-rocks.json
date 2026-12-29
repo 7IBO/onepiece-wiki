@@ -1,0 +1,41 @@
+{
+  "id": "image:portrait-rocks",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-rocks",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-rocks-a99a1c59c7cd.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-manga"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/4620b767-9c0a-49b5-8379-e037aa87c390"
+    },
+    "source_origin": {
+      "value": "manga_panel"
+    },
+    "image_width": {
+      "value": 640
+    },
+    "image_height": {
+      "value": 593
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:957"
+    }
+  },
+  "relations": []
+}

@@ -1,0 +1,44 @@
+{
+  "id": "image:portrait-shachi",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-shachi",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-shachi-a9b428ab6729.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/db61a306-2235-4474-828a-fbbff61a75e3"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 174
+    },
+    "image_height": {
+      "value": 508
+    },
+    "image_hue": {
+      "value": 85
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:945"
+    }
+  },
+  "relations": []
+}

@@ -1,0 +1,44 @@
+{
+  "id": "image:portrait-tsuru",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-tsuru",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-tsuru-12b694a11d80.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/0b607d61-c669-4554-9214-56be790329a8"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 633
+    },
+    "image_height": {
+      "value": 909
+    },
+    "image_hue": {
+      "value": 232
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:234"
+    }
+  },
+  "relations": []
+}

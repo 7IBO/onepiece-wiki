@@ -22,5 +22,13 @@
       "value": "12-18"
     }
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-zunesha",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
+    }
+  ]
 }

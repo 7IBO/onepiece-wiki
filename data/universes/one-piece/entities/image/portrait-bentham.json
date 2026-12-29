@@ -1,0 +1,44 @@
+{
+  "id": "image:portrait-bentham",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-bentham",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-bentham-04fe00fb3270.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/cc884bb1-a069-4f1c-a8e7-1b321cd24881"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 640
+    },
+    "image_height": {
+      "value": 1140
+    },
+    "image_hue": {
+      "value": 86
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:129"
+    }
+  },
+  "relations": []
+}

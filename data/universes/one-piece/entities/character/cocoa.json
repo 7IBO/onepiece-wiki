@@ -52,6 +52,13 @@
       "qualifiers": {
         "since": "manga-chapter:598"
       }
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-cocoa",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

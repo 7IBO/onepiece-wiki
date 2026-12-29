@@ -60,6 +60,13 @@
       "qualifiers": {
         "since": "manga-chapter:704"
       }
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-qing-jiao-chin-jao",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

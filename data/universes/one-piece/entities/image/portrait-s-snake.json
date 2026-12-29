@@ -1,0 +1,44 @@
+{
+  "id": "image:portrait-s-snake",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-s-snake",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-s-snake-f2eb76110b22.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/3f1847b2-37aa-44a5-bf17-a95561410146"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 556
+    },
+    "image_height": {
+      "value": 975
+    },
+    "image_hue": {
+      "value": 223
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:1068"
+    }
+  },
+  "relations": []
+}

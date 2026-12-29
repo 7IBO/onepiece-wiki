@@ -54,6 +54,13 @@
     {
       "type": "ate-fruit",
       "target": "devil-fruit:kumo-kumo-no-mi-model-rosamygale-grauvogeli"
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-black-maria",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

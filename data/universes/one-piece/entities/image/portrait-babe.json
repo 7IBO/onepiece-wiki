@@ -1,0 +1,44 @@
+{
+  "id": "image:portrait-babe",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-babe",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-babe-f95f581bce85.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/ade543bf-f2b9-4cf7-9551-0a5cdeef9c09"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 640
+    },
+    "image_height": {
+      "value": 987
+    },
+    "image_hue": {
+      "value": 156
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:160"
+    }
+  },
+  "relations": []
+}

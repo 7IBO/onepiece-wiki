@@ -1,0 +1,44 @@
+{
+  "id": "image:portrait-belladonna",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-belladonna",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-belladonna-0467174be723.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/14e505b9-06d7-406e-95e7-92269a9e3926"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 230
+    },
+    "image_height": {
+      "value": 360
+    },
+    "image_hue": {
+      "value": 305
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:514"
+    }
+  },
+  "relations": []
+}

@@ -44,6 +44,13 @@
       "qualifiers": {
         "since": "manga-chapter:938"
       }
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-kouzuki-hiyori",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

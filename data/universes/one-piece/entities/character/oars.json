@@ -39,6 +39,13 @@
         "since": "manga-chapter:456",
         "until": "manga-chapter:483"
       }
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-oars",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

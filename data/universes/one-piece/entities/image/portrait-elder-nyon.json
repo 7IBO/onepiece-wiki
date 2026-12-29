@@ -1,0 +1,44 @@
+{
+  "id": "image:portrait-elder-nyon",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-elder-nyon",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-elder-nyon-4baa8ae51ea0.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/9056eddf-7566-490e-b925-bb033e8744cc"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 590
+    },
+    "image_height": {
+      "value": 1046
+    },
+    "image_hue": {
+      "value": 281
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:514"
+    }
+  },
+  "relations": []
+}

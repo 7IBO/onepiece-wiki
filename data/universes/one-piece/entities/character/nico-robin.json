@@ -87,6 +87,13 @@
       "qualifiers": {
         "since": "manga-chapter:114"
       }
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-nico-robin",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

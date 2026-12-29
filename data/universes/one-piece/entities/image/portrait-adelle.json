@@ -1,0 +1,41 @@
+{
+  "id": "image:portrait-adelle",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-adelle",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-adelle-edc64f31571b.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/9125d6f9-b69b-4dfd-b07a-ad0ae3812c65"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 360
+    },
+    "image_height": {
+      "value": 680
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:608"
+    }
+  },
+  "relations": []
+}

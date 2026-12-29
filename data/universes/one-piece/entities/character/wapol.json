@@ -37,5 +37,13 @@
       "value": "X"
     }
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-wapol",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
+    }
+  ]
 }

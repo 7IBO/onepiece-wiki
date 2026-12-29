@@ -1,0 +1,41 @@
+{
+  "id": "image:portrait-chimney",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-chimney",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-chimney-c5988a805568.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-manga"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/a2c0f98a-7fbe-40ac-a19b-28c1ecb230e0"
+    },
+    "source_origin": {
+      "value": "manga_panel"
+    },
+    "image_width": {
+      "value": 640
+    },
+    "image_height": {
+      "value": 1007
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:322"
+    }
+  },
+  "relations": []
+}

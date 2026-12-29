@@ -1,0 +1,44 @@
+{
+  "id": "image:portrait-carrot",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-carrot",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-carrot-6835942be9c4.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/c1c0bc93-e145-4462-8ba7-4901fa279652"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 331
+    },
+    "image_height": {
+      "value": 878
+    },
+    "image_hue": {
+      "value": 98
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:804"
+    }
+  },
+  "relations": []
+}

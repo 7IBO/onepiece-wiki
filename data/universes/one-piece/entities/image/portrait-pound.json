@@ -1,0 +1,44 @@
+{
+  "id": "image:portrait-pound",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-pound",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-pound-fb3a2149f6dc.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/8ecb0c4e-2127-4530-92b4-65eab0e4f67a"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 432
+    },
+    "image_height": {
+      "value": 640
+    },
+    "image_hue": {
+      "value": 155
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:836"
+    }
+  },
+  "relations": []
+}

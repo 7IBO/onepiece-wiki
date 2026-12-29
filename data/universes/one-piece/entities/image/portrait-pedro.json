@@ -1,0 +1,44 @@
+{
+  "id": "image:portrait-pedro",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-pedro",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-pedro-b3d7cf159c19.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/b5fea682-ddfc-43b5-9289-06d34b91caae"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 580
+    },
+    "image_height": {
+      "value": 720
+    },
+    "image_hue": {
+      "value": 59
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:805"
+    }
+  },
+  "relations": []
+}

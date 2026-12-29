@@ -45,6 +45,13 @@
       "qualifiers": {
         "since": "manga-chapter:539"
       }
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-inazuma",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

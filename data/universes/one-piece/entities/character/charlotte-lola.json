@@ -57,6 +57,13 @@
       "qualifiers": {
         "since": "manga-chapter:486"
       }
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-charlotte-lola",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

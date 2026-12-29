@@ -1,0 +1,44 @@
+{
+  "id": "image:portrait-charlotte-uiro",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-charlotte-uiro",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-charlotte-uiro-1daed3277055.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/16639019-c582-4391-9082-f79427b7d40b"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 612
+    },
+    "image_height": {
+      "value": 720
+    },
+    "image_hue": {
+      "value": 11
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:845"
+    }
+  },
+  "relations": []
+}

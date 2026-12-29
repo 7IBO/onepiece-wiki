@@ -230,6 +230,10 @@ Two filters apply when deciding whether to render an image:
    filtered even though the image itself might have a later
    `spoiler_since`.
 
+A portrait or a cover is dated by `spoiler_since` alone: a `since` on
+its link would be read as the page's own first appearance by the build
+(`packages/db-builder/src/extract.ts`), and date a volume by its cover.
+
 Read-path pseudocode:
 
 ```

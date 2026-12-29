@@ -1,0 +1,44 @@
+{
+  "id": "image:portrait-pierre",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-pierre",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-pierre-1a2d280764c5.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/84869e47-594d-4475-8235-6975037cd640"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 230
+    },
+    "image_height": {
+      "value": 344
+    },
+    "image_hue": {
+      "value": 60
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:238"
+    }
+  },
+  "relations": []
+}

@@ -57,6 +57,13 @@
       "qualifiers": {
         "since": "manga-chapter:830"
       }
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-charlotte-praline",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

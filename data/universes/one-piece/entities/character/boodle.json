@@ -35,6 +35,13 @@
     {
       "type": "resides-in",
       "target": "location:orange-town"
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-boodle",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

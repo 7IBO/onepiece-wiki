@@ -23,6 +23,13 @@
     {
       "type": "resides-in",
       "target": "location:ryugu-kingdom"
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-blakey",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

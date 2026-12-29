@@ -1,0 +1,44 @@
+{
+  "id": "image:portrait-alice",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-alice",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-alice-692c762ddc5a.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/d40ed82d-cb0f-456f-857b-77e9fee7c5cb"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 335
+    },
+    "image_height": {
+      "value": 652
+    },
+    "image_hue": {
+      "value": 189
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:487"
+    }
+  },
+  "relations": []
+}

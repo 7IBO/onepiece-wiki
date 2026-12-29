@@ -1,0 +1,44 @@
+{
+  "id": "image:portrait-usopp",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-usopp",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-usopp-ca1e2f9a5836.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/bd288065-0d18-4091-b548-25ba3f522b29"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 640
+    },
+    "image_height": {
+      "value": 1190
+    },
+    "image_hue": {
+      "value": 203
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:598"
+    }
+  },
+  "relations": []
+}

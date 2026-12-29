@@ -1,0 +1,44 @@
+{
+  "id": "image:portrait-chihaya",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-chihaya",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-chihaya-596112b52bb1.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/25446061-3d71-4f1e-8ec9-b7821c8876e4"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 640
+    },
+    "image_height": {
+      "value": 603
+    },
+    "image_hue": {
+      "value": 89
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:919"
+    }
+  },
+  "relations": []
+}

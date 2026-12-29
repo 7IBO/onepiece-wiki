@@ -22,5 +22,13 @@
       "value": "05-02"
     }
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-cosette",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
+    }
+  ]
 }

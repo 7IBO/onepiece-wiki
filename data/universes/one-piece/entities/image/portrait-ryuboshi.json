@@ -1,0 +1,44 @@
+{
+  "id": "image:portrait-ryuboshi",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-ryuboshi",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-ryuboshi-4f52166291df.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/07918c42-7a91-4fec-821c-1d128dbfeafb"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 425
+    },
+    "image_height": {
+      "value": 740
+    },
+    "image_hue": {
+      "value": 344
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:610"
+    }
+  },
+  "relations": []
+}

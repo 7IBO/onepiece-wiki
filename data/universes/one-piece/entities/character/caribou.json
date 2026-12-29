@@ -53,6 +53,13 @@
     {
       "type": "ate-fruit",
       "target": "devil-fruit:numa-numa-no-mi"
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-caribou",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

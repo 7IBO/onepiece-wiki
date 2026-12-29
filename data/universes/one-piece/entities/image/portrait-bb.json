@@ -1,0 +1,44 @@
+{
+  "id": "image:portrait-bb",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-bb",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-bb-83415778a97c.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/093a2457-5078-4ea7-b732-716de3f8607e"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 640
+    },
+    "image_height": {
+      "value": 490
+    },
+    "image_hue": {
+      "value": 121
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:805"
+    }
+  },
+  "relations": []
+}

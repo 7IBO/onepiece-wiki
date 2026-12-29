@@ -33,6 +33,13 @@
       "qualifiers": {
         "since": "manga-chapter:930"
       }
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-asashichi",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

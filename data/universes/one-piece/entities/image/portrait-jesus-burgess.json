@@ -1,0 +1,41 @@
+{
+  "id": "image:portrait-jesus-burgess",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-jesus-burgess",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-jesus-burgess-0341c350c418.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/a8aedbb1-c61c-41b3-b587-5d29d3cb3932"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 640
+    },
+    "image_height": {
+      "value": 660
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:704"
+    }
+  },
+  "relations": []
+}

@@ -1,0 +1,44 @@
+{
+  "id": "image:portrait-tamago",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-tamago",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-tamago-b099ade9ce06.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/669675fd-bb5d-4d43-95b0-3c16cf7bc725"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 640
+    },
+    "image_height": {
+      "value": 991
+    },
+    "image_hue": {
+      "value": 234
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:652"
+    }
+  },
+  "relations": []
+}

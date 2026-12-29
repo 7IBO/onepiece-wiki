@@ -25,5 +25,13 @@
       }
     ]
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-scopper-gaban",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
+    }
+  ]
 }

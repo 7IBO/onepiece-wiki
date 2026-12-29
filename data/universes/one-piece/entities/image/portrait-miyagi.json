@@ -1,0 +1,41 @@
+{
+  "id": "image:portrait-miyagi",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-miyagi",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-miyagi-78bf8a766abd.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/447df5a7-54bb-4f25-94dd-888297d454b7"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 598
+    },
+    "image_height": {
+      "value": 948
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:807"
+    }
+  },
+  "relations": []
+}

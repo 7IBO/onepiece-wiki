@@ -1,0 +1,41 @@
+{
+  "id": "image:portrait-charlotte-tablet",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-charlotte-tablet",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-charlotte-tablet-1f67f7a9f5a5.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/fc813115-748e-405c-ad8f-cc4cb45eb5e9"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 430
+    },
+    "image_height": {
+      "value": 630
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:862"
+    }
+  },
+  "relations": []
+}

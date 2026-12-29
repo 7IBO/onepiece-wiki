@@ -50,6 +50,13 @@
       "qualifiers": {
         "since": "manga-chapter:1083"
       }
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-blueno",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

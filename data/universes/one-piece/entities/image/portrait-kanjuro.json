@@ -1,0 +1,44 @@
+{
+  "id": "image:portrait-kanjuro",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-kanjuro",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-kanjuro-8eeb34b9456c.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/828976dc-8476-45d4-b072-e1c10cb99d52"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 640
+    },
+    "image_height": {
+      "value": 575
+    },
+    "image_hue": {
+      "value": 352
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:700"
+    }
+  },
+  "relations": []
+}

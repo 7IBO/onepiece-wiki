@@ -70,6 +70,13 @@
         "until": "manga-chapter:582",
         "loyalty_status": "former_member"
       }
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-portgas-d-ace",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

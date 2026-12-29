@@ -49,6 +49,13 @@
       "qualifiers": {
         "since": "manga-chapter:223"
       }
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-sarquiss",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

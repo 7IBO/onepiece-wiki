@@ -1,0 +1,41 @@
+{
+  "id": "image:portrait-dirt-boss",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-dirt-boss",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-dirt-boss-fdd2a46e5b71.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-manga"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/a79ba547-f392-4892-ae04-f3c19fbb6565"
+    },
+    "source_origin": {
+      "value": "manga_panel"
+    },
+    "image_width": {
+      "value": 358
+    },
+    "image_height": {
+      "value": 508
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:326"
+    }
+  },
+  "relations": []
+}

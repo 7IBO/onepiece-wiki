@@ -32,6 +32,13 @@
       "qualifiers": {
         "since": "manga-chapter:822"
       }
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-yomo",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

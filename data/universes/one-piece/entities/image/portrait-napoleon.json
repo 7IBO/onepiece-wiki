@@ -1,0 +1,44 @@
+{
+  "id": "image:portrait-napoleon",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-napoleon",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-napoleon-392f8246cea9.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/732a4bfc-6876-47a7-9d0f-199372802000"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 640
+    },
+    "image_height": {
+      "value": 468
+    },
+    "image_hue": {
+      "value": 95
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:853"
+    }
+  },
+  "relations": []
+}

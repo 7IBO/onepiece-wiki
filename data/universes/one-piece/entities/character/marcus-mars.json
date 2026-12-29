@@ -40,6 +40,13 @@
       "qualifiers": {
         "since": "manga-chapter:1086"
       }
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-marcus-mars",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

@@ -1,0 +1,44 @@
+{
+  "id": "image:portrait-gomorrah",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-gomorrah",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-gomorrah-3ec0f6eb8c8f.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/70a04195-e5b3-412a-801d-07446a04815a"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 640
+    },
+    "image_height": {
+      "value": 579
+    },
+    "image_hue": {
+      "value": 47
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:383"
+    }
+  },
+  "relations": []
+}

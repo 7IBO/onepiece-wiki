@@ -1,0 +1,44 @@
+{
+  "id": "image:portrait-dalton",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-dalton",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-dalton-34e094809fa8.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/b96ba706-421e-4c3d-bd86-a4f4ade3b607"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 640
+    },
+    "image_height": {
+      "value": 660
+    },
+    "image_hue": {
+      "value": 110
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:154"
+    }
+  },
+  "relations": []
+}

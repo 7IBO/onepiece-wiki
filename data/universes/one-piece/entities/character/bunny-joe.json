@@ -34,6 +34,13 @@
       "qualifiers": {
         "since": "manga-chapter:546"
       }
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-bunny-joe",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

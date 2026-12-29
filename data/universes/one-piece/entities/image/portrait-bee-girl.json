@@ -1,0 +1,44 @@
+{
+  "id": "image:portrait-bee-girl",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-bee-girl",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-bee-girl-b3c1ad7bb1a4.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/cd4e80cc-4d74-408d-bc33-6011554a1068"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 640
+    },
+    "image_height": {
+      "value": 513
+    },
+    "image_hue": {
+      "value": 46
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:980"
+    }
+  },
+  "relations": []
+}

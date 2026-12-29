@@ -47,6 +47,13 @@
         "until": "manga-chapter:620",
         "loyalty_status": "former_member"
       }
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-kuroobi",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

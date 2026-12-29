@@ -1,0 +1,44 @@
+{
+  "id": "image:portrait-sabo",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-sabo",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-sabo-0777eb3a0b09.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/521f683e-d2a6-4868-8df8-74a92b73c41c"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 640
+    },
+    "image_height": {
+      "value": 968
+    },
+    "image_hue": {
+      "value": 241
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:731"
+    }
+  },
+  "relations": []
+}

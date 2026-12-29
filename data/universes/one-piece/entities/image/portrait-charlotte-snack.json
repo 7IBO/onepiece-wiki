@@ -1,0 +1,44 @@
+{
+  "id": "image:portrait-charlotte-snack",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-charlotte-snack",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-charlotte-snack-2dc3441a29d5.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/f34181ca-3007-4be8-aea5-65bca4472e29"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 640
+    },
+    "image_height": {
+      "value": 513
+    },
+    "image_hue": {
+      "value": 325
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:894"
+    }
+  },
+  "relations": []
+}

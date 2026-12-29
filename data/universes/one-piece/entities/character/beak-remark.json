@@ -26,6 +26,13 @@
       "qualifiers": {
         "since": "manga-chapter:599"
       }
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-beak-remark",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

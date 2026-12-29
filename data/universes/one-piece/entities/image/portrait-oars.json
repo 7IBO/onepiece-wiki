@@ -1,0 +1,44 @@
+{
+  "id": "image:portrait-oars",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-oars",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-oars-22111686073c.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/dc3e06aa-abbc-4514-b68b-311ba08b3edc"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 230
+    },
+    "image_height": {
+      "value": 359
+    },
+    "image_hue": {
+      "value": 356
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:456"
+    }
+  },
+  "relations": []
+}

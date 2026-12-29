@@ -1,0 +1,44 @@
+{
+  "id": "image:portrait-bogard",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-bogard",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-bogard-f3e502786e3c.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/4b2c761a-3cc1-42f7-9661-1da46b766c6f"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 552
+    },
+    "image_height": {
+      "value": 1021
+    },
+    "image_hue": {
+      "value": 85
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:92"
+    }
+  },
+  "relations": []
+}

@@ -66,6 +66,13 @@
       "qualifiers": {
         "since": "manga-chapter:1056"
       }
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-dracule-mihawk",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

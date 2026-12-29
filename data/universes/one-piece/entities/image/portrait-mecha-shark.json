@@ -1,0 +1,44 @@
+{
+  "id": "image:portrait-mecha-shark",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-mecha-shark",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-mecha-shark-99c63760e529.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/298437b8-c555-42fc-b785-c78274f17086"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 640
+    },
+    "image_height": {
+      "value": 320
+    },
+    "image_hue": {
+      "value": 260
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:1061"
+    }
+  },
+  "relations": []
+}

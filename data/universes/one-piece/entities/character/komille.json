@@ -43,6 +43,13 @@
       "qualifiers": {
         "since": "manga-chapter:289"
       }
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-komille",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

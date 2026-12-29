@@ -1,0 +1,44 @@
+{
+  "id": "image:portrait-vito",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-vito",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-vito-517b724073f8.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/ee773624-2bd7-456e-bc97-df92d747a7bd"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 640
+    },
+    "image_height": {
+      "value": 762
+    },
+    "image_hue": {
+      "value": 272
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:812"
+    }
+  },
+  "relations": []
+}

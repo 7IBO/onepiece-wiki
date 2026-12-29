@@ -39,6 +39,13 @@
     {
       "type": "resides-in",
       "target": "location:twin-cape"
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-crocus",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

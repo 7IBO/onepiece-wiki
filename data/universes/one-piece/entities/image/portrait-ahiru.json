@@ -1,0 +1,41 @@
+{
+  "id": "image:portrait-ahiru",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-ahiru",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-ahiru-0a92a46183c0.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/5fb00366-edc3-4851-a841-04c117d364c0"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 361
+    },
+    "image_height": {
+      "value": 778
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:905"
+    }
+  },
+  "relations": []
+}

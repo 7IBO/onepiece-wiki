@@ -42,6 +42,13 @@
       "qualifiers": {
         "since": "manga-chapter:894"
       }
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-decuplets",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

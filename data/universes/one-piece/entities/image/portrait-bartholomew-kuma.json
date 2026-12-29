@@ -1,0 +1,41 @@
+{
+  "id": "image:portrait-bartholomew-kuma",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-bartholomew-kuma",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-bartholomew-kuma-111becef0ae2.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/dfa39309-9ed9-4b1a-b739-65f3134d38c9"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 636
+    },
+    "image_height": {
+      "value": 1069
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:233"
+    }
+  },
+  "relations": []
+}

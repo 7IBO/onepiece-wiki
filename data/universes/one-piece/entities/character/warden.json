@@ -26,6 +26,13 @@
       "qualifiers": {
         "since": "manga-chapter:524"
       }
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-warden",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

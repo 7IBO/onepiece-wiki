@@ -45,6 +45,13 @@
       "qualifiers": {
         "since": "manga-chapter:501"
       }
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-byron",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

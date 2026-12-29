@@ -1,0 +1,41 @@
+{
+  "id": "image:portrait-browndros-beardriguez",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-browndros-beardriguez",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-browndros-beardriguez-ae73c41eb584.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/ad503a6e-e568-4f9d-984d-605e3b10d8f6"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 640
+    },
+    "image_height": {
+      "value": 547
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:581"
+    }
+  },
+  "relations": []
+}

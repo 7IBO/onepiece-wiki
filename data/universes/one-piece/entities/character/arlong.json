@@ -43,5 +43,13 @@
       "value": "F"
     }
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-arlong",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
+    }
+  ]
 }

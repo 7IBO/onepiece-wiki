@@ -1,0 +1,44 @@
+{
+  "id": "image:portrait-morley",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-morley",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-morley-de9b5247d024.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/5dbd4b9a-b154-4953-b4c2-a78363f0f925"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 640
+    },
+    "image_height": {
+      "value": 639
+    },
+    "image_hue": {
+      "value": 242
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:904"
+    }
+  },
+  "relations": []
+}

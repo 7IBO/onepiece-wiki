@@ -72,6 +72,13 @@
     {
       "type": "ate-fruit",
       "target": "devil-fruit:wara-wara-no-mi"
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-basil-hawkins",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

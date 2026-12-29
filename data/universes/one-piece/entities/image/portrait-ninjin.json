@@ -1,0 +1,44 @@
+{
+  "id": "image:portrait-ninjin",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-ninjin",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-ninjin-65d6c7e53431.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/08d2b1b4-1e74-4924-8d42-b1a04437e0b8"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 225
+    },
+    "image_height": {
+      "value": 350
+    },
+    "image_hue": {
+      "value": 200
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:23"
+    }
+  },
+  "relations": []
+}

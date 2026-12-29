@@ -31,5 +31,13 @@
       "value": "S"
     }
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-lilith",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
+    }
+  ]
 }

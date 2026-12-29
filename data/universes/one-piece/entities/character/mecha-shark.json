@@ -25,6 +25,13 @@
       "qualifiers": {
         "since": "manga-chapter:1061"
       }
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-mecha-shark",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

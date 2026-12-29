@@ -57,6 +57,13 @@
       "qualifiers": {
         "since": "manga-chapter:498"
       }
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-eustass-kid",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

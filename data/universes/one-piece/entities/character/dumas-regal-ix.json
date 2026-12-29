@@ -27,5 +27,13 @@
       }
     ]
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-dumas-regal-ix",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
+    }
+  ]
 }

@@ -1,0 +1,41 @@
+{
+  "id": "image:portrait-gunko",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-gunko",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-gunko-7e14a137385f.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/1e2ed2da-2eb1-4645-98e5-e6b417ee8f2e"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 423
+    },
+    "image_height": {
+      "value": 839
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:1137"
+    }
+  },
+  "relations": []
+}

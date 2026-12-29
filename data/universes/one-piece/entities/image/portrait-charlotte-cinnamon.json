@@ -1,0 +1,44 @@
+{
+  "id": "image:portrait-charlotte-cinnamon",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-charlotte-cinnamon",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-charlotte-cinnamon-131e34117297.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/b6b975cd-19b9-49ba-ac15-daa0c7b96e48"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 640
+    },
+    "image_height": {
+      "value": 707
+    },
+    "image_hue": {
+      "value": 283
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:860"
+    }
+  },
+  "relations": []
+}

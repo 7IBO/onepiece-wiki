@@ -1,0 +1,44 @@
+{
+  "id": "image:portrait-komachiyo",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-komachiyo",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-komachiyo-8a085e4d04e9.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/f204e7f4-08b8-4cfe-8bc1-1a0085eb4057"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 640
+    },
+    "image_height": {
+      "value": 479
+    },
+    "image_hue": {
+      "value": 225
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:912"
+    }
+  },
+  "relations": []
+}

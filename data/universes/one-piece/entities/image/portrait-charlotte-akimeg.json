@@ -1,0 +1,44 @@
+{
+  "id": "image:portrait-charlotte-akimeg",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-charlotte-akimeg",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-charlotte-akimeg-de06d810fd47.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/f91f4da3-2d9d-4f26-9cb0-a274332168ca"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 530
+    },
+    "image_height": {
+      "value": 865
+    },
+    "image_hue": {
+      "value": 269
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:894"
+    }
+  },
+  "relations": []
+}

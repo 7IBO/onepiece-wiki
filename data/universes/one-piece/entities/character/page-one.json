@@ -51,6 +51,13 @@
       "qualifiers": {
         "since": "manga-chapter:929"
       }
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-page-one",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

@@ -1,0 +1,44 @@
+{
+  "id": "image:portrait-silvers-rayleigh",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-silvers-rayleigh",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-silvers-rayleigh-39b74d800370.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/e184aea8-52f9-4636-a656-c2d8c50df520"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 629
+    },
+    "image_height": {
+      "value": 1200
+    },
+    "image_hue": {
+      "value": 242
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:500"
+    }
+  },
+  "relations": []
+}

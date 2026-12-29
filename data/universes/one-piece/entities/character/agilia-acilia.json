@@ -27,5 +27,13 @@
       }
     ]
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-agilia-acilia",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
+    }
+  ]
 }

@@ -49,6 +49,13 @@
         "until": "manga-chapter:396",
         "loyalty_status": "former_member"
       }
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-jaguar-d-saul",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

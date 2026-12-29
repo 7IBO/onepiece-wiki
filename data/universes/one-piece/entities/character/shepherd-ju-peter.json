@@ -47,6 +47,13 @@
       "qualifiers": {
         "since": "manga-chapter:1140"
       }
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-shepherd-ju-peter",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

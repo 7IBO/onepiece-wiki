@@ -57,6 +57,13 @@
       "qualifiers": {
         "since": "manga-chapter:838"
       }
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-vinsmoke-niji",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

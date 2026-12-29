@@ -35,6 +35,13 @@
       "qualifiers": {
         "since": "manga-chapter:41"
       }
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-building-snake",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

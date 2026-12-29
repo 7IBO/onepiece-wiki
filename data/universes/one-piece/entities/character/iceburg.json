@@ -48,6 +48,13 @@
         "until": "manga-chapter:352",
         "loyalty_status": "former_member"
       }
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-iceburg",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

@@ -1,0 +1,44 @@
+{
+  "id": "image:portrait-dragon",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-dragon",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-dragon-7debe26e3583.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/de3cd119-ca9e-469e-beff-dae577612272"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 640
+    },
+    "image_height": {
+      "value": 933
+    },
+    "image_hue": {
+      "value": 349
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:432"
+    }
+  },
+  "relations": []
+}

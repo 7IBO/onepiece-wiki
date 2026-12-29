@@ -1,0 +1,41 @@
+{
+  "id": "image:portrait-raki",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-raki",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-raki-f8b88ea8ae26.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/cac62c74-6496-4558-a27d-1acad80d2cfc"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 335
+    },
+    "image_height": {
+      "value": 511
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:251"
+    }
+  },
+  "relations": []
+}

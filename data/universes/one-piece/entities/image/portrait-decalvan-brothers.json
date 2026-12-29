@@ -1,0 +1,41 @@
+{
+  "id": "image:portrait-decalvan-brothers",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-decalvan-brothers",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-decalvan-brothers-157ddcf126ed.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/144d47f2-e5d3-4333-987a-28b3db29cccf"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 640
+    },
+    "image_height": {
+      "value": 360
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:551"
+    }
+  },
+  "relations": []
+}

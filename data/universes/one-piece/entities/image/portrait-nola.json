@@ -1,0 +1,44 @@
+{
+  "id": "image:portrait-nola",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-nola",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-nola-061edf79953e.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/e69e9205-4730-41ea-bd30-dd9d901b3292"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 640
+    },
+    "image_height": {
+      "value": 431
+    },
+    "image_hue": {
+      "value": 226
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:267"
+    }
+  },
+  "relations": []
+}

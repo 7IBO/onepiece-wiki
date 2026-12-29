@@ -1,0 +1,44 @@
+{
+  "id": "image:portrait-kikunojo",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-kikunojo",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-kikunojo-9e28dd585e31.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/3df43aee-5ed9-4240-a84a-d2013b57c927"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 640
+    },
+    "image_height": {
+      "value": 735
+    },
+    "image_hue": {
+      "value": 123
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:948"
+    }
+  },
+  "relations": []
+}

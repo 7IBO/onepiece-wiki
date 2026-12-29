@@ -1,0 +1,41 @@
+{
+  "id": "image:portrait-capote",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-capote",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-capote-34656680d5e9.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/acce9f1b-1bbd-4b48-a676-f740f120475a"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 225
+    },
+    "image_height": {
+      "value": 350
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:306"
+    }
+  },
+  "relations": []
+}

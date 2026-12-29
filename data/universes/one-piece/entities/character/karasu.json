@@ -45,6 +45,13 @@
       "qualifiers": {
         "since": "manga-chapter:904"
       }
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-karasu",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

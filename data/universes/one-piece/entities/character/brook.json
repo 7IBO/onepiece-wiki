@@ -80,6 +80,13 @@
       "qualifiers": {
         "since": "manga-chapter:443"
       }
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-brook",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

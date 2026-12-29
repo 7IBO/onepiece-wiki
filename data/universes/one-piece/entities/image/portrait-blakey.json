@@ -1,0 +1,44 @@
+{
+  "id": "image:portrait-blakey",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-blakey",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-blakey-9b5b966d8345.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/0c297d48-6c0f-4efb-9e98-14f54ccd78cd"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 640
+    },
+    "image_height": {
+      "value": 471
+    },
+    "image_hue": {
+      "value": 263
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:649"
+    }
+  },
+  "relations": []
+}

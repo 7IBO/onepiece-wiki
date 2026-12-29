@@ -28,5 +28,13 @@
       "value": "03-10"
     }
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-nola",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
+    }
+  ]
 }

@@ -1,0 +1,44 @@
+{
+  "id": "image:portrait-fukurou",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-fukurou",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-fukurou-99a8698eb55c.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/0372eb64-373d-41a9-a6a3-405e9fe74615"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 526
+    },
+    "image_height": {
+      "value": 790
+    },
+    "image_hue": {
+      "value": 76
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:375"
+    }
+  },
+  "relations": []
+}

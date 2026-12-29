@@ -50,6 +50,13 @@
       "qualifiers": {
         "since": "manga-chapter:810"
       }
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-shishilian",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

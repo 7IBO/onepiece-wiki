@@ -56,6 +56,13 @@
       "qualifiers": {
         "since": "manga-chapter:606"
       }
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-vander-decken",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

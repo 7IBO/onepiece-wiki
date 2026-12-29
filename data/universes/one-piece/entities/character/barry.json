@@ -34,6 +34,13 @@
       "qualifiers": {
         "since": "manga-chapter:552"
       }
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-barry",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

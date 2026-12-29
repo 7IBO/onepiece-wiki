@@ -38,6 +38,13 @@
       "qualifiers": {
         "since": "manga-chapter:330"
       }
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-zambai",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

@@ -38,6 +38,13 @@
       "qualifiers": {
         "since": "manga-chapter:830"
       }
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-wadatsumi",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

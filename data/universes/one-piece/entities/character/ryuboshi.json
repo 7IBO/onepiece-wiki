@@ -51,6 +51,13 @@
       "qualifiers": {
         "since": "manga-chapter:610"
       }
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-ryuboshi",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

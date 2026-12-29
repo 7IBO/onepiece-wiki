@@ -47,5 +47,13 @@
       "value": "XF"
     }
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-scratchmen-apoo",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
+    }
+  ]
 }

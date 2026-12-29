@@ -1,0 +1,41 @@
+{
+  "id": "image:portrait-masira",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-masira",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-masira-5e6f1248f47c.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/b51a5cc6-a8ee-40b3-ab59-4b3ef47e8f1a"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 303
+    },
+    "image_height": {
+      "value": 367
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:219"
+    }
+  },
+  "relations": []
+}

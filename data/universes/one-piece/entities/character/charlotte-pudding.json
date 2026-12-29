@@ -54,6 +54,13 @@
     {
       "type": "ate-fruit",
       "target": "devil-fruit:memo-memo-no-mi"
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-charlotte-pudding",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

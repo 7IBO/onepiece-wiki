@@ -22,5 +22,13 @@
       "value": "09-13"
     }
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-hoe",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
+    }
+  ]
 }

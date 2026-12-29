@@ -37,5 +37,13 @@
       "value": "06-26"
     }
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-zeus",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
+    }
+  ]
 }

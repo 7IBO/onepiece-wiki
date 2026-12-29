@@ -1,0 +1,44 @@
+{
+  "id": "image:portrait-sanji",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-sanji",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-sanji-fb3b95647f5f.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/f1334198-fce8-4708-bf10-5167b646716f"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 401
+    },
+    "image_height": {
+      "value": 1200
+    },
+    "image_hue": {
+      "value": 253
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:598"
+    }
+  },
+  "relations": []
+}

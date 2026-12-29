@@ -26,6 +26,13 @@
       "qualifiers": {
         "since": "manga-chapter:799"
       }
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-abdullah",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

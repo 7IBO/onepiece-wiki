@@ -1,0 +1,44 @@
+{
+  "id": "image:portrait-yomo",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-yomo",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-yomo-f3ce0c26efd0.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/30868b60-27c6-4160-8402-35d3662fd067"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 640
+    },
+    "image_height": {
+      "value": 716
+    },
+    "image_hue": {
+      "value": 250
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:822"
+    }
+  },
+  "relations": []
+}

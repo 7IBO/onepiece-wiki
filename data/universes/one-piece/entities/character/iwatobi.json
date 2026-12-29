@@ -19,5 +19,13 @@
       }
     ]
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-iwatobi",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
+    }
+  ]
 }

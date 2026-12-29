@@ -26,5 +26,13 @@
       }
     ]
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-cb-gallant",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
+    }
+  ]
 }

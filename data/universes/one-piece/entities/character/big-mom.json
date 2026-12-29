@@ -91,6 +91,13 @@
         "since": "manga-chapter:581",
         "until": "manga-chapter:1053"
       }
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-big-mom",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

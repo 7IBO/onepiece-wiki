@@ -1,0 +1,44 @@
+{
+  "id": "image:portrait-dago",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-dago",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-dago-3dcbf7e899f0.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/c6388942-636c-48e2-8f8b-014e90a244f2"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 640
+    },
+    "image_height": {
+      "value": 764
+    },
+    "image_hue": {
+      "value": 288
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:329"
+    }
+  },
+  "relations": []
+}

@@ -56,6 +56,13 @@
     {
       "type": "ate-fruit",
       "target": "devil-fruit:bari-bari-no-mi"
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-bartolomeo",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

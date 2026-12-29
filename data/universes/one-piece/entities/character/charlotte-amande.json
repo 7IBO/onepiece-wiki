@@ -47,6 +47,13 @@
       "qualifiers": {
         "since": "manga-chapter:827"
       }
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-charlotte-amande",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

@@ -1,0 +1,41 @@
+{
+  "id": "image:portrait-choi",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-choi",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-choi-8d7a39b70de1.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/a168fe9d-70f7-431e-babc-956ee4239abb"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 239
+    },
+    "image_height": {
+      "value": 319
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:555"
+    }
+  },
+  "relations": []
+}

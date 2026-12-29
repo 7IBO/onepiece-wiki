@@ -1,0 +1,44 @@
+{
+  "id": "image:portrait-daz-bonez",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-daz-bonez",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-daz-bonez-538f6fdb7ce3.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/8b28d074-5feb-4292-8dbb-d69a5081a5f0"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 560
+    },
+    "image_height": {
+      "value": 1200
+    },
+    "image_hue": {
+      "value": 5
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:1058"
+    }
+  },
+  "relations": []
+}

@@ -61,6 +61,13 @@
     {
       "type": "ate-fruit",
       "target": "devil-fruit:pero-pero-no-mi"
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-charlotte-perospero-charlotte-perosperaw",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

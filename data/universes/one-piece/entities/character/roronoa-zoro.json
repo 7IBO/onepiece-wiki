@@ -54,9 +54,9 @@
     },
     {
       "type": "depicted-by",
-      "target": "image:straw-hats-group",
+      "target": "image:portrait-roronoa-zoro",
       "qualifiers": {
-        "role": "group_photo"
+        "role": "primary_portrait"
       }
     }
   ]

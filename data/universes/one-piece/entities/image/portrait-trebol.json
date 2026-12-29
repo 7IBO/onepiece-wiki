@@ -1,0 +1,44 @@
+{
+  "id": "image:portrait-trebol",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-trebol",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-trebol-15c90716e1cb.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/1e4a85cb-f42c-4bb3-bd1f-64fd0223ac92"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 640
+    },
+    "image_height": {
+      "value": 434
+    },
+    "image_hue": {
+      "value": 251
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:700"
+    }
+  },
+  "relations": []
+}

@@ -22,6 +22,13 @@
     {
       "type": "resides-in",
       "target": "location:totto-land"
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-choco-police-chocopolice",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

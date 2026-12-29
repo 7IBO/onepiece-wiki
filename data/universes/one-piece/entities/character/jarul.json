@@ -37,5 +37,13 @@
       "value": "F"
     }
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-jarul",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
+    }
+  ]
 }

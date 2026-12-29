@@ -1,0 +1,44 @@
+{
+  "id": "image:portrait-cotton",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-cotton",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-cotton-80a29a62c591.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/efca3176-d730-4f32-8e54-2351411baa3c"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 339
+    },
+    "image_height": {
+      "value": 521
+    },
+    "image_hue": {
+      "value": 31
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:718"
+    }
+  },
+  "relations": []
+}

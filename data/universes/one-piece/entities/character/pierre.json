@@ -29,6 +29,13 @@
       "qualifiers": {
         "since": "manga-chapter:238"
       }
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-pierre",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

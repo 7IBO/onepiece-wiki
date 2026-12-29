@@ -41,6 +41,13 @@
     {
       "type": "ate-fruit",
       "target": "devil-fruit:poke-poke-no-mi"
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-blamenco",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

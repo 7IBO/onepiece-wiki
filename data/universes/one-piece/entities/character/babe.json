@@ -56,6 +56,13 @@
         "since": "manga-chapter:160",
         "until": "manga-chapter:211"
       }
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-babe",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

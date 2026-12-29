@@ -26,6 +26,13 @@
     {
       "type": "resides-in",
       "target": "location:flower-capital"
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-anba",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

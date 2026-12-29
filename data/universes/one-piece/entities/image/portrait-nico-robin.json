@@ -1,0 +1,44 @@
+{
+  "id": "image:portrait-nico-robin",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-nico-robin",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-nico-robin-6057bc0a6fc7.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/a90303a5-0e88-4934-9cf2-012ed5af7183"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 460
+    },
+    "image_height": {
+      "value": 995
+    },
+    "image_hue": {
+      "value": 86
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:218"
+    }
+  },
+  "relations": []
+}

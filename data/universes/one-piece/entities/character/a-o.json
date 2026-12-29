@@ -44,6 +44,13 @@
       "qualifiers": {
         "since": "manga-chapter:802"
       }
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-a-o",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

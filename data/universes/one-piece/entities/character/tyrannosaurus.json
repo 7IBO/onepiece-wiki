@@ -22,5 +22,13 @@
       "value": "10-20"
     }
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-tyrannosaurus",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
+    }
+  ]
 }

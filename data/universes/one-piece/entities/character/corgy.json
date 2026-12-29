@@ -37,6 +37,13 @@
       "qualifiers": {
         "since": "manga-chapter:328"
       }
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-corgy",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

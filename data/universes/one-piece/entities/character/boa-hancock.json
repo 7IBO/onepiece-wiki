@@ -70,6 +70,13 @@
       "qualifiers": {
         "since": "manga-chapter:517"
       }
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-boa-hancock",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

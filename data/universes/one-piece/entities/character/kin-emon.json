@@ -68,6 +68,13 @@
         "since": "manga-chapter:932",
         "role": "leader"
       }
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-kin-emon",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

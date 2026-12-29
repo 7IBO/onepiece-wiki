@@ -22,5 +22,13 @@
       "value": "11-29"
     }
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-agyo",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
+    }
+  ]
 }

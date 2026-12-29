@@ -1,0 +1,44 @@
+{
+  "id": "image:portrait-killer",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-killer",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-killer-7a09bc6dd0b6.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/a22abe45-b852-4f50-9161-c715fd199bfd"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 640
+    },
+    "image_height": {
+      "value": 676
+    },
+    "image_hue": {
+      "value": 51
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:795"
+    }
+  },
+  "relations": []
+}

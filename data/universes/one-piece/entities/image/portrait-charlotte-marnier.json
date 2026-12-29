@@ -1,0 +1,44 @@
+{
+  "id": "image:portrait-charlotte-marnier",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-charlotte-marnier",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-charlotte-marnier-8f42ae388c8f.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/c9bc8472-3828-45ce-8d3a-5f9fed5c02cb"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 640
+    },
+    "image_height": {
+      "value": 896
+    },
+    "image_hue": {
+      "value": 337
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:861"
+    }
+  },
+  "relations": []
+}

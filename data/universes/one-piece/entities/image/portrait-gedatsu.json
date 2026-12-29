@@ -1,0 +1,44 @@
+{
+  "id": "image:portrait-gedatsu",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-gedatsu",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-gedatsu-0685f19612fa.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/f904e2fd-79f7-410a-8756-6b4714b88321"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 620
+    },
+    "image_height": {
+      "value": 1109
+    },
+    "image_hue": {
+      "value": 272
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:254"
+    }
+  },
+  "relations": []
+}

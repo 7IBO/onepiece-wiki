@@ -52,6 +52,13 @@
       "qualifiers": {
         "since": "manga-chapter:517"
       }
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-boa-marigold",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

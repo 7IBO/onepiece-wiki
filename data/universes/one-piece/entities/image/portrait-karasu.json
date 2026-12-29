@@ -1,0 +1,44 @@
+{
+  "id": "image:portrait-karasu",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-karasu",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-karasu-85a395a1eed4.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/c8faa470-de08-4c6e-b2fe-f37f09692165"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 640
+    },
+    "image_height": {
+      "value": 725
+    },
+    "image_hue": {
+      "value": 245
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:904"
+    }
+  },
+  "relations": []
+}
