@@ -167,6 +167,8 @@ describe('classify', () => {
 
   it('proposes it when another value left the page in the same edit', () => {
     const both = bounties(at(30, 96), at(100, 217));
+    const split = bounties(at(30, 96), at(90, 217), at(120, 218));
+    expect(verdict(split, both).map((v) => v.level)).toEqual(['proposed', 'proposed']);
     expect(verdict(bounties(at(30, 96), at(120, 218)), both).map((v) => v.level))
       .not.toContain('applied');
   });

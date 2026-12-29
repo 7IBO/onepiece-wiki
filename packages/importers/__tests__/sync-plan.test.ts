@@ -211,6 +211,30 @@ describe('planSync', () => {
     expect([protectedFirst.problems, protectedFirst.changes]).toEqual([[], []]);
   });
 
+  it('never takes a whole page for new when the old one had no box to read', async () => {
+    const unreadable = await plan({
+      pages: { Kuro: [[10, 'Vandalised.'], [12, kuro(`${OLD}<br>${NEW}`)]] },
+      changed: [edit],
+    });
+    expect([unreadable.changes, unreadable.problems.map((p) => p.why)])
+      .toEqual([[], ['revision_unreadable']]);
+    // The box moved out of its template, and says the same.
+    const moved = await plan({
+      pages: {
+        Kuro: [[10, '{{Kuro Tabs Top}}'], [12, kuro(`${OLD}<br>${NEW}`)]],
+        'Template:Kuro Tabs Top': [[20, kuro(`${OLD}<br>${NEW}`)]],
+      },
+      changed: [edit],
+    });
+    expect([moved.changes, moved.problems]).toEqual([[], []]);
+    const created = await plan({
+      pages: { Kuro: [[12, kuro(`${OLD}<br>${NEW}`)]] },
+      changed: [{ ...edit, old_revid: 0, type: 'new' }],
+    }, { neverImported: true });
+    expect(created.changes.map((c) => c.level)).not.toContain('applied');
+    expect(created.changes.length).toBeGreaterThan(0);
+  });
+
   it('flags a rename, and reads the page under its new title', async () => {
     const result = await plan({
       pages: { Kuro: [[10, kuro(OLD)]] },

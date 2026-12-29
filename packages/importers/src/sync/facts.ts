@@ -211,7 +211,7 @@ function compareGroup(
         after,
       });
     } else if (lost !== undefined) out.push({ subject, how: 'disputed', after });
-    else out.push({ subject, how: 'added', after, ...(left.length === 0 ? {} : { left }) });
+    else out.push({ subject, how: 'added', after, ...(gone.length === 0 ? {} : { left: gone }) });
   }
   // Some boxes show the current state alone: their one value replaced by
   // another became history. The new one names it (`left`), a human tells.

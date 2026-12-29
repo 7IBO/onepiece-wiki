@@ -254,17 +254,18 @@ async function withInfobox(
   link: FandomPageLink,
   read: Reading,
 ): Promise<{ readonly live: PageRevision | null; readonly base: PageRevision | null; }> {
-  const template = tabsTopTemplate(read.live.wikitext);
-  if (template === null) return read;
-  const now = await readAt(input.client, template, input.now);
-  const then = await readAt(input.client, template, link.lastImportedAt ?? input.since);
-  const joined = (page: PageRevision, box: PageRevision | null): PageRevision | null => {
-    if (tabsTopTemplate(page.wikitext) === null) return page;
+  // Each side names its own: a box can move into a template, or out of it.
+  const joined = async (page: PageRevision, iso: string): Promise<PageRevision | null> => {
+    const template = tabsTopTemplate(page.wikitext);
+    if (template === null) return page;
+    const box = await readAt(input.client, template, iso);
     return box === null ? null : { ...page, wikitext: joinTabsTop(box.wikitext, page.wikitext) };
   };
   return {
-    live: joined(read.live, now),
-    base: read.base === null ? null : joined(read.base, then),
+    live: await joined(read.live, input.now),
+    base: read.base === null
+      ? null
+      : await joined(read.base, link.lastImportedAt ?? input.since),
   };
 }
 
@@ -362,6 +363,11 @@ export async function planSync(input: SyncInput): Promise<SyncPlan> {
       else judge.problems.push({ ...at, why: 'infobox_gone' });
       continue;
     }
+    // With no box to compare from, all of the page would pass for new.
+    if (before === null && base !== 'none') {
+      judge.problems.push({ ...at, why: 'revision_unreadable' });
+      continue;
+    }
     for (const note of after.warnings) {
       if (before?.warnings.includes(note) !== true) unread.push({ entity, note });
     }
@@ -371,7 +377,15 @@ export async function planSync(input: SyncInput): Promise<SyncPlan> {
       const change of compareFacts(mappedFacts(before, entity), mappedFacts(after, entity), held)
     ) {
       const verdict = classify(entity.split(':')[0] ?? '', change, held, ctx);
-      keepFact(judge, { ...at, revision: live.revId }, change, verdict);
+      keepFact(
+        judge,
+        { ...at, revision: live.revId },
+        change,
+        // A page created since has no earlier text to prove an edit.
+        verdict.level === 'applied' && before === null
+          ? { level: 'proposed', kind: verdict.kind }
+          : verdict,
+      );
     }
   }
 
