@@ -25,10 +25,12 @@
         }
       ],
       "fruit": "manga-chapter:921",
-      "believed_dead": {
-        "since": "manga-chapter:1015",
-        "until": "manga-chapter:1030"
-      }
+      "believed_dead": [
+        {
+          "since": "manga-chapter:1015",
+          "until": "manga-chapter:1030"
+        }
+      ]
     },
     {
       "page": "Nefertari Vivi",
@@ -148,6 +150,12 @@
           "text": "Zeus",
           "since": "manga-chapter:853",
           "why": "Big Mom names her homies."
+        }
+      ],
+      "believed_dead": [
+        {
+          "since": "manga-chapter:1013",
+          "until": "manga-chapter:1016"
         }
       ],
       "without": [
@@ -356,9 +364,15 @@
         }
       ],
       "death": "manga-chapter:1030",
-      "believed_dead": {
-        "since": "manga-chapter:1014"
-      }
+      "believed_dead": [
+        {
+          "since": "manga-chapter:986",
+          "until": "manga-chapter:1008"
+        },
+        {
+          "since": "manga-chapter:1014"
+        }
+      ]
     },
     {
       "page": "Monkey D. Garp",
@@ -575,10 +589,12 @@
           "why": "The chapter is titled by his name."
         }
       ],
-      "believed_dead": {
-        "since": "manga-chapter:120",
-        "until": "manga-chapter:127"
-      }
+      "believed_dead": [
+        {
+          "since": "manga-chapter:120",
+          "until": "manga-chapter:127"
+        }
+      ]
     },
     {
       "page": "Paulie",
@@ -624,7 +640,13 @@
           "why": "His real name is told."
         }
       ],
-      "fruit": "manga-chapter:120"
+      "fruit": "manga-chapter:120",
+      "believed_dead": [
+        {
+          "since": "manga-chapter:166",
+          "until": "manga-chapter:176"
+        }
+      ]
     },
     {
       "page": "Pappag",
@@ -937,10 +959,16 @@
       ],
       "fruit": "manga-chapter:933",
       "death": "manga-chapter:1057",
-      "believed_dead": {
-        "since": "manga-chapter:985",
-        "until": "manga-chapter:1008"
-      }
+      "believed_dead": [
+        {
+          "since": "manga-chapter:985",
+          "until": "manga-chapter:1008"
+        },
+        {
+          "since": "manga-chapter:1009",
+          "until": "manga-chapter:1026"
+        }
+      ]
     },
     {
       "page": "Neptune",
@@ -962,10 +990,12 @@
         }
       ],
       "fruit": "manga-chapter:455",
-      "believed_dead": {
-        "since": "manga-chapter:592",
-        "until": "manga-chapter:595"
-      }
+      "believed_dead": [
+        {
+          "since": "manga-chapter:592",
+          "until": "manga-chapter:595"
+        }
+      ]
     },
     {
       "page": "Vegapunk/Lilith",
@@ -1007,7 +1037,13 @@
           "why": "Named as the prince Lola was to marry."
         }
       ],
-      "fruit": "manga-chapter:1175"
+      "fruit": "manga-chapter:1175",
+      "believed_dead": [
+        {
+          "since": "manga-chapter:1187",
+          "until": "manga-chapter:1188"
+        }
+      ]
     },
     {
       "page": "Jean Bart",
@@ -1608,10 +1644,12 @@
           "alias": true
         }
       ],
-      "believed_dead": {
-        "since": "manga-chapter:113",
-        "until": "manga-chapter:180"
-      }
+      "believed_dead": [
+        {
+          "since": "manga-chapter:113",
+          "until": "manga-chapter:180"
+        }
+      ]
     },
     {
       "page": "Koza",
@@ -1633,10 +1671,12 @@
         }
       ],
       "fruit": "manga-chapter:169",
-      "believed_dead": {
-        "since": "manga-chapter:208",
-        "until": "manga-chapter:217"
-      }
+      "believed_dead": [
+        {
+          "since": "manga-chapter:208",
+          "until": "manga-chapter:217"
+        }
+      ]
     },
     {
       "page": "Matsuge",
@@ -1797,10 +1837,12 @@
           "why": "He introduces himself."
         }
       ],
-      "believed_dead": {
-        "since": "manga-chapter:397",
-        "until": "manga-chapter:1066"
-      }
+      "believed_dead": [
+        {
+          "since": "manga-chapter:397",
+          "until": "manga-chapter:1066"
+        }
+      ]
     },
     {
       "page": "Ulti",
@@ -1878,6 +1920,12 @@
           "text": "Atlas",
           "since": "manga-chapter:1062",
           "why": "A satellite is named."
+        }
+      ],
+      "believed_dead": [
+        {
+          "since": "manga-chapter:1120",
+          "until": "manga-chapter:1125"
         }
       ]
     },

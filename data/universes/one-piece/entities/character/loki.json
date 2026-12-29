@@ -22,6 +22,15 @@
       {
         "value": "alive",
         "since": "manga-chapter:858"
+      },
+      {
+        "value": "presumed_dead",
+        "since": "manga-chapter:1187",
+        "epistemic_status": "believed_by_world"
+      },
+      {
+        "value": "alive",
+        "since": "manga-chapter:1188"
       }
     ],
     "bounty": [

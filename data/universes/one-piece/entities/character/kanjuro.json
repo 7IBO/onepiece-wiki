@@ -30,6 +30,15 @@
       },
       {
         "value": "presumed_dead",
+        "since": "manga-chapter:986",
+        "epistemic_status": "believed_by_world"
+      },
+      {
+        "value": "alive",
+        "since": "manga-chapter:1008"
+      },
+      {
+        "value": "presumed_dead",
         "since": "manga-chapter:1014",
         "epistemic_status": "believed_by_world"
       },

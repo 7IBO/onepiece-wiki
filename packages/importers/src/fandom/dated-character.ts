@@ -36,9 +36,9 @@ export const CharacterNames = z.object({
     /** The chapter that shows or confirms their death, over the page's own
      *  reference. Read only when the page says dead. */
     death: Chapter.optional(),
-    /** A false death: from the chapter that makes the reader believe it to
-     *  the one that shows them living, if they lived. */
-    believed_dead: z.object({ since: Chapter, until: Chapter.optional() }).optional(),
+    /** False deaths in order: from the chapter that makes the reader believe
+     *  it to the one that shows them living, if they lived. */
+    believed_dead: z.array(z.object({ since: Chapter, until: Chapter.optional() })).optional(),
     /** Properties and relations a human judged told too early by the page. */
     without: z.array(z.string()).optional(),
   })),
@@ -129,10 +129,8 @@ function statusOf(entries: readonly Entry[], opens: string, row: DatedCharacter)
   return entries.flatMap((entry) => {
     const { since, ...bare } = entry;
     if (entry['value'] === 'unknown') return [bare];
-    const feared = row.believed_dead;
     const before: Entry[] = [{ value: 'alive', since: opens }];
-    if (feared !== undefined) {
-      const { since: from, until } = feared;
+    for (const { since: from, until } of row.believed_dead ?? []) {
       before.push({
         value: 'presumed_dead',
         since: from,

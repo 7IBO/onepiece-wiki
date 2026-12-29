@@ -104,14 +104,14 @@ describe('mapDatedCharacter', () => {
       since: 'manga-chapter:60',
       epistemic_status: 'believed_by_world',
     };
-    expect(read('', { ...DORA, believed_dead: feared }).properties['status']).toEqual([
+    expect(read('', { ...DORA, believed_dead: [feared] }).properties['status']).toEqual([
       { value: 'alive', since: 'manga-chapter:50' },
       presumed,
       { value: 'alive', since: 'manga-chapter:70' },
     ]);
     const row = {
       ...DORA,
-      believed_dead: { since: 'manga-chapter:60' },
+      believed_dead: [{ since: 'manga-chapter:60' }],
       death: 'manga-chapter:90',
     };
     expect(read('| status = 2', row).properties['status']).toEqual([
