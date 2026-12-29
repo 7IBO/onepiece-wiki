@@ -266,8 +266,8 @@ const STRINGS = {
   pagination: { en: 'Pages of the list', fr: 'Pages de la liste' },
   pageOf: { en: 'Page {n} of {total}', fr: 'Page {n} sur {total}' },
   sortLabel: { en: 'Order of the list', fr: 'Ordre de la liste' },
-  sortPresence: { en: 'Most present', fr: 'Les plus présents' },
-  sortArrival: { en: 'In order of arrival', fr: 'Par ordre d’arrivée' },
+  sortPresence: { en: 'By presence', fr: 'Par présence' },
+  sortArrival: { en: 'By arrival', fr: 'Par arrivée' },
   sortName: { en: 'A to Z', fr: 'De A à Z' },
   showMore: { en: 'Show {n} more', fr: 'Afficher {n} de plus' },
   // Fiche

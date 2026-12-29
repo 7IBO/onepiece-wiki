@@ -17,7 +17,7 @@ import {
   useTransition,
 } from 'react';
 import { type Locale, t, tf } from '../../lib/chrome';
-import { headerSections } from '../../lib/featured';
+import { currentHref, headerSections } from '../../lib/featured';
 import type { NavGroup, PositionLabel } from '../../lib/nav';
 import type { Axis, Position } from '../../lib/position';
 import { type ChromeApi, ChromeContext } from './chrome-context';
@@ -36,16 +36,6 @@ type Props = {
   readonly extent: Position;
   readonly children: ReactNode;
 };
-
-/** The section that a path belongs to: the longest prefix wins, and `/` only matches itself. */
-export function currentHref(path: string, hrefs: readonly string[]): string | null {
-  let best: string | null = null;
-  for (const href of hrefs) {
-    const match = href === '/' ? path === '/' : path === href || path.startsWith(`${href}/`);
-    if (match && (best === null || href.length > best.length)) best = href;
-  }
-  return best;
-}
 
 function Footer(
   { locale, nav }: { readonly locale: Locale; readonly nav: readonly NavGroup[]; },

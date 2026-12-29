@@ -45,6 +45,11 @@ describe('the order of a list', () => {
     expect(sortsOf(people.map((i) => ({ ...i, presence: 0 })))).toEqual(['arrival', 'name']);
   });
 
+  it('does not rank a type where few appearances were counted', () => {
+    const crews = [item('buggy', 9, 9), item('straw-hats', 0, 1), item('arlong', 0, 69)];
+    expect(sortsOf(crews)).toEqual(['arrival', 'name']);
+  });
+
   it('leaves numbered works, and types nothing dates, in their own order', () => {
     expect(sortsOf([item('1', 0, 1, 1), item('2', 0, 2, 2)])).toEqual([]);
     expect(sortsOf([item('a', 0, null), item('b', 0, null)])).toEqual([]);

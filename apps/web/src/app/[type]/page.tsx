@@ -129,7 +129,14 @@ function Filters({ view, query, base, locale }: {
       })}
       {Object.keys(query.facets).length === 0 && query.name === ''
         ? null
-        : <Link className='btn btn-3' href={base}>{t(locale, 'filterReset')}</Link>}
+        : (
+          <Link
+            className='btn btn-3'
+            href={query.sort === null ? base : `${base}?sort=${query.sort}`}
+          >
+            {t(locale, 'filterReset')}
+          </Link>
+        )}
     </div>
   );
 }
@@ -143,6 +150,14 @@ export default async function TypeListPage({ params, searchParams }: Props): Pro
   if (type !== view.urlSegment) permanentRedirect(`/${view.urlSegment}`);
   const base = `/${view.urlSegment}`;
   const query = readListQuery(await searchParams, view.facets);
+  // With no position, a card says neither epithet nor status: the latest
+  // one tells the story (ADR-134). What a fruit is stays.
+  const told = (item: EntityListItem): string => {
+    const says = reader.positioned
+      ? [item.secondary, item.tag]
+      : [view.type === 'character' ? null : item.secondary];
+    return says.filter((part) => part !== null).join(' · ');
+  };
   const sorts = sortsOf(view.items);
   const sort = sorts.find((known) => known === query.sort) ?? sorts[0] ?? null;
   const found = applyListQuery(view.items, query);
@@ -203,7 +218,7 @@ export default async function TypeListPage({ params, searchParams }: Props): Pro
                   name={item.name}
                   native={item.native}
                   image={item.image}
-                  detail={[item.secondary, item.tag].filter((part) => part !== null).join(', ')}
+                  detail={told(item)}
                 />
               ))}
             </CardGrid>

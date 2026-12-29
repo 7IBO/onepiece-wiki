@@ -161,9 +161,7 @@ async function main(): Promise<void> {
         if (view.open === 'progress') {
           await page.locator('button.pos').click();
         } else if (view.open === 'menu') {
-          // The rail folds into the menu under 1200 px; at 1280 it is on the page.
-          const toggle = page.locator('button.railbtn');
-          if (await toggle.isVisible()) await toggle.click();
+          await page.locator('button.railbtn').click();
         } else if (view.open === 'search') {
           await page.keyboard.press('Control+k');
           await page.keyboard.type('luf', { delay: 50 });

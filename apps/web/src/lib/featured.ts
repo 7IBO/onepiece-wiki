@@ -45,3 +45,13 @@ export function headerSections(nav: readonly NavGroup[]): readonly Featured[] {
 export function sectionGlyph(href: string): string | null {
   return SECTIONS.find((section) => section.href === href)?.glyph ?? null;
 }
+
+/** The section that a path belongs to: the longest prefix wins, and `/` only matches itself. */
+export function currentHref(path: string, hrefs: readonly string[]): string | null {
+  let best: string | null = null;
+  for (const href of hrefs) {
+    const match = href === '/' ? path === '/' : path === href || path.startsWith(`${href}/`);
+    if (match && (best === null || href.length > best.length)) best = href;
+  }
+  return best;
+}

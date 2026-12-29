@@ -47,9 +47,9 @@ first refuses the pull request.
    holds two lines at most, and no admin action comes before the
    content (« Proposer une correction » in the box is expected).
 6. **The design system.** Its tokens and components only, no raw colour,
-   size or native field where one exists. On the public site `straw`
-   marks the reader's position and nothing else, and there is no colour
-   per entity or saga. No spaced capitals (refuses), glow, gradient,
+   size or native field where one exists. On the public site each
+   page has one hue, from `lib/hue.ts` (ADR-149), and `sun` marks the
+   reader's position, the main action or a bounty. No spaced capitals (refuses), glow, gradient,
    page transition or loop, the loading line excepted.
 7. **Phone and access.** At 390 and 1280 px: no sideways scroll of the
    page, no text under 14 px on a phone (13 px for a count in a pill),

@@ -13,7 +13,7 @@ export const SORTS = ['presence', 'arrival', 'name'] as const;
 export type Sort = (typeof SORTS)[number];
 
 export type ListQuery = {
-  /** Null while the reader has not chosen: `defaultSort` applies. */
+  /** Null while the reader has not chosen: the first of `sortsOf` applies. */
   readonly sort: Sort | null;
   readonly facets: Readonly<Record<string, string>>;
   readonly name: string;
@@ -73,9 +73,11 @@ export function applyListQuery(
  */
 export function sortsOf(items: readonly EntityListItem[]): readonly Sort[] {
   if (items.some((item) => item.ordinal !== null)) return [];
-  const known = items.filter((item) => item.arrival !== null).length * 2 >= items.length;
-  if (items.length < 2 || !known) return [];
-  return items.some((item) => item.presence > 0) ? SORTS : ['arrival', 'name'];
+  const mostly = (has: (item: EntityListItem) => boolean): boolean =>
+    items.filter(has).length * 2 >= items.length;
+  if (items.length < 2 || !mostly((item) => item.arrival !== null)) return [];
+  // Crews and ships have few counted appearances: ranking them would put the counted ones first.
+  return mostly((item) => item.presence > 0) ? SORTS : ['arrival', 'name'];
 }
 
 export function sortItems(

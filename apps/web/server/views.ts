@@ -200,7 +200,7 @@ export type EntityListItem = {
   /** Its Japanese name, when the name shown is the canonical one (`originalName`). */
   readonly native: string | null;
   /**
-   * How many chapters (or episodes) up to the reader's position it
+   * How many chapters and episodes up to the reader's position it
    * appears in: a count of the whole story would tell who will matter.
    * 0 for a reader with no position.
    */
@@ -1915,10 +1915,15 @@ export async function buildTypeListView(
   const rows = all.filter((row) => isEntityVisible(row, cursor));
   // Card enrichment reads the already-loaded row blobs; the image adds
   // one prepared relation lookup per row (v7 image-led listings).
-  const lead = CURSOR_AXES.find((entry) => cursor[entry.axis] !== null);
-  const presence = lead === undefined
-    ? new Map<string, number>()
-    : db.presenceUpTo(lead.sourceType, cursor[lead.axis] ?? 0);
+  // Both media count: an episode alone also opens the chapters it adapts.
+  const presence = new Map<string, number>();
+  for (const { axis, sourceType } of CURSOR_AXES) {
+    const n = cursor[axis];
+    if (n === null) continue;
+    for (const [id, count] of db.presenceUpTo(resolved, sourceType, n)) {
+      presence.set(id, (presence.get(id) ?? 0) + count);
+    }
+  }
   const { facets, byRow } = buildFacets(rows, resolved, cat, locale, cursor);
   const items = rows
     .map((row) => {
@@ -2140,9 +2145,14 @@ function resolveEdgeLabel(edge: RelationRow, cat: ValidatedCatalogue, locale: Lo
   return edge.is_inferred ? pair.inverse : pair.active;
 }
 
+const ANIME_ONLY = 100_000;
+
 /** Members stand in the order they came, as a reader met them; the undated ones close the list. */
 function arrivalOrder(source: string | null): number {
-  return axisPointOf(source)?.n ?? Infinity;
+  const point = axisPointOf(source);
+  if (point === null) return Infinity;
+  // An episode's number is no chapter's: those only the anime dates come after.
+  return point.axis === 'manga' ? point.n : ANIME_ONLY + point.n;
 }
 
 function byArrival(a: number, b: number, nameA: string, nameB: string): number {

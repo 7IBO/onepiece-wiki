@@ -9018,7 +9018,7 @@ pages have no image, and the import to come adds thousands of them.
 
 **Choice**: C. White page, ink text; a band, the cards and the box take
 the page's hue. A person, a crew or an organization draws its hue from
-its slug, among ten; any other page takes its type's. Yellow stays the
+its slug, among nine; any other page takes its type's. Yellow stays the
 reader's position, the main action and a bounty.
 
 **Rationale**: A keeps what he calls empty wherever an image is missing,
@@ -9031,7 +9031,8 @@ reader has not reached.
 
 **Consequences**: replaces the look of ADR-141 (dark theme, Instrument
 Sans, « no colour per entity »), not its architecture. The rail is gone:
-five sections in the header, all of them in the menu and the footer.
+five sections in the header, all of them in the menu and the footer, at
+every width.
 Titles are in Gabarito, text in Figtree (SIL OFL). Lists of the story's
 pages can be sorted by presence, arrival or name; presence counts the
 chapters up to the reader's position, never the whole story, and is not

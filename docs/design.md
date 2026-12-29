@@ -102,7 +102,7 @@ before ADR-149.
 | Page                                                            | Canvas page | Empty             | Few          | Many        | Incomplete | Loading | Error           | Position set                   | 390 | 1280 |
 | --------------------------------------------------------------- | ----------- | ----------------- | ------------ | ----------- | ---------- | ------- | --------------- | ------------------------------ | --- | ---- |
 | Home                                                            | Accueil     | n/a               | n/a          | yes         | n/a        | n/a     | n/a             | yes                            | yes | yes  |
-| Menu (below 1100 px)                                            | Accueil     | n/a               | n/a          | yes         | n/a        | n/a     | n/a             | n/a                            | yes | yes  |
+| Menu (every width)                                              | Accueil     | n/a               | n/a          | yes         | n/a        | n/a     | n/a             | n/a                            | yes | yes  |
 | `/design`                                                       | Accueil     | n/a               | n/a          | n/a         | n/a        | n/a     | n/a             | n/a                            | yes | yes  |
 | Position dialog                                                 | Accueil     | yes               | n/a          | n/a         | n/a        | n/a     | n/a             | no                             | yes | yes  |
 | Search palette                                                  | Accueil     | no                | yes          | no          | n/a        | no      | no              | no                             | yes | yes  |

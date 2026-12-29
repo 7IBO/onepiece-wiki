@@ -9,11 +9,14 @@ type Props = {
   readonly sections: readonly Featured[];
   /** Given, each tile says what its section holds. */
   readonly locale?: Locale;
-  readonly path?: string;
+  /** The section the reader stands in. */
+  readonly current?: string | null;
   readonly onNavigate?: () => void;
 };
 
-export function SectionTiles({ sections, locale, path, onNavigate }: Props): ReactElement {
+export function SectionTiles(
+  { sections, locale, current = null, onNavigate }: Props,
+): ReactElement {
   return (
     <div className='tiles'>
       {sections.map((section) => (
@@ -22,7 +25,7 @@ export function SectionTiles({ sections, locale, path, onNavigate }: Props): Rea
           className='tile hue'
           style={hueStyle(section.hue)}
           href={section.href}
-          aria-current={section.href === path ? 'page' : undefined}
+          aria-current={section.href === current ? 'true' : undefined}
           onClick={onNavigate}
         >
           <b>{section.label}</b>

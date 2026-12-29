@@ -10,16 +10,16 @@ Thibault refused is in `docs/VISION.md` §4.
 
 One light theme. A colour has one meaning and keeps it.
 
-| Token                | Value                     | Use                                                   |
-| -------------------- | ------------------------- | ----------------------------------------------------- |
-| `bg`, `bg-2`, `bg-3` | #ffffff, #f0f4f6, #e4ebee | page, field and quiet button, thumbnail               |
-| `hover`, `active`    | #e4ebee, #d8e2e7          | a row or a button under the pointer, the current item |
-| `line`, `line-2`     | #dce6eb, #bccbd3          | hairlines between rows, the edge of a control         |
-| `fg`, `fg-2`, `fg-3` | #0c2635, #40586a, #4c6472 | text on white and on every hue, second line, labels   |
-| `sun`, `sun-2`       | #ffd04a, #fff3cc          | the reader's position, the main action, a bounty      |
-| `link`               | #0a659b                   | a link in a text, the keyboard focus ring             |
-| `amber`              | #8a5200                   | a value someone flagged as wrong                      |
-| `red`                | #b3261e                   | an error                                              |
+| Token                   | Value                     | Use                                                   |
+| ----------------------- | ------------------------- | ----------------------------------------------------- |
+| `bg`, `bg-2`, `bg-3`    | #ffffff, #f0f4f6, #e4ebee | page, field and quiet button, thumbnail               |
+| `hover`, `active`       | #e4ebee, #d8e2e7          | a row or a button under the pointer, the current item |
+| `line`, `line-2`        | #dce6eb, #bccbd3          | hairlines between rows, the edge of a control         |
+| `fg`, `fg-2`, `fg-3`    | #0c2635, #40586a, #4c6472 | text on white and on every hue, second line, labels   |
+| `sun`, `sun-2`, `sun-3` | #ffd04a, #fff3cc, #f6c12d | the reader's position, the main action, a bounty      |
+| `link`                  | #0a659b                   | a link in a text, the focus ring (ink on a hue)       |
+| `amber`                 | #8a5200                   | a value someone flagged as wrong                      |
+| `red`                   | #b3261e                   | an error                                              |
 
 ### The hue of a page
 
@@ -35,7 +35,7 @@ lightness and strength never move, so ink reads on all of them
 | `--edge` | the hairlines of the box                                  |
 
 A person, a crew or an organization takes its hue from its slug, among
-ten; any other page takes the hue of its type. A hue is never drawn from
+nine; any other page takes the hue of its type. A hue is never drawn from
 the data: it could tell what the reader has not reached.
 
 No gradient, no glow, no glass.

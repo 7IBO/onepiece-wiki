@@ -61,6 +61,7 @@
   --color-fg-3: #4c6472;
   --color-sun: #ffd04a;
   --color-sun-2: #fff3cc;
+  --color-sun-3: #f6c12d;
   --color-link: #0a659b;
   --color-amber: #8a5200;
   --color-red: #b3261e;
@@ -92,7 +93,9 @@ body { min-height: 100vh; }
 a { color: inherit; text-decoration: none; }
 button { font: inherit; color: inherit; background: none; border: 0; padding: 0; cursor: pointer; }
 :focus-visible { outline: 2px solid var(--color-link); outline-offset: 2px; border-radius: 4px; }
-::selection { background: #ffe08a; }
+/* The blue ring falls under 3:1 on some hues: ink on the coloured surfaces. */
+.hue :focus-visible { outline-color: var(--color-fg); }
+::selection { background: var(--color-sun); }
 .jp { font-family: var(--font-jp); font-weight: 400; letter-spacing: 0; }
 .tab { font-variant-numeric: tabular-nums; }
 .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
@@ -128,7 +131,7 @@ a.ch:hover { color: var(--color-fg); }
 /* ---------- Buttons ---------- */
 .btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; height: 44px; padding: 0 16px; border-radius: var(--radius-md); font-size: 16px; font-weight: 700; white-space: nowrap; transition: background-color var(--t1) var(--ease-out), color var(--t1) var(--ease-out); }
 .btn-1 { background: var(--color-sun); color: var(--color-fg); }
-.btn-1:hover { background: #f6c12d; }
+.btn-1:hover { background: var(--color-sun-3); }
 .btn-2 { background: var(--color-bg-2); color: var(--color-fg); }
 .btn-2:hover { background: var(--color-active); }
 .btn-3 { color: var(--color-fg-2); }
@@ -153,9 +156,8 @@ a.ch:hover { color: var(--color-fg); }
 .hsearch svg { flex: none; }
 .grow { flex: 1; }
 .pos { display: inline-flex; flex: none; align-items: center; gap: 8px; height: 44px; padding: 0 12px 0 16px; border-radius: var(--radius-md); background: var(--color-sun); font-size: 16px; font-weight: 700; white-space: nowrap; transition: background-color var(--t1) var(--ease-out); }
-.pos:hover { background: #f6c12d; }
+.pos:hover { background: var(--color-sun-3); }
 .mob { display: none !important; }
-.railbtn { display: none !important; }
 .main { min-width: 0; min-height: 60vh; padding-bottom: 72px; }
 
 /* ---------- Foot: every section of the wiki ---------- */
@@ -179,7 +181,7 @@ a.ch:hover { color: var(--color-fg); }
 .hero .lead { margin-top: 14px; }
 .hero .acts, .hero .route { margin-top: 24px; }
 .hero .acts { display: flex; flex-wrap: wrap; gap: 10px; }
-.hero .btn-2 { background: #ffffff; }
+.hero .btn-2 { background: var(--color-bg); }
 .hero .btn-2:hover { background: var(--color-sun-2); }
 .hero .btn-3 { color: var(--color-fg); }
 .hero .crumb, .hero .crumb a, .hero .orig, .hero .orig .jp { color: var(--color-fg); }
@@ -238,6 +240,7 @@ a.ch:hover { color: var(--color-fg); }
 .card .tx { padding: 14px 16px 16px; }
 .card b { display: block; text-wrap: balance; font: 700 20px/1.2 var(--font-title); overflow-wrap: break-word; }
 .card .tx > span { display: block; text-wrap: balance; margin-top: 4px; font-size: 15px; line-height: 1.35; color: var(--color-fg-2); }
+.card small { display: block; font-size: inherit; }
 .card.nm { justify-content: space-between; gap: 16px; min-height: 184px; background: var(--hero); }
 .card.nm:hover { background: var(--deep); }
 .card.nm b { font-size: 23px; font-weight: 750; line-height: 1.12; }
@@ -248,10 +251,10 @@ a.ch:hover { color: var(--color-fg); }
 /* ---------- A sum and the ones before it ---------- */
 .sum { display: grid; grid-template-columns: minmax(0, auto) minmax(200px, 1fr); gap: 16px 44px; align-items: center; padding: 26px 30px; border-radius: var(--radius-xl); background: var(--color-sun-2); font-variant-numeric: tabular-nums; }
 .sum .v { display: block; font: 800 40px/1.1 var(--font-title); letter-spacing: -0.02em; }
-.sum .ch, .sum p { color: #5a4f22; }
+.sum .ch, .sum p { color: var(--color-fg-2); }
 .sum .v { color: var(--color-fg); }
 .sum li { display: flex; justify-content: space-between; gap: 16px; padding: 8px 0; font-weight: 600; }
-.sum li + li { border-top: 1px solid #ebd892; }
+.sum li + li { border-top: 1px solid var(--color-sun); }
 .sum li .ch { font-weight: 400; }
 
 /* ---------- The reader's road, on the home page ---------- */
@@ -275,6 +278,12 @@ a.ch:hover { color: var(--color-fg); }
 .cnt { display: inline-flex; align-items: center; justify-content: center; min-width: 22px; height: 22px; padding: 0 7px; border-radius: 999px; background: var(--color-active); font: 600 13px/1 var(--font-sans); font-variant-numeric: tabular-nums; color: var(--color-fg-2); }
 a[aria-current] .cnt { color: var(--color-fg); }
 .art { display: grid; grid-template-columns: minmax(0, 1fr) 340px; grid-template-rows: auto 1fr; grid-template-areas: "lead box" "main box"; column-gap: 56px; align-items: start; margin-top: 40px; }
+/* A page with nothing but its facts gives them the whole width. */
+@media (min-width: 961px) {
+  .art:has(> .body > .src:first-child) { grid-template-columns: minmax(0, 1fr); grid-template-areas: "lead" "box" "main"; row-gap: 32px; }
+  .art:has(> .body > .src:first-child) > .ibox dl { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .art:has(> .body > .src:first-child) > .ibox dl > div { border-top: 0; }
+}
 .art > .lead { grid-area: lead; margin: 0; color: var(--color-fg); }
 .art > .ibox { grid-area: box; }
 .art > .body { grid-area: main; min-width: 0; }
@@ -421,22 +430,20 @@ a[aria-current] .cnt { color: var(--color-fg); }
 .mrows a { display: flex; align-items: center; min-height: 48px; border-bottom: 1px solid var(--color-line); font-weight: 600; }
 .mrows a[aria-current] { color: var(--color-link); }
 
-/* ---------- Under 1100 px the sections fold into the menu ---------- */
+/* ---------- Under 1100 px the header keeps no section, the menu has them all ---------- */
+@media (max-width: 1279px) {
+  .hdr .hsearch .kbd { display: none; }
+}
 @media (max-width: 1099px) {
-  .railbtn { display: inline-grid !important; }
   .tops { display: none; }
 }
 @media (max-width: 960px) {
   .h1 { font-size: 52px; }
   .hero .big { font-size: min(110px, calc(320px / var(--k))); }
-  /* What the page says first, then the facts, then the rest. */
-  .art { display: flex; flex-direction: column; align-items: stretch; }
-  .art > .body { display: contents; }
-  .art > .body > * { order: 2; }
-  .art > .body > :first-child { order: 0; }
-  .art > .ibox { order: 1; margin-top: 32px; }
-  .art.solo { display: block; }
-  .art.solo > .body { display: block; }
+  /* The facts, then the text: the order of the document. */
+  .art { display: block; }
+  .art > .body { margin-top: 40px; }
+  .art.solo > .body { margin-top: 0; }
   .tiles { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .steps { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
@@ -460,6 +467,7 @@ a[aria-current] .cnt { color: var(--color-fg); }
   .card.nm { min-height: 148px; }
   .route .lab span:not(.cur) { display: none; }
   .sorts { margin-inline: -16px; padding-inline: 16px; }
+  .sorts a { padding: 0 14px; }
   .card.nm b { font-size: 20px; }
   .card .im { height: 150px; }
   .card .tx { padding: 14px 14px 12px; }
@@ -475,7 +483,7 @@ a[aria-current] .cnt { color: var(--color-fg); }
   .btn { height: 44px; }
   .stabs { height: 52px; margin: 0 -16px; padding: 0 16px; gap: 0; scroll-padding-inline: 16px; }
   .art { margin-top: 28px; }
-  .ibox dl > div { grid-template-columns: 112px minmax(0, 1fr); }
+  .ibox dl > div { grid-template-columns: 112px minmax(0, 1fr); column-gap: 12px; }
   .ibox dt, .ibox .pcap, .ibox dd .when, .ibox .ft { font-size: 15px; }
   .ibox dd { font-size: 16px; }
   .ibox dd a, .ibox dd .val, .crumb a, .sech a { position: relative; }
@@ -572,6 +580,10 @@ a[aria-current] .cnt { color: var(--color-fg); }
   .fld { flex: 1 1 100%; height: 44px; }
   .dd { height: 44px; }
   .ddm a { min-height: 44px; }
+  /* The panel opens under the row of filters, as wide as it: never past the screen. */
+  .bar { position: relative; }
+  .ddw { position: static; }
+  .ddm { right: 0; }
 }
 .prose.gap { margin-top: 12px; }
 .fld.wide { flex-basis: 560px; height: 44px; }
@@ -582,7 +594,7 @@ a[aria-current] .cnt { color: var(--color-fg); }
 .seg a:hover { color: var(--color-fg); }
 .seg a[aria-current] { background: var(--color-bg); box-shadow: 0 0 0 1px var(--color-line-2); color: var(--color-fg); }
 .chrono { margin-top: 40px; }
-.hero .seg { width: 240px; margin-top: 22px; background: #ffffff; }
+.hero .seg { width: 240px; margin-top: 22px; background: var(--color-bg); }
 .hero .seg a[aria-current] { background: var(--color-fg); box-shadow: none; color: #ffffff; }
 .chs, .arcs > li { display: grid; grid-template-columns: 220px 272px minmax(0, 1fr); column-gap: 16px; padding-left: 28px; }
 .chs { padding-bottom: 8px; border-bottom: 1px solid var(--color-line); font-size: 15px; color: var(--color-fg-3); }

@@ -68,9 +68,13 @@ function MemberCards({ members, locale, limit }: {
   return (
     <CardGrid>
       {shown.map((member) => {
-        const said = [member.role, member.rank, member.stat].filter((part) => part !== null);
+        const said = [member.role, member.rank, member.stat?.replaceAll(' ', '\u00a0') ?? null]
+          .filter((part) => part !== null);
+        const identity = said.length === 0 ? member.secondary : said.join(', ');
         const at = member.until === null
-          ? (member.since === null ? null : refLabel(member.since, locale))
+          ? (member.since === null
+            ? null
+            : tf(locale, 'since', { ref: refLabel(member.since, locale) }))
           : tf(locale, 'until', { ref: refLabel(member.until, locale) });
         return (
           <Card
@@ -81,8 +85,13 @@ function MemberCards({ members, locale, limit }: {
             name={member.chip.name}
             native={member.native}
             image={member.image}
-            detail={[said.length === 0 ? member.secondary : said.join(', '), at]
-              .filter((part) => part !== null).join(', ')}
+            // On its own line: next to a bounty, the chapter they joined reads as the bounty's.
+            detail={
+              <>
+                {identity}
+                {at === null ? null : <small>{at}</small>}
+              </>
+            }
           />
         );
       })}

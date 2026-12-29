@@ -228,6 +228,7 @@ function getStatements(): Statements {
     presence: db.prepare(
       `SELECT entity_id, COUNT(DISTINCT source_id) AS n FROM appearances
         WHERE source_id LIKE ? || ':%' AND CAST(substr(source_id, length(?) + 2) AS INTEGER) <= ?
+          AND entity_id IN (SELECT id FROM entities WHERE type = ?)
         GROUP BY entity_id`,
     ),
     entitiesByType: db.prepare(
@@ -346,9 +347,13 @@ export function listSitemapEntries(): readonly SitemapEntryRow[] {
   return getStatements().sitemapEntries.all() as SitemapEntryRow[];
 }
 
-/** How many works of one type, up to one of them, each entity appears in. */
-export function presenceUpTo(sourceType: string, n: number): ReadonlyMap<string, number> {
-  const rows = getStatements().presence.all(sourceType, sourceType, n) as {
+/** How many works of one source type, up to number `n`, each entity of a type appears in. */
+export function presenceUpTo(
+  type: string,
+  sourceType: string,
+  n: number,
+): ReadonlyMap<string, number> {
+  const rows = getStatements().presence.all(sourceType, sourceType, n, type) as {
     entity_id: string;
     n: number;
   }[];
