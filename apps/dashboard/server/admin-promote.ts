@@ -1,29 +1,12 @@
 /**
- * Admin "approve & merge" flow for PRs containing staged images.
+ * Approving or rejecting a pull request that may carry staged images
+ * (`docs/IMAGES.md`, « Promotion »; ADR-146). An approval copies them to
+ * the public folder and rewrites their addresses on the branch; that is a
+ * new commit, so a second approval merges once its checks pass.
  *
- * Per ADR-015 (revised) the promotion is dashboard-driven, not
- * workflow-driven: when the admin clicks Approve in the queue UI,
- * this module:
- *
- *  1. Pulls the PR + its changed files.
- *  2. Reads every changed image entity from the head branch and
- *     extracts the `staging://pending/<key>` references.
- *  3. S3-copies each `pending/<key>` to `images/<key>` on R2.
- *  4. Pushes a single commit on the PR head branch that rewrites
- *     `staging://...` URLs in those files to the canonical
- *     `${R2_PUBLIC_BASE_URL}/<key>` URLs.
- *  5. Squash-merges the PR.
- *  6. Best-effort deletes the now-redundant `pending/` source
- *     objects. The R2 lifecycle rule (auto-purge > 14 days) is
- *     the safety net.
- *
- * "Reject" flow (separate function): close the PR + best-effort
- * delete the staged sources.
- *
- * The build guard in `packages/schema-engine/src/cli/validate.ts`
- * catches any leftover `staging://` URL — so even if the admin
- * forgets to use the dashboard and merges manually on GitHub, CI
- * fails before bad data reaches `main`.
+ * Nothing here deletes a file. The keys come from text anyone can write in
+ * a public pull request: one naming another's image would erase the only
+ * copy of it.
  */
 // AWS SDK is loaded lazily — see r2.ts for the rationale. Promote
 // + reject endpoints are admin-only and rare, so paying the import
@@ -33,7 +16,6 @@ import type { S3Client } from '@aws-sdk/client-s3';
 type AdminSdk = {
   S3Client: typeof import('@aws-sdk/client-s3').S3Client;
   CopyObjectCommand: typeof import('@aws-sdk/client-s3').CopyObjectCommand;
-  DeleteObjectCommand: typeof import('@aws-sdk/client-s3').DeleteObjectCommand;
 };
 let adminSdkCache: AdminSdk | null = null;
 async function loadAdminSdk(): Promise<AdminSdk> {
@@ -42,7 +24,6 @@ async function loadAdminSdk(): Promise<AdminSdk> {
   adminSdkCache = {
     S3Client: s3.S3Client,
     CopyObjectCommand: s3.CopyObjectCommand,
-    DeleteObjectCommand: s3.DeleteObjectCommand,
   };
   return adminSdkCache;
 }
@@ -55,7 +36,7 @@ import {
   type Octokit,
   writeFile,
 } from '@onepiece-wiki/github-client';
-import { parseStagingUrl, publicKeyFor, type R2Config } from './r2.ts';
+import { publicKeyFor, type R2Config } from './r2.ts';
 
 async function r2Client(cfg: R2Config): Promise<S3Client> {
   const sdk = await loadAdminSdk();
@@ -69,11 +50,28 @@ async function r2Client(cfg: R2Config): Promise<S3Client> {
   });
 }
 
-const STAGING_RE = /staging:\/\/(pending\/[A-Za-z0-9._\-/]+)/g;
+/** GitHub gives a path from the root of the repository, with no leading slash. */
+export function isImageEntityPath(path: string): boolean {
+  return /^data\/universes\/[^/]+\/entities\/image\/[^/]+\.json$/.test(path);
+}
+
+/** Every staged address of a file, up to the end of its JSON string. */
+const STAGING_RE = /staging:\/\/([^"\\\s]*)/g;
+/** What `buildObjectKey` makes: one folder, one name, one extension. */
+const STAGED_KEY_RE = /^pending\/[a-z0-9-]+\.[a-z0-9]+$/;
+
+/** The staged keys a file names. One the upload never makes stops the approval. */
+export function stagedKeysOf(content: string): readonly string[] {
+  return [...content.matchAll(STAGING_RE)].map(([, key = '']) => {
+    if (!STAGED_KEY_RE.test(key)) throw new Error(`Not a staged image key: "${key}".`);
+    return key;
+  });
+}
 
 export type PromoteOutcome = {
   readonly prNumber: number;
-  readonly mergedSha: string;
+  /** Null when the images were promoted and the PR waits for its checks. */
+  readonly mergedSha: string | null;
   readonly promoted: readonly { stagingKey: string; publicKey: string; }[];
   readonly rewrittenPaths: readonly string[];
 };
@@ -82,8 +80,7 @@ export type PromoteOutcome = {
  * End-to-end "approve a PR carrying staged images" operation.
  *
  * Throws on any failure that would leave the PR in a broken state
- * (failed copy, failed rewrite). Best-effort deletes are swallowed
- * with a stderr log.
+ * (failed copy, failed rewrite); approving again starts over safely.
  */
 export async function promoteAndMergePR(args: {
   octokit: Octokit;
@@ -102,11 +99,15 @@ export async function promoteAndMergePR(args: {
     throw new Error(`PR #${args.prNumber} is already merged.`);
   }
 
+  if (pr.fromFork) {
+    throw new Error(`PR #${args.prNumber} comes from a fork: merge it on GitHub.`);
+  }
+
   // Only image entity files can carry staging URLs by convention;
   // narrow the scan to those so we don't pay for every changed
   // JSON file in a large PR.
   const imageFiles = pr.files.filter((f) =>
-    /\/data\/universes\/[^/]+\/entities\/image\//.test(f.path)
+    isImageEntityPath(f.path)
     && (f.status === 'added' || f.status === 'modified')
   );
 
@@ -127,7 +128,7 @@ export async function promoteAndMergePR(args: {
   // defensive).
   const stagingKeys = new Set<string>();
   for (const { content } of fileContents.values()) {
-    for (const m of content.matchAll(STAGING_RE)) stagingKeys.add(m[1]!);
+    for (const key of stagedKeysOf(content)) stagingKeys.add(key);
   }
 
   // Copy pending/* → images/* on R2 BEFORE rewriting the JSON. If
@@ -176,28 +177,17 @@ export async function promoteAndMergePR(args: {
     rewrittenPaths.push(path);
   }
 
-  // All cleaned up — merge.
+  if (rewrittenPaths.length > 0) {
+    return { prNumber: args.prNumber, mergedSha: null, promoted, rewrittenPaths };
+  }
+
   const merge = await mergePullRequest(args.octokit, args.cfg, args.prNumber, {
     title: pr.title,
     message: `Approved by @${args.approverLogin} via dashboard admin queue.`,
+    sha: pr.headSha,
   });
   if (!merge.merged) {
     throw new Error(`Merge call returned merged=false for PR #${args.prNumber}.`);
-  }
-
-  // Best-effort cleanup of the now-redundant pending/ source objects.
-  // R2 lifecycle (14d) is the safety net if any delete fails.
-  for (const { stagingKey } of promoted) {
-    try {
-      // eslint-disable-next-line no-await-in-loop
-      await s3.send(new sdk.DeleteObjectCommand({ Bucket: args.r2.bucket, Key: stagingKey }));
-    } catch (err) {
-      process.stderr.write(
-        `[admin-promote] non-fatal: failed to delete ${stagingKey}: ${
-          err instanceof Error ? err.message : String(err)
-        }\n`,
-      );
-    }
   }
 
   return {
@@ -208,52 +198,16 @@ export async function promoteAndMergePR(args: {
   };
 }
 
-/**
- * "Reject" flow: close the PR + delete any staged R2 objects it
- * introduced. The lifecycle rule on `pending/` is the safety net
- * for any source we miss (e.g. concurrent edits, races).
- */
-export async function rejectAndCleanupPR(args: {
+/** Reject: close the PR. Its staged images stay private, where they are. */
+export async function rejectPR(args: {
   octokit: Octokit;
   cfg: GitHubAppConfig;
-  r2: R2Config;
   prNumber: number;
-}): Promise<{ closed: true; deletedKeys: readonly string[]; }> {
+}): Promise<{ readonly closed: true; }> {
   const pr = await getPullRequest(args.octokit, args.cfg, args.prNumber);
   if (pr.state !== 'open') {
     throw new Error(`PR #${args.prNumber} is not open (state=${pr.state}).`);
   }
-  const imageFiles = pr.files.filter((f) =>
-    /\/data\/universes\/[^/]+\/entities\/image\//.test(f.path)
-  );
-  const stagingKeys = new Set<string>();
-  for (const f of imageFiles) {
-    // eslint-disable-next-line no-await-in-loop
-    const fetched = await getFile(args.octokit, args.cfg, f.path, pr.headBranch);
-    if (fetched === null) continue;
-    for (const m of fetched.content.matchAll(STAGING_RE)) {
-      const key = parseStagingUrl(`staging://${m[1]!}`);
-      if (key !== null) stagingKeys.add(key);
-    }
-  }
-
   await closePullRequest(args.octokit, args.cfg, args.prNumber);
-
-  const sdk = await loadAdminSdk();
-  const s3 = await r2Client(args.r2);
-  const deletedKeys: string[] = [];
-  for (const key of stagingKeys) {
-    try {
-      // eslint-disable-next-line no-await-in-loop
-      await s3.send(new sdk.DeleteObjectCommand({ Bucket: args.r2.bucket, Key: key }));
-      deletedKeys.push(key);
-    } catch (err) {
-      process.stderr.write(
-        `[admin-reject] non-fatal: failed to delete ${key}: ${
-          err instanceof Error ? err.message : String(err)
-        }\n`,
-      );
-    }
-  }
-  return { closed: true, deletedKeys };
+  return { closed: true };
 }

@@ -429,8 +429,7 @@ export type PresignResult = {
   readonly uploadUrl: string;
   /**
    * `staging://<key>` placeholder the form stores on the entity
-   * JSON. The promote-images workflow rewrites it to the canonical
-   * public URL after the PR merges. See ADR-015 / Phase 7.1.
+   * JSON. An admin's approval rewrites it to the public URL (ADR-146).
    */
   readonly stagingUrl: string;
   readonly key: string;
@@ -885,11 +884,11 @@ export const api = {
   async adminPullDetail(prNumber: number): Promise<PullDetail> {
     return getJson(`/api/admin/pulls/${prNumber}/detail`);
   },
-  /** Approve: promote staged images (if any) + squash-merge. Admin-only. */
-  async adminPromote(prNumber: number): Promise<unknown> {
+  /** Approve: merge, or publish the staged images first (null `mergedSha`). Admin-only. */
+  async adminPromote(prNumber: number): Promise<{ readonly mergedSha: string | null; }> {
     return postJson('/api/admin/promote', { prNumber });
   },
-  /** Reject: close the PR + delete its staged R2 objects. Admin-only. */
+  /** Reject: close the PR. Admin-only. */
   async adminReject(prNumber: number): Promise<unknown> {
     return postJson('/api/admin/reject', { prNumber });
   },
@@ -902,7 +901,7 @@ export const api = {
    * Ask the API to mint a presigned PUT URL on R2, then PUT the file
    * bytes from the browser straight to Cloudflare. Returns the
    * `staging://<key>` placeholder the form stores on the entity
-   * JSON; the promote-images workflow rewrites it to the canonical
+   * JSON; an admin's approval rewrites it to the canonical
    * public URL after the PR merges (see ADR-015 / Phase 7.1).
    */
   async uploadImage(

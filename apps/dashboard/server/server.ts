@@ -74,7 +74,7 @@ import { type DataLocale, nameKeyFor, Slug as SlugSchema } from '@onepiece-wiki/
 import { randomBytes } from 'node:crypto';
 import { dirname, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { promoteAndMergePR, rejectAndCleanupPR } from './admin-promote.ts';
+import { promoteAndMergePR, rejectPR } from './admin-promote.ts';
 import { buildAuditRow, sourceIdDisplay } from './audit.ts';
 import { type DashboardSession, readDashboardSession } from './auth.ts';
 import { MAX_BODY_BYTES, withBoundedBody } from './body-limit.ts';
@@ -2198,8 +2198,7 @@ async function handlePreviewImage(
 /**
  * Admin-only: approve a PR carrying staged images. Promotes the
  * staged R2 objects, rewrites `staging://` URLs on the PR head
- * branch, and squash-merges. See `admin-promote.ts` for the
- * detailed flow.
+ * branch, or squash-merges when nothing is staged (`admin-promote.ts`).
  *
  * Body: `{ prNumber: number }`.
  */
@@ -2251,8 +2250,8 @@ async function handleAdminPromote(
 }
 
 /**
- * Admin-only: reject a PR (close without merging) + delete the
- * staged R2 objects it introduced. Body: `{ prNumber: number }`.
+ * Admin-only: reject a PR (close without merging).
+ * Body: `{ prNumber: number }`.
  */
 async function handleAdminReject(
   cfg: GitHubAppConfig,
@@ -2264,12 +2263,6 @@ async function handleAdminReject(
       status: 403,
       headers: { 'content-type': 'application/json' },
     });
-  }
-  const r2 = r2Config();
-  if (r2 === null) {
-    return serviceUnavailable(
-      'R2 not configured. Set R2_* vars in apps/dashboard/.env.local.',
-    );
   }
   let body: unknown;
   try {
@@ -2283,7 +2276,7 @@ async function handleAdminReject(
   }
   try {
     const octokit = await installationClient(cfg);
-    const outcome = await rejectAndCleanupPR({ octokit, cfg, r2, prNumber });
+    const outcome = await rejectPR({ octokit, cfg, prNumber });
     return json(outcome);
   } catch (err) {
     const message = err instanceof Error ? err.message : String(err);
