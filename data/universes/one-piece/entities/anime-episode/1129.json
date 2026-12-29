@@ -23,6 +23,14 @@
     {
       "type": "features",
       "target": "character:monkey-d-luffy"
+    },
+    {
+      "type": "features",
+      "target": "character:sanji"
+    },
+    {
+      "type": "features",
+      "target": "character:franky"
     }
   ],
   "slug_history": [

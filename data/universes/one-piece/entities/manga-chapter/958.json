@@ -70,6 +70,20 @@
     {
       "type": "features",
       "target": "character:deigoro"
+    },
+    {
+      "type": "features",
+      "target": "character:shanks",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:buggy",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
     }
   ],
   "slug_history": [

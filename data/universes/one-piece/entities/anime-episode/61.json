@@ -27,6 +27,22 @@
     {
       "type": "features",
       "target": "character:bokuden"
+    },
+    {
+      "type": "features",
+      "target": "character:nami"
+    },
+    {
+      "type": "features",
+      "target": "character:roronoa-zoro"
+    },
+    {
+      "type": "features",
+      "target": "character:sanji"
+    },
+    {
+      "type": "features",
+      "target": "character:usopp"
     }
   ],
   "slug_history": [

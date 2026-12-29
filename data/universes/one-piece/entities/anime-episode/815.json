@@ -39,6 +39,22 @@
     {
       "type": "features",
       "target": "character:charlotte-smoothie"
+    },
+    {
+      "type": "features",
+      "target": "character:nami"
+    },
+    {
+      "type": "features",
+      "target": "character:sanji"
+    },
+    {
+      "type": "features",
+      "target": "character:tony-tony-chopper"
+    },
+    {
+      "type": "features",
+      "target": "character:brook"
     }
   ],
   "slug_history": [

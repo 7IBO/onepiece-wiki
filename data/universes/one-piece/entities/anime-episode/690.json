@@ -51,6 +51,10 @@
     {
       "type": "features",
       "target": "character:monkey-d-luffy"
+    },
+    {
+      "type": "features",
+      "target": "character:usopp"
     }
   ],
   "slug_history": [

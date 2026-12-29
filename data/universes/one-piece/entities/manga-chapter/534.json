@@ -42,6 +42,14 @@
     {
       "type": "features",
       "target": "character:daz-bonez"
+    },
+    {
+      "type": "features",
+      "target": "character:nami"
+    },
+    {
+      "type": "features",
+      "target": "character:buggy"
     }
   ],
   "slug_history": [

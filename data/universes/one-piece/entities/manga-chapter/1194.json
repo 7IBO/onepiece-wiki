@@ -1,0 +1,38 @@
+{
+  "id": "manga-chapter:1194",
+  "type": "manga-chapter",
+  "schema_version": 1,
+  "slug": "1194",
+  "properties": {
+    "number": {
+      "value": 1194
+    },
+    "title_key": {
+      "value_key": "manga-chapter.1194.title"
+    },
+    "page_count": {
+      "value": 13
+    },
+    "released_at": {
+      "value": "2026-09-28",
+      "territory": "jp"
+    }
+  },
+  "relations": [
+    {
+      "type": "part-of-arc",
+      "target": "arc:elbaph"
+    },
+    {
+      "type": "features",
+      "target": "character:monkey-d-luffy",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:roronoa-zoro"
+    }
+  ]
+}

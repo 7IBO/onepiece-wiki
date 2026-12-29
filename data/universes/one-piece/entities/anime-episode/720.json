@@ -47,6 +47,29 @@
     {
       "type": "features",
       "target": "character:monkey-d-luffy"
+    },
+    {
+      "type": "features",
+      "target": "character:roronoa-zoro"
+    },
+    {
+      "type": "features",
+      "target": "character:nico-robin"
+    },
+    {
+      "type": "features",
+      "target": "character:sabo"
+    },
+    {
+      "type": "features",
+      "target": "character:usopp"
+    },
+    {
+      "type": "features",
+      "target": "character:nami",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
     }
   ],
   "slug_history": [

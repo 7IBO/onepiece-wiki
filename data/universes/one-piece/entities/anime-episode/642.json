@@ -39,6 +39,14 @@
     {
       "type": "features",
       "target": "character:peekatha-krotch"
+    },
+    {
+      "type": "features",
+      "target": "character:sanji"
+    },
+    {
+      "type": "features",
+      "target": "character:nico-robin"
     }
   ],
   "slug_history": [

@@ -46,6 +46,10 @@
     {
       "type": "features",
       "target": "character:bepo"
+    },
+    {
+      "type": "features",
+      "target": "character:roronoa-zoro"
     }
   ],
   "slug_history": [

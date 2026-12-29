@@ -54,6 +54,28 @@
     {
       "type": "features",
       "target": "character:bluegrass"
+    },
+    {
+      "type": "features",
+      "target": "character:nami",
+      "qualifiers": {
+        "appearance_type": "cover_story"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:sanji"
+    },
+    {
+      "type": "features",
+      "target": "character:nico-robin",
+      "qualifiers": {
+        "appearance_type": "cover_story"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:franky"
     }
   ],
   "slug_history": [

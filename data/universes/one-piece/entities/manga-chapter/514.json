@@ -53,6 +53,13 @@
     {
       "type": "features",
       "target": "character:camie"
+    },
+    {
+      "type": "features",
+      "target": "character:nami",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
     }
   ],
   "slug_history": [

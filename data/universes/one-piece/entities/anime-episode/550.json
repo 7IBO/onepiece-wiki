@@ -31,6 +31,18 @@
     {
       "type": "features",
       "target": "character:camie"
+    },
+    {
+      "type": "features",
+      "target": "character:jinbe"
+    },
+    {
+      "type": "features",
+      "target": "character:nami"
+    },
+    {
+      "type": "features",
+      "target": "character:tony-tony-chopper"
     }
   ],
   "slug_history": [

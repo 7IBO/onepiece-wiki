@@ -33,6 +33,18 @@
       "qualifiers": {
         "appearance_type": "flashback"
       }
+    },
+    {
+      "type": "features",
+      "target": "character:franky"
+    },
+    {
+      "type": "features",
+      "target": "character:brook"
+    },
+    {
+      "type": "features",
+      "target": "character:nico-robin"
     }
   ],
   "slug_history": [

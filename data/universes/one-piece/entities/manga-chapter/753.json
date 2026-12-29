@@ -70,6 +70,13 @@
     {
       "type": "features",
       "target": "character:blue-gilly"
+    },
+    {
+      "type": "features",
+      "target": "character:jinbe",
+      "qualifiers": {
+        "appearance_type": "cover_story"
+      }
     }
   ],
   "slug_history": [

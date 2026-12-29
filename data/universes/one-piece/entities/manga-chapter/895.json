@@ -38,6 +38,13 @@
     {
       "type": "features",
       "target": "character:charlotte-katakuri"
+    },
+    {
+      "type": "features",
+      "target": "character:buggy",
+      "qualifiers": {
+        "appearance_type": "cover_story"
+      }
     }
   ],
   "slug_history": [

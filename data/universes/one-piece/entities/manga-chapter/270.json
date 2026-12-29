@@ -38,6 +38,14 @@
     {
       "type": "features",
       "target": "character:aisa"
+    },
+    {
+      "type": "features",
+      "target": "character:roronoa-zoro"
+    },
+    {
+      "type": "features",
+      "target": "character:nami"
     }
   ],
   "slug_history": [

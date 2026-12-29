@@ -67,6 +67,14 @@
     {
       "type": "features",
       "target": "character:ashura-doji"
+    },
+    {
+      "type": "features",
+      "target": "character:roronoa-zoro"
+    },
+    {
+      "type": "features",
+      "target": "character:tony-tony-chopper"
     }
   ],
   "slug_history": [

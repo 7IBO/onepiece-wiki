@@ -42,6 +42,18 @@
     {
       "type": "features",
       "target": "character:braham"
+    },
+    {
+      "type": "features",
+      "target": "character:nami"
+    },
+    {
+      "type": "features",
+      "target": "character:usopp"
+    },
+    {
+      "type": "features",
+      "target": "character:sanji"
     }
   ],
   "slug_history": [

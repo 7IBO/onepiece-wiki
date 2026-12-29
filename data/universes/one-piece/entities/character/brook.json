@@ -1,0 +1,80 @@
+{
+  "id": "character:brook",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "brook",
+  "canonical_name_key": "character.brook.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.brook.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:442"
+      },
+      {
+        "value_key": "character.brook.name.demon-king-satan-sama",
+        "name_type": "alias",
+        "since": "manga-chapter:592"
+      }
+    ],
+    "epithet": [
+      {
+        "value_key": "character.brook.epithet.humming",
+        "since": "manga-chapter:489"
+      },
+      {
+        "value_key": "character.brook.epithet.soul-king",
+        "since": "manga-chapter:801"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:442"
+      }
+    ],
+    "bounty": [
+      {
+        "value": 33000000,
+        "since": "manga-chapter:489"
+      },
+      {
+        "value": 83000000,
+        "since": "manga-chapter:801"
+      },
+      {
+        "value": 383000000,
+        "since": "manga-chapter:1058"
+      }
+    ],
+    "height": [
+      {
+        "value": 266,
+        "source": "sbs:volume-51"
+      }
+    ],
+    "birthday": {
+      "value": "04-03"
+    },
+    "blood_type": {
+      "value": "X"
+    }
+  },
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "crew:straw-hat-pirates",
+      "qualifiers": {
+        "role": "musician",
+        "since": "manga-chapter:489"
+      }
+    },
+    {
+      "type": "ate-fruit",
+      "target": "devil-fruit:yomi-yomi-no-mi",
+      "qualifiers": {
+        "since": "manga-chapter:442"
+      }
+    }
+  ]
+}

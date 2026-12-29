@@ -23,6 +23,10 @@
     {
       "type": "features",
       "target": "character:ocho"
+    },
+    {
+      "type": "features",
+      "target": "character:usopp"
     }
   ],
   "slug_history": [

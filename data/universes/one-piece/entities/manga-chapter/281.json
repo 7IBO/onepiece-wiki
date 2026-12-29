@@ -38,6 +38,17 @@
     {
       "type": "features",
       "target": "character:aisa"
+    },
+    {
+      "type": "features",
+      "target": "character:nami"
+    },
+    {
+      "type": "features",
+      "target": "character:portgas-d-ace",
+      "qualifiers": {
+        "appearance_type": "cover_story"
+      }
     }
   ],
   "slug_history": [

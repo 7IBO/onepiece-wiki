@@ -1601,12 +1601,28 @@
       "lastImportedAt": "2026-09-10T16:23:13.427Z"
     },
     {
+      "entityId": "anime-episode:1179",
+      "page": "Episode 1179",
+      "pageId": 356818,
+      "redirects": [],
+      "lastRevId": 2135374,
+      "lastImportedAt": "2026-12-29T18:09:48.363Z"
+    },
+    {
       "entityId": "anime-episode:118",
       "page": "Episode 118",
       "pageId": 11310,
       "redirects": [],
       "lastRevId": 2103761,
       "lastImportedAt": "2026-09-10T16:23:13.427Z"
+    },
+    {
+      "entityId": "anime-episode:1180",
+      "page": "Episode 1180",
+      "pageId": 356848,
+      "redirects": [],
+      "lastRevId": 2137171,
+      "lastImportedAt": "2026-12-29T18:09:48.363Z"
     },
     {
       "entityId": "anime-episode:119",
@@ -9874,7 +9890,7 @@
     },
     {
       "entityId": "character:adele-bascudo",
-      "page": "Adelle Basc\u00f9d",
+      "page": "Adelle Bascùd",
       "pageId": 3035,
       "redirects": [],
       "lastRevId": 2125797,
@@ -10484,7 +10500,7 @@
     },
     {
       "entityId": "character:ban-dedessinee",
-      "page": "Ban Dedessin\u00e9e",
+      "page": "Ban Dedessinée",
       "pageId": 316124,
       "redirects": [
         "Frauce Kingdom"
@@ -10777,7 +10793,7 @@
     },
     {
       "entityId": "character:belle-mere",
-      "page": "Bell-m\u00e8re",
+      "page": "Bell-mère",
       "pageId": 1713,
       "redirects": [],
       "lastRevId": 2126709,
@@ -10905,7 +10921,7 @@
     },
     {
       "entityId": "character:bilic",
-      "page": "Bili\u0107",
+      "page": "Bilić",
       "pageId": 179864,
       "redirects": [],
       "lastRevId": 2102228,
@@ -11392,6 +11408,17 @@
       "lastImportedAt": "2026-09-10T02:15:53.065Z"
     },
     {
+      "entityId": "character:brook",
+      "page": "Brook",
+      "pageId": 4866,
+      "redirects": [
+        "Brooke",
+        "Soul King"
+      ],
+      "lastRevId": 2130845,
+      "lastImportedAt": "2026-12-29T18:10:06.378Z"
+    },
+    {
       "entityId": "character:browndros-beardriguez",
       "page": "Chadros Higelyges",
       "pageId": 32175,
@@ -11446,6 +11473,14 @@
       "redirects": [],
       "lastRevId": 2046006,
       "lastImportedAt": "2026-09-10T02:15:53.065Z"
+    },
+    {
+      "entityId": "character:buggy",
+      "page": "Buggy",
+      "pageId": 319192,
+      "redirects": [
+        "Buggy the Clown"
+      ]
     },
     {
       "entityId": "character:building-snake",
@@ -11947,7 +11982,7 @@
     },
     {
       "entityId": "character:charlotte-broye",
-      "page": "Charlotte Broy\u00e9",
+      "page": "Charlotte Broyé",
       "pageId": 308458,
       "redirects": [],
       "lastRevId": 2126118,
@@ -11955,7 +11990,7 @@
     },
     {
       "entityId": "character:charlotte-brulee",
-      "page": "Charlotte Br\u00fbl\u00e9e",
+      "page": "Charlotte Brûlée",
       "pageId": 287669,
       "redirects": [],
       "lastRevId": 2126117,
@@ -12083,7 +12118,7 @@
     },
     {
       "entityId": "character:charlotte-dolce-and-dragee",
-      "page": "Charlotte Dolce and Drag\u00e9e",
+      "page": "Charlotte Dolce and Dragée",
       "pageId": 291778,
       "redirects": [],
       "lastRevId": 2126044,
@@ -12099,7 +12134,7 @@
     },
     {
       "entityId": "character:charlotte-effiler",
-      "page": "Charlotte Effil\u00e9e",
+      "page": "Charlotte Effilée",
       "pageId": 310846,
       "redirects": [],
       "lastRevId": 2126107,
@@ -12139,7 +12174,7 @@
     },
     {
       "entityId": "character:charlotte-hachee",
-      "page": "Charlotte Hach\u00e9e",
+      "page": "Charlotte Hachée",
       "pageId": 310843,
       "redirects": [],
       "lastRevId": 2126103,
@@ -12267,7 +12302,7 @@
     },
     {
       "entityId": "character:charlotte-monder",
-      "page": "Charlotte Mond\u00e9e",
+      "page": "Charlotte Mondée",
       "pageId": 310842,
       "redirects": [],
       "lastRevId": 2126106,
@@ -13059,11 +13094,24 @@
     },
     {
       "entityId": "character:eiyess-emmar",
-      "page": "Ayes\u00e9 Mar",
+      "page": "Ayesé Mar",
       "pageId": 340072,
       "redirects": [],
       "lastRevId": 1992646,
       "lastImportedAt": "2026-09-10T02:15:53.065Z"
+    },
+    {
+      "entityId": "character:franky",
+      "page": "Franky",
+      "pageId": 1959,
+      "redirects": [
+        "Cutty Flam",
+        "Flanky",
+        "Cyborg Franky",
+        "Iron Man"
+      ],
+      "lastRevId": 2141250,
+      "lastImportedAt": "2026-12-29T18:10:06.378Z"
     },
     {
       "entityId": "character:fullbody",
@@ -13130,6 +13178,20 @@
       "lastImportedAt": "2026-09-10T16:07:06.540Z"
     },
     {
+      "entityId": "character:jinbe",
+      "page": "Jinbe",
+      "pageId": 2044,
+      "redirects": [
+        "Jimbei",
+        "Knight of the Sea",
+        "First Son of the Sea",
+        "Jinbei",
+        "Kaikyo no Jinbe"
+      ],
+      "lastRevId": 2130854,
+      "lastImportedAt": "2026-12-29T18:10:06.378Z"
+    },
+    {
       "entityId": "character:kagero",
       "page": "Kagero (Non-Canon)",
       "pageId": 324483,
@@ -13160,6 +13222,18 @@
       "redirects": [],
       "lastRevId": 2121728,
       "lastImportedAt": "2026-09-10T02:15:53.065Z"
+    },
+    {
+      "entityId": "character:kuro",
+      "page": "Kuro",
+      "pageId": 1966,
+      "redirects": [
+        "Captain Kuro",
+        "Kurahadol",
+        "Klahadore",
+        "Clahador",
+        "Nukiashi"
+      ]
     },
     {
       "entityId": "character:lil-bulbro",
@@ -13261,6 +13335,33 @@
       "lastImportedAt": "2026-09-10T02:15:53.065Z"
     },
     {
+      "entityId": "character:nami",
+      "page": "Nami",
+      "pageId": 1584,
+      "redirects": [
+        "Cat Burglar"
+      ]
+    },
+    {
+      "entityId": "character:nico-robin",
+      "page": "Nico Robin",
+      "pageId": 1558,
+      "redirects": [
+        "Robin",
+        "Miss All-Sunday",
+        "Miss All Sunday",
+        "Miss Sunday",
+        "Ms. All-Sunday",
+        "Ms. All Sunday",
+        "Ms. Sunday",
+        "Miss all sunday",
+        "Devil Child",
+        "All Sunday"
+      ],
+      "lastRevId": 2140495,
+      "lastImportedAt": "2026-12-29T18:10:06.378Z"
+    },
+    {
       "entityId": "character:nina-atago",
       "page": "Atago Niina",
       "pageId": 351011,
@@ -13303,6 +13404,23 @@
       "lastImportedAt": "2026-09-10T02:15:53.065Z"
     },
     {
+      "entityId": "character:portgas-d-ace",
+      "page": "Portgas D. Ace",
+      "pageId": 306850,
+      "redirects": [
+        "Ace",
+        "Firefist Ace",
+        "Fire Fist Ace",
+        "Portgaz D. Trace",
+        "Portgas D. Trace",
+        "Portgas D Trace",
+        "Portgaz D Trace",
+        "Gol D. Ace",
+        "Portgaz D. Ace",
+        "Trace"
+      ]
+    },
+    {
       "entityId": "character:qing-jiao-chin-jao",
       "page": "Chinjao",
       "pageId": 199905,
@@ -13337,12 +13455,82 @@
       "lastImportedAt": "2026-09-10T16:07:06.540Z"
     },
     {
+      "entityId": "character:roronoa-zoro",
+      "page": "Roronoa Zoro",
+      "pageId": 1520,
+      "redirects": [
+        "Zoro",
+        "Zolo",
+        "Roronoa Zolo",
+        "Marimo",
+        "Shitty Marimo",
+        "Mr. Bushido",
+        "Bushido",
+        "Pirate Hunter"
+      ]
+    },
+    {
+      "entityId": "character:sabo",
+      "page": "Sabo",
+      "pageId": 9532,
+      "redirects": [
+        "Flame Emperor"
+      ]
+    },
+    {
+      "entityId": "character:sanji",
+      "page": "Sanji",
+      "pageId": 1621,
+      "redirects": [
+        "Mr. Prince",
+        "Vinsmoke Sanji",
+        "Black Leg",
+        "San-gorou",
+        "Sangoro"
+      ]
+    },
+    {
+      "entityId": "character:shanks",
+      "page": "Shanks",
+      "pageId": 1617,
+      "redirects": [
+        "Red-Haired Shanks",
+        "Red Haired Shanks",
+        "Red-Hair",
+        "Akagami no Shanks",
+        "Figarland Shanks"
+      ]
+    },
+    {
       "entityId": "character:shirano",
       "page": "Cyrano",
       "pageId": 12469,
       "redirects": [],
       "lastRevId": 2099080,
       "lastImportedAt": "2026-09-10T02:15:53.065Z"
+    },
+    {
+      "entityId": "character:tony-tony-chopper",
+      "page": "Tony Tony Chopper",
+      "pageId": 1626,
+      "redirects": [
+        "Chopper",
+        "Choppa",
+        "Tony",
+        "Choniki",
+        "Chobro",
+        "Cotton Candy Lover"
+      ],
+      "lastRevId": 2130929,
+      "lastImportedAt": "2026-12-29T18:10:06.378Z"
+    },
+    {
+      "entityId": "character:usopp",
+      "page": "Usopp",
+      "pageId": 1630,
+      "redirects": [
+        "God Usopp"
+      ]
     },
     {
       "entityId": "character:uweshall-notpass",
@@ -14355,6 +14543,29 @@
       "redirects": [],
       "lastRevId": 2005126,
       "lastImportedAt": "2026-09-10T02:03:45.150Z"
+    },
+    {
+      "entityId": "crew:straw-hat-pirates",
+      "page": "Straw Hat Pirates",
+      "pageId": 1439,
+      "redirects": [
+        "Straw Hats",
+        "Straw Hat pirates",
+        "X Mark",
+        "Strawhat Pirates",
+        "Straw Hat Crew",
+        "The X Mark",
+        "Straw Hat Pirate",
+        "Straw hat Pirates",
+        "Straw Hat crew",
+        "Strawhats",
+        "Straw Hat Pirate Crew",
+        "Mugiwara Pirates",
+        "Monster Trio",
+        "The Straw Hat Pirates",
+        "The Straw Hats",
+        "Straw hat pirates"
+      ]
     },
     {
       "entityId": "crew:sun-pirates",
@@ -15798,7 +16009,7 @@
     },
     {
       "entityId": "devil-fruit:ryu-ryu-no-mi-model-nidhoggr",
-      "page": "Ryu Ryu no Mi, Model: Nidh\u00f6ggr",
+      "page": "Ryu Ryu no Mi, Model: Nidhöggr",
       "pageId": 354135,
       "redirects": [],
       "lastRevId": 2121803,
@@ -17058,7 +17269,7 @@
     },
     {
       "entityId": "location:gerard",
-      "page": "G\u00e9rard",
+      "page": "Gérard",
       "pageId": 176826,
       "redirects": [],
       "lastRevId": 2016321,
@@ -20687,6 +20898,62 @@
       "lastImportedAt": "2026-08-27T20:43:36.613Z"
     },
     {
+      "entityId": "manga-chapter:1193",
+      "page": "Chapter 1193",
+      "pageId": 356754,
+      "redirects": [],
+      "lastRevId": 2135250,
+      "lastImportedAt": "2026-12-29T18:09:40.978Z"
+    },
+    {
+      "entityId": "manga-chapter:1194",
+      "page": "Chapter 1194",
+      "pageId": 356821,
+      "redirects": [],
+      "lastRevId": 2135346,
+      "lastImportedAt": "2026-12-29T18:09:40.978Z"
+    },
+    {
+      "entityId": "manga-chapter:1195",
+      "page": "Chapter 1195",
+      "pageId": 356898,
+      "redirects": [],
+      "lastRevId": 2135380,
+      "lastImportedAt": "2026-12-29T18:09:40.978Z"
+    },
+    {
+      "entityId": "manga-chapter:1196",
+      "page": "Chapter 1196",
+      "pageId": 357071,
+      "redirects": [],
+      "lastRevId": 2137176,
+      "lastImportedAt": "2026-12-29T18:09:40.978Z"
+    },
+    {
+      "entityId": "manga-chapter:1197",
+      "page": "Chapter 1197",
+      "pageId": 357238,
+      "redirects": [],
+      "lastRevId": 2137070,
+      "lastImportedAt": "2026-12-29T18:09:40.978Z"
+    },
+    {
+      "entityId": "manga-chapter:1198",
+      "page": "Chapter 1198",
+      "pageId": 357330,
+      "redirects": [],
+      "lastRevId": 2140533,
+      "lastImportedAt": "2026-12-29T18:09:40.978Z"
+    },
+    {
+      "entityId": "manga-chapter:1199",
+      "page": "Chapter 1199",
+      "pageId": 357381,
+      "redirects": [],
+      "lastRevId": 2138834,
+      "lastImportedAt": "2026-12-29T18:09:40.978Z"
+    },
+    {
       "entityId": "manga-chapter:12",
       "page": "Chapter 12",
       "pageId": 2824,
@@ -20701,6 +20968,30 @@
       "redirects": [],
       "lastRevId": 2054053,
       "lastImportedAt": "2026-08-27T22:23:40.185Z"
+    },
+    {
+      "entityId": "manga-chapter:1200",
+      "page": "Chapter 1200",
+      "pageId": 357443,
+      "redirects": [],
+      "lastRevId": 2142805,
+      "lastImportedAt": "2026-12-29T18:09:40.978Z"
+    },
+    {
+      "entityId": "manga-chapter:1201",
+      "page": "Chapter 1201",
+      "pageId": 357490,
+      "redirects": [],
+      "lastRevId": 2141554,
+      "lastImportedAt": "2026-12-29T18:09:40.978Z"
+    },
+    {
+      "entityId": "manga-chapter:1202",
+      "page": "Chapter 1202",
+      "pageId": 357563,
+      "redirects": [],
+      "lastRevId": 2142751,
+      "lastImportedAt": "2026-12-29T18:09:40.978Z"
     },
     {
       "entityId": "manga-chapter:121",
@@ -28552,7 +28843,7 @@
     },
     {
       "entityId": "organization:burst-lab",
-      "page": "B\u00fcrst Lab",
+      "page": "Bürst Lab",
       "pageId": 323718,
       "redirects": [],
       "lastRevId": 2103175,
@@ -29148,7 +29439,7 @@
     },
     {
       "entityId": "ship:marchen",
-      "page": "M\u00e4rchen",
+      "page": "Märchen",
       "pageId": 169073,
       "redirects": [],
       "lastRevId": 2063195,

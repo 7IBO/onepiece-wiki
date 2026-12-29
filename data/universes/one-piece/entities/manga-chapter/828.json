@@ -46,6 +46,25 @@
     {
       "type": "features",
       "target": "character:carrot"
+    },
+    {
+      "type": "features",
+      "target": "character:nami"
+    },
+    {
+      "type": "features",
+      "target": "character:sanji",
+      "qualifiers": {
+        "appearance_type": "silhouette"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:tony-tony-chopper"
+    },
+    {
+      "type": "features",
+      "target": "character:brook"
     }
   ],
   "slug_history": [

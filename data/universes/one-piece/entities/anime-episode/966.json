@@ -43,6 +43,14 @@
     {
       "type": "features",
       "target": "character:crocus"
+    },
+    {
+      "type": "features",
+      "target": "character:buggy"
+    },
+    {
+      "type": "features",
+      "target": "character:shanks"
     }
   ],
   "slug_history": [

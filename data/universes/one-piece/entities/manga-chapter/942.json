@@ -53,6 +53,14 @@
     {
       "type": "features",
       "target": "character:bean-washing-hag"
+    },
+    {
+      "type": "features",
+      "target": "character:roronoa-zoro"
+    },
+    {
+      "type": "features",
+      "target": "character:brook"
     }
   ],
   "slug_history": [

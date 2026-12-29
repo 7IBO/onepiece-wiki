@@ -35,12 +35,12 @@
     {
       "type": "family-of",
       "target": "character:monkey-d-luffy",
-      "qualifiers": { "relation_kind": "sworn_brother" }
+      "qualifiers": { "relation_kind": "sworn_brother", "since": "manga-chapter:585" }
     },
     {
       "type": "family-of",
       "target": "character:sabo",
-      "qualifiers": { "relation_kind": "sworn_brother" }
+      "qualifiers": { "relation_kind": "sworn_brother", "since": "manga-chapter:585" }
     }
   ]
 }

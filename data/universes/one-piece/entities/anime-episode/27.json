@@ -27,6 +27,10 @@
     {
       "type": "features",
       "target": "character:patty"
+    },
+    {
+      "type": "features",
+      "target": "character:sanji"
     }
   ],
   "slug_history": [

@@ -38,6 +38,10 @@
     {
       "type": "features",
       "target": "character:busshiri"
+    },
+    {
+      "type": "features",
+      "target": "character:nico-robin"
     }
   ],
   "slug_history": [

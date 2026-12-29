@@ -38,6 +38,13 @@
     {
       "type": "features",
       "target": "character:baby-5"
+    },
+    {
+      "type": "features",
+      "target": "character:jinbe",
+      "qualifiers": {
+        "appearance_type": "cover_story"
+      }
     }
   ],
   "slug_history": [

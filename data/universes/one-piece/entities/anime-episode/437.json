@@ -23,6 +23,14 @@
     {
       "type": "features",
       "target": "character:bentham"
+    },
+    {
+      "type": "features",
+      "target": "character:buggy"
+    },
+    {
+      "type": "features",
+      "target": "character:portgas-d-ace"
     }
   ],
   "slug_history": [

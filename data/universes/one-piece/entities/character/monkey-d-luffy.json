@@ -28,11 +28,23 @@
       },
       {
         "value": 100000000,
-        "since": "manga-chapter:432"
+        "since": "manga-chapter:213"
+      },
+      {
+        "value": 300000000,
+        "since": "manga-chapter:435"
+      },
+      {
+        "value": 400000000,
+        "since": "manga-chapter:601"
+      },
+      {
+        "value": 500000000,
+        "since": "manga-chapter:800"
       },
       {
         "value": 1500000000,
-        "since": "manga-chapter:1043"
+        "since": "manga-chapter:903"
       },
       {
         "value": 3000000000,
@@ -66,7 +78,8 @@
       "type": "family-of",
       "target": "character:sabo",
       "qualifiers": {
-        "relation_kind": "sworn_brother"
+        "relation_kind": "sworn_brother",
+        "since": "manga-chapter:585"
       }
     },
     {

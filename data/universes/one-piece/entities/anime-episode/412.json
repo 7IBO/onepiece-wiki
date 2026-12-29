@@ -43,6 +43,10 @@
     {
       "type": "features",
       "target": "character:bacura"
+    },
+    {
+      "type": "features",
+      "target": "character:usopp"
     }
   ],
   "slug_history": [

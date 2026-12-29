@@ -34,6 +34,14 @@
     {
       "type": "features",
       "target": "character:baby-5"
+    },
+    {
+      "type": "features",
+      "target": "character:sabo"
+    },
+    {
+      "type": "features",
+      "target": "character:roronoa-zoro"
     }
   ],
   "slug_history": [

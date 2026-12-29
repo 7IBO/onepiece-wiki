@@ -92,6 +92,10 @@
     {
       "type": "features",
       "target": "character:atatchi"
+    },
+    {
+      "type": "features",
+      "target": "character:buggy"
     }
   ],
   "slug_history": [

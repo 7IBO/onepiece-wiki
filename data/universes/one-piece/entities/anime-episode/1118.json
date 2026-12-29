@@ -23,6 +23,10 @@
     {
       "type": "features",
       "target": "character:bian"
+    },
+    {
+      "type": "features",
+      "target": "character:sabo"
     }
   ],
   "slug_history": [

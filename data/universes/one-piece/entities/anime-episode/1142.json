@@ -39,6 +39,14 @@
     {
       "type": "features",
       "target": "character:borsalino"
+    },
+    {
+      "type": "features",
+      "target": "character:franky"
+    },
+    {
+      "type": "features",
+      "target": "character:sanji"
     }
   ],
   "slug_history": [

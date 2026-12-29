@@ -31,6 +31,14 @@
     {
       "type": "features",
       "target": "character:bancro"
+    },
+    {
+      "type": "features",
+      "target": "character:shanks"
+    },
+    {
+      "type": "features",
+      "target": "character:buggy"
     }
   ],
   "slug_history": [

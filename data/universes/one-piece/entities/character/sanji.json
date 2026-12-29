@@ -8,7 +8,7 @@
     "name": [
       {
         "value_key": "character.sanji.name.common",
-        "since": "manga-chapter:1",
+        "since": "manga-chapter:43",
         "name_type": "common",
         "assisted_by": "claude-opus-4.7-via-cc",
         "review_status": "auto_imported"
@@ -17,7 +17,7 @@
     "epithet": [
       {
         "value_key": "character.sanji.epithet.black-leg",
-        "since": "manga-chapter:96",
+        "since": "manga-chapter:435",
         "assisted_by": "claude-opus-4.7-via-cc",
         "review_status": "auto_imported"
       }
@@ -25,13 +25,23 @@
     "bounty": [
       {
         "value": 77000000,
-        "since": "manga-chapter:432",
+        "since": "manga-chapter:435",
         "assisted_by": "claude-opus-4.7-via-cc",
         "review_status": "auto_imported"
       },
       {
+        "review_status": "auto_imported",
+        "value": 177000000,
+        "since": "manga-chapter:801"
+      },
+      {
+        "review_status": "auto_imported",
+        "value": 330000000,
+        "since": "manga-chapter:903"
+      },
+      {
         "value": 1032000000,
-        "since": "manga-chapter:1053",
+        "since": "manga-chapter:1058",
         "assisted_by": "claude-opus-4.7-via-cc",
         "review_status": "auto_imported"
       }
@@ -39,7 +49,7 @@
     "status": [
       {
         "value": "alive",
-        "since": "manga-chapter:1",
+        "since": "manga-chapter:43",
         "assisted_by": "claude-opus-4.7-via-cc",
         "review_status": "auto_imported"
       }
