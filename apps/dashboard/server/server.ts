@@ -201,9 +201,6 @@ function forbidden(message: string): Response {
 function tooManyRequests(message: string): Response {
   return json({ error: message }, 429);
 }
-function payloadTooLarge(message: string): Response {
-  return json({ error: message }, 413);
-}
 
 /**
  * Same-origin check for state-changing requests. The request's own
@@ -2320,21 +2317,16 @@ export async function handleApiRequest(incoming: Request): Promise<Response> {
   // fail-safe (don't let unset XFF disable the limiter).
   const ip = clientIp(req, '0.0.0.0');
 
-  // ── CSRF + payload guards for state-changing requests ──
+  // ── CSRF guard for state-changing requests ──
   // Cookie auth + SameSite=Lax alone is not sufficient: reject
   // cross-site writes when the browser sends an Origin that isn't ours.
   // A missing Origin (non-browser clients) falls through to the
-  // session/rate-limit guards below. Also cap the request body size.
+  // session/rate-limit guards below.
   if (req.method !== 'GET' && req.method !== 'HEAD') {
     const origin = req.headers.get('origin');
     if (origin !== null && !isAllowedOrigin(origin, url)) {
       return forbidden('Cross-site request blocked.');
     }
-    const bounded = await withBoundedBody(req, MAX_BODY_BYTES);
-    if (bounded === null) {
-      return payloadTooLarge(`Request body exceeds ${MAX_BODY_BYTES} bytes.`);
-    }
-    req = bounded;
   }
 
   // Anonymous abuse kill-switch — global, before any routing.
@@ -2347,6 +2339,16 @@ export async function handleApiRequest(incoming: Request): Promise<Response> {
     if (req.method !== 'GET') {
       return forbidden('Forbidden.');
     }
+  }
+
+  // Only then is a body read, and never more than the limit.
+  if (req.method !== 'GET' && req.method !== 'HEAD') {
+    const bounded = await withBoundedBody(req, MAX_BODY_BYTES);
+    if (bounded === 'too-large') {
+      return json({ error: `Request body exceeds ${MAX_BODY_BYTES} bytes.` }, 413);
+    }
+    if (bounded === 'incomplete') return badRequest('Request body incomplete.');
+    req = bounded;
   }
 
   /**

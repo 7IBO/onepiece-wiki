@@ -1,7 +1,7 @@
 import { describe, expect, test } from 'bun:test';
 import { readdirSync, readFileSync, statSync } from 'node:fs';
 import { join } from 'node:path';
-import { MAX_BODY_BYTES } from '../body-limit.ts';
+import { MAX_BODY_BYTES, withBoundedBody } from '../body-limit.ts';
 import { handleApiRequest } from '../server.ts';
 
 const SERVER = readFileSync(join(import.meta.dir, '..', 'server.ts'), 'utf8');
@@ -57,6 +57,29 @@ describe('the size of a write', () => {
     const res = await post('/api/auth/anonymous', JSON.stringify({ nickname: 'x' }));
     expect(res.status).toBe(200);
     expect(await res.json()).toMatchObject({ nickname: 'x' });
+  });
+
+  test('a wrapper that is not a native Request keeps its method, headers and body', async () => {
+    const native = new Request('http://localhost/x', {
+      method: 'POST',
+      headers: { cookie: 'a=b' },
+      body: '{"a":1}',
+    });
+    const { url, method, headers, body } = native;
+    const read = await withBoundedBody({ url, method, headers, body } as Request, 100);
+    if (typeof read === 'string') throw new Error(read);
+    expect([read.method, read.headers.get('cookie'), await read.json()])
+      .toEqual(['POST', 'a=b', { a: 1 }]);
+  });
+
+  test('a sender cut off, or too slow, is refused and not left waiting', async () => {
+    const send = (body: ReadableStream<Uint8Array>): Promise<unknown> =>
+      withBoundedBody(new Request('http://localhost/x', { method: 'POST', body }), 100, 20);
+    const cut = new ReadableStream<Uint8Array>({
+      start: (controller) => controller.error(new Error('gone')),
+    });
+    expect(await send(cut)).toBe('incomplete');
+    expect(await send(new ReadableStream<Uint8Array>())).toBe('incomplete');
   });
 
   test('the largest entity of the corpus passes, ten times over', () => {

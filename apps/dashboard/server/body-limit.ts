@@ -7,36 +7,59 @@
  */
 export const MAX_BODY_BYTES = 256_000;
 
+/** How long a sender may take to deliver its body. */
+const BODY_TIMEOUT_MS = 10_000;
+
+/** Why a body was not read: its size, or a sender cut off or too slow. */
+export type BodyRefusal = 'too-large' | 'incomplete';
+
 /**
- * The same request with its body already read, or null when the body is
- * larger than `max`. The bytes are counted as they arrive: a sender may
- * leave `content-length` out (a chunked body), and a declared size over
- * the limit is refused without reading anything.
+ * The same request with its body already read, or why it was not. The
+ * bytes are counted as they arrive: a sender may leave `content-length`
+ * out (a chunked body), and a declared size over the limit is refused
+ * without reading anything.
  */
-export async function withBoundedBody(req: Request, max: number): Promise<Request | null> {
-  if (Number(req.headers.get('content-length') ?? '0') > max) return null;
+export async function withBoundedBody(
+  req: Request,
+  max: number,
+  timeoutMs: number = BODY_TIMEOUT_MS,
+): Promise<Request | BodyRefusal> {
+  if (Number(req.headers.get('content-length') ?? '0') > max) return 'too-large';
   if (req.body === null) return req;
   const reader = req.body.getReader();
+  const stop = (): void => void reader.cancel().catch(() => undefined);
+  const timer = setTimeout(stop, timeoutMs);
+  const started = Date.now();
   const chunks: Uint8Array[] = [];
   let size = 0;
-  for (;;) {
-    // eslint-disable-next-line no-await-in-loop -- a stream reads in order
-    const { done, value } = await reader.read();
-    if (done) break;
-    size += value.byteLength;
-    if (size > max) {
-      // eslint-disable-next-line no-await-in-loop -- leaves the loop
-      await reader.cancel();
-      return null;
+  try {
+    for (;;) {
+      // eslint-disable-next-line no-await-in-loop -- a stream reads in order
+      const { done, value } = await reader.read();
+      if (done) break;
+      size += value.byteLength;
+      if (size > max) {
+        stop();
+        return 'too-large';
+      }
+      chunks.push(value);
     }
-    chunks.push(value);
+  } catch {
+    return 'incomplete';
+  } finally {
+    clearTimeout(timer);
   }
+  // A cancelled reader ends like a finished one.
+  if (Date.now() - started >= timeoutMs) return 'incomplete';
   const body = new Uint8Array(size);
   let offset = 0;
   for (const chunk of chunks) {
     body.set(chunk, offset);
     offset += chunk.byteLength;
   }
-  // oxlint-disable-next-line unicorn/no-invalid-fetch-options -- the method is `req`'s, a write
-  return new Request(req, { body });
+  // Built from its parts: under Node the server hands over its own
+  // wrapper, which the native constructor refuses as a source.
+  const { method, headers } = req;
+  // oxlint-disable-next-line unicorn/no-invalid-fetch-options -- only writes come here
+  return new Request(req.url, { method, headers, body });
 }
