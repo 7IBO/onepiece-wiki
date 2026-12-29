@@ -2223,6 +2223,11 @@
           "why": "Walks with Zoro in the ruins."
         },
         {
+          "text": "Yasuie",
+          "since": "manga-chapter:941",
+          "why": "Two samurai recognize the former daimyo."
+        },
+        {
           "text": "Shimotsuki Yasuie",
           "since": "manga-chapter:942",
           "why": "The chapter is titled by his name."
@@ -2241,7 +2246,7 @@
         {
           "text": "Donquixote Rosinante",
           "since": "manga-chapter:763",
-          "why": "Told to be the brother of Doflamingo."
+          "why": "His real name is told."
         }
       ],
       "fruit": "manga-chapter:764",
@@ -2273,7 +2278,7 @@
       ],
       "believed_dead": [
         {
-          "since": "manga-chapter:1078",
+          "since": "manga-chapter:1077",
           "until": "manga-chapter:1125"
         }
       ]
@@ -2635,7 +2640,10 @@
           "why": "Presents herself to Luffy."
         }
       ],
-      "fruit": "manga-chapter:540"
+      "fruit": "manga-chapter:540",
+      "without": [
+        "bounty"
+      ]
     },
     {
       "page": "Vista",
@@ -2942,17 +2950,12 @@
       "page": "Rimoshifu Killingham",
       "names": [
         {
-          "text": "Killingham",
-          "since": "manga-chapter:1140",
-          "why": "Two Knights of God are summoned."
-        },
-        {
           "text": "Rimoshifu Killingham",
-          "since": "manga-chapter:1151",
-          "why": "His given name is told."
+          "since": "manga-chapter:1140",
+          "why": "Summoned with Sommers and named with his family."
         }
       ],
-      "fruit": "manga-chapter:1151"
+      "fruit": "manga-chapter:1143"
     },
     {
       "page": "Figarland Shamrock",
@@ -3012,6 +3015,7 @@
           "why": "A general of the zombies is named."
         }
       ],
+      "fruit": "manga-chapter:1163",
       "death": "manga-chapter:451"
     },
     {
@@ -3233,7 +3237,7 @@
           "why": "Told as the ancestor of Cricket."
         }
       ],
-      "death": "manga-chapter:228"
+      "death": "manga-chapter:227"
     },
     {
       "page": "S-Snake",

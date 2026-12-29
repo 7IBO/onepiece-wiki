@@ -27,7 +27,8 @@
     "age": [
       {
         "value": 16,
-        "source": "manga-chapter:621"
+        "source": "manga-chapter:621",
+        "since": "manga-chapter:621"
       }
     ],
     "height": [

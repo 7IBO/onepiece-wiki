@@ -12,6 +12,11 @@
         "since": "manga-chapter:929"
       },
       {
+        "value_key": "character.tonoyasu.name.yasuie",
+        "name_type": "alias",
+        "since": "manga-chapter:941"
+      },
+      {
         "value_key": "character.tonoyasu.name.common",
         "name_type": "common",
         "since": "manga-chapter:942"
@@ -52,6 +57,15 @@
       "target": "location:flower-capital",
       "qualifiers": {
         "since": "manga-chapter:929"
+      }
+    },
+    {
+      "type": "member-of",
+      "target": "organization:shimotsuki-family",
+      "qualifiers": {
+        "since": "manga-chapter:965",
+        "until": "manga-chapter:965",
+        "loyalty_status": "former_member"
       }
     }
   ]

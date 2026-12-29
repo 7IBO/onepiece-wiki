@@ -21,6 +21,7 @@
     "age": [
       {
         "value": 39,
+        "since": "manga-chapter:1158",
         "source": "manga-chapter:1158"
       }
     ],
@@ -32,6 +33,13 @@
     {
       "type": "member-of",
       "target": "organization:knights-of-god",
+      "qualifiers": {
+        "since": "manga-chapter:1137"
+      }
+    },
+    {
+      "type": "member-of",
+      "target": "organization:world-nobles",
       "qualifiers": {
         "since": "manga-chapter:1137"
       }

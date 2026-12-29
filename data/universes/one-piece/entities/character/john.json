@@ -21,6 +21,13 @@
   },
   "relations": [
     {
+      "type": "ate-fruit",
+      "target": "devil-fruit:jiki-jiki-no-mi",
+      "qualifiers": {
+        "since": "manga-chapter:1163"
+      }
+    },
+    {
       "type": "member-of",
       "target": "crew:rocks-pirates",
       "qualifiers": {
@@ -33,7 +40,7 @@
       "type": "member-of",
       "target": "crew:thriller-bark-pirates",
       "qualifiers": {
-        "since": "manga-chapter:451",
+        "since": "manga-chapter:455",
         "until": "manga-chapter:483"
       }
     }

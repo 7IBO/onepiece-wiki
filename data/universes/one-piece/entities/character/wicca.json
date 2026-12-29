@@ -21,7 +21,8 @@
     "age": [
       {
         "value": 27,
-        "source": "manga-chapter:722"
+        "source": "manga-chapter:722",
+        "since": "manga-chapter:722"
       }
     ]
   },

@@ -37,6 +37,13 @@
     },
     {
       "type": "member-of",
+      "target": "organization:world-nobles",
+      "qualifiers": {
+        "since": "manga-chapter:1086"
+      }
+    },
+    {
+      "type": "member-of",
       "target": "organization:figarland-family",
       "qualifiers": {
         "since": "manga-chapter:1138"

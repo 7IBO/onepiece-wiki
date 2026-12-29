@@ -19,12 +19,8 @@
     ],
     "status": [
       {
-        "value": "alive",
-        "since": "manga-chapter:227"
-      },
-      {
         "value": "dead",
-        "since": "manga-chapter:228"
+        "since": "manga-chapter:227"
       }
     ],
     "height": [

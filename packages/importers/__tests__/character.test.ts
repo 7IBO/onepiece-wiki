@@ -154,6 +154,19 @@ describe('bounty history parsing', () => {
   });
 });
 
+describe('age', () => {
+  it('opens at the chapter that tells it, and a databook age stays undated', () => {
+    const age = (qref: string): unknown =>
+      mapCharacter(syntheticPage(
+        `{{Char Box|ename=Test Guy|first=Chapter 1{{Qref|chap=1}}|age=39{{Qref|${qref}}}}}`,
+      ))!.entity.properties['age'];
+    expect(age('chap=1158')).toEqual([
+      { value: 39, since: 'manga-chapter:1158', source: 'manga-chapter:1158' },
+    ]);
+    expect(age('sbs=97')).toEqual([{ value: 39, source: 'sbs:volume-97' }]);
+  });
+});
+
 describe('status vocabulary mapping', () => {
   const base = '{{Char Box|ename=Test Guy|first=Chapter 1{{Qref|chap=1}}';
 

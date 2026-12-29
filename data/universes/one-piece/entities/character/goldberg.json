@@ -21,6 +21,7 @@
     "age": [
       {
         "value": 63,
+        "since": "manga-chapter:866",
         "source": "manga-chapter:866"
       }
     ],

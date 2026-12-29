@@ -22,11 +22,14 @@ this file is the current status + the open threads.
 - Rosinante, Magellan, Shiryu, Sugar, Otohime, les commandants
   révolutionnaires, les satellites de Vegapunk, Rocks, Harald : lus dans la
   copie officielle (`fandom:characters`), chacun ouvert au chapitre qui donne
-  son nom. Le wiki compte 773 personnages, reliés à leur équipage ou à leur
-  groupe.
+  son nom. Le wiki compte 773 personnages. Chacun est relié à son équipage ou à
+  son groupe quand le wiki a une fiche pour lui.
 - Une identité cachée le reste : Tenguyama Hitetsu jusqu'au 1053, Tonoyasu
-  jusqu'au 942, Corazon jusqu'au 763. L'adresse garde le premier nom.
-- Shaka et Pythagoras passent pour morts de 1078 à 1125, Pagaya de 272 à 300.
+  jusqu'au 941, Corazon jusqu'au 763. L'adresse garde le premier nom.
+- Shaka passe pour mort de 1077 à 1125, Pythagoras de 1078 à 1125, Pagaya de
+  272 à 300.
+- Un âge donné par un chapitre ne s'affiche plus avant lui : l'import le
+  datait mal, douze fiches sont corrigées.
 - Les primes du Cross Guild sur Tsuru, Momonga, Doberman et Strawberry n'ont
   pas de chapitre dans la copie : elles sont laissées de côté.
 
