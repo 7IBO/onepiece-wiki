@@ -89,14 +89,12 @@ function AdminQueueComponent(): ReactElement {
   async function act(kind: 'approve' | 'reject', prNumber: number): Promise<void> {
     setBusy(prNumber);
     try {
-      if (kind === 'approve') await api.adminPromote(prNumber);
-      else await api.adminReject(prNumber);
-      toast.success(
-        (kind === 'approve' ? t('queueApproved') : t('queueRejected')).replace(
-          '{n}',
-          String(prNumber),
-        ),
-      );
+      let done = t('queueRejected');
+      if (kind === 'approve') {
+        const { mergedSha } = await api.adminPromote(prNumber);
+        done = mergedSha === null ? t('queuePromoted') : t('queueApproved');
+      } else await api.adminReject(prNumber);
+      toast.success(done.replace('{n}', String(prNumber)));
       api.invalidateAll();
       reload();
     } catch (err) {

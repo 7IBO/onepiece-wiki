@@ -15,7 +15,17 @@ this file is the current status + the open threads.
 > consciemment, pas à les interdire. Casser + migrer le corpus d'un
 > coup est le mode normal.
 
-**Last updated**: 2026-12-29 (l'équipage et ses dates)
+**Last updated**: 2026-12-29 (l'approbation des images)
+
+## 2026-12-29 : l'approbation des images
+
+- Approuver une PR dans la file publie enfin son image : le chemin
+  cherché commençait par une barre que GitHub ne met pas. La première
+  approbation copie l'image et réécrit son adresse, la seconde fusionne
+  quand les contrôles sont verts (ADR-146, `IMAGES.md`).
+- Le serveur n'efface plus aucun fichier, ni à l'approbation ni au rejet.
+  La règle de purge de `pending/` (14 jours), que la doc disait en place,
+  n'existe pas sur le stockage : la poser revient à Thibault.
 
 ## 2026-12-29 : l'équipage et ses dates
 

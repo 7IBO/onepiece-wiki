@@ -8912,6 +8912,32 @@ Older entries that mention either library describe an intent, not the
 code. The workshop chooses its own form library, if it needs one, when it is
 drawn.
 
+## ADR-146: An image is approved in two steps, and the server deletes nothing
+
+**Date**: 2026-12-29 (settled by Claude, Thibault can reopen it)
+
+**Context**: Approving a PR never found its staged images: the path it
+looked for began with a slash GitHub does not give. Fixing it turns on
+code that never ran. It copied, rewrote and merged at once, which `main`
+refuses (the rewrite is a new commit, without checks), then deleted the
+staged files, by keys read in the PR's own text.
+
+**Options**:
+
+- A: wait for the checks inside the request, then merge.
+- B: two approvals: the first publishes the image, the second merges.
+- C: enable GitHub's auto-merge on the PR.
+
+**Choice**: B, and no delete at all, on approval or on rejection.
+
+**Rationale**: a request cannot wait minutes for a CI run, and nothing
+here should merge out of sight. The keys are public text: a PR naming
+another's image would have erased its only copy.
+
+**Consequences**: replaces the « Promotion path, revised » of ADR-015.
+Staged files stay in `pending/` until the bucket has a purge rule, which
+is Thibault's to add (`IMAGES.md`).
+
 ## Template for new entries
 
 ```

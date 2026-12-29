@@ -171,6 +171,8 @@ export type PullRequestDetail = {
   readonly number: number;
   readonly headBranch: string;
   readonly headSha: string;
+  /** The head branch lives in another repository: its name says nothing here. */
+  readonly fromFork: boolean;
   readonly baseBranch: string;
   readonly title: string;
   readonly body: string;
@@ -200,6 +202,7 @@ export async function getPullRequest(
     number: pr.number,
     headBranch: pr.head.ref,
     headSha: pr.head.sha,
+    fromFork: pr.head.repo?.full_name !== pr.base.repo.full_name,
     baseBranch: pr.base.ref,
     title: pr.title,
     body: pr.body ?? '',
@@ -211,16 +214,14 @@ export async function getPullRequest(
 }
 
 /**
- * Squash-merge a PR. Used by the dashboard's admin approve flow
- * AFTER the staged images have been promoted + the URLs rewritten
- * on the PR branch — so the merged commit on `main` never contains
- * a `staging://` URL.
+ * Squash-merge a PR, once its staged images are published and their
+ * addresses rewritten: `main` never holds a `staging://` URL.
  */
 export async function mergePullRequest(
   octokit: Octokit,
   config: GitHubAppConfig,
   prNumber: number,
-  options: { title?: string; message?: string; } = {},
+  options: { title?: string; message?: string; sha?: string; } = {},
 ): Promise<{ merged: boolean; sha: string; }> {
   const { data } = await octokit.pulls.merge({
     owner: config.dataRepo.owner,
@@ -229,16 +230,13 @@ export async function mergePullRequest(
     merge_method: 'squash',
     ...(options.title !== undefined ? { commit_title: options.title } : {}),
     ...(options.message !== undefined ? { commit_message: options.message } : {}),
+    // GitHub refuses when the branch moved since that commit was read.
+    ...(options.sha !== undefined ? { sha: options.sha } : {}),
   });
   return { merged: data.merged, sha: data.sha };
 }
 
-/**
- * Close a PR without merging. Used by the admin "Reject" flow; the
- * caller is responsible for cleaning up any staged R2 objects the
- * PR introduced (the R2 lifecycle rule on `pending/` is the safety
- * net for missed deletes).
- */
+/** Close a PR without merging (the queue's « Reject »). */
 export async function closePullRequest(
   octokit: Octokit,
   config: GitHubAppConfig,

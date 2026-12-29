@@ -10,7 +10,7 @@
  * class identity (save-flow throws it; the test asserts `instanceof`).
  */
 import type { Octokit } from '@octokit/rest';
-import { beforeEach, describe, expect, it, mock } from 'bun:test';
+import { afterAll, beforeEach, describe, expect, it, mock } from 'bun:test';
 import type { GitHubAppConfig } from '../src/config.ts';
 import type { FileChange, OpenedPR } from '../src/repo-ops.ts';
 import * as realRepoOps from '../src/repo-ops.ts';
@@ -31,8 +31,8 @@ const state = {
 
 const key = (path: string, ref?: string): string => `${path}@@${ref ?? '<default>'}`;
 
-mock.module('../src/repo-ops.ts', () => ({
-  ...realRepoOps,
+const original = { ...realRepoOps };
+const stubs = {
   getFile: async (_o: unknown, _c: unknown, path: string, ref?: string): Promise<GetFile> => {
     state.calls.getFile.push({ path, ref });
     return state.files.get(key(path, ref)) ?? null;
@@ -57,6 +57,24 @@ mock.module('../src/repo-ops.ts', () => ({
     state.calls.openPR.push(opts);
     return { ...state.openPRResult, headBranch: 'branch' };
   },
+};
+
+// Bun keeps a mocked module for the files that run after this one, and
+// mocking it again does not undo it: the stand-ins step aside instead.
+let stubbed = true;
+afterAll(() => {
+  stubbed = false;
+});
+const orReal =
+  <A extends unknown[], R>(stub: (...a: A) => R, real: (...a: never[]) => unknown) =>
+  (...args: A): R => (stubbed ? stub(...args) : real(...(args as never[])) as R);
+
+mock.module('../src/repo-ops.ts', () => ({
+  ...original,
+  getFile: orReal(stubs.getFile, original.getFile),
+  createBranch: orReal(stubs.createBranch, original.createBranch),
+  commitMultipleFiles: orReal(stubs.commitMultipleFiles, original.commitMultipleFiles),
+  openPullRequest: orReal(stubs.openPullRequest, original.openPullRequest),
 }));
 
 const {
