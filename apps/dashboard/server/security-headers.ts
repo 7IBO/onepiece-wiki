@@ -1,5 +1,5 @@
 /**
- * The security headers of every response, set by the route rule of
+ * The security headers of the pages and the API, set by the route rule of
  * `vite.config.ts`. The public site sends the same list
  * (`apps/web/src/lib/security-headers.ts`), which says why it stops
  * short of limiting scripts; its test compares the two.

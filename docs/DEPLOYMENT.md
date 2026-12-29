@@ -192,7 +192,9 @@ fermés, l'adresse d'origine seule vers un autre site, et une politique de
 contenu réduite à `object-src`, `base-uri` et `frame-ancestors`. Elle ne
 limite pas les scripts : Next et TanStack Start écrivent les leurs dans la
 page. La liste est dans `security-headers.ts` de chaque application, et
-un test compare les deux. HSTS vient de Vercel.
+un test compare les deux. HSTS vient de Vercel. Seule exception, lue sur
+l'aperçu du 29/12 : les fichiers `/assets/` du dashboard n'ont que leur
+règle de cache, que nitro écrit avant la nôtre.
 
 ### Journal SEO
 
