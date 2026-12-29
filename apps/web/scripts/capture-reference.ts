@@ -10,7 +10,7 @@
  * MAX_HEIGHT; the full height is written beside each file in meta.json.
  * The position cookie is set per view and never shared between views.
  */
-import { mkdirSync, writeFileSync } from 'node:fs';
+import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { resolve } from 'node:path';
 import { chromium } from 'playwright';
 
@@ -19,7 +19,7 @@ interface View {
   readonly path: string;
   /** Reader position in manga chapters, or none declared. */
   readonly chapter?: number;
-  /** Reader who has seen everything: without a position a page stops at chapter 1. */
+  /** Reader who has seen everything: without a position a page stops at its entity's first appearance. */
   readonly upToDate?: boolean;
   readonly locale?: 'fr' | 'en';
   /** Open an overlay before the capture; captures the first screen only. */
@@ -52,6 +52,7 @@ const VIEWS: readonly View[] = [
   { id: 'character-full-ch50', path: '/character/monkey-d-luffy', chapter: 50 },
   { id: 'character-sabo-ch50', path: '/character/sabo', chapter: 50 },
   { id: 'character-sparse', path: '/character/bit', upToDate: true },
+  { id: 'character-unplaced-ch50', path: '/character/bit', chapter: 50 },
   { id: 'character-relations', path: '/character/monkey-d-luffy/relations', upToDate: true },
   { id: 'character-appearances', path: '/character/monkey-d-luffy/appearances', upToDate: true },
   { id: 'devil-fruit', path: '/devil-fruit/gomu-gomu-no-mi', upToDate: true },
@@ -68,6 +69,7 @@ const VIEWS: readonly View[] = [
   { id: 'ship', path: '/ship/sleeping-white-horse-of-the-forest', upToDate: true },
   { id: 'weapon', path: '/weapon/royal-drum-crown-7-shot-bliking-cannon', upToDate: true },
   { id: 'chronology', path: '/chronology' },
+  { id: 'chronology-anime', path: '/chronology?axis=anime' },
   { id: 'chronology-ch50', path: '/chronology', chapter: 50 },
   { id: 'arc', path: '/arc/sabaody-archipelago', upToDate: true },
   { id: 'saga', path: '/saga/whole-cake-island', upToDate: true },
@@ -104,17 +106,25 @@ interface Captured {
   readonly height: number;
 }
 
+function isHealthy(value: unknown): value is { chapters: number; episodes: number; } {
+  return typeof value === 'object' && value !== null
+    && 'chapters' in value && typeof value.chapters === 'number'
+    && 'episodes' in value && typeof value.episodes === 'number';
+}
+
 async function main(): Promise<void> {
   const base = process.argv[2] ?? 'http://localhost:3100';
   const out = resolve(process.argv[3] ?? 'dist/reference');
   /** Only these views, by id and separated by commas; every view when absent. */
-  const only = process.argv[4]?.split(',');
+  const only = process.argv[4]?.split(',').map((id) => id.trim());
+  const unknown = only?.filter((id) => !VIEWS.some((view) => view.id === id)) ?? [];
+  if (unknown.length > 0) throw new Error(`No view named ${unknown.join(', ')}`);
   mkdirSync(out, { recursive: true });
   // The last chapter and episode the data holds, where every page is open.
-  const health = await (await fetch(`${base}/api/health`)).json() as {
-    chapters: number;
-    episodes: number;
-  };
+  const health: unknown = await (await fetch(`${base}/api/health`)).json();
+  if (!isHealthy(health)) {
+    throw new Error(`${base}/api/health does not give the last chapter and episode`);
+  }
   const last = { manga: health.chapters, anime: health.episodes };
   const browser = await chromium.launch();
   const captured: Captured[] = [];
@@ -187,7 +197,15 @@ async function main(): Promise<void> {
   } finally {
     await browser.close();
   }
-  writeFileSync(`${out}/meta.json`, `${JSON.stringify(captured, null, 1)}\n`);
+  // A run of a few views keeps what the folder already says of the others.
+  const metaFile = `${out}/meta.json`;
+  const before = only !== undefined && existsSync(metaFile)
+    ? JSON.parse(readFileSync(metaFile, 'utf8')) as Captured[]
+    : [];
+  const kept = before.filter((old) =>
+    !captured.some((shot) => shot.id === old.id && shot.width === old.width)
+  );
+  writeFileSync(metaFile, `${JSON.stringify([...kept, ...captured], null, 1)}\n`);
   // oxlint-disable-next-line no-console
   console.log(`${captured.length} captures in ${out}`);
   if (wrong.length > 0) {

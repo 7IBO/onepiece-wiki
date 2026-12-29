@@ -45,15 +45,14 @@ bun run -F @onepiece-wiki/web reference:capture http://localhost:4200 dist/refer
 ```
 
 A third argument, view ids separated by commas, captures those alone:
-start a few side by side to go faster.
+start a few side by side to go faster, each with its own output folder.
 
-`apps/web/scripts/capture-reference.ts` holds the list of views, in the
-order of the grid below. It captures in French (the home and the legal notice also in
-English), dark mode. Long pages are cut at
-7000 px tall at 390 px and 5000 px at 1280 px; `meta.json` keeps each
+`apps/web/scripts/capture-reference.ts` holds the list of views. It
+captures in French (the home and the legal notice also in English), dark
+mode. Long pages are cut at 7000 px tall at 390 px and 5000 px at 1280 px; `meta.json` keeps each
 full height, and the canvas frame says where a page was cut. Without a
-position a page stops at chapter 1, so the pages of one entity are captured
-for a reader who is up to date (`upToDate`).
+position a page stops at its entity's first appearance, so the pages of one
+entity are captured for a reader who is up to date (`upToDate`).
 
 A recapture uploads the new images, points each frame to its new
 address, then updates the commit above. The old images stay: the
@@ -100,27 +99,27 @@ is when `look` runs.
 not captured; « n/a » cannot happen, with the reason below. The site is
 dark only, so every capture is dark.
 
-| Page                                                            | Canvas page | Empty             | Few         | Many        | Incomplete | Loading | Error           | Position set     | 390 | 1280 |
-| --------------------------------------------------------------- | ----------- | ----------------- | ----------- | ----------- | ---------- | ------- | --------------- | ---------------- | --- | ---- |
-| Home                                                            | Accueil     | n/a               | n/a         | yes         | n/a        | n/a     | n/a             | yes              | yes | yes  |
-| Menu (390 px)                                                   | Accueil     | n/a               | n/a         | yes         | n/a        | n/a     | n/a             | n/a              | yes | yes  |
-| `/design`                                                       | Accueil     | n/a               | n/a         | n/a         | n/a        | n/a     | n/a             | n/a              | yes | yes  |
-| Position dialog                                                 | Accueil     | yes               | n/a         | n/a         | n/a        | n/a     | n/a             | no               | yes | yes  |
-| Search palette                                                  | Accueil     | no                | yes         | no          | n/a        | no      | n/a             | no               | yes | yes  |
-| Legal notice (French, English)                                  | Accueil     | n/a               | n/a         | n/a         | n/a        | n/a     | n/a             | n/a              | yes | yes  |
-| Type list (10 types)                                            | Listes      | no                | yes (sagas) | yes         | n/a        | n/a     | n/a             | yes (characters) | yes | yes  |
-| Character sheet                                                 | Fiches      | n/a               | yes (Bit)   | yes (Luffy) | yes        | n/a     | n/a             | yes              | yes | yes  |
-| Character sub-pages (relations, appearances)                    | Fiches      | no                | yes         | no          | n/a        | n/a     | n/a             | no               | yes | yes  |
-| Devil fruit sheet                                               | Fiches      | n/a               | yes         | yes         | yes        | n/a     | n/a             | no               | yes | yes  |
-| Crew sheet                                                      | Fiches      | n/a               | n/a         | yes         | n/a        | n/a     | n/a             | no               | yes | yes  |
-| Location, organisation, ship, weapon, event, document, platform | Fiches      | n/a               | yes         | n/a         | yes        | n/a     | n/a             | no               | yes | yes  |
-| Arc, saga, volume                                               | Histoire    | n/a               | yes         | n/a         | n/a        | n/a     | n/a             | no               | yes | yes  |
-| Chapter, episode                                                | Histoire    | n/a               | yes         | n/a         | n/a        | n/a     | n/a             | no               | yes | yes  |
-| SBS, databook card                                              | Histoire    | n/a               | yes         | n/a         | n/a        | n/a     | n/a             | no               | yes | yes  |
-| Chronology (manga, anime)                                       | Histoire    | n/a               | no          | yes         | n/a        | n/a     | n/a             | yes              | yes | yes  |
-| Closed page: past the position, or not placed in the story yet  | Fiches      | n/a               | n/a         | n/a         | n/a        | n/a     | n/a             | yes              | yes | yes  |
-| Search results                                                  | Recherche   | yes (empty query) | no          | yes         | n/a        | n/a     | yes (no result) | no               | yes | yes  |
-| Not found (type, entity)                                        | Recherche   | n/a               | n/a         | n/a         | n/a        | n/a     | yes             | n/a              | yes | yes  |
+| Page                                                            | Canvas page | Empty             | Few          | Many        | Incomplete | Loading | Error           | Position set                   | 390 | 1280 |
+| --------------------------------------------------------------- | ----------- | ----------------- | ------------ | ----------- | ---------- | ------- | --------------- | ------------------------------ | --- | ---- |
+| Home                                                            | Accueil     | n/a               | n/a          | yes         | n/a        | n/a     | n/a             | yes                            | yes | yes  |
+| Menu (at 1280 px, the rail)                                     | Accueil     | n/a               | n/a          | yes         | n/a        | n/a     | n/a             | n/a                            | yes | yes  |
+| `/design`                                                       | Accueil     | n/a               | n/a          | n/a         | n/a        | n/a     | n/a             | n/a                            | yes | yes  |
+| Position dialog                                                 | Accueil     | yes               | n/a          | n/a         | n/a        | n/a     | n/a             | no                             | yes | yes  |
+| Search palette                                                  | Accueil     | no                | yes          | no          | n/a        | no      | no              | no                             | yes | yes  |
+| Legal notice (French, English)                                  | Accueil     | n/a               | n/a          | n/a         | n/a        | n/a     | n/a             | n/a                            | yes | yes  |
+| Type list (10 types)                                            | Listes      | no                | yes (sagas)  | yes         | n/a        | n/a     | n/a             | yes (characters)               | yes | yes  |
+| Character sheet                                                 | Fiches      | n/a               | yes (Bit)    | yes (Luffy) | yes        | n/a     | n/a             | yes (none, ch. 50, up to date) | yes | yes  |
+| Character sub-pages (relations, appearances)                    | Fiches      | no                | yes          | yes         | n/a        | n/a     | n/a             | no                             | yes | yes  |
+| Devil fruit sheet                                               | Fiches      | n/a               | yes          | yes         | yes        | n/a     | n/a             | no                             | yes | yes  |
+| Crew sheet                                                      | Fiches      | n/a               | n/a          | yes         | n/a        | n/a     | n/a             | no                             | yes | yes  |
+| Location, organisation, ship, weapon, event, document, platform | Fiches      | n/a               | yes          | n/a         | yes        | n/a     | n/a             | no                             | yes | yes  |
+| Arc, saga, volume                                               | Histoire    | n/a               | yes          | n/a         | n/a        | n/a     | n/a             | no                             | yes | yes  |
+| Chapter, episode                                                | Histoire    | n/a               | yes          | n/a         | n/a        | n/a     | n/a             | no                             | yes | yes  |
+| SBS, databook card                                              | Histoire    | n/a               | yes          | n/a         | n/a        | n/a     | n/a             | no                             | yes | yes  |
+| Chronology (manga, anime)                                       | Histoire    | n/a               | yes (ch. 50) | yes         | n/a        | n/a     | n/a             | yes                            | yes | yes  |
+| Closed page: past the position, or not placed in the story yet  | Fiches      | n/a               | n/a          | n/a         | n/a        | n/a     | n/a             | yes                            | yes | yes  |
+| Search results                                                  | Recherche   | yes (empty query) | no           | yes         | n/a        | n/a     | yes (no result) | no                             | yes | yes  |
+| Not found (type, entity)                                        | Recherche   | n/a               | n/a          | n/a         | n/a        | n/a     | yes             | n/a                            | yes | yes  |
 
 Why « n/a »:
 
