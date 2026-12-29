@@ -42,8 +42,7 @@ budgets, backups, the values the kit marks `LOCAL`, dated gaps):
 - **Pull requests.** Open as a draft: CI runs when it is marked ready,
   and again at every push after. Reviewers are in `.claude/agents/`.
   The dashboard's `via-dashboard` pull requests merge by their own path
-  (the moderation queue; `auto-merge-dashboard.yml` enables nothing today,
-  `docs/GITHUB_INTEGRATION.md`), not by a thread.
+  (the moderation queue, `docs/GITHUB_INTEGRATION.md`), not by a thread.
 - Marketing lives in 7IBO/marketing.
 
 ## Project mission
@@ -144,8 +143,9 @@ If any task touches a specialized area, also read the relevant deep-dive doc:
 - **UI primitives**: Base UI (https://base-ui.com)
 - **Styling**: Tailwind CSS v4 (CSS-first config with `@theme`)
 - **Validation**: Zod
-- **Forms**: React Hook Form + `@hookform/resolvers/zod`
-- **State (server)**: TanStack Query (bundled with TanStack Start)
+- **Forms and server state**: no library. The dashboard's generated form
+  keeps its own React state and validates with the generated Zod schemas;
+  pages read the API through its `useApiResource` hook (ADR-145)
 - **Database (build artifact)**: SQLite via `bun:sqlite` for the
   write-side (build pipeline); `node:sqlite` read-side under Node, for
   the public site (ADR-141, replacing ADR-012's `better-sqlite3`)

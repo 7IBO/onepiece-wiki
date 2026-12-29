@@ -15,7 +15,33 @@ this file is the current status + the open threads.
 > consciemment, pas à les interdire. Casser + migrer le corpus d'un
 > coup est le mode normal.
 
-**Last updated**: 2026-12-29 (les dernières fuites de titres)
+**Last updated**: 2026-12-29 (actions GitHub épinglées)
+
+## 2026-12-29 : l'installation figée sur Vercel
+
+- Les deux projets Vercel installent avec le Bun du dépôt (1.3.6) et le
+  lockfile tel quel (`DEPLOYMENT.md`, §1). Bun passera à la 1.5.1 à sa
+  sortie : la 1.5.0 attend un correctif.
+- `@base-ui-components/react`, renommé par ses auteurs, est retiré ; la
+  case à cocher vient de `@base-ui/react`, comme le reste. `nitro`, en
+  bêta, est en version exacte.
+
+## 2026-12-29 : des actions GitHub épinglées
+
+- Chaque workflow désigne ses actions par commit, sa version à côté : six
+  d'entre eux écrivent dans le dépôt.
+- `auto-merge-dashboard.yml` est retiré : il n'activait plus rien depuis
+  l'ADR-016 et gardait un droit d'écriture. Les PR du dashboard passent
+  par la file de modération (`GITHUB_INTEGRATION.md`).
+
+## 2026-12-29 : des consignes périmées retirées
+
+- La skill du dashboard donnait des consignes de déploiement qui avaient
+  déjà cassé la construction ; elle dit maintenant ce que fait Vercel.
+- React Hook Form et TanStack Query ne sont plus imposés : le dépôt
+  n'installe ni l'un ni l'autre (ADR-145).
+- Le fil « `apps/web` n'est déployé nulle part » est clos : le site est
+  en production sous Next.js depuis l'ADR-141.
 
 ## 2026-12-29 : les dernières fuites de titres
 
@@ -2133,47 +2159,6 @@ exists: `bun run migrate:all` (+ `--dry-run`/`--check`) with a committed
 allowed-relations in INVENTORY only.
 
 ## Open / blocked threads: resume here
-
-### 0. `apps/web` n'est déployé nulle part : DÉCISION MAINTENEUR REQUISE
-
-Le wiki public **n'est en ligne sur aucun domaine**. `vercel.json`
-construit le _dashboard_ (`apps/dashboard/.output`) ; rien ne construit
-`apps/web`. Conséquence directe sur le brief : les chantiers UI (§5.1)
-et SEO (§5.4 / priorité 4) ne valent rien tant que ça dure : on ne peut
-pas acquérir de visiteurs Google sur un site qui n'existe pas.
-
-Ce n'est pas un oubli de configuration, c'est un choix d'exécution que
-la pile impose et que je n'ai pas tranché seul (règle CLAUDE.md « ask
-before refactoring » + « deploy config jamais mergée à l'aveugle »,
-leçon #23) :
-
-`apps/web/server/db.ts` lit l'artefact via **`bun:sqlite`**, un builtin
-du runtime Bun sans équivalent npm. `vite.config.ts` le déclare externe
-et note explicitement que le serveur de production doit tourner sous
-Bun. Or **Vercel exécute du Node**. Et la dépendance n'est pas locale à
-`apps/web` : `packages/sdk/src/open.ts` et
-`packages/db-builder/src/writer.ts` importent le même builtin.
-
-Deux issues réelles :
-
-- **A : héberger sous Bun** (Fly.io, Railway, un conteneur). Zéro
-  changement de code : `bun run start` exécute déjà `.output/server/
-  index.mjs`, le preset nitro `node-server` est le défaut hors Vercel.
-  Coût : une plateforme de plus à opérer, et on quitte Vercel pour le
-  wiki alors que le dashboard y reste.
-- **B : rester sur Vercel** et introduire une couche d'accès SQLite
-  choisie au runtime (`bun:sqlite` en dev sous Bun, `better-sqlite3`
-  sous Node) : ce qu'ADR-012 avait explicitement anticipé (« read-side
-  under Node if/when a serverless target requires it »). Coût : la
-  couche touche `apps/web` ET `packages/sdk`, et l'artefact `.db` doit
-  être embarqué dans la fonction selon le motif ADR-019. Ça mérite son
-  ADR.
-
-Ma recommandation : **B**, parce que garder une seule plateforme vaut
-la couche d'abstraction, que l'ADR-012 la prévoit déjà, et que le
-motif d'embarquement de l'artefact est éprouvé sur le dashboard. Mais
-c'est un arbitrage d'infrastructure : dis-moi lequel et j'écris l'ADR
-et le code. Rien ne part sur `main` avant.
 
 ### 1. Production dashboard `/api/*` 404: ROOT CAUSE FOUND + FIXED (code)
 

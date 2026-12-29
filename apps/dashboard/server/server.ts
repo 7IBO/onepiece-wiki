@@ -77,6 +77,7 @@ import { fileURLToPath } from 'node:url';
 import { promoteAndMergePR, rejectAndCleanupPR } from './admin-promote.ts';
 import { buildAuditRow, sourceIdDisplay } from './audit.ts';
 import { type DashboardSession, readDashboardSession } from './auth.ts';
+import { MAX_BODY_BYTES, withBoundedBody } from './body-limit.ts';
 import { completenessExpectation, computeCompleteness } from './completeness.ts';
 import { dashboardDataSource } from './data-source.ts';
 import { classifyDataPath, diffEntityFile, diffTranslationFile } from './diff.ts';
@@ -200,13 +201,6 @@ function forbidden(message: string): Response {
 function tooManyRequests(message: string): Response {
   return json({ error: message }, 429);
 }
-function payloadTooLarge(message: string): Response {
-  return json({ error: message }, 413);
-}
-
-// Largest JSON body accepted on a write. Entity payloads are small;
-// image bytes go straight to R2 via presigned PUT, never through here.
-const MAX_BODY_BYTES = 1_000_000;
 
 /**
  * Same-origin check for state-changing requests. The request's own
@@ -2309,7 +2303,8 @@ async function handleAdminReject(
  * is gated on `import.meta.main` so the file stays usable as a
  * standalone process for debug scripts.
  */
-export async function handleApiRequest(req: Request): Promise<Response> {
+export async function handleApiRequest(incoming: Request): Promise<Response> {
+  let req = incoming;
   const url = new URL(req.url);
   const path = url.pathname.replace(/\/+$/, '') || '/';
   const session = readDashboardSession(req);
@@ -2322,19 +2317,15 @@ export async function handleApiRequest(req: Request): Promise<Response> {
   // fail-safe (don't let unset XFF disable the limiter).
   const ip = clientIp(req, '0.0.0.0');
 
-  // ── CSRF + payload guards for state-changing requests ──
+  // ── CSRF guard for state-changing requests ──
   // Cookie auth + SameSite=Lax alone is not sufficient: reject
   // cross-site writes when the browser sends an Origin that isn't ours.
   // A missing Origin (non-browser clients) falls through to the
-  // session/rate-limit guards below. Also cap the request body size.
+  // session/rate-limit guards below.
   if (req.method !== 'GET' && req.method !== 'HEAD') {
     const origin = req.headers.get('origin');
     if (origin !== null && !isAllowedOrigin(origin, url)) {
       return forbidden('Cross-site request blocked.');
-    }
-    const declaredLength = Number(req.headers.get('content-length') ?? '0');
-    if (Number.isFinite(declaredLength) && declaredLength > MAX_BODY_BYTES) {
-      return payloadTooLarge(`Request body exceeds ${MAX_BODY_BYTES} bytes.`);
     }
   }
 
@@ -2348,6 +2339,16 @@ export async function handleApiRequest(req: Request): Promise<Response> {
     if (req.method !== 'GET') {
       return forbidden('Forbidden.');
     }
+  }
+
+  // Only then is a body read, and never more than the limit.
+  if (req.method !== 'GET' && req.method !== 'HEAD') {
+    const bounded = await withBoundedBody(req, MAX_BODY_BYTES);
+    if (bounded === 'too-large') {
+      return json({ error: `Request body exceeds ${MAX_BODY_BYTES} bytes.` }, 413);
+    }
+    if (bounded === 'incomplete') return badRequest('Request body incomplete.');
+    req = bounded;
   }
 
   /**

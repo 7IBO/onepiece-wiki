@@ -13,33 +13,28 @@ vérifier que sur la plateforme.
 
 ## 1. État actuel
 
-| Application      | Déployée ? | Runtime | Notes                                             |
-| ---------------- | ---------- | ------- | ------------------------------------------------- |
-| `apps/dashboard` | oui        | Node    | seule cible du `vercel.json` racine               |
-| `apps/web`       | oui        | Node    | projet `one-piece-wiki-v4-web`, Next.js (ADR-141) |
+| Application      | Déployée ? | Runtime | Notes                                                |
+| ---------------- | ---------- | ------- | ---------------------------------------------------- |
+| `apps/dashboard` | oui        | Node    | projet `one-piece-wiki-v4-dashboard`, TanStack Start |
+| `apps/web`       | oui        | Node    | projet `one-piece-wiki-v4-web`, Next.js (ADR-141)    |
 
-`vercel.json` à la racine :
+Chaque application a son projet Vercel, dont la racine est son dossier :
+le site lit `apps/web/vercel.json`, le dashboard `apps/dashboard/vercel.json`,
+qui ne fixe que l'installation et laisse le reste aux réglages du projet.
+Le `vercel.json` de la racine du dépôt n'est lu par aucun des deux.
 
-```json
-{
-  "buildCommand": "bun install && bun run -F @onepiece-wiki/dashboard build",
-  "outputDirectory": "apps/dashboard/.output"
-}
-```
-
-Un projet Vercel ne construit qu'une application. Mettre le wiki en ligne
-demande donc **un second projet Vercel** sur le même dépôt.
-
-**C'est le premier goulot d'étranglement du projet.** Le design, la
-recherche, le SEO et l'acquisition ne valent rien tant que le site n'est
-accessible à personne (cf. `VISION.md` §1).
+Les deux installent avec la version de Bun du dépôt et sans toucher au
+lockfile (`bunx bun@<version> install --frozen-lockfile`) : Vercel ignore
+`packageManager` et prend sinon son propre Bun. La version se change au
+même moment dans `package.json` (`@types/bun` compris), `ci.yml` et ces
+deux fichiers. Elle ne
+vaut que pour l'installation : la construction garde le Bun de Vercel.
 
 ## 2. Le runtime : Node, depuis Next.js
 
 Depuis ADR-141 (26/12), le site est une application Next.js : Next se
 construit et se sert sous Node, et `apps/web/vercel.json` ne déclare plus
-`bunVersion` ; le `vercel.json` de la racine, celui du dashboard, n'en
-déclare pas non plus : les deux applications tournent sous Node. La base se lit avec
+`bunVersion` : les deux applications tournent sous Node. La base se lit avec
 `node:sqlite`, sans option depuis Node 22.13, sans dépendance native ;
 le projet Vercel tourne en Node 24.x, épinglé dans le code par
 `engines.node` de `apps/web/package.json` (un réglage du tableau de bord
@@ -216,8 +211,9 @@ part entière, à consigner en ADR.
 
 Tranché le 13/12, Thibault peut le rouvrir :
 
-- les deux `vercel.json` déclarent `"fluid": true` : Fluid compute
-  facture le CPU actif et partage une instance entre requêtes ;
+- `apps/web/vercel.json` déclare `"fluid": true` : Fluid compute
+  facture le CPU actif et partage une instance entre requêtes. Le
+  dashboard suit le réglage de son projet, éteint au 29/12 ;
 - les fonctions restent à `iad1`, et il n'y a pas de pool de connexions
   à borner : aucune base de données n'est derrière. Le site lit le
   SQLite embarqué dans son bundle (une seule ouverture en lecture par

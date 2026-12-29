@@ -151,7 +151,7 @@ storage layer splits in two:
 
 Mechanism:
 
-- `apps/dashboard/api/r2.ts` `presignUpload()` writes to `pending/`
+- `apps/dashboard/server/r2.ts` `presignUpload()` writes to `pending/`
   (was `images/` before). Object key shape is unchanged.
 - New `presignRead(key, ttlSec=60)` returns a short-lived signed
   GET URL; the dashboard renders staged images via
@@ -162,7 +162,7 @@ Mechanism:
 - **Promotion is dashboard-driven, not workflow-driven** (see ADR-015
   "Promotion path — revised"). The admin clicks Approve in the
   queue UI (Phase 7.3) → `POST /api/admin/promote { prNumber }` →
-  `apps/dashboard/api/admin-promote.ts` runs the full sequence in
+  `apps/dashboard/server/admin-promote.ts` runs the full sequence in
   one transaction:
   1. Read PR + every changed image entity file from the PR head.
   2. Collect all `staging://pending/<key>` references.
