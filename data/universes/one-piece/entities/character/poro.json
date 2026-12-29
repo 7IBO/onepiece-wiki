@@ -9,13 +9,13 @@
       {
         "value_key": "character.poro.name.common",
         "name_type": "common",
-        "since": "manga-chapter:19"
+        "since": "manga-chapter:226"
       }
     ],
     "status": [
       {
         "value": "alive",
-        "since": "manga-chapter:19"
+        "since": "manga-chapter:226"
       }
     ],
     "birthday": {
@@ -27,7 +27,7 @@
       "type": "resides-in",
       "target": "location:orange-town",
       "qualifiers": {
-        "since": "manga-chapter:19"
+        "since": "manga-chapter:226"
       }
     }
   ]

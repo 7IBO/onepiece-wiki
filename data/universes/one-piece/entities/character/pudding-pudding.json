@@ -14,7 +14,8 @@
     ],
     "status": [
       {
-        "value": "dead"
+        "value": "dead",
+        "since": "manga-chapter:75"
       }
     ],
     "birthday": {

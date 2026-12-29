@@ -20,7 +20,13 @@
     ],
     "birthday": {
       "value": "09-29"
-    }
+    },
+    "epithet": [
+      {
+        "value_key": "character.drug-peclo.epithet.major-undertaker",
+        "since": "manga-chapter:860"
+      }
+    ]
   },
   "relations": []
 }

@@ -24,7 +24,8 @@
       "type": "member-of",
       "target": "crew:foxy-pirates",
       "qualifiers": {
-        "since": "manga-chapter:318"
+        "since": "manga-chapter:318",
+        "until": "manga-chapter:1115"
       }
     }
   ]

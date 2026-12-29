@@ -4787,7 +4787,7 @@
           "why": "Told as the mother of Ace."
         }
       ],
-      "death": "manga-chapter:551"
+      "death": "manga-chapter:550"
     },
     {
       "page": "Higuma",
@@ -4809,7 +4809,7 @@
           "why": "Told as the father of Doflamingo."
         }
       ],
-      "death": "manga-chapter:767"
+      "death": "manga-chapter:763"
     },
     {
       "page": "Thatch",
@@ -4864,8 +4864,8 @@
       "names": [
         {
           "text": "Ririka",
-          "since": "manga-chapter:4",
-          "why": "The mother of Rika is named."
+          "since": "manga-chapter:226",
+          "why": "The databook Blue names the character, dated at the last chapter it covers."
         }
       ]
     },
@@ -4874,8 +4874,8 @@
       "names": [
         {
           "text": "Rokkaku",
-          "since": "manga-chapter:4",
-          "why": "Helmeppo gives him an order."
+          "since": "manga-chapter:226",
+          "why": "The databook Blue names the character, dated at the last chapter it covers."
         }
       ],
       "without": [
@@ -4887,8 +4887,8 @@
       "names": [
         {
           "text": "Heppoko",
-          "since": "manga-chapter:2",
-          "why": "One of the three who find the barrel."
+          "since": "manga-chapter:226",
+          "why": "The databook Blue names the character, dated at the last chapter it covers."
         }
       ]
     },
@@ -4897,8 +4897,8 @@
       "names": [
         {
           "text": "Poppoko",
-          "since": "manga-chapter:2",
-          "why": "One of the three who find the barrel."
+          "since": "manga-chapter:226",
+          "why": "The databook Blue names the character, dated at the last chapter it covers."
         }
       ]
     },
@@ -4907,8 +4907,8 @@
       "names": [
         {
           "text": "Poro",
-          "since": "manga-chapter:19",
-          "why": "He decides to look for the mayor."
+          "since": "manga-chapter:226",
+          "why": "The databook Blue names the character, dated at the last chapter it covers."
         }
       ]
     },
@@ -4943,7 +4943,8 @@
           "since": "manga-chapter:75",
           "why": "The officer of the sunken ship is named."
         }
-      ]
+      ],
+      "death": "manga-chapter:75"
     },
     {
       "page": "Ipponmatsu",
@@ -5041,8 +5042,8 @@
       "names": [
         {
           "text": "Isa",
-          "since": "manga-chapter:256",
-          "why": "The mother of Aisa is named."
+          "since": "manga-chapter:646",
+          "why": "The databook Blue Deep names the character, dated at the end of the volume of its time."
         }
       ]
     },
@@ -5083,19 +5084,19 @@
       "names": [
         {
           "text": "Herb",
-          "since": "manga-chapter:287",
-          "why": "Mousse thanks her."
+          "since": "manga-chapter:646",
+          "why": "The databook Blue Deep names the character, dated at the end of the volume of its time."
         }
       ],
-      "death": "manga-chapter:287"
+      "death": "manga-chapter:646"
     },
     {
       "page": "Kibagaeru",
       "names": [
         {
           "text": "Kibagaeru",
-          "since": "manga-chapter:306",
-          "why": "The former captain is seen in the crew."
+          "since": "manga-chapter:646",
+          "why": "The databook Blue Deep names the character, dated at the end of the volume of its time."
         }
       ]
     },
@@ -5185,11 +5186,11 @@
       "names": [
         {
           "text": "Very Good",
-          "since": "manga-chapter:426",
-          "why": "Fights the Straw Hats."
+          "since": "manga-chapter:440",
+          "why": "The databook Yellow names the character, dated at the last chapter it covers."
         }
       ],
-      "fruit": "manga-chapter:426",
+      "fruit": "manga-chapter:440",
       "without": [
         "bounty"
       ]
@@ -5199,11 +5200,11 @@
       "names": [
         {
           "text": "Shu",
-          "since": "manga-chapter:426",
-          "why": "Fights the Straw Hats."
+          "since": "manga-chapter:440",
+          "why": "The databook Yellow names the character, dated at the last chapter it covers."
         }
       ],
-      "fruit": "manga-chapter:426",
+      "fruit": "manga-chapter:440",
       "without": [
         "bounty"
       ]
@@ -5213,11 +5214,11 @@
       "names": [
         {
           "text": "Sharinguru",
-          "since": "manga-chapter:428",
-          "why": "Attacks Franky."
+          "since": "manga-chapter:440",
+          "why": "The databook Yellow names the character, dated at the last chapter it covers."
         }
       ],
-      "fruit": "manga-chapter:428",
+      "fruit": "manga-chapter:440",
       "without": [
         "bounty"
       ]
@@ -5237,11 +5238,11 @@
       "names": [
         {
           "text": "Inuppe",
-          "since": "manga-chapter:451",
-          "why": "A penguin zombie saves Nami."
+          "since": "manga-chapter:470",
+          "why": "The summary of volume 48 names the character, dated at the last chapter of the volume."
         }
       ],
-      "death": "manga-chapter:451"
+      "death": "manga-chapter:470"
     },
     {
       "page": "Tararan",
@@ -5290,8 +5291,8 @@
       "names": [
         {
           "text": "Kairiken",
-          "since": "manga-chapter:499",
-          "why": "A bounty hunter looks for the mermaid."
+          "since": "manga-chapter:646",
+          "why": "The databook Blue Deep names the character, dated at the end of the volume of its time."
         }
       ]
     },
@@ -5300,8 +5301,8 @@
       "names": [
         {
           "text": "Minoruba",
-          "since": "manga-chapter:499",
-          "why": "A bounty hunter looks for the mermaid."
+          "since": "manga-chapter:646",
+          "why": "The databook Blue Deep names the character, dated at the end of the volume of its time."
         }
       ]
     },
@@ -5651,8 +5652,7 @@
           "since": "manga-chapter:808",
           "why": "She is named and introduced."
         }
-      ],
-      "fruit": "manga-chapter:808"
+      ]
     },
     {
       "page": "Sheepshead",
@@ -5693,7 +5693,8 @@
           "since": "manga-chapter:804",
           "why": "They name the dragon."
         }
-      ]
+      ],
+      "death": "manga-chapter:804"
     },
     {
       "page": "Sarie Nantokanette",
@@ -6229,7 +6230,8 @@
           "since": "manga-chapter:1165",
           "why": "He offers to team up with Newgate."
         }
-      ]
+      ],
+      "death": "manga-chapter:1179"
     },
     {
       "page": "Reuven",

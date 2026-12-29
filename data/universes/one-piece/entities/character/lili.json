@@ -29,7 +29,18 @@
       "type": "member-of",
       "target": "organization:world-government",
       "qualifiers": {
-        "since": "manga-chapter:1084"
+        "since": "manga-chapter:1084",
+        "until": "manga-chapter:1084",
+        "loyalty_status": "former_member"
+      }
+    },
+    {
+      "type": "member-of",
+      "target": "organization:first-twenty",
+      "qualifiers": {
+        "since": "manga-chapter:1084",
+        "until": "manga-chapter:1084",
+        "loyalty_status": "former_member"
       }
     }
   ]

@@ -9,13 +9,13 @@
       {
         "value_key": "character.isa.name.common",
         "name_type": "common",
-        "since": "manga-chapter:256"
+        "since": "manga-chapter:646"
       }
     ],
     "status": [
       {
         "value": "alive",
-        "since": "manga-chapter:256"
+        "since": "manga-chapter:646"
       }
     ]
   },

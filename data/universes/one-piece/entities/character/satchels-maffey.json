@@ -30,7 +30,9 @@
       "type": "member-of",
       "target": "organization:knights-of-god",
       "qualifiers": {
-        "since": "manga-chapter:1161"
+        "since": "manga-chapter:1161",
+        "until": "manga-chapter:1161",
+        "loyalty_status": "former_member"
       }
     }
   ]

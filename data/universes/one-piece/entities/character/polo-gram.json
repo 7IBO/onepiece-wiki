@@ -14,7 +14,12 @@
     ],
     "status": [
       {
-        "value": "dead"
+        "value": "alive",
+        "since": "manga-chapter:1165"
+      },
+      {
+        "value": "dead",
+        "since": "manga-chapter:1179"
       }
     ]
   },
@@ -23,8 +28,8 @@
       "type": "member-of",
       "target": "crew:whitebeard-pirates",
       "qualifiers": {
-        "since": "manga-chapter:1165",
-        "until": "manga-chapter:1165",
+        "since": "manga-chapter:1179",
+        "until": "manga-chapter:1179",
         "loyalty_status": "former_member"
       }
     },

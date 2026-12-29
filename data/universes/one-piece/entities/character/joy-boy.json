@@ -14,10 +14,6 @@
     ],
     "status": [
       {
-        "value": "alive",
-        "since": "manga-chapter:628"
-      },
-      {
         "value": "dead",
         "since": "manga-chapter:1115"
       }

@@ -9,13 +9,13 @@
       {
         "value_key": "character.herb.name.common",
         "name_type": "common",
-        "since": "manga-chapter:287"
+        "since": "manga-chapter:646"
       }
     ],
     "status": [
       {
         "value": "dead",
-        "since": "manga-chapter:287"
+        "since": "manga-chapter:646"
       }
     ]
   },

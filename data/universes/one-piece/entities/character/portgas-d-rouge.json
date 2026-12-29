@@ -14,12 +14,8 @@
     ],
     "status": [
       {
-        "value": "alive",
-        "since": "manga-chapter:550"
-      },
-      {
         "value": "dead",
-        "since": "manga-chapter:551"
+        "since": "manga-chapter:550"
       }
     ],
     "birthday": {

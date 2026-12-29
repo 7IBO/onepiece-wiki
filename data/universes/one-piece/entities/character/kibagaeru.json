@@ -9,13 +9,13 @@
       {
         "value_key": "character.kibagaeru.name.common",
         "name_type": "common",
-        "since": "manga-chapter:306"
+        "since": "manga-chapter:646"
       }
     ],
     "status": [
       {
         "value": "alive",
-        "since": "manga-chapter:306"
+        "since": "manga-chapter:646"
       }
     ]
   },
@@ -24,15 +24,16 @@
       "type": "member-of",
       "target": "crew:foxy-pirates",
       "qualifiers": {
-        "since": "manga-chapter:306"
+        "since": "manga-chapter:646",
+        "until": "manga-chapter:1115"
       }
     },
     {
       "type": "member-of",
       "target": "crew:fanged-toad-pirates",
       "qualifiers": {
-        "since": "manga-chapter:306",
-        "until": "manga-chapter:306",
+        "since": "manga-chapter:646",
+        "until": "manga-chapter:646",
         "loyalty_status": "former_member"
       }
     }

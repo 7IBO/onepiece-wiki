@@ -9,13 +9,13 @@
       {
         "value_key": "character.inuppe.name.common",
         "name_type": "common",
-        "since": "manga-chapter:451"
+        "since": "manga-chapter:470"
       }
     ],
     "status": [
       {
         "value": "dead",
-        "since": "manga-chapter:451"
+        "since": "manga-chapter:470"
       }
     ],
     "birthday": {
@@ -27,7 +27,7 @@
       "type": "member-of",
       "target": "crew:thriller-bark-pirates",
       "qualifiers": {
-        "since": "manga-chapter:455",
+        "since": "manga-chapter:470",
         "until": "manga-chapter:483"
       }
     }

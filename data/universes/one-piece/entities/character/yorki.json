@@ -32,7 +32,9 @@
       "type": "member-of",
       "target": "crew:rumbar-pirates",
       "qualifiers": {
-        "since": "manga-chapter:486"
+        "since": "manga-chapter:486",
+        "until": "manga-chapter:486",
+        "loyalty_status": "former_member"
       }
     }
   ]

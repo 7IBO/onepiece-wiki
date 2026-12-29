@@ -21,6 +21,8 @@ this file is the current status + the open threads.
 
 - Edward Weevil, Kuina, Portgas D. Rouge, Thatch, Homing, Joy Boy, Higuma,
   Rika, Nezumi, les Numbers : même méthode. Le wiki compte 1 037 personnages.
+- Un nom que seul un databook donne (Shu, Ririka, Inuppe…) attend le dernier
+  chapitre que ce livre couvre.
 - Le fruit de Joy Boy et les primes du Cross Guild sont laissés de côté : la
   copie ne dit pas quel chapitre les donne.
 - Kaku du pays des Wa attend : son adresse est celle de Kaku du CP9.

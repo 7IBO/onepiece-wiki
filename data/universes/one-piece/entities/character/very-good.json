@@ -9,13 +9,13 @@
       {
         "value_key": "character.very-good.name.common",
         "name_type": "common",
-        "since": "manga-chapter:426"
+        "since": "manga-chapter:440"
       }
     ],
     "status": [
       {
         "value": "alive",
-        "since": "manga-chapter:426"
+        "since": "manga-chapter:440"
       }
     ],
     "birthday": {
@@ -27,14 +27,14 @@
       "type": "ate-fruit",
       "target": "devil-fruit:beri-beri-no-mi",
       "qualifiers": {
-        "since": "manga-chapter:426"
+        "since": "manga-chapter:440"
       }
     },
     {
       "type": "member-of",
       "target": "organization:marines",
       "qualifiers": {
-        "since": "manga-chapter:426"
+        "since": "manga-chapter:440"
       }
     }
   ]
