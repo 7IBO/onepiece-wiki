@@ -1,5 +1,6 @@
 import type { Metadata } from 'next';
 import type { ReactElement } from 'react';
+import { Hero } from '../../components/wiki/Hero';
 import { CONTACT, legalNotice } from '../../lib/legal';
 import { readReader } from '../../lib/reader';
 import { canonicalUrl, pageMetadata } from '../../lib/seo';
@@ -35,10 +36,9 @@ export default async function LegalPage(): Promise<ReactElement> {
   const notice = legalNotice(locale);
   return (
     <>
-      <header className='ahead'>
-        <h1 className='h1'>{notice.title}</h1>
-        <p className='lead ttl'>{notice.lead}</p>
-      </header>
+      <Hero hue={232} title={notice.title}>
+        <p className='lead'>{notice.lead}</p>
+      </Hero>
       {notice.sections.map((section) => (
         <section key={section.title} className='sec'>
           <h2 className='h2'>{section.title}</h2>

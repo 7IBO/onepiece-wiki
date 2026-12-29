@@ -2,10 +2,14 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import type { ReactElement } from 'react';
 import { buildHomeView, type ProgressPickerView } from '../../server/views';
+import { Hero } from '../components/wiki/Hero';
 import { HomeActions } from '../components/wiki/HomeActions';
 import { Row, RowList, Section } from '../components/wiki/Rows';
+import { SectionTiles } from '../components/wiki/SectionTiles';
 import { arcAt } from '../lib/arcs';
-import { formatCount, type Locale, t, tf } from '../lib/chrome';
+import { type Locale, t, tf } from '../lib/chrome';
+import { featuredSections } from '../lib/featured';
+import { hueStyle } from '../lib/hue';
 import { buildNav, progressPicker } from '../lib/nav';
 import { type Axis, leadingAxis } from '../lib/position';
 import { readReader } from '../lib/reader';
@@ -86,6 +90,26 @@ function Road({ picker, axis, at, last, locale }: {
   );
 }
 
+type Step = {
+  readonly id: string;
+  readonly href: string;
+  readonly name: string;
+  readonly spans: readonly string[];
+};
+
+/** The first arcs of the story, whose names tell a newcomer nothing they would mind knowing. */
+const BEGINS = 4;
+
+function firstArcs(picker: ProgressPickerView, locale: Locale): readonly Step[] {
+  return picker.sagas.flatMap((saga) => saga.arcs).slice(0, BEGINS).map((arc) => {
+    const spans: string[] = [];
+    const { manga, anime } = arc.range;
+    if (manga !== null) spans.push(tf(locale, 'spanChapters', { from: manga[0], to: manga[1] }));
+    if (anime !== null) spans.push(tf(locale, 'spanEpisodes', { from: anime[0], to: anime[1] }));
+    return { id: arc.id, href: `/arcs/${arc.id.replace(/^[^:]+:/, '')}`, name: arc.name, spans };
+  });
+}
+
 export default async function HomePage(): Promise<ReactElement> {
   const reader = await readReader();
   const { locale } = reader;
@@ -97,33 +121,29 @@ export default async function HomePage(): Promise<ReactElement> {
   const axis = leadingAxis(reader.cursor);
   const at = axis === null ? null : reader.cursor[axis];
   const arc = axis === null || at === null ? null : arcAt(picker, axis, at);
-  const tiles = nav.filter((group) => group.id !== 'wiki');
+  const begins = reader.positioned ? [] : firstArcs(picker, locale);
   return (
     <>
-      <section className='hero'>
-        {axis === null || at === null
-          ? (
-            <>
-              <h1 className='h1 xl'>{t(locale, 'homeTitle')}</h1>
-              <p className='lead'>{t(locale, 'homeLead')}</p>
-            </>
-          )
-          : (
-            <>
-              <h1 className='h1 xl'>
-                {tf(locale, axis === 'manga' ? 'homeAtChapter' : 'homeAtEpisode', { n: at })}
-              </h1>
-              <p className='lead'>
-                {arc === null ? null : <>{tf(locale, 'homeArc', { arc: arc.name })}{' '}</>}
-                {t(locale, 'homeStops')}
-              </p>
-            </>
-          )}
+      <Hero
+        hue={232}
+        large='冒険'
+        title={axis === null || at === null
+          ? t(locale, 'homeTitle')
+          : arc === null
+          ? tf(locale, axis === 'manga' ? 'homeAtChapter' : 'homeAtEpisode', { n: at })
+          : tf(locale, axis === 'manga' ? 'homeInArcChapter' : 'homeInArcEpisode', {
+            arc: arc.name,
+            n: at,
+          })}
+      >
+        <p className='lead'>
+          {t(locale, axis === null || at === null ? 'homeLead' : 'homeStops')}
+        </p>
         <HomeActions locale={locale} cursor={reader.cursor} extent={reader.extent} axis={axis} />
         {axis === null || at === null
           ? null
           : <Road picker={picker} axis={axis} at={at} last={reader.extent[axis]} locale={locale} />}
-      </section>
+      </Hero>
 
       {home.crossed.length === 0 ? null : (
         <Section title={t(locale, 'homeCrossed')}>
@@ -143,11 +163,11 @@ export default async function HomePage(): Promise<ReactElement> {
         </Section>
       )}
 
-      {home.releases.length === 0 ? null : (
+      {!reader.positioned || home.releases.length === 0 ? null : (
         <Section
           title={t(locale, 'homeReleases')}
           aside={home.releases.some((item) => item.title === null)
-            ? <p>{t(locale, reader.positioned ? 'homeTitlesPast' : 'homeTitlesHidden')}</p>
+            ? <p>{t(locale, 'homeTitlesPast')}</p>
             : undefined}
         >
           <RowList>
@@ -172,22 +192,25 @@ export default async function HomePage(): Promise<ReactElement> {
         </Section>
       )}
 
-      {tiles.map((group) => (
-        <Section key={group.label} title={group.label}>
-          <div className='tiles'>
-            {group.items.filter((item) => item.count !== null).map((item) => (
-              <Link key={item.href} className='tile' href={item.href}>
-                <span className='t'>{item.label}</span>
-                <span className='d'>
-                  {item.count === 1
-                    ? t(locale, 'page')
-                    : tf(locale, 'pages', { n: formatCount(locale, item.count ?? 0) })}
-                </span>
+      <Section title={t(locale, 'homeBrowse')}>
+        <SectionTiles sections={featuredSections(nav)} locale={locale} />
+      </Section>
+
+      {reader.positioned || begins.length === 0 ? null : (
+        <Section
+          title={t(locale, 'homeBegins')}
+          aside={<Link href='/chronology'>{t(locale, 'homeSeeStory')}</Link>}
+        >
+          <div className='steps hue' style={hueStyle(232)}>
+            {begins.map((step) => (
+              <Link key={step.id} href={step.href}>
+                <b>{step.name}</b>
+                {step.spans.map((span) => <span key={span}>{span}</span>)}
               </Link>
             ))}
           </div>
         </Section>
-      ))}
+      )}
     </>
   );
 }

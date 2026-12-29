@@ -74,7 +74,7 @@ publication, a spend, a bulk deletion), still waits.
   `bun test`, `bun run format`, `bun run validate`; build:
   `bun run -F @onepiece-wiki/dashboard build`. The `toolchain` skill
   gives the full sequence before a push.
-- **Interface**: tokens in `apps/web/src/app/globals.css` (`@theme`), the
+- **Interface**: tokens in `apps/web/src/app/tokens.css` (`@theme`), the
   public site in `docs/WEB_APP.md`, taste and rejected directions in
   `docs/VISION.md`. UI in French and English (`web_locale` cookie); slugs
   and URLs in English.

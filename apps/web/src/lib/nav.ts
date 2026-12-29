@@ -1,5 +1,5 @@
 /**
- * What the header and the rail need on every page: the wiki's sections
+ * What the header, the menu and the footer need on every page: the wiki's sections
  * with their counts at the reader's position, and the position named
  * the way a reader says it (« Ch. 1043, Wano »).
  */

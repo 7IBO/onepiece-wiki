@@ -20,21 +20,23 @@ export async function generateMetadata(): Promise<Metadata> {
 }
 
 export const viewport: Viewport = {
-  themeColor: '#0e0e0f',
-  colorScheme: 'dark',
+  themeColor: '#ffffff',
+  colorScheme: 'light',
 };
 
 export default async function RootLayout(
   { children }: { readonly children: ReactNode; },
 ): Promise<ReactElement> {
   keepAlive();
-  // The Latin face is on every page; the Latin Extended one loads only
-  // where a rōmaji macron needs it.
-  preload('/fonts/InstrumentSans-latin.woff2', {
-    as: 'font',
-    type: 'font/woff2',
-    crossOrigin: 'anonymous',
-  });
+  // The two Latin faces are on every page; the Latin Extended ones load
+  // only where a rōmaji macron needs them.
+  for (const face of ['Gabarito', 'Figtree']) {
+    preload(`/fonts/${face}-latin.woff2`, {
+      as: 'font',
+      type: 'font/woff2',
+      crossOrigin: 'anonymous',
+    });
+  }
   const reader = await readReader();
   const [nav, position] = await Promise.all([buildNav(reader), positionLabel(reader)]);
   return (

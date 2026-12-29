@@ -8997,6 +8997,47 @@ the workflow stops when it finds one. Queue items carry the names behind
 a translated value (`DATA_MODEL.md`). `fandom-sync.yml`, which only
 counted the pages behind, is removed. The schedule is a separate step.
 
+## ADR-149: A light site, one hue per page, and its sections in the header
+
+**Date**: 2026-12-29 (settled by Claude on the direction Thibault liked,
+he can reopen it)
+
+**Context**: Thibault found the site of ADR-141 « fade », « couleur
+neutre et "vide" », and asked for a « wiki moderne mais pas sombre et
+accueillant », with « couleurs adaptés a chaque page ». Three illustrated
+directions were refused (« bcp trop bizarre »); a plain light one, on
+Luffy's page, was liked (« page luffy en tout cas est très bien »). Most
+pages have no image, and the import to come adds thousands of them.
+
+**Options**:
+
+- A: keep the dark theme and add images to it.
+- B: a light theme with one accent for the whole site.
+- C: a light theme where each page has its hue, at a fixed lightness and
+  strength.
+
+**Choice**: C. White page, ink text; a band, the cards and the box take
+the page's hue. A person, a crew or an organization draws its hue from
+its slug, among nine; any other page takes its type's. Yellow stays the
+reader's position, the main action and a bounty.
+
+**Rationale**: A keeps what he calls empty wherever an image is missing,
+which is most pages. B leaves a grid of a hundred cards in one colour. In
+C a card without an image is a full tile with the Japanese name drawn
+large, so the grid holds before the images come. Fixing the lightness
+keeps ink readable on every hue, and a test checks it on the whole wheel.
+The hue comes from the address, never from the data: it says nothing the
+reader has not reached.
+
+**Consequences**: replaces the look of ADR-141 (dark theme, Instrument
+Sans, « no colour per entity »), not its architecture. The rail is gone:
+five sections in the header, all of them in the menu and the footer, at
+every width.
+Titles are in Gabarito, text in Figtree (SIL OFL). Lists of the story's
+pages can be sorted by presence, arrival or name; presence counts the
+chapters up to the reader's position, never the whole story, and is not
+offered to a reader without one.
+
 ## Template for new entries
 
 ```

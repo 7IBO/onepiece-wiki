@@ -48,7 +48,7 @@ export default async function SearchPage({ searchParams }: Props): Promise<React
   const view = q === '' ? null : await buildSearchView(q, locale, reader.gate);
   return (
     <>
-      <header className='ahead'>
+      <header className='ahead plain'>
         <h1 className='h1'>{t(locale, 'searchTitle')}</h1>
       </header>
       <div className='bar'>

@@ -7,9 +7,12 @@
 import type { Metadata } from 'next';
 import type { ReactElement } from 'react';
 import type { SourceItemView } from '../../../server/views';
+import { Card, CardGrid } from '../../components/wiki/Cards';
+import { Hero } from '../../components/wiki/Hero';
 import { Nums, Row, RowList, Section } from '../../components/wiki/Rows';
 import { ValueDetail, type ValueRecord } from '../../components/wiki/ValueDetail';
 import type { Locale } from '../../lib/chrome';
+import { hueStyle, SPREAD } from '../../lib/hue';
 import { readReader } from '../../lib/reader';
 
 const TITLE = 'Design system';
@@ -22,30 +25,29 @@ export const metadata: Metadata = {
 
 const COLOURS = [
   ['bg', 'page'],
-  ['bg-2', 'box, tiles'],
-  ['bg-3', 'field, thumbnail'],
+  ['bg-2', 'field, quiet button'],
+  ['bg-3', 'thumbnail'],
   ['hover', 'under the pointer'],
   ['active', 'current item'],
   ['line', 'between rows'],
   ['line-2', 'edge of a control'],
-  ['fg', 'text'],
+  ['fg', 'text, on white and on every hue'],
   ['fg-2', 'second line'],
   ['fg-3', 'labels, notes'],
-  ['straw', 'the reader’s position'],
-  ['blue', 'keyboard focus'],
+  ['sun', 'position, main action'],
+  ['sun-2', 'bounty, hovered card'],
+  ['link', 'link, keyboard focus'],
   ['amber', 'flagged value'],
   ['red', 'error'],
-  ['paper', 'wanted poster'],
-  ['ink', 'text on a poster'],
 ] as const;
 
 const TYPE = [
-  ['h1', '40 / 32'],
+  ['h1', '64 / 42'],
   ['ttl', '20'],
-  ['h2', '22 / 20'],
-  ['h3', '17'],
-  ['lead', '17 / 16'],
-  ['note', '14'],
+  ['h2', '30 / 27'],
+  ['h3', '20'],
+  ['lead', '20 / 18'],
+  ['note', '15'],
 ] as const;
 
 const chapter = (n: number): SourceItemView['chip'] => ({
@@ -98,12 +100,11 @@ export default async function DesignPage(): Promise<ReactElement> {
   } as SourceItemView));
   return (
     <div lang='en'>
-      <header className='ahead'>
-        <h1 className='h1'>{TITLE}</h1>
-        <p className='lead ttl'>
+      <Hero hue={232} title={TITLE} large='航海'>
+        <p className='lead'>
           The site’s colours, type and main components, at the size readers see them.
         </p>
-      </header>
+      </Hero>
       <Section title='Colour'>
         <div className='grid grid-cols-2 gap-4 sm:grid-cols-4'>
           {COLOURS.map(([name, use]) => (
@@ -114,6 +115,44 @@ export default async function DesignPage(): Promise<ReactElement> {
             </div>
           ))}
         </div>
+      </Section>
+      <Section title='Hues'>
+        <div className='grid grid-cols-3 gap-4 sm:grid-cols-9'>
+          {SPREAD.map((hue) => (
+            <div key={hue} className='hue' style={hueStyle(hue)}>
+              <div className='swatch' style={{ background: 'var(--hero)' }} />
+              <div className='swatch' style={{ background: 'var(--soft)' }} />
+              <p className='note'>{hue}</p>
+            </div>
+          ))}
+        </div>
+      </Section>
+      <Section title='Cards'>
+        <CardGrid>
+          <Card
+            href='/characters/nami'
+            type='character'
+            slug='nami'
+            name='Nami'
+            detail='Navigator'
+            native='ナミ'
+          />
+          <Card
+            href='/characters/nico-robin'
+            type='character'
+            slug='nico-robin'
+            name='Nico Robin'
+            detail='Archaeologist'
+            native='ニコ・ロビン'
+          />
+          <Card
+            href='/locations/syrup-village'
+            type='location'
+            slug='syrup-village'
+            name='Syrup Village'
+            native={null}
+          />
+        </CardGrid>
       </Section>
       <Section title='Type'>
         <div className='grid gap-6'>

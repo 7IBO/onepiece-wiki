@@ -15,7 +15,17 @@ this file is the current status + the open threads.
 > consciemment, pas à les interdire. Casser + migrer le corpus d'un
 > coup est le mode normal.
 
-**Last updated**: 2026-12-29 (le suivi de Fandom écrit, à la main)
+**Last updated**: 2026-12-29 (le site public en clair)
+
+## 2026-12-29 : le site public en clair
+
+- Nouvelle direction (ADR-149) : fond blanc, une couleur par
+  page, sections dans l'en-tête, cartes pleines quand il n'y a pas
+  d'image, listes triées par présence, arrivée ou nom.
+- Ensuite, dans l'ordre du plan
+  (https://claude.ai/artifact/QifraRHQvzKwKGGDA1JeUr) : les images avec
+  leurs crédits et leur retrait, les pages d'histoire, puis
+  l'atelier.
 
 ## 2026-12-29 : le suivi de Fandom écrit, à la main
 

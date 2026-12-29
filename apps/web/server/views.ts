@@ -35,6 +35,7 @@ import {
 } from './entry.ts';
 import { buildFacts, type FactView } from './facts.ts';
 import { type LinkTemplateEntry, resolveAvailabilityUrl } from './links.ts';
+import { arrivalOrder, byArrival, chapterOf, presenceOf } from './order.ts';
 import {
   type AxisPoint,
   axisPointOf,
@@ -197,6 +198,16 @@ export type EntityListItem = {
   readonly subtitle: string | null;
   /** Status micro-tag when it is not the unremarkable default (spoiler-checked). */
   readonly tag: string | null;
+  /** Its Japanese name, when the name shown is the canonical one (`originalName`). */
+  readonly native: string | null;
+  /**
+   * How many chapters and episodes up to the reader's position it
+   * appears in: a count of the whole story would tell who will matter.
+   * 0 for a reader with no position.
+   */
+  readonly presence: number;
+  /** The chapter it first appears in; null for what only the anime shows, or nothing dates. */
+  readonly arrival: number | null;
 };
 
 /** One selectable value of a listing facet, with its population. */
@@ -299,6 +310,8 @@ export type InfoboxRelationRowView = {
 /** A linked entity with an optional portrait and a short note (role…). */
 export type MemberThumbView = {
   readonly chip: EntityChip;
+  /** Its Japanese name, when the name shown is the canonical one (`originalName`). */
+  readonly native: string | null;
   readonly image: ImageView | null;
   /** Type-appropriate identity line (character epithet…), spoiler-checked. */
   readonly secondary: string | null;
@@ -307,6 +320,8 @@ export type MemberThumbView = {
 
 export type MemberRowView = {
   readonly chip: EntityChip;
+  /** Its Japanese name, when the name shown is the canonical one (`originalName`). */
+  readonly native: string | null;
   readonly image: ImageView | null;
   /** Type-appropriate identity line (character epithet…), spoiler-checked. */
   readonly secondary: string | null;
@@ -1896,6 +1911,7 @@ export async function buildTypeListView(
   const rows = all.filter((row) => isEntityVisible(row, cursor));
   // Card enrichment reads the already-loaded row blobs; the image adds
   // one prepared relation lookup per row (v7 image-led listings).
+  const presence = presenceOf(resolved, cursor);
   const { facets, byRow } = buildFacets(rows, resolved, cat, locale, cursor);
   const items = rows
     .map((row) => {
@@ -1919,6 +1935,9 @@ export async function buildTypeListView(
           ? null
           : chipFor(row.first_appearance_source, cat, locale, cursor)?.name ?? null,
         tag: cardStatusTag(row, cat, locale, cursor),
+        native: originalName(row, name, locale)?.ja ?? null,
+        presence: presence.get(row.id) ?? 0,
+        arrival: chapterOf(row.first_appearance_source),
       };
     })
     // ORDERED TYPES SORT BY THEIR ORDINAL, not by their title. Sorting
@@ -2125,6 +2144,7 @@ function memberThumb(
   const chip = chipForRow(target, cat, locale, cursor);
   return {
     chip,
+    native: originalName(target, chip.name, locale)?.ja ?? null,
     image: resolveEntityImage(
       target,
       db.listRelationsFrom(target.id),
@@ -2153,6 +2173,7 @@ function memberRow(
   const schema = cat.relationTypes.get(edge.relation_type.replace(/\.inverse$/, ''));
   return {
     chip,
+    native: originalName(target, chip.name, locale)?.ja ?? null,
     image: resolveEntityImage(
       target,
       db.listRelationsFrom(target.id),
@@ -2187,21 +2208,18 @@ function buildCharacterTemplate(
     const crewRow = db.getEntityById(edge.target_entity_id);
     if (crewRow === null) continue;
     const schema = cat.relationTypes.get('member-of');
-    const members: MemberThumbView[] = [];
+    const members: { readonly thumb: MemberThumbView; readonly at: number; }[] = [];
     for (const memberEdge of db.listRelationsFrom(crewRow.id)) {
       if (memberEdge.relation_type !== 'member-of.inverse') continue;
       if (memberEdge.target_entity_id === row.id) continue;
       if (!isEdgeVisible(memberEdge, cursor)) continue;
       const target = db.getEntityById(memberEdge.target_entity_id);
       if (target === null) continue;
-      members.push(memberThumb(
-        target,
-        edgeQualifierLabel(memberEdge, 'role', schema, cat, locale, cursor),
-        cat,
-        locale,
-        cursor,
-        scope,
-      ));
+      const role = edgeQualifierLabel(memberEdge, 'role', schema, cat, locale, cursor);
+      members.push({
+        thumb: memberThumb(target, role, cat, locale, cursor, scope),
+        at: arrivalOrder(memberEdge.since_source),
+      });
     }
     crews.push({
       crew: chipForRow(crewRow, cat, locale, cursor),
@@ -2211,7 +2229,9 @@ function buildCharacterTemplate(
       until: edge.until_source !== null && edgeEnded(edge, cursor)
         ? chipFor(edge.until_source, cat, locale, cursor)
         : null,
-      members: members.sort((a, b) => a.chip.name.localeCompare(b.chip.name)),
+      members: members
+        .sort((a, b) => byArrival(a.at, b.at, a.thumb.chip.name, b.thumb.chip.name))
+        .map((member) => member.thumb),
     });
   }
   return { kind: 'character', crews };
@@ -2234,9 +2254,14 @@ function splitCurrentFormer(
     if (view === null) continue;
     (edgeEnded(edge, cursor) ? former : current).push(view);
   }
-  const byName = (a: MemberRowView, b: MemberRowView): number =>
-    a.chip.name.localeCompare(b.chip.name);
-  return { current: current.sort(byName), former: former.sort(byName) };
+  const order = (a: MemberRowView, b: MemberRowView): number =>
+    byArrival(
+      arrivalOrder(a.since?.id ?? null),
+      arrivalOrder(b.since?.id ?? null),
+      a.chip.name,
+      b.chip.name,
+    );
+  return { current: current.sort(order), former: former.sort(order) };
 }
 
 function buildCrewTemplate(

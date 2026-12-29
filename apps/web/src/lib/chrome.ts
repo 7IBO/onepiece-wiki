@@ -10,8 +10,8 @@ export type Locale = 'en' | 'fr';
 const STRINGS = {
   siteName: { en: 'onepiece.wiki', fr: 'onepiece.wiki' },
   searchPlaceholder: {
-    en: 'Search a character, a place, a chapter',
-    fr: 'Rechercher un personnage, un lieu, un chapitre',
+    en: 'Search the wiki',
+    fr: 'Rechercher dans le wiki',
   },
   search: { en: 'Search', fr: 'Rechercher' },
   searchNoResult: {
@@ -64,6 +64,19 @@ const STRINGS = {
   groupWiki: { en: 'The wiki', fr: 'Le wiki' },
   legal: { en: 'Legal notice', fr: 'Mentions légales' },
   design: { en: 'Design system', fr: 'Design system' },
+  footerLabel: { en: 'Every section', fr: 'Toutes les rubriques' },
+  footerNote: {
+    en: 'A fan site, not affiliated with Eiichiro Oda, Shueisha or Toei Animation.',
+    fr: 'Site de fans, sans lien avec Eiichiro Oda, Shueisha ou Toei Animation.',
+  },
+  tagCharacters: { en: 'Captains, marines, civilians', fr: 'Capitaines, marines, civils' },
+  tagCrews: { en: 'Who sails with whom', fr: 'Qui navigue avec qui' },
+  tagFruits: { en: 'Powers and their users', fr: 'Pouvoirs et utilisateurs' },
+  tagLocations: { en: 'Islands, towns and seas', fr: 'Îles, villes et mers' },
+  tagShips: { en: 'From small boats to galleons', fr: 'De la barque au galion' },
+  tagStory: { en: 'Arc by arc, manga and anime', fr: 'Arc par arc, manga et animé' },
+  homeBegins: { en: 'The story begins here', fr: 'L’histoire commence ici' },
+  homeSeeStory: { en: 'See the whole story', fr: 'Voir toute l’histoire' },
   // The reader's position
   positionNone: { en: 'Set my position', fr: 'Dire où j’en suis' },
   positionNoneShort: { en: 'My position', fr: 'Où j’en suis' },
@@ -208,14 +221,10 @@ const STRINGS = {
     en: 'Titles past your position stay hidden: a title can tell what happens.',
     fr: 'Les titres après ta position restent cachés : un titre peut raconter ce qui arrive.',
   },
-  homeTitlesHidden: {
-    en: 'Titles stay hidden until you say where you are: a title can tell what happens.',
-    fr:
-      'Les titres restent cachés tant que tu n’as pas dit où tu en es : un titre peut raconter ce qui arrive.',
-  },
+  homeInArcChapter: { en: '{arc}, chapter {n}', fr: '{arc}, chapitre {n}' },
+  homeInArcEpisode: { en: '{arc}, episode {n}', fr: '{arc}, épisode {n}' },
   homeAtChapter: { en: 'You are at chapter {n}', fr: 'Tu en es au chapitre {n}' },
   homeAtEpisode: { en: 'You are at episode {n}', fr: 'Tu en es à l’épisode {n}' },
-  homeArc: { en: '{arc} arc.', fr: 'Arc {arc}.' },
   homeStops: {
     en: 'The whole wiki stops there: nothing that follows is sent to your browser.',
     fr: 'Tout le wiki s’arrête là : rien de ce qui suit n’est envoyé à ton navigateur.',
@@ -256,8 +265,10 @@ const STRINGS = {
   filterName: { en: 'Filter by name', fr: 'Filtrer par nom' },
   pagination: { en: 'Pages of the list', fr: 'Pages de la liste' },
   pageOf: { en: 'Page {n} of {total}', fr: 'Page {n} sur {total}' },
-  sortName: { en: 'By name', fr: 'Par nom' },
-  sortOrder: { en: 'In order', fr: 'Dans l’ordre' },
+  sortLabel: { en: 'Order of the list', fr: 'Ordre de la liste' },
+  sortPresence: { en: 'By presence', fr: 'Par présence' },
+  sortArrival: { en: 'By arrival', fr: 'Par arrivée' },
+  sortName: { en: 'A to Z', fr: 'De A à Z' },
   showMore: { en: 'Show {n} more', fr: 'Afficher {n} de plus' },
   // Fiche
   tabOverview: { en: 'Overview', fr: 'Présentation' },

@@ -12,10 +12,9 @@ direction and what Thibault refused are `docs/VISION.md` and
 ## Identity
 
 - **Name**: onepiece.wiki (header wordmark; `<title>` suffix).
-- **What it is**: a wiki read like an article, structured like
-  Wikipédia in the dark, navigated like a docs site: a rail of sections
-  on the left, the page in the middle, its box of dated facts on the
-  right. Every fact says the chapter (and, when the data has it, the
+- **What it is**: a light wiki where each page has its colour
+  (ADR-149): its sections in the header, a band with the page's name,
+  then the text and its box of dated facts beside it. Every fact says the chapter (and, when the data has it, the
   episode) it comes from, and nothing past the reader's position is
   sent.
 - **What it is not**: a database dump (types listed raw, no text), a
@@ -48,8 +47,9 @@ The shared copy of the cookieless home (ADR-135) is gone with the old
 app: it saved one function call per anonymous visit and cost a reload
 after hydration for every reader with a position.
 
-Fonts: Instrument Sans, self-hosted from `public/fonts/` (SIL OFL), two
-files cut by script; the Latin file is preloaded from the root layout.
+Fonts: Gabarito and Figtree, self-hosted from `public/fonts/` (SIL OFL),
+two files each, cut by script; the Latin files are preloaded from the
+root layout.
 
 ## Spoiler gating (the "non-spoil" part)
 
@@ -172,7 +172,7 @@ Semantics (v1):
    first sight is « Tome 103 » too.
 
 The cursor UI: the header button names the position the way a reader
-says it (« Ch. 1043 · Wano Country »), or « Dire où j'en suis » when
+says it (« Ch. 1043 »), or « Dire où j'en suis » when
 there is none. It opens a sheet (`PositionSheet`): manga or anime, a
 number, the arc it falls in and where it starts (« depuis le ch. 909 »,
 never where it ends: at a number inside it, it is not over), « Je suis à jour » and « Oublier ma
@@ -273,16 +273,16 @@ Effect on an entity page (v1 = images + flagged values):
 
 ## Pages and tabs
 
-| Address                   | Page                                                                                                                                                 |
-| ------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------- |
-| `/`                       | home: the reader's position, the road of sagas up to it, what they just crossed, the latest releases (titles past the position hidden), the sections |
-| `/{segment}`              | a type's list: name filter, the schema's facets, 100 rows a page                                                                                     |
-| `/{segment}/{slug}`       | an entity page: title, original name, tabs, the overview with its box                                                                                |
-| `/{segment}/{slug}/{tab}` | one tab of it                                                                                                                                        |
-| `/search?q=`              | search results                                                                                                                                       |
-| `/chronology?axis=`       | every arc on the axis followed, up to the position (`server/chronology.ts`)                                                                          |
-| `/legal`                  | the legal notice (`src/lib/legal.ts`)                                                                                                                |
-| `/design`                 | the design system at full size, `noindex`, linked from nowhere (`docs/design-system.md`)                                                             |
+| Address                   | Page                                                                                                                                                                                                    |
+| ------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `/`                       | home: the reader's position, the road of sagas up to it, what they just crossed, the latest releases (titles past the position hidden), the sections; with no position, the sections and the first arcs |
+| `/{segment}`              | a type's list: name filter, the schema's facets, 100 rows a page                                                                                                                                        |
+| `/{segment}/{slug}`       | an entity page: title, original name, tabs, the overview with its box                                                                                                                                   |
+| `/{segment}/{slug}/{tab}` | one tab of it                                                                                                                                                                                           |
+| `/search?q=`              | search results                                                                                                                                                                                          |
+| `/chronology?axis=`       | every arc on the axis followed, up to the position (`server/chronology.ts`)                                                                                                                             |
+| `/legal`                  | the legal notice (`src/lib/legal.ts`)                                                                                                                                                                   |
+| `/design`                 | the design system at full size, `noindex`, linked from nowhere (`docs/design-system.md`)                                                                                                                |
 
 **Without a position**, an entity page opens as at its first
 appearance (the cursor set to that chapter or episode, or to the page's
@@ -397,10 +397,10 @@ on a phone). A strip of numbers (an arc's chapters) shows a window of
 detail (source, since, until, why) opens on hover or tap
 (`ValueDetail`).
 
-**Sections**: the rail groups the types by their schema's
+**Sections**: the menu and the footer group the types by their schema's
 `ui_hint.group`: « Univers », « Histoire » (sources, narrative,
 events) and « Le wiki » (meta, then the legal notice), with the
-language switch at its foot. The labels are the schema's
+language switch beside them. The labels are the schema's
 `plural_labels` (`docs/SCHEMA_SPEC.md`).
 
 ## Search (ADR-108)
@@ -551,7 +551,7 @@ in a row, the gallery tab.
 ## i18n
 
 UI strings FR/EN (`src/lib/chrome.ts`) from the reader's locale (the
-`web_locale` cookie set by the rail's switch, else Accept-Language).
+`web_locale` cookie set by the footer's switch, else Accept-Language).
 Data translations come from the artifact's `translations` table;
 missing locale falls back to EN then to the key. URLs stay locale-free
 (slugs are English, CLAUDE.md).

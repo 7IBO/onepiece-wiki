@@ -1,0 +1,27 @@
+{
+  "pages": {
+    "home": "http://localhost:4200/",
+    "characters": "http://localhost:4200/characters",
+    "character": "http://localhost:4200/characters/monkey-d-luffy",
+    "crew": "http://localhost:4200/crews/straw-hat-pirates",
+    "arcs": "http://localhost:4200/arcs",
+    "chronology": "http://localhost:4200/chronology",
+    "search": "http://localhost:4200/search?q=luffy"
+  },
+  "widths": [390, 1280, 1920],
+  "scheme": "light",
+  "allow": [
+    {
+      "selector": ".hero .big, .card.nm .lg, .tile .jp",
+      "why": "The large Japanese name is decoration, hidden from screen readers: the name is written in ink beside it (ADR-149)"
+    },
+    {
+      "selector": ".foot .note",
+      "why": "The legal line keeps a readable measure and leaves the rest of the row empty on purpose"
+    },
+    {
+      "selector": ".hero .lead",
+      "why": "The large Japanese name fills the right of the band; the text keeps a readable measure"
+    }
+  ]
+}
