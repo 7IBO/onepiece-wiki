@@ -126,9 +126,9 @@ export function classify(
   ctx: ClassifyContext,
 ): Verdict {
   const { after, how } = change;
-  const ages = (after?.anchors ?? []).map((anchor) => ageOf(anchor, ctx));
-  if (ages.includes('unreleased')) return { level: 'flagged', kind: 'unreleased' };
-  if (ages.includes('recent')) return { level: 'flagged', kind: 'recent_spoiler' };
+  const ages = new Set((after?.anchors ?? []).map((anchor) => ageOf(anchor, ctx)));
+  if (ages.has('unreleased')) return { level: 'flagged', kind: 'unreleased' };
+  if (ages.has('recent')) return { level: 'flagged', kind: 'recent_spoiler' };
   if (how === 'disputed') return { level: 'flagged', kind: 'contradiction' };
   if (after !== undefined && comesBeforeFirst(after, stored, ctx.units)) {
     return { level: 'proposed', kind: 'before_first_appearance' };

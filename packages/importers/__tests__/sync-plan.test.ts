@@ -38,11 +38,11 @@ function answer(wiki: Wiki, params: URLSearchParams): unknown {
       }],
     };
   if (params.has('revids')) {
-    const asked = get('revids').split('|').map(Number);
+    const asked = new Set(get('revids').split('|').map(Number));
     return {
       query: {
         pages: Object.entries(wiki.pages).flatMap(([title, revisions]) =>
-          revisions.filter(([id]) => asked.includes(id)).map((r) => page(title, r))
+          revisions.filter(([id]) => asked.has(id)).map((r) => page(title, r))
         ),
       },
     };
