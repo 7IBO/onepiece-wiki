@@ -41,6 +41,23 @@ export function isNumbered(chip: EntityChip): boolean {
   return SHORT[chip.type] !== undefined && /^\d+$/.test(chip.slug);
 }
 
+const SAID_IN: Readonly<Record<string, ChromeKey>> = {
+  'databook-card': 'saidInCard',
+  sbs: 'saidInSbs',
+};
+
+/**
+ * Where a value was said when it is not a moment of the story: « la
+ * fiche de databook 0559 », « le SBS du tome 74 ». Null for a chapter,
+ * an episode or a volume, which date it.
+ */
+export function saidIn(chip: EntityChip, locale: Locale): string | null {
+  if (isNumbered(chip)) return null;
+  const key = SAID_IN[chip.type];
+  const n = /\d+$/.exec(chip.slug)?.[0];
+  return key === undefined || n === undefined ? chip.name : tf(locale, key, { n });
+}
+
 /** « Chapitre 69 », the title of a numbered page; null for a type named by its name. */
 export function numberedTitle(type: string, n: number | null, locale: Locale): string | null {
   const key = TITLE[type];

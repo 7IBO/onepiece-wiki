@@ -7,7 +7,9 @@ import Link from 'next/link';
 import type { ReactElement, ReactNode } from 'react';
 import type { ImageView, SourceItemView } from '../../../server/views';
 import { WORK_IMAGES_SHOWN } from '../../lib/images';
+import { runsOf } from '../../lib/number-runs';
 import { hrefOf } from '../../lib/refs';
+import { NumberGrid } from './NumberGrid';
 
 type RowProps = {
   readonly href: string;
@@ -47,10 +49,18 @@ export function RowList({ children }: { readonly children: ReactNode; }): ReactE
   return <div className='list'>{children}</div>;
 }
 
+/** Past this many numbers, the strip is sent as runs: Luffy has 2,132. */
+const LONG = 60;
+
 /** Works in their order, as a strip of numbers; the one this page is about is lit. */
 export function Nums(
   { items, label }: { readonly items: readonly SourceItemView[]; readonly label: string; },
 ): ReactElement {
+  const first = items[0];
+  const runs = items.length > LONG ? runsOf(items) : null;
+  if (first !== undefined && runs !== null) {
+    return <NumberGrid base={`/${first.chip.urlSegment}/`} runs={runs} label={label} />;
+  }
   return (
     <nav className='nums' aria-label={label}>
       {items.map((item) => (

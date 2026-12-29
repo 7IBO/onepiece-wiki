@@ -7,36 +7,46 @@ import Link from 'next/link';
 import { Fragment, type ReactElement, type ReactNode } from 'react';
 import type { FactSpanView, FactView } from '../../../server/facts';
 import type { EntityChip, EntityView, PropertyEntryView } from '../../../server/views';
-import { type ChromeKey, type Locale, t } from '../../lib/chrome';
+import { type Locale, t } from '../../lib/chrome';
 import { dashboardEntityUrl } from '../../lib/dashboard';
 import { LIST_PREVIEW } from '../../lib/fiche-tabs';
 import { saidAbove } from '../../lib/heading';
 import { WORK_IMAGES_SHOWN } from '../../lib/images';
-import { countLabel, hrefOf, isNumbered, rankLabel, refLabel } from '../../lib/refs';
+import { countLabel, hrefOf, isNumbered, rankLabel, refLabel, saidIn } from '../../lib/refs';
 import { Credit } from './Credit';
 import { Ref } from './Ref';
 import { type DetailRef, ValueDetail, type ValueRecord } from './ValueDetail';
 
-/** « depuis le ch. 598 » with the reference as a link, whatever side of it the language puts words. */
+/**
+ * « depuis le ch. 598 » with the reference as a link, whatever side of it
+ * the language puts words. A databook card or an SBS is where the value
+ * was said, not a moment: « d’après la fiche de databook 0559 ».
+ */
 export function Dated(
   { locale, keyName, chip }: {
     readonly locale: Locale;
-    readonly keyName: ChromeKey;
+    readonly keyName: 'since' | 'until';
     readonly chip: EntityChip;
   },
 ): ReactElement {
-  const [before = '', after = ''] = t(locale, keyName).split('{ref}');
+  const said = saidIn(chip, locale);
+  const key = said !== null && keyName === 'since' ? 'saidIn' : keyName;
+  const [before = '', after = ''] = t(locale, key).split('{ref}');
   return (
     <>
       {before}
-      <Ref chip={chip} locale={locale} />
+      {said === null
+        ? <Ref chip={chip} locale={locale} />
+        : <Link className='ch' href={hrefOf(chip)}>{said}</Link>}
       {after}
     </>
   );
 }
 
 function detailRef(chip: EntityChip | null, locale: Locale): DetailRef | null {
-  return chip === null ? null : { label: refLabel(chip, locale), href: hrefOf(chip) };
+  if (chip === null) return null;
+  const said = saidIn(chip, locale);
+  return { label: said ?? refLabel(chip, locale), href: hrefOf(chip), said: said !== null };
 }
 
 export function valueRecord(
@@ -51,7 +61,9 @@ export function valueRecord(
     status: entry.reviewStatus,
     since: detailRef(entry.since, locale),
     until: detailRef(entry.until, locale),
-    event: entry.event === null ? null : { label: entry.event.name, href: hrefOf(entry.event) },
+    event: entry.event === null
+      ? null
+      : { label: entry.event.name, href: hrefOf(entry.event), said: false },
     epistemic: entry.epistemic?.label ?? null,
     actual: entry.actualDisplay,
     qualifiers: entry.qualifiers.map((qualifier) => ({

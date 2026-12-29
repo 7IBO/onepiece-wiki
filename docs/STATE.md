@@ -15,7 +15,24 @@ this file is the current status + the open threads.
 > consciemment, pas à les interdire. Casser + migrer le corpus d'un
 > coup est le mode normal.
 
-**Last updated**: 2026-12-29 (étape 2 : la carte des liens)
+**Last updated**: 2026-12-29 (étape 2 : la carte des liens, puis les finitions)
+
+## 2026-12-29 : les finitions (étape 2, huitième PR)
+
+- Une fine ligne en haut de l'écran, après 300 ms, dit qu'une page arrive
+  ou se redessine (position, langue). Pas de `loading.tsx` : il répondrait
+  200 avant de savoir si la page existe.
+- Les apparitions de Luffy pèsent 84 ko au lieu de 566 (17 au lieu de 125
+  compressés) : au-delà de 60 numéros, la liste voyage en suites, sans le nom du chapitre au survol.
+- Le choix de langue reste visible en bas de la colonne et du menu.
+- Espaces insécables posées par `t()` ; onglets qui gardent `?scope=` ;
+  « d'après la fiche de databook 0559 », « d'après le SBS du tome 74 » pour
+  une valeur dite hors de l'histoire ; page
+  `/design`.
+- Mesuré et laissé tel quel : l'accueil affiche son titre en 1,6 s (4G
+  lente, processeur bridé, en local, budget 2,5 s) et la recherche répond
+  en 6 à 25 ms, donc les dates d'entrée ne sont pas écrites dans
+  `search_gates`.
 
 ## 2026-12-29 : la carte des liens (étape 2, septième PR)
 

@@ -21,6 +21,8 @@ import { type Locale, t } from '../../lib/chrome';
 import { highlightRuns } from '../../lib/highlight';
 import { groupHits, type PaletteAnswer } from '../../lib/palette';
 import { CloseIcon, SearchIcon } from './icons';
+import { startLoading } from './LoadingLine';
+import { LoadLine } from './LoadLine';
 
 type Props = {
   readonly locale: Locale;
@@ -101,6 +103,7 @@ export function SearchPalette(
 
   const go = (href: string): void => {
     onOpenChange(false);
+    startLoading(href);
     router.push(href);
   };
 
@@ -152,7 +155,7 @@ export function SearchPalette(
               <CloseIcon />
             </Dialog.Close>
           </div>
-          {loading ? <div className='lline' aria-hidden='true' /> : null}
+          <LoadLine on={loading} />
           <div className='res' id={listId} role='listbox' aria-label={t(locale, 'searchResults')}>
             {q === ''
               ? <p className='hint'>{t(locale, positioned ? 'searchHint' : 'searchHintAll')}</p>

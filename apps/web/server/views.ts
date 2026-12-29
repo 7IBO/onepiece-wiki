@@ -45,6 +45,7 @@ import {
   isSourceVisible,
   type ProgressCursor,
 } from './progress.ts';
+import { unitLabel } from './units.ts';
 import {
   isSensitive,
   isValueOpen,
@@ -1028,7 +1029,7 @@ function formatNumber(value: number, schema: PropertyType | undefined, locale: L
   const formatted = new Intl.NumberFormat(locale === 'fr' ? 'fr-FR' : 'en-US', options)
     .format(value);
   const unit = schema?.unit;
-  return unit === undefined ? formatted : `${formatted} ${humanize(unit)}`;
+  return unit === undefined ? formatted : `${formatted} ${unitLabel(unit, locale)}`;
 }
 
 function formatDate(value: string, locale: Locale): string {
@@ -2778,9 +2779,7 @@ function deriveTotalBountyRow(
   if (!found) return null;
   return {
     id: 'derived:total_bounty',
-    // Presentation-only label for a computed stat (no schema id backs
-    // it since ADR-099 removed the stored property) — same pattern as
-    // the localized Yes/No literals above.
+    // A computed stat has no schema id to take its label from (ADR-099).
     label: locale === 'fr' ? 'Prime totale' : 'Total bounty',
     entry: {
       display: formatNumber(total, bountySchema, locale),

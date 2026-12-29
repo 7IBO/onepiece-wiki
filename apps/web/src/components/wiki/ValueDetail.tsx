@@ -11,7 +11,12 @@ import { Fragment, type ReactElement } from 'react';
 import type { ReviewStatusView } from '../../../server/views';
 import { type ChromeKey, type Locale, t, tf } from '../../lib/chrome';
 
-export type DetailRef = { readonly label: string; readonly href: string; };
+export type DetailRef = {
+  readonly label: string;
+  readonly href: string;
+  /** True for a databook card or an SBS: where the value was said, not when. */
+  readonly said: boolean;
+};
 
 export type ValueRecord = {
   readonly label: string;
@@ -60,7 +65,7 @@ export function ValueDetail(
             <dl>
               {record.since === null ? null : (
                 <>
-                  <dt>{t(locale, 'detailSince')}</dt>
+                  <dt>{t(locale, record.since.said ? 'detailSaidIn' : 'detailSince')}</dt>
                   <dd>
                     <Link className='ln' href={record.since.href}>{record.since.label}</Link>
                   </dd>

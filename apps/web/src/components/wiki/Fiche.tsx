@@ -19,7 +19,7 @@ import { pageHeading } from '../../lib/heading';
 import { buildNav } from '../../lib/nav';
 import { axisOf, readHere } from '../../lib/read-mark';
 import { readReader } from '../../lib/reader';
-import { SCOPE_PATTERN } from '../../lib/scope';
+import { pathOf, SCOPE_PATTERN } from '../../lib/scope';
 import { canonicalUrl, pageMetadata, sectionDescription } from '../../lib/seo';
 import { isSlug } from '../../lib/slug';
 import { Overview, TabBody } from './FicheSections';
@@ -57,17 +57,6 @@ async function typeSegments(locale: Locale): Promise<ReadonlySet<string>> {
   const { groups } = await buildTypeGroups(locale, EMPTY_CURSOR);
   return new Set(groups.flatMap((group) => group.types.map((type) => type.urlSegment)));
 }
-/** A page's address; a redirect keeps the canon scope the reader asked for. */
-function pathOf(
-  view: { readonly urlSegment: string; readonly slug: string; },
-  section: string,
-  scope: string | null = null,
-): string {
-  const path = section === ''
-    ? `/${view.urlSegment}/${view.slug}`
-    : `/${view.urlSegment}/${view.slug}/${section}`;
-  return scope === null ? path : `${path}?scope=${encodeURIComponent(scope)}`;
-}
 
 export async function ficheMetadata(
   params: FicheParams,
@@ -91,10 +80,11 @@ export async function ficheMetadata(
   });
 }
 
-function Tabs({ view, tabs, current, locale }: {
+function Tabs({ view, tabs, current, scope, locale }: {
   readonly view: EntityView;
   readonly tabs: readonly FicheTab[];
   readonly current: string;
+  readonly scope: string | null;
   readonly locale: Locale;
 }): ReactElement {
   return (
@@ -102,7 +92,7 @@ function Tabs({ view, tabs, current, locale }: {
       {tabs.map((tab) => (
         <Link
           key={tab.id}
-          href={pathOf(view, tab.id)}
+          href={pathOf(view, tab.id, scope)}
           aria-current={tab.id === current ? 'page' : undefined}
           scroll={false}
         >
@@ -219,12 +209,20 @@ export async function Fiche({ params, section, search }: {
           />
         )
         : null}
-      <Tabs view={view} tabs={tabs} current={section} locale={locale} />
+      <Tabs view={view} tabs={tabs} current={section} scope={scope} locale={locale} />
       <div className={overview ? 'art' : 'art solo'}>
         {overview ? <Infobox view={view} locale={locale} /> : null}
         <article className='body'>
           {overview
-            ? <Overview view={view} locale={locale} tabs={tabs} position={reader.cursor} />
+            ? (
+              <Overview
+                view={view}
+                locale={locale}
+                tabs={tabs}
+                position={reader.cursor}
+                scope={scope}
+              />
+            )
             : <TabBody view={view} locale={locale} tab={tab} cursor={cursor} />}
         </article>
       </div>
