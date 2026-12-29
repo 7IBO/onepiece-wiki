@@ -1,0 +1,35 @@
+{
+  "id": "character:iceburg",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "iceburg",
+  "canonical_name_key": "character.iceburg.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.iceburg.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:326"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:326"
+      }
+    ],
+    "height": [
+      {
+        "value": 199,
+        "source": "databook-card:0373"
+      }
+    ],
+    "birthday": {
+      "value": "01-03"
+    },
+    "blood_type": {
+      "value": "X"
+    }
+  },
+  "relations": []
+}

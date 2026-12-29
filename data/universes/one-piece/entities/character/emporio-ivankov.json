@@ -1,0 +1,49 @@
+{
+  "id": "character:emporio-ivankov",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "emporio-ivankov",
+  "canonical_name_key": "character.emporio-ivankov.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.emporio-ivankov.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:537"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:537"
+      }
+    ],
+    "bounty": [
+      {
+        "value": 100000000,
+        "since": "manga-chapter:537"
+      }
+    ],
+    "height": [
+      {
+        "value": 449,
+        "source": "databook-card:0589"
+      }
+    ],
+    "birthday": {
+      "value": "01-08"
+    },
+    "blood_type": {
+      "value": "XF"
+    }
+  },
+  "relations": [
+    {
+      "type": "ate-fruit",
+      "target": "devil-fruit:horu-horu-no-mi",
+      "qualifiers": {
+        "since": "manga-chapter:538"
+      }
+    }
+  ]
+}

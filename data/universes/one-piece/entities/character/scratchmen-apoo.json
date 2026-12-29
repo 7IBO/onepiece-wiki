@@ -1,0 +1,51 @@
+{
+  "id": "character:scratchmen-apoo",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "scratchmen-apoo",
+  "canonical_name_key": "character.scratchmen-apoo.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.scratchmen-apoo.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:498"
+      }
+    ],
+    "epithet": [
+      {
+        "value_key": "character.scratchmen-apoo.epithet.roar-of-the-sea",
+        "since": "manga-chapter:498"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:498"
+      }
+    ],
+    "bounty": [
+      {
+        "value": 198000000,
+        "since": "manga-chapter:498"
+      },
+      {
+        "value": 350000000,
+        "since": "manga-chapter:677"
+      }
+    ],
+    "height": [
+      {
+        "value": 256,
+        "source": "sbs:volume-68"
+      }
+    ],
+    "birthday": {
+      "value": "03-19"
+    },
+    "blood_type": {
+      "value": "XF"
+    }
+  },
+  "relations": []
+}

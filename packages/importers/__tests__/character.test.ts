@@ -162,6 +162,9 @@ describe('status vocabulary mapping', () => {
     ['Presumed Deceased', 'presumed_dead', null],
     ['Missing', 'missing', null],
     ['Unknown', 'unknown', 'manga-chapter:1'],
+    ['1', 'unknown', 'manga-chapter:1'],
+    ['2{{Qref|chap=574}}', 'dead', 'manga-chapter:574'],
+    ['3', 'alive', 'manga-chapter:1'],
   ])('maps "%s" → %s', (raw, expected, since) => {
     const result = mapCharacter(syntheticPage(`${base}|status=${raw}}}`));
     expect(result!.entity.properties['status']).toEqual([

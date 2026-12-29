@@ -1,0 +1,49 @@
+{
+  "id": "character:perona",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "perona",
+  "canonical_name_key": "character.perona.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.perona.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:449"
+      }
+    ],
+    "epithet": [
+      {
+        "value_key": "character.perona.epithet.ghost-princess",
+        "since": "manga-chapter:449"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:449"
+      }
+    ],
+    "height": [
+      {
+        "value": 160,
+        "source": "sbs:volume-82"
+      }
+    ],
+    "birthday": {
+      "value": "06-07"
+    },
+    "blood_type": {
+      "value": "XF"
+    }
+  },
+  "relations": [
+    {
+      "type": "ate-fruit",
+      "target": "devil-fruit:horo-horo-no-mi",
+      "qualifiers": {
+        "since": "manga-chapter:461"
+      }
+    }
+  ]
+}

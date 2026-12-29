@@ -1,0 +1,49 @@
+{
+  "id": "character:kin-emon",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "kin-emon",
+  "canonical_name_key": "character.kin-emon.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.kin-emon.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:664"
+      }
+    ],
+    "epithet": [
+      {
+        "value_key": "character.kin-emon.epithet.foxfire-kin-emon",
+        "since": "manga-chapter:672"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:664"
+      }
+    ],
+    "height": [
+      {
+        "value": 295,
+        "source": "databook-card:0805"
+      }
+    ],
+    "birthday": {
+      "value": "01-29"
+    },
+    "blood_type": {
+      "value": "X"
+    }
+  },
+  "relations": [
+    {
+      "type": "ate-fruit",
+      "target": "devil-fruit:fuku-fuku-no-mi",
+      "qualifiers": {
+        "since": "manga-chapter:921"
+      }
+    }
+  ]
+}

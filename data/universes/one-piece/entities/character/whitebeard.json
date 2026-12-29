@@ -1,0 +1,60 @@
+{
+  "id": "character:whitebeard",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "whitebeard",
+  "canonical_name_key": "character.whitebeard.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.whitebeard.name.whitebeard",
+        "name_type": "alias",
+        "since": "manga-chapter:233"
+      },
+      {
+        "value_key": "character.whitebeard.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:552"
+      }
+    ],
+    "status": [
+      {
+        "value": "dead"
+      }
+    ],
+    "bounty": [
+      {
+        "value": 5046000000,
+        "since": "manga-chapter:957"
+      }
+    ],
+    "height": [
+      {
+        "value": 666,
+        "source": "databook-card:0270"
+      }
+    ],
+    "birthday": {
+      "value": "04-06"
+    },
+    "blood_type": {
+      "value": "F"
+    }
+  },
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "crew:whitebeard-pirates",
+      "qualifiers": {
+        "since": "manga-chapter:234"
+      }
+    },
+    {
+      "type": "ate-fruit",
+      "target": "devil-fruit:gura-gura-no-mi",
+      "qualifiers": {
+        "since": "manga-chapter:552"
+      }
+    }
+  ]
+}

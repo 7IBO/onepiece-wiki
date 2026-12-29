@@ -1,0 +1,41 @@
+{
+  "id": "character:hody-jones",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "hody-jones",
+  "canonical_name_key": "character.hody-jones.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.hody-jones.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:611"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:611"
+      }
+    ],
+    "age": [
+      {
+        "value": 30,
+        "source": "sbs:volume-67"
+      }
+    ],
+    "height": [
+      {
+        "value": 331,
+        "source": "databook-card:0725"
+      }
+    ],
+    "birthday": {
+      "value": "04-14"
+    },
+    "blood_type": {
+      "value": "F"
+    }
+  },
+  "relations": []
+}

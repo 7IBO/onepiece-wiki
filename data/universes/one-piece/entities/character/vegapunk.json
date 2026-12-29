@@ -1,0 +1,55 @@
+{
+  "id": "character:vegapunk",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "vegapunk",
+  "canonical_name_key": "character.vegapunk.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.vegapunk.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:433"
+      }
+    ],
+    "epithet": [
+      {
+        "value_key": "character.vegapunk.epithet.the-man-with-the-best-brain-in-the-world",
+        "since": "manga-chapter:1066"
+      }
+    ],
+    "status": [
+      {
+        "value": "dead"
+      }
+    ],
+    "height": [
+      {
+        "value": 314,
+        "source": "databook-card:1742"
+      }
+    ],
+    "birthday": {
+      "value": "08-09"
+    },
+    "blood_type": {
+      "value": "S"
+    }
+  },
+  "relations": [
+    {
+      "type": "resides-in",
+      "target": "location:egghead",
+      "qualifiers": {
+        "since": "manga-chapter:1061"
+      }
+    },
+    {
+      "type": "ate-fruit",
+      "target": "devil-fruit:nomi-nomi-no-mi",
+      "qualifiers": {
+        "since": "manga-chapter:1067"
+      }
+    }
+  ]
+}

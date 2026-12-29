@@ -1,0 +1,32 @@
+{
+  "id": "character:zeus",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "zeus",
+  "canonical_name_key": "character.zeus.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.zeus.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:853"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:853"
+      }
+    ],
+    "height": [
+      {
+        "value": 232,
+        "source": "databook-card:1060"
+      }
+    ],
+    "birthday": {
+      "value": "06-26"
+    }
+  },
+  "relations": []
+}

@@ -1,0 +1,40 @@
+{
+  "id": "character:momonosuke",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "momonosuke",
+  "canonical_name_key": "character.momonosuke.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.momonosuke.name.momonosuke",
+        "name_type": "alias",
+        "since": "manga-chapter:685"
+      },
+      {
+        "value_key": "character.momonosuke.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:817"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:685"
+      }
+    ],
+    "height": [
+      {
+        "value": 110,
+        "source": "databook-card:0810"
+      }
+    ],
+    "birthday": {
+      "value": "10-07"
+    },
+    "blood_type": {
+      "value": "X"
+    }
+  },
+  "relations": []
+}

@@ -1,0 +1,41 @@
+{
+  "id": "character:raizo",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "raizo",
+  "canonical_name_key": "character.raizo.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.raizo.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:817"
+      }
+    ],
+    "epithet": [
+      {
+        "value_key": "character.raizo.epithet.raizo-of-the-mist",
+        "since": "manga-chapter:817"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:817"
+      }
+    ],
+    "height": [
+      {
+        "value": 311,
+        "source": "sbs:volume-96"
+      }
+    ],
+    "birthday": {
+      "value": "02-26"
+    },
+    "blood_type": {
+      "value": "X"
+    }
+  },
+  "relations": []
+}

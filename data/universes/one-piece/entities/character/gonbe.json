@@ -1,0 +1,26 @@
+{
+  "id": "character:gonbe",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "gonbe",
+  "canonical_name_key": "character.gonbe.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.gonbe.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:322"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:322"
+      }
+    ],
+    "birthday": {
+      "value": "02-08"
+    }
+  },
+  "relations": []
+}

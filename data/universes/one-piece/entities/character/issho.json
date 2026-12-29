@@ -1,0 +1,47 @@
+{
+  "id": "character:issho",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "issho",
+  "canonical_name_key": "character.issho.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.issho.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:705"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:705"
+      }
+    ],
+    "bounty": [
+      {
+        "value": 3000000000,
+        "since": "manga-chapter:1087"
+      }
+    ],
+    "age": [
+      {
+        "value": 54,
+        "source": "databook-card:0830"
+      }
+    ],
+    "height": [
+      {
+        "value": 270,
+        "source": "databook-card:0830"
+      }
+    ],
+    "birthday": {
+      "value": "08-10"
+    },
+    "blood_type": {
+      "value": "S"
+    }
+  },
+  "relations": []
+}

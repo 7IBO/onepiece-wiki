@@ -1,0 +1,49 @@
+{
+  "id": "character:loki",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "loki",
+  "canonical_name_key": "character.loki.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.loki.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:858"
+      }
+    ],
+    "epithet": [
+      {
+        "value_key": "character.loki.epithet.accursed-prince",
+        "since": "manga-chapter:1130"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:858"
+      }
+    ],
+    "bounty": [
+      {
+        "value": 2600000000,
+        "since": "manga-chapter:1131"
+      }
+    ],
+    "age": [
+      {
+        "value": 63,
+        "source": "manga-chapter:866"
+      }
+    ]
+  },
+  "relations": [
+    {
+      "type": "ate-fruit",
+      "target": "devil-fruit:ryu-ryu-no-mi-model-nidhoggr",
+      "qualifiers": {
+        "since": "manga-chapter:1175"
+      }
+    }
+  ]
+}

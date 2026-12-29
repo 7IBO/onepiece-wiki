@@ -1,0 +1,47 @@
+{
+  "id": "character:vinsmoke-reiju",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "vinsmoke-reiju",
+  "canonical_name_key": "character.vinsmoke-reiju.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.vinsmoke-reiju.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:826"
+      }
+    ],
+    "epithet": [
+      {
+        "value_key": "character.vinsmoke-reiju.epithet.poison-pink",
+        "since": "manga-chapter:826"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:826"
+      }
+    ],
+    "age": [
+      {
+        "value": 24,
+        "source": "sbs:volume-84"
+      }
+    ],
+    "height": [
+      {
+        "value": 173,
+        "source": "sbs:volume-84"
+      }
+    ],
+    "birthday": {
+      "value": "11-30"
+    },
+    "blood_type": {
+      "value": "F"
+    }
+  },
+  "relations": []
+}

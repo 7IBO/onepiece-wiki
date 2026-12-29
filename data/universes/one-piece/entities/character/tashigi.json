@@ -1,0 +1,40 @@
+{
+  "id": "character:tashigi",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "tashigi",
+  "canonical_name_key": "character.tashigi.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.tashigi.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:98"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:98"
+      }
+    ],
+    "bounty": [
+      {
+        "value": 100000000
+      }
+    ],
+    "height": [
+      {
+        "value": 170,
+        "source": "sbs:volume-20"
+      }
+    ],
+    "birthday": {
+      "value": "10-06"
+    },
+    "blood_type": {
+      "value": "S"
+    }
+  },
+  "relations": []
+}

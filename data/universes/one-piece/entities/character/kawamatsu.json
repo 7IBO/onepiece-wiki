@@ -1,0 +1,47 @@
+{
+  "id": "character:kawamatsu",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "kawamatsu",
+  "canonical_name_key": "character.kawamatsu.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.kawamatsu.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:948"
+      }
+    ],
+    "epithet": [
+      {
+        "value_key": "character.kawamatsu.epithet.kawamatsu-the-kappa",
+        "since": "manga-chapter:948"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:948"
+      }
+    ],
+    "age": [
+      {
+        "value": 41,
+        "source": "databook-card:1385"
+      }
+    ],
+    "height": [
+      {
+        "value": 271,
+        "source": "sbs:volume-96"
+      }
+    ],
+    "birthday": {
+      "value": "06-14"
+    },
+    "blood_type": {
+      "value": "F"
+    }
+  },
+  "relations": []
+}

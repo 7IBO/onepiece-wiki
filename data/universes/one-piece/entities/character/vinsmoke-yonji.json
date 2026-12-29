@@ -1,0 +1,47 @@
+{
+  "id": "character:vinsmoke-yonji",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "vinsmoke-yonji",
+  "canonical_name_key": "character.vinsmoke-yonji.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.vinsmoke-yonji.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:826"
+      }
+    ],
+    "epithet": [
+      {
+        "value_key": "character.vinsmoke-yonji.epithet.winch-green",
+        "since": "manga-chapter:826"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:826"
+      }
+    ],
+    "age": [
+      {
+        "value": 21,
+        "source": "manga-chapter:833"
+      }
+    ],
+    "height": [
+      {
+        "value": 194,
+        "source": "sbs:volume-84"
+      }
+    ],
+    "birthday": {
+      "value": "03-02"
+    },
+    "blood_type": {
+      "value": "S"
+    }
+  },
+  "relations": []
+}

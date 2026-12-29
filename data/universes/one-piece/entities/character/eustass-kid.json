@@ -1,0 +1,62 @@
+{
+  "id": "character:eustass-kid",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "eustass-kid",
+  "canonical_name_key": "character.eustass-kid.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.eustass-kid.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:498"
+      }
+    ],
+    "epithet": [
+      {
+        "value_key": "character.eustass-kid.epithet.captain",
+        "since": "manga-chapter:498"
+      }
+    ],
+    "status": [
+      {
+        "value": "unknown"
+      }
+    ],
+    "bounty": [
+      {
+        "value": 315000000,
+        "since": "manga-chapter:498"
+      },
+      {
+        "value": 470000000,
+        "since": "manga-chapter:677"
+      },
+      {
+        "value": 3000000000,
+        "since": "manga-chapter:1053"
+      }
+    ],
+    "height": [
+      {
+        "value": 205,
+        "source": "sbs:volume-68"
+      }
+    ],
+    "birthday": {
+      "value": "01-10"
+    },
+    "blood_type": {
+      "value": "F"
+    }
+  },
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "crew:kid-pirates",
+      "qualifiers": {
+        "since": "manga-chapter:498"
+      }
+    }
+  ]
+}

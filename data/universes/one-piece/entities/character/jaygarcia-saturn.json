@@ -1,0 +1,30 @@
+{
+  "id": "character:jaygarcia-saturn",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "jaygarcia-saturn",
+  "canonical_name_key": "character.jaygarcia-saturn.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.jaygarcia-saturn.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:1073"
+      }
+    ],
+    "status": [
+      {
+        "value": "dead"
+      }
+    ]
+  },
+  "relations": [
+    {
+      "type": "resides-in",
+      "target": "location:mary-geoise",
+      "qualifiers": {
+        "since": "manga-chapter:1073"
+      }
+    }
+  ]
+}

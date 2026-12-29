@@ -1,0 +1,55 @@
+{
+  "id": "character:dracule-mihawk",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "dracule-mihawk",
+  "canonical_name_key": "character.dracule-mihawk.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.dracule-mihawk.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:50"
+      }
+    ],
+    "epithet": [
+      {
+        "value_key": "character.dracule-mihawk.epithet.hawk-eyes-mihawk",
+        "since": "manga-chapter:50"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:50"
+      }
+    ],
+    "bounty": [
+      {
+        "value": 3590000000,
+        "since": "manga-chapter:1058"
+      }
+    ],
+    "height": [
+      {
+        "value": 198,
+        "source": "sbs:volume-58"
+      }
+    ],
+    "birthday": {
+      "value": "03-09"
+    },
+    "blood_type": {
+      "value": "S"
+    }
+  },
+  "relations": [
+    {
+      "type": "resides-in",
+      "target": "location:karai-bari-island",
+      "qualifiers": {
+        "since": "manga-chapter:1058"
+      }
+    }
+  ]
+}

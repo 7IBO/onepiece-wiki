@@ -1,0 +1,45 @@
+{
+  "id": "character:napoleon",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "napoleon",
+  "canonical_name_key": "character.napoleon.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.napoleon.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:853"
+      }
+    ],
+    "epithet": [
+      {
+        "value_key": "character.napoleon.epithet.napoleon-the-bicorne",
+        "since": "manga-chapter:853"
+      }
+    ],
+    "status": [
+      {
+        "value": "unknown"
+      }
+    ],
+    "height": [
+      {
+        "value": 848,
+        "source": "databook-card:1058"
+      }
+    ],
+    "birthday": {
+      "value": "12-02"
+    }
+  },
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "crew:big-mom-pirates",
+      "qualifiers": {
+        "since": "manga-chapter:853"
+      }
+    }
+  ]
+}

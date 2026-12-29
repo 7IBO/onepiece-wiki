@@ -1,0 +1,54 @@
+{
+  "id": "character:smoker",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "smoker",
+  "canonical_name_key": "character.smoker.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.smoker.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:98"
+      }
+    ],
+    "epithet": [
+      {
+        "value_key": "character.smoker.epithet.smoker-the-white-hunter",
+        "since": "manga-chapter:98"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:98"
+      }
+    ],
+    "bounty": [
+      {
+        "value": 500000000
+      }
+    ],
+    "height": [
+      {
+        "value": 209,
+        "source": "databook-card:0122"
+      }
+    ],
+    "birthday": {
+      "value": "03-14"
+    },
+    "blood_type": {
+      "value": "XF"
+    }
+  },
+  "relations": [
+    {
+      "type": "ate-fruit",
+      "target": "devil-fruit:moku-moku-no-mi",
+      "qualifiers": {
+        "since": "manga-chapter:100"
+      }
+    }
+  ]
+}
