@@ -1,0 +1,27 @@
+{
+  "id": "character:gaburu",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "gaburu",
+  "canonical_name_key": "character.gaburu.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.gaburu.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:702"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:702"
+      },
+      {
+        "value": "dead",
+        "since": "manga-chapter:708"
+      }
+    ]
+  },
+  "relations": []
+}

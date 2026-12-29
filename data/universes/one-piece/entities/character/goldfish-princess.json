@@ -1,0 +1,23 @@
+{
+  "id": "character:goldfish-princess",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "goldfish-princess",
+  "canonical_name_key": "character.goldfish-princess.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.goldfish-princess.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:189"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:189"
+      }
+    ]
+  },
+  "relations": []
+}

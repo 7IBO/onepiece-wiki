@@ -1,0 +1,31 @@
+{
+  "id": "character:eggplant-soldier",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "eggplant-soldier",
+  "canonical_name_key": "character.eggplant-soldier.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.eggplant-soldier.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:849"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:849"
+      }
+    ]
+  },
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "crew:big-mom-pirates",
+      "qualifiers": {
+        "since": "manga-chapter:849"
+      }
+    }
+  ]
+}

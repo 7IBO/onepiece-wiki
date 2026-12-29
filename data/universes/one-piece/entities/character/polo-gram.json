@@ -1,0 +1,41 @@
+{
+  "id": "character:polo-gram",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "polo-gram",
+  "canonical_name_key": "character.polo-gram.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.polo-gram.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:1165"
+      }
+    ],
+    "status": [
+      {
+        "value": "dead"
+      }
+    ]
+  },
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "crew:whitebeard-pirates",
+      "qualifiers": {
+        "since": "manga-chapter:1165",
+        "until": "manga-chapter:1165",
+        "loyalty_status": "former_member"
+      }
+    },
+    {
+      "type": "member-of",
+      "target": "crew:polo-pirates",
+      "qualifiers": {
+        "since": "manga-chapter:1165",
+        "until": "manga-chapter:1165",
+        "loyalty_status": "former_member"
+      }
+    }
+  ]
+}

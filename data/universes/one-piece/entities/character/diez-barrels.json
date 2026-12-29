@@ -1,0 +1,44 @@
+{
+  "id": "character:diez-barrels",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "diez-barrels",
+  "canonical_name_key": "character.diez-barrels.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.diez-barrels.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:765"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:765"
+      },
+      {
+        "value": "dead",
+        "since": "manga-chapter:767"
+      }
+    ]
+  },
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "organization:marines",
+      "qualifiers": {
+        "since": "manga-chapter:765",
+        "until": "manga-chapter:765",
+        "loyalty_status": "former_member"
+      }
+    },
+    {
+      "type": "member-of",
+      "target": "crew:barrels-pirates",
+      "qualifiers": {
+        "since": "manga-chapter:765"
+      }
+    }
+  ]
+}

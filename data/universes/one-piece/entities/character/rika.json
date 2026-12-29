@@ -1,0 +1,26 @@
+{
+  "id": "character:rika",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "rika",
+  "canonical_name_key": "character.rika.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.rika.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:3"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:3"
+      }
+    ],
+    "birthday": {
+      "value": "06-18"
+    }
+  },
+  "relations": []
+}

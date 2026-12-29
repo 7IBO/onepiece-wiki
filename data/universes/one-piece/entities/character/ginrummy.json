@@ -1,0 +1,40 @@
+{
+  "id": "character:ginrummy",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "ginrummy",
+  "canonical_name_key": "character.ginrummy.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.ginrummy.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:808"
+      }
+    ],
+    "status": [
+      {
+        "value": "unknown"
+      }
+    ],
+    "birthday": {
+      "value": "01-23"
+    }
+  },
+  "relations": [
+    {
+      "type": "ate-fruit",
+      "target": "devil-fruit:smile",
+      "qualifiers": {
+        "since": "manga-chapter:808"
+      }
+    },
+    {
+      "type": "member-of",
+      "target": "crew:beasts-pirates",
+      "qualifiers": {
+        "since": "manga-chapter:808"
+      }
+    }
+  ]
+}

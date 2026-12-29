@@ -1,0 +1,30 @@
+{
+  "id": "character:portgas-d-rouge",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "portgas-d-rouge",
+  "canonical_name_key": "character.portgas-d-rouge.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.portgas-d-rouge.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:550"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:550"
+      },
+      {
+        "value": "dead",
+        "since": "manga-chapter:551"
+      }
+    ],
+    "birthday": {
+      "value": "06-10"
+    }
+  },
+  "relations": []
+}

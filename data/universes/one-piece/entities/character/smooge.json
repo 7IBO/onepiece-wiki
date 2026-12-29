@@ -1,0 +1,23 @@
+{
+  "id": "character:smooge",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "smooge",
+  "canonical_name_key": "character.smooge.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.smooge.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:691"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:691"
+      }
+    ]
+  },
+  "relations": []
+}

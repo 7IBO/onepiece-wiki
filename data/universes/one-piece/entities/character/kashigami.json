@@ -1,0 +1,26 @@
+{
+  "id": "character:kashigami",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "kashigami",
+  "canonical_name_key": "character.kashigami.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.kashigami.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:287"
+      }
+    ],
+    "status": [
+      {
+        "value": "dead",
+        "since": "manga-chapter:287"
+      }
+    ],
+    "birthday": {
+      "value": "11-04"
+    }
+  },
+  "relations": []
+}

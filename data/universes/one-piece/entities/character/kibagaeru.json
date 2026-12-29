@@ -1,0 +1,40 @@
+{
+  "id": "character:kibagaeru",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "kibagaeru",
+  "canonical_name_key": "character.kibagaeru.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.kibagaeru.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:306"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:306"
+      }
+    ]
+  },
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "crew:foxy-pirates",
+      "qualifiers": {
+        "since": "manga-chapter:306"
+      }
+    },
+    {
+      "type": "member-of",
+      "target": "crew:fanged-toad-pirates",
+      "qualifiers": {
+        "since": "manga-chapter:306",
+        "until": "manga-chapter:306",
+        "loyalty_status": "former_member"
+      }
+    }
+  ]
+}

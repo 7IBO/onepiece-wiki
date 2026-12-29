@@ -1,0 +1,40 @@
+{
+  "id": "character:doma",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "doma",
+  "canonical_name_key": "character.doma.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.doma.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:551"
+      }
+    ],
+    "epithet": [
+      {
+        "value_key": "character.doma.epithet.bohemian-knight",
+        "since": "manga-chapter:551"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:551"
+      }
+    ],
+    "birthday": {
+      "value": "02-01"
+    }
+  },
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "crew:whitebeard-pirates",
+      "qualifiers": {
+        "since": "manga-chapter:551"
+      }
+    }
+  ]
+}

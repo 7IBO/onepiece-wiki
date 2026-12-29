@@ -1,0 +1,39 @@
+{
+  "id": "character:yorki",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "yorki",
+  "canonical_name_key": "character.yorki.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.yorki.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:486"
+      }
+    ],
+    "epithet": [
+      {
+        "value_key": "character.yorki.epithet.calico-yorki",
+        "since": "manga-chapter:487"
+      }
+    ],
+    "status": [
+      {
+        "value": "unknown"
+      }
+    ],
+    "birthday": {
+      "value": "04-09"
+    }
+  },
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "crew:rumbar-pirates",
+      "qualifiers": {
+        "since": "manga-chapter:486"
+      }
+    }
+  ]
+}

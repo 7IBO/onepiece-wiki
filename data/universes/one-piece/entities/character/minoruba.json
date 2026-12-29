@@ -1,0 +1,26 @@
+{
+  "id": "character:minoruba",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "minoruba",
+  "canonical_name_key": "character.minoruba.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.minoruba.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:499"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:499"
+      }
+    ],
+    "birthday": {
+      "value": "02-18"
+    }
+  },
+  "relations": []
+}

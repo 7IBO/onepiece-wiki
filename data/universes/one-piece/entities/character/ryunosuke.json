@@ -1,0 +1,22 @@
+{
+  "id": "character:ryunosuke",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "ryunosuke",
+  "canonical_name_key": "character.ryunosuke.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.ryunosuke.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:804"
+      }
+    ],
+    "status": [
+      {
+        "value": "dead"
+      }
+    ]
+  },
+  "relations": []
+}

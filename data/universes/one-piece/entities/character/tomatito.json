@@ -1,0 +1,23 @@
+{
+  "id": "character:tomatito",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "tomatito",
+  "canonical_name_key": "character.tomatito.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.tomatito.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:956"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:956"
+      }
+    ]
+  },
+  "relations": []
+}

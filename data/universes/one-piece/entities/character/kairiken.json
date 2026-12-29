@@ -1,0 +1,26 @@
+{
+  "id": "character:kairiken",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "kairiken",
+  "canonical_name_key": "character.kairiken.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.kairiken.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:499"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:499"
+      }
+    ],
+    "birthday": {
+      "value": "01-24"
+    }
+  },
+  "relations": []
+}

@@ -1,0 +1,27 @@
+{
+  "id": "character:joy-boy",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "joy-boy",
+  "canonical_name_key": "character.joy-boy.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.joy-boy.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:628"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:628"
+      },
+      {
+        "value": "dead",
+        "since": "manga-chapter:1115"
+      }
+    ]
+  },
+  "relations": []
+}

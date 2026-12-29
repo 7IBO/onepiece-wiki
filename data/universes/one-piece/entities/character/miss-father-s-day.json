@@ -1,0 +1,35 @@
+{
+  "id": "character:miss-father-s-day",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "miss-father-s-day",
+  "canonical_name_key": "character.miss-father-s-day.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.miss-father-s-day.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:205"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:205"
+      }
+    ],
+    "birthday": {
+      "value": "06-21"
+    }
+  },
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "organization:baroque-works",
+      "qualifiers": {
+        "since": "manga-chapter:205",
+        "until": "manga-chapter:218"
+      }
+    }
+  ]
+}

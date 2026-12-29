@@ -1,0 +1,43 @@
+{
+  "id": "character:sham",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "sham",
+  "canonical_name_key": "character.sham.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.sham.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:31"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:31"
+      }
+    ],
+    "height": [
+      {
+        "value": 201,
+        "source": "databook-card:0067"
+      }
+    ],
+    "birthday": {
+      "value": "04-19"
+    },
+    "blood_type": {
+      "value": "X"
+    }
+  },
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "crew:black-cat-pirates",
+      "qualifiers": {
+        "since": "manga-chapter:31"
+      }
+    }
+  ]
+}

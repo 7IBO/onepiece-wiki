@@ -1,0 +1,42 @@
+{
+  "id": "character:heppoko",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "heppoko",
+  "canonical_name_key": "character.heppoko.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.heppoko.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:2"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:2"
+      }
+    ],
+    "birthday": {
+      "value": "09-02"
+    }
+  },
+  "relations": [
+    {
+      "type": "resides-in",
+      "target": "location:goat-island",
+      "qualifiers": {
+        "since": "manga-chapter:2"
+      }
+    },
+    {
+      "type": "member-of",
+      "target": "crew:alvida-pirates",
+      "qualifiers": {
+        "since": "manga-chapter:2",
+        "until": "manga-chapter:3"
+      }
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "id": "character:milo",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "milo",
+  "canonical_name_key": "character.milo.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.milo.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:717"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:717"
+      }
+    ]
+  },
+  "relations": []
+}

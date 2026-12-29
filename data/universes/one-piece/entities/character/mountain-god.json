@@ -1,0 +1,30 @@
+{
+  "id": "character:mountain-god",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "mountain-god",
+  "canonical_name_key": "character.mountain-god.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.mountain-god.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:960"
+      }
+    ],
+    "status": [
+      {
+        "value": "unknown"
+      }
+    ]
+  },
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "organization:kouzuki-family",
+      "qualifiers": {
+        "since": "manga-chapter:963"
+      }
+    }
+  ]
+}

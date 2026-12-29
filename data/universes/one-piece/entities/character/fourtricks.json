@@ -1,0 +1,38 @@
+{
+  "id": "character:fourtricks",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "fourtricks",
+  "canonical_name_key": "character.fourtricks.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.fourtricks.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:994"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:994"
+      }
+    ]
+  },
+  "relations": [
+    {
+      "type": "ate-fruit",
+      "target": "devil-fruit:smile",
+      "qualifiers": {
+        "since": "manga-chapter:994"
+      }
+    },
+    {
+      "type": "member-of",
+      "target": "crew:beasts-pirates",
+      "qualifiers": {
+        "since": "manga-chapter:994"
+      }
+    }
+  ]
+}

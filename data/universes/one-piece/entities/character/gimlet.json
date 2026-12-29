@@ -1,0 +1,23 @@
+{
+  "id": "character:gimlet",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "gimlet",
+  "canonical_name_key": "character.gimlet.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.gimlet.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:775"
+      }
+    ],
+    "status": [
+      {
+        "value": "dead",
+        "since": "manga-chapter:775"
+      }
+    ]
+  },
+  "relations": []
+}

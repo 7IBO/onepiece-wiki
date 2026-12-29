@@ -1,0 +1,33 @@
+{
+  "id": "character:pudding-pudding",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "pudding-pudding",
+  "canonical_name_key": "character.pudding-pudding.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.pudding-pudding.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:75"
+      }
+    ],
+    "status": [
+      {
+        "value": "dead"
+      }
+    ],
+    "birthday": {
+      "value": "05-16"
+    }
+  },
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "organization:marines",
+      "qualifiers": {
+        "since": "manga-chapter:75"
+      }
+    }
+  ]
+}

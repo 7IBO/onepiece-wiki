@@ -1,0 +1,34 @@
+{
+  "id": "character:peterman",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "peterman",
+  "canonical_name_key": "character.peterman.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.peterman.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:499"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:499"
+      }
+    ],
+    "birthday": {
+      "value": "01-04"
+    }
+  },
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "organization:hound-pets",
+      "qualifiers": {
+        "since": "manga-chapter:501"
+      }
+    }
+  ]
+}

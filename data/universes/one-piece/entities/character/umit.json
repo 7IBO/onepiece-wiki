@@ -1,0 +1,32 @@
+{
+  "id": "character:umit",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "umit",
+  "canonical_name_key": "character.umit.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.umit.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:860"
+      }
+    ],
+    "epithet": [
+      {
+        "value_key": "character.umit.epithet.deep-sea-currents",
+        "since": "manga-chapter:860"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:860"
+      }
+    ],
+    "birthday": {
+      "value": "09-23"
+    }
+  },
+  "relations": []
+}

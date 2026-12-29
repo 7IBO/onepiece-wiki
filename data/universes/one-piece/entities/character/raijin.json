@@ -1,0 +1,56 @@
+{
+  "id": "character:raijin",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "raijin",
+  "canonical_name_key": "character.raijin.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.raijin.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:933"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:933"
+      }
+    ],
+    "age": [
+      {
+        "value": 45,
+        "source": "databook-card:1346"
+      }
+    ],
+    "height": [
+      {
+        "value": 200,
+        "source": "sbs:volume-97"
+      }
+    ],
+    "birthday": {
+      "value": "06-04"
+    },
+    "blood_type": {
+      "value": "X"
+    }
+  },
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "crew:beasts-pirates",
+      "qualifiers": {
+        "since": "manga-chapter:986"
+      }
+    },
+    {
+      "type": "member-of",
+      "target": "organization:orochi-oniwabanshu",
+      "qualifiers": {
+        "since": "manga-chapter:933"
+      }
+    }
+  ]
+}

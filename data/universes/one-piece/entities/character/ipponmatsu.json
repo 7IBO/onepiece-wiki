@@ -1,0 +1,35 @@
+{
+  "id": "character:ipponmatsu",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "ipponmatsu",
+  "canonical_name_key": "character.ipponmatsu.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.ipponmatsu.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:97"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:97"
+      }
+    ],
+    "height": [
+      {
+        "value": 157,
+        "source": "databook-card:0118"
+      }
+    ],
+    "birthday": {
+      "value": "01-31"
+    },
+    "blood_type": {
+      "value": "X"
+    }
+  },
+  "relations": []
+}

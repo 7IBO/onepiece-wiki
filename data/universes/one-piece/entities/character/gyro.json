@@ -1,0 +1,46 @@
+{
+  "id": "character:gyro",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "gyro",
+  "canonical_name_key": "character.gyro.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.gyro.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:611"
+      }
+    ],
+    "epithet": [
+      {
+        "value_key": "character.gyro.epithet.crab-hand-gyro",
+        "since": "manga-chapter:611"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:611"
+      }
+    ],
+    "bounty": [
+      {
+        "value": 73000000,
+        "since": "manga-chapter:611"
+      }
+    ],
+    "birthday": {
+      "value": "06-22"
+    }
+  },
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "crew:gyro-pirates",
+      "qualifiers": {
+        "since": "manga-chapter:611"
+      }
+    }
+  ]
+}

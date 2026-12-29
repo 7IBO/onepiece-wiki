@@ -1,0 +1,31 @@
+{
+  "id": "character:gina",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "gina",
+  "canonical_name_key": "character.gina.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.gina.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:318"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:318"
+      }
+    ]
+  },
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "crew:foxy-pirates",
+      "qualifiers": {
+        "since": "manga-chapter:318"
+      }
+    }
+  ]
+}
