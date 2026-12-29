@@ -111,10 +111,10 @@ The single commit per submission carries:
 <conventional-type>(<scope>): <subject>
 
 <body explaining the change>
-
-Authored-by: <github-username> via dashboard
-Co-Authored-By: <name> <email>
 ```
+
+The bot is its only author; the human is named in the pull request body
+(ADR-016).
 
 Example:
 
@@ -123,9 +123,6 @@ data(onepiece): update character:monkey-d-luffy bounty after Wano
 
 Add bounty entry of 3,000,000,000 berries as of chapter 1053,
 issued after the defeat of Kaido.
-
-Authored-by: shanks-fan99 via dashboard
-Co-Authored-By: shanks-fan99 <shanks.fan99@example.com>
 ```
 
 ## Pull request body
@@ -273,10 +270,9 @@ This keeps the inner loop fast.
 
 The dashboard opens every edit as a labelled PR (`edit` + `via-dashboard`)
 authored by the GitHub App bot, and names the human in the PR body
-(ADR-016). An admin merges it from the moderation queue; an image
-promotion (`apps/dashboard/server/admin-promote.ts`) merges its own PR.
-Nothing merges by itself: a workflow that did, on a co-author trailer the
-dashboard no longer writes, was removed on 2026-12-29. Bringing
+(ADR-016). An admin merges it from the moderation queue. Nothing merges
+by itself: a workflow that did, on a co-author trailer the save flow no
+longer writes, was removed on 2026-12-29. Bringing
 auto-merge back needs a trust signal that the bot writes and a
 contributor cannot forge.
 
@@ -286,7 +282,8 @@ blocks `pull_request_target` by default in public repositories since
 
 Every workflow names its actions by commit, with the version beside it:
 a tag can be moved, and several of these workflows write to the
-repository. Without a `bun-version`, `setup-bun` takes the one of
+repository. Nothing updates these commits by itself: they are read again
+with the monthly pass of dependencies. Without a `bun-version`, `setup-bun` takes the one of
 `packageManager`.
 
 ## Local development
