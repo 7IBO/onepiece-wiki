@@ -17,14 +17,25 @@ this file is the current status + the open threads.
 
 **Last updated**: 2026-12-29 (une révélation ne se devine plus avant l'heure)
 
+## 2026-12-30 : 389 autres noms en français
+
+- Arcs, sagas, équipages, organisations, navires, armes, fruits et
+  personnages prennent leur nom français quand il diffère de l'anglais :
+  Alabasta, Équipage de Barbe Noire, Vogue Merry, Hermep, Octo.
+- Un titre français qui dit une vraie identité n'est pas repris (Alber pour
+  King, Mikita pour Miss Valentine) : ces fiches gardent leur nom anglais.
+- 63 noms anglais de personnages perdent la mention d'édition que l'import y
+  avait laissée : « Charlotte Basans (WT100) » devient « Charlotte Basans ».
+- Restent en anglais les noms sans lien français sûr, les titres de chapitres
+  et presque tous les surnoms.
+
 ## 2026-12-30 : 263 lieux en français
 
 - Le nom français vient du lien que chaque page de la copie officielle fait
   vers le wiki français : 160 changent (Pays des Wa, Village de Sirop, Cap
   des Jumeaux), les autres s'écrivent pareil dans les deux langues.
 - 101 lieux gardent leur nom anglais : 93 n'ont pas de lien français dans la
-  copie, les autres en ont un qui n'est pas un nom français sûr. Les arcs
-  restent presque tous en anglais.
+  copie, les autres en ont un qui n'est pas un nom français sûr.
 - Le filtre d'une liste trouve aussi une page par son nom anglais.
 - Des noms japonais coupés à l'import (Momoiro Island s'écrivait « 島 ») sont
   complétés, et les « N/A » retirés.
