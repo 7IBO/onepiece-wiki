@@ -1,0 +1,31 @@
+{
+  "id": "character:ethanbaron-v-nusjuro",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "ethanbaron-v-nusjuro",
+  "canonical_name_key": "character.ethanbaron-v-nusjuro.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.ethanbaron-v-nusjuro.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:1086"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:1086"
+      }
+    ]
+  },
+  "relations": [
+    {
+      "type": "resides-in",
+      "target": "location:mary-geoise",
+      "qualifiers": {
+        "since": "manga-chapter:1086"
+      }
+    }
+  ]
+}

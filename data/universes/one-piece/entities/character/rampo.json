@@ -1,0 +1,23 @@
+{
+  "id": "character:rampo",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "rampo",
+  "canonical_name_key": "character.rampo.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.rampo.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:733"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:733"
+      }
+    ]
+  },
+  "relations": []
+}

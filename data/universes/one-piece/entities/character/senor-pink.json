@@ -1,0 +1,56 @@
+{
+  "id": "character:senor-pink",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "senor-pink",
+  "canonical_name_key": "character.senor-pink.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.senor-pink.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:702"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:702"
+      }
+    ],
+    "age": [
+      {
+        "value": 46,
+        "source": "sbs:volume-75"
+      }
+    ],
+    "height": [
+      {
+        "value": 244,
+        "source": "databook-card:0904"
+      }
+    ],
+    "birthday": {
+      "value": "06-12"
+    },
+    "blood_type": {
+      "value": "X"
+    }
+  },
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "crew:donquixote-pirates",
+      "qualifiers": {
+        "since": "manga-chapter:702"
+      }
+    },
+    {
+      "type": "ate-fruit",
+      "target": "devil-fruit:sui-sui-no-mi",
+      "qualifiers": {
+        "since": "manga-chapter:735"
+      }
+    }
+  ]
+}

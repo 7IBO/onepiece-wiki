@@ -1,0 +1,40 @@
+{
+  "id": "character:lulu",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "lulu",
+  "canonical_name_key": "character.lulu.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.lulu.name.lulu",
+        "name_type": "alias",
+        "since": "manga-chapter:324"
+      },
+      {
+        "value_key": "character.lulu.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:366"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:324"
+      }
+    ],
+    "height": [
+      {
+        "value": 206,
+        "source": "databook-card:0379"
+      }
+    ],
+    "birthday": {
+      "value": "01-02"
+    },
+    "blood_type": {
+      "value": "S"
+    }
+  },
+  "relations": []
+}

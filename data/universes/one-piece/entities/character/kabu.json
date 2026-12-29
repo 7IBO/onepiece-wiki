@@ -1,0 +1,41 @@
+{
+  "id": "character:kabu",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "kabu",
+  "canonical_name_key": "character.kabu.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.kabu.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:711"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:711"
+      }
+    ],
+    "birthday": {
+      "value": "07-01"
+    }
+  },
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "crew:tontatta-pirates",
+      "qualifiers": {
+        "since": "manga-chapter:799"
+      }
+    },
+    {
+      "type": "ate-fruit",
+      "target": "devil-fruit:mushi-mushi-no-mi-model-kabutomushi",
+      "qualifiers": {
+        "since": "manga-chapter:718"
+      }
+    }
+  ]
+}

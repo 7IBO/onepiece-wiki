@@ -1,0 +1,61 @@
+{
+  "id": "character:pekoms",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "pekoms",
+  "canonical_name_key": "character.pekoms.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.pekoms.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:652"
+      }
+    ],
+    "status": [
+      {
+        "value": "unknown"
+      }
+    ],
+    "bounty": [
+      {
+        "value": 330000000,
+        "since": "manga-chapter:652"
+      }
+    ],
+    "age": [
+      {
+        "value": 27,
+        "source": "databook-card:0764"
+      }
+    ],
+    "height": [
+      {
+        "value": 232,
+        "source": "databook-card:0764"
+      }
+    ],
+    "birthday": {
+      "value": "04-11"
+    },
+    "blood_type": {
+      "value": "S"
+    }
+  },
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "crew:big-mom-pirates",
+      "qualifiers": {
+        "since": "manga-chapter:652"
+      }
+    },
+    {
+      "type": "ate-fruit",
+      "target": "devil-fruit:kame-kame-no-mi",
+      "qualifiers": {
+        "since": "manga-chapter:822"
+      }
+    }
+  ]
+}

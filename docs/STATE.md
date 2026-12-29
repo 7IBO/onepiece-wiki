@@ -26,6 +26,19 @@ this file is the current status + the open threads.
 - La limite d'envois de l'atelier suit l'adresse IP d'un anonyme, plus
   son pseudo. Le compteur reste en mémoire, donc un par instance.
 
+## 2026-12-29 : deuxième lot de 95 personnages
+
+- Kuma, Igaram, Jozu, Koala, Wyper, les quatre autres Doyens et 86
+  autres, par la même méthode (ADR-151). Le wiki en compte 655.
+- Douze morts connues ont leur chapitre (`death` dans la table) : Barbe
+  Blanche 576, Oden 818, Vegapunk 1108. Avant, seul un lecteur arrivé à la
+  fin les voyait.
+- Douze personnages ont leurs fausses morts (`believed_dead`) : Pell est présumé mort
+  de 208 à 217, Saul de 397 à 1066. Les 460 personnages plus anciens n'ont
+  pas été revus pour cela.
+- À corriger : `parseBountyEntries` range mal une prime qui a baissé ; celle
+  de Jango est laissée de côté en attendant.
+
 ## 2026-12-29 : cent personnages principaux ajoutés
 
 - Law, Vivi, Doflamingo, Crocodile, Kaidou, Garp et 94 autres, lus dans
@@ -39,7 +52,7 @@ this file is the current status + the open threads.
 - À redater : les fiches de fruit déjà en ligne qui s'ouvrent au premier
   usage du pouvoir, avant que l'histoire le nomme (Ito Ito 234 au lieu de
   724, Soru Soru 651 au lieu de 835, celui de Yamato 996 au lieu de 1020).
-- Reste à faire : les 1 870 autres personnages, les chapitres où chacun
+- Reste à faire : les 1 775 autres personnages, les chapitres où chacun
   apparaît, puis les organisations, îles et arcs manquants.
 
 ## 2026-12-29 : Fandom lu dans sa copie officielle

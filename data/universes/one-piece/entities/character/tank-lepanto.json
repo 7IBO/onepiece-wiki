@@ -1,0 +1,26 @@
+{
+  "id": "character:tank-lepanto",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "tank-lepanto",
+  "canonical_name_key": "character.tank-lepanto.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.tank-lepanto.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:708"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:708"
+      }
+    ],
+    "birthday": {
+      "value": "11-28"
+    }
+  },
+  "relations": []
+}

@@ -1,0 +1,58 @@
+{
+  "id": "character:pell",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "pell",
+  "canonical_name_key": "character.pell.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.pell.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:169"
+      }
+    ],
+    "epithet": [
+      {
+        "value_key": "character.pell.epithet.pell-the-falcon",
+        "since": "manga-chapter:169"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:169"
+      },
+      {
+        "value": "presumed_dead",
+        "since": "manga-chapter:208",
+        "epistemic_status": "believed_by_world"
+      },
+      {
+        "value": "alive",
+        "since": "manga-chapter:217"
+      }
+    ],
+    "height": [
+      {
+        "value": 189,
+        "source": "databook-card:0199"
+      }
+    ],
+    "birthday": {
+      "value": "08-23"
+    },
+    "blood_type": {
+      "value": "X"
+    }
+  },
+  "relations": [
+    {
+      "type": "ate-fruit",
+      "target": "devil-fruit:tori-tori-no-mi-model-falcon",
+      "qualifiers": {
+        "since": "manga-chapter:169"
+      }
+    }
+  ]
+}

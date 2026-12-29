@@ -1,0 +1,35 @@
+{
+  "id": "character:yosaku",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "yosaku",
+  "canonical_name_key": "character.yosaku.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.yosaku.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:42"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:42"
+      }
+    ],
+    "height": [
+      {
+        "value": 185,
+        "source": "databook-card:0071"
+      }
+    ],
+    "birthday": {
+      "value": "11-10"
+    },
+    "blood_type": {
+      "value": "F"
+    }
+  },
+  "relations": []
+}

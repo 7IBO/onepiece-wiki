@@ -1,0 +1,43 @@
+{
+  "id": "character:mr-5",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "mr-5",
+  "canonical_name_key": "character.mr-5.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.mr-5.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:110"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:110"
+      }
+    ],
+    "height": [
+      {
+        "value": 197,
+        "source": "databook-card:0139"
+      }
+    ],
+    "birthday": {
+      "value": "07-26"
+    },
+    "blood_type": {
+      "value": "X"
+    }
+  },
+  "relations": [
+    {
+      "type": "ate-fruit",
+      "target": "devil-fruit:bomu-bomu-no-mi",
+      "qualifiers": {
+        "since": "manga-chapter:111"
+      }
+    }
+  ]
+}

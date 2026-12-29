@@ -1,0 +1,26 @@
+{
+  "id": "character:flapper",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "flapper",
+  "canonical_name_key": "character.flapper.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.flapper.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:711"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:711"
+      }
+    ],
+    "birthday": {
+      "value": "07-28"
+    }
+  },
+  "relations": []
+}

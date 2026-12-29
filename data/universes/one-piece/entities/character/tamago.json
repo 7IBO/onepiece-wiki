@@ -1,0 +1,62 @@
+{
+  "id": "character:tamago",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "tamago",
+  "canonical_name_key": "character.tamago.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.tamago.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:652"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:652"
+      }
+    ],
+    "bounty": [
+      {
+        "value": 429000000,
+        "since": "manga-chapter:850"
+      }
+    ],
+    "age": [
+      {
+        "value": 46,
+        "source": "databook-card:0765"
+      }
+    ],
+    "height": [
+      {
+        "value": 301,
+        "source": "databook-card:0765"
+      }
+    ],
+    "birthday": {
+      "value": "05-14"
+    },
+    "blood_type": {
+      "value": "XF"
+    }
+  },
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "crew:big-mom-pirates",
+      "qualifiers": {
+        "since": "manga-chapter:652"
+      }
+    },
+    {
+      "type": "ate-fruit",
+      "target": "devil-fruit:tama-tama-no-mi",
+      "qualifiers": {
+        "since": "manga-chapter:853"
+      }
+    }
+  ]
+}

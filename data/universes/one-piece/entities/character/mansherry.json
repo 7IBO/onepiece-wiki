@@ -1,0 +1,48 @@
+{
+  "id": "character:mansherry",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "mansherry",
+  "canonical_name_key": "character.mansherry.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.mansherry.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:717"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:717"
+      }
+    ],
+    "age": [
+      {
+        "value": 25,
+        "source": "databook-card:0935"
+      }
+    ],
+    "height": [
+      {
+        "value": 20
+      }
+    ],
+    "birthday": {
+      "value": "01-28"
+    },
+    "blood_type": {
+      "value": "X"
+    }
+  },
+  "relations": [
+    {
+      "type": "ate-fruit",
+      "target": "devil-fruit:chiyu-chiyu-no-mi",
+      "qualifiers": {
+        "since": "manga-chapter:774"
+      }
+    }
+  ]
+}

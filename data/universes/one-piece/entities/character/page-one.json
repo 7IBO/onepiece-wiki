@@ -1,0 +1,56 @@
+{
+  "id": "character:page-one",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "page-one",
+  "canonical_name_key": "character.page-one.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.page-one.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:929"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:929"
+      }
+    ],
+    "age": [
+      {
+        "value": 20,
+        "source": "sbs:volume-97"
+      }
+    ],
+    "height": [
+      {
+        "value": 171,
+        "source": "sbs:volume-97"
+      }
+    ],
+    "birthday": {
+      "value": "02-10"
+    },
+    "blood_type": {
+      "value": "X"
+    }
+  },
+  "relations": [
+    {
+      "type": "resides-in",
+      "target": "location:wano-country",
+      "qualifiers": {
+        "since": "manga-chapter:929"
+      }
+    },
+    {
+      "type": "ate-fruit",
+      "target": "devil-fruit:ryu-ryu-no-mi-model-spinosaurus",
+      "qualifiers": {
+        "since": "manga-chapter:929"
+      }
+    }
+  ]
+}

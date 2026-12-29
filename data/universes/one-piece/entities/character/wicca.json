@@ -1,0 +1,29 @@
+{
+  "id": "character:wicca",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "wicca",
+  "canonical_name_key": "character.wicca.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.wicca.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:711"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:711"
+      }
+    ],
+    "age": [
+      {
+        "value": 27,
+        "source": "manga-chapter:722"
+      }
+    ]
+  },
+  "relations": []
+}

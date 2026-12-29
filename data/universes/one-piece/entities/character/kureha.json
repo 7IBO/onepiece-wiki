@@ -1,0 +1,41 @@
+{
+  "id": "character:kureha",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "kureha",
+  "canonical_name_key": "character.kureha.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.kureha.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:134"
+      }
+    ],
+    "epithet": [
+      {
+        "value_key": "character.kureha.epithet.witch",
+        "since": "manga-chapter:134"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:134"
+      }
+    ],
+    "height": [
+      {
+        "value": 188,
+        "source": "databook-card:0162"
+      }
+    ],
+    "birthday": {
+      "value": "09-08"
+    },
+    "blood_type": {
+      "value": "S"
+    }
+  },
+  "relations": []
+}

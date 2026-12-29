@@ -1,0 +1,35 @@
+{
+  "id": "character:koala",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "koala",
+  "canonical_name_key": "character.koala.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.koala.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:622"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:622"
+      }
+    ],
+    "height": [
+      {
+        "value": 160,
+        "source": "sbs:volume-77"
+      }
+    ],
+    "birthday": {
+      "value": "10-25"
+    },
+    "blood_type": {
+      "value": "F"
+    }
+  },
+  "relations": []
+}

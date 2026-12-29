@@ -1,0 +1,31 @@
+{
+  "id": "character:shepherd-ju-peter",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "shepherd-ju-peter",
+  "canonical_name_key": "character.shepherd-ju-peter.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.shepherd-ju-peter.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:1086"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:1086"
+      }
+    ]
+  },
+  "relations": [
+    {
+      "type": "resides-in",
+      "target": "location:mary-geoise",
+      "qualifiers": {
+        "since": "manga-chapter:1086"
+      }
+    }
+  ]
+}

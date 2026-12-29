@@ -1,0 +1,49 @@
+{
+  "id": "character:gotti",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "gotti",
+  "canonical_name_key": "character.gotti.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.gotti.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:825"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:825"
+      }
+    ],
+    "age": [
+      {
+        "value": 33,
+        "source": "databook-card:0984"
+      }
+    ],
+    "height": [
+      {
+        "value": 375,
+        "source": "databook-card:0984"
+      }
+    ],
+    "birthday": {
+      "value": "05-21"
+    },
+    "blood_type": {
+      "value": "S"
+    }
+  },
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "crew:fire-tank-pirates",
+      "qualifiers": {
+        "since": "manga-chapter:825"
+      }
+    }
+  ]
+}

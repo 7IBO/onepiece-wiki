@@ -1,0 +1,40 @@
+{
+  "id": "character:mozu-and-kiwi",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "mozu-and-kiwi",
+  "canonical_name_key": "character.mozu-and-kiwi.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.mozu-and-kiwi.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:335"
+      }
+    ],
+    "epithet": [
+      {
+        "value_key": "character.mozu-and-kiwi.epithet.square-sisters",
+        "since": "manga-chapter:335"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:335"
+      }
+    ],
+    "height": [
+      {
+        "value": 187
+      }
+    ],
+    "birthday": {
+      "value": "01-07"
+    },
+    "blood_type": {
+      "value": "F"
+    }
+  },
+  "relations": []
+}

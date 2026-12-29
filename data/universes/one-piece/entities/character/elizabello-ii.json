@@ -1,0 +1,47 @@
+{
+  "id": "character:elizabello-ii",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "elizabello-ii",
+  "canonical_name_key": "character.elizabello-ii.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.elizabello-ii.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:704"
+      }
+    ],
+    "epithet": [
+      {
+        "value_key": "character.elizabello-ii.epithet.the-fighting-king",
+        "since": "manga-chapter:704"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:704"
+      }
+    ],
+    "age": [
+      {
+        "value": 57,
+        "source": "databook-card:0844"
+      }
+    ],
+    "height": [
+      {
+        "value": 436,
+        "source": "databook-card:0844"
+      }
+    ],
+    "birthday": {
+      "value": "02-02"
+    },
+    "blood_type": {
+      "value": "F"
+    }
+  },
+  "relations": []
+}

@@ -1,0 +1,46 @@
+{
+  "id": "character:tama",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "tama",
+  "canonical_name_key": "character.tama.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.tama.name.tama",
+        "name_type": "alias",
+        "since": "manga-chapter:911"
+      },
+      {
+        "value_key": "character.tama.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:1065"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:911"
+      }
+    ],
+    "age": [
+      {
+        "value": 8,
+        "source": "manga-chapter:911"
+      }
+    ],
+    "height": [
+      {
+        "value": 108,
+        "source": "databook-card:1257"
+      }
+    ],
+    "birthday": {
+      "value": "03-03"
+    },
+    "blood_type": {
+      "value": "F"
+    }
+  },
+  "relations": []
+}

@@ -1,0 +1,63 @@
+{
+  "id": "character:van-augur",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "van-augur",
+  "canonical_name_key": "character.van-augur.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.van-augur.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:234"
+      }
+    ],
+    "epithet": [
+      {
+        "value_key": "character.van-augur.epithet.the-supersonic",
+        "since": "manga-chapter:234"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:234"
+      }
+    ],
+    "height": [
+      {
+        "value": 340,
+        "source": "databook-card:0273"
+      }
+    ],
+    "birthday": {
+      "value": "10-05"
+    },
+    "blood_type": {
+      "value": "X"
+    }
+  },
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "crew:blackbeard-pirates",
+      "qualifiers": {
+        "since": "manga-chapter:234"
+      }
+    },
+    {
+      "type": "resides-in",
+      "target": "location:hachinosu",
+      "qualifiers": {
+        "since": "manga-chapter:1059"
+      }
+    },
+    {
+      "type": "ate-fruit",
+      "target": "devil-fruit:wapu-wapu-no-mi",
+      "qualifiers": {
+        "since": "manga-chapter:1063"
+      }
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "id": "character:matsuge",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "matsuge",
+  "canonical_name_key": "character.matsuge.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.matsuge.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:162"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:162"
+      }
+    ],
+    "height": [
+      {
+        "value": 190,
+        "source": "databook-card:0188"
+      }
+    ],
+    "birthday": {
+      "value": "08-17"
+    },
+    "blood_type": {
+      "value": "F"
+    }
+  },
+  "relations": []
+}

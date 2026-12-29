@@ -1,0 +1,41 @@
+{
+  "id": "character:fukurou",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "fukurou",
+  "canonical_name_key": "character.fukurou.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.fukurou.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:375"
+      }
+    ],
+    "epithet": [
+      {
+        "value_key": "character.fukurou.epithet.fukurou-the-silent",
+        "since": "manga-chapter:400"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:375"
+      }
+    ],
+    "height": [
+      {
+        "value": 331,
+        "source": "databook-card:0405"
+      }
+    ],
+    "birthday": {
+      "value": "06-29"
+    },
+    "blood_type": {
+      "value": "S"
+    }
+  },
+  "relations": []
+}

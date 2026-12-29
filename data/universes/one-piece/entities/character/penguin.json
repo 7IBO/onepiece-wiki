@@ -1,0 +1,28 @@
+{
+  "id": "character:penguin",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "penguin",
+  "canonical_name_key": "character.penguin.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.penguin.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:945"
+      }
+    ],
+    "status": [
+      {
+        "value": "unknown"
+      }
+    ],
+    "birthday": {
+      "value": "04-25"
+    },
+    "blood_type": {
+      "value": "X"
+    }
+  },
+  "relations": []
+}

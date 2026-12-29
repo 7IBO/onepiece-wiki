@@ -1,0 +1,26 @@
+{
+  "id": "character:tyrannosaurus",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "tyrannosaurus",
+  "canonical_name_key": "character.tyrannosaurus.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.tyrannosaurus.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:326"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:326"
+      }
+    ],
+    "birthday": {
+      "value": "10-20"
+    }
+  },
+  "relations": []
+}

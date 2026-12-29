@@ -1,0 +1,49 @@
+{
+  "id": "character:mohji",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "mohji",
+  "canonical_name_key": "character.mohji.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.mohji.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:12"
+      }
+    ],
+    "epithet": [
+      {
+        "value_key": "character.mohji.epithet.beast-tamer",
+        "since": "manga-chapter:12"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:12"
+      }
+    ],
+    "height": [
+      {
+        "value": 197,
+        "source": "databook-card:0049"
+      }
+    ],
+    "birthday": {
+      "value": "10-01"
+    },
+    "blood_type": {
+      "value": "S"
+    }
+  },
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "crew:buggy-pirates",
+      "qualifiers": {
+        "since": "manga-chapter:12"
+      }
+    }
+  ]
+}

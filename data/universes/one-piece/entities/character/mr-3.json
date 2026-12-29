@@ -21,6 +21,15 @@
       {
         "value": "alive",
         "since": "manga-chapter:118"
+      },
+      {
+        "value": "presumed_dead",
+        "since": "manga-chapter:166",
+        "epistemic_status": "believed_by_world"
+      },
+      {
+        "value": "alive",
+        "since": "manga-chapter:176"
       }
     ],
     "height": [

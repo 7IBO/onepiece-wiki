@@ -1,0 +1,38 @@
+{
+  "id": "character:road",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "road",
+  "canonical_name_key": "character.road.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.road.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:898"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:898"
+      }
+    ],
+    "age": [
+      {
+        "value": 63,
+        "source": "manga-chapter:866"
+      }
+    ],
+    "height": [
+      {
+        "value": 2600,
+        "source": "sbs:volume-112"
+      }
+    ],
+    "birthday": {
+      "value": "02-19"
+    }
+  },
+  "relations": []
+}

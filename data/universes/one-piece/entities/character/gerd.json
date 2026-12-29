@@ -1,0 +1,43 @@
+{
+  "id": "character:gerd",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "gerd",
+  "canonical_name_key": "character.gerd.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.gerd.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:866"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:866"
+      }
+    ],
+    "height": [
+      {
+        "value": 1700,
+        "source": "databook-card:1111"
+      }
+    ],
+    "birthday": {
+      "value": "02-25"
+    },
+    "blood_type": {
+      "value": "S"
+    }
+  },
+  "relations": [
+    {
+      "type": "resides-in",
+      "target": "location:elbaph",
+      "qualifiers": {
+        "since": "manga-chapter:866"
+      }
+    }
+  ]
+}

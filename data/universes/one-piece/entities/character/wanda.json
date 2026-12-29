@@ -1,0 +1,41 @@
+{
+  "id": "character:wanda",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "wanda",
+  "canonical_name_key": "character.wanda.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.wanda.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:806"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:806"
+      }
+    ],
+    "age": [
+      {
+        "value": 28,
+        "source": "databook-card:0954"
+      }
+    ],
+    "height": [
+      {
+        "value": 181,
+        "source": "databook-card:0954"
+      }
+    ],
+    "birthday": {
+      "value": "11-01"
+    },
+    "blood_type": {
+      "value": "F"
+    }
+  },
+  "relations": []
+}

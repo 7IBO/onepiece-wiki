@@ -1,0 +1,49 @@
+{
+  "id": "character:ulti",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "ulti",
+  "canonical_name_key": "character.ulti.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.ulti.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:978"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:978"
+      }
+    ],
+    "age": [
+      {
+        "value": 22,
+        "source": "sbs:volume-97"
+      }
+    ],
+    "height": [
+      {
+        "value": 173,
+        "source": "sbs:volume-97"
+      }
+    ],
+    "birthday": {
+      "value": "01-04"
+    },
+    "blood_type": {
+      "value": "XF"
+    }
+  },
+  "relations": [
+    {
+      "type": "ate-fruit",
+      "target": "devil-fruit:ryu-ryu-no-mi-model-pachycephalosaurus",
+      "qualifiers": {
+        "since": "manga-chapter:983"
+      }
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "id": "character:ryuboshi",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "ryuboshi",
+  "canonical_name_key": "character.ryuboshi.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.ryuboshi.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:610"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:610"
+      }
+    ],
+    "age": [
+      {
+        "value": 23,
+        "source": "databook-card:0716"
+      }
+    ],
+    "height": [
+      {
+        "value": 544,
+        "source": "databook-card:0716"
+      }
+    ],
+    "birthday": {
+      "value": "06-24"
+    },
+    "blood_type": {
+      "value": "S"
+    }
+  },
+  "relations": [
+    {
+      "type": "resides-in",
+      "target": "location:ryugu-palace",
+      "qualifiers": {
+        "since": "manga-chapter:610"
+      }
+    }
+  ]
+}

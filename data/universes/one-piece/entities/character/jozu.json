@@ -1,0 +1,49 @@
+{
+  "id": "character:jozu",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "jozu",
+  "canonical_name_key": "character.jozu.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.jozu.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:434"
+      }
+    ],
+    "epithet": [
+      {
+        "value_key": "character.jozu.epithet.diamond-jozu",
+        "since": "manga-chapter:553"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:434"
+      }
+    ],
+    "height": [
+      {
+        "value": 503,
+        "source": "databook-card:0447"
+      }
+    ],
+    "birthday": {
+      "value": "11-11"
+    },
+    "blood_type": {
+      "value": "X"
+    }
+  },
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "crew:whitebeard-pirates",
+      "qualifiers": {
+        "since": "manga-chapter:434"
+      }
+    }
+  ]
+}

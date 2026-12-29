@@ -1,0 +1,41 @@
+{
+  "id": "character:hatchan",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "hatchan",
+  "canonical_name_key": "character.hatchan.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.hatchan.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:75"
+      }
+    ],
+    "epithet": [
+      {
+        "value_key": "character.hatchan.epithet.six-sword-style-hachi",
+        "since": "manga-chapter:84"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:75"
+      }
+    ],
+    "height": [
+      {
+        "value": 220,
+        "source": "databook-card:0095"
+      }
+    ],
+    "birthday": {
+      "value": "08-08"
+    },
+    "blood_type": {
+      "value": "S"
+    }
+  },
+  "relations": []
+}

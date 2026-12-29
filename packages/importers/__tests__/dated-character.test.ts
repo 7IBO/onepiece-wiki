@@ -82,8 +82,49 @@ describe('mapDatedCharacter', () => {
     expect(read('| status = 2').properties['status']).toEqual([{ value: 'dead' }]);
     expect(read('| status = 1').properties['status']).toEqual([{ value: 'unknown' }]);
     expect(read(`| status = 2${cite(80)}`).properties['status']).toEqual([
+      { value: 'alive', since: 'manga-chapter:50' },
       { value: 'dead', since: 'manga-chapter:80' },
     ]);
+  });
+
+  it('dates a death by the table, with nothing before it at the opening', () => {
+    const status = (chapter: number): unknown =>
+      read('| status = 2', { ...DORA, death: `manga-chapter:${chapter}` }).properties['status'];
+    expect(status(90)).toEqual([
+      { value: 'alive', since: 'manga-chapter:50' },
+      { value: 'dead', since: 'manga-chapter:90' },
+    ]);
+    expect(status(50)).toEqual([{ value: 'dead', since: 'manga-chapter:50' }]);
+  });
+
+  it('says presumed dead between a false death and the return', () => {
+    const feared = { since: 'manga-chapter:60', until: 'manga-chapter:70' };
+    const presumed = {
+      value: 'presumed_dead',
+      since: 'manga-chapter:60',
+      epistemic_status: 'believed_by_world',
+    };
+    expect(read('', { ...DORA, believed_dead: [feared] }).properties['status']).toEqual([
+      { value: 'alive', since: 'manga-chapter:50' },
+      presumed,
+      { value: 'alive', since: 'manga-chapter:70' },
+    ]);
+    const row = {
+      ...DORA,
+      believed_dead: [{ since: 'manga-chapter:60' }],
+      death: 'manga-chapter:90',
+    };
+    expect(read('| status = 2', row).properties['status']).toEqual([
+      { value: 'alive', since: 'manga-chapter:50' },
+      presumed,
+      { value: 'dead', since: 'manga-chapter:90' },
+    ]);
+  });
+
+  it('refuses an epithet with its text', () => {
+    const box = `| epithet = {{Nihongo|"The Mist"|霧|Kiri}}${cite(60)}`;
+    expect(JSON.stringify(read(box).en)).toContain('Mist');
+    expect(JSON.stringify(read(box, { ...DORA, without: ['epithet'] }).en)).not.toContain('Mist');
   });
 
   it('leaves out what only the novels or the films say', () => {

@@ -1,0 +1,41 @@
+{
+  "id": "character:wyper",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "wyper",
+  "canonical_name_key": "character.wyper.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.wyper.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:249"
+      }
+    ],
+    "epithet": [
+      {
+        "value_key": "character.wyper.epithet.berserker",
+        "since": "manga-chapter:256"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:249"
+      }
+    ],
+    "height": [
+      {
+        "value": 183,
+        "source": "databook-card:0294"
+      }
+    ],
+    "birthday": {
+      "value": "08-18"
+    },
+    "blood_type": {
+      "value": "X"
+    }
+  },
+  "relations": []
+}

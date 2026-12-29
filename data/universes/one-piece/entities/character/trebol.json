@@ -1,0 +1,56 @@
+{
+  "id": "character:trebol",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "trebol",
+  "canonical_name_key": "character.trebol.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.trebol.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:700"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:700"
+      }
+    ],
+    "age": [
+      {
+        "value": 49,
+        "source": "sbs:volume-75"
+      }
+    ],
+    "height": [
+      {
+        "value": 349,
+        "source": "databook-card:0909"
+      }
+    ],
+    "birthday": {
+      "value": "03-18"
+    },
+    "blood_type": {
+      "value": "F"
+    }
+  },
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "crew:donquixote-pirates",
+      "qualifiers": {
+        "since": "manga-chapter:700"
+      }
+    },
+    {
+      "type": "ate-fruit",
+      "target": "devil-fruit:beta-beta-no-mi",
+      "qualifiers": {
+        "since": "manga-chapter:737"
+      }
+    }
+  ]
+}

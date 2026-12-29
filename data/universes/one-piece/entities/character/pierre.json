@@ -1,0 +1,34 @@
+{
+  "id": "character:pierre",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "pierre",
+  "canonical_name_key": "character.pierre.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.pierre.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:238"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:238"
+      }
+    ],
+    "birthday": {
+      "value": "10-08"
+    }
+  },
+  "relations": [
+    {
+      "type": "ate-fruit",
+      "target": "devil-fruit:uma-uma-no-mi",
+      "qualifiers": {
+        "since": "manga-chapter:238"
+      }
+    }
+  ]
+}

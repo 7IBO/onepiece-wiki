@@ -1,0 +1,35 @@
+{
+  "id": "character:zambai",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "zambai",
+  "canonical_name_key": "character.zambai.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.zambai.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:330"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:330"
+      }
+    ],
+    "height": [
+      {
+        "value": 227,
+        "source": "databook-card:0365"
+      }
+    ],
+    "birthday": {
+      "value": "03-08"
+    },
+    "blood_type": {
+      "value": "S"
+    }
+  },
+  "relations": []
+}

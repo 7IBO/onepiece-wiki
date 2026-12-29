@@ -1,0 +1,60 @@
+{
+  "id": "character:orlumbus",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "orlumbus",
+  "canonical_name_key": "character.orlumbus.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.orlumbus.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:704"
+      }
+    ],
+    "epithet": [
+      {
+        "value_key": "character.orlumbus.epithet.massacre-ruler",
+        "since": "manga-chapter:704"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:704"
+      }
+    ],
+    "bounty": [
+      {
+        "value": 148000000
+      }
+    ],
+    "age": [
+      {
+        "value": 42,
+        "source": "sbs:volume-83"
+      }
+    ],
+    "height": [
+      {
+        "value": 480,
+        "source": "databook-card:0848"
+      }
+    ],
+    "birthday": {
+      "value": "06-23"
+    },
+    "blood_type": {
+      "value": "X"
+    }
+  },
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "crew:yonta-maria-grand-fleet",
+      "qualifiers": {
+        "since": "manga-chapter:733"
+      }
+    }
+  ]
+}

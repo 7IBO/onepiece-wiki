@@ -1,0 +1,35 @@
+{
+  "id": "character:johnny",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "johnny",
+  "canonical_name_key": "character.johnny.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.johnny.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:42"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:42"
+      }
+    ],
+    "height": [
+      {
+        "value": 186,
+        "source": "databook-card:0072"
+      }
+    ],
+    "birthday": {
+      "value": "11-12"
+    },
+    "blood_type": {
+      "value": "F"
+    }
+  },
+  "relations": []
+}

@@ -1,0 +1,56 @@
+{
+  "id": "character:gladius",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "gladius",
+  "canonical_name_key": "character.gladius.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.gladius.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:723"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:723"
+      }
+    ],
+    "age": [
+      {
+        "value": 33,
+        "source": "sbs:volume-75"
+      }
+    ],
+    "height": [
+      {
+        "value": 260,
+        "source": "databook-card:0901"
+      }
+    ],
+    "birthday": {
+      "value": "08-06"
+    },
+    "blood_type": {
+      "value": "XF"
+    }
+  },
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "crew:donquixote-pirates",
+      "qualifiers": {
+        "since": "manga-chapter:723"
+      }
+    },
+    {
+      "type": "ate-fruit",
+      "target": "devil-fruit:pamu-pamu-no-mi",
+      "qualifiers": {
+        "since": "manga-chapter:740"
+      }
+    }
+  ]
+}

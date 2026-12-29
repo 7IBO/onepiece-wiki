@@ -1,0 +1,34 @@
+{
+  "id": "character:richie",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "richie",
+  "canonical_name_key": "character.richie.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.richie.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:12"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:12"
+      }
+    ],
+    "birthday": {
+      "value": "07-23"
+    }
+  },
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "crew:buggy-pirates",
+      "qualifiers": {
+        "since": "manga-chapter:12"
+      }
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "id": "character:elder-nyon",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "elder-nyon",
+  "canonical_name_key": "character.elder-nyon.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.elder-nyon.name.elder-nyon",
+        "name_type": "alias",
+        "since": "manga-chapter:514"
+      },
+      {
+        "value_key": "character.elder-nyon.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:517"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:514"
+      }
+    ],
+    "birthday": {
+      "value": "02-04"
+    }
+  },
+  "relations": []
+}

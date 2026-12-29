@@ -1,0 +1,41 @@
+{
+  "id": "character:mocha",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "mocha",
+  "canonical_name_key": "character.mocha.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.mocha.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:685"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:685"
+      }
+    ],
+    "age": [
+      {
+        "value": 9,
+        "source": "databook-card:0786"
+      }
+    ],
+    "height": [
+      {
+        "value": 692,
+        "source": "databook-card:0786"
+      }
+    ],
+    "birthday": {
+      "value": "06-28"
+    },
+    "blood_type": {
+      "value": "S"
+    }
+  },
+  "relations": []
+}

@@ -33,6 +33,12 @@ export const CharacterNames = z.object({
     /** The chapter that says which fruit they ate. The first use of a power
      *  is often unexplained, so it dates nothing. */
     fruit: Chapter.optional(),
+    /** The chapter that shows or confirms their death, over the page's own
+     *  reference. Read only when the page says dead. */
+    death: Chapter.optional(),
+    /** False deaths in order: from the chapter that makes the reader believe
+     *  it to the one that shows them living, if they lived. */
+    believed_dead: z.array(z.object({ since: Chapter, until: Chapter.optional() })).optional(),
     /** Properties and relations a human judged told too early by the page. */
     without: z.array(z.string()).optional(),
   })),
@@ -117,12 +123,27 @@ function namesOf(slug: string, dated: DatedCharacter): {
 export type IsDated = (entityId: string) => boolean;
 
 /** A death or a doubt with no chapter stays undated: the site keeps it for
- *  a reader at the end. Alive says nothing, so it holds from the opening. */
-function statusOf(entries: readonly Entry[], opens: string): readonly Entry[] {
-  return entries.map((entry) => {
-    if (entry['value'] === 'alive') return { ...entry, since: opens };
+ *  a reader at the end. Alive says nothing, so it holds from the opening,
+ *  up to the death or the false death that comes later. */
+function statusOf(entries: readonly Entry[], opens: string, row: DatedCharacter): readonly Entry[] {
+  return entries.flatMap((entry) => {
     const { since, ...bare } = entry;
-    return entry['value'] === 'unknown' || chapterOf(since) === null ? bare : entry;
+    if (entry['value'] === 'unknown') return [bare];
+    const before: Entry[] = [{ value: 'alive', since: opens }];
+    for (const { since: from, until } of row.believed_dead ?? []) {
+      before.push({
+        value: 'presumed_dead',
+        since: from,
+        epistemic_status: 'believed_by_world',
+      });
+      if (until !== undefined) before.push({ value: 'alive', since: until });
+    }
+    if (entry['value'] === 'alive') return before;
+    const told = row.death ?? since;
+    const at = chapterOf(told);
+    if (told === undefined || at === null) return [bare];
+    const dead = { ...bare, since: told };
+    return at > chapterOf(opens)! ? [...before, dead] : [dead];
   });
 }
 
@@ -155,15 +176,17 @@ export function mapDatedCharacter(
       continue;
     }
     const all = value as readonly Entry[];
-    const kept = (id === 'status' ? statusOf(all, first.since) : all).flatMap((entry) => {
-      if (entry.since === undefined) return [entry];
-      const at = chapterOf(entry.since);
-      if (at === null) {
-        warnings.push(`${id}: dated by ${entry.since} alone, left out`);
-        return [];
-      }
-      return [at < opens ? { ...entry, since: first.since } : entry];
-    });
+    const kept = (id === 'status' ? statusOf(all, first.since, dated) : all).flatMap(
+      (entry) => {
+        if (entry.since === undefined) return [entry];
+        const at = chapterOf(entry.since);
+        if (at === null) {
+          warnings.push(`${id}: dated by ${entry.since} alone, left out`);
+          return [];
+        }
+        return [at < opens ? { ...entry, since: first.since } : entry];
+      },
+    );
     if (kept.length > 0) properties[id] = kept;
   }
 
@@ -179,6 +202,7 @@ export function mapDatedCharacter(
     return [{ ...edge, qualifiers: { since: at < opens ? first.since : since } }];
   });
 
+  for (const id of dated.without ?? []) delete properties[id];
   const common = `character.${slug}.name.common`;
   // `"Demon Bamboo" Vergo` comes without its first quote.
   const epithets = Object.entries(mapped.translations.en)
@@ -188,7 +212,6 @@ export function mapDatedCharacter(
   // « Big Mom » is already the name the page opens on.
   if (epithets.some(([, value]) => said.has(value))) delete properties['epithet'];
   const others = 'epithet' in properties ? Object.fromEntries(epithets) : {};
-  for (const id of dated.without ?? []) delete properties[id];
   // The page's Japanese name is that of its title: kept for that name only.
   const whole = names.text[common] === page.title;
   const { ja, 'ja-latn': jaLatn } = mapped.translations;

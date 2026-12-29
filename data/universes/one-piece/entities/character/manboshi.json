@@ -1,0 +1,49 @@
+{
+  "id": "character:manboshi",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "manboshi",
+  "canonical_name_key": "character.manboshi.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.manboshi.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:610"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:610"
+      }
+    ],
+    "age": [
+      {
+        "value": 20,
+        "source": "databook-card:0717"
+      }
+    ],
+    "height": [
+      {
+        "value": 473,
+        "source": "databook-card:0717"
+      }
+    ],
+    "birthday": {
+      "value": "03-30"
+    },
+    "blood_type": {
+      "value": "S"
+    }
+  },
+  "relations": [
+    {
+      "type": "resides-in",
+      "target": "location:ryugu-palace",
+      "qualifiers": {
+        "since": "manga-chapter:610"
+      }
+    }
+  ]
+}
