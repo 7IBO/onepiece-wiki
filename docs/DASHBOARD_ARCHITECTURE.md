@@ -505,13 +505,13 @@ promote images) remain gated to the listed GitHub admin set.
 
 The four tiers:
 
-| Tier            | Identity                                 | Writes         | PR attribution                           | Rate-limit handle | Auto-merge |
-| --------------- | ---------------------------------------- | -------------- | ---------------------------------------- | ----------------- | ---------- |
-| **Visitor**     | no session                               | none (browse)  | n/a                                      | n/a               | n/a        |
-| **Anonymous**   | better-auth anonymous session            | yes            | bold `**Pseudo**` plain text in PR body  | session userId    | never      |
-| **Contributor** | GitHub login, not admin                  | yes            | `@login` mention in PR body Contributors | session userId    | never      |
-| **Admin**       | GitHub login in `ADMIN_GITHUB_USERNAMES` | yes            | `@login` mention in PR body Contributors | exempt            | yes        |
-| **Moderator**   | same login, calling `/api/admin/*`       | merge / reject | n/a                                      | exempt            | n/a        |
+| Tier            | Identity                                 | Writes         | PR attribution                           | Rate-limit handle |
+| --------------- | ---------------------------------------- | -------------- | ---------------------------------------- | ----------------- |
+| **Visitor**     | no session                               | none (browse)  | n/a                                      | n/a               |
+| **Anonymous**   | better-auth anonymous session            | yes            | bold `**Pseudo**` plain text in PR body  | session userId    |
+| **Contributor** | GitHub login, not admin                  | yes            | `@login` mention in PR body Contributors | session userId    |
+| **Admin**       | GitHub login in `ADMIN_GITHUB_USERNAMES` | yes            | `@login` mention in PR body Contributors | exempt            |
+| **Moderator**   | same login, calling `/api/admin/*`       | merge / reject | n/a                                      | exempt            |
 
 In code:
 
