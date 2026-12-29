@@ -33,6 +33,9 @@ this file is the current status + the open threads.
 - Douze morts connues ont leur chapitre (`death` dans la table) : Barbe
   Blanche 576, Oden 818, Vegapunk 1108. Avant, seul un lecteur arrivé à la
   fin les voyait.
+- Huit fausses morts sont écrites (`believed_dead`) : Pell est présumé mort
+  de 208 à 217, Saul de 397 à 1066. Les autres personnages du wiki n'ont pas
+  été revus pour cela.
 
 ## 2026-12-29 : cent personnages principaux ajoutés
 

@@ -97,6 +97,36 @@ describe('mapDatedCharacter', () => {
     expect(status(50)).toEqual([{ value: 'dead', since: 'manga-chapter:50' }]);
   });
 
+  it('says presumed dead between a false death and the return', () => {
+    const feared = { since: 'manga-chapter:60', until: 'manga-chapter:70' };
+    const presumed = {
+      value: 'presumed_dead',
+      since: 'manga-chapter:60',
+      epistemic_status: 'believed_by_world',
+    };
+    expect(read('', { ...DORA, believed_dead: feared }).properties['status']).toEqual([
+      { value: 'alive', since: 'manga-chapter:50' },
+      presumed,
+      { value: 'alive', since: 'manga-chapter:70' },
+    ]);
+    const row = {
+      ...DORA,
+      believed_dead: { since: 'manga-chapter:60' },
+      death: 'manga-chapter:90',
+    };
+    expect(read('| status = 2', row).properties['status']).toEqual([
+      { value: 'alive', since: 'manga-chapter:50' },
+      presumed,
+      { value: 'dead', since: 'manga-chapter:90' },
+    ]);
+  });
+
+  it('refuses an epithet with its text', () => {
+    const box = `| epithet = {{Nihongo|"The Mist"|霧|Kiri}}${cite(60)}`;
+    expect(JSON.stringify(read(box).en)).toContain('Mist');
+    expect(JSON.stringify(read(box, { ...DORA, without: ['epithet'] }).en)).not.toContain('Mist');
+  });
+
   it('leaves out what only the novels or the films say', () => {
     const { properties } = read(`| bounty = 200${cite(70)}<br />90{{Status|noncanon}}${cite(12)}`);
     expect(properties['bounty']).toEqual([{ value: 200, since: 'manga-chapter:70' }]);

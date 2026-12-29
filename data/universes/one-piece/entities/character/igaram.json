@@ -12,6 +12,11 @@
         "since": "manga-chapter:110"
       },
       {
+        "value_key": "character.igaram.name.mr-8",
+        "name_type": "alias",
+        "since": "manga-chapter:110"
+      },
+      {
         "value_key": "character.igaram.name.igarappoi",
         "name_type": "alias",
         "since": "manga-chapter:110"
@@ -21,6 +26,15 @@
       {
         "value": "alive",
         "since": "manga-chapter:110"
+      },
+      {
+        "value": "presumed_dead",
+        "since": "manga-chapter:113",
+        "epistemic_status": "believed_by_world"
+      },
+      {
+        "value": "alive",
+        "since": "manga-chapter:180"
       }
     ],
     "height": [

@@ -33,9 +33,12 @@ export const CharacterNames = z.object({
     /** The chapter that says which fruit they ate. The first use of a power
      *  is often unexplained, so it dates nothing. */
     fruit: Chapter.optional(),
-    /** The chapter that shows or confirms their death, for a page that says
-     *  dead with no chapter. */
+    /** The chapter that shows or confirms their death, over the page's own
+     *  reference. Read only when the page says dead. */
     death: Chapter.optional(),
+    /** A false death: from the chapter that makes the reader believe it to
+     *  the one that shows them living, if they lived. */
+    believed_dead: z.object({ since: Chapter, until: Chapter.optional() }).optional(),
     /** Properties and relations a human judged told too early by the page. */
     without: z.array(z.string()).optional(),
   })),
@@ -121,21 +124,28 @@ export type IsDated = (entityId: string) => boolean;
 
 /** A death or a doubt with no chapter stays undated: the site keeps it for
  *  a reader at the end. Alive says nothing, so it holds from the opening,
- *  up to the death when that comes later. */
-function statusOf(
-  entries: readonly Entry[],
-  opens: string,
-  death: string | undefined,
-): readonly Entry[] {
+ *  up to the death or the false death that comes later. */
+function statusOf(entries: readonly Entry[], opens: string, row: DatedCharacter): readonly Entry[] {
   return entries.flatMap((entry) => {
-    if (entry['value'] === 'alive') return [{ ...entry, since: opens }];
     const { since, ...bare } = entry;
     if (entry['value'] === 'unknown') return [bare];
-    const told = death ?? since;
+    const feared = row.believed_dead;
+    const before: Entry[] = [{ value: 'alive', since: opens }];
+    if (feared !== undefined) {
+      const { since: from, until } = feared;
+      before.push({
+        value: 'presumed_dead',
+        since: from,
+        epistemic_status: 'believed_by_world',
+      });
+      if (until !== undefined) before.push({ value: 'alive', since: until });
+    }
+    if (entry['value'] === 'alive') return before;
+    const told = row.death ?? since;
     const at = chapterOf(told);
     if (told === undefined || at === null) return [bare];
     const dead = { ...bare, since: told };
-    return at > chapterOf(opens)! ? [{ value: 'alive', since: opens }, dead] : [dead];
+    return at > chapterOf(opens)! ? [...before, dead] : [dead];
   });
 }
 
@@ -168,7 +178,7 @@ export function mapDatedCharacter(
       continue;
     }
     const all = value as readonly Entry[];
-    const kept = (id === 'status' ? statusOf(all, first.since, dated.death) : all).flatMap(
+    const kept = (id === 'status' ? statusOf(all, first.since, dated) : all).flatMap(
       (entry) => {
         if (entry.since === undefined) return [entry];
         const at = chapterOf(entry.since);
@@ -194,6 +204,7 @@ export function mapDatedCharacter(
     return [{ ...edge, qualifiers: { since: at < opens ? first.since : since } }];
   });
 
+  for (const id of dated.without ?? []) delete properties[id];
   const common = `character.${slug}.name.common`;
   // `"Demon Bamboo" Vergo` comes without its first quote.
   const epithets = Object.entries(mapped.translations.en)
@@ -203,7 +214,6 @@ export function mapDatedCharacter(
   // « Big Mom » is already the name the page opens on.
   if (epithets.some(([, value]) => said.has(value))) delete properties['epithet'];
   const others = 'epithet' in properties ? Object.fromEntries(epithets) : {};
-  for (const id of dated.without ?? []) delete properties[id];
   // The page's Japanese name is that of its title: kept for that name only.
   const whole = names.text[common] === page.title;
   const { ja, 'ja-latn': jaLatn } = mapped.translations;

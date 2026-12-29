@@ -24,7 +24,11 @@
           "why": "The samurai's name is told."
         }
       ],
-      "fruit": "manga-chapter:921"
+      "fruit": "manga-chapter:921",
+      "believed_dead": {
+        "since": "manga-chapter:1015",
+        "until": "manga-chapter:1030"
+      }
     },
     {
       "page": "Nefertari Vivi",
@@ -351,7 +355,10 @@
           "why": "He tells the family he was born to."
         }
       ],
-      "death": "manga-chapter:1030"
+      "death": "manga-chapter:1030",
+      "believed_dead": {
+        "since": "manga-chapter:1014"
+      }
     },
     {
       "page": "Monkey D. Garp",
@@ -567,7 +574,11 @@
           "since": "manga-chapter:117",
           "why": "The chapter is titled by his name."
         }
-      ]
+      ],
+      "believed_dead": {
+        "since": "manga-chapter:120",
+        "until": "manga-chapter:127"
+      }
     },
     {
       "page": "Paulie",
@@ -925,7 +936,11 @@
         }
       ],
       "fruit": "manga-chapter:933",
-      "death": "manga-chapter:1057"
+      "death": "manga-chapter:1057",
+      "believed_dead": {
+        "since": "manga-chapter:985",
+        "until": "manga-chapter:1008"
+      }
     },
     {
       "page": "Neptune",
@@ -946,7 +961,11 @@
           "why": "Luffy calls him by his name."
         }
       ],
-      "fruit": "manga-chapter:455"
+      "fruit": "manga-chapter:455",
+      "believed_dead": {
+        "since": "manga-chapter:592",
+        "until": "manga-chapter:595"
+      }
     },
     {
       "page": "Vegapunk/Lilith",
@@ -1144,7 +1163,8 @@
         }
       ],
       "without": [
-        "epithet"
+        "epithet",
+        "bounty"
       ]
     },
     {
@@ -1576,12 +1596,22 @@
           "why": "Two agents tell who Mr. 8 is."
         },
         {
+          "text": "Mr. 8",
+          "since": "manga-chapter:110",
+          "why": "His name as an agent, until then.",
+          "alias": true
+        },
+        {
           "text": "Igarappoi",
           "since": "manga-chapter:110",
-          "why": "The name he used until then.",
+          "why": "His name as mayor, until then.",
           "alias": true
         }
-      ]
+      ],
+      "believed_dead": {
+        "since": "manga-chapter:113",
+        "until": "manga-chapter:180"
+      }
     },
     {
       "page": "Koza",
@@ -1602,7 +1632,11 @@
           "why": "Comes to save Vivi."
         }
       ],
-      "fruit": "manga-chapter:169"
+      "fruit": "manga-chapter:169",
+      "believed_dead": {
+        "since": "manga-chapter:208",
+        "until": "manga-chapter:217"
+      }
     },
     {
       "page": "Matsuge",
@@ -1762,7 +1796,11 @@
           "since": "manga-chapter:392",
           "why": "He introduces himself."
         }
-      ]
+      ],
+      "believed_dead": {
+        "since": "manga-chapter:397",
+        "until": "manga-chapter:1066"
+      }
     },
     {
       "page": "Ulti",
