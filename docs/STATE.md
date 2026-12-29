@@ -15,8 +15,41 @@ this file is the current status + the open threads.
 > consciemment, pas à les interdire. Casser + migrer le corpus d'un
 > coup est le mode normal.
 
-**Last updated**: 2026-12-27 (étape 2 : chaque épisode relié à son
-arc, avant la page Chronologie)
+**Last updated**: 2026-12-27 (étape 2 : la page Chronologie)
+
+## 2026-12-27 : la page Chronologie (étape 2, sixième PR)
+
+- `/chronology` place chaque arc dans les chapitres ou les épisodes
+  lus, jusqu'à la position, groupé par saga, d'après la planche
+  « Histoire » du canevas. Un arc n'est fini, sur un axe, qu'une fois
+  que le lecteur a dépassé son dernier chapitre ou épisode : celui où
+  l'on est, même à son dernier chapitre, et le dernier paru (Elbaph) ne
+  disent que leur début (« depuis le ch. 909 et l'ép. 890 »). Chaque axe
+  juge seul : l'animé peut encore dérouler un arc que le manga a quitté. Qui n'a donné qu'un chapitre ne voit
+  aucun numéro d'épisode, comme sur une fiche d'arc. La page ouvre le
+  groupe « Histoire » du menu et entre au sitemap.
+- Les groupes par mer de la planche (East Blue, Paradis, Nouveau Monde,
+  noms japonais) ne sont pas dans les données : la page groupe par saga.
+  Les 16 arcs de l'animé seul n'ont pas de saga et restent hors de la
+  page, comme du sélecteur de position ; la page le dit sur l'axe animé.
+- La page suit les axes que le lecteur a donnés (les deux sans
+  position) : un épisode seul atteint aussi des chapitres, mais l'axe
+  manga parlerait alors de chapitres jamais lus. La planche montrait le
+  choix manga ou animé à un lecteur du ch. 1043 seul : il n'apparaît
+  qu'avec les deux positions, ou aucune.
+- Les sagas sont de petits titres au-dessus de leurs arcs, comme sur la
+  planche ; la planche groupait aussi par mer, absente des données.
+- Aux ép. 4, 19, 78, 783, 878 et 1156, l'en-tête nomme l'arc qui
+  commence alors que sa fiche n'est pas encore ouverte (sa première
+  apparition est au chapitre) : la page ne le montre pas, et rien n'y
+  dit « tu es là ». L'ancre sur deux axes (`IDEAS.md`) le réglerait.
+- Entre deux arcs du manga (ép. 196 à 206, par exemple), aucun arc ne
+  porte « tu es là » : l'arc d'avant est fini, le suivant n'existe que
+  dans l'animé. La note de fin dit où le lecteur en est.
+- Déjà sur main, vus par la relecture : les noms d'arcs et de sagas sont
+  en anglais (aucun nom français dans les données, en attente des noms
+  officiels), et une saga se nomme dès son premier arc (« Summit War »
+  au ch. 490), comme sur l'accueil et `/sagas`.
 
 ## 2026-12-27 : chaque épisode relié à son arc (étape 2, cinquième PR)
 

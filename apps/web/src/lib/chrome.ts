@@ -104,6 +104,64 @@ const STRINGS = {
     en: 'Say where you are: the page will show everything up to there, nothing after.',
     fr: 'Dis où tu en es : la fiche montrera tout jusque-là, rien après.',
   },
+  // The chronology
+  chronology: { en: 'Chronology', fr: 'Chronologie' },
+  chronoLeadManga: {
+    en: 'Every arc in its place, up to your chapter.',
+    fr: 'Chaque arc à sa place, jusqu’à ton chapitre.',
+  },
+  chronoLeadAnime: {
+    en: 'Every arc in its place, up to your episode.',
+    fr: 'Chaque arc à sa place, jusqu’à ton épisode.',
+  },
+  chronoLeadAll: {
+    en: 'Every arc in its place in the chapters and episodes.',
+    fr: 'Chaque arc à sa place dans les chapitres et les épisodes.',
+  },
+  chronoMore: {
+    en: 'Say where you are: the chronology will stop there.',
+    fr: 'Dis où tu en es : la chronologie s’arrêtera là.',
+  },
+  chronoAxis: { en: 'Follow the manga or the anime', fr: 'Suivre le manga ou l’animé' },
+  chronoColArc: { en: 'Arc', fr: 'Arc' },
+  chronoColSpan: { en: 'Chapters and episodes', fr: 'Chapitres et épisodes' },
+  chronoColSpanAnime: { en: 'Episodes and chapters', fr: 'Épisodes et chapitres' },
+  chronoColChapters: { en: 'Chapters', fr: 'Chapitres' },
+  chronoColEpisodes: { en: 'Episodes', fr: 'Épisodes' },
+  spanChapters: { en: 'ch. {from} to {to}', fr: 'ch. {from} à {to}' },
+  spanEpisodes: { en: 'ep. {from} to {to}', fr: 'ép. {from} à {to}' },
+  sinceChapter: { en: 'since ch. {n}', fr: 'depuis le ch. {n}' },
+  sinceEpisode: { en: 'since ep. {n}', fr: 'depuis l’ép. {n}' },
+  sinceChapterEpisode: {
+    en: 'since ch. {ch} and ep. {ep}',
+    fr: 'depuis le ch. {ch} et l’ép. {ep}',
+  },
+  sinceEpisodeChapter: {
+    en: 'since ep. {ep} and ch. {ch}',
+    fr: 'depuis l’ép. {ep} et le ch. {ch}',
+  },
+  chronoHere: { en: 'you are here', fr: 'tu es là' },
+  chronoAfterChapter: {
+    en: 'After chapter {n}: nothing is shown until you read further.',
+    fr: 'Après le chapitre {n} : rien d’affiché tant que tu n’as pas avancé.',
+  },
+  chronoAfterEpisode: {
+    en: 'After episode {n}: nothing is shown until you watch further.',
+    fr: 'Après l’épisode {n} : rien d’affiché tant que tu n’as pas avancé.',
+  },
+  chronoAnimeOnly: {
+    en: 'Anime-only arcs are not on this page.',
+    fr: 'Les arcs propres à l’animé ne figurent pas sur cette page.',
+  },
+  chronoEmpty: { en: 'No arc to place yet.', fr: 'Aucun arc à placer pour l’instant.' },
+  chronoLatestChapter: {
+    en: 'Chapter {n} is the latest out.',
+    fr: 'Le chapitre {n} est le dernier paru.',
+  },
+  chronoLatestEpisode: {
+    en: 'Episode {n} is the latest out.',
+    fr: 'L’épisode {n} est le dernier paru.',
+  },
   // References
   chapterShort: { en: 'ch. {n}', fr: 'ch. {n}' },
   episodeShort: { en: 'ep. {n}', fr: 'ép. {n}' },
@@ -331,6 +389,12 @@ const STRINGS = {
     fr: 'affichée quand ta progression atteint cette fiche.',
   },
   seoSearch: { en: 'Search the One Piece wiki', fr: 'Chercher dans le wiki One Piece' },
+  seoChronology: {
+    en:
+      'Every One Piece arc in its place in the chapters and episodes, with nothing past your position.',
+    fr:
+      'Chaque arc de One Piece à sa place dans les chapitres et les épisodes, sans rien après ta position.',
+  },
 } as const satisfies Record<string, Record<Locale, string>>;
 
 export type ChromeKey = keyof typeof STRINGS;

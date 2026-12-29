@@ -268,6 +268,7 @@ Effect on an entity page (v1 = images + flagged values):
 | `/{segment}/{slug}`       | an entity page: title, original name, tabs, the overview with its box                                                                                |
 | `/{segment}/{slug}/{tab}` | one tab of it                                                                                                                                        |
 | `/search?q=`              | search results                                                                                                                                       |
+| `/chronology?axis=`       | every arc on the axis followed, up to the position (`server/chronology.ts`)                                                                          |
 | `/legal`                  | the legal notice (`src/lib/legal.ts`)                                                                                                                |
 
 **Without a position**, an entity page opens as at its first
@@ -275,6 +276,36 @@ appearance (the cursor set to that chapter or episode, or to the page's
 own number for a chapter or an episode), with a bar that says so and
 offers to set one. The home, the lists and the search show everything
 until a position is set.
+
+**The chronology** (`server/chronology.ts`, settled on 27/12, Thibault
+can reopen it): the picker's scale of arcs (`buildProgressPicker`), cut
+like every page. On the axis followed, an arc appears once its first
+chapter or episode is reached and its page is open to the reader. Each
+axis judges on its own when an arc is over: once a later arc has a range
+there, so the last one published never is (its last linked chapter is
+not its end), and, with a position, once the reader is past its last
+chapter or episode there (the position capped at the last release). They
+have then seen what came after, so its end tells them nothing new; on
+its last one the arc is not over yet, and the anime can still run an arc
+the manga has left. An arc not over on an axis shows where it started
+there (« depuis le ch. 909 et l’ép. 890 », « ch. 909 à 1057 · depuis
+l’ép. 890 »), never where it ends. Once the reader gave a position, an
+axis they left empty counts as zero, as on every page: a reader of
+chapters alone sees no episode number, and the column says « Chapitres
+». A reader of episodes alone sees the chapters those episodes adapt
+(`gateCursor` fills the manga from the anime), never more. The page
+offers the axes the reader gave (both without a position): an episode
+alone reaches the chapters it adapts, but a manga axis would then speak
+of chapters never read, and the anime axis already names them. `?axis=`
+asks for an axis and is ignored when it is not offered. Names go through
+`resolveEntityName`. Arcs of the anime alone have no saga in the data,
+so the page leaves them out, as the picker does, and says so on the
+anime axis. The span texts are `src/lib/chronology-text.ts`, the scale's
+geometry `src/lib/chronology-scale.ts`; the tests sweep every chapter
+and every episode alone, and a grid of both. The closing note says where
+nothing more is shown, or that the position is the latest release; a
+page with no arc (a cookie written by hand at 0) offers the position
+sheet.
 
 **Tabs** (`src/lib/fiche-tabs.ts`, settled on 20/12): Présentation
 first and Sources last; between them a tab exists only when it shows
@@ -485,6 +516,6 @@ missing locale falls back to EN then to the key. URLs stay locale-free
 
 ## Out of scope for this step (ROADMAP Phase 6.x)
 
-The chronology and the graph of links (step 2 of the redesign), OG
+The graph of links (step 2 of the redesign), OG
 images and JSON-LD (`docs/SEO.md`), the atelier in this app (step 3),
 PWA/offline.

@@ -113,6 +113,7 @@ dark only, so every capture is dark.
 | Arc, saga, volume                                               | Histoire    | n/a               | yes         | n/a         | n/a        | n/a     | n/a             | no               | yes | yes  |
 | Chapter, episode                                                | Histoire    | n/a               | yes         | n/a         | n/a        | n/a     | n/a             | no               | yes | yes  |
 | SBS, databook card                                              | Histoire    | n/a               | yes         | n/a         | n/a        | n/a     | n/a             | no               | yes | yes  |
+| Chronology (manga, anime)                                       | Histoire    | n/a               | no          | yes         | n/a        | n/a     | n/a             | yes              | yes | yes  |
 | Closed page: past the position, or not placed in the story yet  | Fiches      | n/a               | n/a         | n/a         | n/a        | n/a     | n/a             | yes              | no  | no   |
 | Search results                                                  | Recherche   | yes (empty query) | no          | yes         | n/a        | n/a     | yes (no result) | no               | yes | yes  |
 | Not found (type, entity)                                        | Recherche   | n/a               | n/a         | n/a         | n/a        | n/a     | yes             | n/a              | yes | yes  |
@@ -124,6 +125,8 @@ Why « n/a »:
   « Vitesse »), drawn on its boards.
 - Server error: no view triggers one without breaking the code.
   `/sitemap.xml` answers 404 until launch on purpose (#189, #192).
+- Chronology, empty: only a cookie written by hand at chapter 0 reaches it;
+  the position sheet starts at 1.
 - Empty list: no entity type is empty in the data, but at a position a
   type can have nothing yet (no ship nor organisation at ch. 1, since
   those nothing dates wait for the end, ADR-142): the list then says so

@@ -745,7 +745,7 @@ function originalName(row: EntityRow, shown: string, locale: Locale): OriginalNa
  *    degrade to the slug. Reaching for the raw key here is the leak.
  */
 
-function resolveEntityName(
+export function resolveEntityName(
   row: EntityRow,
   cat: ValidatedCatalogue,
   locale: Locale,
