@@ -165,15 +165,20 @@ async function main(): Promise<void> {
         await context.addCookies(cookies);
         const page = await context.newPage();
         const response = await page.goto(base + view.path, { waitUntil: 'networkidle' });
-        await page.evaluate(async () => {
+        const lost = await page.evaluate(async () => {
           await document.fonts.ready;
           // A capture takes the whole page at once: the images below the fold too.
-          await Promise.all([...document.images].map((image) => {
+          const loaded = await Promise.all([...document.images].map((image) => {
             image.loading = 'eager';
             image.decoding = 'sync';
-            return image.decode().catch(() => undefined);
+            const late = new Promise<boolean>((done) => setTimeout(() => done(false), 15_000));
+            return Promise.race([image.decode().then(() => true, () => false), late]);
           }));
+          return loaded.filter((ok) => !ok).length;
         });
+        if (lost > 0) {
+          wrong.push(`${view.path} at ${viewport.width} px: ${lost} image(s) did not load`);
+        }
         if (view.open === 'progress') {
           await page.locator('button.pos').click();
         } else if (view.open === 'menu') {
@@ -181,6 +186,7 @@ async function main(): Promise<void> {
         } else if (view.open === 'search') {
           await page.keyboard.press('Control+k');
           await page.keyboard.type('luf', { delay: 50 });
+          await page.locator('[role=option]').first().waitFor();
         }
         await page.waitForTimeout(view.open === undefined ? 300 : 800);
         const fullHeight = await page.evaluate(() => document.documentElement.scrollHeight);
@@ -195,7 +201,7 @@ async function main(): Promise<void> {
         captured.push({
           id: view.id,
           width: viewport.width,
-          path: view.path,
+          path: new URL(page.url()).pathname + new URL(page.url()).search,
           status: response?.status() ?? null,
           fullHeight,
           height,
@@ -222,9 +228,9 @@ async function main(): Promise<void> {
   // oxlint-disable-next-line no-console
   console.log(`${captured.length} captures in ${out}`);
   if (wrong.length > 0) {
-    // A wrong status means a stale build or a renamed slug: these captures are not the reference.
+    // A stale build, a renamed slug or an images host out of reach.
     // oxlint-disable-next-line no-console
-    console.error(`Unexpected status:\n${wrong.join('\n')}`);
+    console.error(`Not the reference:\n${wrong.join('\n')}`);
     process.exitCode = 1;
   }
 }
