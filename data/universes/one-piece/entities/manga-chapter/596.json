@@ -145,10 +145,6 @@
       "qualifiers": {
         "appearance_type": "flashback"
       }
-    },
-    {
-      "type": "features",
-      "target": "character:kitton"
     }
   ],
   "slug_history": [

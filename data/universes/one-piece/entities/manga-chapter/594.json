@@ -201,10 +201,6 @@
     {
       "type": "features",
       "target": "character:wire"
-    },
-    {
-      "type": "features",
-      "target": "character:kitton"
     }
   ],
   "slug_history": [

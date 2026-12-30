@@ -36,6 +36,13 @@
       "qualifiers": {
         "since": "manga-chapter:1024"
       }
+    },
+    {
+      "type": "member-of",
+      "target": "organization:ninja-pirate-mink-samurai-alliance",
+      "qualifiers": {
+        "since": "manga-chapter:1024"
+      }
     }
   ]
 }

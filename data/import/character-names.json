@@ -7602,6 +7602,9 @@
           "since": "manga-chapter:53",
           "why": "The SBS of volume 6 names the character, dated at the last chapter of the volume."
         }
+      ],
+      "without": [
+        "bounty"
       ]
     },
     {
@@ -7759,8 +7762,8 @@
       "names": [
         {
           "text": "Milky",
-          "since": "manga-chapter:827",
-          "why": "The SBS of volume 82 names the character, dated at the last chapter of the volume."
+          "since": "manga-chapter:814",
+          "why": "She fights Jack; her name is printed on her shirt, says the SBS of volume 82."
         }
       ]
     },
@@ -8039,8 +8042,8 @@
       "names": [
         {
           "text": "Mosh",
-          "since": "manga-chapter:1035",
-          "why": "The SBS of volume 102 names the character, dated at the last chapter of the volume."
+          "since": "manga-chapter:1038",
+          "why": "The SBS of volume 102 names the character, who is first drawn here."
         }
       ]
     },
@@ -8089,8 +8092,8 @@
       "names": [
         {
           "text": "Mag",
-          "since": "manga-chapter:1144",
-          "why": "The school of Elbaph is attacked."
+          "since": "manga-chapter:1147",
+          "why": "The names of the children of the school are given."
         }
       ]
     },
@@ -8099,8 +8102,8 @@
       "names": [
         {
           "text": "Karin",
-          "since": "manga-chapter:1144",
-          "why": "The school of Elbaph is attacked."
+          "since": "manga-chapter:1147",
+          "why": "The names of the children of the school are given."
         }
       ]
     },
@@ -8111,16 +8114,6 @@
           "text": "Skaldi",
           "since": "manga-chapter:1144",
           "why": "The school of Elbaph is attacked."
-        }
-      ]
-    },
-    {
-      "page": "Kitton",
-      "names": [
-        {
-          "text": "Kitton",
-          "since": "manga-chapter:819",
-          "why": "He reads the news with his grandfather."
         }
       ]
     },
@@ -8139,8 +8132,8 @@
       "names": [
         {
           "text": "Gill Bastar",
-          "since": "manga-chapter:1165",
-          "why": "He leaves God Valley."
+          "since": "manga-chapter:1144",
+          "why": "The SBS of volume 112 names the character, dated at the last chapter of the volume."
         }
       ],
       "fruit": "manga-chapter:1165",
@@ -8200,8 +8193,8 @@
       "names": [
         {
           "text": "Totts",
-          "since": "manga-chapter:1101",
-          "why": "Bonney calls Totts by name."
+          "since": "manga-chapter:1110",
+          "why": "The SBS of volume 109 says that the Totts of Sorbet is this pirate, dated at the last chapter of the volume."
         }
       ]
     },

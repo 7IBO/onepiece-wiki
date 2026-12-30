@@ -9,13 +9,13 @@
       {
         "value_key": "character.milky.name.common",
         "name_type": "common",
-        "since": "manga-chapter:827"
+        "since": "manga-chapter:814"
       }
     ],
     "status": [
       {
         "value": "alive",
-        "since": "manga-chapter:827"
+        "since": "manga-chapter:814"
       }
     ],
     "gender": {
@@ -27,7 +27,7 @@
       "type": "member-of",
       "target": "organization:guardians",
       "qualifiers": {
-        "since": "manga-chapter:827"
+        "since": "manga-chapter:814"
       }
     }
   ]

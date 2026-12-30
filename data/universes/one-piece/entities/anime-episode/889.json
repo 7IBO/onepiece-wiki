@@ -341,13 +341,6 @@
     },
     {
       "type": "features",
-      "target": "character:kitton",
-      "qualifiers": {
-        "appearance_type": "flashback"
-      }
-    },
-    {
-      "type": "features",
       "target": "character:shanba",
       "qualifiers": {
         "appearance_type": "flashback"

@@ -47,6 +47,15 @@
       "qualifiers": {
         "since": "manga-chapter:986"
       }
+    },
+    {
+      "type": "member-of",
+      "target": "organization:orochi-oniwabanshu",
+      "qualifiers": {
+        "since": "manga-chapter:984",
+        "until": "manga-chapter:986",
+        "loyalty_status": "former_member"
+      }
     }
   ]
 }

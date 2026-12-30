@@ -26,9 +26,7 @@
       "type": "member-of",
       "target": "crew:bellamy-pirates",
       "qualifiers": {
-        "since": "manga-chapter:226",
-        "until": "manga-chapter:226",
-        "loyalty_status": "former_member"
+        "since": "manga-chapter:226"
       }
     }
   ]

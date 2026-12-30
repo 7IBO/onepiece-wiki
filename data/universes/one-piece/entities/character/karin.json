@@ -9,13 +9,13 @@
       {
         "value_key": "character.karin.name.common",
         "name_type": "common",
-        "since": "manga-chapter:1144"
+        "since": "manga-chapter:1147"
       }
     ],
     "status": [
       {
         "value": "alive",
-        "since": "manga-chapter:1144"
+        "since": "manga-chapter:1147"
       }
     ],
     "age": [
@@ -33,7 +33,7 @@
       "type": "resides-in",
       "target": "location:elbaph",
       "qualifiers": {
-        "since": "manga-chapter:1144"
+        "since": "manga-chapter:1147"
       }
     }
   ]
