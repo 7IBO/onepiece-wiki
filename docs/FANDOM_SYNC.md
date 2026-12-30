@@ -92,8 +92,9 @@ characters: read the chapter in the copy, add their names, run without
   a wielder starts once both pages are open. One that ended is kept with its
   `until`, and left out when it ended before the name was given. The booklet
   of volume 10089 counts as a Vivre Card.
-- **Left out for now**: occupations (the box mixes covers, past and
-  present jobs), ended memberships, and which chapters a character appears in. A chapter's
+- **Occupations are not imported**: the box mixes covers, past and present
+  jobs. They are written apart, only when current and dated by a chapter.
+- **Left out for now**: ended memberships, and which chapters a character appears in. A chapter's
   list names people behind a mask, so it waits for its own review.
 
 A character already in the base is left as it is.

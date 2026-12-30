@@ -18,6 +18,21 @@
         "since": "manga-chapter:934"
       }
     ],
+    "occupation": [
+      {
+        "value": [
+          "pirate"
+        ],
+        "since": "manga-chapter:934"
+      },
+      {
+        "value": [
+          "pirate",
+          "government_official"
+        ],
+        "since": "manga-chapter:935"
+      }
+    ],
     "gender": {
       "value": "male"
     }

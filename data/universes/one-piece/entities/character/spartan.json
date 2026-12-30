@@ -18,6 +18,14 @@
         "since": "manga-chapter:703"
       }
     ],
+    "occupation": [
+      {
+        "value": [
+          "gladiator"
+        ],
+        "since": "manga-chapter:703"
+      }
+    ],
     "gender": {
       "value": "male"
     }

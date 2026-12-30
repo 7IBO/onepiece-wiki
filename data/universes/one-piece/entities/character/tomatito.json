@@ -18,6 +18,14 @@
         "since": "manga-chapter:956"
       }
     ],
+    "occupation": [
+      {
+        "value": [
+          "musician"
+        ],
+        "since": "manga-chapter:956"
+      }
+    ],
     "gender": {
       "value": "male"
     }

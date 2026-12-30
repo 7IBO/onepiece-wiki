@@ -21,6 +21,14 @@
     "birthday": {
       "value": "05-02"
     },
+    "occupation": [
+      {
+        "value": [
+          "cook"
+        ],
+        "since": "manga-chapter:839"
+      }
+    ],
     "gender": {
       "value": "female"
     }

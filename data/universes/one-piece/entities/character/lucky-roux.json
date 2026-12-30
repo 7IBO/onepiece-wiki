@@ -46,6 +46,15 @@
         "source": "databook-card:0018"
       }
     ],
+    "occupation": [
+      {
+        "value": [
+          "pirate",
+          "cook"
+        ],
+        "since": "manga-chapter:44"
+      }
+    ],
     "gender": {
       "value": "male"
     }

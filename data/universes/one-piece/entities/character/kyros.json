@@ -12,6 +12,12 @@
         "since": "manga-chapter:739"
       }
     ],
+    "epithet": [
+      {
+        "value_key": "character.kyros.epithet.thunder-soldier-of-rage",
+        "since": "manga-chapter:739"
+      }
+    ],
     "status": [
       {
         "value": "alive",

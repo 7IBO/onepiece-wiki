@@ -29,6 +29,14 @@
         "source": "sbs:volume-90"
       }
     ],
+    "occupation": [
+      {
+        "value": [
+          "pirate"
+        ],
+        "since": "manga-chapter:864"
+      }
+    ],
     "gender": {
       "value": "male"
     }

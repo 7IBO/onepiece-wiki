@@ -12,6 +12,12 @@
         "since": "manga-chapter:26"
       }
     ],
+    "epithet": [
+      {
+        "value_key": "character.jango.epithet.jango-the-turncoat",
+        "since": "manga-chapter:214"
+      }
+    ],
     "status": [
       {
         "value": "alive",

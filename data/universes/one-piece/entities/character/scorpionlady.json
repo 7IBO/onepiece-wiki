@@ -18,6 +18,14 @@
         "since": "manga-chapter:1024"
       }
     ],
+    "occupation": [
+      {
+        "value": [
+          "pirate"
+        ],
+        "since": "manga-chapter:1024"
+      }
+    ],
     "gender": {
       "value": "female"
     }

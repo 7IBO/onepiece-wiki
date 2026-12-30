@@ -12,6 +12,12 @@
         "since": "manga-chapter:450"
       }
     ],
+    "epithet": [
+      {
+        "value_key": "character.ryuma.epithet.sword-god",
+        "since": "manga-chapter:937"
+      }
+    ],
     "status": [
       {
         "value": "dead",
@@ -22,6 +28,14 @@
       {
         "value": 179,
         "source": "databook-card:0475"
+      }
+    ],
+    "occupation": [
+      {
+        "value": [
+          "samurai"
+        ],
+        "since": "manga-chapter:450"
       }
     ],
     "gender": {

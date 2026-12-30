@@ -36,6 +36,15 @@
     "blood_type": {
       "value": "XF"
     },
+    "occupation": [
+      {
+        "value": [
+          "pirate",
+          "doctor"
+        ],
+        "since": "manga-chapter:830"
+      }
+    ],
     "gender": {
       "value": "male"
     }

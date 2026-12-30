@@ -17,6 +17,14 @@
         "value": "unknown"
       }
     ],
+    "occupation": [
+      {
+        "value": [
+          "government_official"
+        ],
+        "since": "manga-chapter:646"
+      }
+    ],
     "gender": {
       "value": "male"
     }

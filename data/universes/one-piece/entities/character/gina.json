@@ -18,6 +18,14 @@
         "since": "manga-chapter:318"
       }
     ],
+    "occupation": [
+      {
+        "value": [
+          "shipwright"
+        ],
+        "since": "manga-chapter:318"
+      }
+    ],
     "gender": {
       "value": "female"
     }

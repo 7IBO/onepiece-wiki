@@ -47,6 +47,15 @@
         "source": "databook-card:0400"
       }
     ],
+    "occupation": [
+      {
+        "value": [
+          "government_official",
+          "cook"
+        ],
+        "since": "manga-chapter:368"
+      }
+    ],
     "gender": {
       "value": "male"
     }

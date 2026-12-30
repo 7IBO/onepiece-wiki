@@ -34,6 +34,14 @@
     "blood_type": {
       "value": "F"
     },
+    "occupation": [
+      {
+        "value": [
+          "shipwright"
+        ],
+        "since": "manga-chapter:352"
+      }
+    ],
     "gender": {
       "value": "male"
     }

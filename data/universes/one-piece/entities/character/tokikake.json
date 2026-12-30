@@ -7,6 +7,11 @@
   "properties": {
     "name": [
       {
+        "value_key": "character.tokikake.name.chaton",
+        "name_type": "alias",
+        "since": "manga-chapter:907"
+      },
+      {
         "value_key": "character.tokikake.name.common",
         "name_type": "common",
         "since": "manga-chapter:907"
@@ -15,6 +20,14 @@
     "status": [
       {
         "value": "alive",
+        "since": "manga-chapter:907"
+      }
+    ],
+    "occupation": [
+      {
+        "value": [
+          "marine"
+        ],
         "since": "manga-chapter:907"
       }
     ],

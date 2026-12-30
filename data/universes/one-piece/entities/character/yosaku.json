@@ -41,6 +41,14 @@
         "source": "databook-card:0071"
       }
     ],
+    "occupation": [
+      {
+        "value": [
+          "bounty_hunter"
+        ],
+        "since": "manga-chapter:42"
+      }
+    ],
     "gender": {
       "value": "male"
     }

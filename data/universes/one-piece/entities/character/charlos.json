@@ -41,6 +41,14 @@
         "source": "databook-card:0523"
       }
     ],
+    "occupation": [
+      {
+        "value": [
+          "noble"
+        ],
+        "since": "manga-chapter:499"
+      }
+    ],
     "gender": {
       "value": "male"
     }

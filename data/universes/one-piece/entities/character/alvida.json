@@ -52,6 +52,14 @@
         "source": "databook-card:0029"
       }
     ],
+    "occupation": [
+      {
+        "value": [
+          "pirate"
+        ],
+        "since": "manga-chapter:2"
+      }
+    ],
     "gender": {
       "value": "female"
     }

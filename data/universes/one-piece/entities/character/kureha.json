@@ -48,6 +48,14 @@
         "source": "manga-chapter:906"
       }
     ],
+    "occupation": [
+      {
+        "value": [
+          "doctor"
+        ],
+        "since": "manga-chapter:134"
+      }
+    ],
     "gender": {
       "value": "female"
     }

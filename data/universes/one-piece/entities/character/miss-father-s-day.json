@@ -21,6 +21,14 @@
     "birthday": {
       "value": "06-21"
     },
+    "occupation": [
+      {
+        "value": [
+          "sniper"
+        ],
+        "since": "manga-chapter:205"
+      }
+    ],
     "gender": {
       "value": "female"
     }

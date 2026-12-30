@@ -21,6 +21,14 @@
     "birthday": {
       "value": "01-05"
     },
+    "occupation": [
+      {
+        "value": [
+          "marine"
+        ],
+        "since": "manga-chapter:440"
+      }
+    ],
     "gender": {
       "value": "male"
     }

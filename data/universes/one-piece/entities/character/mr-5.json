@@ -12,6 +12,12 @@
         "since": "manga-chapter:110"
       }
     ],
+    "epithet": [
+      {
+        "value_key": "character.mr-5.epithet.gem-of-the-border",
+        "since": "manga-chapter:1024"
+      }
+    ],
     "status": [
       {
         "value": "alive",

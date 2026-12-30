@@ -12,6 +12,12 @@
         "since": "manga-chapter:219"
       }
     ],
+    "epithet": [
+      {
+        "value_key": "character.masira.epithet.salvage-king",
+        "since": "manga-chapter:219"
+      }
+    ],
     "status": [
       {
         "value": "alive",
@@ -39,6 +45,14 @@
         "value": 25,
         "since": "manga-chapter:643",
         "source": "databook-card:0235"
+      }
+    ],
+    "occupation": [
+      {
+        "value": [
+          "pirate"
+        ],
+        "since": "manga-chapter:219"
       }
     ],
     "gender": {

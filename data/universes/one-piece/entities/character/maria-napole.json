@@ -18,6 +18,14 @@
         "since": "manga-chapter:649"
       }
     ],
+    "occupation": [
+      {
+        "value": [
+          "musician"
+        ],
+        "since": "manga-chapter:649"
+      }
+    ],
     "gender": {
       "value": "female"
     }

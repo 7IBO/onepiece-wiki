@@ -18,6 +18,14 @@
         "since": "manga-chapter:1095"
       }
     ],
+    "occupation": [
+      {
+        "value": [
+          "slave"
+        ],
+        "since": "manga-chapter:1095"
+      }
+    ],
     "gender": {
       "value": "male"
     }

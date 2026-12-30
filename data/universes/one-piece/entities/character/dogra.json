@@ -21,6 +21,14 @@
     "birthday": {
       "value": "12-19"
     },
+    "occupation": [
+      {
+        "value": [
+          "bandit"
+        ],
+        "since": "manga-chapter:589"
+      }
+    ],
     "gender": {
       "value": "male"
     }

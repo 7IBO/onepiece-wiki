@@ -36,6 +36,14 @@
     "blood_type": {
       "value": "X"
     },
+    "occupation": [
+      {
+        "value": [
+          "assassin"
+        ],
+        "since": "manga-chapter:706"
+      }
+    ],
     "gender": {
       "value": "male"
     }

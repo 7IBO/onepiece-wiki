@@ -12,6 +12,16 @@
         "since": "manga-chapter:537"
       }
     ],
+    "epithet": [
+      {
+        "value_key": "character.emporio-ivankov.epithet.okama-king",
+        "since": "manga-chapter:537"
+      },
+      {
+        "value_key": "character.emporio-ivankov.epithet.miracle-person",
+        "since": "manga-chapter:537"
+      }
+    ],
     "status": [
       {
         "value": "alive",
@@ -45,6 +55,14 @@
         "value": 53,
         "since": "manga-chapter:667",
         "source": "databook-card:0589"
+      }
+    ],
+    "occupation": [
+      {
+        "value": [
+          "revolutionary"
+        ],
+        "since": "manga-chapter:539"
       }
     ]
   },

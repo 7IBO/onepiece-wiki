@@ -23,6 +23,14 @@
         "value": 200000000
       }
     ],
+    "occupation": [
+      {
+        "value": [
+          "marine"
+        ],
+        "since": "manga-chapter:646"
+      }
+    ],
     "gender": {
       "value": "male"
     }

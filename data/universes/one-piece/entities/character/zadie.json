@@ -18,6 +18,14 @@
         "since": "manga-chapter:594"
       }
     ],
+    "occupation": [
+      {
+        "value": [
+          "archaeologist"
+        ],
+        "since": "manga-chapter:594"
+      }
+    ],
     "gender": {
       "value": "male"
     }

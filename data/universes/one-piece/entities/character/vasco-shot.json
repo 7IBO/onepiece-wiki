@@ -47,6 +47,14 @@
         "source": "databook-card:0649"
       }
     ],
+    "occupation": [
+      {
+        "value": [
+          "pirate"
+        ],
+        "since": "manga-chapter:576"
+      }
+    ],
     "gender": {
       "value": "male"
     }

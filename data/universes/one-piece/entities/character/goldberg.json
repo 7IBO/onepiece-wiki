@@ -34,6 +34,14 @@
     "birthday": {
       "value": "05-11"
     },
+    "occupation": [
+      {
+        "value": [
+          "pirate"
+        ],
+        "since": "manga-chapter:899"
+      }
+    ],
     "gender": {
       "value": "male"
     }

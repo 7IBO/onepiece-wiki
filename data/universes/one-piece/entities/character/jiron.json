@@ -18,6 +18,14 @@
         "since": "manga-chapter:1082"
       }
     ],
+    "occupation": [
+      {
+        "value": [
+          "revolutionary"
+        ],
+        "since": "manga-chapter:1082"
+      }
+    ],
     "gender": {
       "value": "male"
     }

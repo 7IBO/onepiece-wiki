@@ -37,6 +37,15 @@
     "blood_type": {
       "value": "F"
     },
+    "occupation": [
+      {
+        "value": [
+          "pirate",
+          "cook"
+        ],
+        "since": "manga-chapter:834"
+      }
+    ],
     "gender": {
       "value": "female"
     }

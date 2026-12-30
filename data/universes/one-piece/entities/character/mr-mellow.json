@@ -18,6 +18,14 @@
         "since": "manga-chapter:226"
       }
     ],
+    "occupation": [
+      {
+        "value": [
+          "bounty_hunter"
+        ],
+        "since": "manga-chapter:226"
+      }
+    ],
     "gender": {
       "value": "male"
     }

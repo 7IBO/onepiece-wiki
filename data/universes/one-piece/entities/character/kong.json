@@ -21,6 +21,14 @@
     "birthday": {
       "value": "05-09"
     },
+    "occupation": [
+      {
+        "value": [
+          "government_official"
+        ],
+        "since": "manga-chapter:594"
+      }
+    ],
     "gender": {
       "value": "male"
     }

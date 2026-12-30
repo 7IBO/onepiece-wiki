@@ -18,6 +18,14 @@
         "since": "manga-chapter:713"
       }
     ],
+    "occupation": [
+      {
+        "value": [
+          "royalty"
+        ],
+        "since": "manga-chapter:713"
+      }
+    ],
     "gender": {
       "value": "male"
     }

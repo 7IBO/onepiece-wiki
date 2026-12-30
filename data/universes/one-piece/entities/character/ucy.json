@@ -27,6 +27,14 @@
     "birthday": {
       "value": "04-21"
     },
+    "occupation": [
+      {
+        "value": [
+          "gladiator"
+        ],
+        "since": "manga-chapter:714"
+      }
+    ],
     "gender": {
       "value": "male"
     }

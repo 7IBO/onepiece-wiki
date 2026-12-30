@@ -30,6 +30,14 @@
     "blood_type": {
       "value": "S"
     },
+    "occupation": [
+      {
+        "value": [
+          "swordsman"
+        ],
+        "since": "manga-chapter:5"
+      }
+    ],
     "gender": {
       "value": "female"
     }

@@ -46,6 +46,14 @@
         "source": "databook-card:0082"
       }
     ],
+    "occupation": [
+      {
+        "value": [
+          "cook"
+        ],
+        "since": "manga-chapter:45"
+      }
+    ],
     "gender": {
       "value": "male"
     }

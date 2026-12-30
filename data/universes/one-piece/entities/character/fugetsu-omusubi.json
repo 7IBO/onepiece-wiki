@@ -30,6 +30,15 @@
     "blood_type": {
       "value": "S"
     },
+    "occupation": [
+      {
+        "value": [
+          "samurai",
+          "noble"
+        ],
+        "since": "manga-chapter:1025"
+      }
+    ],
     "gender": {
       "value": "male"
     }

@@ -23,6 +23,14 @@
         "value": 100000
       }
     ],
+    "occupation": [
+      {
+        "value": [
+          "marine"
+        ],
+        "since": "manga-chapter:483"
+      }
+    ],
     "gender": {
       "value": "male"
     }

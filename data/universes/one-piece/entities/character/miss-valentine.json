@@ -12,6 +12,12 @@
         "since": "manga-chapter:110"
       }
     ],
+    "epithet": [
+      {
+        "value_key": "character.miss-valentine.epithet.courier",
+        "since": "manga-chapter:1024"
+      }
+    ],
     "status": [
       {
         "value": "alive",

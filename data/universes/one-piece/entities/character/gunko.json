@@ -36,6 +36,14 @@
         "since": "manga-chapter:1183"
       }
     ],
+    "occupation": [
+      {
+        "value": [
+          "noble"
+        ],
+        "since": "manga-chapter:1137"
+      }
+    ],
     "gender": {
       "value": "female"
     }

@@ -21,6 +21,14 @@
     "birthday": {
       "value": "07-01"
     },
+    "occupation": [
+      {
+        "value": [
+          "doctor"
+        ],
+        "since": "manga-chapter:94"
+      }
+    ],
     "gender": {
       "value": "male"
     }

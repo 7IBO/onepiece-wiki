@@ -38,6 +38,15 @@
         "since": "manga-chapter:1024"
       }
     ],
+    "occupation": [
+      {
+        "value": [
+          "samurai",
+          "noble"
+        ],
+        "since": "manga-chapter:953"
+      }
+    ],
     "gender": {
       "value": "male"
     }

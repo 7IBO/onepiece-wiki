@@ -17,6 +17,12 @@
         "since": "manga-chapter:829"
       }
     ],
+    "epithet": [
+      {
+        "value_key": "character.big-mom.epithet.evil-spirit",
+        "since": "manga-chapter:866"
+      }
+    ],
     "status": [
       {
         "value": "unknown"

@@ -36,6 +36,14 @@
     "blood_type": {
       "value": "X"
     },
+    "occupation": [
+      {
+        "value": [
+          "bandit"
+        ],
+        "since": "manga-chapter:1"
+      }
+    ],
     "gender": {
       "value": "male"
     }

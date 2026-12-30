@@ -46,6 +46,14 @@
         "source": "databook-card:0656"
       }
     ],
+    "occupation": [
+      {
+        "value": [
+          "bandit"
+        ],
+        "since": "manga-chapter:568"
+      }
+    ],
     "gender": {
       "value": "female"
     }

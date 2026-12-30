@@ -42,6 +42,14 @@
         "source": "databook-card:0127"
       }
     ],
+    "occupation": [
+      {
+        "value": [
+          "doctor"
+        ],
+        "since": "manga-chapter:102"
+      }
+    ],
     "gender": {
       "value": "male"
     }
