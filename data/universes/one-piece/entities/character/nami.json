@@ -88,6 +88,13 @@
       "qualifiers": {
         "role": "primary_portrait"
       }
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-nami-volume-5",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

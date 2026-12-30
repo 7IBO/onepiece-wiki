@@ -93,6 +93,11 @@ does not extend to whole images). The rules that bound the risk:
   candidate imports (ADR-101) and a build guard rejects it on `main`,
   in the same spirit as the existing `staging://` guard in
   `packages/schema-engine/src/cli/validate.ts`.
+- **A portrait from the first chapters is cut from a volume cover** when
+  the only other one draws a later look: the crew before chapter 598,
+  Buggy, Vivi. The cut shows one person, as drawn since their first
+  chapter, so it is dated by that chapter and not by the volume. The list
+  of the files keeps the cover it comes from and the rectangle taken.
 - **Fandom's image files are never fetched**, by hot link or by copy:
   no robot reads Fandom (ADR-150). onepieceapi.com gives no origin for
   its portraits, and they are probably the anime stills Fandom shows

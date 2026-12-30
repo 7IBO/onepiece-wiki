@@ -35,5 +35,13 @@
       "value": "F"
     }
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-hiriluk-volume-16",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
+    }
+  ]
 }

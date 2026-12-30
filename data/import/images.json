@@ -3708,5 +3708,148 @@
     "source": "https://uploads.mangadex.org/covers/a1c7c817-4e59-43b7-9365-09675a149a6f/97753122-e351-4eab-8ba3-d7d9fb96bf24.jpg.512.jpg",
     "width": 512,
     "height": 802
+  },
+  "images/portrait-monkey-d-luffy-volume-27-76978d3cfb6a.webp": {
+    "source": "https://uploads.mangadex.org/covers/a1c7c817-4e59-43b7-9365-09675a149a6f/49c60376-f755-470f-9edf-707bf75d82fa.png",
+    "width": 640,
+    "height": 625,
+    "crop": [
+      292,
+      1319,
+      1284,
+      2288
+    ]
+  },
+  "images/portrait-roronoa-zoro-volume-6-0781a74c9703.webp": {
+    "source": "https://uploads.mangadex.org/covers/a1c7c817-4e59-43b7-9365-09675a149a6f/0199c5de-32ec-45db-9d57-aaf301205469.png",
+    "width": 502,
+    "height": 671,
+    "crop": [
+      99,
+      1168,
+      601,
+      1839
+    ]
+  },
+  "images/portrait-nami-volume-5-a3e297dd35a3.webp": {
+    "source": "https://uploads.mangadex.org/covers/a1c7c817-4e59-43b7-9365-09675a149a6f/e90a28a5-12ff-441c-9b7a-2f38d32441dd.png",
+    "width": 408,
+    "height": 513,
+    "crop": [
+      1098,
+      876,
+      1506,
+      1389
+    ]
+  },
+  "images/portrait-usopp-volume-5-0b4fc72edd30.webp": {
+    "source": "https://uploads.mangadex.org/covers/a1c7c817-4e59-43b7-9365-09675a149a6f/e90a28a5-12ff-441c-9b7a-2f38d32441dd.png",
+    "width": 584,
+    "height": 753,
+    "crop": [
+      467,
+      1086,
+      1051,
+      1839
+    ]
+  },
+  "images/portrait-sanji-volume-7-b53047eeaada.webp": {
+    "source": "https://uploads.mangadex.org/covers/a1c7c817-4e59-43b7-9365-09675a149a6f/60136814-fb9d-43e1-85b6-dcd362125560.png",
+    "width": 630,
+    "height": 841,
+    "crop": [
+      292,
+      934,
+      922,
+      1775
+    ]
+  },
+  "images/portrait-tony-tony-chopper-volume-16-1fa4c78421b2.webp": {
+    "source": "https://uploads.mangadex.org/covers/a1c7c817-4e59-43b7-9365-09675a149a6f/dc8fa41a-f772-43e4-bd33-371aa93e684b.png",
+    "width": 640,
+    "height": 651,
+    "crop": [
+      876,
+      1693,
+      1576,
+      2405
+    ]
+  },
+  "images/portrait-nefertari-vivi-volume-23-11eb563179e8.webp": {
+    "source": "https://uploads.mangadex.org/covers/a1c7c817-4e59-43b7-9365-09675a149a6f/3c3f8598-adc8-4eec-97ed-ade5764d7c02.png",
+    "width": 640,
+    "height": 826,
+    "crop": [
+      420,
+      1051,
+      1121,
+      1956
+    ]
+  },
+  "images/portrait-franky-volume-37-2a22538e0320.webp": {
+    "source": "https://uploads.mangadex.org/covers/a1c7c817-4e59-43b7-9365-09675a149a6f/4451e697-e861-47fc-b01e-958b305701b5.png",
+    "width": 631,
+    "height": 619,
+    "crop": [
+      175,
+      782,
+      806,
+      1401
+    ]
+  },
+  "images/portrait-brook-volume-46-26bd67236e9a.webp": {
+    "source": "https://uploads.mangadex.org/covers/a1c7c817-4e59-43b7-9365-09675a149a6f/f90a03ef-ac99-4c40-887b-e3b919b0d96d.png",
+    "width": 640,
+    "height": 640,
+    "crop": [
+      759,
+      607,
+      1530,
+      1378
+    ]
+  },
+  "images/portrait-buggy-volume-2-32423e13ef97.webp": {
+    "source": "https://uploads.mangadex.org/covers/a1c7c817-4e59-43b7-9365-09675a149a6f/47b000fb-c5af-451a-a6b2-580e7b4c81bc.png",
+    "width": 640,
+    "height": 649,
+    "crop": [
+      409,
+      1424,
+      1296,
+      2324
+    ]
+  },
+  "images/portrait-magellan-volume-54-ca126971c714.webp": {
+    "source": "https://uploads.mangadex.org/covers/a1c7c817-4e59-43b7-9365-09675a149a6f/404e53b5-0dcf-4985-8ff1-7f3aeafbb9b2.png",
+    "width": 640,
+    "height": 415,
+    "crop": [
+      379,
+      666,
+      1261,
+      1238
+    ]
+  },
+  "images/portrait-hiriluk-volume-16-f5471593a077.webp": {
+    "source": "https://uploads.mangadex.org/covers/a1c7c817-4e59-43b7-9365-09675a149a6f/dc8fa41a-f772-43e4-bd33-371aa93e684b.png",
+    "width": 619,
+    "height": 771,
+    "crop": [
+      572,
+      922,
+      1191,
+      1693
+    ]
+  },
+  "images/portrait-wapol-volume-17-ae58e66bfb58.webp": {
+    "source": "https://uploads.mangadex.org/covers/a1c7c817-4e59-43b7-9365-09675a149a6f/b33a4105-8482-4e62-9b37-71e9092d6abe.png",
+    "width": 640,
+    "height": 622,
+    "crop": [
+      496,
+      666,
+      1331,
+      1477
+    ]
   }
 }

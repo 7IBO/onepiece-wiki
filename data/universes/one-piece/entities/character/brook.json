@@ -94,6 +94,13 @@
       "qualifiers": {
         "role": "primary_portrait"
       }
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-brook-volume-46",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

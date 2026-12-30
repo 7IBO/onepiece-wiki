@@ -38,6 +38,13 @@
       "qualifiers": {
         "since": "manga-chapter:528"
       }
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-magellan-volume-54",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }
