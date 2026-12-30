@@ -95,6 +95,70 @@
       "qualifiers": {
         "appearance_type": "flashback"
       }
+    },
+    {
+      "type": "features",
+      "target": "character:big-mom"
+    },
+    {
+      "type": "features",
+      "target": "character:napoleon"
+    },
+    {
+      "type": "features",
+      "target": "character:pedro",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:inuarashi",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:nekomamushi",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:momonosuke",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:kin-emon",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:kanjuro",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:raizo",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:silvers-rayleigh",
+      "qualifiers": {
+        "appearance_type": "imagined"
+      }
     }
   ],
   "slug_history": [

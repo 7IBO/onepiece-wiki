@@ -56,6 +56,82 @@
     {
       "type": "features",
       "target": "character:shanks"
+    },
+    {
+      "type": "features",
+      "target": "character:whitebeard"
+    },
+    {
+      "type": "features",
+      "target": "character:marco"
+    },
+    {
+      "type": "features",
+      "target": "character:jozu"
+    },
+    {
+      "type": "features",
+      "target": "character:lucky-roux"
+    },
+    {
+      "type": "features",
+      "target": "character:yasopp"
+    },
+    {
+      "type": "features",
+      "target": "character:rockstar"
+    },
+    {
+      "type": "features",
+      "target": "character:blackbeard"
+    },
+    {
+      "type": "features",
+      "target": "character:van-augur"
+    },
+    {
+      "type": "features",
+      "target": "character:jesus-burgess"
+    },
+    {
+      "type": "features",
+      "target": "character:doc-q"
+    },
+    {
+      "type": "features",
+      "target": "character:stronger"
+    },
+    {
+      "type": "features",
+      "target": "character:laffitte"
+    },
+    {
+      "type": "features",
+      "target": "character:sarquiss"
+    },
+    {
+      "type": "features",
+      "target": "character:dracule-mihawk"
+    },
+    {
+      "type": "features",
+      "target": "character:donquixote-doflamingo"
+    },
+    {
+      "type": "features",
+      "target": "character:bartholomew-kuma"
+    },
+    {
+      "type": "features",
+      "target": "character:sengoku"
+    },
+    {
+      "type": "features",
+      "target": "character:tsuru"
+    },
+    {
+      "type": "features",
+      "target": "character:stainless"
     }
   ],
   "slug_history": [

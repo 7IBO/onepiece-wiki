@@ -66,6 +66,48 @@
     {
       "type": "features",
       "target": "character:brook"
+    },
+    {
+      "type": "features",
+      "target": "character:trafalgar-law"
+    },
+    {
+      "type": "features",
+      "target": "character:smoker"
+    },
+    {
+      "type": "features",
+      "target": "character:tashigi"
+    },
+    {
+      "type": "features",
+      "target": "character:hannyabal",
+      "qualifiers": {
+        "appearance_type": "cover_story"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:domino",
+      "qualifiers": {
+        "appearance_type": "cover_story"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:browndros-beardriguez"
+    },
+    {
+      "type": "features",
+      "target": "character:mocha"
+    },
+    {
+      "type": "features",
+      "target": "character:uzu"
+    },
+    {
+      "type": "features",
+      "target": "character:konbu"
     }
   ],
   "slug_history": [

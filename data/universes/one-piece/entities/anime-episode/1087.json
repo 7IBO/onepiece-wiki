@@ -108,6 +108,145 @@
     {
       "type": "features",
       "target": "character:portgas-d-ace"
+    },
+    {
+      "type": "features",
+      "target": "character:lucky-roux"
+    },
+    {
+      "type": "features",
+      "target": "character:yasopp"
+    },
+    {
+      "type": "features",
+      "target": "character:marco"
+    },
+    {
+      "type": "features",
+      "target": "character:yamato",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:kawamatsu",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:nekomamushi",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:inuarashi",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:raizo",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:akainu",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:elder-nyon"
+    },
+    {
+      "type": "features",
+      "target": "character:boa-hancock"
+    },
+    {
+      "type": "features",
+      "target": "character:marguerite",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:sweet-pea",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:koby",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:s-snake",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:s-hawk",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:yamakaji",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:blackbeard",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:vasco-shot",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:helmeppo",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:salome",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:daisy",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
     }
   ],
   "slug_history": [

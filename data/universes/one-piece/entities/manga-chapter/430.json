@@ -73,6 +73,47 @@
     {
       "type": "features",
       "target": "character:franky"
+    },
+    {
+      "type": "features",
+      "target": "character:dorry",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:iceburg"
+    },
+    {
+      "type": "features",
+      "target": "character:tyrannosaurus"
+    },
+    {
+      "type": "features",
+      "target": "character:kokoro"
+    },
+    {
+      "type": "features",
+      "target": "character:chimney"
+    },
+    {
+      "type": "features",
+      "target": "character:gonbe"
+    },
+    {
+      "type": "features",
+      "target": "character:enel",
+      "qualifiers": {
+        "appearance_type": "cover_story"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:island-eater",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
     }
   ],
   "slug_history": [

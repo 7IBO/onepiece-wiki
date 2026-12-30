@@ -58,6 +58,44 @@
     {
       "type": "features",
       "target": "character:charlotte-bassquarte"
+    },
+    {
+      "type": "features",
+      "target": "character:donquixote-doflamingo",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:pekoms"
+    },
+    {
+      "type": "features",
+      "target": "character:pedro",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:vito"
+    },
+    {
+      "type": "features",
+      "target": "character:vinsmoke-ichiji"
+    },
+    {
+      "type": "features",
+      "target": "character:vinsmoke-niji"
+    },
+    {
+      "type": "features",
+      "target": "character:vinsmoke-reiju"
+    },
+    {
+      "type": "features",
+      "target": "character:vinsmoke-yonji"
     }
   ],
   "slug_history": [

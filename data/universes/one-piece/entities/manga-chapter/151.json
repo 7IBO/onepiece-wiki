@@ -57,6 +57,46 @@
     {
       "type": "features",
       "target": "character:tony-tony-chopper"
+    },
+    {
+      "type": "features",
+      "target": "character:wapol"
+    },
+    {
+      "type": "features",
+      "target": "character:yurikah",
+      "qualifiers": {
+        "appearance_type": "cover_story"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:kuromarimo",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:kureha"
+    },
+    {
+      "type": "features",
+      "target": "character:hiriluk",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:nefertari-vivi"
+    },
+    {
+      "type": "features",
+      "target": "character:igaram",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
     }
   ],
   "slug_history": [

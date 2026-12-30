@@ -55,6 +55,56 @@
     {
       "type": "features",
       "target": "character:jinbe"
+    },
+    {
+      "type": "features",
+      "target": "character:surume"
+    },
+    {
+      "type": "features",
+      "target": "character:zeo"
+    },
+    {
+      "type": "features",
+      "target": "character:hyouzou"
+    },
+    {
+      "type": "features",
+      "target": "character:pappag"
+    },
+    {
+      "type": "features",
+      "target": "character:haredas",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:heracles",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:dosun"
+    },
+    {
+      "type": "features",
+      "target": "character:shirahoshi"
+    },
+    {
+      "type": "features",
+      "target": "character:hody-jones"
+    },
+    {
+      "type": "features",
+      "target": "character:hoe"
+    },
+    {
+      "type": "features",
+      "target": "character:neptune"
     }
   ],
   "slug_history": [

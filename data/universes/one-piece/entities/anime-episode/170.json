@@ -47,6 +47,26 @@
     {
       "type": "features",
       "target": "character:sanji"
+    },
+    {
+      "type": "features",
+      "target": "character:wyper"
+    },
+    {
+      "type": "features",
+      "target": "character:gedatsu"
+    },
+    {
+      "type": "features",
+      "target": "character:gan-fall"
+    },
+    {
+      "type": "features",
+      "target": "character:pierre"
+    },
+    {
+      "type": "features",
+      "target": "character:enel"
     }
   ],
   "slug_history": [

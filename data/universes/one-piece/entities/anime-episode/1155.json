@@ -79,6 +79,203 @@
     {
       "type": "features",
       "target": "character:nico-robin"
+    },
+    {
+      "type": "features",
+      "target": "character:vegapunk",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:s-shark",
+      "qualifiers": {
+        "appearance_type": "imagined"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:s-snake",
+      "qualifiers": {
+        "appearance_type": "imagined"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:s-hawk",
+      "qualifiers": {
+        "appearance_type": "imagined"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:s-bear",
+      "qualifiers": {
+        "appearance_type": "imagined"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:rob-lucci"
+    },
+    {
+      "type": "features",
+      "target": "character:hattori"
+    },
+    {
+      "type": "features",
+      "target": "character:kaku"
+    },
+    {
+      "type": "features",
+      "target": "character:jaygarcia-saturn"
+    },
+    {
+      "type": "features",
+      "target": "character:guillotine"
+    },
+    {
+      "type": "features",
+      "target": "character:red-king"
+    },
+    {
+      "type": "features",
+      "target": "character:tosa"
+    },
+    {
+      "type": "features",
+      "target": "character:doberman"
+    },
+    {
+      "type": "features",
+      "target": "character:doll"
+    },
+    {
+      "type": "features",
+      "target": "character:pomsky"
+    },
+    {
+      "type": "features",
+      "target": "character:emet",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:york"
+    },
+    {
+      "type": "features",
+      "target": "character:edison"
+    },
+    {
+      "type": "features",
+      "target": "character:topman-warcury"
+    },
+    {
+      "type": "features",
+      "target": "character:ethanbaron-v-nusjuro"
+    },
+    {
+      "type": "features",
+      "target": "character:marcus-mars"
+    },
+    {
+      "type": "features",
+      "target": "character:shepherd-ju-peter"
+    },
+    {
+      "type": "features",
+      "target": "character:figarland-garling"
+    },
+    {
+      "type": "features",
+      "target": "character:imu"
+    },
+    {
+      "type": "features",
+      "target": "character:shaka"
+    },
+    {
+      "type": "features",
+      "target": "character:atlas"
+    },
+    {
+      "type": "features",
+      "target": "character:pythagoras"
+    },
+    {
+      "type": "features",
+      "target": "character:haredas"
+    },
+    {
+      "type": "features",
+      "target": "character:morley"
+    },
+    {
+      "type": "features",
+      "target": "character:koala"
+    },
+    {
+      "type": "features",
+      "target": "character:ushiano"
+    },
+    {
+      "type": "features",
+      "target": "character:jiron"
+    },
+    {
+      "type": "features",
+      "target": "character:dragon"
+    },
+    {
+      "type": "features",
+      "target": "character:emporio-ivankov"
+    },
+    {
+      "type": "features",
+      "target": "character:lindbergh"
+    },
+    {
+      "type": "features",
+      "target": "character:karasu"
+    },
+    {
+      "type": "features",
+      "target": "character:lilith"
+    },
+    {
+      "type": "features",
+      "target": "character:thormann"
+    },
+    {
+      "type": "features",
+      "target": "character:dorry"
+    },
+    {
+      "type": "features",
+      "target": "character:kashii"
+    },
+    {
+      "type": "features",
+      "target": "character:oimo"
+    },
+    {
+      "type": "features",
+      "target": "character:jewelry-bonney"
+    },
+    {
+      "type": "features",
+      "target": "character:jaguar-d-saul",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:bartholomew-kuma"
     }
   ],
   "slug_history": [

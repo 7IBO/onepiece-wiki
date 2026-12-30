@@ -46,6 +46,26 @@
     {
       "type": "features",
       "target": "character:nico-robin"
+    },
+    {
+      "type": "features",
+      "target": "character:fukurou"
+    },
+    {
+      "type": "features",
+      "target": "character:kalifa"
+    },
+    {
+      "type": "features",
+      "target": "character:rob-lucci"
+    },
+    {
+      "type": "features",
+      "target": "character:hattori"
+    },
+    {
+      "type": "features",
+      "target": "character:spandam"
     }
   ],
   "slug_history": [

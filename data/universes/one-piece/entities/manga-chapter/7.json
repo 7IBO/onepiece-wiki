@@ -46,6 +46,26 @@
     {
       "type": "features",
       "target": "character:shanks"
+    },
+    {
+      "type": "features",
+      "target": "character:morgan"
+    },
+    {
+      "type": "features",
+      "target": "character:koby"
+    },
+    {
+      "type": "features",
+      "target": "character:helmeppo"
+    },
+    {
+      "type": "features",
+      "target": "character:rika"
+    },
+    {
+      "type": "features",
+      "target": "character:ririka"
     }
   ],
   "slug_history": [

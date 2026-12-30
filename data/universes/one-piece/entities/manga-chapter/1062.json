@@ -78,6 +78,37 @@
     {
       "type": "features",
       "target": "character:jinbe"
+    },
+    {
+      "type": "features",
+      "target": "character:jewelry-bonney"
+    },
+    {
+      "type": "features",
+      "target": "character:bartholomew-kuma",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:s-bear"
+    },
+    {
+      "type": "features",
+      "target": "character:rob-lucci"
+    },
+    {
+      "type": "features",
+      "target": "character:hattori"
+    },
+    {
+      "type": "features",
+      "target": "character:kaku"
+    },
+    {
+      "type": "features",
+      "target": "character:stussy"
     }
   ],
   "slug_history": [

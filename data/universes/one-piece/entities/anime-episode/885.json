@@ -118,6 +118,153 @@
       "qualifiers": {
         "appearance_type": "flashback"
       }
+    },
+    {
+      "type": "features",
+      "target": "character:shirahoshi"
+    },
+    {
+      "type": "features",
+      "target": "character:rebecca"
+    },
+    {
+      "type": "features",
+      "target": "character:nefertari-vivi"
+    },
+    {
+      "type": "features",
+      "target": "character:karoo"
+    },
+    {
+      "type": "features",
+      "target": "character:fukaboshi"
+    },
+    {
+      "type": "features",
+      "target": "character:viola"
+    },
+    {
+      "type": "features",
+      "target": "character:igaram"
+    },
+    {
+      "type": "features",
+      "target": "character:sai"
+    },
+    {
+      "type": "features",
+      "target": "character:leo"
+    },
+    {
+      "type": "features",
+      "target": "character:wapol"
+    },
+    {
+      "type": "features",
+      "target": "character:hakowan"
+    },
+    {
+      "type": "features",
+      "target": "character:kinderella"
+    },
+    {
+      "type": "features",
+      "target": "character:kureha"
+    },
+    {
+      "type": "features",
+      "target": "character:kuromarimo",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:robson",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:hiriluk",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:mansherry"
+    },
+    {
+      "type": "features",
+      "target": "character:megalo",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:surume",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:hajrudin"
+    },
+    {
+      "type": "features",
+      "target": "character:orlumbus"
+    },
+    {
+      "type": "features",
+      "target": "character:ideo"
+    },
+    {
+      "type": "features",
+      "target": "character:jeet"
+    },
+    {
+      "type": "features",
+      "target": "character:goldberg"
+    },
+    {
+      "type": "features",
+      "target": "character:nash"
+    },
+    {
+      "type": "features",
+      "target": "character:road"
+    },
+    {
+      "type": "features",
+      "target": "character:stansen"
+    },
+    {
+      "type": "features",
+      "target": "character:gerd"
+    },
+    {
+      "type": "features",
+      "target": "character:suleiman"
+    },
+    {
+      "type": "features",
+      "target": "character:farul"
+    },
+    {
+      "type": "features",
+      "target": "character:kabu"
+    },
+    {
+      "type": "features",
+      "target": "character:donquixote-doflamingo"
+    },
+    {
+      "type": "features",
+      "target": "character:imu"
     }
   ],
   "slug_history": [

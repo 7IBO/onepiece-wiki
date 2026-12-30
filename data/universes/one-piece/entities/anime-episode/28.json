@@ -31,6 +31,18 @@
     {
       "type": "features",
       "target": "character:sanji"
+    },
+    {
+      "type": "features",
+      "target": "character:krieg"
+    },
+    {
+      "type": "features",
+      "target": "character:zeff"
+    },
+    {
+      "type": "features",
+      "target": "character:gin"
     }
   ],
   "slug_history": [

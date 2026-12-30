@@ -109,6 +109,62 @@
     {
       "type": "features",
       "target": "character:jinbe"
+    },
+    {
+      "type": "features",
+      "target": "character:prometheus"
+    },
+    {
+      "type": "features",
+      "target": "character:big-mom"
+    },
+    {
+      "type": "features",
+      "target": "character:napoleon"
+    },
+    {
+      "type": "features",
+      "target": "character:vito"
+    },
+    {
+      "type": "features",
+      "target": "character:gotti"
+    },
+    {
+      "type": "features",
+      "target": "character:vinsmoke-judge"
+    },
+    {
+      "type": "features",
+      "target": "character:vinsmoke-ichiji",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:vinsmoke-reiju",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:vinsmoke-niji",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:vinsmoke-yonji",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:wadatsumi"
     }
   ],
   "slug_history": [

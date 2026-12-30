@@ -35,14 +35,15 @@
       "type": "member-of",
       "target": "crew:a-o-pirates",
       "qualifiers": {
-        "since": "manga-chapter:802"
+        "since": "manga-chapter:594",
+        "role": "captain"
       }
     },
     {
       "type": "member-of",
       "target": "crew:whitebeard-pirates",
       "qualifiers": {
-        "since": "manga-chapter:802"
+        "since": "manga-chapter:594"
       }
     },
     {

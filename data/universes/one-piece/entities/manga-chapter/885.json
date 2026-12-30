@@ -120,6 +120,28 @@
     {
       "type": "features",
       "target": "character:jinbe"
+    },
+    {
+      "type": "features",
+      "target": "character:ideo",
+      "qualifiers": {
+        "appearance_type": "cover_story"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:jeet",
+      "qualifiers": {
+        "appearance_type": "cover_story"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:big-mom"
+    },
+    {
+      "type": "features",
+      "target": "character:napoleon"
     }
   ],
   "slug_history": [

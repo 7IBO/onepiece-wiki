@@ -107,6 +107,79 @@
     {
       "type": "features",
       "target": "character:jinbe"
+    },
+    {
+      "type": "features",
+      "target": "character:big-mom"
+    },
+    {
+      "type": "features",
+      "target": "character:napoleon"
+    },
+    {
+      "type": "features",
+      "target": "character:zeus"
+    },
+    {
+      "type": "features",
+      "target": "character:prometheus"
+    },
+    {
+      "type": "features",
+      "target": "character:vito"
+    },
+    {
+      "type": "features",
+      "target": "character:gotti"
+    },
+    {
+      "type": "features",
+      "target": "character:leo",
+      "qualifiers": {
+        "appearance_type": "cover_story"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:inhel",
+      "qualifiers": {
+        "appearance_type": "cover_story"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:kabu",
+      "qualifiers": {
+        "appearance_type": "cover_story"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:flapper",
+      "qualifiers": {
+        "appearance_type": "cover_story"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:wicca",
+      "qualifiers": {
+        "appearance_type": "cover_story"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:rebecca",
+      "qualifiers": {
+        "appearance_type": "cover_story"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:viola",
+      "qualifiers": {
+        "appearance_type": "cover_story"
+      }
     }
   ],
   "slug_history": [

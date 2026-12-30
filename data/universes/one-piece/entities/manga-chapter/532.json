@@ -50,6 +50,75 @@
     {
       "type": "features",
       "target": "character:jinbe"
+    },
+    {
+      "type": "features",
+      "target": "character:salome",
+      "qualifiers": {
+        "appearance_type": "cover_story"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:magellan"
+    },
+    {
+      "type": "features",
+      "target": "character:hannyabal"
+    },
+    {
+      "type": "features",
+      "target": "character:sadi"
+    },
+    {
+      "type": "features",
+      "target": "character:minotaurus"
+    },
+    {
+      "type": "features",
+      "target": "character:blackbeard",
+      "qualifiers": {
+        "appearance_type": "cover_story"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:boa-hancock",
+      "qualifiers": {
+        "appearance_type": "cover_story"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:gecko-moria",
+      "qualifiers": {
+        "appearance_type": "cover_story"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:bartholomew-kuma",
+      "qualifiers": {
+        "appearance_type": "cover_story"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:dracule-mihawk",
+      "qualifiers": {
+        "appearance_type": "cover_story"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:donquixote-doflamingo",
+      "qualifiers": {
+        "appearance_type": "cover_story"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:mr-3"
     }
   ],
   "slug_history": [

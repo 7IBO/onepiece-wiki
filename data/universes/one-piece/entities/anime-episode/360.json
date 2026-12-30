@@ -44,6 +44,18 @@
       "qualifiers": {
         "appearance_type": "flashback"
       }
+    },
+    {
+      "type": "features",
+      "target": "character:gecko-moria"
+    },
+    {
+      "type": "features",
+      "target": "character:perona"
+    },
+    {
+      "type": "features",
+      "target": "character:kumashi"
     }
   ],
   "slug_history": [

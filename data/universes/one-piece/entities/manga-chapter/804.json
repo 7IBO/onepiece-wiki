@@ -72,6 +72,30 @@
       "qualifiers": {
         "appearance_type": "cover_story"
       }
+    },
+    {
+      "type": "features",
+      "target": "character:trafalgar-law"
+    },
+    {
+      "type": "features",
+      "target": "character:kin-emon"
+    },
+    {
+      "type": "features",
+      "target": "character:kanjuro"
+    },
+    {
+      "type": "features",
+      "target": "character:wanda"
+    },
+    {
+      "type": "features",
+      "target": "character:wany"
+    },
+    {
+      "type": "features",
+      "target": "character:ryunosuke"
     }
   ],
   "slug_history": [

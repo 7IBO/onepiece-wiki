@@ -71,6 +71,58 @@
     {
       "type": "features",
       "target": "character:sanji"
+    },
+    {
+      "type": "features",
+      "target": "character:eustass-kid"
+    },
+    {
+      "type": "features",
+      "target": "character:killer"
+    },
+    {
+      "type": "features",
+      "target": "character:kin-emon"
+    },
+    {
+      "type": "features",
+      "target": "character:denjiro"
+    },
+    {
+      "type": "features",
+      "target": "character:raizo"
+    },
+    {
+      "type": "features",
+      "target": "character:hyougoro"
+    },
+    {
+      "type": "features",
+      "target": "character:kikunojo"
+    },
+    {
+      "type": "features",
+      "target": "character:trafalgar-law"
+    },
+    {
+      "type": "features",
+      "target": "character:kawamatsu"
+    },
+    {
+      "type": "features",
+      "target": "character:inuarashi"
+    },
+    {
+      "type": "features",
+      "target": "character:penguin"
+    },
+    {
+      "type": "features",
+      "target": "character:shachi"
+    },
+    {
+      "type": "features",
+      "target": "character:jean-bart"
     }
   ],
   "slug_history": [

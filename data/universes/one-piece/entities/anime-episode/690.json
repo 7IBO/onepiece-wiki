@@ -55,6 +55,62 @@
     {
       "type": "features",
       "target": "character:usopp"
+    },
+    {
+      "type": "features",
+      "target": "character:donquixote-doflamingo"
+    },
+    {
+      "type": "features",
+      "target": "character:dellinger"
+    },
+    {
+      "type": "features",
+      "target": "character:suleiman"
+    },
+    {
+      "type": "features",
+      "target": "character:gladius"
+    },
+    {
+      "type": "features",
+      "target": "character:machvise"
+    },
+    {
+      "type": "features",
+      "target": "character:lao-g"
+    },
+    {
+      "type": "features",
+      "target": "character:orlumbus"
+    },
+    {
+      "type": "features",
+      "target": "character:dagama"
+    },
+    {
+      "type": "features",
+      "target": "character:riku-doldo-iii"
+    },
+    {
+      "type": "features",
+      "target": "character:inhel"
+    },
+    {
+      "type": "features",
+      "target": "character:wicca"
+    },
+    {
+      "type": "features",
+      "target": "character:trafalgar-law"
+    },
+    {
+      "type": "features",
+      "target": "character:kyros"
+    },
+    {
+      "type": "features",
+      "target": "character:farul"
     }
   ],
   "slug_history": [

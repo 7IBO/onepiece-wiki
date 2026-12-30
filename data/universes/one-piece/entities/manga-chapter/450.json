@@ -74,6 +74,40 @@
     {
       "type": "features",
       "target": "character:franky"
+    },
+    {
+      "type": "features",
+      "target": "character:hogback"
+    },
+    {
+      "type": "features",
+      "target": "character:cindry"
+    },
+    {
+      "type": "features",
+      "target": "character:ryuma"
+    },
+    {
+      "type": "features",
+      "target": "character:john"
+    },
+    {
+      "type": "features",
+      "target": "character:ganzui"
+    },
+    {
+      "type": "features",
+      "target": "character:tsukimi",
+      "qualifiers": {
+        "appearance_type": "cover_story"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:spacey",
+      "qualifiers": {
+        "appearance_type": "cover_story"
+      }
     }
   ],
   "slug_history": [

@@ -43,6 +43,68 @@
     {
       "type": "features",
       "target": "character:tony-tony-chopper"
+    },
+    {
+      "type": "features",
+      "target": "character:neptune"
+    },
+    {
+      "type": "features",
+      "target": "character:daruma"
+    },
+    {
+      "type": "features",
+      "target": "character:otohime",
+      "qualifiers": {
+        "appearance_type": "photograph"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:zeo"
+    },
+    {
+      "type": "features",
+      "target": "character:dosun"
+    },
+    {
+      "type": "features",
+      "target": "character:hyouzou"
+    },
+    {
+      "type": "features",
+      "target": "character:fukaboshi"
+    },
+    {
+      "type": "features",
+      "target": "character:ryuboshi"
+    },
+    {
+      "type": "features",
+      "target": "character:manboshi"
+    },
+    {
+      "type": "features",
+      "target": "character:shirahoshi"
+    },
+    {
+      "type": "features",
+      "target": "character:hatchan"
+    },
+    {
+      "type": "features",
+      "target": "character:minister-of-the-left"
+    },
+    {
+      "type": "features",
+      "target": "character:minister-of-the-right"
+    },
+    {
+      "type": "features",
+      "target": "character:daidalos",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
     }
   ],
   "slug_history": [

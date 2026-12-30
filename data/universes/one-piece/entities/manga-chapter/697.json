@@ -92,6 +92,65 @@
     {
       "type": "features",
       "target": "character:brook"
+    },
+    {
+      "type": "features",
+      "target": "character:trafalgar-law"
+    },
+    {
+      "type": "features",
+      "target": "character:donquixote-doflamingo"
+    },
+    {
+      "type": "features",
+      "target": "character:vergo",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:smoker"
+    },
+    {
+      "type": "features",
+      "target": "character:tashigi"
+    },
+    {
+      "type": "features",
+      "target": "character:caesar-clown"
+    },
+    {
+      "type": "features",
+      "target": "character:browndros-beardriguez"
+    },
+    {
+      "type": "features",
+      "target": "character:kin-emon"
+    },
+    {
+      "type": "features",
+      "target": "character:momonosuke"
+    },
+    {
+      "type": "features",
+      "target": "character:mocha"
+    },
+    {
+      "type": "features",
+      "target": "character:sind"
+    },
+    {
+      "type": "features",
+      "target": "character:doran"
+    },
+    {
+      "type": "features",
+      "target": "character:konbu"
+    },
+    {
+      "type": "features",
+      "target": "character:uzu"
     }
   ],
   "slug_history": [

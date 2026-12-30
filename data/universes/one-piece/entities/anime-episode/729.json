@@ -30,6 +30,59 @@
       "qualifiers": {
         "appearance_type": "flashback"
       }
+    },
+    {
+      "type": "features",
+      "target": "character:donquixote-doflamingo"
+    },
+    {
+      "type": "features",
+      "target": "character:gatz"
+    },
+    {
+      "type": "features",
+      "target": "character:mummy"
+    },
+    {
+      "type": "features",
+      "target": "character:meadows"
+    },
+    {
+      "type": "features",
+      "target": "character:rolling-logan"
+    },
+    {
+      "type": "features",
+      "target": "character:damask"
+    },
+    {
+      "type": "features",
+      "target": "character:spartan"
+    },
+    {
+      "type": "features",
+      "target": "character:jesus-burgess"
+    },
+    {
+      "type": "features",
+      "target": "character:blackbeard",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:diamante",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:rebecca",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
     }
   ],
   "slug_history": [

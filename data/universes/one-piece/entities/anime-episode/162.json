@@ -47,6 +47,41 @@
     {
       "type": "features",
       "target": "character:usopp"
+    },
+    {
+      "type": "features",
+      "target": "character:pagaya"
+    },
+    {
+      "type": "features",
+      "target": "character:gan-fall"
+    },
+    {
+      "type": "features",
+      "target": "character:su"
+    },
+    {
+      "type": "features",
+      "target": "character:pierre"
+    },
+    {
+      "type": "features",
+      "target": "character:mckinley",
+      "qualifiers": {
+        "appearance_type": "imagined"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:shura"
+    },
+    {
+      "type": "features",
+      "target": "character:fuza"
+    },
+    {
+      "type": "features",
+      "target": "character:satori"
     }
   ],
   "slug_history": [

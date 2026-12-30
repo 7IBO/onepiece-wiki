@@ -68,6 +68,21 @@
       "qualifiers": {
         "appearance_type": "cover_story"
       }
+    },
+    {
+      "type": "features",
+      "target": "character:richie",
+      "qualifiers": {
+        "appearance_type": "cover_story"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:zeff"
+    },
+    {
+      "type": "features",
+      "target": "character:yosaku"
     }
   ],
   "slug_history": [

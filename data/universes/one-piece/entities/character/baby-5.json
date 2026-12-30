@@ -54,7 +54,8 @@
       "type": "member-of",
       "target": "crew:donquixote-pirates",
       "qualifiers": {
-        "since": "manga-chapter:800"
+        "since": "manga-chapter:682",
+        "until": "manga-chapter:800"
       }
     },
     {

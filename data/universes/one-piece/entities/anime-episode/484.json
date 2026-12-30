@@ -39,6 +39,96 @@
     {
       "type": "features",
       "target": "character:jinbe"
+    },
+    {
+      "type": "features",
+      "target": "character:akainu"
+    },
+    {
+      "type": "features",
+      "target": "character:garp"
+    },
+    {
+      "type": "features",
+      "target": "character:gold-roger",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:portgas-d-rouge",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:whitebeard"
+    },
+    {
+      "type": "features",
+      "target": "character:vista"
+    },
+    {
+      "type": "features",
+      "target": "character:marco"
+    },
+    {
+      "type": "features",
+      "target": "character:emporio-ivankov"
+    },
+    {
+      "type": "features",
+      "target": "character:curiel"
+    },
+    {
+      "type": "features",
+      "target": "character:sengoku"
+    },
+    {
+      "type": "features",
+      "target": "character:salome"
+    },
+    {
+      "type": "features",
+      "target": "character:boa-hancock"
+    },
+    {
+      "type": "features",
+      "target": "character:blackbeard"
+    },
+    {
+      "type": "features",
+      "target": "character:sanjuan-wolf"
+    },
+    {
+      "type": "features",
+      "target": "character:vasco-shot"
+    },
+    {
+      "type": "features",
+      "target": "character:shiryu"
+    },
+    {
+      "type": "features",
+      "target": "character:laffitte"
+    },
+    {
+      "type": "features",
+      "target": "character:doc-q"
+    },
+    {
+      "type": "features",
+      "target": "character:stronger"
+    },
+    {
+      "type": "features",
+      "target": "character:jesus-burgess"
+    },
+    {
+      "type": "features",
+      "target": "character:van-augur"
     }
   ],
   "slug_history": [

@@ -73,6 +73,65 @@
     {
       "type": "features",
       "target": "character:brook"
+    },
+    {
+      "type": "features",
+      "target": "character:trafalgar-law"
+    },
+    {
+      "type": "features",
+      "target": "character:donquixote-doflamingo"
+    },
+    {
+      "type": "features",
+      "target": "character:vergo"
+    },
+    {
+      "type": "features",
+      "target": "character:yarisugi",
+      "qualifiers": {
+        "appearance_type": "cover_story"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:tashigi"
+    },
+    {
+      "type": "features",
+      "target": "character:caesar-clown"
+    },
+    {
+      "type": "features",
+      "target": "character:monet"
+    },
+    {
+      "type": "features",
+      "target": "character:browndros-beardriguez"
+    },
+    {
+      "type": "features",
+      "target": "character:kin-emon"
+    },
+    {
+      "type": "features",
+      "target": "character:gladius"
+    },
+    {
+      "type": "features",
+      "target": "character:machvise"
+    },
+    {
+      "type": "features",
+      "target": "character:lao-g"
+    },
+    {
+      "type": "features",
+      "target": "character:giolla"
+    },
+    {
+      "type": "features",
+      "target": "character:sugar"
     }
   ],
   "slug_history": [

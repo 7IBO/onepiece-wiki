@@ -81,6 +81,32 @@
     {
       "type": "features",
       "target": "character:brook"
+    },
+    {
+      "type": "features",
+      "target": "character:urouge"
+    },
+    {
+      "type": "features",
+      "target": "character:scratchmen-apoo"
+    },
+    {
+      "type": "features",
+      "target": "character:x-drake"
+    },
+    {
+      "type": "features",
+      "target": "character:jabra",
+      "qualifiers": {
+        "appearance_type": "cover_story"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:hattori",
+      "qualifiers": {
+        "appearance_type": "cover_story"
+      }
     }
   ],
   "slug_history": [

@@ -59,6 +59,58 @@
     {
       "type": "features",
       "target": "character:franky"
+    },
+    {
+      "type": "features",
+      "target": "character:oars"
+    },
+    {
+      "type": "features",
+      "target": "character:gecko-moria"
+    },
+    {
+      "type": "features",
+      "target": "character:charlotte-lola"
+    },
+    {
+      "type": "features",
+      "target": "character:risky-brothers"
+    },
+    {
+      "type": "features",
+      "target": "character:cerberus"
+    },
+    {
+      "type": "features",
+      "target": "character:cindry"
+    },
+    {
+      "type": "features",
+      "target": "character:lola"
+    },
+    {
+      "type": "features",
+      "target": "character:hildon"
+    },
+    {
+      "type": "features",
+      "target": "character:gyoro-nin-and-bao"
+    },
+    {
+      "type": "features",
+      "target": "character:ganzui"
+    },
+    {
+      "type": "features",
+      "target": "character:john"
+    },
+    {
+      "type": "features",
+      "target": "character:jigoro"
+    },
+    {
+      "type": "features",
+      "target": "character:inuppe"
     }
   ],
   "slug_history": [

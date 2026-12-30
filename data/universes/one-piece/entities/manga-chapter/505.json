@@ -74,6 +74,60 @@
     {
       "type": "features",
       "target": "character:brook"
+    },
+    {
+      "type": "features",
+      "target": "character:eustass-kid"
+    },
+    {
+      "type": "features",
+      "target": "character:killer"
+    },
+    {
+      "type": "features",
+      "target": "character:trafalgar-law"
+    },
+    {
+      "type": "features",
+      "target": "character:penguin"
+    },
+    {
+      "type": "features",
+      "target": "character:shachi"
+    },
+    {
+      "type": "features",
+      "target": "character:jean-bart"
+    },
+    {
+      "type": "features",
+      "target": "character:rob-lucci",
+      "qualifiers": {
+        "appearance_type": "cover_story"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:hattori",
+      "qualifiers": {
+        "appearance_type": "cover_story"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:silvers-rayleigh"
+    },
+    {
+      "type": "features",
+      "target": "character:hatchan"
+    },
+    {
+      "type": "features",
+      "target": "character:pappag"
+    },
+    {
+      "type": "features",
+      "target": "character:duval"
     }
   ],
   "slug_history": [

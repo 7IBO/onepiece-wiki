@@ -127,6 +127,147 @@
     {
       "type": "features",
       "target": "character:sabo"
+    },
+    {
+      "type": "features",
+      "target": "character:ideo"
+    },
+    {
+      "type": "features",
+      "target": "character:sai"
+    },
+    {
+      "type": "features",
+      "target": "character:hajrudin"
+    },
+    {
+      "type": "features",
+      "target": "character:jeet"
+    },
+    {
+      "type": "features",
+      "target": "character:kin-emon"
+    },
+    {
+      "type": "features",
+      "target": "character:orlumbus"
+    },
+    {
+      "type": "features",
+      "target": "character:kanjuro"
+    },
+    {
+      "type": "features",
+      "target": "character:kabu"
+    },
+    {
+      "type": "features",
+      "target": "character:leo"
+    },
+    {
+      "type": "features",
+      "target": "character:wicca"
+    },
+    {
+      "type": "features",
+      "target": "character:trafalgar-law"
+    },
+    {
+      "type": "features",
+      "target": "character:kaku"
+    },
+    {
+      "type": "features",
+      "target": "character:rob-lucci"
+    },
+    {
+      "type": "features",
+      "target": "character:spandam"
+    },
+    {
+      "type": "features",
+      "target": "character:hattori"
+    },
+    {
+      "type": "features",
+      "target": "character:gatz"
+    },
+    {
+      "type": "features",
+      "target": "character:viola"
+    },
+    {
+      "type": "features",
+      "target": "character:riku-doldo-iii"
+    },
+    {
+      "type": "features",
+      "target": "character:tank-lepanto"
+    },
+    {
+      "type": "features",
+      "target": "character:gancho"
+    },
+    {
+      "type": "features",
+      "target": "character:mansherry"
+    },
+    {
+      "type": "features",
+      "target": "character:rebecca"
+    },
+    {
+      "type": "features",
+      "target": "character:inhel"
+    },
+    {
+      "type": "features",
+      "target": "character:flapper"
+    },
+    {
+      "type": "features",
+      "target": "character:issho"
+    },
+    {
+      "type": "features",
+      "target": "character:sengoku"
+    },
+    {
+      "type": "features",
+      "target": "character:tsuru"
+    },
+    {
+      "type": "features",
+      "target": "character:donquixote-doflamingo"
+    },
+    {
+      "type": "features",
+      "target": "character:gold-roger",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:whitebeard",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:jack"
+    },
+    {
+      "type": "features",
+      "target": "character:gambia"
+    },
+    {
+      "type": "features",
+      "target": "character:suleiman",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
     }
   ],
   "slug_history": [

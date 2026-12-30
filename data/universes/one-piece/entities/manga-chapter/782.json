@@ -58,6 +58,66 @@
     {
       "type": "features",
       "target": "character:franky"
+    },
+    {
+      "type": "features",
+      "target": "character:trafalgar-law"
+    },
+    {
+      "type": "features",
+      "target": "character:donquixote-doflamingo"
+    },
+    {
+      "type": "features",
+      "target": "character:vergo",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:trebol"
+    },
+    {
+      "type": "features",
+      "target": "character:diamante",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:pica",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:wadatsumi",
+      "qualifiers": {
+        "appearance_type": "cover_story"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:kyros"
+    },
+    {
+      "type": "features",
+      "target": "character:mansherry"
+    },
+    {
+      "type": "features",
+      "target": "character:leo"
+    },
+    {
+      "type": "features",
+      "target": "character:flapper"
+    },
+    {
+      "type": "features",
+      "target": "character:inhel"
     }
   ],
   "slug_history": [

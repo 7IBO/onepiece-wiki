@@ -70,6 +70,93 @@
     {
       "type": "features",
       "target": "character:brook"
+    },
+    {
+      "type": "features",
+      "target": "character:trafalgar-law"
+    },
+    {
+      "type": "features",
+      "target": "character:shachi"
+    },
+    {
+      "type": "features",
+      "target": "character:penguin"
+    },
+    {
+      "type": "features",
+      "target": "character:speed"
+    },
+    {
+      "type": "features",
+      "target": "character:sarahebi"
+    },
+    {
+      "type": "features",
+      "target": "character:ideo",
+      "qualifiers": {
+        "appearance_type": "cover_story"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:leo",
+      "qualifiers": {
+        "appearance_type": "cover_story"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:hajrudin",
+      "qualifiers": {
+        "appearance_type": "cover_story"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:orlumbus",
+      "qualifiers": {
+        "appearance_type": "cover_story"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:kouzuki-toki",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:momonosuke"
+    },
+    {
+      "type": "features",
+      "target": "character:kin-emon"
+    },
+    {
+      "type": "features",
+      "target": "character:kanjuro"
+    },
+    {
+      "type": "features",
+      "target": "character:raizo"
+    },
+    {
+      "type": "features",
+      "target": "character:kikunojo"
+    },
+    {
+      "type": "features",
+      "target": "character:tama"
+    },
+    {
+      "type": "features",
+      "target": "character:komachiyo"
+    },
+    {
+      "type": "features",
+      "target": "character:denjiro"
     }
   ],
   "slug_history": [

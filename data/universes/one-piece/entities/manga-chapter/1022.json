@@ -102,6 +102,156 @@
     {
       "type": "features",
       "target": "character:tony-tony-chopper"
+    },
+    {
+      "type": "features",
+      "target": "character:trafalgar-law"
+    },
+    {
+      "type": "features",
+      "target": "character:eustass-kid"
+    },
+    {
+      "type": "features",
+      "target": "character:killer"
+    },
+    {
+      "type": "features",
+      "target": "character:marco"
+    },
+    {
+      "type": "features",
+      "target": "character:izou"
+    },
+    {
+      "type": "features",
+      "target": "character:king"
+    },
+    {
+      "type": "features",
+      "target": "character:queen"
+    },
+    {
+      "type": "features",
+      "target": "character:sasaki"
+    },
+    {
+      "type": "features",
+      "target": "character:big-mom"
+    },
+    {
+      "type": "features",
+      "target": "character:kouzuki-oden",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:kin-emon"
+    },
+    {
+      "type": "features",
+      "target": "character:denjiro"
+    },
+    {
+      "type": "features",
+      "target": "character:kikunojo"
+    },
+    {
+      "type": "features",
+      "target": "character:raizo"
+    },
+    {
+      "type": "features",
+      "target": "character:kawamatsu"
+    },
+    {
+      "type": "features",
+      "target": "character:fukurokuju"
+    },
+    {
+      "type": "features",
+      "target": "character:inuarashi"
+    },
+    {
+      "type": "features",
+      "target": "character:nekomamushi"
+    },
+    {
+      "type": "features",
+      "target": "character:shishilian"
+    },
+    {
+      "type": "features",
+      "target": "character:miyagi"
+    },
+    {
+      "type": "features",
+      "target": "character:tristan"
+    },
+    {
+      "type": "features",
+      "target": "character:gancho",
+      "qualifiers": {
+        "appearance_type": "cover_story"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:mansherry",
+      "qualifiers": {
+        "appearance_type": "cover_story"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:leo",
+      "qualifiers": {
+        "appearance_type": "cover_story"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:rampo",
+      "qualifiers": {
+        "appearance_type": "cover_story"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:kabu",
+      "qualifiers": {
+        "appearance_type": "cover_story"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:flapper",
+      "qualifiers": {
+        "appearance_type": "cover_story"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:maujii",
+      "qualifiers": {
+        "appearance_type": "cover_story"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:wicca",
+      "qualifiers": {
+        "appearance_type": "cover_story"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:inhel",
+      "qualifiers": {
+        "appearance_type": "cover_story"
+      }
     }
   ],
   "slug_history": [

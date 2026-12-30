@@ -43,6 +43,29 @@
     {
       "type": "features",
       "target": "character:nico-robin"
+    },
+    {
+      "type": "features",
+      "target": "character:yokozuna"
+    },
+    {
+      "type": "features",
+      "target": "character:chimney"
+    },
+    {
+      "type": "features",
+      "target": "character:gonbe"
+    },
+    {
+      "type": "features",
+      "target": "character:kokoro"
+    },
+    {
+      "type": "features",
+      "target": "character:aokiji",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
     }
   ],
   "slug_history": [

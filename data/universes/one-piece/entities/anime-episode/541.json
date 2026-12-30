@@ -67,6 +67,78 @@
     {
       "type": "features",
       "target": "character:franky"
+    },
+    {
+      "type": "features",
+      "target": "character:shirahoshi"
+    },
+    {
+      "type": "features",
+      "target": "character:neptune"
+    },
+    {
+      "type": "features",
+      "target": "character:otohime"
+    },
+    {
+      "type": "features",
+      "target": "character:fukaboshi"
+    },
+    {
+      "type": "features",
+      "target": "character:manboshi"
+    },
+    {
+      "type": "features",
+      "target": "character:ryuboshi"
+    },
+    {
+      "type": "features",
+      "target": "character:hody-jones"
+    },
+    {
+      "type": "features",
+      "target": "character:dosun"
+    },
+    {
+      "type": "features",
+      "target": "character:daruma"
+    },
+    {
+      "type": "features",
+      "target": "character:zeo"
+    },
+    {
+      "type": "features",
+      "target": "character:fisher-tiger"
+    },
+    {
+      "type": "features",
+      "target": "character:gyaro"
+    },
+    {
+      "type": "features",
+      "target": "character:tansui"
+    },
+    {
+      "type": "features",
+      "target": "character:macro"
+    },
+    {
+      "type": "features",
+      "target": "character:kadar"
+    },
+    {
+      "type": "features",
+      "target": "character:kuroobi"
+    },
+    {
+      "type": "features",
+      "target": "character:strawberry"
+    },
+    {
+      "type": "features",
+      "target": "character:koala"
     }
   ],
   "slug_history": [

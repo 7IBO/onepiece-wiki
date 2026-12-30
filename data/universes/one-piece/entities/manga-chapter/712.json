@@ -72,6 +72,70 @@
     {
       "type": "features",
       "target": "character:nico-robin"
+    },
+    {
+      "type": "features",
+      "target": "character:trafalgar-law"
+    },
+    {
+      "type": "features",
+      "target": "character:donquixote-doflamingo"
+    },
+    {
+      "type": "features",
+      "target": "character:vergo",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:viola"
+    },
+    {
+      "type": "features",
+      "target": "character:scotch",
+      "qualifiers": {
+        "appearance_type": "cover_story"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:akainu"
+    },
+    {
+      "type": "features",
+      "target": "character:issho"
+    },
+    {
+      "type": "features",
+      "target": "character:caesar-clown"
+    },
+    {
+      "type": "features",
+      "target": "character:sai"
+    },
+    {
+      "type": "features",
+      "target": "character:kelly-funk"
+    },
+    {
+      "type": "features",
+      "target": "character:hajrudin"
+    },
+    {
+      "type": "features",
+      "target": "character:guernika",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:joseph",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
     }
   ],
   "slug_history": [

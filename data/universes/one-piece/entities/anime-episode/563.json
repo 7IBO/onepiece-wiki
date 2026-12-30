@@ -63,6 +63,58 @@
     {
       "type": "features",
       "target": "character:franky"
+    },
+    {
+      "type": "features",
+      "target": "character:wadatsumi"
+    },
+    {
+      "type": "features",
+      "target": "character:neptune"
+    },
+    {
+      "type": "features",
+      "target": "character:minister-of-the-left"
+    },
+    {
+      "type": "features",
+      "target": "character:minister-of-the-right"
+    },
+    {
+      "type": "features",
+      "target": "character:surume"
+    },
+    {
+      "type": "features",
+      "target": "character:zeo"
+    },
+    {
+      "type": "features",
+      "target": "character:hammond"
+    },
+    {
+      "type": "features",
+      "target": "character:octopako"
+    },
+    {
+      "type": "features",
+      "target": "character:hody-jones"
+    },
+    {
+      "type": "features",
+      "target": "character:shirahoshi"
+    },
+    {
+      "type": "features",
+      "target": "character:daruma"
+    },
+    {
+      "type": "features",
+      "target": "character:dosun"
+    },
+    {
+      "type": "features",
+      "target": "character:hyouzou"
     }
   ],
   "slug_history": [

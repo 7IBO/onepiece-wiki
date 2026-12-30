@@ -90,6 +90,121 @@
       "qualifiers": {
         "appearance_type": "cover_story"
       }
+    },
+    {
+      "type": "features",
+      "target": "character:zeus"
+    },
+    {
+      "type": "features",
+      "target": "character:jewelry-bonney"
+    },
+    {
+      "type": "features",
+      "target": "character:oimo"
+    },
+    {
+      "type": "features",
+      "target": "character:kashii"
+    },
+    {
+      "type": "features",
+      "target": "character:jaygarcia-saturn"
+    },
+    {
+      "type": "features",
+      "target": "character:marcus-mars"
+    },
+    {
+      "type": "features",
+      "target": "character:topman-warcury"
+    },
+    {
+      "type": "features",
+      "target": "character:ethanbaron-v-nusjuro"
+    },
+    {
+      "type": "features",
+      "target": "character:shepherd-ju-peter"
+    },
+    {
+      "type": "features",
+      "target": "character:york"
+    },
+    {
+      "type": "features",
+      "target": "character:spandine",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:vegapunk"
+    },
+    {
+      "type": "features",
+      "target": "character:shaka"
+    },
+    {
+      "type": "features",
+      "target": "character:lilith"
+    },
+    {
+      "type": "features",
+      "target": "character:pythagoras"
+    },
+    {
+      "type": "features",
+      "target": "character:atlas"
+    },
+    {
+      "type": "features",
+      "target": "character:kaya"
+    },
+    {
+      "type": "features",
+      "target": "character:merry"
+    },
+    {
+      "type": "features",
+      "target": "character:ninjin"
+    },
+    {
+      "type": "features",
+      "target": "character:piiman"
+    },
+    {
+      "type": "features",
+      "target": "character:tamanegi"
+    },
+    {
+      "type": "features",
+      "target": "character:laboon"
+    },
+    {
+      "type": "features",
+      "target": "character:duval"
+    },
+    {
+      "type": "features",
+      "target": "character:disco"
+    },
+    {
+      "type": "features",
+      "target": "character:vinsmoke-judge"
+    },
+    {
+      "type": "features",
+      "target": "character:caesar-clown"
+    },
+    {
+      "type": "features",
+      "target": "character:morgans"
+    },
+    {
+      "type": "features",
+      "target": "character:ishilly"
     }
   ],
   "slug_history": [

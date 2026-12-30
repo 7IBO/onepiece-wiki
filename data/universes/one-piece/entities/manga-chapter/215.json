@@ -77,6 +77,55 @@
     {
       "type": "features",
       "target": "character:tony-tony-chopper"
+    },
+    {
+      "type": "features",
+      "target": "character:hatchan",
+      "qualifiers": {
+        "appearance_type": "cover_story"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:hina"
+    },
+    {
+      "type": "features",
+      "target": "character:jango"
+    },
+    {
+      "type": "features",
+      "target": "character:nefertari-cobra"
+    },
+    {
+      "type": "features",
+      "target": "character:nefertari-vivi"
+    },
+    {
+      "type": "features",
+      "target": "character:igaram"
+    },
+    {
+      "type": "features",
+      "target": "character:terracotta"
+    },
+    {
+      "type": "features",
+      "target": "character:maidy"
+    },
+    {
+      "type": "features",
+      "target": "character:pappag",
+      "qualifiers": {
+        "appearance_type": "cover_story"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:mash",
+      "qualifiers": {
+        "appearance_type": "cover_story"
+      }
     }
   ],
   "slug_history": [

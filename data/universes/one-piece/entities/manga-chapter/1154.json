@@ -37,6 +37,90 @@
     {
       "type": "features",
       "target": "character:buckingham-stussy"
+    },
+    {
+      "type": "features",
+      "target": "character:harald"
+    },
+    {
+      "type": "features",
+      "target": "character:estrid"
+    },
+    {
+      "type": "features",
+      "target": "character:jarul"
+    },
+    {
+      "type": "features",
+      "target": "character:jorul"
+    },
+    {
+      "type": "features",
+      "target": "character:ida"
+    },
+    {
+      "type": "features",
+      "target": "character:hajrudin"
+    },
+    {
+      "type": "features",
+      "target": "character:stansen"
+    },
+    {
+      "type": "features",
+      "target": "character:goldberg"
+    },
+    {
+      "type": "features",
+      "target": "character:gerd"
+    },
+    {
+      "type": "features",
+      "target": "character:loki"
+    },
+    {
+      "type": "features",
+      "target": "character:big-mom"
+    },
+    {
+      "type": "features",
+      "target": "character:yamato",
+      "qualifiers": {
+        "appearance_type": "cover_story"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:kikunojo",
+      "qualifiers": {
+        "appearance_type": "cover_story"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:ulti",
+      "qualifiers": {
+        "appearance_type": "cover_story"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:page-one",
+      "qualifiers": {
+        "appearance_type": "cover_story"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:rocks"
+    },
+    {
+      "type": "features",
+      "target": "character:whitebeard"
+    },
+    {
+      "type": "features",
+      "target": "character:shiki"
     }
   ],
   "slug_history": [

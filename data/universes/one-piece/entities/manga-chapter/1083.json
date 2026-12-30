@@ -63,6 +63,161 @@
     {
       "type": "features",
       "target": "character:sabo"
+    },
+    {
+      "type": "features",
+      "target": "character:dragon"
+    },
+    {
+      "type": "features",
+      "target": "character:emporio-ivankov"
+    },
+    {
+      "type": "features",
+      "target": "character:morley"
+    },
+    {
+      "type": "features",
+      "target": "character:lindbergh"
+    },
+    {
+      "type": "features",
+      "target": "character:karasu"
+    },
+    {
+      "type": "features",
+      "target": "character:ushiano"
+    },
+    {
+      "type": "features",
+      "target": "character:gambo"
+    },
+    {
+      "type": "features",
+      "target": "character:jiron"
+    },
+    {
+      "type": "features",
+      "target": "character:koala"
+    },
+    {
+      "type": "features",
+      "target": "character:bartholomew-kuma",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:rosward",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:charlos",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:issho",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:rob-lucci",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:hattori",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:jabra",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:kalifa",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:fukurou",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:kumadori",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:nefertari-cobra",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:nefertari-vivi",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:pell",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:shirahoshi",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:mansherry",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:jewelry-bonney",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:donquixote-doflamingo",
+      "qualifiers": {
+        "appearance_type": "cover_story"
+      }
     }
   ],
   "slug_history": [

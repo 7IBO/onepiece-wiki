@@ -55,6 +55,22 @@
     {
       "type": "features",
       "target": "character:nami"
+    },
+    {
+      "type": "features",
+      "target": "character:zeus"
+    },
+    {
+      "type": "features",
+      "target": "character:big-mom"
+    },
+    {
+      "type": "features",
+      "target": "character:prometheus"
+    },
+    {
+      "type": "features",
+      "target": "character:napoleon"
     }
   ],
   "slug_history": [

@@ -121,6 +121,48 @@
     {
       "type": "features",
       "target": "character:franky"
+    },
+    {
+      "type": "features",
+      "target": "character:trafalgar-law"
+    },
+    {
+      "type": "features",
+      "target": "character:kaidou"
+    },
+    {
+      "type": "features",
+      "target": "character:king"
+    },
+    {
+      "type": "features",
+      "target": "character:page-one"
+    },
+    {
+      "type": "features",
+      "target": "character:urouge",
+      "qualifiers": {
+        "appearance_type": "cover_story"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:big-mom"
+    },
+    {
+      "type": "features",
+      "target": "character:napoleon"
+    },
+    {
+      "type": "features",
+      "target": "character:tonoyasu"
+    },
+    {
+      "type": "features",
+      "target": "character:denjiro",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
     }
   ],
   "slug_history": [

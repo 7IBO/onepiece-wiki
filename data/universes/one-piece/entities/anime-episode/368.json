@@ -51,6 +51,25 @@
     {
       "type": "features",
       "target": "character:portgas-d-ace"
+    },
+    {
+      "type": "features",
+      "target": "character:oars"
+    },
+    {
+      "type": "features",
+      "target": "character:ryuma",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:perona"
+    },
+    {
+      "type": "features",
+      "target": "character:bartholomew-kuma"
     }
   ],
   "slug_history": [

@@ -39,6 +39,14 @@
     {
       "type": "features",
       "target": "character:tony-tony-chopper"
+    },
+    {
+      "type": "features",
+      "target": "character:muginn"
+    },
+    {
+      "type": "features",
+      "target": "character:iscat"
     }
   ],
   "slug_history": [

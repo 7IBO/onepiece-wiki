@@ -84,6 +84,18 @@
     {
       "type": "features",
       "target": "character:nico-robin"
+    },
+    {
+      "type": "features",
+      "target": "character:spandine"
+    },
+    {
+      "type": "features",
+      "target": "character:nico-olvia"
+    },
+    {
+      "type": "features",
+      "target": "character:jaguar-d-saul"
     }
   ],
   "slug_history": [

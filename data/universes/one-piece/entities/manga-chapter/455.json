@@ -66,6 +66,52 @@
     {
       "type": "features",
       "target": "character:brook"
+    },
+    {
+      "type": "features",
+      "target": "character:gecko-moria"
+    },
+    {
+      "type": "features",
+      "target": "character:hogback"
+    },
+    {
+      "type": "features",
+      "target": "character:perona"
+    },
+    {
+      "type": "features",
+      "target": "character:tararan"
+    },
+    {
+      "type": "features",
+      "target": "character:cerberus",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:jigoro"
+    },
+    {
+      "type": "features",
+      "target": "character:gyoro-nin-and-bao"
+    },
+    {
+      "type": "features",
+      "target": "character:cindry"
+    },
+    {
+      "type": "features",
+      "target": "character:kumashi"
+    },
+    {
+      "type": "features",
+      "target": "character:spacey",
+      "qualifiers": {
+        "appearance_type": "cover_story"
+      }
     }
   ],
   "slug_history": [

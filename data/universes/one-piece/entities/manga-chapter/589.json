@@ -60,6 +60,52 @@
       "qualifiers": {
         "appearance_type": "silhouette"
       }
+    },
+    {
+      "type": "features",
+      "target": "character:dadan"
+    },
+    {
+      "type": "features",
+      "target": "character:dogra"
+    },
+    {
+      "type": "features",
+      "target": "character:magra"
+    },
+    {
+      "type": "features",
+      "target": "character:garp"
+    },
+    {
+      "type": "features",
+      "target": "character:sadi",
+      "qualifiers": {
+        "appearance_type": "cover_story"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:domino",
+      "qualifiers": {
+        "appearance_type": "cover_story"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:makino"
+    },
+    {
+      "type": "features",
+      "target": "character:woop-slap"
+    },
+    {
+      "type": "features",
+      "target": "character:dragon"
+    },
+    {
+      "type": "features",
+      "target": "character:lord-of-the-coast"
     }
   ],
   "slug_history": [

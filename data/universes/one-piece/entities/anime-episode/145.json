@@ -59,6 +59,18 @@
     {
       "type": "features",
       "target": "character:portgas-d-ace"
+    },
+    {
+      "type": "features",
+      "target": "character:masira"
+    },
+    {
+      "type": "features",
+      "target": "character:mohji"
+    },
+    {
+      "type": "features",
+      "target": "character:richie"
     }
   ],
   "slug_history": [

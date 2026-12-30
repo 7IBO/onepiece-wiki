@@ -53,7 +53,8 @@
       "type": "member-of",
       "target": "crew:roger-pirates",
       "qualifiers": {
-        "since": "manga-chapter:1"
+        "since": "manga-chapter:1",
+        "role": "captain"
       }
     },
     {

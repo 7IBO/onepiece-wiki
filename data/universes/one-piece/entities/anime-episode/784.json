@@ -35,6 +35,22 @@
     {
       "type": "features",
       "target": "character:nami"
+    },
+    {
+      "type": "features",
+      "target": "character:pedro"
+    },
+    {
+      "type": "features",
+      "target": "character:pekoms"
+    },
+    {
+      "type": "features",
+      "target": "character:vinsmoke-yonji"
+    },
+    {
+      "type": "features",
+      "target": "character:vinsmoke-reiju"
     }
   ],
   "slug_history": [

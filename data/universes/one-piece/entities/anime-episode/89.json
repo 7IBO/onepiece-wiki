@@ -50,6 +50,32 @@
     {
       "type": "features",
       "target": "character:roronoa-zoro"
+    },
+    {
+      "type": "features",
+      "target": "character:wapol"
+    },
+    {
+      "type": "features",
+      "target": "character:nefertari-vivi"
+    },
+    {
+      "type": "features",
+      "target": "character:kuromarimo",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:kureha"
+    },
+    {
+      "type": "features",
+      "target": "character:hiriluk",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
     }
   ],
   "slug_history": [

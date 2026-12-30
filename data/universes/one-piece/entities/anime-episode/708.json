@@ -27,6 +27,50 @@
     {
       "type": "features",
       "target": "character:roronoa-zoro"
+    },
+    {
+      "type": "features",
+      "target": "character:trafalgar-law"
+    },
+    {
+      "type": "features",
+      "target": "character:trebol"
+    },
+    {
+      "type": "features",
+      "target": "character:pica"
+    },
+    {
+      "type": "features",
+      "target": "character:orlumbus"
+    },
+    {
+      "type": "features",
+      "target": "character:corazon",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:vergo",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:riku-doldo-iii",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:donquixote-homing",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
     }
   ],
   "slug_history": [

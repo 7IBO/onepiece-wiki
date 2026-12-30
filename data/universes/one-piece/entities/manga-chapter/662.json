@@ -70,6 +70,44 @@
     {
       "type": "features",
       "target": "character:brook"
+    },
+    {
+      "type": "features",
+      "target": "character:trafalgar-law"
+    },
+    {
+      "type": "features",
+      "target": "character:smoker"
+    },
+    {
+      "type": "features",
+      "target": "character:tashigi"
+    },
+    {
+      "type": "features",
+      "target": "character:minotaurus",
+      "qualifiers": {
+        "appearance_type": "cover_story"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:minochihuahua",
+      "qualifiers": {
+        "appearance_type": "cover_story"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:monet"
+    },
+    {
+      "type": "features",
+      "target": "character:browndros-beardriguez"
+    },
+    {
+      "type": "features",
+      "target": "character:caesar-clown"
     }
   ],
   "slug_history": [

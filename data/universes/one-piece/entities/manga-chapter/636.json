@@ -85,6 +85,42 @@
     {
       "type": "features",
       "target": "character:jinbe"
+    },
+    {
+      "type": "features",
+      "target": "character:hody-jones"
+    },
+    {
+      "type": "features",
+      "target": "character:dosun"
+    },
+    {
+      "type": "features",
+      "target": "character:daruma"
+    },
+    {
+      "type": "features",
+      "target": "character:neptune"
+    },
+    {
+      "type": "features",
+      "target": "character:fukaboshi"
+    },
+    {
+      "type": "features",
+      "target": "character:shirahoshi"
+    },
+    {
+      "type": "features",
+      "target": "character:hoe"
+    },
+    {
+      "type": "features",
+      "target": "character:pappag"
+    },
+    {
+      "type": "features",
+      "target": "character:surume"
     }
   ],
   "slug_history": [

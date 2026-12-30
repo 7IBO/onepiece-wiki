@@ -59,6 +59,62 @@
     {
       "type": "features",
       "target": "character:nami"
+    },
+    {
+      "type": "features",
+      "target": "character:nekomamushi"
+    },
+    {
+      "type": "features",
+      "target": "character:inuarashi"
+    },
+    {
+      "type": "features",
+      "target": "character:kanjuro"
+    },
+    {
+      "type": "features",
+      "target": "character:kin-emon"
+    },
+    {
+      "type": "features",
+      "target": "character:miyagi"
+    },
+    {
+      "type": "features",
+      "target": "character:tristan"
+    },
+    {
+      "type": "features",
+      "target": "character:trafalgar-law"
+    },
+    {
+      "type": "features",
+      "target": "character:shishilian"
+    },
+    {
+      "type": "features",
+      "target": "character:wanda"
+    },
+    {
+      "type": "features",
+      "target": "character:yomo"
+    },
+    {
+      "type": "features",
+      "target": "character:pedro"
+    },
+    {
+      "type": "features",
+      "target": "character:wany"
+    },
+    {
+      "type": "features",
+      "target": "character:raizo"
+    },
+    {
+      "type": "features",
+      "target": "character:roddy"
     }
   ],
   "slug_history": [

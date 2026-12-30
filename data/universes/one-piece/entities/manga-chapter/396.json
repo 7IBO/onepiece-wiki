@@ -38,6 +38,29 @@
     {
       "type": "features",
       "target": "character:nico-robin"
+    },
+    {
+      "type": "features",
+      "target": "character:sengoku",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:aokiji"
+    },
+    {
+      "type": "features",
+      "target": "character:spandine"
+    },
+    {
+      "type": "features",
+      "target": "character:nico-olvia"
+    },
+    {
+      "type": "features",
+      "target": "character:jaguar-d-saul"
     }
   ],
   "slug_history": [

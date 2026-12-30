@@ -59,6 +59,50 @@
     {
       "type": "features",
       "target": "character:franky"
+    },
+    {
+      "type": "features",
+      "target": "character:shirahoshi"
+    },
+    {
+      "type": "features",
+      "target": "character:neptune"
+    },
+    {
+      "type": "features",
+      "target": "character:megalo"
+    },
+    {
+      "type": "features",
+      "target": "character:tamago"
+    },
+    {
+      "type": "features",
+      "target": "character:pekoms"
+    },
+    {
+      "type": "features",
+      "target": "character:fukaboshi"
+    },
+    {
+      "type": "features",
+      "target": "character:ryuboshi"
+    },
+    {
+      "type": "features",
+      "target": "character:manboshi"
+    },
+    {
+      "type": "features",
+      "target": "character:hoe"
+    },
+    {
+      "type": "features",
+      "target": "character:tashigi"
+    },
+    {
+      "type": "features",
+      "target": "character:smoker"
     }
   ],
   "slug_history": [

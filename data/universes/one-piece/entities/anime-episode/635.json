@@ -59,6 +59,53 @@
     {
       "type": "features",
       "target": "character:brook"
+    },
+    {
+      "type": "features",
+      "target": "character:cricket",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:gambia"
+    },
+    {
+      "type": "features",
+      "target": "character:trafalgar-law"
+    },
+    {
+      "type": "features",
+      "target": "character:caesar-clown"
+    },
+    {
+      "type": "features",
+      "target": "character:guernika"
+    },
+    {
+      "type": "features",
+      "target": "character:joseph"
+    },
+    {
+      "type": "features",
+      "target": "character:kin-emon"
+    },
+    {
+      "type": "features",
+      "target": "character:gatz"
+    },
+    {
+      "type": "features",
+      "target": "character:maynard"
+    },
+    {
+      "type": "features",
+      "target": "character:viola"
+    },
+    {
+      "type": "features",
+      "target": "character:momonosuke"
     }
   ],
   "slug_history": [

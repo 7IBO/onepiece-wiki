@@ -66,6 +66,50 @@
     {
       "type": "features",
       "target": "character:franky"
+    },
+    {
+      "type": "features",
+      "target": "character:spandam"
+    },
+    {
+      "type": "features",
+      "target": "character:rob-lucci"
+    },
+    {
+      "type": "features",
+      "target": "character:hattori"
+    },
+    {
+      "type": "features",
+      "target": "character:kaku"
+    },
+    {
+      "type": "features",
+      "target": "character:jabra"
+    },
+    {
+      "type": "features",
+      "target": "character:zambai"
+    },
+    {
+      "type": "features",
+      "target": "character:paulie"
+    },
+    {
+      "type": "features",
+      "target": "character:tilestone"
+    },
+    {
+      "type": "features",
+      "target": "character:kokoro"
+    },
+    {
+      "type": "features",
+      "target": "character:chimney"
+    },
+    {
+      "type": "features",
+      "target": "character:gonbe"
     }
   ],
   "slug_history": [

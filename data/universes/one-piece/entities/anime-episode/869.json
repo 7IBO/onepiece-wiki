@@ -75,6 +75,21 @@
     {
       "type": "features",
       "target": "character:sanji"
+    },
+    {
+      "type": "features",
+      "target": "character:silvers-rayleigh",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:nitro"
+    },
+    {
+      "type": "features",
+      "target": "character:rabiyan"
     }
   ],
   "slug_history": [

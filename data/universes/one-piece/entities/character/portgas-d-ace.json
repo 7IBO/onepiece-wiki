@@ -77,6 +77,15 @@
       "qualifiers": {
         "role": "primary_portrait"
       }
+    },
+    {
+      "type": "member-of",
+      "target": "crew:spade-pirates",
+      "qualifiers": {
+        "role": "captain",
+        "since": "manga-chapter:552",
+        "until": "manga-chapter:552"
+      }
     }
   ]
 }

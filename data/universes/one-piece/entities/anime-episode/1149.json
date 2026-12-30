@@ -91,6 +91,335 @@
     {
       "type": "features",
       "target": "character:sabo"
+    },
+    {
+      "type": "features",
+      "target": "character:stussy"
+    },
+    {
+      "type": "features",
+      "target": "character:kaku"
+    },
+    {
+      "type": "features",
+      "target": "character:edison"
+    },
+    {
+      "type": "features",
+      "target": "character:jaygarcia-saturn"
+    },
+    {
+      "type": "features",
+      "target": "character:marcus-mars"
+    },
+    {
+      "type": "features",
+      "target": "character:lilith"
+    },
+    {
+      "type": "features",
+      "target": "character:atlas"
+    },
+    {
+      "type": "features",
+      "target": "character:vegapunk",
+      "qualifiers": {
+        "appearance_type": "corpse"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:ethanbaron-v-nusjuro"
+    },
+    {
+      "type": "features",
+      "target": "character:oimo"
+    },
+    {
+      "type": "features",
+      "target": "character:kashii"
+    },
+    {
+      "type": "features",
+      "target": "character:jewelry-bonney"
+    },
+    {
+      "type": "features",
+      "target": "character:emet"
+    },
+    {
+      "type": "features",
+      "target": "character:zunesha"
+    },
+    {
+      "type": "features",
+      "target": "character:s-snake"
+    },
+    {
+      "type": "features",
+      "target": "character:s-shark"
+    },
+    {
+      "type": "features",
+      "target": "character:s-bear"
+    },
+    {
+      "type": "features",
+      "target": "character:s-hawk"
+    },
+    {
+      "type": "features",
+      "target": "character:koushirou"
+    },
+    {
+      "type": "features",
+      "target": "character:ushiano"
+    },
+    {
+      "type": "features",
+      "target": "character:gambo"
+    },
+    {
+      "type": "features",
+      "target": "character:koala"
+    },
+    {
+      "type": "features",
+      "target": "character:emporio-ivankov"
+    },
+    {
+      "type": "features",
+      "target": "character:morley"
+    },
+    {
+      "type": "features",
+      "target": "character:dragon"
+    },
+    {
+      "type": "features",
+      "target": "character:jiron"
+    },
+    {
+      "type": "features",
+      "target": "character:nojiko"
+    },
+    {
+      "type": "features",
+      "target": "character:genzo"
+    },
+    {
+      "type": "features",
+      "target": "character:nako"
+    },
+    {
+      "type": "features",
+      "target": "character:woop-slap"
+    },
+    {
+      "type": "features",
+      "target": "character:makino"
+    },
+    {
+      "type": "features",
+      "target": "character:roshio"
+    },
+    {
+      "type": "features",
+      "target": "character:kureha"
+    },
+    {
+      "type": "features",
+      "target": "character:miss-goldenweek"
+    },
+    {
+      "type": "features",
+      "target": "character:miss-merry-christmas"
+    },
+    {
+      "type": "features",
+      "target": "character:miss-valentine"
+    },
+    {
+      "type": "features",
+      "target": "character:tilestone"
+    },
+    {
+      "type": "features",
+      "target": "character:lulu"
+    },
+    {
+      "type": "features",
+      "target": "character:morgans"
+    },
+    {
+      "type": "features",
+      "target": "character:nefertari-vivi"
+    },
+    {
+      "type": "features",
+      "target": "character:wapol"
+    },
+    {
+      "type": "features",
+      "target": "character:shepherd-ju-peter"
+    },
+    {
+      "type": "features",
+      "target": "character:topman-warcury"
+    },
+    {
+      "type": "features",
+      "target": "character:dorry"
+    },
+    {
+      "type": "features",
+      "target": "character:imu"
+    },
+    {
+      "type": "features",
+      "target": "character:toto"
+    },
+    {
+      "type": "features",
+      "target": "character:koza"
+    },
+    {
+      "type": "features",
+      "target": "character:kappa"
+    },
+    {
+      "type": "features",
+      "target": "character:lili",
+      "qualifiers": {
+        "appearance_type": "portrait"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:igaram"
+    },
+    {
+      "type": "features",
+      "target": "character:karoo"
+    },
+    {
+      "type": "features",
+      "target": "character:pell"
+    },
+    {
+      "type": "features",
+      "target": "character:nefertari-cobra",
+      "qualifiers": {
+        "appearance_type": "portrait"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:moda"
+    },
+    {
+      "type": "features",
+      "target": "character:elizabello-ii"
+    },
+    {
+      "type": "features",
+      "target": "character:dagama"
+    },
+    {
+      "type": "features",
+      "target": "character:kabu"
+    },
+    {
+      "type": "features",
+      "target": "character:leo"
+    },
+    {
+      "type": "features",
+      "target": "character:tank-lepanto"
+    },
+    {
+      "type": "features",
+      "target": "character:rebecca"
+    },
+    {
+      "type": "features",
+      "target": "character:kyros"
+    },
+    {
+      "type": "features",
+      "target": "character:momonosuke"
+    },
+    {
+      "type": "features",
+      "target": "character:kin-emon"
+    },
+    {
+      "type": "features",
+      "target": "character:tama"
+    },
+    {
+      "type": "features",
+      "target": "character:shinobu"
+    },
+    {
+      "type": "features",
+      "target": "character:crocodile"
+    },
+    {
+      "type": "features",
+      "target": "character:megalo"
+    },
+    {
+      "type": "features",
+      "target": "character:shirahoshi"
+    },
+    {
+      "type": "features",
+      "target": "character:neptune"
+    },
+    {
+      "type": "features",
+      "target": "character:hoe"
+    },
+    {
+      "type": "features",
+      "target": "character:minister-of-the-right"
+    },
+    {
+      "type": "features",
+      "target": "character:minister-of-the-left"
+    },
+    {
+      "type": "features",
+      "target": "character:sengoku"
+    },
+    {
+      "type": "features",
+      "target": "character:tsuru"
+    },
+    {
+      "type": "features",
+      "target": "character:akainu"
+    },
+    {
+      "type": "features",
+      "target": "character:laboon"
+    },
+    {
+      "type": "features",
+      "target": "character:sancrin"
+    },
+    {
+      "type": "features",
+      "target": "character:york"
+    },
+    {
+      "type": "features",
+      "target": "character:shakky"
+    },
+    {
+      "type": "features",
+      "target": "character:silvers-rayleigh"
     }
   ],
   "slug_history": [

@@ -80,6 +80,49 @@
       "qualifiers": {
         "appearance_type": "cover_story"
       }
+    },
+    {
+      "type": "features",
+      "target": "character:coribou",
+      "qualifiers": {
+        "appearance_type": "cover_story"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:trafalgar-law"
+    },
+    {
+      "type": "features",
+      "target": "character:vergo"
+    },
+    {
+      "type": "features",
+      "target": "character:smoker"
+    },
+    {
+      "type": "features",
+      "target": "character:tashigi"
+    },
+    {
+      "type": "features",
+      "target": "character:caesar-clown"
+    },
+    {
+      "type": "features",
+      "target": "character:monet"
+    },
+    {
+      "type": "features",
+      "target": "character:browndros-beardriguez"
+    },
+    {
+      "type": "features",
+      "target": "character:run"
+    },
+    {
+      "type": "features",
+      "target": "character:kin-emon"
     }
   ],
   "slug_history": [

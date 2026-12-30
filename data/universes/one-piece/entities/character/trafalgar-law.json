@@ -65,7 +65,8 @@
       "type": "member-of",
       "target": "crew:heart-pirates",
       "qualifiers": {
-        "since": "manga-chapter:498"
+        "since": "manga-chapter:498",
+        "role": "captain"
       }
     },
     {

@@ -49,6 +49,25 @@
     {
       "type": "features",
       "target": "character:nico-robin"
+    },
+    {
+      "type": "features",
+      "target": "character:spandine"
+    },
+    {
+      "type": "features",
+      "target": "character:hina",
+      "qualifiers": {
+        "appearance_type": "cover_story"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:roji"
+    },
+    {
+      "type": "features",
+      "target": "character:jaguar-d-saul"
     }
   ],
   "slug_history": [

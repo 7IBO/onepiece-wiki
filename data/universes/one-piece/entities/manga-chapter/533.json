@@ -54,6 +54,38 @@
     {
       "type": "features",
       "target": "character:buggy"
+    },
+    {
+      "type": "features",
+      "target": "character:boa-hancock"
+    },
+    {
+      "type": "features",
+      "target": "character:salome"
+    },
+    {
+      "type": "features",
+      "target": "character:magellan"
+    },
+    {
+      "type": "features",
+      "target": "character:hannyabal"
+    },
+    {
+      "type": "features",
+      "target": "character:sadi"
+    },
+    {
+      "type": "features",
+      "target": "character:minotaurus"
+    },
+    {
+      "type": "features",
+      "target": "character:momonga"
+    },
+    {
+      "type": "features",
+      "target": "character:mr-3"
     }
   ],
   "slug_history": [

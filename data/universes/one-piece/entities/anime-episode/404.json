@@ -59,6 +59,38 @@
     {
       "type": "features",
       "target": "character:nico-robin"
+    },
+    {
+      "type": "features",
+      "target": "character:killer"
+    },
+    {
+      "type": "features",
+      "target": "character:trafalgar-law"
+    },
+    {
+      "type": "features",
+      "target": "character:jean-bart"
+    },
+    {
+      "type": "features",
+      "target": "character:shachi"
+    },
+    {
+      "type": "features",
+      "target": "character:penguin"
+    },
+    {
+      "type": "features",
+      "target": "character:sentomaru"
+    },
+    {
+      "type": "features",
+      "target": "character:silvers-rayleigh"
+    },
+    {
+      "type": "features",
+      "target": "character:bartholomew-kuma"
     }
   ],
   "slug_history": [

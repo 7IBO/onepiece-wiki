@@ -47,6 +47,90 @@
     {
       "type": "features",
       "target": "character:nico-robin"
+    },
+    {
+      "type": "features",
+      "target": "character:sentomaru"
+    },
+    {
+      "type": "features",
+      "target": "character:rob-lucci"
+    },
+    {
+      "type": "features",
+      "target": "character:s-bear"
+    },
+    {
+      "type": "features",
+      "target": "character:kaku"
+    },
+    {
+      "type": "features",
+      "target": "character:stussy"
+    },
+    {
+      "type": "features",
+      "target": "character:s-hawk"
+    },
+    {
+      "type": "features",
+      "target": "character:jewelry-bonney"
+    },
+    {
+      "type": "features",
+      "target": "character:atlas"
+    },
+    {
+      "type": "features",
+      "target": "character:s-shark"
+    },
+    {
+      "type": "features",
+      "target": "character:vegapunk"
+    },
+    {
+      "type": "features",
+      "target": "character:pythagoras"
+    },
+    {
+      "type": "features",
+      "target": "character:senor-pink",
+      "qualifiers": {
+        "appearance_type": "imagined"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:edison"
+    },
+    {
+      "type": "features",
+      "target": "character:caesar-clown",
+      "qualifiers": {
+        "appearance_type": "imagined"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:toko",
+      "qualifiers": {
+        "appearance_type": "imagined"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:boa-hancock",
+      "qualifiers": {
+        "appearance_type": "imagined"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:s-snake"
+    },
+    {
+      "type": "features",
+      "target": "character:hattori"
     }
   ],
   "slug_history": [

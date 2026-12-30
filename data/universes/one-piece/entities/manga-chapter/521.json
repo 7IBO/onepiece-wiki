@@ -54,6 +54,76 @@
     {
       "type": "features",
       "target": "character:belladonna"
+    },
+    {
+      "type": "features",
+      "target": "character:fisher-tiger",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:hatchan",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:boa-hancock"
+    },
+    {
+      "type": "features",
+      "target": "character:daisy"
+    },
+    {
+      "type": "features",
+      "target": "character:salome"
+    },
+    {
+      "type": "features",
+      "target": "character:marguerite"
+    },
+    {
+      "type": "features",
+      "target": "character:sweet-pea"
+    },
+    {
+      "type": "features",
+      "target": "character:kikyo"
+    },
+    {
+      "type": "features",
+      "target": "character:elder-nyon"
+    },
+    {
+      "type": "features",
+      "target": "character:rosward",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:charlos",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:shalria",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:very-good",
+      "qualifiers": {
+        "appearance_type": "cover_story"
+      }
     }
   ],
   "slug_history": [

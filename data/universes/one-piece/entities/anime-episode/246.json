@@ -43,6 +43,58 @@
     {
       "type": "features",
       "target": "character:usopp"
+    },
+    {
+      "type": "features",
+      "target": "character:hattori"
+    },
+    {
+      "type": "features",
+      "target": "character:paulie"
+    },
+    {
+      "type": "features",
+      "target": "character:iceburg"
+    },
+    {
+      "type": "features",
+      "target": "character:kalifa"
+    },
+    {
+      "type": "features",
+      "target": "character:kaku"
+    },
+    {
+      "type": "features",
+      "target": "character:kokoro"
+    },
+    {
+      "type": "features",
+      "target": "character:chimney"
+    },
+    {
+      "type": "features",
+      "target": "character:gonbe"
+    },
+    {
+      "type": "features",
+      "target": "character:tyrannosaurus"
+    },
+    {
+      "type": "features",
+      "target": "character:kiev"
+    },
+    {
+      "type": "features",
+      "target": "character:tamagon"
+    },
+    {
+      "type": "features",
+      "target": "character:zambai"
+    },
+    {
+      "type": "features",
+      "target": "character:mozu-and-kiwi"
     }
   ],
   "slug_history": [

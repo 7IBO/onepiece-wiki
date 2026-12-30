@@ -31,6 +31,29 @@
     {
       "type": "features",
       "target": "character:sanji"
+    },
+    {
+      "type": "features",
+      "target": "character:krieg"
+    },
+    {
+      "type": "features",
+      "target": "character:zeff"
+    },
+    {
+      "type": "features",
+      "target": "character:dracule-mihawk",
+      "qualifiers": {
+        "appearance_type": "imagined"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:pearl"
+    },
+    {
+      "type": "features",
+      "target": "character:gin"
     }
   ],
   "slug_history": [

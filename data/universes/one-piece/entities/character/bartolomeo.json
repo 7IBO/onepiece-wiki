@@ -66,6 +66,14 @@
       "qualifiers": {
         "role": "primary_portrait"
       }
+    },
+    {
+      "type": "member-of",
+      "target": "crew:barto-club",
+      "qualifiers": {
+        "role": "captain",
+        "since": "manga-chapter:705"
+      }
     }
   ]
 }

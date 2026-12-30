@@ -62,6 +62,29 @@
     {
       "type": "features",
       "target": "character:brook"
+    },
+    {
+      "type": "features",
+      "target": "character:randolph"
+    },
+    {
+      "type": "features",
+      "target": "character:noble-croc"
+    },
+    {
+      "type": "features",
+      "target": "character:marguerite",
+      "qualifiers": {
+        "appearance_type": "cover_story"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:pedro"
+    },
+    {
+      "type": "features",
+      "target": "character:pound"
     }
   ],
   "slug_history": [

@@ -65,6 +65,52 @@
       "qualifiers": {
         "appearance_type": "cover_story"
       }
+    },
+    {
+      "type": "features",
+      "target": "character:sai"
+    },
+    {
+      "type": "features",
+      "target": "character:diamante"
+    },
+    {
+      "type": "features",
+      "target": "character:pica"
+    },
+    {
+      "type": "features",
+      "target": "character:dellinger"
+    },
+    {
+      "type": "features",
+      "target": "character:gladius"
+    },
+    {
+      "type": "features",
+      "target": "character:wadatsumi",
+      "qualifiers": {
+        "appearance_type": "cover_story"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:kyros"
+    },
+    {
+      "type": "features",
+      "target": "character:scarlett",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:rebecca"
+    },
+    {
+      "type": "features",
+      "target": "character:ideo"
     }
   ],
   "slug_history": [

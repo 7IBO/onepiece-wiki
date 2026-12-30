@@ -70,6 +70,14 @@
     {
       "type": "features",
       "target": "character:brook"
+    },
+    {
+      "type": "features",
+      "target": "character:risky-brothers"
+    },
+    {
+      "type": "features",
+      "target": "character:gecko-moria"
     }
   ],
   "slug_history": [

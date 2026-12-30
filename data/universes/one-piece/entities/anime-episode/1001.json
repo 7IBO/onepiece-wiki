@@ -86,6 +86,129 @@
     {
       "type": "features",
       "target": "character:franky"
+    },
+    {
+      "type": "features",
+      "target": "character:x-drake"
+    },
+    {
+      "type": "features",
+      "target": "character:koby",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:queen"
+    },
+    {
+      "type": "features",
+      "target": "character:king"
+    },
+    {
+      "type": "features",
+      "target": "character:kaidou",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:big-mom",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:napoleon",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:yatappe"
+    },
+    {
+      "type": "features",
+      "target": "character:hyougoro"
+    },
+    {
+      "type": "features",
+      "target": "character:omasa"
+    },
+    {
+      "type": "features",
+      "target": "character:eustass-kid",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:scratchmen-apoo",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:killer",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:sasaki"
+    },
+    {
+      "type": "features",
+      "target": "character:page-one"
+    },
+    {
+      "type": "features",
+      "target": "character:ulti"
+    },
+    {
+      "type": "features",
+      "target": "character:goki"
+    },
+    {
+      "type": "features",
+      "target": "character:juki"
+    },
+    {
+      "type": "features",
+      "target": "character:daikoku"
+    },
+    {
+      "type": "features",
+      "target": "character:hanzo"
+    },
+    {
+      "type": "features",
+      "target": "character:hotei"
+    },
+    {
+      "type": "features",
+      "target": "character:fukurokuju"
+    },
+    {
+      "type": "features",
+      "target": "character:trafalgar-law",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:oars",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
     }
   ],
   "slug_history": [

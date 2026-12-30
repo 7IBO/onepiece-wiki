@@ -59,6 +59,10 @@
     {
       "type": "features",
       "target": "character:roronoa-zoro"
+    },
+    {
+      "type": "features",
+      "target": "character:surume"
     }
   ],
   "slug_history": [

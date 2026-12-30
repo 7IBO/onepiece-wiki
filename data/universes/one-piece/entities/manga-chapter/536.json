@@ -50,6 +50,21 @@
     {
       "type": "features",
       "target": "character:buggy"
+    },
+    {
+      "type": "features",
+      "target": "character:mr-3"
+    },
+    {
+      "type": "features",
+      "target": "character:inazuma"
+    },
+    {
+      "type": "features",
+      "target": "character:elder-nyon",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
     }
   ],
   "slug_history": [

@@ -59,6 +59,28 @@
     {
       "type": "features",
       "target": "character:roronoa-zoro"
+    },
+    {
+      "type": "features",
+      "target": "character:perona",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:dracule-mihawk",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:megalo"
+    },
+    {
+      "type": "features",
+      "target": "character:wadatsumi"
     }
   ],
   "slug_history": [

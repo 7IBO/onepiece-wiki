@@ -47,6 +47,26 @@
     {
       "type": "features",
       "target": "character:nico-robin"
+    },
+    {
+      "type": "features",
+      "target": "character:cricket"
+    },
+    {
+      "type": "features",
+      "target": "character:masira"
+    },
+    {
+      "type": "features",
+      "target": "character:shoujou"
+    },
+    {
+      "type": "features",
+      "target": "character:lily"
+    },
+    {
+      "type": "features",
+      "target": "character:sarquiss"
     }
   ],
   "slug_history": [

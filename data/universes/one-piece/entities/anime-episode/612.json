@@ -58,6 +58,46 @@
     {
       "type": "features",
       "target": "character:brook"
+    },
+    {
+      "type": "features",
+      "target": "character:monet"
+    },
+    {
+      "type": "features",
+      "target": "character:sind"
+    },
+    {
+      "type": "features",
+      "target": "character:konbu"
+    },
+    {
+      "type": "features",
+      "target": "character:uzu"
+    },
+    {
+      "type": "features",
+      "target": "character:mocha"
+    },
+    {
+      "type": "features",
+      "target": "character:doran"
+    },
+    {
+      "type": "features",
+      "target": "character:caesar-clown"
+    },
+    {
+      "type": "features",
+      "target": "character:momonosuke"
+    },
+    {
+      "type": "features",
+      "target": "character:kin-emon"
+    },
+    {
+      "type": "features",
+      "target": "character:tashigi"
     }
   ],
   "slug_history": [

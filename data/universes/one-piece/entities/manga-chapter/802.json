@@ -91,6 +91,34 @@
     {
       "type": "features",
       "target": "character:franky"
+    },
+    {
+      "type": "features",
+      "target": "character:trafalgar-law"
+    },
+    {
+      "type": "features",
+      "target": "character:gambia"
+    },
+    {
+      "type": "features",
+      "target": "character:edward-weevil"
+    },
+    {
+      "type": "features",
+      "target": "character:kin-emon"
+    },
+    {
+      "type": "features",
+      "target": "character:kanjuro"
+    },
+    {
+      "type": "features",
+      "target": "character:buckingham-stussy"
+    },
+    {
+      "type": "features",
+      "target": "character:zunesha"
     }
   ],
   "slug_history": [

@@ -62,6 +62,26 @@
     {
       "type": "features",
       "target": "character:nico-robin"
+    },
+    {
+      "type": "features",
+      "target": "character:gan-fall"
+    },
+    {
+      "type": "features",
+      "target": "character:pierre"
+    },
+    {
+      "type": "features",
+      "target": "character:kamakiri"
+    },
+    {
+      "type": "features",
+      "target": "character:genbo"
+    },
+    {
+      "type": "features",
+      "target": "character:nola"
     }
   ],
   "slug_history": [

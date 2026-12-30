@@ -80,6 +80,14 @@
     {
       "type": "features",
       "target": "character:franky"
+    },
+    {
+      "type": "features",
+      "target": "character:fukurou"
+    },
+    {
+      "type": "features",
+      "target": "character:kumadori"
     }
   ],
   "slug_history": [

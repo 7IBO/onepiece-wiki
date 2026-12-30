@@ -31,6 +31,29 @@
     {
       "type": "features",
       "target": "character:roronoa-zoro"
+    },
+    {
+      "type": "features",
+      "target": "character:gold-roger",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:koby"
+    },
+    {
+      "type": "features",
+      "target": "character:heppoko"
+    },
+    {
+      "type": "features",
+      "target": "character:peppoko"
+    },
+    {
+      "type": "features",
+      "target": "character:poppoko"
     }
   ],
   "slug_history": [

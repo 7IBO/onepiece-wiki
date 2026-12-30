@@ -55,6 +55,80 @@
     {
       "type": "features",
       "target": "character:nami"
+    },
+    {
+      "type": "features",
+      "target": "character:enel"
+    },
+    {
+      "type": "features",
+      "target": "character:shoujou"
+    },
+    {
+      "type": "features",
+      "target": "character:masira"
+    },
+    {
+      "type": "features",
+      "target": "character:cricket"
+    },
+    {
+      "type": "features",
+      "target": "character:gan-fall"
+    },
+    {
+      "type": "features",
+      "target": "character:pierre"
+    },
+    {
+      "type": "features",
+      "target": "character:conis"
+    },
+    {
+      "type": "features",
+      "target": "character:su"
+    },
+    {
+      "type": "features",
+      "target": "character:mckinley"
+    },
+    {
+      "type": "features",
+      "target": "character:wyper"
+    },
+    {
+      "type": "features",
+      "target": "character:nola"
+    },
+    {
+      "type": "features",
+      "target": "character:noland",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:kalgara",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:raki"
+    },
+    {
+      "type": "features",
+      "target": "character:kamakiri"
+    },
+    {
+      "type": "features",
+      "target": "character:genbo"
+    },
+    {
+      "type": "features",
+      "target": "character:pagaya"
     }
   ],
   "slug_history": [

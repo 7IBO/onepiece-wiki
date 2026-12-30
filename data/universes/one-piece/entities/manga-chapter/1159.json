@@ -34,6 +34,150 @@
     {
       "type": "features",
       "target": "character:shanks"
+    },
+    {
+      "type": "features",
+      "target": "character:rocks"
+    },
+    {
+      "type": "features",
+      "target": "character:whitebeard"
+    },
+    {
+      "type": "features",
+      "target": "character:shiki"
+    },
+    {
+      "type": "features",
+      "target": "character:ochoku"
+    },
+    {
+      "type": "features",
+      "target": "character:ganzui"
+    },
+    {
+      "type": "features",
+      "target": "character:marlon"
+    },
+    {
+      "type": "features",
+      "target": "character:john"
+    },
+    {
+      "type": "features",
+      "target": "character:big-mom"
+    },
+    {
+      "type": "features",
+      "target": "character:napoleon"
+    },
+    {
+      "type": "features",
+      "target": "character:streusen"
+    },
+    {
+      "type": "features",
+      "target": "character:kaidou"
+    },
+    {
+      "type": "features",
+      "target": "character:elder-nyon"
+    },
+    {
+      "type": "features",
+      "target": "character:gold-roger"
+    },
+    {
+      "type": "features",
+      "target": "character:silvers-rayleigh"
+    },
+    {
+      "type": "features",
+      "target": "character:scopper-gaban"
+    },
+    {
+      "type": "features",
+      "target": "character:figarland-garling"
+    },
+    {
+      "type": "features",
+      "target": "character:shepherd-sommers"
+    },
+    {
+      "type": "features",
+      "target": "character:gunko"
+    },
+    {
+      "type": "features",
+      "target": "character:garp"
+    },
+    {
+      "type": "features",
+      "target": "character:dragon"
+    },
+    {
+      "type": "features",
+      "target": "character:bartholomew-kuma"
+    },
+    {
+      "type": "features",
+      "target": "character:emporio-ivankov"
+    },
+    {
+      "type": "features",
+      "target": "character:ginny"
+    },
+    {
+      "type": "features",
+      "target": "character:harald"
+    },
+    {
+      "type": "features",
+      "target": "character:shakky"
+    },
+    {
+      "type": "features",
+      "target": "character:eris"
+    },
+    {
+      "type": "features",
+      "target": "character:blackbeard"
+    },
+    {
+      "type": "features",
+      "target": "character:figarland-shamrock"
+    },
+    {
+      "type": "features",
+      "target": "character:yamato",
+      "qualifiers": {
+        "appearance_type": "cover_story"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:gyukimaru",
+      "qualifiers": {
+        "appearance_type": "cover_story"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:ulti",
+      "qualifiers": {
+        "appearance_type": "cover_story"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:page-one",
+      "qualifiers": {
+        "appearance_type": "cover_story"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:morgans"
     }
   ],
   "slug_history": [

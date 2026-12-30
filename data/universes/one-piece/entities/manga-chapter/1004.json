@@ -85,6 +85,86 @@
     {
       "type": "features",
       "target": "character:franky"
+    },
+    {
+      "type": "features",
+      "target": "character:king"
+    },
+    {
+      "type": "features",
+      "target": "character:page-one"
+    },
+    {
+      "type": "features",
+      "target": "character:ulti"
+    },
+    {
+      "type": "features",
+      "target": "character:sasaki"
+    },
+    {
+      "type": "features",
+      "target": "character:speed"
+    },
+    {
+      "type": "features",
+      "target": "character:daifugo"
+    },
+    {
+      "type": "features",
+      "target": "character:poker"
+    },
+    {
+      "type": "features",
+      "target": "character:mizerka"
+    },
+    {
+      "type": "features",
+      "target": "character:gazelleman"
+    },
+    {
+      "type": "features",
+      "target": "character:sarahebi"
+    },
+    {
+      "type": "features",
+      "target": "character:kouzuki-hiyori"
+    },
+    {
+      "type": "features",
+      "target": "character:kin-emon"
+    },
+    {
+      "type": "features",
+      "target": "character:denjiro"
+    },
+    {
+      "type": "features",
+      "target": "character:raizo"
+    },
+    {
+      "type": "features",
+      "target": "character:kikunojo"
+    },
+    {
+      "type": "features",
+      "target": "character:kawamatsu"
+    },
+    {
+      "type": "features",
+      "target": "character:tama"
+    },
+    {
+      "type": "features",
+      "target": "character:komachiyo"
+    },
+    {
+      "type": "features",
+      "target": "character:inuarashi"
+    },
+    {
+      "type": "features",
+      "target": "character:nekomamushi"
     }
   ],
   "slug_history": [

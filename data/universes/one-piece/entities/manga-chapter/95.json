@@ -72,6 +72,47 @@
     {
       "type": "features",
       "target": "character:sanji"
+    },
+    {
+      "type": "features",
+      "target": "character:koby",
+      "qualifiers": {
+        "appearance_type": "cover_story"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:helmeppo",
+      "qualifiers": {
+        "appearance_type": "cover_story"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:morgan",
+      "qualifiers": {
+        "appearance_type": "cover_story"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:nojiko"
+    },
+    {
+      "type": "features",
+      "target": "character:genzo"
+    },
+    {
+      "type": "features",
+      "target": "character:nako"
+    },
+    {
+      "type": "features",
+      "target": "character:yosaku"
+    },
+    {
+      "type": "features",
+      "target": "character:johnny"
     }
   ],
   "slug_history": [

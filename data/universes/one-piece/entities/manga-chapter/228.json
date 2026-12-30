@@ -61,6 +61,36 @@
     {
       "type": "features",
       "target": "character:tony-tony-chopper"
+    },
+    {
+      "type": "features",
+      "target": "character:cricket"
+    },
+    {
+      "type": "features",
+      "target": "character:masira"
+    },
+    {
+      "type": "features",
+      "target": "character:shoujou"
+    },
+    {
+      "type": "features",
+      "target": "character:hatchan",
+      "qualifiers": {
+        "appearance_type": "cover_story"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:pappag",
+      "qualifiers": {
+        "appearance_type": "cover_story"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:noland"
     }
   ],
   "slug_history": [

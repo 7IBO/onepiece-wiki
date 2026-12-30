@@ -62,6 +62,10 @@
     {
       "type": "features",
       "target": "character:tony-tony-chopper"
+    },
+    {
+      "type": "features",
+      "target": "character:momonga"
     }
   ],
   "slug_history": [

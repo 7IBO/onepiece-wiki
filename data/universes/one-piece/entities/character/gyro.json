@@ -39,7 +39,8 @@
       "type": "member-of",
       "target": "crew:gyro-pirates",
       "qualifiers": {
-        "since": "manga-chapter:611"
+        "since": "manga-chapter:611",
+        "role": "captain"
       }
     }
   ]

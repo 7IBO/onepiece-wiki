@@ -55,6 +55,18 @@
     {
       "type": "features",
       "target": "character:tony-tony-chopper"
+    },
+    {
+      "type": "features",
+      "target": "character:pappag"
+    },
+    {
+      "type": "features",
+      "target": "character:duval"
+    },
+    {
+      "type": "features",
+      "target": "character:motobaro"
     }
   ],
   "slug_history": [

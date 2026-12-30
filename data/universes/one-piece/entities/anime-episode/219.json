@@ -51,6 +51,34 @@
     {
       "type": "features",
       "target": "character:roronoa-zoro"
+    },
+    {
+      "type": "features",
+      "target": "character:foxy"
+    },
+    {
+      "type": "features",
+      "target": "character:porche"
+    },
+    {
+      "type": "features",
+      "target": "character:hamburg"
+    },
+    {
+      "type": "features",
+      "target": "character:pickles"
+    },
+    {
+      "type": "features",
+      "target": "character:kibagaeru"
+    },
+    {
+      "type": "features",
+      "target": "character:tonjit"
+    },
+    {
+      "type": "features",
+      "target": "character:shelly"
     }
   ],
   "slug_history": [

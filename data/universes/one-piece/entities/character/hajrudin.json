@@ -53,6 +53,14 @@
       "qualifiers": {
         "role": "primary_portrait"
       }
+    },
+    {
+      "type": "member-of",
+      "target": "crew:new-giant-warrior-pirates",
+      "qualifiers": {
+        "role": "captain",
+        "since": "manga-chapter:714"
+      }
     }
   ]
 }

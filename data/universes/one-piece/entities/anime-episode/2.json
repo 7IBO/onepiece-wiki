@@ -27,6 +27,45 @@
     {
       "type": "features",
       "target": "character:nami"
+    },
+    {
+      "type": "features",
+      "target": "character:koby"
+    },
+    {
+      "type": "features",
+      "target": "character:rika"
+    },
+    {
+      "type": "features",
+      "target": "character:helmeppo"
+    },
+    {
+      "type": "features",
+      "target": "character:soro"
+    },
+    {
+      "type": "features",
+      "target": "character:ririka"
+    },
+    {
+      "type": "features",
+      "target": "character:morgan"
+    },
+    {
+      "type": "features",
+      "target": "character:kuina",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:rokkaku"
+    },
+    {
+      "type": "features",
+      "target": "character:ukkari"
     }
   ],
   "slug_history": [

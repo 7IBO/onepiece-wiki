@@ -55,6 +55,18 @@
     {
       "type": "features",
       "target": "character:franky"
+    },
+    {
+      "type": "features",
+      "target": "character:hogback"
+    },
+    {
+      "type": "features",
+      "target": "character:cerberus"
+    },
+    {
+      "type": "features",
+      "target": "character:hildon"
     }
   ],
   "slug_history": [

@@ -83,6 +83,40 @@
     {
       "type": "features",
       "target": "character:nami"
+    },
+    {
+      "type": "features",
+      "target": "character:mohji",
+      "qualifiers": {
+        "appearance_type": "cover_story"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:richie",
+      "qualifiers": {
+        "appearance_type": "cover_story"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:hatchan"
+    },
+    {
+      "type": "features",
+      "target": "character:kuroobi"
+    },
+    {
+      "type": "features",
+      "target": "character:momoo"
+    },
+    {
+      "type": "features",
+      "target": "character:yosaku"
+    },
+    {
+      "type": "features",
+      "target": "character:johnny"
     }
   ],
   "slug_history": [

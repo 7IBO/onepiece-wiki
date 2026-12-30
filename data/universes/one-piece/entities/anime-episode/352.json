@@ -43,6 +43,38 @@
     {
       "type": "features",
       "target": "character:nami"
+    },
+    {
+      "type": "features",
+      "target": "character:ryuma"
+    },
+    {
+      "type": "features",
+      "target": "character:oars"
+    },
+    {
+      "type": "features",
+      "target": "character:gecko-moria"
+    },
+    {
+      "type": "features",
+      "target": "character:perona"
+    },
+    {
+      "type": "features",
+      "target": "character:kumashi"
+    },
+    {
+      "type": "features",
+      "target": "character:cindry"
+    },
+    {
+      "type": "features",
+      "target": "character:hogback"
+    },
+    {
+      "type": "features",
+      "target": "character:gyoro-nin-and-bao"
     }
   ],
   "slug_history": [

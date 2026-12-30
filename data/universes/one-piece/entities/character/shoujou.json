@@ -42,7 +42,8 @@
       "type": "member-of",
       "target": "crew:shoujou-pirates",
       "qualifiers": {
-        "since": "manga-chapter:226"
+        "since": "manga-chapter:226",
+        "role": "captain"
       }
     },
     {

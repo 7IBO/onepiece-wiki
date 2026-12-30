@@ -55,6 +55,37 @@
     {
       "type": "features",
       "target": "character:roronoa-zoro"
+    },
+    {
+      "type": "features",
+      "target": "character:pappag"
+    },
+    {
+      "type": "features",
+      "target": "character:kokoro",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:macro"
+    },
+    {
+      "type": "features",
+      "target": "character:duval"
+    },
+    {
+      "type": "features",
+      "target": "character:hatchan"
+    },
+    {
+      "type": "features",
+      "target": "character:tansui"
+    },
+    {
+      "type": "features",
+      "target": "character:gyaro"
     }
   ],
   "slug_history": [

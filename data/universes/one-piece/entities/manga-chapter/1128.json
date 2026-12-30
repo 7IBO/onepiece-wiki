@@ -86,6 +86,14 @@
       "qualifiers": {
         "appearance_type": "cover_story"
       }
+    },
+    {
+      "type": "features",
+      "target": "character:muginn"
+    },
+    {
+      "type": "features",
+      "target": "character:iscat"
     }
   ],
   "slug_history": [

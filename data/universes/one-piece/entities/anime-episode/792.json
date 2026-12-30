@@ -39,6 +39,18 @@
     {
       "type": "features",
       "target": "character:sanji"
+    },
+    {
+      "type": "features",
+      "target": "character:pound"
+    },
+    {
+      "type": "features",
+      "target": "character:randolph"
+    },
+    {
+      "type": "features",
+      "target": "character:vinsmoke-yonji"
     }
   ],
   "slug_history": [

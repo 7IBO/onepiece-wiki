@@ -78,6 +78,30 @@
     {
       "type": "features",
       "target": "character:jinbe"
+    },
+    {
+      "type": "features",
+      "target": "character:magellan"
+    },
+    {
+      "type": "features",
+      "target": "character:domino"
+    },
+    {
+      "type": "features",
+      "target": "character:hannyabal"
+    },
+    {
+      "type": "features",
+      "target": "character:crocodile"
+    },
+    {
+      "type": "features",
+      "target": "character:emporio-ivankov"
+    },
+    {
+      "type": "features",
+      "target": "character:inazuma"
     }
   ],
   "slug_history": [

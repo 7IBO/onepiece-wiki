@@ -38,6 +38,29 @@
       "qualifiers": {
         "appearance_type": "flashback"
       }
+    },
+    {
+      "type": "features",
+      "target": "character:lord-of-the-coast",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:dadan"
+    },
+    {
+      "type": "features",
+      "target": "character:dogra"
+    },
+    {
+      "type": "features",
+      "target": "character:magra"
+    },
+    {
+      "type": "features",
+      "target": "character:jalmack"
     }
   ],
   "slug_history": [

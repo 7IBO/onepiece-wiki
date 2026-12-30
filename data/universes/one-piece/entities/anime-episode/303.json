@@ -47,6 +47,57 @@
     {
       "type": "features",
       "target": "character:buggy"
+    },
+    {
+      "type": "features",
+      "target": "character:ninjin"
+    },
+    {
+      "type": "features",
+      "target": "character:tamanegi"
+    },
+    {
+      "type": "features",
+      "target": "character:piiman"
+    },
+    {
+      "type": "features",
+      "target": "character:genzo"
+    },
+    {
+      "type": "features",
+      "target": "character:nefertari-cobra",
+      "qualifiers": {
+        "appearance_type": "imagined"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:wanze"
+    },
+    {
+      "type": "features",
+      "target": "character:foxy"
+    },
+    {
+      "type": "features",
+      "target": "character:richie"
+    },
+    {
+      "type": "features",
+      "target": "character:mohji"
+    },
+    {
+      "type": "features",
+      "target": "character:hamburg"
+    },
+    {
+      "type": "features",
+      "target": "character:pagaya"
+    },
+    {
+      "type": "features",
+      "target": "character:koushirou"
     }
   ],
   "slug_history": [

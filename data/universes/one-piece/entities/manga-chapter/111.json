@@ -56,6 +56,30 @@
       "qualifiers": {
         "appearance_type": "cover_story"
       }
+    },
+    {
+      "type": "features",
+      "target": "character:nefertari-vivi"
+    },
+    {
+      "type": "features",
+      "target": "character:igaram"
+    },
+    {
+      "type": "features",
+      "target": "character:karoo"
+    },
+    {
+      "type": "features",
+      "target": "character:mr-5"
+    },
+    {
+      "type": "features",
+      "target": "character:miss-valentine"
+    },
+    {
+      "type": "features",
+      "target": "character:miss-monday"
     }
   ],
   "slug_history": [

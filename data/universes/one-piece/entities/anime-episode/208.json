@@ -43,6 +43,26 @@
     {
       "type": "features",
       "target": "character:sanji"
+    },
+    {
+      "type": "features",
+      "target": "character:shelly"
+    },
+    {
+      "type": "features",
+      "target": "character:foxy"
+    },
+    {
+      "type": "features",
+      "target": "character:porche"
+    },
+    {
+      "type": "features",
+      "target": "character:hamburg"
+    },
+    {
+      "type": "features",
+      "target": "character:kibagaeru"
     }
   ],
   "slug_history": [

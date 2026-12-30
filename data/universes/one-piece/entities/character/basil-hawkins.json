@@ -59,7 +59,8 @@
       "type": "member-of",
       "target": "crew:hawkins-pirates",
       "qualifiers": {
-        "since": "manga-chapter:498"
+        "since": "manga-chapter:498",
+        "role": "captain"
       }
     },
     {

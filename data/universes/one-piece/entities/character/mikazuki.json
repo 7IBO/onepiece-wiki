@@ -33,7 +33,8 @@
       "type": "member-of",
       "target": "crew:big-helmet-pirates",
       "qualifiers": {
-        "since": "manga-chapter:323"
+        "since": "manga-chapter:323",
+        "role": "captain"
       }
     }
   ]

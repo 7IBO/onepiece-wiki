@@ -63,6 +63,22 @@
     {
       "type": "features",
       "target": "character:roronoa-zoro"
+    },
+    {
+      "type": "features",
+      "target": "character:coribou"
+    },
+    {
+      "type": "features",
+      "target": "character:demalo-black"
+    },
+    {
+      "type": "features",
+      "target": "character:drip"
+    },
+    {
+      "type": "features",
+      "target": "character:sentomaru"
     }
   ],
   "slug_history": [

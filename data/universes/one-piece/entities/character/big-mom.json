@@ -60,7 +60,8 @@
       "type": "member-of",
       "target": "crew:big-mom-pirates",
       "qualifiers": {
-        "since": "manga-chapter:651"
+        "since": "manga-chapter:651",
+        "role": "captain"
       }
     },
     {

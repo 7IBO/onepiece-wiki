@@ -51,6 +51,25 @@
     {
       "type": "features",
       "target": "character:tony-tony-chopper"
+    },
+    {
+      "type": "features",
+      "target": "character:charlotte-lola"
+    },
+    {
+      "type": "features",
+      "target": "character:risky-brothers"
+    },
+    {
+      "type": "features",
+      "target": "character:spoil"
+    },
+    {
+      "type": "features",
+      "target": "character:vegapunk",
+      "qualifiers": {
+        "appearance_type": "imagined"
+      }
     }
   ],
   "slug_history": [

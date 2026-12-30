@@ -35,6 +35,30 @@
     {
       "type": "features",
       "target": "character:nami"
+    },
+    {
+      "type": "features",
+      "target": "character:mr-3"
+    },
+    {
+      "type": "features",
+      "target": "character:karoo"
+    },
+    {
+      "type": "features",
+      "target": "character:mr-5"
+    },
+    {
+      "type": "features",
+      "target": "character:miss-valentine"
+    },
+    {
+      "type": "features",
+      "target": "character:miss-goldenweek"
+    },
+    {
+      "type": "features",
+      "target": "character:nefertari-vivi"
     }
   ],
   "slug_history": [

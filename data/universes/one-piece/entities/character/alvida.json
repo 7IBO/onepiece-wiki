@@ -71,6 +71,22 @@
       "qualifiers": {
         "role": "primary_portrait"
       }
+    },
+    {
+      "type": "member-of",
+      "target": "crew:alvida-pirates",
+      "qualifiers": {
+        "role": "captain",
+        "since": "manga-chapter:2"
+      }
+    },
+    {
+      "type": "member-of",
+      "target": "crew:buggy-and-alvida-alliance",
+      "qualifiers": {
+        "role": "captain",
+        "since": "manga-chapter:98"
+      }
     }
   ]
 }

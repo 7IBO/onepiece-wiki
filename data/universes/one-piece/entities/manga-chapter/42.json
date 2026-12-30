@@ -65,6 +65,14 @@
       "qualifiers": {
         "appearance_type": "cover_story"
       }
+    },
+    {
+      "type": "features",
+      "target": "character:yosaku"
+    },
+    {
+      "type": "features",
+      "target": "character:johnny"
     }
   ],
   "slug_history": [

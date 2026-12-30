@@ -43,6 +43,18 @@
     {
       "type": "features",
       "target": "character:franky"
+    },
+    {
+      "type": "features",
+      "target": "character:porche"
+    },
+    {
+      "type": "features",
+      "target": "character:johnny"
+    },
+    {
+      "type": "features",
+      "target": "character:yosaku"
     }
   ],
   "slug_history": [

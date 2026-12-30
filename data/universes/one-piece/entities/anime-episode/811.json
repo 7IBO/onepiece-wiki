@@ -87,6 +87,30 @@
     {
       "type": "features",
       "target": "character:sanji"
+    },
+    {
+      "type": "features",
+      "target": "character:kingbaum"
+    },
+    {
+      "type": "features",
+      "target": "character:charlotte-amande"
+    },
+    {
+      "type": "features",
+      "target": "character:randolph"
+    },
+    {
+      "type": "features",
+      "target": "character:noble-croc"
+    },
+    {
+      "type": "features",
+      "target": "character:diesel"
+    },
+    {
+      "type": "features",
+      "target": "character:big-mom"
     }
   ],
   "slug_history": [

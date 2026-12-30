@@ -60,6 +60,36 @@
     {
       "type": "features",
       "target": "character:sabo"
+    },
+    {
+      "type": "features",
+      "target": "character:porchemy"
+    },
+    {
+      "type": "features",
+      "target": "character:hogback",
+      "qualifiers": {
+        "appearance_type": "cover_story"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:dadan"
+    },
+    {
+      "type": "features",
+      "target": "character:dogra"
+    },
+    {
+      "type": "features",
+      "target": "character:magra"
+    },
+    {
+      "type": "features",
+      "target": "character:higuma",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
     }
   ],
   "slug_history": [

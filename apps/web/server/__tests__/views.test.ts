@@ -903,12 +903,11 @@ describe.skipIf(!hasArtifact)('where a page is drawn for a reader with no positi
 
   test('an episode is no debut when the adaptation puts it far past the first chapter', async () => {
     const { firstSightOf } = await import('../views.ts');
-    // Their episode links start late: Clover at 1119 for ch. 391, Anjo at 400 for ch. 1.
-    for (const [slug, n] of [['clou-d-clover', 391], ['anjo', 1], ['demalo-black', 598]] as const) {
-      expect(await firstSightOf('characters', slug)).toEqual({ axis: 'manga', n, besides: null });
-    }
-    const clover = await entity('characters', 'clou-d-clover', 'en', cursor(1100, 1150));
-    expect(clover.firstBesides).toBeNull();
+    // The ninja Asashichi is drawn in episode 924, and named by a book closed at ch. 1024.
+    const sight = await firstSightOf('characters', 'asashichi');
+    expect(sight).toEqual({ axis: 'manga', n: 1024, besides: null });
+    const late = await entity('characters', 'asashichi', 'en', cursor(1100, 1150));
+    expect(late.firstBesides).toBeNull();
     const aggie = await entity('characters', 'aggie-68', 'en', cursor(1100, 1150));
     expect(aggie.firstBesides?.id).toBe('anime-episode:461');
     // Not named before the reader reaches it.

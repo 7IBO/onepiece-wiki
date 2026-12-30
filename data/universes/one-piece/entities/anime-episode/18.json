@@ -35,6 +35,10 @@
     {
       "type": "features",
       "target": "character:nami"
+    },
+    {
+      "type": "features",
+      "target": "character:gaimon"
     }
   ],
   "slug_history": [

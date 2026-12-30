@@ -55,6 +55,30 @@
     {
       "type": "features",
       "target": "character:nami"
+    },
+    {
+      "type": "features",
+      "target": "character:noland"
+    },
+    {
+      "type": "features",
+      "target": "character:sarquiss"
+    },
+    {
+      "type": "features",
+      "target": "character:cricket"
+    },
+    {
+      "type": "features",
+      "target": "character:shoujou"
+    },
+    {
+      "type": "features",
+      "target": "character:masira"
+    },
+    {
+      "type": "features",
+      "target": "character:dracule-mihawk"
     }
   ],
   "slug_history": [

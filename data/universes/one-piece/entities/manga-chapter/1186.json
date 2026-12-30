@@ -58,6 +58,55 @@
     {
       "type": "features",
       "target": "character:jinbe"
+    },
+    {
+      "type": "features",
+      "target": "character:hajrudin"
+    },
+    {
+      "type": "features",
+      "target": "character:loki"
+    },
+    {
+      "type": "features",
+      "target": "character:ylva"
+    },
+    {
+      "type": "features",
+      "target": "character:olav"
+    },
+    {
+      "type": "features",
+      "target": "character:johanna"
+    },
+    {
+      "type": "features",
+      "target": "character:ida",
+      "qualifiers": {
+        "appearance_type": "cover_story"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:reuven",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:imu"
+    },
+    {
+      "type": "features",
+      "target": "character:gunko"
+    },
+    {
+      "type": "features",
+      "target": "character:manmayer-gurou",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
     }
   ],
   "slug_history": [

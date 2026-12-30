@@ -138,6 +138,170 @@
     {
       "type": "features",
       "target": "character:brook"
+    },
+    {
+      "type": "features",
+      "target": "character:trafalgar-law"
+    },
+    {
+      "type": "features",
+      "target": "character:vergo"
+    },
+    {
+      "type": "features",
+      "target": "character:smoker"
+    },
+    {
+      "type": "features",
+      "target": "character:tashigi"
+    },
+    {
+      "type": "features",
+      "target": "character:caesar-clown"
+    },
+    {
+      "type": "features",
+      "target": "character:browndros-beardriguez"
+    },
+    {
+      "type": "features",
+      "target": "character:fen-bock"
+    },
+    {
+      "type": "features",
+      "target": "character:smooge"
+    },
+    {
+      "type": "features",
+      "target": "character:momonosuke"
+    },
+    {
+      "type": "features",
+      "target": "character:sind"
+    },
+    {
+      "type": "features",
+      "target": "character:mocha"
+    },
+    {
+      "type": "features",
+      "target": "character:doran"
+    },
+    {
+      "type": "features",
+      "target": "character:uzu"
+    },
+    {
+      "type": "features",
+      "target": "character:konbu"
+    },
+    {
+      "type": "features",
+      "target": "character:sengoku"
+    },
+    {
+      "type": "features",
+      "target": "character:akainu"
+    },
+    {
+      "type": "features",
+      "target": "character:aokiji"
+    },
+    {
+      "type": "features",
+      "target": "character:garp"
+    },
+    {
+      "type": "features",
+      "target": "character:tsuru"
+    },
+    {
+      "type": "features",
+      "target": "character:john-giant"
+    },
+    {
+      "type": "features",
+      "target": "character:momonga"
+    },
+    {
+      "type": "features",
+      "target": "character:onigumo"
+    },
+    {
+      "type": "features",
+      "target": "character:doberman"
+    },
+    {
+      "type": "features",
+      "target": "character:strawberry"
+    },
+    {
+      "type": "features",
+      "target": "character:yamakaji"
+    },
+    {
+      "type": "features",
+      "target": "character:lacroix"
+    },
+    {
+      "type": "features",
+      "target": "character:lonz"
+    },
+    {
+      "type": "features",
+      "target": "character:jaguar-d-saul"
+    },
+    {
+      "type": "features",
+      "target": "character:stainless"
+    },
+    {
+      "type": "features",
+      "target": "character:x-drake"
+    },
+    {
+      "type": "features",
+      "target": "character:kadar"
+    },
+    {
+      "type": "features",
+      "target": "character:pudding-pudding"
+    },
+    {
+      "type": "features",
+      "target": "character:hina"
+    },
+    {
+      "type": "features",
+      "target": "character:t-bone"
+    },
+    {
+      "type": "features",
+      "target": "character:very-good"
+    },
+    {
+      "type": "features",
+      "target": "character:shu"
+    },
+    {
+      "type": "features",
+      "target": "character:sharinguru"
+    },
+    {
+      "type": "features",
+      "target": "character:nezumi"
+    },
+    {
+      "type": "features",
+      "target": "character:morgan"
+    },
+    {
+      "type": "features",
+      "target": "character:sentomaru"
+    },
+    {
+      "type": "features",
+      "target": "character:corazon"
     }
   ],
   "slug_history": [

@@ -44,6 +44,15 @@
       "qualifiers": {
         "role": "primary_portrait"
       }
+    },
+    {
+      "type": "member-of",
+      "target": "crew:cook-pirates",
+      "qualifiers": {
+        "role": "captain",
+        "since": "manga-chapter:56",
+        "until": "manga-chapter:56"
+      }
     }
   ]
 }

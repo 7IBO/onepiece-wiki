@@ -34,7 +34,8 @@
       "qualifiers": {
         "since": "manga-chapter:486",
         "until": "manga-chapter:486",
-        "loyalty_status": "former_member"
+        "loyalty_status": "former_member",
+        "role": "captain"
       }
     }
   ]

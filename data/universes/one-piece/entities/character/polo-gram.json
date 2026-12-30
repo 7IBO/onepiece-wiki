@@ -39,7 +39,8 @@
       "qualifiers": {
         "since": "manga-chapter:1165",
         "until": "manga-chapter:1165",
-        "loyalty_status": "former_member"
+        "loyalty_status": "former_member",
+        "role": "captain"
       }
     }
   ]

@@ -46,11 +46,29 @@
     {
       "type": "features",
       "target": "character:kuro",
-      "qualifiers": { "appearance_type": "silhouette" }
+      "qualifiers": {
+        "appearance_type": "silhouette"
+      }
     },
     {
       "type": "features",
       "target": "character:usopp"
+    },
+    {
+      "type": "features",
+      "target": "character:kaya"
+    },
+    {
+      "type": "features",
+      "target": "character:piiman"
+    },
+    {
+      "type": "features",
+      "target": "character:ninjin"
+    },
+    {
+      "type": "features",
+      "target": "character:tamanegi"
     }
   ],
   "slug_history": [

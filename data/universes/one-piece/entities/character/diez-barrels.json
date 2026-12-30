@@ -37,7 +37,8 @@
       "type": "member-of",
       "target": "crew:barrels-pirates",
       "qualifiers": {
-        "since": "manga-chapter:765"
+        "since": "manga-chapter:765",
+        "role": "captain"
       }
     }
   ]

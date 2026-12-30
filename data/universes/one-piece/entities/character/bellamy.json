@@ -58,6 +58,14 @@
       "qualifiers": {
         "role": "primary_portrait"
       }
+    },
+    {
+      "type": "member-of",
+      "target": "crew:bellamy-pirates",
+      "qualifiers": {
+        "role": "captain",
+        "since": "manga-chapter:222"
+      }
     }
   ]
 }

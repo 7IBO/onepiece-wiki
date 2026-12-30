@@ -58,6 +58,30 @@
     {
       "type": "features",
       "target": "character:nico-robin"
+    },
+    {
+      "type": "features",
+      "target": "character:pierre"
+    },
+    {
+      "type": "features",
+      "target": "character:enel"
+    },
+    {
+      "type": "features",
+      "target": "character:ohm"
+    },
+    {
+      "type": "features",
+      "target": "character:shura"
+    },
+    {
+      "type": "features",
+      "target": "character:gedatsu"
+    },
+    {
+      "type": "features",
+      "target": "character:yama"
     }
   ],
   "slug_history": [

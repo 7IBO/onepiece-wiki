@@ -38,6 +38,33 @@
     {
       "type": "features",
       "target": "character:coburn"
+    },
+    {
+      "type": "features",
+      "target": "character:kalgara"
+    },
+    {
+      "type": "features",
+      "target": "character:seto"
+    },
+    {
+      "type": "features",
+      "target": "character:mousse"
+    },
+    {
+      "type": "features",
+      "target": "character:herb",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:nola"
+    },
+    {
+      "type": "features",
+      "target": "character:noland"
     }
   ],
   "slug_history": [

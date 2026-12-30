@@ -26,7 +26,8 @@
       "type": "member-of",
       "target": "crew:candy-pirates",
       "qualifiers": {
-        "since": "manga-chapter:1024"
+        "since": "manga-chapter:1024",
+        "role": "captain"
       }
     },
     {

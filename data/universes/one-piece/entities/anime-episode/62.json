@@ -43,6 +43,14 @@
     {
       "type": "features",
       "target": "character:usopp"
+    },
+    {
+      "type": "features",
+      "target": "character:laboon"
+    },
+    {
+      "type": "features",
+      "target": "character:nefertari-vivi"
     }
   ],
   "slug_history": [

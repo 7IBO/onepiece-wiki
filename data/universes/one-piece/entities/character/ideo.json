@@ -48,7 +48,8 @@
       "type": "member-of",
       "target": "crew:ideo-pirates",
       "qualifiers": {
-        "since": "manga-chapter:799"
+        "since": "manga-chapter:799",
+        "role": "captain"
       }
     },
     {

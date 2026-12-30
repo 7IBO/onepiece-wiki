@@ -67,6 +67,21 @@
     {
       "type": "features",
       "target": "character:sanji"
+    },
+    {
+      "type": "features",
+      "target": "character:krieg",
+      "qualifiers": {
+        "appearance_type": "mentioned"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:gin"
+    },
+    {
+      "type": "features",
+      "target": "character:zeff"
     }
   ],
   "slug_history": [

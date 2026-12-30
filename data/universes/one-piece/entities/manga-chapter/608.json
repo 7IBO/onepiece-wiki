@@ -78,6 +78,34 @@
     {
       "type": "features",
       "target": "character:brook"
+    },
+    {
+      "type": "features",
+      "target": "character:hody-jones"
+    },
+    {
+      "type": "features",
+      "target": "character:hammond"
+    },
+    {
+      "type": "features",
+      "target": "character:hyouzou"
+    },
+    {
+      "type": "features",
+      "target": "character:surume"
+    },
+    {
+      "type": "features",
+      "target": "character:medaka-mermaid-quintuplets"
+    },
+    {
+      "type": "features",
+      "target": "character:ishilly"
+    },
+    {
+      "type": "features",
+      "target": "character:hiramera"
     }
   ],
   "slug_history": [

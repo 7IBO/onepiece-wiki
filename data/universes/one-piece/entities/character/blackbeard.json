@@ -55,7 +55,8 @@
       "type": "member-of",
       "target": "crew:blackbeard-pirates",
       "qualifiers": {
-        "since": "manga-chapter:236"
+        "since": "manga-chapter:236",
+        "role": "captain"
       }
     },
     {

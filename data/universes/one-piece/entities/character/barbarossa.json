@@ -32,7 +32,8 @@
       "type": "member-of",
       "target": "crew:barbar-pirates",
       "qualifiers": {
-        "since": "anime-episode:97"
+        "since": "anime-episode:97",
+        "role": "captain"
       }
     }
   ]

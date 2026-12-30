@@ -38,6 +38,34 @@
     {
       "type": "features",
       "target": "character:roronoa-zoro"
+    },
+    {
+      "type": "features",
+      "target": "character:morgan"
+    },
+    {
+      "type": "features",
+      "target": "character:rokkaku"
+    },
+    {
+      "type": "features",
+      "target": "character:ukkari"
+    },
+    {
+      "type": "features",
+      "target": "character:helmeppo"
+    },
+    {
+      "type": "features",
+      "target": "character:rika"
+    },
+    {
+      "type": "features",
+      "target": "character:ririka"
+    },
+    {
+      "type": "features",
+      "target": "character:koby"
     }
   ],
   "slug_history": [

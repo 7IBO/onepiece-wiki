@@ -74,6 +74,10 @@
       "qualifiers": {
         "appearance_type": "cover_story"
       }
+    },
+    {
+      "type": "features",
+      "target": "character:enel"
     }
   ],
   "slug_history": [

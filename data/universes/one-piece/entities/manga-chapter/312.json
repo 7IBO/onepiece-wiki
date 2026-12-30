@@ -70,6 +70,26 @@
     {
       "type": "features",
       "target": "character:tony-tony-chopper"
+    },
+    {
+      "type": "features",
+      "target": "character:foxy"
+    },
+    {
+      "type": "features",
+      "target": "character:porche"
+    },
+    {
+      "type": "features",
+      "target": "character:hamburg"
+    },
+    {
+      "type": "features",
+      "target": "character:itomimizu"
+    },
+    {
+      "type": "features",
+      "target": "character:pickles"
     }
   ],
   "slug_history": [

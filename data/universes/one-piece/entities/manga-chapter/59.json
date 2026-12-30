@@ -68,6 +68,36 @@
     {
       "type": "features",
       "target": "character:sanji"
+    },
+    {
+      "type": "features",
+      "target": "character:mohji",
+      "qualifiers": {
+        "appearance_type": "cover_story"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:richie",
+      "qualifiers": {
+        "appearance_type": "cover_story"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:krieg"
+    },
+    {
+      "type": "features",
+      "target": "character:gin"
+    },
+    {
+      "type": "features",
+      "target": "character:pearl"
+    },
+    {
+      "type": "features",
+      "target": "character:zeff"
     }
   ],
   "slug_history": [

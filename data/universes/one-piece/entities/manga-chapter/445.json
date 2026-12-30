@@ -42,6 +42,10 @@
     {
       "type": "features",
       "target": "character:tony-tony-chopper"
+    },
+    {
+      "type": "features",
+      "target": "character:hildon"
     }
   ],
   "slug_history": [

@@ -53,7 +53,8 @@
       "type": "member-of",
       "target": "crew:yonta-maria-grand-fleet",
       "qualifiers": {
-        "since": "manga-chapter:733"
+        "since": "manga-chapter:733",
+        "role": "captain"
       }
     },
     {

@@ -61,6 +61,10 @@
     {
       "type": "features",
       "target": "character:buggy"
+    },
+    {
+      "type": "features",
+      "target": "character:mohji"
     }
   ],
   "slug_history": [

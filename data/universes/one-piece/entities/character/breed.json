@@ -32,7 +32,8 @@
       "type": "member-of",
       "target": "crew:breed-pirates",
       "qualifiers": {
-        "since": "anime-episode:625"
+        "since": "anime-episode:625",
+        "role": "captain"
       }
     },
     {

@@ -47,6 +47,26 @@
     {
       "type": "features",
       "target": "character:usopp"
+    },
+    {
+      "type": "features",
+      "target": "character:shelly"
+    },
+    {
+      "type": "features",
+      "target": "character:itomimizu"
+    },
+    {
+      "type": "features",
+      "target": "character:porche"
+    },
+    {
+      "type": "features",
+      "target": "character:foxy"
+    },
+    {
+      "type": "features",
+      "target": "character:hamburg"
     }
   ],
   "slug_history": [

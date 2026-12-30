@@ -58,6 +58,14 @@
     {
       "type": "features",
       "target": "character:nico-robin"
+    },
+    {
+      "type": "features",
+      "target": "character:shelly"
+    },
+    {
+      "type": "features",
+      "target": "character:tonjit"
     }
   ],
   "slug_history": [

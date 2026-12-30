@@ -57,6 +57,22 @@
     {
       "type": "features",
       "target": "character:sanji"
+    },
+    {
+      "type": "features",
+      "target": "character:wapol"
+    },
+    {
+      "type": "features",
+      "target": "character:kuromarimo"
+    },
+    {
+      "type": "features",
+      "target": "character:robson"
+    },
+    {
+      "type": "features",
+      "target": "character:nefertari-vivi"
     }
   ],
   "slug_history": [

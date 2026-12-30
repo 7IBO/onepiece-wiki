@@ -47,6 +47,10 @@
     {
       "type": "features",
       "target": "character:sanji"
+    },
+    {
+      "type": "features",
+      "target": "character:gecko-moria"
     }
   ],
   "slug_history": [

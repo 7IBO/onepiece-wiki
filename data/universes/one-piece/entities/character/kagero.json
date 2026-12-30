@@ -8,7 +8,8 @@
     "name": [
       {
         "value_key": "character.kagero.name.common",
-        "name_type": "common"
+        "name_type": "common",
+        "since": "manga-chapter:1024"
       }
     ],
     "status": [

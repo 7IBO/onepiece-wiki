@@ -27,7 +27,8 @@
       "type": "member-of",
       "target": "crew:takotopus-pirates",
       "qualifiers": {
-        "since": "manga-chapter:964"
+        "since": "manga-chapter:964",
+        "role": "captain"
       }
     }
   ]

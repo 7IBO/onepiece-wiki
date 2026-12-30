@@ -37,7 +37,8 @@
       "type": "member-of",
       "target": "crew:acumate-pirates",
       "qualifiers": {
-        "since": "manga-chapter:497"
+        "since": "manga-chapter:497",
+        "role": "captain"
       }
     },
     {

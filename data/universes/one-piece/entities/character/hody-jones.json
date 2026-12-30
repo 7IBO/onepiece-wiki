@@ -52,6 +52,14 @@
       "qualifiers": {
         "role": "primary_portrait"
       }
+    },
+    {
+      "type": "member-of",
+      "target": "crew:new-fish-man-pirates",
+      "qualifiers": {
+        "role": "captain",
+        "since": "manga-chapter:611"
+      }
     }
   ]
 }
