@@ -61,6 +61,14 @@
       "qualifiers": {
         "role": "primary_portrait"
       }
+    },
+    {
+      "type": "family-of",
+      "target": "character:conis",
+      "qualifiers": {
+        "relation_kind": "daughter",
+        "since": "manga-chapter:239"
+      }
     }
   ]
 }

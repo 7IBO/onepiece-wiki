@@ -72,6 +72,30 @@
         "role": "captain",
         "since": "manga-chapter:799"
       }
+    },
+    {
+      "type": "family-of",
+      "target": "character:harald",
+      "qualifiers": {
+        "relation_kind": "father",
+        "since": "manga-chapter:1137"
+      }
+    },
+    {
+      "type": "family-of",
+      "target": "character:ida",
+      "qualifiers": {
+        "relation_kind": "mother",
+        "since": "manga-chapter:1153"
+      }
+    },
+    {
+      "type": "family-of",
+      "target": "character:loki",
+      "qualifiers": {
+        "relation_kind": "half_brother",
+        "since": "manga-chapter:1137"
+      }
     }
   ]
 }

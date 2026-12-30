@@ -61,6 +61,14 @@
       "qualifiers": {
         "role": "primary_portrait"
       }
+    },
+    {
+      "type": "family-of",
+      "target": "character:edward-weevil",
+      "qualifiers": {
+        "relation_kind": "son",
+        "since": "manga-chapter:802"
+      }
     }
   ]
 }

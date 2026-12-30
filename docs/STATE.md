@@ -15,7 +15,18 @@ this file is the current status + the open threads.
 > consciemment, pas à les interdire. Casser + migrer le corpus d'un
 > coup est le mode normal.
 
-**Last updated**: 2026-12-30 (âges, tailles et métiers)
+**Last updated**: 2026-12-30 (familles et Haki)
+
+## 2026-12-30 : familles et Haki
+
+- 204 personnages ont leurs liens de famille, écrits dans les deux sens, avec
+  le lien de chaque côté (père d'un côté, fille de l'autre) et le chapitre qui
+  le dit. Les 76 enfants de Big Mom sont reliés à leur mère, pas entre eux.
+- `child` et `sibling` entrent dans le vocabulaire des liens de famille, pour
+  Yamato et Kikunojo, dont la page laisse le genre ouvert.
+- 95 personnages ont leur Haki. Rien avant le chapitre 597, qui l'explique :
+  plus tôt, le mot dirait ce que l'histoire garde encore.
+- Manquent, faute de page : Sora, Titi, Colon.
 
 ## 2026-12-30 : âges, tailles et métiers
 

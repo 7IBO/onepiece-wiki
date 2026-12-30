@@ -29,6 +29,21 @@
         "source": "sbs:volume-115"
       }
     ],
+    "haki_types": [
+      {
+        "value": [
+          "conqueror"
+        ],
+        "since": "manga-chapter:1155"
+      },
+      {
+        "value": [
+          "armament",
+          "conqueror"
+        ],
+        "since": "manga-chapter:1165"
+      }
+    ],
     "gender": {
       "value": "male"
     }

@@ -97,6 +97,22 @@
       "qualifiers": {
         "role": "primary_portrait"
       }
+    },
+    {
+      "type": "family-of",
+      "target": "character:monkey-d-luffy",
+      "qualifiers": {
+        "relation_kind": "son",
+        "since": "manga-chapter:432"
+      }
+    },
+    {
+      "type": "family-of",
+      "target": "character:garp",
+      "qualifiers": {
+        "relation_kind": "father",
+        "since": "manga-chapter:432"
+      }
     }
   ]
 }

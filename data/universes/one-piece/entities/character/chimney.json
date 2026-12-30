@@ -52,6 +52,14 @@
       "qualifiers": {
         "role": "primary_portrait"
       }
+    },
+    {
+      "type": "family-of",
+      "target": "character:kokoro",
+      "qualifiers": {
+        "relation_kind": "grandmother",
+        "since": "manga-chapter:322"
+      }
     }
   ]
 }

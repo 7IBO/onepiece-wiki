@@ -44,6 +44,15 @@
         "since": "manga-chapter:978"
       }
     ],
+    "haki_types": [
+      {
+        "value": [
+          "observation",
+          "armament"
+        ],
+        "since": "manga-chapter:983"
+      }
+    ],
     "gender": {
       "value": "female"
     }
@@ -61,6 +70,14 @@
       "target": "image:portrait-ulti",
       "qualifiers": {
         "role": "primary_portrait"
+      }
+    },
+    {
+      "type": "family-of",
+      "target": "character:page-one",
+      "qualifiers": {
+        "relation_kind": "brother",
+        "since": "manga-chapter:1015"
       }
     }
   ]

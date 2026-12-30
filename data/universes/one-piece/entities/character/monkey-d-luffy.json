@@ -93,6 +93,48 @@
         "since": "manga-chapter:1"
       }
     ],
+    "haki_types": [
+      {
+        "value": [
+          "conqueror"
+        ],
+        "since": "manga-chapter:597"
+      },
+      {
+        "value": [
+          "observation",
+          "conqueror"
+        ],
+        "since": "manga-chapter:599"
+      },
+      {
+        "value": [
+          "observation",
+          "armament",
+          "conqueror"
+        ],
+        "since": "manga-chapter:637"
+      },
+      {
+        "value": [
+          "observation",
+          "advanced_observation",
+          "armament",
+          "conqueror"
+        ],
+        "since": "manga-chapter:894"
+      },
+      {
+        "value": [
+          "observation",
+          "advanced_observation",
+          "armament",
+          "conqueror",
+          "advanced_conqueror"
+        ],
+        "since": "manga-chapter:1010"
+      }
+    ],
     "gender": {
       "value": "male"
     }
@@ -142,6 +184,22 @@
       "target": "image:portrait-monkey-d-luffy",
       "qualifiers": {
         "role": "primary_portrait"
+      }
+    },
+    {
+      "type": "family-of",
+      "target": "character:dragon",
+      "qualifiers": {
+        "relation_kind": "father",
+        "since": "manga-chapter:432"
+      }
+    },
+    {
+      "type": "family-of",
+      "target": "character:garp",
+      "qualifiers": {
+        "relation_kind": "grandfather",
+        "since": "manga-chapter:432"
       }
     }
   ]

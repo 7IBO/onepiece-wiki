@@ -50,5 +50,22 @@
       "value": "male"
     }
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "family-of",
+      "target": "character:kuina",
+      "qualifiers": {
+        "relation_kind": "daughter",
+        "since": "manga-chapter:194"
+      }
+    },
+    {
+      "type": "family-of",
+      "target": "character:shimotsuki-kouzaburou",
+      "qualifiers": {
+        "relation_kind": "father",
+        "since": "manga-chapter:974"
+      }
+    }
+  ]
 }

@@ -44,6 +44,14 @@
       "qualifiers": {
         "role": "primary_portrait"
       }
+    },
+    {
+      "type": "family-of",
+      "target": "character:bjorn",
+      "qualifiers": {
+        "relation_kind": "brother",
+        "since": "manga-chapter:1144"
+      }
     }
   ]
 }

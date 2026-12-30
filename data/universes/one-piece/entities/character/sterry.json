@@ -46,5 +46,14 @@
       "value": "male"
     }
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "family-of",
+      "target": "character:sarie-nantokanette",
+      "qualifiers": {
+        "relation_kind": "spouse",
+        "since": "manga-chapter:823"
+      }
+    }
+  ]
 }

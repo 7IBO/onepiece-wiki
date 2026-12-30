@@ -136,6 +136,22 @@
       "qualifiers": {
         "role": "primary_portrait"
       }
+    },
+    {
+      "type": "family-of",
+      "target": "character:belle-mere",
+      "qualifiers": {
+        "relation_kind": "adoptive_mother",
+        "since": "manga-chapter:77"
+      }
+    },
+    {
+      "type": "family-of",
+      "target": "character:nojiko",
+      "qualifiers": {
+        "relation_kind": "sister",
+        "since": "manga-chapter:77"
+      }
     }
   ]
 }

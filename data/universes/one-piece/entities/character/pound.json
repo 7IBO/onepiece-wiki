@@ -56,6 +56,22 @@
       "qualifiers": {
         "role": "primary_portrait"
       }
+    },
+    {
+      "type": "family-of",
+      "target": "character:charlotte-chiffon",
+      "qualifiers": {
+        "relation_kind": "daughter",
+        "since": "manga-chapter:884"
+      }
+    },
+    {
+      "type": "family-of",
+      "target": "character:charlotte-lola",
+      "qualifiers": {
+        "relation_kind": "daughter",
+        "since": "manga-chapter:884"
+      }
     }
   ]
 }

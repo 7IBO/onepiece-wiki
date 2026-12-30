@@ -68,6 +68,22 @@
       "qualifiers": {
         "role": "primary_portrait"
       }
+    },
+    {
+      "type": "family-of",
+      "target": "character:nami",
+      "qualifiers": {
+        "relation_kind": "adopted_daughter",
+        "since": "manga-chapter:77"
+      }
+    },
+    {
+      "type": "family-of",
+      "target": "character:nojiko",
+      "qualifiers": {
+        "relation_kind": "adopted_daughter",
+        "since": "manga-chapter:77"
+      }
     }
   ]
 }

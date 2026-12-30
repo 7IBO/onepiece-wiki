@@ -25,5 +25,22 @@
       "value": "female"
     }
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "family-of",
+      "target": "character:portgas-d-ace",
+      "qualifiers": {
+        "relation_kind": "son",
+        "since": "manga-chapter:550"
+      }
+    },
+    {
+      "type": "family-of",
+      "target": "character:gold-roger",
+      "qualifiers": {
+        "relation_kind": "partner",
+        "since": "manga-chapter:550"
+      }
+    }
+  ]
 }

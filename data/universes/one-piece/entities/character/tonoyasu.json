@@ -77,6 +77,14 @@
       "qualifiers": {
         "role": "primary_portrait"
       }
+    },
+    {
+      "type": "family-of",
+      "target": "character:toko",
+      "qualifiers": {
+        "relation_kind": "adopted_daughter",
+        "since": "manga-chapter:942"
+      }
     }
   ]
 }

@@ -89,6 +89,14 @@
       "qualifiers": {
         "role": "primary_portrait"
       }
+    },
+    {
+      "type": "family-of",
+      "target": "character:nefertari-cobra",
+      "qualifiers": {
+        "relation_kind": "father",
+        "since": "manga-chapter:155"
+      }
     }
   ]
 }

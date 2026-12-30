@@ -85,6 +85,14 @@
         "since": "manga-chapter:578"
       }
     ],
+    "haki_types": [
+      {
+        "value": [
+          "armament"
+        ],
+        "since": "manga-chapter:690"
+      }
+    ],
     "gender": {
       "value": "male"
     }

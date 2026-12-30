@@ -56,6 +56,14 @@
         "until": "manga-chapter:1097",
         "loyalty_status": "former_member"
       }
+    },
+    {
+      "type": "family-of",
+      "target": "character:jewelry-bonney",
+      "qualifiers": {
+        "relation_kind": "daughter",
+        "since": "manga-chapter:1098"
+      }
     }
   ]
 }

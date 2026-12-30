@@ -66,6 +66,22 @@
       "qualifiers": {
         "since": "manga-chapter:500"
       }
+    },
+    {
+      "type": "family-of",
+      "target": "character:charlos",
+      "qualifiers": {
+        "relation_kind": "son",
+        "since": "manga-chapter:500"
+      }
+    },
+    {
+      "type": "family-of",
+      "target": "character:shalria",
+      "qualifiers": {
+        "relation_kind": "daughter",
+        "since": "manga-chapter:500"
+      }
     }
   ]
 }

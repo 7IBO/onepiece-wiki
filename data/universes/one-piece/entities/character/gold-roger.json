@@ -55,6 +55,15 @@
         "since": "manga-chapter:1"
       }
     ],
+    "haki_types": [
+      {
+        "value": [
+          "armament",
+          "conqueror"
+        ],
+        "since": "manga-chapter:966"
+      }
+    ],
     "gender": {
       "value": "male"
     }
@@ -73,6 +82,22 @@
       "target": "image:portrait-gold-roger",
       "qualifiers": {
         "role": "primary_portrait"
+      }
+    },
+    {
+      "type": "family-of",
+      "target": "character:portgas-d-ace",
+      "qualifiers": {
+        "relation_kind": "son",
+        "since": "manga-chapter:550"
+      }
+    },
+    {
+      "type": "family-of",
+      "target": "character:portgas-d-rouge",
+      "qualifiers": {
+        "relation_kind": "partner",
+        "since": "manga-chapter:550"
       }
     }
   ]

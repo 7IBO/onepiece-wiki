@@ -61,6 +61,14 @@
       "qualifiers": {
         "role": "primary_portrait"
       }
+    },
+    {
+      "type": "family-of",
+      "target": "character:chimney",
+      "qualifiers": {
+        "relation_kind": "granddaughter",
+        "since": "manga-chapter:322"
+      }
     }
   ]
 }

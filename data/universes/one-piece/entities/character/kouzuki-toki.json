@@ -82,6 +82,30 @@
       "qualifiers": {
         "role": "primary_portrait"
       }
+    },
+    {
+      "type": "family-of",
+      "target": "character:kouzuki-oden",
+      "qualifiers": {
+        "relation_kind": "spouse",
+        "since": "manga-chapter:920"
+      }
+    },
+    {
+      "type": "family-of",
+      "target": "character:momonosuke",
+      "qualifiers": {
+        "relation_kind": "son",
+        "since": "manga-chapter:920"
+      }
+    },
+    {
+      "type": "family-of",
+      "target": "character:kouzuki-hiyori",
+      "qualifiers": {
+        "relation_kind": "daughter",
+        "since": "manga-chapter:955"
+      }
     }
   ]
 }

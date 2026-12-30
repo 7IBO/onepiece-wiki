@@ -55,6 +55,22 @@
       "qualifiers": {
         "role": "primary_portrait"
       }
+    },
+    {
+      "type": "family-of",
+      "target": "character:rebecca",
+      "qualifiers": {
+        "relation_kind": "daughter",
+        "since": "manga-chapter:742"
+      }
+    },
+    {
+      "type": "family-of",
+      "target": "character:scarlett",
+      "qualifiers": {
+        "relation_kind": "spouse",
+        "since": "manga-chapter:742"
+      }
     }
   ]
 }

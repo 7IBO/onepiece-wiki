@@ -60,6 +60,38 @@
       "qualifiers": {
         "role": "primary_portrait"
       }
+    },
+    {
+      "type": "family-of",
+      "target": "character:tenguyama-hitetsu",
+      "qualifiers": {
+        "relation_kind": "grandfather",
+        "since": "manga-chapter:1053"
+      }
+    },
+    {
+      "type": "family-of",
+      "target": "character:kouzuki-oden",
+      "qualifiers": {
+        "relation_kind": "father",
+        "since": "manga-chapter:819"
+      }
+    },
+    {
+      "type": "family-of",
+      "target": "character:kouzuki-toki",
+      "qualifiers": {
+        "relation_kind": "mother",
+        "since": "manga-chapter:920"
+      }
+    },
+    {
+      "type": "family-of",
+      "target": "character:kouzuki-hiyori",
+      "qualifiers": {
+        "relation_kind": "sister",
+        "since": "manga-chapter:955"
+      }
     }
   ]
 }

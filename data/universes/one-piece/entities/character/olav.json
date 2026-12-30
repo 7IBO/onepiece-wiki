@@ -35,6 +35,14 @@
       "qualifiers": {
         "since": "manga-chapter:1147"
       }
+    },
+    {
+      "type": "family-of",
+      "target": "character:oimo",
+      "qualifiers": {
+        "relation_kind": "grandfather",
+        "since": "manga-chapter:1147"
+      }
     }
   ]
 }

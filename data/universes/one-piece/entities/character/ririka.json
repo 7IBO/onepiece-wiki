@@ -32,6 +32,14 @@
       "qualifiers": {
         "since": "manga-chapter:226"
       }
+    },
+    {
+      "type": "family-of",
+      "target": "character:rika",
+      "qualifiers": {
+        "relation_kind": "daughter",
+        "since": "manga-chapter:226"
+      }
     }
   ]
 }

@@ -64,6 +64,14 @@
       "qualifiers": {
         "role": "primary_portrait"
       }
+    },
+    {
+      "type": "family-of",
+      "target": "character:nefertari-vivi",
+      "qualifiers": {
+        "relation_kind": "daughter",
+        "since": "manga-chapter:155"
+      }
     }
   ]
 }

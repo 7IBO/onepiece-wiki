@@ -47,6 +47,14 @@
         "source": "databook-card:0591"
       }
     ],
+    "haki_types": [
+      {
+        "value": [
+          "armament"
+        ],
+        "since": "manga-chapter:1087"
+      }
+    ],
     "gender": {
       "value": "male"
     }

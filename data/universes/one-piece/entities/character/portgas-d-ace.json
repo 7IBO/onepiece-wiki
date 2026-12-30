@@ -55,6 +55,14 @@
         "since": "manga-chapter:157"
       }
     ],
+    "haki_types": [
+      {
+        "value": [
+          "conqueror"
+        ],
+        "since": "manga-chapter:597"
+      }
+    ],
     "gender": {
       "value": "male"
     }
@@ -108,6 +116,22 @@
         "role": "captain",
         "since": "manga-chapter:552",
         "until": "manga-chapter:552"
+      }
+    },
+    {
+      "type": "family-of",
+      "target": "character:gold-roger",
+      "qualifiers": {
+        "relation_kind": "father",
+        "since": "manga-chapter:550"
+      }
+    },
+    {
+      "type": "family-of",
+      "target": "character:portgas-d-rouge",
+      "qualifiers": {
+        "relation_kind": "mother",
+        "since": "manga-chapter:550"
       }
     }
   ]

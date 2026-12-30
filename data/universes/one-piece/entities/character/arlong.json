@@ -87,6 +87,14 @@
         "role": "captain",
         "since": "manga-chapter:69"
       }
+    },
+    {
+      "type": "family-of",
+      "target": "character:shyarly",
+      "qualifiers": {
+        "relation_kind": "half_sister",
+        "since": "manga-chapter:610"
+      }
     }
   ]
 }

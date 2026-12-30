@@ -1173,7 +1173,8 @@ and `Filler`)
 `adoptive_father`, `adoptive_mother`, `adopted_son`, `adopted_daughter`,
 `step_father`, `step_mother`, `foster_parent`, `grandfather`,
 `grandmother`, `grandson`, `granddaughter`, `uncle`, `aunt`, `nephew`,
-`niece`, `cousin`, `spouse`, `partner`, `ancestor`, `descendant`
+`niece`, `cousin`, `spouse`, `partner`, `ancestor`, `descendant`,
+`child`, `sibling` (where the work leaves the gender open)
 
 ### 5.53 `membership-statuses`
 

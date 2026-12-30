@@ -32,6 +32,14 @@
       "qualifiers": {
         "role": "primary_portrait"
       }
+    },
+    {
+      "type": "family-of",
+      "target": "character:koza",
+      "qualifiers": {
+        "relation_kind": "son",
+        "since": "manga-chapter:163"
+      }
     }
   ]
 }

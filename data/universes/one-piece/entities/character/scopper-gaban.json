@@ -24,6 +24,16 @@
         "since": "manga-chapter:966"
       }
     ],
+    "haki_types": [
+      {
+        "value": [
+          "observation",
+          "armament",
+          "conqueror"
+        ],
+        "since": "manga-chapter:1149"
+      }
+    ],
     "gender": {
       "value": "male"
     }
@@ -34,6 +44,14 @@
       "target": "image:portrait-scopper-gaban",
       "qualifiers": {
         "role": "primary_portrait"
+      }
+    },
+    {
+      "type": "family-of",
+      "target": "character:ripley",
+      "qualifiers": {
+        "relation_kind": "partner",
+        "since": "manga-chapter:1139"
       }
     }
   ]

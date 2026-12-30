@@ -72,6 +72,14 @@
       "qualifiers": {
         "role": "primary_portrait"
       }
+    },
+    {
+      "type": "family-of",
+      "target": "character:kalgara",
+      "qualifiers": {
+        "relation_kind": "ancestor",
+        "since": "manga-chapter:292"
+      }
     }
   ]
 }

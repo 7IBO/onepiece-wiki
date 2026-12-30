@@ -82,6 +82,14 @@
         "role": "captain",
         "since": "manga-chapter:600"
       }
+    },
+    {
+      "type": "family-of",
+      "target": "character:coribou",
+      "qualifiers": {
+        "relation_kind": "brother",
+        "since": "manga-chapter:600"
+      }
     }
   ]
 }

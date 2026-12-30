@@ -26,5 +26,14 @@
       "value": "female"
     }
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "family-of",
+      "target": "character:loki",
+      "qualifiers": {
+        "relation_kind": "son",
+        "since": "manga-chapter:1153"
+      }
+    }
+  ]
 }

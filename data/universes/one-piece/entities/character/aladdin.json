@@ -47,6 +47,14 @@
       "qualifiers": {
         "role": "primary_portrait"
       }
+    },
+    {
+      "type": "family-of",
+      "target": "character:charlotte-praline",
+      "qualifiers": {
+        "relation_kind": "spouse",
+        "since": "manga-chapter:830"
+      }
     }
   ]
 }

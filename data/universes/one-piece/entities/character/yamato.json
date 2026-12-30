@@ -42,7 +42,22 @@
     },
     "blood_type": {
       "value": "F"
-    }
+    },
+    "haki_types": [
+      {
+        "value": [
+          "armament"
+        ],
+        "since": "manga-chapter:985"
+      },
+      {
+        "value": [
+          "armament",
+          "conqueror"
+        ],
+        "since": "manga-chapter:1016"
+      }
+    ]
   },
   "relations": [
     {
@@ -64,6 +79,14 @@
       "target": "image:portrait-yamato",
       "qualifiers": {
         "role": "primary_portrait"
+      }
+    },
+    {
+      "type": "family-of",
+      "target": "character:kaidou",
+      "qualifiers": {
+        "relation_kind": "father",
+        "since": "manga-chapter:984"
       }
     }
   ]

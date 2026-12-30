@@ -68,6 +68,46 @@
       "qualifiers": {
         "role": "primary_portrait"
       }
+    },
+    {
+      "type": "family-of",
+      "target": "character:otohime",
+      "qualifiers": {
+        "relation_kind": "spouse",
+        "since": "manga-chapter:621"
+      }
+    },
+    {
+      "type": "family-of",
+      "target": "character:fukaboshi",
+      "qualifiers": {
+        "relation_kind": "son",
+        "since": "manga-chapter:612"
+      }
+    },
+    {
+      "type": "family-of",
+      "target": "character:ryuboshi",
+      "qualifiers": {
+        "relation_kind": "son",
+        "since": "manga-chapter:612"
+      }
+    },
+    {
+      "type": "family-of",
+      "target": "character:manboshi",
+      "qualifiers": {
+        "relation_kind": "son",
+        "since": "manga-chapter:612"
+      }
+    },
+    {
+      "type": "family-of",
+      "target": "character:shirahoshi",
+      "qualifiers": {
+        "relation_kind": "daughter",
+        "since": "manga-chapter:613"
+      }
     }
   ]
 }

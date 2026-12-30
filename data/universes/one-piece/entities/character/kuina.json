@@ -34,5 +34,14 @@
       "value": "female"
     }
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "family-of",
+      "target": "character:koushirou",
+      "qualifiers": {
+        "relation_kind": "father",
+        "since": "manga-chapter:194"
+      }
+    }
+  ]
 }

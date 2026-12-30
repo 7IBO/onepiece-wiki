@@ -61,6 +61,14 @@
       "qualifiers": {
         "since": "manga-chapter:1082"
       }
+    },
+    {
+      "type": "family-of",
+      "target": "character:tsuru",
+      "qualifiers": {
+        "relation_kind": "grandmother",
+        "since": "manga-chapter:1080"
+      }
     }
   ]
 }

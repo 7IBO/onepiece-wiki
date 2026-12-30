@@ -58,6 +58,22 @@
       "qualifiers": {
         "role": "primary_portrait"
       }
+    },
+    {
+      "type": "family-of",
+      "target": "character:figarland-shamrock",
+      "qualifiers": {
+        "relation_kind": "son",
+        "since": "manga-chapter:1137"
+      }
+    },
+    {
+      "type": "family-of",
+      "target": "character:shanks",
+      "qualifiers": {
+        "relation_kind": "son",
+        "since": "manga-chapter:1138"
+      }
     }
   ]
 }

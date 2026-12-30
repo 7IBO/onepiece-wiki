@@ -69,6 +69,21 @@
         "since": "manga-chapter:829"
       }
     ],
+    "haki_types": [
+      {
+        "value": [
+          "conqueror"
+        ],
+        "since": "manga-chapter:865"
+      },
+      {
+        "value": [
+          "armament",
+          "conqueror"
+        ],
+        "since": "manga-chapter:871"
+      }
+    ],
     "gender": {
       "value": "female"
     }
@@ -116,6 +131,614 @@
       "target": "image:portrait-big-mom",
       "qualifiers": {
         "role": "primary_portrait"
+      }
+    },
+    {
+      "type": "family-of",
+      "target": "character:charlotte-marble",
+      "qualifiers": {
+        "relation_kind": "daughter",
+        "since": "manga-chapter:894"
+      }
+    },
+    {
+      "type": "family-of",
+      "target": "character:charlotte-poire",
+      "qualifiers": {
+        "relation_kind": "daughter",
+        "since": "manga-chapter:860"
+      }
+    },
+    {
+      "type": "family-of",
+      "target": "character:charlotte-montb",
+      "qualifiers": {
+        "relation_kind": "son",
+        "since": "manga-chapter:897"
+      }
+    },
+    {
+      "type": "family-of",
+      "target": "character:charlotte-citron",
+      "qualifiers": {
+        "relation_kind": "daughter",
+        "since": "manga-chapter:861"
+      }
+    },
+    {
+      "type": "family-of",
+      "target": "character:charlotte-moscato",
+      "qualifiers": {
+        "relation_kind": "son",
+        "since": "manga-chapter:829"
+      }
+    },
+    {
+      "type": "family-of",
+      "target": "character:charlotte-custard",
+      "qualifiers": {
+        "relation_kind": "daughter",
+        "since": "manga-chapter:882"
+      }
+    },
+    {
+      "type": "family-of",
+      "target": "character:charlotte-oven",
+      "qualifiers": {
+        "relation_kind": "son",
+        "since": "manga-chapter:861"
+      }
+    },
+    {
+      "type": "family-of",
+      "target": "character:charlotte-compo",
+      "qualifiers": {
+        "relation_kind": "son",
+        "since": "manga-chapter:930"
+      }
+    },
+    {
+      "type": "family-of",
+      "target": "character:charlotte-kanten",
+      "qualifiers": {
+        "relation_kind": "son",
+        "since": "manga-chapter:869"
+      }
+    },
+    {
+      "type": "family-of",
+      "target": "character:charlotte-prim",
+      "qualifiers": {
+        "relation_kind": "daughter",
+        "since": "manga-chapter:896"
+      }
+    },
+    {
+      "type": "family-of",
+      "target": "character:charlotte-hachee",
+      "qualifiers": {
+        "relation_kind": "daughter",
+        "since": "manga-chapter:871"
+      }
+    },
+    {
+      "type": "family-of",
+      "target": "character:charlotte-laurin",
+      "qualifiers": {
+        "relation_kind": "son",
+        "since": "manga-chapter:864"
+      }
+    },
+    {
+      "type": "family-of",
+      "target": "character:charlotte-raisin",
+      "qualifiers": {
+        "relation_kind": "son",
+        "since": "manga-chapter:894"
+      }
+    },
+    {
+      "type": "family-of",
+      "target": "character:charlotte-normande",
+      "qualifiers": {
+        "relation_kind": "daughter",
+        "since": "manga-chapter:845"
+      }
+    },
+    {
+      "type": "family-of",
+      "target": "character:charlotte-mobile",
+      "qualifiers": {
+        "relation_kind": "son",
+        "since": "manga-chapter:869"
+      }
+    },
+    {
+      "type": "family-of",
+      "target": "character:charlotte-newshi",
+      "qualifiers": {
+        "relation_kind": "son",
+        "since": "manga-chapter:894"
+      }
+    },
+    {
+      "type": "family-of",
+      "target": "character:charlotte-joconde",
+      "qualifiers": {
+        "relation_kind": "daughter",
+        "since": "manga-chapter:894"
+      }
+    },
+    {
+      "type": "family-of",
+      "target": "character:charlotte-effiler",
+      "qualifiers": {
+        "relation_kind": "daughter",
+        "since": "manga-chapter:864"
+      }
+    },
+    {
+      "type": "family-of",
+      "target": "character:charlotte-brownie",
+      "qualifiers": {
+        "relation_kind": "son",
+        "since": "manga-chapter:894"
+      }
+    },
+    {
+      "type": "family-of",
+      "target": "character:charlotte-tablet",
+      "qualifiers": {
+        "relation_kind": "son",
+        "since": "manga-chapter:869"
+      }
+    },
+    {
+      "type": "family-of",
+      "target": "character:charlotte-myukuru",
+      "qualifiers": {
+        "relation_kind": "daughter",
+        "since": "manga-chapter:845"
+      }
+    },
+    {
+      "type": "family-of",
+      "target": "character:charlotte-akimeg",
+      "qualifiers": {
+        "relation_kind": "daughter",
+        "since": "manga-chapter:894"
+      }
+    },
+    {
+      "type": "family-of",
+      "target": "character:charlotte-chiffon",
+      "qualifiers": {
+        "relation_kind": "daughter",
+        "since": "manga-chapter:834"
+      }
+    },
+    {
+      "type": "family-of",
+      "target": "character:charlotte-bavarois",
+      "qualifiers": {
+        "relation_kind": "son",
+        "since": "manga-chapter:888"
+      }
+    },
+    {
+      "type": "family-of",
+      "target": "character:charlotte-opera",
+      "qualifiers": {
+        "relation_kind": "son",
+        "since": "manga-chapter:843"
+      }
+    },
+    {
+      "type": "family-of",
+      "target": "character:charlotte-dolce-and-dragee",
+      "qualifiers": {
+        "relation_kind": "son",
+        "since": "manga-chapter:845"
+      }
+    },
+    {
+      "type": "family-of",
+      "target": "character:charlotte-uiro",
+      "qualifiers": {
+        "relation_kind": "son",
+        "since": "manga-chapter:845"
+      }
+    },
+    {
+      "type": "family-of",
+      "target": "character:charlotte-fuyumeg",
+      "qualifiers": {
+        "relation_kind": "daughter",
+        "since": "manga-chapter:894"
+      }
+    },
+    {
+      "type": "family-of",
+      "target": "character:charlotte-cabaletta",
+      "qualifiers": {
+        "relation_kind": "son",
+        "since": "manga-chapter:845"
+      }
+    },
+    {
+      "type": "family-of",
+      "target": "character:charlotte-zuccotto",
+      "qualifiers": {
+        "relation_kind": "son",
+        "since": "manga-chapter:869"
+      }
+    },
+    {
+      "type": "family-of",
+      "target": "character:charlotte-nusstorte",
+      "qualifiers": {
+        "relation_kind": "son",
+        "since": "manga-chapter:882"
+      }
+    },
+    {
+      "type": "family-of",
+      "target": "character:charlotte-marnier",
+      "qualifiers": {
+        "relation_kind": "daughter",
+        "since": "manga-chapter:861"
+      }
+    },
+    {
+      "type": "family-of",
+      "target": "character:charlotte-chiboust",
+      "qualifiers": {
+        "relation_kind": "son",
+        "since": "manga-chapter:894"
+      }
+    },
+    {
+      "type": "family-of",
+      "target": "character:charlotte-melise",
+      "qualifiers": {
+        "relation_kind": "daughter",
+        "since": "manga-chapter:854"
+      }
+    },
+    {
+      "type": "family-of",
+      "target": "character:charlotte-amande",
+      "qualifiers": {
+        "relation_kind": "daughter",
+        "since": "manga-chapter:827"
+      }
+    },
+    {
+      "type": "family-of",
+      "target": "character:charlotte-dacquoise",
+      "qualifiers": {
+        "relation_kind": "son",
+        "since": "manga-chapter:854"
+      }
+    },
+    {
+      "type": "family-of",
+      "target": "character:charlotte-perospero-charlotte-perosperaw",
+      "qualifiers": {
+        "relation_kind": "son",
+        "since": "manga-chapter:834"
+      }
+    },
+    {
+      "type": "family-of",
+      "target": "character:charlotte-angel",
+      "qualifiers": {
+        "relation_kind": "daughter",
+        "since": "manga-chapter:860"
+      }
+    },
+    {
+      "type": "family-of",
+      "target": "character:charlotte-mozart",
+      "qualifiers": {
+        "relation_kind": "daughter",
+        "since": "manga-chapter:862"
+      }
+    },
+    {
+      "type": "family-of",
+      "target": "character:charlotte-nougat",
+      "qualifiers": {
+        "relation_kind": "son",
+        "since": "manga-chapter:894"
+      }
+    },
+    {
+      "type": "family-of",
+      "target": "character:charlotte-daifuku",
+      "qualifiers": {
+        "relation_kind": "son",
+        "since": "manga-chapter:861"
+      }
+    },
+    {
+      "type": "family-of",
+      "target": "character:charlotte-cinnamon",
+      "qualifiers": {
+        "relation_kind": "daughter",
+        "since": "manga-chapter:860"
+      }
+    },
+    {
+      "type": "family-of",
+      "target": "character:charlotte-saintmarc",
+      "qualifiers": {
+        "relation_kind": "son",
+        "since": "manga-chapter:864"
+      }
+    },
+    {
+      "type": "family-of",
+      "target": "character:charlotte-lola",
+      "qualifiers": {
+        "relation_kind": "daughter",
+        "since": "manga-chapter:835"
+      }
+    },
+    {
+      "type": "family-of",
+      "target": "character:charlotte-montd-or",
+      "qualifiers": {
+        "relation_kind": "son",
+        "since": "manga-chapter:843"
+      }
+    },
+    {
+      "type": "family-of",
+      "target": "character:charlotte-basans",
+      "qualifiers": {
+        "relation_kind": "son",
+        "since": "manga-chapter:862"
+      }
+    },
+    {
+      "type": "family-of",
+      "target": "character:charlotte-dosmarche",
+      "qualifiers": {
+        "relation_kind": "son",
+        "since": "manga-chapter:861"
+      }
+    },
+    {
+      "type": "family-of",
+      "target": "character:charlotte-wafers",
+      "qualifiers": {
+        "relation_kind": "daughter",
+        "since": "manga-chapter:845"
+      }
+    },
+    {
+      "type": "family-of",
+      "target": "character:charlotte-mash",
+      "qualifiers": {
+        "relation_kind": "daughter",
+        "since": "manga-chapter:865"
+      }
+    },
+    {
+      "type": "family-of",
+      "target": "character:charlotte-counter",
+      "qualifiers": {
+        "relation_kind": "son",
+        "since": "manga-chapter:845"
+      }
+    },
+    {
+      "type": "family-of",
+      "target": "character:charlotte-anglaise",
+      "qualifiers": {
+        "relation_kind": "son",
+        "since": "manga-chapter:845"
+      }
+    },
+    {
+      "type": "family-of",
+      "target": "character:charlotte-anana",
+      "qualifiers": {
+        "relation_kind": "daughter",
+        "since": "manga-chapter:845"
+      }
+    },
+    {
+      "type": "family-of",
+      "target": "character:charlotte-brulee",
+      "qualifiers": {
+        "relation_kind": "daughter",
+        "since": "manga-chapter:832"
+      }
+    },
+    {
+      "type": "family-of",
+      "target": "character:charlotte-praline",
+      "qualifiers": {
+        "relation_kind": "daughter",
+        "since": "manga-chapter:830"
+      }
+    },
+    {
+      "type": "family-of",
+      "target": "character:charlotte-flampe",
+      "qualifiers": {
+        "relation_kind": "daughter",
+        "since": "manga-chapter:891"
+      }
+    },
+    {
+      "type": "family-of",
+      "target": "character:charlotte-katakuri",
+      "qualifiers": {
+        "relation_kind": "son",
+        "since": "manga-chapter:860"
+      }
+    },
+    {
+      "type": "family-of",
+      "target": "character:charlotte-panna",
+      "qualifiers": {
+        "relation_kind": "daughter",
+        "since": "manga-chapter:897"
+      }
+    },
+    {
+      "type": "family-of",
+      "target": "character:charlotte-maple",
+      "qualifiers": {
+        "relation_kind": "daughter",
+        "since": "manga-chapter:897"
+      }
+    },
+    {
+      "type": "family-of",
+      "target": "character:charlotte-cadenza",
+      "qualifiers": {
+        "relation_kind": "son",
+        "since": "manga-chapter:845"
+      }
+    },
+    {
+      "type": "family-of",
+      "target": "character:charlotte-compote",
+      "qualifiers": {
+        "relation_kind": "daughter",
+        "since": "manga-chapter:861"
+      }
+    },
+    {
+      "type": "family-of",
+      "target": "character:charlotte-pudding",
+      "qualifiers": {
+        "relation_kind": "daughter",
+        "since": "manga-chapter:812"
+      }
+    },
+    {
+      "type": "family-of",
+      "target": "character:charlotte-de-chat",
+      "qualifiers": {
+        "relation_kind": "son",
+        "since": "manga-chapter:845"
+      }
+    },
+    {
+      "type": "family-of",
+      "target": "character:charlotte-cracker",
+      "qualifiers": {
+        "relation_kind": "son",
+        "since": "manga-chapter:835"
+      }
+    },
+    {
+      "type": "family-of",
+      "target": "character:charlotte-monder",
+      "qualifiers": {
+        "relation_kind": "daughter",
+        "since": "manga-chapter:854"
+      }
+    },
+    {
+      "type": "family-of",
+      "target": "character:charlotte-high-fat",
+      "qualifiers": {
+        "relation_kind": "son",
+        "since": "manga-chapter:862"
+      }
+    },
+    {
+      "type": "family-of",
+      "target": "character:charlotte-noisette",
+      "qualifiers": {
+        "relation_kind": "son",
+        "since": "manga-chapter:900"
+      }
+    },
+    {
+      "type": "family-of",
+      "target": "character:charlotte-galette",
+      "qualifiers": {
+        "relation_kind": "daughter",
+        "since": "manga-chapter:843"
+      }
+    },
+    {
+      "type": "family-of",
+      "target": "character:charlotte-bassquarte",
+      "qualifiers": {
+        "relation_kind": "son",
+        "since": "manga-chapter:898"
+      }
+    },
+    {
+      "type": "family-of",
+      "target": "character:charlotte-smoothie",
+      "qualifiers": {
+        "relation_kind": "daughter",
+        "since": "manga-chapter:846"
+      }
+    },
+    {
+      "type": "family-of",
+      "target": "character:charlotte-snack",
+      "qualifiers": {
+        "relation_kind": "son",
+        "since": "manga-chapter:894"
+      }
+    },
+    {
+      "type": "family-of",
+      "target": "character:charlotte-broye",
+      "qualifiers": {
+        "relation_kind": "daughter",
+        "since": "manga-chapter:864"
+      }
+    },
+    {
+      "type": "family-of",
+      "target": "character:charlotte-yuen",
+      "qualifiers": {
+        "relation_kind": "son",
+        "since": "manga-chapter:894"
+      }
+    },
+    {
+      "type": "family-of",
+      "target": "character:charlotte-nutmeg",
+      "qualifiers": {
+        "relation_kind": "daughter",
+        "since": "manga-chapter:894"
+      }
+    },
+    {
+      "type": "family-of",
+      "target": "character:charlotte-cornstarch",
+      "qualifiers": {
+        "relation_kind": "daughter",
+        "since": "manga-chapter:865"
+      }
+    },
+    {
+      "type": "family-of",
+      "target": "character:charlotte-harumeg",
+      "qualifiers": {
+        "relation_kind": "daughter",
+        "since": "manga-chapter:894"
+      }
+    },
+    {
+      "type": "family-of",
+      "target": "character:charlotte-allmeg",
+      "qualifiers": {
+        "relation_kind": "daughter",
+        "since": "manga-chapter:894"
       }
     }
   ]

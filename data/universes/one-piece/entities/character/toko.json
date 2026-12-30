@@ -54,6 +54,14 @@
       "qualifiers": {
         "role": "primary_portrait"
       }
+    },
+    {
+      "type": "family-of",
+      "target": "character:tonoyasu",
+      "qualifiers": {
+        "relation_kind": "adoptive_father",
+        "since": "manga-chapter:942"
+      }
     }
   ]
 }

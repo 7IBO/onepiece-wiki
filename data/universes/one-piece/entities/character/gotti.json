@@ -62,6 +62,14 @@
       "qualifiers": {
         "role": "primary_portrait"
       }
+    },
+    {
+      "type": "family-of",
+      "target": "character:charlotte-lola",
+      "qualifiers": {
+        "relation_kind": "spouse",
+        "since": "manga-chapter:889"
+      }
     }
   ]
 }

@@ -36,6 +36,14 @@
       "qualifiers": {
         "role": "primary_portrait"
       }
+    },
+    {
+      "type": "family-of",
+      "target": "character:scopper-gaban",
+      "qualifiers": {
+        "relation_kind": "partner",
+        "since": "manga-chapter:1139"
+      }
     }
   ]
 }

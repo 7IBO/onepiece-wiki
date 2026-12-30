@@ -67,6 +67,22 @@
       "qualifiers": {
         "role": "primary_portrait"
       }
+    },
+    {
+      "type": "family-of",
+      "target": "character:aladdin",
+      "qualifiers": {
+        "relation_kind": "spouse",
+        "since": "manga-chapter:830"
+      }
+    },
+    {
+      "type": "family-of",
+      "target": "character:big-mom",
+      "qualifiers": {
+        "relation_kind": "mother",
+        "since": "manga-chapter:830"
+      }
     }
   ]
 }

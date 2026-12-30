@@ -25,5 +25,14 @@
       "value": "female"
     }
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "family-of",
+      "target": "character:ririka",
+      "qualifiers": {
+        "relation_kind": "mother",
+        "since": "manga-chapter:226"
+      }
+    }
+  ]
 }

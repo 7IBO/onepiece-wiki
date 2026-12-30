@@ -89,6 +89,14 @@
       "qualifiers": {
         "role": "primary_portrait"
       }
+    },
+    {
+      "type": "family-of",
+      "target": "character:sai",
+      "qualifiers": {
+        "relation_kind": "spouse",
+        "since": "manga-chapter:881"
+      }
     }
   ]
 }

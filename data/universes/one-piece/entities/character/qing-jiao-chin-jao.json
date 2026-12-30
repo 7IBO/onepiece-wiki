@@ -61,6 +61,15 @@
         "since": "manga-chapter:706"
       }
     ],
+    "haki_types": [
+      {
+        "value": [
+          "armament",
+          "conqueror"
+        ],
+        "since": "manga-chapter:716"
+      }
+    ],
     "gender": {
       "value": "male"
     }
@@ -82,6 +91,22 @@
       "target": "image:portrait-qing-jiao-chin-jao",
       "qualifiers": {
         "role": "primary_portrait"
+      }
+    },
+    {
+      "type": "family-of",
+      "target": "character:sai",
+      "qualifiers": {
+        "relation_kind": "grandson",
+        "since": "manga-chapter:715"
+      }
+    },
+    {
+      "type": "family-of",
+      "target": "character:boo",
+      "qualifiers": {
+        "relation_kind": "grandson",
+        "since": "manga-chapter:715"
       }
     }
   ]
