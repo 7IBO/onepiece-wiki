@@ -1,0 +1,34 @@
+{
+  "id": "character:john-giant",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "john-giant",
+  "canonical_name_key": "character.john-giant.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.john-giant.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:226"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:226"
+      }
+    ],
+    "birthday": {
+      "value": "05-19"
+    }
+  },
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "organization:marines",
+      "qualifiers": {
+        "since": "manga-chapter:226"
+      }
+    }
+  ]
+}

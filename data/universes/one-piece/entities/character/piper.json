@@ -1,0 +1,31 @@
+{
+  "id": "character:piper",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "piper",
+  "canonical_name_key": "character.piper.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.piper.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:1130"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:1130"
+      }
+    ]
+  },
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "crew:new-giant-warrior-pirates",
+      "qualifiers": {
+        "since": "manga-chapter:1130"
+      }
+    }
+  ]
+}

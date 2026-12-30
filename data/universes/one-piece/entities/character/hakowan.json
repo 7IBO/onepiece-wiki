@@ -1,0 +1,23 @@
+{
+  "id": "character:hakowan",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "hakowan",
+  "canonical_name_key": "character.hakowan.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.hakowan.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:646"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:646"
+      }
+    ]
+  },
+  "relations": []
+}

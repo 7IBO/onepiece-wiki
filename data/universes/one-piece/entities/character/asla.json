@@ -1,0 +1,29 @@
+{
+  "id": "character:asla",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "asla",
+  "canonical_name_key": "character.asla.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.asla.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:1153"
+      }
+    ],
+    "epithet": [
+      {
+        "value_key": "character.asla.epithet.horse-of-fortune",
+        "since": "manga-chapter:1153"
+      }
+    ],
+    "status": [
+      {
+        "value": "dead",
+        "since": "manga-chapter:1153"
+      }
+    ]
+  },
+  "relations": []
+}

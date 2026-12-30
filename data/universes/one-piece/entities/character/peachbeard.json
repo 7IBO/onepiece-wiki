@@ -1,0 +1,47 @@
+{
+  "id": "character:peachbeard",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "peachbeard",
+  "canonical_name_key": "character.peachbeard.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.peachbeard.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:904"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:904"
+      }
+    ],
+    "bounty": [
+      {
+        "value": 52000000,
+        "since": "manga-chapter:904"
+      }
+    ],
+    "birthday": {
+      "value": "03-27"
+    }
+  },
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "crew:blackbeard-pirates",
+      "qualifiers": {
+        "since": "manga-chapter:904"
+      }
+    },
+    {
+      "type": "member-of",
+      "target": "crew:peachbeard-pirates",
+      "qualifiers": {
+        "since": "manga-chapter:904"
+      }
+    }
+  ]
+}

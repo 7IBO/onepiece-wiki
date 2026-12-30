@@ -1,0 +1,33 @@
+{
+  "id": "character:gyoro-nin-and-bao",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "gyoro-nin-and-bao",
+  "canonical_name_key": "character.gyoro-nin-and-bao.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.gyoro-nin-and-bao.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:486"
+      }
+    ],
+    "status": [
+      {
+        "value": "dead",
+        "since": "manga-chapter:486"
+      }
+    ]
+  },
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "crew:thriller-bark-pirates",
+      "qualifiers": {
+        "since": "manga-chapter:486",
+        "until": "manga-chapter:486",
+        "loyalty_status": "former_member"
+      }
+    }
+  ]
+}

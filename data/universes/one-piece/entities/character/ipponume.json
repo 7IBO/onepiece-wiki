@@ -1,0 +1,26 @@
+{
+  "id": "character:ipponume",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "ipponume",
+  "canonical_name_key": "character.ipponume.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.ipponume.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:630"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:630"
+      }
+    ],
+    "birthday": {
+      "value": "12-01"
+    }
+  },
+  "relations": []
+}

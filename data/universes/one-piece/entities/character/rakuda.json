@@ -1,0 +1,23 @@
+{
+  "id": "character:rakuda",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "rakuda",
+  "canonical_name_key": "character.rakuda.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.rakuda.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:929"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:929"
+      }
+    ]
+  },
+  "relations": []
+}

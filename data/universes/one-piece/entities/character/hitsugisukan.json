@@ -1,0 +1,30 @@
+{
+  "id": "character:hitsugisukan",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "hitsugisukan",
+  "canonical_name_key": "character.hitsugisukan.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.hitsugisukan.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:967"
+      }
+    ],
+    "status": [
+      {
+        "value": "unknown"
+      }
+    ]
+  },
+  "relations": [
+    {
+      "type": "resides-in",
+      "target": "location:zou",
+      "qualifiers": {
+        "since": "manga-chapter:967"
+      }
+    }
+  ]
+}

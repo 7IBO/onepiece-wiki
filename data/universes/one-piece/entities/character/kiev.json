@@ -1,0 +1,40 @@
+{
+  "id": "character:kiev",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "kiev",
+  "canonical_name_key": "character.kiev.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.kiev.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:657"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:657"
+      }
+    ]
+  },
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "organization:galley-la-company",
+      "qualifiers": {
+        "since": "manga-chapter:657"
+      }
+    },
+    {
+      "type": "member-of",
+      "target": "organization:franky-family",
+      "qualifiers": {
+        "since": "manga-chapter:657",
+        "until": "manga-chapter:657",
+        "loyalty_status": "former_member"
+      }
+    }
+  ]
+}

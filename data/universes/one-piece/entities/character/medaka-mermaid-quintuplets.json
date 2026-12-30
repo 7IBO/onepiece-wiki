@@ -1,0 +1,23 @@
+{
+  "id": "character:medaka-mermaid-quintuplets",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "medaka-mermaid-quintuplets",
+  "canonical_name_key": "character.medaka-mermaid-quintuplets.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.medaka-mermaid-quintuplets.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:608"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:608"
+      }
+    ]
+  },
+  "relations": []
+}

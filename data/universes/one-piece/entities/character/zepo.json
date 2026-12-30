@@ -1,0 +1,33 @@
+{
+  "id": "character:zepo",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "zepo",
+  "canonical_name_key": "character.zepo.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.zepo.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:850"
+      }
+    ],
+    "status": [
+      {
+        "value": "dead",
+        "since": "manga-chapter:850"
+      }
+    ]
+  },
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "crew:nox-pirates",
+      "qualifiers": {
+        "since": "manga-chapter:850",
+        "until": "manga-chapter:850",
+        "loyalty_status": "former_member"
+      }
+    }
+  ]
+}
