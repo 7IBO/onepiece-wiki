@@ -36,5 +36,13 @@
       "value": "S"
     }
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "wields-weapon",
+      "target": "weapon:heat-javelin",
+      "qualifiers": {
+        "since": "manga-chapter:440"
+      }
+    }
+  ]
 }

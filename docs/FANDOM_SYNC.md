@@ -88,6 +88,8 @@ characters: read the chapter in the copy, add their names, run without
 - **A name given only by a book** waits for the last chapter it covers: Blue
   226, Yellow 440, Green 594, Blue Deep 646, an SBS the end of its volume, a
   Vivre Card 1024 (the last set the copy lists, September 2021).
+- **A ship and a weapon follow the same rules**, and their link to a crew or
+  a wielder starts once both pages are open. Former owners are left out.
 - **Left out for now**: occupations (the box mixes covers, past and
   present jobs), ended memberships, and which chapters a character appears in. A chapter's
   list names people behind a mask, so it waits for its own review.

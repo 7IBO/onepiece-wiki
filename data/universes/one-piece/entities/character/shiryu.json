@@ -58,6 +58,13 @@
       "qualifiers": {
         "since": "manga-chapter:925"
       }
+    },
+    {
+      "type": "wields-weapon",
+      "target": "weapon:raiu",
+      "qualifiers": {
+        "since": "manga-chapter:542"
+      }
     }
   ]
 }

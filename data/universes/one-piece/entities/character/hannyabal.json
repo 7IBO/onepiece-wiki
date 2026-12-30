@@ -31,5 +31,13 @@
       "value": "S"
     }
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "wields-weapon",
+      "target": "weapon:kessui",
+      "qualifiers": {
+        "since": "manga-chapter:541"
+      }
+    }
+  ]
 }

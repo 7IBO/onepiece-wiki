@@ -9,12 +9,12 @@
       {
         "value_key": "weapon.hassaikai.name.common",
         "name_type": "common",
-        "since": "manga-chapter:824"
+        "since": "manga-chapter:1015"
       },
       {
         "value_key": "weapon.hassaikai.name.literal-meaning",
         "name_type": "literal_meaning",
-        "since": "manga-chapter:824"
+        "since": "manga-chapter:1015"
       }
     ],
     "weapon_type": {

@@ -70,6 +70,14 @@
       "qualifiers": {
         "since": "manga-chapter:517"
       }
+    },
+    {
+      "type": "member-of",
+      "target": "crew:kuja-pirates",
+      "qualifiers": {
+        "role": "captain",
+        "since": "manga-chapter:516"
+      }
     }
   ]
 }

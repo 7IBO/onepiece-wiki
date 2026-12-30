@@ -31,5 +31,13 @@
       "value": "XF"
     }
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "crew:usopp-pirates",
+      "qualifiers": {
+        "since": "manga-chapter:23"
+      }
+    }
+  ]
 }

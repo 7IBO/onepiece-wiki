@@ -9,12 +9,12 @@
       {
         "value_key": "weapon.gram.name.common",
         "name_type": "common",
-        "since": "manga-chapter:907"
+        "since": "manga-chapter:1183"
       },
       {
         "value_key": "weapon.gram.name.literal-meaning",
         "name_type": "literal_meaning",
-        "since": "manga-chapter:907"
+        "since": "manga-chapter:1183"
       }
     ],
     "weapon_type": {

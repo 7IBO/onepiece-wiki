@@ -1,0 +1,17 @@
+{
+  "id": "crew:usopp-pirates",
+  "type": "crew",
+  "schema_version": 1,
+  "slug": "usopp-pirates",
+  "canonical_name_key": "crew.usopp-pirates.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "crew.usopp-pirates.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:23"
+      }
+    ]
+  },
+  "relations": []
+}

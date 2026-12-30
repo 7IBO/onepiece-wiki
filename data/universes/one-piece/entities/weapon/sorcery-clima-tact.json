@@ -9,12 +9,12 @@
       {
         "value_key": "weapon.sorcery-clima-tact.name.common",
         "name_type": "common",
-        "since": "manga-chapter:598"
+        "since": "manga-chapter:636"
       },
       {
         "value_key": "weapon.sorcery-clima-tact.name.literal-meaning",
         "name_type": "literal_meaning",
-        "since": "manga-chapter:598"
+        "since": "manga-chapter:636"
       }
     ],
     "weapon_type": {

@@ -66,6 +66,20 @@
       "qualifiers": {
         "since": "manga-chapter:1056"
       }
+    },
+    {
+      "type": "wields-weapon",
+      "target": "weapon:kogatana",
+      "qualifiers": {
+        "since": "manga-chapter:51"
+      }
+    },
+    {
+      "type": "wields-weapon",
+      "target": "weapon:yoru",
+      "qualifiers": {
+        "since": "manga-chapter:51"
+      }
     }
   ]
 }

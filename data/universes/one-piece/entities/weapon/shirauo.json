@@ -9,12 +9,12 @@
       {
         "value_key": "weapon.shirauo.name.common",
         "name_type": "common",
-        "since": "manga-chapter:827"
+        "since": "manga-chapter:846"
       },
       {
         "value_key": "weapon.shirauo.name.literal-meaning",
         "name_type": "literal_meaning",
-        "since": "manga-chapter:827"
+        "since": "manga-chapter:846"
       }
     ],
     "weapon_type": {

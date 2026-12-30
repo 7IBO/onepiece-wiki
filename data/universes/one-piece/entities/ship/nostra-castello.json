@@ -9,12 +9,20 @@
       {
         "value_key": "ship.nostra-castello.name.common",
         "name_type": "common",
-        "since": "manga-chapter:581"
+        "since": "manga-chapter:882"
       }
     ],
     "ship_type": {
       "value": "unknown"
     }
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "crewed-by",
+      "target": "crew:fire-tank-pirates",
+      "qualifiers": {
+        "since": "manga-chapter:882"
+      }
+    }
+  ]
 }

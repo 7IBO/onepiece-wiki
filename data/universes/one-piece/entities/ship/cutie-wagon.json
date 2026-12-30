@@ -9,12 +9,20 @@
       {
         "value_key": "ship.cutie-wagon.name.common",
         "name_type": "common",
-        "since": "manga-chapter:306"
+        "since": "manga-chapter:307"
       }
     ],
     "ship_type": {
       "value": "unknown"
     }
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "crewed-by",
+      "target": "crew:foxy-pirates",
+      "qualifiers": {
+        "since": "manga-chapter:307"
+      }
+    }
+  ]
 }

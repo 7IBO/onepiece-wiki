@@ -9,12 +9,12 @@
       {
         "value_key": "weapon.kabuto.name.common",
         "name_type": "common",
-        "since": "manga-chapter:390"
+        "since": "manga-chapter:413"
       },
       {
         "value_key": "weapon.kabuto.name.literal-meaning",
         "name_type": "literal_meaning",
-        "since": "manga-chapter:390"
+        "since": "manga-chapter:413"
       }
     ],
     "weapon_type": {

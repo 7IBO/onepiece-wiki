@@ -43,5 +43,13 @@
       "value": "F"
     }
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "wields-weapon",
+      "target": "weapon:kiribachi",
+      "qualifiers": {
+        "since": "manga-chapter:92"
+      }
+    }
+  ]
 }

@@ -15,7 +15,18 @@ this file is the current status + the open threads.
 > consciemment, pas à les interdire. Casser + migrer le corpus d'un
 > coup est le mode normal.
 
-**Last updated**: 2026-12-30 (pages qui s'ouvraient trop tôt)
+**Last updated**: 2026-12-30 (navires et armes reliés)
+
+## 2026-12-30 : les navires et les armes reliés
+
+- Chaque navire dont l'équipage est connu mène à cet équipage, et chaque arme
+  à son porteur (`crewed-by`, `wields-weapon`) : aucun lien n'existait.
+- Les navires et les armes ouverts à leur premier dessin attendent leur nom :
+  les armes du trône vide aux chapitres 1181 à 1189, au lieu du 907.
+- 13 pages manquaient : Kuja, Grande Flotte, Puffing Tom, Rocketman, Dials…
+- Sans lien, faute d'une date sûre ou d'un porteur unique : les anciens
+  porteurs, Ame no Habakiri, la hache de Brogy, l'épée de Rocks.
+- « Shooter », un engin de Skypiea, n'est nommé dans aucun résumé : laissé.
 
 ## 2026-12-30 : des pages qui s'ouvraient trop tôt
 

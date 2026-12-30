@@ -43,6 +43,13 @@
       "qualifiers": {
         "since": "manga-chapter:98"
       }
+    },
+    {
+      "type": "wields-weapon",
+      "target": "weapon:shigure",
+      "qualifiers": {
+        "since": "manga-chapter:98"
+      }
     }
   ]
 }

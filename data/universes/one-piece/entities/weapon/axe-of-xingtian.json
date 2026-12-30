@@ -9,12 +9,12 @@
       {
         "value_key": "weapon.axe-of-xingtian.name.common",
         "name_type": "common",
-        "since": "manga-chapter:907"
+        "since": "manga-chapter:1189"
       },
       {
         "value_key": "weapon.axe-of-xingtian.name.literal-meaning",
         "name_type": "literal_meaning",
-        "since": "manga-chapter:907"
+        "since": "manga-chapter:1189"
       }
     ],
     "weapon_type": {

@@ -1,0 +1,20 @@
+{
+  "id": "weapon:bubbly-coral",
+  "type": "weapon",
+  "schema_version": 1,
+  "slug": "bubbly-coral",
+  "canonical_name_key": "weapon.bubbly-coral.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "weapon.bubbly-coral.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:620"
+      }
+    ],
+    "weapon_type": {
+      "value": "unknown"
+    }
+  },
+  "relations": []
+}

@@ -44,6 +44,20 @@
       "qualifiers": {
         "since": "manga-chapter:45"
       }
+    },
+    {
+      "type": "wields-weapon",
+      "target": "weapon:daisenso",
+      "qualifiers": {
+        "since": "manga-chapter:64"
+      }
+    },
+    {
+      "type": "wields-weapon",
+      "target": "weapon:mh5",
+      "qualifiers": {
+        "since": "manga-chapter:62"
+      }
     }
   ]
 }

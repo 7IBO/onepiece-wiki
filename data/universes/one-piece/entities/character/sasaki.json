@@ -51,6 +51,13 @@
       "qualifiers": {
         "since": "manga-chapter:978"
       }
+    },
+    {
+      "type": "wields-weapon",
+      "target": "weapon:karakuri-rasento",
+      "qualifiers": {
+        "since": "manga-chapter:1019"
+      }
     }
   ]
 }

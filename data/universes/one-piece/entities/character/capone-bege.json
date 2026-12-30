@@ -58,6 +58,13 @@
       "qualifiers": {
         "since": "manga-chapter:812"
       }
+    },
+    {
+      "type": "wields-weapon",
+      "target": "weapon:kx-launcher",
+      "qualifiers": {
+        "since": "manga-chapter:859"
+      }
     }
   ]
 }

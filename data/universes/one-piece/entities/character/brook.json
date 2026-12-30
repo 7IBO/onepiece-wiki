@@ -80,6 +80,13 @@
       "qualifiers": {
         "since": "manga-chapter:443"
       }
+    },
+    {
+      "type": "wields-weapon",
+      "target": "weapon:soul-solid",
+      "qualifiers": {
+        "since": "manga-chapter:643"
+      }
     }
   ]
 }

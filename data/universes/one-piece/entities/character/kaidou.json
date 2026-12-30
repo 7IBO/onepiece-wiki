@@ -74,6 +74,13 @@
         "since": "manga-chapter:456",
         "until": "manga-chapter:1053"
       }
+    },
+    {
+      "type": "wields-weapon",
+      "target": "weapon:hassaikai",
+      "qualifiers": {
+        "since": "manga-chapter:1015"
+      }
     }
   ]
 }

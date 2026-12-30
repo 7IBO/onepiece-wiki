@@ -53,6 +53,13 @@
       "qualifiers": {
         "since": "manga-chapter:498"
       }
+    },
+    {
+      "type": "wields-weapon",
+      "target": "weapon:punishers",
+      "qualifiers": {
+        "since": "manga-chapter:1001"
+      }
     }
   ]
 }

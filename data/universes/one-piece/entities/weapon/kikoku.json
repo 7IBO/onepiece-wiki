@@ -9,12 +9,12 @@
       {
         "value_key": "weapon.kikoku.name.common",
         "name_type": "common",
-        "since": "manga-chapter:498"
+        "since": "manga-chapter:711"
       },
       {
         "value_key": "weapon.kikoku.name.literal-meaning",
         "name_type": "literal_meaning",
-        "since": "manga-chapter:498"
+        "since": "manga-chapter:711"
       }
     ],
     "weapon_type": {

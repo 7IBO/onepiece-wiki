@@ -9,12 +9,20 @@
       {
         "value_key": "ship.mammoth.name.common",
         "name_type": "common",
-        "since": "manga-chapter:801"
+        "since": "manga-chapter:808"
       }
     ],
     "ship_type": {
       "value": "unknown"
     }
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "crewed-by",
+      "target": "crew:beasts-pirates",
+      "qualifiers": {
+        "since": "manga-chapter:808"
+      }
+    }
+  ]
 }

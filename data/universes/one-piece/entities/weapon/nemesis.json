@@ -9,12 +9,12 @@
       {
         "value_key": "weapon.nemesis.name.common",
         "name_type": "common",
-        "since": "manga-chapter:907"
+        "since": "manga-chapter:1181"
       },
       {
         "value_key": "weapon.nemesis.name.literal-meaning",
         "name_type": "literal_meaning",
-        "since": "manga-chapter:907"
+        "since": "manga-chapter:1181"
       }
     ],
     "weapon_type": {

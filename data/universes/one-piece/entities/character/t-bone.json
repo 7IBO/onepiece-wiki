@@ -48,6 +48,13 @@
       "qualifiers": {
         "since": "manga-chapter:366"
       }
+    },
+    {
+      "type": "wields-weapon",
+      "target": "weapon:bamboo",
+      "qualifiers": {
+        "since": "manga-chapter:366"
+      }
     }
   ]
 }

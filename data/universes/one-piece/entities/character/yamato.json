@@ -51,6 +51,13 @@
       "qualifiers": {
         "since": "manga-chapter:1020"
       }
+    },
+    {
+      "type": "wields-weapon",
+      "target": "weapon:takeru",
+      "qualifiers": {
+        "since": "manga-chapter:1025"
+      }
     }
   ]
 }

@@ -65,6 +65,13 @@
       "qualifiers": {
         "since": "manga-chapter:704"
       }
+    },
+    {
+      "type": "wields-weapon",
+      "target": "weapon:durandal",
+      "qualifiers": {
+        "since": "manga-chapter:708"
+      }
     }
   ]
 }

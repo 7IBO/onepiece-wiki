@@ -9,12 +9,20 @@
       {
         "value_key": "ship.red-force.name.common",
         "name_type": "common",
-        "since": "manga-chapter:434"
+        "since": "manga-chapter:440"
       }
     ],
     "ship_type": {
       "value": "unknown"
     }
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "crewed-by",
+      "target": "crew:red-hair-pirates",
+      "qualifiers": {
+        "since": "manga-chapter:440"
+      }
+    }
+  ]
 }

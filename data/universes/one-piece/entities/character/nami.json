@@ -58,6 +58,27 @@
         "role": "navigator",
         "since": "manga-chapter:95"
       }
+    },
+    {
+      "type": "wields-weapon",
+      "target": "weapon:clima-tact",
+      "qualifiers": {
+        "since": "manga-chapter:190"
+      }
+    },
+    {
+      "type": "wields-weapon",
+      "target": "weapon:perfect-clima-tact",
+      "qualifiers": {
+        "since": "manga-chapter:381"
+      }
+    },
+    {
+      "type": "wields-weapon",
+      "target": "weapon:sorcery-clima-tact",
+      "qualifiers": {
+        "since": "manga-chapter:636"
+      }
     }
   ]
 }

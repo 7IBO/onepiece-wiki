@@ -9,12 +9,20 @@
       {
         "value_key": "ship.numabou.name.common",
         "name_type": "common",
-        "since": "manga-chapter:604"
+        "since": "manga-chapter:1024"
       }
     ],
     "ship_type": {
       "value": "unknown"
     }
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "crewed-by",
+      "target": "crew:caribou-pirates",
+      "qualifiers": {
+        "since": "manga-chapter:1024"
+      }
+    }
+  ]
 }

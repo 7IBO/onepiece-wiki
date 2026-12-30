@@ -9,12 +9,12 @@
       {
         "value_key": "weapon.same-kiri-bocho.name.common",
         "name_type": "common",
-        "since": "manga-chapter:717"
+        "since": "manga-chapter:751"
       },
       {
         "value_key": "weapon.same-kiri-bocho.name.literal-meaning",
         "name_type": "literal_meaning",
-        "since": "manga-chapter:717"
+        "since": "manga-chapter:751"
       }
     ],
     "weapon_type": {

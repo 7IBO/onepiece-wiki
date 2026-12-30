@@ -47,6 +47,13 @@
       "qualifiers": {
         "since": "manga-chapter:827"
       }
+    },
+    {
+      "type": "wields-weapon",
+      "target": "weapon:shirauo",
+      "qualifiers": {
+        "since": "manga-chapter:846"
+      }
     }
   ]
 }

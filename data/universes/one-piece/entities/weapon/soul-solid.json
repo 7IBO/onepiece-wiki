@@ -9,12 +9,12 @@
       {
         "value_key": "weapon.soul-solid.name.common",
         "name_type": "common",
-        "since": "manga-chapter:442"
+        "since": "manga-chapter:643"
       },
       {
         "value_key": "weapon.soul-solid.name.literal-meaning",
         "name_type": "literal_meaning",
-        "since": "manga-chapter:442"
+        "since": "manga-chapter:643"
       }
     ],
     "weapon_type": {

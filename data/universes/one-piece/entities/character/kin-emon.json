@@ -68,6 +68,13 @@
         "since": "manga-chapter:932",
         "role": "leader"
       }
+    },
+    {
+      "type": "wields-weapon",
+      "target": "weapon:sukesan-and-kakusan",
+      "qualifiers": {
+        "since": "manga-chapter:664"
+      }
     }
   ]
 }

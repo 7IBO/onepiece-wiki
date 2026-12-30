@@ -9,12 +9,20 @@
       {
         "value_key": "ship.taru-tiger.name.common",
         "name_type": "common",
-        "since": "manga-chapter:306"
+        "since": "manga-chapter:308"
       }
     ],
     "ship_type": {
       "value": "unknown"
     }
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "crewed-by",
+      "target": "crew:straw-hat-pirates",
+      "qualifiers": {
+        "since": "manga-chapter:308"
+      }
+    }
+  ]
 }

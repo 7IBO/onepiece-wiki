@@ -19,5 +19,13 @@
       }
     ]
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "crew:niho-navy",
+      "qualifiers": {
+        "since": "manga-chapter:879"
+      }
+    }
+  ]
 }

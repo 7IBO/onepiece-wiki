@@ -70,6 +70,13 @@
       "qualifiers": {
         "since": "manga-chapter:838"
       }
+    },
+    {
+      "type": "wields-weapon",
+      "target": "weapon:pretzel",
+      "qualifiers": {
+        "since": "manga-chapter:836"
+      }
     }
   ]
 }

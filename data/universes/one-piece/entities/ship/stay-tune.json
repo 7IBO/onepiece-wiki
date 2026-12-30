@@ -9,12 +9,20 @@
       {
         "value_key": "ship.stay-tune.name.common",
         "name_type": "common",
-        "since": "manga-chapter:581"
+        "since": "manga-chapter:1024"
       }
     ],
     "ship_type": {
       "value": "unknown"
     }
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "crewed-by",
+      "target": "crew:on-air-pirates",
+      "qualifiers": {
+        "since": "manga-chapter:1024"
+      }
+    }
+  ]
 }

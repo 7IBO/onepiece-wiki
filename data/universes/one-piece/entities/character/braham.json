@@ -38,6 +38,13 @@
       "qualifiers": {
         "since": "manga-chapter:648"
       }
+    },
+    {
+      "type": "wields-weapon",
+      "target": "weapon:flash-gun",
+      "qualifiers": {
+        "since": "manga-chapter:440"
+      }
     }
   ]
 }

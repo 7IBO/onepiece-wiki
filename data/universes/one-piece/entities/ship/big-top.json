@@ -9,12 +9,20 @@
       {
         "value_key": "ship.big-top.name.common",
         "name_type": "common",
-        "since": "manga-chapter:8"
+        "since": "manga-chapter:440"
       }
     ],
     "ship_type": {
       "value": "unknown"
     }
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "crewed-by",
+      "target": "crew:buggy-pirates",
+      "qualifiers": {
+        "since": "manga-chapter:440"
+      }
+    }
+  ]
 }

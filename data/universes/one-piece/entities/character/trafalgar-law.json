@@ -83,6 +83,13 @@
         "until": "manga-chapter:801",
         "departure_reason": "revoked"
       }
+    },
+    {
+      "type": "wields-weapon",
+      "target": "weapon:kikoku",
+      "qualifiers": {
+        "since": "manga-chapter:711"
+      }
     }
   ]
 }

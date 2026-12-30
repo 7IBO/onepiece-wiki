@@ -1,0 +1,17 @@
+{
+  "id": "crew:niho-navy",
+  "type": "crew",
+  "schema_version": 1,
+  "slug": "niho-navy",
+  "canonical_name_key": "crew.niho-navy.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "crew.niho-navy.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:771"
+      }
+    ]
+  },
+  "relations": []
+}

@@ -37,5 +37,13 @@
       "value": "F"
     }
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "wields-weapon",
+      "target": "weapon:kirisame",
+      "qualifiers": {
+        "since": "manga-chapter:638"
+      }
+    }
+  ]
 }

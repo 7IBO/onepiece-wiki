@@ -1,0 +1,20 @@
+{
+  "id": "weapon:mother-flame",
+  "type": "weapon",
+  "schema_version": 1,
+  "slug": "mother-flame",
+  "canonical_name_key": "weapon.mother-flame.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "weapon.mother-flame.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:1086"
+      }
+    ],
+    "weapon_type": {
+      "value": "unknown"
+    }
+  },
+  "relations": []
+}

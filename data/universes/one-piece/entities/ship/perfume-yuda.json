@@ -16,5 +16,13 @@
       "value": "unknown"
     }
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "crewed-by",
+      "target": "crew:kuja-pirates",
+      "qualifiers": {
+        "since": "manga-chapter:522"
+      }
+    }
+  ]
 }

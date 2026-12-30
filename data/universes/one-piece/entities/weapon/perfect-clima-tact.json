@@ -9,12 +9,12 @@
       {
         "value_key": "weapon.perfect-clima-tact.name.common",
         "name_type": "common",
-        "since": "manga-chapter:368"
+        "since": "manga-chapter:381"
       },
       {
         "value_key": "weapon.perfect-clima-tact.name.literal-meaning",
         "name_type": "literal_meaning",
-        "since": "manga-chapter:368"
+        "since": "manga-chapter:381"
       }
     ],
     "weapon_type": {

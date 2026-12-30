@@ -9,12 +9,20 @@
       {
         "value_key": "ship.cooking-george.name.common",
         "name_type": "common",
-        "since": "manga-chapter:56"
+        "since": "manga-chapter:440"
       }
     ],
     "ship_type": {
       "value": "unknown"
     }
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "crewed-by",
+      "target": "crew:cook-pirates",
+      "qualifiers": {
+        "since": "manga-chapter:440"
+      }
+    }
+  ]
 }

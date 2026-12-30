@@ -8,8 +8,7 @@
     "name": [
       {
         "value_key": "ship.gorilla-puncher-18.name.common",
-        "name_type": "common",
-        "since": "manga-chapter:6"
+        "name_type": "common"
       }
     ],
     "ship_type": {

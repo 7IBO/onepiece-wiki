@@ -83,6 +83,13 @@
       "qualifiers": {
         "since": "manga-chapter:974"
       }
+    },
+    {
+      "type": "wields-weapon",
+      "target": "weapon:tsuji-shibai",
+      "qualifiers": {
+        "since": "manga-chapter:1024"
+      }
     }
   ]
 }

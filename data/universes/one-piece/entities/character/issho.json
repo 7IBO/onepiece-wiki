@@ -50,6 +50,13 @@
       "qualifiers": {
         "since": "manga-chapter:705"
       }
+    },
+    {
+      "type": "wields-weapon",
+      "target": "weapon:yakuza-kasen",
+      "qualifiers": {
+        "since": "manga-chapter:1110"
+      }
     }
   ]
 }

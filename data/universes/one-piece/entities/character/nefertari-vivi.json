@@ -53,6 +53,13 @@
         "until": "manga-chapter:163",
         "loyalty_status": "former_member"
       }
+    },
+    {
+      "type": "wields-weapon",
+      "target": "weapon:peacock-slashers",
+      "qualifiers": {
+        "since": "manga-chapter:110"
+      }
     }
   ]
 }

@@ -53,6 +53,13 @@
       "qualifiers": {
         "since": "manga-chapter:1138"
       }
+    },
+    {
+      "type": "wields-weapon",
+      "target": "weapon:gryphon",
+      "qualifiers": {
+        "since": "manga-chapter:879"
+      }
     }
   ]
 }
