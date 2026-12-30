@@ -94,6 +94,111 @@
       "qualifiers": {
         "since": "manga-chapter:1024"
       }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:1-000-000-v",
+      "qualifiers": {
+        "since": "manga-chapter:264"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:vari",
+      "qualifiers": {
+        "since": "manga-chapter:264"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:sango",
+      "qualifiers": {
+        "since": "manga-chapter:272"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:el-thor",
+      "qualifiers": {
+        "since": "manga-chapter:273"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:20-000-000-v",
+      "qualifiers": {
+        "since": "manga-chapter:274"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:kari",
+      "qualifiers": {
+        "since": "manga-chapter:275"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:30-000-000-v-hino",
+      "qualifiers": {
+        "since": "manga-chapter:276"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:kiten",
+      "qualifiers": {
+        "since": "manga-chapter:276"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:100-000-000-v",
+      "qualifiers": {
+        "since": "manga-chapter:279"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:grom-puddling",
+      "qualifiers": {
+        "since": "manga-chapter:280"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:max-200-000-000-v",
+      "qualifiers": {
+        "since": "manga-chapter:280"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:deathpiea",
+      "qualifiers": {
+        "since": "manga-chapter:281"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:mamaragan",
+      "qualifiers": {
+        "since": "manga-chapter:285"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:raigo",
+      "qualifiers": {
+        "since": "manga-chapter:294"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:200-000-000-v-amaru",
+      "qualifiers": {
+        "since": "manga-chapter:298"
+      }
     }
   ]
 }

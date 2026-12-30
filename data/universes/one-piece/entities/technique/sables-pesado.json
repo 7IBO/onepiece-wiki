@@ -1,0 +1,33 @@
+{
+  "id": "technique:sables-pesado",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "sables-pesado",
+  "canonical_name_key": "technique.sables-pesado.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.sables-pesado.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:209"
+      },
+      {
+        "value_key": "technique.sables-pesado.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:209"
+      }
+    ],
+    "technique_type": {
+      "value": "devil_fruit_based"
+    }
+  },
+  "relations": [
+    {
+      "type": "enabled-by-fruit",
+      "target": "devil-fruit:suna-suna-no-mi",
+      "qualifiers": {
+        "since": "manga-chapter:209"
+      }
+    }
+  ]
+}

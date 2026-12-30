@@ -1,0 +1,33 @@
+{
+  "id": "technique:tekkai-kibasen",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "tekkai-kibasen",
+  "canonical_name_key": "technique.tekkai-kibasen.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.tekkai-kibasen.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:1018"
+      },
+      {
+        "value_key": "technique.tekkai-kibasen.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:1018"
+      }
+    ],
+    "technique_type": {
+      "value": "hand_to_hand"
+    }
+  },
+  "relations": [
+    {
+      "type": "enabled-by-fruit",
+      "target": "devil-fruit:neko-neko-no-mi-model-saber-tiger",
+      "qualifiers": {
+        "since": "manga-chapter:1018"
+      }
+    }
+  ]
+}

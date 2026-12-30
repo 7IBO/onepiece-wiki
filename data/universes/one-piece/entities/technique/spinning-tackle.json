@@ -1,0 +1,20 @@
+{
+  "id": "technique:spinning-tackle",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "spinning-tackle",
+  "canonical_name_key": "technique.spinning-tackle.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.spinning-tackle.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:310"
+      }
+    ],
+    "technique_type": {
+      "value": "signature"
+    }
+  },
+  "relations": []
+}

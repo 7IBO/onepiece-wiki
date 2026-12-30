@@ -1,0 +1,33 @@
+{
+  "id": "technique:sekai-ichi-henna-kao",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "sekai-ichi-henna-kao",
+  "canonical_name_key": "technique.sekai-ichi-henna-kao.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.sekai-ichi-henna-kao.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:187"
+      },
+      {
+        "value_key": "technique.sekai-ichi-henna-kao.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:187"
+      }
+    ],
+    "technique_type": {
+      "value": "devil_fruit_based"
+    }
+  },
+  "relations": [
+    {
+      "type": "enabled-by-fruit",
+      "target": "devil-fruit:mane-mane-no-mi",
+      "qualifiers": {
+        "since": "manga-chapter:187"
+      }
+    }
+  ]
+}

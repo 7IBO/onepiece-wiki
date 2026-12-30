@@ -1,0 +1,25 @@
+{
+  "id": "technique:keri-pointe",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "keri-pointe",
+  "canonical_name_key": "technique.keri-pointe.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.keri-pointe.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:188"
+      },
+      {
+        "value_key": "technique.keri-pointe.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:188"
+      }
+    ],
+    "technique_type": {
+      "value": "hand_to_hand"
+    }
+  },
+  "relations": []
+}

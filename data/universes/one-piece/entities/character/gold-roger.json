@@ -123,6 +123,27 @@
       "qualifiers": {
         "since": "manga-chapter:96"
       }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:kamusari",
+      "qualifiers": {
+        "since": "manga-chapter:966"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:aramitama",
+      "qualifiers": {
+        "since": "manga-chapter:1156"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:hi-no-kagutsuchi-no-eisu",
+      "qualifiers": {
+        "since": "manga-chapter:1165"
+      }
     }
   ]
 }

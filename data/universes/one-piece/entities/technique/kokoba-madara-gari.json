@@ -1,0 +1,20 @@
+{
+  "id": "technique:kokoba-madara-gari",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "kokoba-madara-gari",
+  "canonical_name_key": "technique.kokoba-madara-gari.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.kokoba-madara-gari.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:1110"
+      }
+    ],
+    "technique_type": {
+      "value": "swordsmanship"
+    }
+  },
+  "relations": []
+}

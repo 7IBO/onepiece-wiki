@@ -1,0 +1,20 @@
+{
+  "id": "technique:party-table-kick-course",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "party-table-kick-course",
+  "canonical_name_key": "technique.party-table-kick-course.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.party-table-kick-course.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:330"
+      }
+    ],
+    "technique_type": {
+      "value": "hand_to_hand"
+    }
+  },
+  "relations": []
+}

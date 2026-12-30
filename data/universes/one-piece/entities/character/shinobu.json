@@ -68,6 +68,27 @@
       "qualifiers": {
         "since": "manga-chapter:924"
       }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:ninpo-odako",
+      "qualifiers": {
+        "since": "manga-chapter:926"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:ninpo-kintama-tsubushi",
+      "qualifiers": {
+        "since": "manga-chapter:933"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:sexy-ninpo-kare-san-sui",
+      "qualifiers": {
+        "since": "manga-chapter:933"
+      }
     }
   ]
 }

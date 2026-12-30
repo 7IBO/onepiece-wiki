@@ -75,6 +75,20 @@
       "qualifiers": {
         "since": "manga-chapter:717"
       }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:chiyupopo",
+      "qualifiers": {
+        "since": "manga-chapter:787"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:kenpopo",
+      "qualifiers": {
+        "since": "manga-chapter:796"
+      }
     }
   ]
 }

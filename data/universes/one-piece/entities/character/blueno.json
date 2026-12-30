@@ -90,6 +90,48 @@
       "qualifiers": {
         "since": "manga-chapter:1024"
       }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:door-door",
+      "qualifiers": {
+        "since": "manga-chapter:345"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:air-door",
+      "qualifiers": {
+        "since": "manga-chapter:374"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:kaiten-door",
+      "qualifiers": {
+        "since": "manga-chapter:385"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:tekkai-rin",
+      "qualifiers": {
+        "since": "manga-chapter:385"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:tekkai-sai",
+      "qualifiers": {
+        "since": "manga-chapter:387"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:tekkai-go",
+      "qualifiers": {
+        "since": "manga-chapter:388"
+      }
     }
   ]
 }

@@ -1,0 +1,20 @@
+{
+  "id": "technique:beans-left",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "beans-left",
+  "canonical_name_key": "technique.beans-left.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.beans-left.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:369"
+      }
+    ],
+    "technique_type": {
+      "value": "weapon_based"
+    }
+  },
+  "relations": []
+}

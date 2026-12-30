@@ -1,0 +1,25 @@
+{
+  "id": "technique:jumeau-a-bifteck",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "jumeau-a-bifteck",
+  "canonical_name_key": "technique.jumeau-a-bifteck.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.jumeau-a-bifteck.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:1034"
+      },
+      {
+        "value_key": "technique.jumeau-a-bifteck.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:1034"
+      }
+    ],
+    "technique_type": {
+      "value": "hand_to_hand"
+    }
+  },
+  "relations": []
+}

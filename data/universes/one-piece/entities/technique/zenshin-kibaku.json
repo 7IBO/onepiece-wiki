@@ -1,0 +1,33 @@
+{
+  "id": "technique:zenshin-kibaku",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "zenshin-kibaku",
+  "canonical_name_key": "technique.zenshin-kibaku.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.zenshin-kibaku.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:126"
+      },
+      {
+        "value_key": "technique.zenshin-kibaku.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:126"
+      }
+    ],
+    "technique_type": {
+      "value": "devil_fruit_based"
+    }
+  },
+  "relations": [
+    {
+      "type": "enabled-by-fruit",
+      "target": "devil-fruit:bomu-bomu-no-mi",
+      "qualifiers": {
+        "since": "manga-chapter:126"
+      }
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "id": "technique:kochoran",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "kochoran",
+  "canonical_name_key": "technique.kochoran.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.kochoran.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:773"
+      },
+      {
+        "value_key": "technique.kochoran.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:773"
+      }
+    ],
+    "technique_type": {
+      "value": "devil_fruit_based"
+    }
+  },
+  "relations": [
+    {
+      "type": "enabled-by-fruit",
+      "target": "devil-fruit:hana-hana-no-mi",
+      "qualifiers": {
+        "since": "manga-chapter:773"
+      }
+    }
+  ]
+}

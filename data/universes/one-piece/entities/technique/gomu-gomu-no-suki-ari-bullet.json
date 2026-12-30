@@ -1,0 +1,33 @@
+{
+  "id": "technique:gomu-gomu-no-suki-ari-bullet",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "gomu-gomu-no-suki-ari-bullet",
+  "canonical_name_key": "technique.gomu-gomu-no-suki-ari-bullet.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.gomu-gomu-no-suki-ari-bullet.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:1188"
+      },
+      {
+        "value_key": "technique.gomu-gomu-no-suki-ari-bullet.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:1188"
+      }
+    ],
+    "technique_type": {
+      "value": "devil_fruit_based"
+    }
+  },
+  "relations": [
+    {
+      "type": "enabled-by-fruit",
+      "target": "devil-fruit:gomu-gomu-no-mi",
+      "qualifiers": {
+        "since": "manga-chapter:1188"
+      }
+    }
+  ]
+}

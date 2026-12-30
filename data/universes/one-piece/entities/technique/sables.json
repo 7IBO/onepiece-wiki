@@ -1,0 +1,33 @@
+{
+  "id": "technique:sables",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "sables",
+  "canonical_name_key": "technique.sables.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.sables.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:155"
+      },
+      {
+        "value_key": "technique.sables.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:155"
+      }
+    ],
+    "technique_type": {
+      "value": "devil_fruit_based"
+    }
+  },
+  "relations": [
+    {
+      "type": "enabled-by-fruit",
+      "target": "devil-fruit:suna-suna-no-mi",
+      "qualifiers": {
+        "since": "manga-chapter:170"
+      }
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "id": "technique:midori-boshi-take-jave-rin",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "midori-boshi-take-jave-rin",
+  "canonical_name_key": "technique.midori-boshi-take-jave-rin.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.midori-boshi-take-jave-rin.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:636"
+      },
+      {
+        "value_key": "technique.midori-boshi-take-jave-rin.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:636"
+      }
+    ],
+    "technique_type": {
+      "value": "ranged"
+    }
+  },
+  "relations": []
+}

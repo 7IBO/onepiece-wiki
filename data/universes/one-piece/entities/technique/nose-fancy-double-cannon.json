@@ -1,0 +1,28 @@
+{
+  "id": "technique:nose-fancy-double-cannon",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "nose-fancy-double-cannon",
+  "canonical_name_key": "technique.nose-fancy-double-cannon.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.nose-fancy-double-cannon.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:124"
+      }
+    ],
+    "technique_type": {
+      "value": "devil_fruit_based"
+    }
+  },
+  "relations": [
+    {
+      "type": "enabled-by-fruit",
+      "target": "devil-fruit:bomu-bomu-no-mi",
+      "qualifiers": {
+        "since": "manga-chapter:124"
+      }
+    }
+  ]
+}

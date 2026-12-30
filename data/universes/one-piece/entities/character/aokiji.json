@@ -95,6 +95,62 @@
       "qualifiers": {
         "since": "manga-chapter:1080"
       }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:ice-age",
+      "qualifiers": {
+        "since": "manga-chapter:319"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:ice-saber",
+      "qualifiers": {
+        "since": "manga-chapter:320"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:ice-time",
+      "qualifiers": {
+        "since": "manga-chapter:320"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:ice-block-partisan",
+      "qualifiers": {
+        "since": "manga-chapter:397"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:ice-time-capsule",
+      "qualifiers": {
+        "since": "manga-chapter:397"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:ice-ball",
+      "qualifiers": {
+        "since": "manga-chapter:567"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:ice-block-pheasant-beak",
+      "qualifiers": {
+        "since": "manga-chapter:572"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:ice-glove",
+      "qualifiers": {
+        "since": "manga-chapter:1087"
+      }
     }
   ]
 }

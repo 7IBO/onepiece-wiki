@@ -109,6 +109,41 @@
       "qualifiers": {
         "since": "manga-chapter:1024"
       }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:hoo-in",
+      "qualifiers": {
+        "since": "manga-chapter:981"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:nashi-no-tsubute",
+      "qualifiers": {
+        "since": "manga-chapter:998"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:bluebird",
+      "qualifiers": {
+        "since": "manga-chapter:1006"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:ongle",
+      "qualifiers": {
+        "since": "manga-chapter:1006"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:fujiazami",
+      "qualifiers": {
+        "since": "manga-chapter:1022"
+      }
     }
   ]
 }

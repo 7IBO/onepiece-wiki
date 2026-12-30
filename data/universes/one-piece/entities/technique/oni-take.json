@@ -1,0 +1,25 @@
+{
+  "id": "technique:oni-take",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "oni-take",
+  "canonical_name_key": "technique.oni-take.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.oni-take.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:690"
+      },
+      {
+        "value_key": "technique.oni-take.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:690"
+      }
+    ],
+    "technique_type": {
+      "value": "signature"
+    }
+  },
+  "relations": []
+}

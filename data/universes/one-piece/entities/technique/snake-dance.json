@@ -1,0 +1,28 @@
+{
+  "id": "technique:snake-dance",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "snake-dance",
+  "canonical_name_key": "technique.snake-dance.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.snake-dance.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:519"
+      }
+    ],
+    "technique_type": {
+      "value": "devil_fruit_based"
+    }
+  },
+  "relations": [
+    {
+      "type": "enabled-by-fruit",
+      "target": "devil-fruit:hebi-hebi-no-mi-model-anaconda",
+      "qualifiers": {
+        "since": "manga-chapter:519"
+      }
+    }
+  ]
+}

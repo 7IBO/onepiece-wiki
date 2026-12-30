@@ -131,6 +131,13 @@
       "qualifiers": {
         "since": "manga-chapter:498"
       }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:x-calibur",
+      "qualifiers": {
+        "since": "manga-chapter:990"
+      }
     }
   ]
 }

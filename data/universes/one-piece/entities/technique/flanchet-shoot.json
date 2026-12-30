@@ -1,0 +1,25 @@
+{
+  "id": "technique:flanchet-shoot",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "flanchet-shoot",
+  "canonical_name_key": "technique.flanchet-shoot.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.flanchet-shoot.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:135"
+      },
+      {
+        "value_key": "technique.flanchet-shoot.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:135"
+      }
+    ],
+    "technique_type": {
+      "value": "hand_to_hand"
+    }
+  },
+  "relations": []
+}

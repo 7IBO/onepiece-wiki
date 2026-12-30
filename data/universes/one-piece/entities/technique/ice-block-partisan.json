@@ -1,0 +1,33 @@
+{
+  "id": "technique:ice-block-partisan",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "ice-block-partisan",
+  "canonical_name_key": "technique.ice-block-partisan.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.ice-block-partisan.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:397"
+      },
+      {
+        "value_key": "technique.ice-block-partisan.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:397"
+      }
+    ],
+    "technique_type": {
+      "value": "devil_fruit_based"
+    }
+  },
+  "relations": [
+    {
+      "type": "enabled-by-fruit",
+      "target": "devil-fruit:hie-hie-no-mi",
+      "qualifiers": {
+        "since": "manga-chapter:397"
+      }
+    }
+  ]
+}

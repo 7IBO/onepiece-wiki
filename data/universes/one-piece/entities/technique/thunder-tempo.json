@@ -1,0 +1,20 @@
+{
+  "id": "technique:thunder-tempo",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "thunder-tempo",
+  "canonical_name_key": "technique.thunder-tempo.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.thunder-tempo.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:191"
+      }
+    ],
+    "technique_type": {
+      "value": "weapon_based"
+    }
+  },
+  "relations": []
+}

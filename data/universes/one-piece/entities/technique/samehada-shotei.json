@@ -1,0 +1,25 @@
+{
+  "id": "technique:samehada-shotei",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "samehada-shotei",
+  "canonical_name_key": "technique.samehada-shotei.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.samehada-shotei.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:559"
+      },
+      {
+        "value_key": "technique.samehada-shotei.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:559"
+      }
+    ],
+    "technique_type": {
+      "value": "hand_to_hand"
+    }
+  },
+  "relations": []
+}

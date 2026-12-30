@@ -1,0 +1,20 @@
+{
+  "id": "technique:super-frapper-gong",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "super-frapper-gong",
+  "canonical_name_key": "technique.super-frapper-gong.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.super-frapper-gong.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:472"
+      }
+    ],
+    "technique_type": {
+      "value": "combo"
+    }
+  },
+  "relations": []
+}

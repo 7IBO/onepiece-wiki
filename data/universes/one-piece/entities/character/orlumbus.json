@@ -88,6 +88,27 @@
       "qualifiers": {
         "since": "manga-chapter:1024"
       }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:teitoku-hug",
+      "qualifiers": {
+        "since": "manga-chapter:749"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:teitoku-killer-bowling",
+      "qualifiers": {
+        "since": "manga-chapter:770"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:teitoku-no-igen-seiretsu",
+      "qualifiers": {
+        "since": "manga-chapter:770"
+      }
     }
   ]
 }

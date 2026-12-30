@@ -1,0 +1,25 @@
+{
+  "id": "technique:kaimen-wari",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "kaimen-wari",
+  "canonical_name_key": "technique.kaimen-wari.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.kaimen-wari.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:307"
+      },
+      {
+        "value_key": "technique.kaimen-wari.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:307"
+      }
+    ],
+    "technique_type": {
+      "value": "hand_to_hand"
+    }
+  },
+  "relations": []
+}

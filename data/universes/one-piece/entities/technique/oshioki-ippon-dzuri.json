@@ -1,0 +1,25 @@
+{
+  "id": "technique:oshioki-ippon-dzuri",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "oshioki-ippon-dzuri",
+  "canonical_name_key": "technique.oshioki-ippon-dzuri.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.oshioki-ippon-dzuri.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:327"
+      },
+      {
+        "value_key": "technique.oshioki-ippon-dzuri.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:327"
+      }
+    ],
+    "technique_type": {
+      "value": "weapon_based"
+    }
+  },
+  "relations": []
+}

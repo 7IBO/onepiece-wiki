@@ -9306,6 +9306,40 @@ tells, so a filter does not give a late race away. `hybrid-of` waits for a
 `since` of its own. Ancient giants
 are filed under the giants until a page needs them apart.
 
+## ADR-157: One technique, one page, whoever uses it
+
+**Date**: 2026-12-30
+
+**Context**: the technique type existed with no technique in it. The source
+lists them by user, so a shared or combined attack appears on several pages,
+sometimes under several spellings.
+
+**Options**:
+
+- A: One page per user and technique.
+- B: One page per technique, linked to each of its users.
+
+**Choice**: B.
+
+**Rationale**: Hiken is the same fist whether Ace or Sabo throws it, and the
+page then says who took it over, and when. Two different moves can share a
+romanised name (Hody's Murasame is a pack of sharks, Jinbe's a rain): each has
+its page, and the later one carries its user's name in its address.
+
+**Consequences**: the name is dated at the chapter that says it, not at an
+earlier use without a name, and each `uses-technique` at the chapter of that
+user. Neither comes before the user's own name (ADR-151), so a few links are
+later than the fight. A technique the manga never names, or that no chapter
+dates, is left out. `technique_type` has no date: a page typed
+`devil_fruit_based` must not open before the power is seen. `enabled-by-fruit` takes a
+`since`: a power is often seen long before its fruit is named, so the link
+waits for the fruit. `technique-types` gains `weapon_based`, for the attacks
+that need a weapon other than a sword or a gun; `signature` stays for a
+character's own moves that fit no other family, and `combo` for an attack
+made by several people. The name is the romanised Japanese one, in every
+language; the literal meaning is given in English. Two combined attacks have
+a name longer than an address may be: theirs keeps its first part.
+
 ## Template for new entries
 
 ```

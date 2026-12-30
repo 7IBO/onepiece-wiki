@@ -1,0 +1,33 @@
+{
+  "id": "technique:vipera-glaive",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "vipera-glaive",
+  "canonical_name_key": "technique.vipera-glaive.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.vipera-glaive.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:772"
+      },
+      {
+        "value_key": "technique.vipera-glaive.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:772"
+      }
+    ],
+    "technique_type": {
+      "value": "devil_fruit_based"
+    }
+  },
+  "relations": [
+    {
+      "type": "enabled-by-fruit",
+      "target": "devil-fruit:hira-hira-no-mi",
+      "qualifiers": {
+        "since": "manga-chapter:772"
+      }
+    }
+  ]
+}

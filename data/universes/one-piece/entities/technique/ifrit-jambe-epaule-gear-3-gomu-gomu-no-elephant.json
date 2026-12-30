@@ -1,0 +1,25 @@
+{
+  "id": "technique:ifrit-jambe-epaule-gear-3-gomu-gomu-no-elephant",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "ifrit-jambe-epaule-gear-3-gomu-gomu-no-elephant",
+  "canonical_name_key": "technique.ifrit-jambe-epaule-gear-3-gomu-gomu-no-elephant.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.ifrit-jambe-epaule-gear-3-gomu-gomu-no-elephant.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:1127"
+      },
+      {
+        "value_key": "technique.ifrit-jambe-epaule-gear-3-gomu-gomu-no-elephant.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:1127"
+      }
+    ],
+    "technique_type": {
+      "value": "combo"
+    }
+  },
+  "relations": []
+}

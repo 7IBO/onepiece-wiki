@@ -1,0 +1,33 @@
+{
+  "id": "technique:megaton-kyubi-rush",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "megaton-kyubi-rush",
+  "canonical_name_key": "technique.megaton-kyubi-rush.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.megaton-kyubi-rush.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:316"
+      },
+      {
+        "value_key": "technique.megaton-kyubi-rush.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:316"
+      }
+    ],
+    "technique_type": {
+      "value": "devil_fruit_based"
+    }
+  },
+  "relations": [
+    {
+      "type": "enabled-by-fruit",
+      "target": "devil-fruit:noro-noro-no-mi",
+      "qualifiers": {
+        "since": "manga-chapter:316"
+      }
+    }
+  ]
+}

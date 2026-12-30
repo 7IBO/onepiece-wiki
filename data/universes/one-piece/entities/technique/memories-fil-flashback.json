@@ -1,0 +1,33 @@
+{
+  "id": "technique:memories-fil-flashback",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "memories-fil-flashback",
+  "canonical_name_key": "technique.memories-fil-flashback.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.memories-fil-flashback.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:876"
+      },
+      {
+        "value_key": "technique.memories-fil-flashback.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:876"
+      }
+    ],
+    "technique_type": {
+      "value": "devil_fruit_based"
+    }
+  },
+  "relations": [
+    {
+      "type": "enabled-by-fruit",
+      "target": "devil-fruit:memo-memo-no-mi",
+      "qualifiers": {
+        "since": "manga-chapter:876"
+      }
+    }
+  ]
+}

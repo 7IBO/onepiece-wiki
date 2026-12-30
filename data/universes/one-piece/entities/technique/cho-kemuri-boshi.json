@@ -1,0 +1,25 @@
+{
+  "id": "technique:cho-kemuri-boshi",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "cho-kemuri-boshi",
+  "canonical_name_key": "technique.cho-kemuri-boshi.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.cho-kemuri-boshi.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:429"
+      },
+      {
+        "value_key": "technique.cho-kemuri-boshi.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:429"
+      }
+    ],
+    "technique_type": {
+      "value": "ranged"
+    }
+  },
+  "relations": []
+}

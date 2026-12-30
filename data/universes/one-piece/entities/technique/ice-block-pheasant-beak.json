@@ -1,0 +1,33 @@
+{
+  "id": "technique:ice-block-pheasant-beak",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "ice-block-pheasant-beak",
+  "canonical_name_key": "technique.ice-block-pheasant-beak.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.ice-block-pheasant-beak.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:572"
+      },
+      {
+        "value_key": "technique.ice-block-pheasant-beak.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:572"
+      }
+    ],
+    "technique_type": {
+      "value": "devil_fruit_based"
+    }
+  },
+  "relations": [
+    {
+      "type": "enabled-by-fruit",
+      "target": "devil-fruit:hie-hie-no-mi",
+      "qualifiers": {
+        "since": "manga-chapter:572"
+      }
+    }
+  ]
+}

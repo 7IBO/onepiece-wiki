@@ -1,0 +1,33 @@
+{
+  "id": "technique:kyubi-rush",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "kyubi-rush",
+  "canonical_name_key": "technique.kyubi-rush.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.kyubi-rush.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:314"
+      },
+      {
+        "value_key": "technique.kyubi-rush.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:314"
+      }
+    ],
+    "technique_type": {
+      "value": "devil_fruit_based"
+    }
+  },
+  "relations": [
+    {
+      "type": "enabled-by-fruit",
+      "target": "devil-fruit:noro-noro-no-mi",
+      "qualifiers": {
+        "since": "manga-chapter:314"
+      }
+    }
+  ]
+}

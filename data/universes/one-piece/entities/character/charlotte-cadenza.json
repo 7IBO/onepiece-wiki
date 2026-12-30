@@ -75,6 +75,13 @@
         "relation_kind": "mother",
         "since": "manga-chapter:845"
       }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:cream-punch",
+      "qualifiers": {
+        "since": "manga-chapter:846"
+      }
     }
   ]
 }

@@ -1,0 +1,20 @@
+{
+  "id": "technique:heat-egg",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "heat-egg",
+  "canonical_name_key": "technique.heat-egg.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.heat-egg.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:686"
+      }
+    ],
+    "technique_type": {
+      "value": "weapon_based"
+    }
+  },
+  "relations": []
+}

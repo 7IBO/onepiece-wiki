@@ -1,0 +1,25 @@
+{
+  "id": "technique:inu-odoshi",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "inu-odoshi",
+  "canonical_name_key": "technique.inu-odoshi.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.inu-odoshi.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:992"
+      },
+      {
+        "value_key": "technique.inu-odoshi.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:992"
+      }
+    ],
+    "technique_type": {
+      "value": "hand_to_hand"
+    }
+  },
+  "relations": []
+}

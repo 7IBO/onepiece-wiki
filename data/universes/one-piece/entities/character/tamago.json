@@ -89,6 +89,13 @@
       "qualifiers": {
         "since": "manga-chapter:869"
       }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:leg-benedict",
+      "qualifiers": {
+        "since": "manga-chapter:850"
+      }
     }
   ]
 }

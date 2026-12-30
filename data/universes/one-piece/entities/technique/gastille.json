@@ -1,0 +1,28 @@
+{
+  "id": "technique:gastille",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "gastille",
+  "canonical_name_key": "technique.gastille.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.gastille.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:690"
+      }
+    ],
+    "technique_type": {
+      "value": "devil_fruit_based"
+    }
+  },
+  "relations": [
+    {
+      "type": "enabled-by-fruit",
+      "target": "devil-fruit:gasu-gasu-no-mi",
+      "qualifiers": {
+        "since": "manga-chapter:690"
+      }
+    }
+  ]
+}

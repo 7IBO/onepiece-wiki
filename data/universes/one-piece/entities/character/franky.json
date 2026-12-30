@@ -137,6 +137,356 @@
       "qualifiers": {
         "since": "manga-chapter:490"
       }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:fresh-fire",
+      "qualifiers": {
+        "since": "manga-chapter:336"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:strong-right",
+      "qualifiers": {
+        "since": "manga-chapter:336"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:weapons-left",
+      "qualifiers": {
+        "since": "manga-chapter:336"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:coup-de-vent",
+      "qualifiers": {
+        "since": "manga-chapter:338"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:beans-left",
+      "qualifiers": {
+        "since": "manga-chapter:369"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:strong-hammer",
+      "qualifiers": {
+        "since": "manga-chapter:370"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:franky-invincible",
+      "qualifiers": {
+        "since": "manga-chapter:372"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:franky-kentauros",
+      "qualifiers": {
+        "since": "manga-chapter:372"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:master-nail",
+      "qualifiers": {
+        "since": "manga-chapter:372"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:ouch-finger",
+      "qualifiers": {
+        "since": "manga-chapter:372"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:ultimate-hammer",
+      "qualifiers": {
+        "since": "manga-chapter:373"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:coup-de-boo",
+      "qualifiers": {
+        "since": "manga-chapter:389"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:franky-boxing",
+      "qualifiers": {
+        "since": "manga-chapter:402"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:franky-triangle-jacker",
+      "qualifiers": {
+        "since": "manga-chapter:404"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:oyasai-punch",
+      "qualifiers": {
+        "since": "manga-chapter:404"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:1-0-cola-ho-coup-de-boo",
+      "qualifiers": {
+        "since": "manga-chapter:405"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:franky-butterfly",
+      "qualifiers": {
+        "since": "manga-chapter:405"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:franky-destroy-ho",
+      "qualifiers": {
+        "since": "manga-chapter:405"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:70mm-kokei-0-2-cola-ho-coup-de-vent",
+      "qualifiers": {
+        "since": "manga-chapter:406"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:70mm-kokei-1-5-max-cola-power-coup-de-vent",
+      "qualifiers": {
+        "since": "manga-chapter:406"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:600-000-000-belly-jackpot",
+      "qualifiers": {
+        "since": "manga-chapter:448"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:heavy-nunchaku",
+      "qualifiers": {
+        "since": "manga-chapter:454"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:franky-skywalk",
+      "qualifiers": {
+        "since": "manga-chapter:472"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:super-frapper-gong",
+      "qualifiers": {
+        "since": "manga-chapter:472"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:knee-crash",
+      "qualifiers": {
+        "since": "manga-chapter:473"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:hakugeki-ho",
+      "qualifiers": {
+        "since": "manga-chapter:475"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:tetsujin-suisei",
+      "qualifiers": {
+        "since": "manga-chapter:475"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:franky-nipple-light",
+      "qualifiers": {
+        "since": "manga-chapter:605"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:franky-rocket-launcher",
+      "qualifiers": {
+        "since": "manga-chapter:605"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:franky-cannon",
+      "qualifiers": {
+        "since": "manga-chapter:636"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:general-ashimoto-dangerous",
+      "qualifiers": {
+        "since": "manga-chapter:636"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:general-omomi",
+      "qualifiers": {
+        "since": "manga-chapter:636"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:franky-fireball",
+      "qualifiers": {
+        "since": "manga-chapter:642"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:franky-radical-beam",
+      "qualifiers": {
+        "since": "manga-chapter:646"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:franky-tank",
+      "qualifiers": {
+        "since": "manga-chapter:660"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:general-daijobu",
+      "qualifiers": {
+        "since": "manga-chapter:693"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:general-left",
+      "qualifiers": {
+        "since": "manga-chapter:693"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:general-shield",
+      "qualifiers": {
+        "since": "manga-chapter:693"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:general-shield-boomerang",
+      "qualifiers": {
+        "since": "manga-chapter:693"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:general-cannon",
+      "qualifiers": {
+        "since": "manga-chapter:695"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:franky-hair-salon",
+      "qualifiers": {
+        "since": "manga-chapter:731"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:franky-southland-suplex",
+      "qualifiers": {
+        "since": "manga-chapter:755"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:nipple-light-special",
+      "qualifiers": {
+        "since": "manga-chapter:755"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:franky-iron-boxing",
+      "qualifiers": {
+        "since": "manga-chapter:775"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:franosuke-iron-suplex",
+      "qualifiers": {
+        "since": "manga-chapter:927"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:general-launcher",
+      "qualifiers": {
+        "since": "manga-chapter:998"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:shori-no-v-flash",
+      "qualifiers": {
+        "since": "manga-chapter:1004"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:general-suplex",
+      "qualifiers": {
+        "since": "manga-chapter:1019"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:strong-impact-right",
+      "qualifiers": {
+        "since": "manga-chapter:1119"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:super-strong-dexter",
+      "qualifiers": {
+        "since": "manga-chapter:1176"
+      }
     }
   ]
 }

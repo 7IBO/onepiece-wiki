@@ -159,6 +159,265 @@
       "qualifiers": {
         "since": "manga-chapter:77"
       }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:cloudy-tempo",
+      "qualifiers": {
+        "since": "manga-chapter:190"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:fine-tempo",
+      "qualifiers": {
+        "since": "manga-chapter:190"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:cool-ball",
+      "qualifiers": {
+        "since": "manga-chapter:191"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:cyclone-tempo",
+      "qualifiers": {
+        "since": "manga-chapter:191"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:heat-ball",
+      "qualifiers": {
+        "since": "manga-chapter:191"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:mirage-tempo",
+      "qualifiers": {
+        "since": "manga-chapter:191"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:thunder-ball",
+      "qualifiers": {
+        "since": "manga-chapter:191"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:thunder-tempo",
+      "qualifiers": {
+        "since": "manga-chapter:191"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:rain-tempo",
+      "qualifiers": {
+        "since": "manga-chapter:192"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:sprinkler",
+      "qualifiers": {
+        "since": "manga-chapter:192"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:thunderbolt-tempo",
+      "qualifiers": {
+        "since": "manga-chapter:192"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:tornado-tempo",
+      "qualifiers": {
+        "since": "manga-chapter:193"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:shiawase-punch",
+      "qualifiers": {
+        "since": "manga-chapter:213"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:fog-tempo",
+      "qualifiers": {
+        "since": "manga-chapter:263"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:swing-arm",
+      "qualifiers": {
+        "since": "manga-chapter:407"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:thunder-charge",
+      "qualifiers": {
+        "since": "manga-chapter:407"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:cool-charge",
+      "qualifiers": {
+        "since": "manga-chapter:410"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:mirage-tempo-fata-morgana",
+      "qualifiers": {
+        "since": "manga-chapter:411"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:dark-cloud-tempo",
+      "qualifiers": {
+        "since": "manga-chapter:412"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:thunder-lance-tempo",
+      "qualifiers": {
+        "since": "manga-chapter:412"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:raikotsuken-gavotte-bond-en-avant",
+      "qualifiers": {
+        "since": "manga-chapter:476"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:gust-sword",
+      "qualifiers": {
+        "since": "manga-chapter:636"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:black-ball-raiun-rod",
+      "qualifiers": {
+        "since": "manga-chapter:640"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:shower-tempo",
+      "qualifiers": {
+        "since": "manga-chapter:654"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:milky-road",
+      "qualifiers": {
+        "since": "manga-chapter:655"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:thunder-trap",
+      "qualifiers": {
+        "since": "manga-chapter:682"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:heat-egg",
+      "qualifiers": {
+        "since": "manga-chapter:686"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:milky-ball",
+      "qualifiers": {
+        "since": "manga-chapter:688"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:thunder-breed-tempo",
+      "qualifiers": {
+        "since": "manga-chapter:695"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:yukigumo",
+      "qualifiers": {
+        "since": "manga-chapter:718"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:grow-up-nami",
+      "qualifiers": {
+        "since": "manga-chapter:822"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:rain-spark",
+      "qualifiers": {
+        "since": "manga-chapter:842"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:zeus-breeze-tempo",
+      "qualifiers": {
+        "since": "manga-chapter:875"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:raitei",
+      "qualifiers": {
+        "since": "manga-chapter:933"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:mirai-kick",
+      "qualifiers": {
+        "since": "manga-chapter:1065"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:thunder-shark-tempo",
+      "qualifiers": {
+        "since": "manga-chapter:1146"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:pouring-rain-tempo",
+      "qualifiers": {
+        "since": "manga-chapter:1176"
+      }
     }
   ]
 }

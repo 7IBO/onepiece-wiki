@@ -102,6 +102,41 @@
       "qualifiers": {
         "since": "manga-chapter:69"
       }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:shoryo-no-mizu",
+      "qualifiers": {
+        "since": "manga-chapter:88"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:same-no-ha",
+      "qualifiers": {
+        "since": "manga-chapter:90"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:tooth-gum",
+      "qualifiers": {
+        "since": "manga-chapter:90"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:shark-on-darts",
+      "qualifiers": {
+        "since": "manga-chapter:91"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:shark-on-tooth",
+      "qualifiers": {
+        "since": "manga-chapter:93"
+      }
     }
   ]
 }

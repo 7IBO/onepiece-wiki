@@ -52,6 +52,13 @@
       "qualifiers": {
         "since": "manga-chapter:1074"
       }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:ursus-shock",
+      "qualifiers": {
+        "since": "manga-chapter:1070"
+      }
     }
   ]
 }

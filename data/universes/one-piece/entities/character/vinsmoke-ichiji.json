@@ -123,6 +123,27 @@
       "qualifiers": {
         "since": "manga-chapter:1024"
       }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:black-bug",
+      "qualifiers": {
+        "since": "manga-chapter:871"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:sparking-figure",
+      "qualifiers": {
+        "since": "manga-chapter:871"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:sparking-valkyrie",
+      "qualifiers": {
+        "since": "manga-chapter:898"
+      }
     }
   ]
 }

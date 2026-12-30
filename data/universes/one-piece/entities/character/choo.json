@@ -73,6 +73,27 @@
       "qualifiers": {
         "since": "manga-chapter:69"
       }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:mizudeppo",
+      "qualifiers": {
+        "since": "manga-chapter:75"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:hyappatsu-mizudeppo",
+      "qualifiers": {
+        "since": "manga-chapter:87"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:mizu-taiho",
+      "qualifiers": {
+        "since": "manga-chapter:87"
+      }
     }
   ]
 }

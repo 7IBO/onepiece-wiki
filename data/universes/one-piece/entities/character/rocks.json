@@ -105,6 +105,13 @@
       "qualifiers": {
         "since": "manga-chapter:1159"
       }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:pandemonium",
+      "qualifiers": {
+        "since": "manga-chapter:1163"
+      }
     }
   ]
 }

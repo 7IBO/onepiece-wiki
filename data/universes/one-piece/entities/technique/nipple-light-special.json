@@ -1,0 +1,20 @@
+{
+  "id": "technique:nipple-light-special",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "nipple-light-special",
+  "canonical_name_key": "technique.nipple-light-special.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.nipple-light-special.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:755"
+      }
+    ],
+    "technique_type": {
+      "value": "weapon_based"
+    }
+  },
+  "relations": []
+}

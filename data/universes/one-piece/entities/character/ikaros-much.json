@@ -76,6 +76,27 @@
       "qualifiers": {
         "since": "manga-chapter:611"
       }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:ikaros-no-tsubasa",
+      "qualifiers": {
+        "since": "manga-chapter:642"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:ikasumi-bunshin",
+      "qualifiers": {
+        "since": "manga-chapter:642"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:usubon-no-yari",
+      "qualifiers": {
+        "since": "manga-chapter:646"
+      }
     }
   ]
 }

@@ -1,0 +1,25 @@
+{
+  "id": "technique:yana-gin-jo",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "yana-gin-jo",
+  "canonical_name_key": "technique.yana-gin-jo.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.yana-gin-jo.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:407"
+      },
+      {
+        "value_key": "technique.yana-gin-jo.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:407"
+      }
+    ],
+    "technique_type": {
+      "value": "signature"
+    }
+  },
+  "relations": []
+}

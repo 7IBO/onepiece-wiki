@@ -68,6 +68,13 @@
       "qualifiers": {
         "since": "manga-chapter:806"
       }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:moon-raid",
+      "qualifiers": {
+        "since": "manga-chapter:995"
+      }
     }
   ]
 }

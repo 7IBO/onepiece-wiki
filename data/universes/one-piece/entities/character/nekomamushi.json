@@ -96,6 +96,20 @@
       "qualifiers": {
         "since": "manga-chapter:809"
       }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:aka-byobu",
+      "qualifiers": {
+        "since": "manga-chapter:992"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:oden-ittoryu-neko-niko-ban",
+      "qualifiers": {
+        "since": "manga-chapter:1026"
+      }
     }
   ]
 }

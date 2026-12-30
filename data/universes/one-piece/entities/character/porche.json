@@ -47,6 +47,13 @@
       "qualifiers": {
         "since": "manga-chapter:308"
       }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:ohana-shuriken",
+      "qualifiers": {
+        "since": "manga-chapter:308"
+      }
     }
   ]
 }

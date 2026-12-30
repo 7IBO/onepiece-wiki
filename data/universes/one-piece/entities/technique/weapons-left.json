@@ -1,0 +1,20 @@
+{
+  "id": "technique:weapons-left",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "weapons-left",
+  "canonical_name_key": "technique.weapons-left.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.weapons-left.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:336"
+      }
+    ],
+    "technique_type": {
+      "value": "weapon_based"
+    }
+  },
+  "relations": []
+}

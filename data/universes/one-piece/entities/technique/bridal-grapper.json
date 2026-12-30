@@ -1,0 +1,33 @@
+{
+  "id": "technique:bridal-grapper",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "bridal-grapper",
+  "canonical_name_key": "technique.bridal-grapper.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.bridal-grapper.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:1023"
+      },
+      {
+        "value_key": "technique.bridal-grapper.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:1023"
+      }
+    ],
+    "technique_type": {
+      "value": "devil_fruit_based"
+    }
+  },
+  "relations": [
+    {
+      "type": "enabled-by-fruit",
+      "target": "devil-fruit:ryu-ryu-no-mi-model-brachiosaurus",
+      "qualifiers": {
+        "since": "manga-chapter:1023"
+      }
+    }
+  ]
+}

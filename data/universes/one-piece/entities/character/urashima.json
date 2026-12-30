@@ -37,6 +37,34 @@
       "qualifiers": {
         "since": "manga-chapter:913"
       }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:bosatsu-harite",
+      "qualifiers": {
+        "since": "manga-chapter:916"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:higan-harite",
+      "qualifiers": {
+        "since": "manga-chapter:916"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:me-tsubushi",
+      "qualifiers": {
+        "since": "manga-chapter:916"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:mimi-tsubushi",
+      "qualifiers": {
+        "since": "manga-chapter:916"
+      }
     }
   ]
 }

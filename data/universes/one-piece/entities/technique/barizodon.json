@@ -1,0 +1,28 @@
+{
+  "id": "technique:barizodon",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "barizodon",
+  "canonical_name_key": "technique.barizodon.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.barizodon.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:1033"
+      }
+    ],
+    "technique_type": {
+      "value": "devil_fruit_based"
+    }
+  },
+  "relations": [
+    {
+      "type": "enabled-by-fruit",
+      "target": "devil-fruit:ryu-ryu-no-mi-model-pteranodon",
+      "qualifiers": {
+        "since": "manga-chapter:1033"
+      }
+    }
+  ]
+}

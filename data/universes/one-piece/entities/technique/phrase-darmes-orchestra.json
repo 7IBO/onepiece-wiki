@@ -1,0 +1,28 @@
+{
+  "id": "technique:phrase-darmes-orchestra",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "phrase-darmes-orchestra",
+  "canonical_name_key": "technique.phrase-darmes-orchestra.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.phrase-darmes-orchestra.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:1021"
+      }
+    ],
+    "technique_type": {
+      "value": "devil_fruit_based"
+    }
+  },
+  "relations": [
+    {
+      "type": "enabled-by-fruit",
+      "target": "devil-fruit:yomi-yomi-no-mi",
+      "qualifiers": {
+        "since": "manga-chapter:1021"
+      }
+    }
+  ]
+}

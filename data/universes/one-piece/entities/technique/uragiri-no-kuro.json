@@ -1,0 +1,25 @@
+{
+  "id": "technique:uragiri-no-kuro",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "uragiri-no-kuro",
+  "canonical_name_key": "technique.uragiri-no-kuro.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.uragiri-no-kuro.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:123"
+      },
+      {
+        "value_key": "technique.uragiri-no-kuro.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:123"
+      }
+    ],
+    "technique_type": {
+      "value": "support"
+    }
+  },
+  "relations": []
+}

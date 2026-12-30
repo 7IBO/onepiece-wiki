@@ -1,0 +1,25 @@
+{
+  "id": "technique:gosenmaigawara-seiken",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "gosenmaigawara-seiken",
+  "canonical_name_key": "technique.gosenmaigawara-seiken.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.gosenmaigawara-seiken.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:542"
+      },
+      {
+        "value_key": "technique.gosenmaigawara-seiken.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:542"
+      }
+    ],
+    "technique_type": {
+      "value": "hand_to_hand"
+    }
+  },
+  "relations": []
+}

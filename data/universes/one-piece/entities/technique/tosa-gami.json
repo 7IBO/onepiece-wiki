@@ -1,0 +1,25 @@
+{
+  "id": "technique:tosa-gami",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "tosa-gami",
+  "canonical_name_key": "technique.tosa-gami.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.tosa-gami.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:1108"
+      },
+      {
+        "value_key": "technique.tosa-gami.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:1108"
+      }
+    ],
+    "technique_type": {
+      "value": "hand_to_hand"
+    }
+  },
+  "relations": []
+}

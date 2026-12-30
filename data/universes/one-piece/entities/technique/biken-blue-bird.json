@@ -1,0 +1,25 @@
+{
+  "id": "technique:biken-blue-bird",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "biken-blue-bird",
+  "canonical_name_key": "technique.biken-blue-bird.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.biken-blue-bird.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:708"
+      },
+      {
+        "value_key": "technique.biken-blue-bird.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:708"
+      }
+    ],
+    "technique_type": {
+      "value": "weapon_based"
+    }
+  },
+  "relations": []
+}

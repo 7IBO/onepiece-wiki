@@ -73,6 +73,13 @@
         "relation_kind": "mother",
         "since": "manga-chapter:843"
       }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:cream-monster",
+      "qualifiers": {
+        "since": "manga-chapter:846"
+      }
     }
   ]
 }

@@ -1,0 +1,28 @@
+{
+  "id": "technique:slap",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "slap",
+  "canonical_name_key": "technique.slap.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.slap.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:420"
+      }
+    ],
+    "technique_type": {
+      "value": "devil_fruit_based"
+    }
+  },
+  "relations": [
+    {
+      "type": "enabled-by-fruit",
+      "target": "devil-fruit:hana-hana-no-mi",
+      "qualifiers": {
+        "since": "manga-chapter:420"
+      }
+    }
+  ]
+}

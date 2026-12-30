@@ -1,0 +1,25 @@
+{
+  "id": "technique:aubade-coup-droit",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "aubade-coup-droit",
+  "canonical_name_key": "technique.aubade-coup-droit.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.aubade-coup-droit.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:466"
+      },
+      {
+        "value_key": "technique.aubade-coup-droit.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:466"
+      }
+    ],
+    "technique_type": {
+      "value": "weapon_based"
+    }
+  },
+  "relations": []
+}

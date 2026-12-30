@@ -1,0 +1,20 @@
+{
+  "id": "technique:usopp-hopping",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "usopp-hopping",
+  "canonical_name_key": "technique.usopp-hopping.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.usopp-hopping.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:285"
+      }
+    ],
+    "technique_type": {
+      "value": "support"
+    }
+  },
+  "relations": []
+}

@@ -1,0 +1,33 @@
+{
+  "id": "technique:hebigami-tsuki-yamata-no-orochi",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "hebigami-tsuki-yamata-no-orochi",
+  "canonical_name_key": "technique.hebigami-tsuki-yamata-no-orochi.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.hebigami-tsuki-yamata-no-orochi.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:520"
+      },
+      {
+        "value_key": "technique.hebigami-tsuki-yamata-no-orochi.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:520"
+      }
+    ],
+    "technique_type": {
+      "value": "devil_fruit_based"
+    }
+  },
+  "relations": [
+    {
+      "type": "enabled-by-fruit",
+      "target": "devil-fruit:hebi-hebi-no-mi-model-anaconda",
+      "qualifiers": {
+        "since": "manga-chapter:520"
+      }
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "id": "technique:blue-walk",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "blue-walk",
+  "canonical_name_key": "technique.blue-walk.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.blue-walk.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:605"
+      },
+      {
+        "value_key": "technique.blue-walk.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:605"
+      }
+    ],
+    "technique_type": {
+      "value": "hand_to_hand"
+    }
+  },
+  "relations": []
+}

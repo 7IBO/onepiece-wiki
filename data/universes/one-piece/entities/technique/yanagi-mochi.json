@@ -1,0 +1,33 @@
+{
+  "id": "technique:yanagi-mochi",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "yanagi-mochi",
+  "canonical_name_key": "technique.yanagi-mochi.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.yanagi-mochi.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:881"
+      },
+      {
+        "value_key": "technique.yanagi-mochi.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:881"
+      }
+    ],
+    "technique_type": {
+      "value": "devil_fruit_based"
+    }
+  },
+  "relations": [
+    {
+      "type": "enabled-by-fruit",
+      "target": "devil-fruit:mochi-mochi-no-mi",
+      "qualifiers": {
+        "since": "manga-chapter:881"
+      }
+    }
+  ]
+}

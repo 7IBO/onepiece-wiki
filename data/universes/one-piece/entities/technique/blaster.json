@@ -1,0 +1,20 @@
+{
+  "id": "technique:blaster",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "blaster",
+  "canonical_name_key": "technique.blaster.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.blaster.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:833"
+      }
+    ],
+    "technique_type": {
+      "value": "signature"
+    }
+  },
+  "relations": []
+}

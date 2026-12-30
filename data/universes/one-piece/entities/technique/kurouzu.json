@@ -1,0 +1,33 @@
+{
+  "id": "technique:kurouzu",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "kurouzu",
+  "canonical_name_key": "technique.kurouzu.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.kurouzu.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:441"
+      },
+      {
+        "value_key": "technique.kurouzu.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:441"
+      }
+    ],
+    "technique_type": {
+      "value": "devil_fruit_based"
+    }
+  },
+  "relations": [
+    {
+      "type": "enabled-by-fruit",
+      "target": "devil-fruit:yami-yami-no-mi",
+      "qualifiers": {
+        "since": "manga-chapter:441"
+      }
+    }
+  ]
+}

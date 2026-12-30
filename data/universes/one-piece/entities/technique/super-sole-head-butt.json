@@ -1,0 +1,20 @@
+{
+  "id": "technique:super-sole-head-butt",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "super-sole-head-butt",
+  "canonical_name_key": "technique.super-sole-head-butt.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.super-sole-head-butt.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:640"
+      }
+    ],
+    "technique_type": {
+      "value": "signature"
+    }
+  },
+  "relations": []
+}

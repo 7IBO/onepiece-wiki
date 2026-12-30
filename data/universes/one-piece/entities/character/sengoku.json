@@ -87,6 +87,13 @@
       "qualifiers": {
         "since": "manga-chapter:1024"
       }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:shogekiha",
+      "qualifiers": {
+        "since": "manga-chapter:578"
+      }
     }
   ]
 }

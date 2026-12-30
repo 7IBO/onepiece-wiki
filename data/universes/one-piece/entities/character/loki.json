@@ -120,6 +120,34 @@
       "qualifiers": {
         "since": "manga-chapter:866"
       }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:niflheim",
+      "qualifiers": {
+        "since": "manga-chapter:1171"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:thorheim",
+      "qualifiers": {
+        "since": "manga-chapter:1175"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:ragna-izuchi",
+      "qualifiers": {
+        "since": "manga-chapter:1181"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:ragna-go-arrow",
+      "qualifiers": {
+        "since": "manga-chapter:1182"
+      }
     }
   ]
 }

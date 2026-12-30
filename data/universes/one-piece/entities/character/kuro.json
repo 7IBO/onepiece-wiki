@@ -99,6 +99,13 @@
       "qualifiers": {
         "since": "manga-chapter:1024"
       }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:shakushi",
+      "qualifiers": {
+        "since": "manga-chapter:38"
+      }
     }
   ]
 }

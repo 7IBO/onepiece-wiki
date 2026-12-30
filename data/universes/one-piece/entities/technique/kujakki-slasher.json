@@ -1,0 +1,25 @@
+{
+  "id": "technique:kujakki-slasher",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "kujakki-slasher",
+  "canonical_name_key": "technique.kujakki-slasher.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.kujakki-slasher.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:110"
+      },
+      {
+        "value_key": "technique.kujakki-slasher.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:110"
+      }
+    ],
+    "technique_type": {
+      "value": "weapon_based"
+    }
+  },
+  "relations": []
+}

@@ -1,0 +1,20 @@
+{
+  "id": "technique:size-attack-s-m-l",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "size-attack-s-m-l",
+  "canonical_name_key": "technique.size-attack-s-m-l.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.size-attack-s-m-l.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:311"
+      }
+    ],
+    "technique_type": {
+      "value": "combo"
+    }
+  },
+  "relations": []
+}

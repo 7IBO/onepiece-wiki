@@ -1,0 +1,33 @@
+{
+  "id": "technique:haute-couture-patchwork",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "haute-couture-patchwork",
+  "canonical_name_key": "technique.haute-couture-patchwork.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.haute-couture-patchwork.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:774"
+      },
+      {
+        "value_key": "technique.haute-couture-patchwork.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:774"
+      }
+    ],
+    "technique_type": {
+      "value": "devil_fruit_based"
+    }
+  },
+  "relations": [
+    {
+      "type": "enabled-by-fruit",
+      "target": "devil-fruit:nui-nui-no-mi",
+      "qualifiers": {
+        "since": "manga-chapter:774"
+      }
+    }
+  ]
+}

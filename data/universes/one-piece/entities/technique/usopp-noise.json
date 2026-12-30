@@ -1,0 +1,20 @@
+{
+  "id": "technique:usopp-noise",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "usopp-noise",
+  "canonical_name_key": "technique.usopp-noise.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.usopp-noise.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:204"
+      }
+    ],
+    "technique_type": {
+      "value": "ranged"
+    }
+  },
+  "relations": []
+}

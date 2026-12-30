@@ -1,0 +1,20 @@
+{
+  "id": "technique:robi-cho-suplex",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "robi-cho-suplex",
+  "canonical_name_key": "technique.robi-cho-suplex.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.robi-cho-suplex.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:469"
+      }
+    ],
+    "technique_type": {
+      "value": "combo"
+    }
+  },
+  "relations": []
+}

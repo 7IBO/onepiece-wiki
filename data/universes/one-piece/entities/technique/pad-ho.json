@@ -1,0 +1,33 @@
+{
+  "id": "technique:pad-ho",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "pad-ho",
+  "canonical_name_key": "technique.pad-ho.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.pad-ho.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:483"
+      },
+      {
+        "value_key": "technique.pad-ho.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:483"
+      }
+    ],
+    "technique_type": {
+      "value": "devil_fruit_based"
+    }
+  },
+  "relations": [
+    {
+      "type": "enabled-by-fruit",
+      "target": "devil-fruit:nikyu-nikyu-no-mi",
+      "qualifiers": {
+        "since": "manga-chapter:484"
+      }
+    }
+  ]
+}

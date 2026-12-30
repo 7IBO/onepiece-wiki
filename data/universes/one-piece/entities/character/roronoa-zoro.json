@@ -174,6 +174,447 @@
       "qualifiers": {
         "since": "manga-chapter:5"
       }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:oni-giri",
+      "qualifiers": {
+        "since": "manga-chapter:17"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:tora-gari",
+      "qualifiers": {
+        "since": "manga-chapter:33"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:santoryu-ogi-sanzen-sekai",
+      "qualifiers": {
+        "since": "manga-chapter:51"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:tatsu-maki",
+      "qualifiers": {
+        "since": "manga-chapter:85"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:toro-nagashi",
+      "qualifiers": {
+        "since": "manga-chapter:85"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:taka-nami",
+      "qualifiers": {
+        "since": "manga-chapter:108"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:yaki-oni-giri",
+      "qualifiers": {
+        "since": "manga-chapter:126"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:gomu-gomu-no-tatsu-epaule-muchi-maki-shoot",
+      "qualifiers": {
+        "since": "manga-chapter:162"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:ushi-bari",
+      "qualifiers": {
+        "since": "manga-chapter:193"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:gazami-dori",
+      "qualifiers": {
+        "since": "manga-chapter:195"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:ittoryu-iai-shishi-sonson",
+      "qualifiers": {
+        "since": "manga-chapter:195"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:sanjuroku-pound-ho",
+      "qualifiers": {
+        "since": "manga-chapter:259"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:hyakuhachi-pound-ho",
+      "qualifiers": {
+        "since": "manga-chapter:271"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:armee-de-lair-power-shoot",
+      "qualifiers": {
+        "since": "manga-chapter:312"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:sai-kuru",
+      "qualifiers": {
+        "since": "manga-chapter:325"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:karasuma-gari",
+      "qualifiers": {
+        "since": "manga-chapter:330"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:gomu-gomu-no-sanbyaku-pound-cannon",
+      "qualifiers": {
+        "since": "manga-chapter:367"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:gyuki-yuzume",
+      "qualifiers": {
+        "since": "manga-chapter:371"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:nitoryu-iai-rashomon",
+      "qualifiers": {
+        "since": "manga-chapter:371"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:enbima-yonezu-oni-giri",
+      "qualifiers": {
+        "since": "manga-chapter:387"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:nanajuni-pound-ho",
+      "qualifiers": {
+        "since": "manga-chapter:401"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:meito-hana-arashi",
+      "qualifiers": {
+        "since": "manga-chapter:410"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:hirameki",
+      "qualifiers": {
+        "since": "manga-chapter:416"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:ichi-gorilla",
+      "qualifiers": {
+        "since": "manga-chapter:416"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:ni-gorilla",
+      "qualifiers": {
+        "since": "manga-chapter:416"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:nigiri",
+      "qualifiers": {
+        "since": "manga-chapter:416"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:nigori-zake",
+      "qualifiers": {
+        "since": "manga-chapter:416"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:otoro",
+      "qualifiers": {
+        "since": "manga-chapter:416"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:samon",
+      "qualifiers": {
+        "since": "manga-chapter:416"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:toro",
+      "qualifiers": {
+        "since": "manga-chapter:416"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:ashura-ichibugin",
+      "qualifiers": {
+        "since": "manga-chapter:417"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:hyokindama",
+      "qualifiers": {
+        "since": "manga-chapter:417"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:kiki-kyutoryu-ashura",
+      "qualifiers": {
+        "since": "manga-chapter:417"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:kokujo-o-tatsumaki",
+      "qualifiers": {
+        "since": "manga-chapter:417"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:600-000-000-belly-jackpot",
+      "qualifiers": {
+        "since": "manga-chapter:448"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:hiryu-kaen",
+      "qualifiers": {
+        "since": "manga-chapter:467"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:maguma",
+      "qualifiers": {
+        "since": "manga-chapter:467"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:dai-gekken",
+      "qualifiers": {
+        "since": "manga-chapter:472"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:knee-crash",
+      "qualifiers": {
+        "since": "manga-chapter:473"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:daibutsu-giri",
+      "qualifiers": {
+        "since": "manga-chapter:475"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:yasha-garasu",
+      "qualifiers": {
+        "since": "manga-chapter:478"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:gomu-gomu-no-diable-mouton-jet-roppyaku-pound-cannon",
+      "qualifiers": {
+        "since": "manga-chapter:509"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:ashura-makyusen",
+      "qualifiers": {
+        "since": "manga-chapter:510"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:santoryu-ogi-rokudo-no-tsuji",
+      "qualifiers": {
+        "since": "manga-chapter:605"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:yakkodori",
+      "qualifiers": {
+        "since": "manga-chapter:617"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:rengoku-oni-giri",
+      "qualifiers": {
+        "since": "manga-chapter:646"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:sanbyakurokuju-pound-ho",
+      "qualifiers": {
+        "since": "manga-chapter:654"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:ul-tora-gari",
+      "qualifiers": {
+        "since": "manga-chapter:656"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:daishinkan",
+      "qualifiers": {
+        "since": "manga-chapter:687"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:senhachiju-pound-ho",
+      "qualifiers": {
+        "since": "manga-chapter:754"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:baki",
+      "qualifiers": {
+        "since": "manga-chapter:777"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:santoryu-ogi-ichidai-sanzen-daisen-sekai",
+      "qualifiers": {
+        "since": "manga-chapter:778"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:nigiri-toro-samon",
+      "qualifiers": {
+        "since": "manga-chapter:913"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:nanahyakuniju-pound-ho",
+      "qualifiers": {
+        "since": "manga-chapter:944"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:homura-saki",
+      "qualifiers": {
+        "since": "manga-chapter:1001"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:homura-saki-rokudo-no-tsuji",
+      "qualifiers": {
+        "since": "manga-chapter:1009"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:ashura-bakkei-moja-no-tawamure",
+      "qualifiers": {
+        "since": "manga-chapter:1010"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:clear-lance",
+      "qualifiers": {
+        "since": "manga-chapter:1027"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:en-o-santoryu-ippyakusanjo-hiryu-jigoku",
+      "qualifiers": {
+        "since": "manga-chapter:1035"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:kokoba-madara-gari",
+      "qualifiers": {
+        "since": "manga-chapter:1110"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:gokuraku-anyo-rashomon",
+      "qualifiers": {
+        "since": "manga-chapter:1117"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:ifrit-jambe-epaule-gear-3-gomu-gomu-no-elephant",
+      "qualifiers": {
+        "since": "manga-chapter:1127"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:aka-oni-okomega",
+      "qualifiers": {
+        "since": "manga-chapter:1177"
+      }
     }
   ]
 }

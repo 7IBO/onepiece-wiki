@@ -1,0 +1,20 @@
+{
+  "id": "technique:rain-spark",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "rain-spark",
+  "canonical_name_key": "technique.rain-spark.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.rain-spark.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:842"
+      }
+    ],
+    "technique_type": {
+      "value": "weapon_based"
+    }
+  },
+  "relations": []
+}

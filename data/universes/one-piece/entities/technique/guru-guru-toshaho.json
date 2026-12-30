@@ -1,0 +1,33 @@
+{
+  "id": "technique:guru-guru-toshaho",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "guru-guru-toshaho",
+  "canonical_name_key": "technique.guru-guru-toshaho.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.guru-guru-toshaho.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:693"
+      },
+      {
+        "value_key": "technique.guru-guru-toshaho.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:693"
+      }
+    ],
+    "technique_type": {
+      "value": "devil_fruit_based"
+    }
+  },
+  "relations": [
+    {
+      "type": "enabled-by-fruit",
+      "target": "devil-fruit:guru-guru-no-mi",
+      "qualifiers": {
+        "since": "manga-chapter:693"
+      }
+    }
+  ]
+}

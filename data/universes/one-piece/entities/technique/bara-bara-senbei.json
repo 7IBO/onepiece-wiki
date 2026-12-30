@@ -1,0 +1,33 @@
+{
+  "id": "technique:bara-bara-senbei",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "bara-bara-senbei",
+  "canonical_name_key": "technique.bara-bara-senbei.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.bara-bara-senbei.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:18"
+      },
+      {
+        "value_key": "technique.bara-bara-senbei.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:18"
+      }
+    ],
+    "technique_type": {
+      "value": "devil_fruit_based"
+    }
+  },
+  "relations": [
+    {
+      "type": "enabled-by-fruit",
+      "target": "devil-fruit:bara-bara-no-mi",
+      "qualifiers": {
+        "since": "manga-chapter:18"
+      }
+    }
+  ]
+}

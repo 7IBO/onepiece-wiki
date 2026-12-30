@@ -1,0 +1,25 @@
+{
+  "id": "technique:jabot",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "jabot",
+  "canonical_name_key": "technique.jabot.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.jabot.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:604"
+      },
+      {
+        "value_key": "technique.jabot.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:604"
+      }
+    ],
+    "technique_type": {
+      "value": "hand_to_hand"
+    }
+  },
+  "relations": []
+}

@@ -1,0 +1,33 @@
+{
+  "id": "technique:seimei-kikan-kaijo",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "seimei-kikan-kaijo",
+  "canonical_name_key": "technique.seimei-kikan-kaijo.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.seimei-kikan-kaijo.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:427"
+      },
+      {
+        "value_key": "technique.seimei-kikan-kaijo.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:427"
+      }
+    ],
+    "technique_type": {
+      "value": "devil_fruit_based"
+    }
+  },
+  "relations": [
+    {
+      "type": "enabled-by-fruit",
+      "target": "devil-fruit:neko-neko-no-mi-model-leopard",
+      "qualifiers": {
+        "since": "manga-chapter:427"
+      }
+    }
+  ]
+}

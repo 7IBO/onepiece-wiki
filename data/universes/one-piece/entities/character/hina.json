@@ -93,6 +93,13 @@
       "qualifiers": {
         "since": "manga-chapter:1024"
       }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:awase-baori",
+      "qualifiers": {
+        "since": "manga-chapter:558"
+      }
     }
   ]
 }

@@ -1,0 +1,28 @@
+{
+  "id": "technique:slam",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "slam",
+  "canonical_name_key": "technique.slam.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.slam.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:452"
+      }
+    ],
+    "technique_type": {
+      "value": "devil_fruit_based"
+    }
+  },
+  "relations": [
+    {
+      "type": "enabled-by-fruit",
+      "target": "devil-fruit:hana-hana-no-mi",
+      "qualifiers": {
+        "since": "manga-chapter:452"
+      }
+    }
+  ]
+}

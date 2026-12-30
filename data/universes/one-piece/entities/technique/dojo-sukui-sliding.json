@@ -1,0 +1,25 @@
+{
+  "id": "technique:dojo-sukui-sliding",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "dojo-sukui-sliding",
+  "canonical_name_key": "technique.dojo-sukui-sliding.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.dojo-sukui-sliding.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:311"
+      },
+      {
+        "value_key": "technique.dojo-sukui-sliding.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:311"
+      }
+    ],
+    "technique_type": {
+      "value": "signature"
+    }
+  },
+  "relations": []
+}

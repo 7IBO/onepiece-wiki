@@ -1,0 +1,25 @@
+{
+  "id": "technique:en-o-santoryu-ippyakusanjo-hiryu-jigoku",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "en-o-santoryu-ippyakusanjo-hiryu-jigoku",
+  "canonical_name_key": "technique.en-o-santoryu-ippyakusanjo-hiryu-jigoku.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.en-o-santoryu-ippyakusanjo-hiryu-jigoku.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:1035"
+      },
+      {
+        "value_key": "technique.en-o-santoryu-ippyakusanjo-hiryu-jigoku.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:1035"
+      }
+    ],
+    "technique_type": {
+      "value": "swordsmanship"
+    }
+  },
+  "relations": []
+}

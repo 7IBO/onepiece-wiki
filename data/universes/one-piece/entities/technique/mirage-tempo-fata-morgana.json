@@ -1,0 +1,25 @@
+{
+  "id": "technique:mirage-tempo-fata-morgana",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "mirage-tempo-fata-morgana",
+  "canonical_name_key": "technique.mirage-tempo-fata-morgana.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.mirage-tempo-fata-morgana.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:411"
+      },
+      {
+        "value_key": "technique.mirage-tempo-fata-morgana.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:411"
+      }
+    ],
+    "technique_type": {
+      "value": "weapon_based"
+    }
+  },
+  "relations": []
+}

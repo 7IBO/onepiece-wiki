@@ -160,6 +160,146 @@
       "qualifiers": {
         "since": "manga-chapter:1024"
       }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:bolo-breath",
+      "qualifiers": {
+        "since": "manga-chapter:922"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:raimei-hakke",
+      "qualifiers": {
+        "since": "manga-chapter:923"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:kaifu",
+      "qualifiers": {
+        "since": "manga-chapter:1002"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:tatsumaki",
+      "qualifiers": {
+        "since": "manga-chapter:1003"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:tatsumaki-kaifu",
+      "qualifiers": {
+        "since": "manga-chapter:1003"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:hakai",
+      "qualifiers": {
+        "since": "manga-chapter:1009"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:kosanze-ragnaraku",
+      "qualifiers": {
+        "since": "manga-chapter:1009"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:kongo-kabura",
+      "qualifiers": {
+        "since": "manga-chapter:1024"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:gundari-ryuseigun",
+      "qualifiers": {
+        "since": "manga-chapter:1037"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:naki-jogo",
+      "qualifiers": {
+        "since": "manga-chapter:1037"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:ochikomi-jogo",
+      "qualifiers": {
+        "since": "manga-chapter:1037"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:okori-jogo",
+      "qualifiers": {
+        "since": "manga-chapter:1037"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:warai-jogo",
+      "qualifiers": {
+        "since": "manga-chapter:1037"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:warai-jogo-ragnaraku",
+      "qualifiers": {
+        "since": "manga-chapter:1037"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:amae-jogo",
+      "qualifiers": {
+        "since": "manga-chapter:1042"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:horai-hakke",
+      "qualifiers": {
+        "since": "manga-chapter:1042"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:satsuriku-jogo",
+      "qualifiers": {
+        "since": "manga-chapter:1042"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:daiitoku-raimei-hakke",
+      "qualifiers": {
+        "since": "manga-chapter:1047"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:kaen-daiko",
+      "qualifiers": {
+        "since": "manga-chapter:1048"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:shoryu-kaen-hakke",
+      "qualifiers": {
+        "since": "manga-chapter:1048"
+      }
     }
   ]
 }

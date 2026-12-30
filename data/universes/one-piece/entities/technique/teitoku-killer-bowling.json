@@ -1,0 +1,20 @@
+{
+  "id": "technique:teitoku-killer-bowling",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "teitoku-killer-bowling",
+  "canonical_name_key": "technique.teitoku-killer-bowling.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.teitoku-killer-bowling.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:770"
+      }
+    ],
+    "technique_type": {
+      "value": "signature"
+    }
+  },
+  "relations": []
+}

@@ -1,0 +1,25 @@
+{
+  "id": "technique:rokutoryu-ogi-rokuto-no-waltz",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "rokutoryu-ogi-rokuto-no-waltz",
+  "canonical_name_key": "technique.rokutoryu-ogi-rokuto-no-waltz.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.rokutoryu-ogi-rokuto-no-waltz.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:85"
+      },
+      {
+        "value_key": "technique.rokutoryu-ogi-rokuto-no-waltz.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:85"
+      }
+    ],
+    "technique_type": {
+      "value": "swordsmanship"
+    }
+  },
+  "relations": []
+}

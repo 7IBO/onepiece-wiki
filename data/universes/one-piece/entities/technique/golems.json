@@ -1,0 +1,33 @@
+{
+  "id": "technique:golems",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "golems",
+  "canonical_name_key": "technique.golems.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.golems.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:1080"
+      },
+      {
+        "value_key": "technique.golems.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:1080"
+      }
+    ],
+    "technique_type": {
+      "value": "devil_fruit_based"
+    }
+  },
+  "relations": [
+    {
+      "type": "enabled-by-fruit",
+      "target": "devil-fruit:gunyo-gunyo-no-mi",
+      "qualifiers": {
+        "since": "manga-chapter:1080"
+      }
+    }
+  ]
+}

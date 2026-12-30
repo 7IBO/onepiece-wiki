@@ -1,0 +1,33 @@
+{
+  "id": "technique:blue-sword",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "blue-sword",
+  "canonical_name_key": "technique.blue-sword.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.blue-sword.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:681"
+      },
+      {
+        "value_key": "technique.blue-sword.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:681"
+      }
+    ],
+    "technique_type": {
+      "value": "devil_fruit_based"
+    }
+  },
+  "relations": [
+    {
+      "type": "enabled-by-fruit",
+      "target": "devil-fruit:gasu-gasu-no-mi",
+      "qualifiers": {
+        "since": "manga-chapter:681"
+      }
+    }
+  ]
+}

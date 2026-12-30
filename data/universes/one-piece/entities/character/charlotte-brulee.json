@@ -104,6 +104,20 @@
       "qualifiers": {
         "since": "manga-chapter:1024"
       }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:mirro-world",
+      "qualifiers": {
+        "since": "manga-chapter:835"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:reflection",
+      "qualifiers": {
+        "since": "manga-chapter:835"
+      }
     }
   ]
 }

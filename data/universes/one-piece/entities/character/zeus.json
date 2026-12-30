@@ -60,6 +60,27 @@
       "qualifiers": {
         "since": "manga-chapter:1024"
       }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:raitei",
+      "qualifiers": {
+        "since": "manga-chapter:933"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:tenman-daijizai-tenjin",
+      "qualifiers": {
+        "since": "manga-chapter:1002"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:pouring-rain-tempo",
+      "qualifiers": {
+        "since": "manga-chapter:1176"
+      }
     }
   ]
 }

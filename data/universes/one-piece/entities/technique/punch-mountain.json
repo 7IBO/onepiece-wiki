@@ -1,0 +1,20 @@
+{
+  "id": "technique:punch-mountain",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "punch-mountain",
+  "canonical_name_key": "technique.punch-mountain.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.punch-mountain.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:264"
+      }
+    ],
+    "technique_type": {
+      "value": "signature"
+    }
+  },
+  "relations": []
+}

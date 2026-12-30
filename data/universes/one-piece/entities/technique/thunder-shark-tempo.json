@@ -1,0 +1,20 @@
+{
+  "id": "technique:thunder-shark-tempo",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "thunder-shark-tempo",
+  "canonical_name_key": "technique.thunder-shark-tempo.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.thunder-shark-tempo.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:1146"
+      }
+    ],
+    "technique_type": {
+      "value": "weapon_based"
+    }
+  },
+  "relations": []
+}

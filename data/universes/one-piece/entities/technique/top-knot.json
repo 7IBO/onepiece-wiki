@@ -1,0 +1,25 @@
+{
+  "id": "technique:top-knot",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "top-knot",
+  "canonical_name_key": "technique.top-knot.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.top-knot.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:380"
+      },
+      {
+        "value_key": "technique.top-knot.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:380"
+      }
+    ],
+    "technique_type": {
+      "value": "weapon_based"
+    }
+  },
+  "relations": []
+}

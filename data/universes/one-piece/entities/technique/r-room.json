@@ -1,0 +1,28 @@
+{
+  "id": "technique:r-room",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "r-room",
+  "canonical_name_key": "technique.r-room.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.r-room.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:1040"
+      }
+    ],
+    "technique_type": {
+      "value": "devil_fruit_based"
+    }
+  },
+  "relations": [
+    {
+      "type": "enabled-by-fruit",
+      "target": "devil-fruit:ope-ope-no-mi",
+      "qualifiers": {
+        "since": "manga-chapter:1040"
+      }
+    }
+  ]
+}

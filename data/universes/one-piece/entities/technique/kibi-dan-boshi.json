@@ -1,0 +1,20 @@
+{
+  "id": "technique:kibi-dan-boshi",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "kibi-dan-boshi",
+  "canonical_name_key": "technique.kibi-dan-boshi.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.kibi-dan-boshi.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:1004"
+      }
+    ],
+    "technique_type": {
+      "value": "ranged"
+    }
+  },
+  "relations": []
+}

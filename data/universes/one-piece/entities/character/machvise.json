@@ -76,6 +76,27 @@
       "qualifiers": {
         "since": "manga-chapter:1024"
       }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:jutton-vise",
+      "qualifiers": {
+        "since": "manga-chapter:747"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:hakai-no-senton-vise",
+      "qualifiers": {
+        "since": "manga-chapter:770"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:jigoku-no-manton-vise",
+      "qualifiers": {
+        "since": "manga-chapter:770"
+      }
     }
   ]
 }

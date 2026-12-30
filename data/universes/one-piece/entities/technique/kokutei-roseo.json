@@ -1,0 +1,33 @@
+{
+  "id": "technique:kokutei-roseo",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "kokutei-roseo",
+  "canonical_name_key": "technique.kokutei-roseo.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.kokutei-roseo.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:149"
+      },
+      {
+        "value_key": "technique.kokutei-roseo.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:149"
+      }
+    ],
+    "technique_type": {
+      "value": "devil_fruit_based"
+    }
+  },
+  "relations": [
+    {
+      "type": "enabled-by-fruit",
+      "target": "devil-fruit:hito-hito-no-mi",
+      "qualifiers": {
+        "since": "manga-chapter:149"
+      }
+    }
+  ]
+}

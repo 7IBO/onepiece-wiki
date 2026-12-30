@@ -1,0 +1,25 @@
+{
+  "id": "technique:nitoryu-iai-rashomon",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "nitoryu-iai-rashomon",
+  "canonical_name_key": "technique.nitoryu-iai-rashomon.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.nitoryu-iai-rashomon.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:371"
+      },
+      {
+        "value_key": "technique.nitoryu-iai-rashomon.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:371"
+      }
+    ],
+    "technique_type": {
+      "value": "swordsmanship"
+    }
+  },
+  "relations": []
+}

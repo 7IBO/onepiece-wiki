@@ -1,0 +1,33 @@
+{
+  "id": "technique:jake-jake-ninin-baori",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "jake-jake-ninin-baori",
+  "canonical_name_key": "technique.jake-jake-ninin-baori.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.jake-jake-ninin-baori.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:716"
+      },
+      {
+        "value_key": "technique.jake-jake-ninin-baori.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:716"
+      }
+    ],
+    "technique_type": {
+      "value": "devil_fruit_based"
+    }
+  },
+  "relations": [
+    {
+      "type": "enabled-by-fruit",
+      "target": "devil-fruit:jake-jake-no-mi",
+      "qualifiers": {
+        "since": "manga-chapter:716"
+      }
+    }
+  ]
+}

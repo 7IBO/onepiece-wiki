@@ -74,6 +74,69 @@
       "qualifiers": {
         "since": "manga-chapter:1024"
       }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:rope-action-round-turn",
+      "qualifiers": {
+        "since": "manga-chapter:326"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:oshioki-ippon-dzuri",
+      "qualifiers": {
+        "since": "manga-chapter:327"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:rope-action-bowline-knot",
+      "qualifiers": {
+        "since": "manga-chapter:327"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:rope-action-half-knot-air-drive",
+      "qualifiers": {
+        "since": "manga-chapter:337"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:pipe-hitch-knives",
+      "qualifiers": {
+        "since": "manga-chapter:347"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:rope-action-figure-of-eight-knot",
+      "qualifiers": {
+        "since": "manga-chapter:377"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:rope-action-timber-hitch-tug",
+      "qualifiers": {
+        "since": "manga-chapter:378"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:top-knot",
+      "qualifiers": {
+        "since": "manga-chapter:380"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:shrouds-and-ratline-knot",
+      "qualifiers": {
+        "since": "manga-chapter:383"
+      }
     }
   ]
 }

@@ -1,0 +1,25 @@
+{
+  "id": "technique:senhachiju-pound-ho",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "senhachiju-pound-ho",
+  "canonical_name_key": "technique.senhachiju-pound-ho.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.senhachiju-pound-ho.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:754"
+      },
+      {
+        "value_key": "technique.senhachiju-pound-ho.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:754"
+      }
+    ],
+    "technique_type": {
+      "value": "swordsmanship"
+    }
+  },
+  "relations": []
+}

@@ -1,0 +1,25 @@
+{
+  "id": "technique:gomu-gomu-no-tatsu-epaule-muchi-maki-shoot",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "gomu-gomu-no-tatsu-epaule-muchi-maki-shoot",
+  "canonical_name_key": "technique.gomu-gomu-no-tatsu-epaule-muchi-maki-shoot.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.gomu-gomu-no-tatsu-epaule-muchi-maki-shoot.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:162"
+      },
+      {
+        "value_key": "technique.gomu-gomu-no-tatsu-epaule-muchi-maki-shoot.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:162"
+      }
+    ],
+    "technique_type": {
+      "value": "combo"
+    }
+  },
+  "relations": []
+}

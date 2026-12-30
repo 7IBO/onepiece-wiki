@@ -1,0 +1,33 @@
+{
+  "id": "technique:kokutei-diamond",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "kokutei-diamond",
+  "canonical_name_key": "technique.kokutei-diamond.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.kokutei-diamond.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:494"
+      },
+      {
+        "value_key": "technique.kokutei-diamond.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:494"
+      }
+    ],
+    "technique_type": {
+      "value": "devil_fruit_based"
+    }
+  },
+  "relations": [
+    {
+      "type": "enabled-by-fruit",
+      "target": "devil-fruit:hito-hito-no-mi",
+      "qualifiers": {
+        "since": "manga-chapter:494"
+      }
+    }
+  ]
+}

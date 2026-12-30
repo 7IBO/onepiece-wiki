@@ -77,6 +77,13 @@
       "qualifiers": {
         "role": "primary_portrait"
       }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:dohatsu-kohai",
+      "qualifiers": {
+        "since": "manga-chapter:1006"
+      }
     }
   ]
 }

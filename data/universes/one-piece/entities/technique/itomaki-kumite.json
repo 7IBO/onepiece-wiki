@@ -1,0 +1,25 @@
+{
+  "id": "technique:itomaki-kumite",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "itomaki-kumite",
+  "canonical_name_key": "technique.itomaki-kumite.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.itomaki-kumite.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:86"
+      },
+      {
+        "value_key": "technique.itomaki-kumite.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:86"
+      }
+    ],
+    "technique_type": {
+      "value": "hand_to_hand"
+    }
+  },
+  "relations": []
+}

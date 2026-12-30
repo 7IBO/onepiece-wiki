@@ -1,0 +1,25 @@
+{
+  "id": "technique:mo-golova",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "mo-golova",
+  "canonical_name_key": "technique.mo-golova.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.mo-golova.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:805"
+      },
+      {
+        "value_key": "technique.mo-golova.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:805"
+      }
+    ],
+    "technique_type": {
+      "value": "hand_to_hand"
+    }
+  },
+  "relations": []
+}

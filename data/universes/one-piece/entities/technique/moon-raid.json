@@ -1,0 +1,20 @@
+{
+  "id": "technique:moon-raid",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "moon-raid",
+  "canonical_name_key": "technique.moon-raid.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.moon-raid.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:995"
+      }
+    ],
+    "technique_type": {
+      "value": "combo"
+    }
+  },
+  "relations": []
+}

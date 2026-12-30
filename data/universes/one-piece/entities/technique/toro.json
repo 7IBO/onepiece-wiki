@@ -1,0 +1,25 @@
+{
+  "id": "technique:toro",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "toro",
+  "canonical_name_key": "technique.toro.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.toro.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:416"
+      },
+      {
+        "value_key": "technique.toro.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:416"
+      }
+    ],
+    "technique_type": {
+      "value": "swordsmanship"
+    }
+  },
+  "relations": []
+}

@@ -1,0 +1,20 @@
+{
+  "id": "technique:punk-attack",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "punk-attack",
+  "canonical_name_key": "technique.punk-attack.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.punk-attack.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:311"
+      }
+    ],
+    "technique_type": {
+      "value": "signature"
+    }
+  },
+  "relations": []
+}

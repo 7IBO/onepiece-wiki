@@ -1,0 +1,20 @@
+{
+  "id": "technique:hamburger-hammer",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "hamburger-hammer",
+  "canonical_name_key": "technique.hamburger-hammer.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.hamburger-hammer.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:311"
+      }
+    ],
+    "technique_type": {
+      "value": "signature"
+    }
+  },
+  "relations": []
+}

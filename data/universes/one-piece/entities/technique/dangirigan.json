@@ -1,0 +1,20 @@
+{
+  "id": "technique:dangirigan",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "dangirigan",
+  "canonical_name_key": "technique.dangirigan.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.dangirigan.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:992"
+      }
+    ],
+    "technique_type": {
+      "value": "signature"
+    }
+  },
+  "relations": []
+}

@@ -48,6 +48,13 @@
       "qualifiers": {
         "since": "manga-chapter:205"
       }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:lady-smash",
+      "qualifiers": {
+        "since": "manga-chapter:207"
+      }
     }
   ]
 }

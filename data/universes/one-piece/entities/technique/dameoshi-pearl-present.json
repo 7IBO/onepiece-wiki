@@ -1,0 +1,25 @@
+{
+  "id": "technique:dameoshi-pearl-present",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "dameoshi-pearl-present",
+  "canonical_name_key": "technique.dameoshi-pearl-present.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.dameoshi-pearl-present.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:59"
+      },
+      {
+        "value_key": "technique.dameoshi-pearl-present.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:59"
+      }
+    ],
+    "technique_type": {
+      "value": "signature"
+    }
+  },
+  "relations": []
+}

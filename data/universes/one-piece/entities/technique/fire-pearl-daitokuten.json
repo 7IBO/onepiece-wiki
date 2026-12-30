@@ -1,0 +1,25 @@
+{
+  "id": "technique:fire-pearl-daitokuten",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "fire-pearl-daitokuten",
+  "canonical_name_key": "technique.fire-pearl-daitokuten.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.fire-pearl-daitokuten.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:55"
+      },
+      {
+        "value_key": "technique.fire-pearl-daitokuten.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:55"
+      }
+    ],
+    "technique_type": {
+      "value": "signature"
+    }
+  },
+  "relations": []
+}

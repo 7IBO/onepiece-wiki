@@ -2724,7 +2724,13 @@
         "devil-fruit"
       ],
       "inverse_inferred": true,
-      "qualifiers": {}
+      "qualifiers": {
+        "since": {
+          "value_type": "source_ref",
+          "enum_ref": null,
+          "required": false
+        }
+      }
     },
     "enabled-by-transformation": {
       "valid_from_types": [
@@ -4506,7 +4512,8 @@
       "ranged",
       "signature",
       "support",
-      "swordsmanship"
+      "swordsmanship",
+      "weapon_based"
     ],
     "theme-song-usage": [
       "ending",

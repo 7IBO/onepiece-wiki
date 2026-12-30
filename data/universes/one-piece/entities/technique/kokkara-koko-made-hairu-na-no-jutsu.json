@@ -1,0 +1,25 @@
+{
+  "id": "technique:kokkara-koko-made-hairu-na-no-jutsu",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "kokkara-koko-made-hairu-na-no-jutsu",
+  "canonical_name_key": "technique.kokkara-koko-made-hairu-na-no-jutsu.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.kokkara-koko-made-hairu-na-no-jutsu.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:464"
+      },
+      {
+        "value_key": "technique.kokkara-koko-made-hairu-na-no-jutsu.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:464"
+      }
+    ],
+    "technique_type": {
+      "value": "ranged"
+    }
+  },
+  "relations": []
+}

@@ -73,6 +73,27 @@
       "qualifiers": {
         "since": "manga-chapter:1024"
       }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:10-000-kilo-press",
+      "qualifiers": {
+        "since": "manga-chapter:112"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:crescendo-stone",
+      "qualifiers": {
+        "since": "manga-chapter:125"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:10-000-kilo-guillotine",
+      "qualifiers": {
+        "since": "manga-chapter:126"
+      }
     }
   ]
 }

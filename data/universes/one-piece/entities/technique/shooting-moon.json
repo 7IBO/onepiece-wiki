@@ -1,0 +1,20 @@
+{
+  "id": "technique:shooting-moon",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "shooting-moon",
+  "canonical_name_key": "technique.shooting-moon.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.shooting-moon.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:709"
+      }
+    ],
+    "technique_type": {
+      "value": "hand_to_hand"
+    }
+  },
+  "relations": []
+}

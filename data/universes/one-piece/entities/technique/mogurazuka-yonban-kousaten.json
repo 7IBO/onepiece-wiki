@@ -1,0 +1,25 @@
+{
+  "id": "technique:mogurazuka-yonban-kousaten",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "mogurazuka-yonban-kousaten",
+  "canonical_name_key": "technique.mogurazuka-yonban-kousaten.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.mogurazuka-yonban-kousaten.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:186"
+      },
+      {
+        "value_key": "technique.mogurazuka-yonban-kousaten.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:186"
+      }
+    ],
+    "technique_type": {
+      "value": "combo"
+    }
+  },
+  "relations": []
+}

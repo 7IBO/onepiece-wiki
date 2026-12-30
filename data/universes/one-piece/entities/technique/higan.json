@@ -1,0 +1,33 @@
+{
+  "id": "technique:higan",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "higan",
+  "canonical_name_key": "technique.higan.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.higan.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:440"
+      },
+      {
+        "value_key": "technique.higan.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:440"
+      }
+    ],
+    "technique_type": {
+      "value": "devil_fruit_based"
+    }
+  },
+  "relations": [
+    {
+      "type": "enabled-by-fruit",
+      "target": "devil-fruit:mera-mera-no-mi",
+      "qualifiers": {
+        "since": "manga-chapter:440"
+      }
+    }
+  ]
+}

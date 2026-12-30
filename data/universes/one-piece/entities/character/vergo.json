@@ -91,6 +91,13 @@
       "qualifiers": {
         "since": "manga-chapter:1024"
       }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:oni-take",
+      "qualifiers": {
+        "since": "manga-chapter:690"
+      }
     }
   ]
 }

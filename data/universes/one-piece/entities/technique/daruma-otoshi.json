@@ -1,0 +1,25 @@
+{
+  "id": "technique:daruma-otoshi",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "daruma-otoshi",
+  "canonical_name_key": "technique.daruma-otoshi.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.daruma-otoshi.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:636"
+      },
+      {
+        "value_key": "technique.daruma-otoshi.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:636"
+      }
+    ],
+    "technique_type": {
+      "value": "signature"
+    }
+  },
+  "relations": []
+}

@@ -1,0 +1,33 @@
+{
+  "id": "technique:henkei-jinjugata",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "henkei-jinjugata",
+  "canonical_name_key": "technique.henkei-jinjugata.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.henkei-jinjugata.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:402"
+      },
+      {
+        "value_key": "technique.henkei-jinjugata.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:402"
+      }
+    ],
+    "technique_type": {
+      "value": "devil_fruit_based"
+    }
+  },
+  "relations": [
+    {
+      "type": "enabled-by-fruit",
+      "target": "devil-fruit:ushi-ushi-no-mi-model-giraffe",
+      "qualifiers": {
+        "since": "manga-chapter:402"
+      }
+    }
+  ]
+}

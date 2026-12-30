@@ -1,0 +1,25 @@
+{
+  "id": "technique:infinitum-explosion",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "infinitum-explosion",
+  "canonical_name_key": "technique.infinitum-explosion.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.infinitum-explosion.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:1165"
+      },
+      {
+        "value_key": "technique.infinitum-explosion.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:1165"
+      }
+    ],
+    "technique_type": {
+      "value": "signature"
+    }
+  },
+  "relations": []
+}

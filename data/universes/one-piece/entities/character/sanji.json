@@ -185,6 +185,510 @@
       "qualifiers": {
         "since": "manga-chapter:832"
       }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:collier-shoot",
+      "qualifiers": {
+        "since": "manga-chapter:73"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:collier",
+      "qualifiers": {
+        "since": "manga-chapter:86"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:cotelette",
+      "qualifiers": {
+        "since": "manga-chapter:86"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:epaule",
+      "qualifiers": {
+        "since": "manga-chapter:86"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:gigot",
+      "qualifiers": {
+        "since": "manga-chapter:86"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:mouton-shot",
+      "qualifiers": {
+        "since": "manga-chapter:86"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:poitrine",
+      "qualifiers": {
+        "since": "manga-chapter:86"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:selle",
+      "qualifiers": {
+        "since": "manga-chapter:86"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:poitrine-shoot",
+      "qualifiers": {
+        "since": "manga-chapter:88"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:reception",
+      "qualifiers": {
+        "since": "manga-chapter:131"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:flanchet-shoot",
+      "qualifiers": {
+        "since": "manga-chapter:135"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:armee-de-lair-gomu-shoot",
+      "qualifiers": {
+        "since": "manga-chapter:146"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:epaule-shoot",
+      "qualifiers": {
+        "since": "manga-chapter:162"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:gomu-gomu-no-tatsu-epaule-muchi-maki-shoot",
+      "qualifiers": {
+        "since": "manga-chapter:162"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:anti-manner-kick-course",
+      "qualifiers": {
+        "since": "manga-chapter:175"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:basse-cote",
+      "qualifiers": {
+        "since": "manga-chapter:188"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:joue-shoot",
+      "qualifiers": {
+        "since": "manga-chapter:188"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:cuisseau",
+      "qualifiers": {
+        "since": "manga-chapter:189"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:flanchet",
+      "qualifiers": {
+        "since": "manga-chapter:189"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:jarret",
+      "qualifiers": {
+        "since": "manga-chapter:189"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:longe",
+      "qualifiers": {
+        "since": "manga-chapter:189"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:quasi",
+      "qualifiers": {
+        "since": "manga-chapter:189"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:queue",
+      "qualifiers": {
+        "since": "manga-chapter:189"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:tendron",
+      "qualifiers": {
+        "since": "manga-chapter:189"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:veau-shot",
+      "qualifiers": {
+        "since": "manga-chapter:189"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:concasse",
+      "qualifiers": {
+        "since": "manga-chapter:250"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:armee-de-lair-power-shoot",
+      "qualifiers": {
+        "since": "manga-chapter:312"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:bouquetiere-shot",
+      "qualifiers": {
+        "since": "manga-chapter:312"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:troisieme-hachis",
+      "qualifiers": {
+        "since": "manga-chapter:312"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:slice-shoot",
+      "qualifiers": {
+        "since": "manga-chapter:320"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:party-table-kick-course",
+      "qualifiers": {
+        "since": "manga-chapter:330"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:brochette",
+      "qualifiers": {
+        "since": "manga-chapter:362"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:collier-frit",
+      "qualifiers": {
+        "since": "manga-chapter:365"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:frites-assorties",
+      "qualifiers": {
+        "since": "manga-chapter:368"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:bouche",
+      "qualifiers": {
+        "since": "manga-chapter:369"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:escalope",
+      "qualifiers": {
+        "since": "manga-chapter:370"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:dents",
+      "qualifiers": {
+        "since": "manga-chapter:372"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:epluchage",
+      "qualifiers": {
+        "since": "manga-chapter:372"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:joue",
+      "qualifiers": {
+        "since": "manga-chapter:372"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:menton",
+      "qualifiers": {
+        "since": "manga-chapter:372"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:nez",
+      "qualifiers": {
+        "since": "manga-chapter:372"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:oeil",
+      "qualifiers": {
+        "since": "manga-chapter:372"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:parage-shot",
+      "qualifiers": {
+        "since": "manga-chapter:372"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:santen-decoupage",
+      "qualifiers": {
+        "since": "manga-chapter:372"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:shishinabe-shoot",
+      "qualifiers": {
+        "since": "manga-chapter:390"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:deuxieme-hachis",
+      "qualifiers": {
+        "since": "manga-chapter:414"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:cuisseau-shoot",
+      "qualifiers": {
+        "since": "manga-chapter:415"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:flambage-shot",
+      "qualifiers": {
+        "since": "manga-chapter:415"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:premiere-hachis",
+      "qualifiers": {
+        "since": "manga-chapter:415"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:600-000-000-belly-jackpot",
+      "qualifiers": {
+        "since": "manga-chapter:448"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:extra-hachis",
+      "qualifiers": {
+        "since": "manga-chapter:464"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:jenga-ho",
+      "qualifiers": {
+        "since": "manga-chapter:475"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:armee-de-lair-kokutei-roseo-shoot",
+      "qualifiers": {
+        "since": "manga-chapter:477"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:diable-mouton-shot",
+      "qualifiers": {
+        "since": "manga-chapter:509"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:gomu-gomu-no-diable-mouton-jet-roppyaku-pound-cannon",
+      "qualifiers": {
+        "since": "manga-chapter:509"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:jabot",
+      "qualifiers": {
+        "since": "manga-chapter:604"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:bien-cuit-grill-shot",
+      "qualifiers": {
+        "since": "manga-chapter:605"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:blue-walk",
+      "qualifiers": {
+        "since": "manga-chapter:605"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:poele-a-frire-spectre",
+      "qualifiers": {
+        "since": "manga-chapter:635"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:sky-walk",
+      "qualifiers": {
+        "since": "manga-chapter:635"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:hell-memories",
+      "qualifiers": {
+        "since": "manga-chapter:646"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:collier-strike",
+      "qualifiers": {
+        "since": "manga-chapter:658"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:flanchet-strike",
+      "qualifiers": {
+        "since": "manga-chapter:681"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:crosse-strike",
+      "qualifiers": {
+        "since": "manga-chapter:870"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:rotisserie-strike",
+      "qualifiers": {
+        "since": "manga-chapter:1015"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:boeuf-burst",
+      "qualifiers": {
+        "since": "manga-chapter:1034"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:jumeau-a-bifteck",
+      "qualifiers": {
+        "since": "manga-chapter:1034"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:paleron",
+      "qualifiers": {
+        "since": "manga-chapter:1034"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:poire",
+      "qualifiers": {
+        "since": "manga-chapter:1034"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:ondo-rare-strike",
+      "qualifiers": {
+        "since": "manga-chapter:1077"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:epaule-strike",
+      "qualifiers": {
+        "since": "manga-chapter:1127"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:ifrit-jambe-epaule-gear-3-gomu-gomu-no-elephant",
+      "qualifiers": {
+        "since": "manga-chapter:1127"
+      }
     }
   ]
 }

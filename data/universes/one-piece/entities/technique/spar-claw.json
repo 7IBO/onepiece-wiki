@@ -1,0 +1,33 @@
+{
+  "id": "technique:spar-claw",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "spar-claw",
+  "canonical_name_key": "technique.spar-claw.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.spar-claw.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:194"
+      },
+      {
+        "value_key": "technique.spar-claw.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:194"
+      }
+    ],
+    "technique_type": {
+      "value": "devil_fruit_based"
+    }
+  },
+  "relations": [
+    {
+      "type": "enabled-by-fruit",
+      "target": "devil-fruit:supa-supa-no-mi",
+      "qualifiers": {
+        "since": "manga-chapter:194"
+      }
+    }
+  ]
+}

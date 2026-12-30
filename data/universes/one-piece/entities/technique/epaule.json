@@ -1,0 +1,25 @@
+{
+  "id": "technique:epaule",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "epaule",
+  "canonical_name_key": "technique.epaule.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.epaule.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:86"
+      },
+      {
+        "value_key": "technique.epaule.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:86"
+      }
+    ],
+    "technique_type": {
+      "value": "hand_to_hand"
+    }
+  },
+  "relations": []
+}

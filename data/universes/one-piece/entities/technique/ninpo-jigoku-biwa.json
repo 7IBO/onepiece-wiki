@@ -1,0 +1,25 @@
+{
+  "id": "technique:ninpo-jigoku-biwa",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "ninpo-jigoku-biwa",
+  "canonical_name_key": "technique.ninpo-jigoku-biwa.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.ninpo-jigoku-biwa.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:984"
+      },
+      {
+        "value_key": "technique.ninpo-jigoku-biwa.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:984"
+      }
+    ],
+    "technique_type": {
+      "value": "signature"
+    }
+  },
+  "relations": []
+}

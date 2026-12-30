@@ -1,0 +1,33 @@
+{
+  "id": "technique:noro-noro-foxy-face-bombs",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "noro-noro-foxy-face-bombs",
+  "canonical_name_key": "technique.noro-noro-foxy-face-bombs.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.noro-noro-foxy-face-bombs.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:314"
+      },
+      {
+        "value_key": "technique.noro-noro-foxy-face-bombs.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:314"
+      }
+    ],
+    "technique_type": {
+      "value": "devil_fruit_based"
+    }
+  },
+  "relations": [
+    {
+      "type": "enabled-by-fruit",
+      "target": "devil-fruit:noro-noro-no-mi",
+      "qualifiers": {
+        "since": "manga-chapter:314"
+      }
+    }
+  ]
+}

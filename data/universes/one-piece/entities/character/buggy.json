@@ -156,6 +156,62 @@
       "qualifiers": {
         "since": "manga-chapter:1024"
       }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:bara-bara-ho",
+      "qualifiers": {
+        "since": "manga-chapter:11"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:chi-o-hau-bara-bara-ho",
+      "qualifiers": {
+        "since": "manga-chapter:17"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:bara-bara-ho-kirihanashi",
+      "qualifiers": {
+        "since": "manga-chapter:18"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:bara-bara-kinkyu-dasshutsu",
+      "qualifiers": {
+        "since": "manga-chapter:18"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:bara-bara-senbei",
+      "qualifiers": {
+        "since": "manga-chapter:18"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:bara-bara-festival",
+      "qualifiers": {
+        "since": "manga-chapter:20"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:bara-bara-car",
+      "qualifiers": {
+        "since": "manga-chapter:100"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:kuchu-kirimomi-dai-circus",
+      "qualifiers": {
+        "since": "manga-chapter:527"
+      }
     }
   ]
 }

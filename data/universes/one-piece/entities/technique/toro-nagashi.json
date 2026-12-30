@@ -1,0 +1,25 @@
+{
+  "id": "technique:toro-nagashi",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "toro-nagashi",
+  "canonical_name_key": "technique.toro-nagashi.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.toro-nagashi.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:85"
+      },
+      {
+        "value_key": "technique.toro-nagashi.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:85"
+      }
+    ],
+    "technique_type": {
+      "value": "swordsmanship"
+    }
+  },
+  "relations": []
+}

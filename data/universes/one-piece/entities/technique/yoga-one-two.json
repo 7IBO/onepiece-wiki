@@ -1,0 +1,20 @@
+{
+  "id": "technique:yoga-one-two",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "yoga-one-two",
+  "canonical_name_key": "technique.yoga-one-two.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.yoga-one-two.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:362"
+      }
+    ],
+    "technique_type": {
+      "value": "signature"
+    }
+  },
+  "relations": []
+}

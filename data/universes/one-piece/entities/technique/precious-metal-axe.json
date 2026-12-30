@@ -1,0 +1,25 @@
+{
+  "id": "technique:precious-metal-axe",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "precious-metal-axe",
+  "canonical_name_key": "technique.precious-metal-axe.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.precious-metal-axe.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:783"
+      },
+      {
+        "value_key": "technique.precious-metal-axe.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:783"
+      }
+    ],
+    "technique_type": {
+      "value": "weapon_based"
+    }
+  },
+  "relations": []
+}

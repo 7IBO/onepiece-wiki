@@ -125,6 +125,27 @@
       "qualifiers": {
         "since": "manga-chapter:835"
       }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:biscuit-hei",
+      "qualifiers": {
+        "since": "manga-chapter:838"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:hard-biscuit",
+      "qualifiers": {
+        "since": "manga-chapter:838"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:honey-pretzel",
+      "qualifiers": {
+        "since": "manga-chapter:838"
+      }
     }
   ]
 }

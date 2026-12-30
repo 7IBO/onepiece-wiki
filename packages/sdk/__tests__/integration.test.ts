@@ -68,7 +68,7 @@ describe('Phase 2 end-to-end', () => {
     expect(luffy!.type).toBe('character');
     expect(luffy!.slug).toBe('monkey-d-luffy');
     expect(luffy!.first_appearance_source).toBe('manga-chapter:1');
-    expect(luffy!.last_appearance_source).toBe('manga-chapter:1053');
+    expect(luffy!.last_appearance_source).toBe('manga-chapter:1188');
   });
 
   it('exposes the historisable bounty as one row per entry', () => {

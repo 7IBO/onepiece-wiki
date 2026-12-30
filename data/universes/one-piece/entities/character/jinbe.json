@@ -138,6 +138,139 @@
       "qualifiers": {
         "since": "manga-chapter:528"
       }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:karakusagawara-seiken",
+      "qualifiers": {
+        "since": "manga-chapter:541"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:gosenmaigawara-seiken",
+      "qualifiers": {
+        "since": "manga-chapter:542"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:kairyu-ipponzeoi",
+      "qualifiers": {
+        "since": "manga-chapter:546"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:mizugokoro",
+      "qualifiers": {
+        "since": "manga-chapter:546"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:yarinami",
+      "qualifiers": {
+        "since": "manga-chapter:546"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:samegawara-seiken",
+      "qualifiers": {
+        "since": "manga-chapter:559"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:samehada-shotei",
+      "qualifiers": {
+        "since": "manga-chapter:559"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:uchimizu",
+      "qualifiers": {
+        "since": "manga-chapter:635"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:nanasenmaigawara-mawashigeri",
+      "qualifiers": {
+        "since": "manga-chapter:639"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:fish-man-karate-ogi-buraikan",
+      "qualifiers": {
+        "since": "manga-chapter:646"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:murasame-jinbe",
+      "qualifiers": {
+        "since": "manga-chapter:875"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:kairagi",
+      "qualifiers": {
+        "since": "manga-chapter:890"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:uzushio-ipponzeoi",
+      "qualifiers": {
+        "since": "manga-chapter:989"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:fish-man-karate-ogi-onigawara-seiken",
+      "qualifiers": {
+        "since": "manga-chapter:1018"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:hikishio-ipponzeoi",
+      "qualifiers": {
+        "since": "manga-chapter:1018"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:soshark",
+      "qualifiers": {
+        "since": "manga-chapter:1018"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:gosenmaigawara-shuto",
+      "qualifiers": {
+        "since": "manga-chapter:1111"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:kata-guruma",
+      "qualifiers": {
+        "since": "manga-chapter:1117"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:umigumo-ipponzeoi",
+      "qualifiers": {
+        "since": "manga-chapter:1145"
+      }
     }
   ]
 }

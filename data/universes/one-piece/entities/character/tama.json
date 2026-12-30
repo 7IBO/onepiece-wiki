@@ -66,6 +66,13 @@
       "qualifiers": {
         "since": "manga-chapter:911"
       }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:kibi-dango",
+      "qualifiers": {
+        "since": "manga-chapter:911"
+      }
     }
   ]
 }

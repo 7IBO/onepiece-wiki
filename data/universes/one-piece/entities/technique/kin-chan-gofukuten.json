@@ -1,0 +1,33 @@
+{
+  "id": "technique:kin-chan-gofukuten",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "kin-chan-gofukuten",
+  "canonical_name_key": "technique.kin-chan-gofukuten.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.kin-chan-gofukuten.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:978"
+      },
+      {
+        "value_key": "technique.kin-chan-gofukuten.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:978"
+      }
+    ],
+    "technique_type": {
+      "value": "devil_fruit_based"
+    }
+  },
+  "relations": [
+    {
+      "type": "enabled-by-fruit",
+      "target": "devil-fruit:fuku-fuku-no-mi",
+      "qualifiers": {
+        "since": "manga-chapter:978"
+      }
+    }
+  ]
+}

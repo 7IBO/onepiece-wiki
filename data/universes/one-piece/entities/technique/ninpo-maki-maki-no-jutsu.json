@@ -1,0 +1,33 @@
+{
+  "id": "technique:ninpo-maki-maki-no-jutsu",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "ninpo-maki-maki-no-jutsu",
+  "canonical_name_key": "technique.ninpo-maki-maki-no-jutsu.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.ninpo-maki-maki-no-jutsu.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:992"
+      },
+      {
+        "value_key": "technique.ninpo-maki-maki-no-jutsu.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:992"
+      }
+    ],
+    "technique_type": {
+      "value": "devil_fruit_based"
+    }
+  },
+  "relations": [
+    {
+      "type": "enabled-by-fruit",
+      "target": "devil-fruit:maki-maki-no-mi",
+      "qualifiers": {
+        "since": "manga-chapter:992"
+      }
+    }
+  ]
+}

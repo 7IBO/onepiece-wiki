@@ -1,0 +1,25 @@
+{
+  "id": "technique:ashura-bakkei-moja-no-tawamure",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "ashura-bakkei-moja-no-tawamure",
+  "canonical_name_key": "technique.ashura-bakkei-moja-no-tawamure.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.ashura-bakkei-moja-no-tawamure.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:1010"
+      },
+      {
+        "value_key": "technique.ashura-bakkei-moja-no-tawamure.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:1010"
+      }
+    ],
+    "technique_type": {
+      "value": "swordsmanship"
+    }
+  },
+  "relations": []
+}

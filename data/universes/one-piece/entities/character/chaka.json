@@ -72,6 +72,13 @@
       "qualifiers": {
         "since": "manga-chapter:1024"
       }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:narikiba",
+      "qualifiers": {
+        "since": "manga-chapter:196"
+      }
     }
   ]
 }

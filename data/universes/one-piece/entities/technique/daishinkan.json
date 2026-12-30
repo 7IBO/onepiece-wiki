@@ -1,0 +1,25 @@
+{
+  "id": "technique:daishinkan",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "daishinkan",
+  "canonical_name_key": "technique.daishinkan.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.daishinkan.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:687"
+      },
+      {
+        "value_key": "technique.daishinkan.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:687"
+      }
+    ],
+    "technique_type": {
+      "value": "swordsmanship"
+    }
+  },
+  "relations": []
+}

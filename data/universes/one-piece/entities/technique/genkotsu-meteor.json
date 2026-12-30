@@ -1,0 +1,25 @@
+{
+  "id": "technique:genkotsu-meteor",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "genkotsu-meteor",
+  "canonical_name_key": "technique.genkotsu-meteor.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.genkotsu-meteor.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:438"
+      },
+      {
+        "value_key": "technique.genkotsu-meteor.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:438"
+      }
+    ],
+    "technique_type": {
+      "value": "signature"
+    }
+  },
+  "relations": []
+}

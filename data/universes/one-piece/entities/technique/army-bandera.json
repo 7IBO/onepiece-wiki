@@ -1,0 +1,33 @@
+{
+  "id": "technique:army-bandera",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "army-bandera",
+  "canonical_name_key": "technique.army-bandera.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.army-bandera.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:768"
+      },
+      {
+        "value_key": "technique.army-bandera.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:768"
+      }
+    ],
+    "technique_type": {
+      "value": "devil_fruit_based"
+    }
+  },
+  "relations": [
+    {
+      "type": "enabled-by-fruit",
+      "target": "devil-fruit:hira-hira-no-mi",
+      "qualifiers": {
+        "since": "manga-chapter:768"
+      }
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "id": "technique:tokudai-nika-no-punch",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "tokudai-nika-no-punch",
+  "canonical_name_key": "technique.tokudai-nika-no-punch.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.tokudai-nika-no-punch.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:1119"
+      },
+      {
+        "value_key": "technique.tokudai-nika-no-punch.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:1119"
+      }
+    ],
+    "technique_type": {
+      "value": "devil_fruit_based"
+    }
+  },
+  "relations": [
+    {
+      "type": "enabled-by-fruit",
+      "target": "devil-fruit:toshi-toshi-no-mi",
+      "qualifiers": {
+        "since": "manga-chapter:1119"
+      }
+    }
+  ]
+}

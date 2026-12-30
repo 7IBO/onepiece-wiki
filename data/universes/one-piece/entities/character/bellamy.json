@@ -99,6 +99,27 @@
         "since": "manga-chapter:222",
         "until": "manga-chapter:706"
       }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:spring-snipe",
+      "qualifiers": {
+        "since": "manga-chapter:231"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:spring-hopper",
+      "qualifiers": {
+        "since": "manga-chapter:232"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:spring-death-knock",
+      "qualifiers": {
+        "since": "manga-chapter:707"
+      }
     }
   ]
 }

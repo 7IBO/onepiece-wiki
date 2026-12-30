@@ -1,0 +1,20 @@
+{
+  "id": "technique:rope-action-bowline-knot",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "rope-action-bowline-knot",
+  "canonical_name_key": "technique.rope-action-bowline-knot.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.rope-action-bowline-knot.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:327"
+      }
+    ],
+    "technique_type": {
+      "value": "weapon_based"
+    }
+  },
+  "relations": []
+}

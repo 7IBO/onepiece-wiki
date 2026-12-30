@@ -1,0 +1,25 @@
+{
+  "id": "technique:fukumen-spank",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "fukumen-spank",
+  "canonical_name_key": "technique.fukumen-spank.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.fukumen-spank.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:370"
+      },
+      {
+        "value_key": "technique.fukumen-spank.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:370"
+      }
+    ],
+    "technique_type": {
+      "value": "hand_to_hand"
+    }
+  },
+  "relations": []
+}

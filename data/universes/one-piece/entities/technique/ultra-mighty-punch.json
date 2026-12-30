@@ -1,0 +1,20 @@
+{
+  "id": "technique:ultra-mighty-punch",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "ultra-mighty-punch",
+  "canonical_name_key": "technique.ultra-mighty-punch.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.ultra-mighty-punch.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:1068"
+      }
+    ],
+    "technique_type": {
+      "value": "signature"
+    }
+  },
+  "relations": []
+}

@@ -1,0 +1,25 @@
+{
+  "id": "technique:gear-2-buso",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "gear-2-buso",
+  "canonical_name_key": "technique.gear-2-buso.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.gear-2-buso.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:644"
+      },
+      {
+        "value_key": "technique.gear-2-buso.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:644"
+      }
+    ],
+    "technique_type": {
+      "value": "haki_based"
+    }
+  },
+  "relations": []
+}

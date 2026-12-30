@@ -153,6 +153,34 @@
         "relation_kind": "mother",
         "since": "manga-chapter:1161"
       }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:black-hole",
+      "qualifiers": {
+        "since": "manga-chapter:441"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:kurouzu",
+      "qualifiers": {
+        "since": "manga-chapter:441"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:liberation",
+      "qualifiers": {
+        "since": "manga-chapter:441"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:gurash",
+      "qualifiers": {
+        "since": "manga-chapter:1064"
+      }
     }
   ]
 }

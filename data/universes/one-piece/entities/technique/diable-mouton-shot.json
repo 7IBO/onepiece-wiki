@@ -1,0 +1,25 @@
+{
+  "id": "technique:diable-mouton-shot",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "diable-mouton-shot",
+  "canonical_name_key": "technique.diable-mouton-shot.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.diable-mouton-shot.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:509"
+      },
+      {
+        "value_key": "technique.diable-mouton-shot.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:509"
+      }
+    ],
+    "technique_type": {
+      "value": "hand_to_hand"
+    }
+  },
+  "relations": []
+}

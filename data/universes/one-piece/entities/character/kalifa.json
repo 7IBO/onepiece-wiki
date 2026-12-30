@@ -98,6 +98,48 @@
       "qualifiers": {
         "since": "manga-chapter:1024"
       }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:ibara-road",
+      "qualifiers": {
+        "since": "manga-chapter:345"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:bubble-master-soap-sheep",
+      "qualifiers": {
+        "since": "manga-chapter:408"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:golden-hour",
+      "qualifiers": {
+        "since": "manga-chapter:408"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:hitsuji-gumo-relax-hour",
+      "qualifiers": {
+        "since": "manga-chapter:408"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:shinaru-shigan-whip",
+      "qualifiers": {
+        "since": "manga-chapter:411"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:hitsuji-gumo-tidal-wave",
+      "qualifiers": {
+        "since": "manga-chapter:412"
+      }
     }
   ]
 }

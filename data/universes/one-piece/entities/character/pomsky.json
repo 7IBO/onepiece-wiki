@@ -50,6 +50,13 @@
       "qualifiers": {
         "since": "manga-chapter:1108"
       }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:rakko-hammer",
+      "qualifiers": {
+        "since": "manga-chapter:1108"
+      }
     }
   ]
 }

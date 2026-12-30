@@ -1,0 +1,25 @@
+{
+  "id": "technique:dojo-racing-circus",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "dojo-racing-circus",
+  "canonical_name_key": "technique.dojo-racing-circus.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.dojo-racing-circus.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:311"
+      },
+      {
+        "value_key": "technique.dojo-racing-circus.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:311"
+      }
+    ],
+    "technique_type": {
+      "value": "signature"
+    }
+  },
+  "relations": []
+}

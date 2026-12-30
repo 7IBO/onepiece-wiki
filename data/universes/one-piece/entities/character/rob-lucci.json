@@ -117,6 +117,104 @@
       "qualifiers": {
         "role": "primary_portrait"
       }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:shigan-oren",
+      "qualifiers": {
+        "since": "manga-chapter:418"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:kamisori",
+      "qualifiers": {
+        "since": "manga-chapter:420"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:rankyaku-hyobi",
+      "qualifiers": {
+        "since": "manga-chapter:421"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:tekkai-utsugi",
+      "qualifiers": {
+        "since": "manga-chapter:421"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:tobu-shigan-bachi",
+      "qualifiers": {
+        "since": "manga-chapter:421"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:rankyaku-gaicho",
+      "qualifiers": {
+        "since": "manga-chapter:422"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:seimei-kikan-kami-e-bushin",
+      "qualifiers": {
+        "since": "manga-chapter:423"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:shigan-madara",
+      "qualifiers": {
+        "since": "manga-chapter:423"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:rokushiki-ogi-rokuogan",
+      "qualifiers": {
+        "since": "manga-chapter:425"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:sai-dai-rin-rokuogan",
+      "qualifiers": {
+        "since": "manga-chapter:427"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:seimei-kikan-kaijo",
+      "qualifiers": {
+        "since": "manga-chapter:427"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:shugan",
+      "qualifiers": {
+        "since": "manga-chapter:1069"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:shugan-oren",
+      "qualifiers": {
+        "since": "manga-chapter:1077"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:shugan-madara",
+      "qualifiers": {
+        "since": "manga-chapter:1110"
+      }
     }
   ]
 }

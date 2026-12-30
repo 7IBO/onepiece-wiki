@@ -1,0 +1,20 @@
+{
+  "id": "technique:demi-cannon",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "demi-cannon",
+  "canonical_name_key": "technique.demi-cannon.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.demi-cannon.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:327"
+      }
+    ],
+    "technique_type": {
+      "value": "signature"
+    }
+  },
+  "relations": []
+}

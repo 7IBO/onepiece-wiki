@@ -1,0 +1,25 @@
+{
+  "id": "technique:galaxy-divide",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "galaxy-divide",
+  "canonical_name_key": "technique.galaxy-divide.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.galaxy-divide.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:1088"
+      },
+      {
+        "value_key": "technique.galaxy-divide.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:1088"
+      }
+    ],
+    "technique_type": {
+      "value": "signature"
+    }
+  },
+  "relations": []
+}

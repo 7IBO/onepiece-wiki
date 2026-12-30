@@ -1,0 +1,25 @@
+{
+  "id": "technique:same-no-ha",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "same-no-ha",
+  "canonical_name_key": "technique.same-no-ha.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.same-no-ha.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:90"
+      },
+      {
+        "value_key": "technique.same-no-ha.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:90"
+      }
+    ],
+    "technique_type": {
+      "value": "signature"
+    }
+  },
+  "relations": []
+}

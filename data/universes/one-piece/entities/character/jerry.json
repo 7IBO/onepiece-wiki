@@ -62,6 +62,27 @@
       "qualifiers": {
         "since": "manga-chapter:1024"
       }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:jerry-aurora-flicker-jab",
+      "qualifiers": {
+        "since": "manga-chapter:362"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:screw-drop-kick",
+      "qualifiers": {
+        "since": "manga-chapter:362"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:yoga-one-two",
+      "qualifiers": {
+        "since": "manga-chapter:362"
+      }
     }
   ]
 }

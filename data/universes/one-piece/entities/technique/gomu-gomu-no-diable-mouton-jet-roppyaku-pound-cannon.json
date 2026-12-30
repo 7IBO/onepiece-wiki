@@ -1,0 +1,25 @@
+{
+  "id": "technique:gomu-gomu-no-diable-mouton-jet-roppyaku-pound-cannon",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "gomu-gomu-no-diable-mouton-jet-roppyaku-pound-cannon",
+  "canonical_name_key": "technique.gomu-gomu-no-diable-mouton-jet-roppyaku-pound-cannon.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.gomu-gomu-no-diable-mouton-jet-roppyaku-pound-cannon.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:509"
+      },
+      {
+        "value_key": "technique.gomu-gomu-no-diable-mouton-jet-roppyaku-pound-cannon.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:509"
+      }
+    ],
+    "technique_type": {
+      "value": "combo"
+    }
+  },
+  "relations": []
+}

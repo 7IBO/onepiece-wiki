@@ -1,0 +1,20 @@
+{
+  "id": "technique:meito-hana-arashi",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "meito-hana-arashi",
+  "canonical_name_key": "technique.meito-hana-arashi.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.meito-hana-arashi.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:410"
+      }
+    ],
+    "technique_type": {
+      "value": "combo"
+    }
+  },
+  "relations": []
+}

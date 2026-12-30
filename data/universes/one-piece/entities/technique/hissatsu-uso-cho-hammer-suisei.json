@@ -1,0 +1,25 @@
+{
+  "id": "technique:hissatsu-uso-cho-hammer-suisei",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "hissatsu-uso-cho-hammer-suisei",
+  "canonical_name_key": "technique.hissatsu-uso-cho-hammer-suisei.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.hissatsu-uso-cho-hammer-suisei.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:186"
+      },
+      {
+        "value_key": "technique.hissatsu-uso-cho-hammer-suisei.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:186"
+      }
+    ],
+    "technique_type": {
+      "value": "combo"
+    }
+  },
+  "relations": []
+}

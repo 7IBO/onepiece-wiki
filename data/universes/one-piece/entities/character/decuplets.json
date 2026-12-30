@@ -57,6 +57,13 @@
       "qualifiers": {
         "role": "primary_portrait"
       }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:gattai",
+      "qualifiers": {
+        "since": "manga-chapter:900"
+      }
     }
   ]
 }

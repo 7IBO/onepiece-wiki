@@ -95,6 +95,13 @@
         "relation_kind": "brother",
         "since": "manga-chapter:962"
       }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:zansetsugama",
+      "qualifiers": {
+        "since": "manga-chapter:992"
+      }
     }
   ]
 }

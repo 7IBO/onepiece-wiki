@@ -102,6 +102,20 @@
       "qualifiers": {
         "since": "manga-chapter:1024"
       }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:silent",
+      "qualifiers": {
+        "since": "manga-chapter:764"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:calm",
+      "qualifiers": {
+        "since": "manga-chapter:765"
+      }
     }
   ]
 }

@@ -1,0 +1,20 @@
+{
+  "id": "technique:franky-triangle-jacker",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "franky-triangle-jacker",
+  "canonical_name_key": "technique.franky-triangle-jacker.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.franky-triangle-jacker.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:404"
+      }
+    ],
+    "technique_type": {
+      "value": "weapon_based"
+    }
+  },
+  "relations": []
+}

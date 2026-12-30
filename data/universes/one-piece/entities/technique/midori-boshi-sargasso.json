@@ -1,0 +1,25 @@
+{
+  "id": "technique:midori-boshi-sargasso",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "midori-boshi-sargasso",
+  "canonical_name_key": "technique.midori-boshi-sargasso.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.midori-boshi-sargasso.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:607"
+      },
+      {
+        "value_key": "technique.midori-boshi-sargasso.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:607"
+      }
+    ],
+    "technique_type": {
+      "value": "ranged"
+    }
+  },
+  "relations": []
+}

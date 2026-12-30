@@ -1,0 +1,20 @@
+{
+  "id": "technique:fresh-fire",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "fresh-fire",
+  "canonical_name_key": "technique.fresh-fire.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.fresh-fire.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:336"
+      }
+    ],
+    "technique_type": {
+      "value": "weapon_based"
+    }
+  },
+  "relations": []
+}

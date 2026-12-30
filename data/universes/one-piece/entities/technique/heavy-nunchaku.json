@@ -1,0 +1,20 @@
+{
+  "id": "technique:heavy-nunchaku",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "heavy-nunchaku",
+  "canonical_name_key": "technique.heavy-nunchaku.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.heavy-nunchaku.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:454"
+      }
+    ],
+    "technique_type": {
+      "value": "weapon_based"
+    }
+  },
+  "relations": []
+}

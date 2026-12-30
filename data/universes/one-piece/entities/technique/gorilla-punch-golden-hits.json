@@ -1,0 +1,20 @@
+{
+  "id": "technique:gorilla-punch-golden-hits",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "gorilla-punch-golden-hits",
+  "canonical_name_key": "technique.gorilla-punch-golden-hits.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.gorilla-punch-golden-hits.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:316"
+      }
+    ],
+    "technique_type": {
+      "value": "hand_to_hand"
+    }
+  },
+  "relations": []
+}

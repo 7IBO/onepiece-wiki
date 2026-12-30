@@ -1,0 +1,20 @@
+{
+  "id": "technique:leg-benedict",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "leg-benedict",
+  "canonical_name_key": "technique.leg-benedict.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.leg-benedict.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:850"
+      }
+    ],
+    "technique_type": {
+      "value": "signature"
+    }
+  },
+  "relations": []
+}

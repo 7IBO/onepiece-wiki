@@ -61,6 +61,13 @@
       "qualifiers": {
         "since": "manga-chapter:711"
       }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:beetle-upper",
+      "qualifiers": {
+        "since": "manga-chapter:774"
+      }
     }
   ]
 }

@@ -1,0 +1,25 @@
+{
+  "id": "technique:appakushi-chokka-koro",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "appakushi-chokka-koro",
+  "canonical_name_key": "technique.appakushi-chokka-koro.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.appakushi-chokka-koro.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:86"
+      },
+      {
+        "value_key": "technique.appakushi-chokka-koro.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:86"
+      }
+    ],
+    "technique_type": {
+      "value": "hand_to_hand"
+    }
+  },
+  "relations": []
+}

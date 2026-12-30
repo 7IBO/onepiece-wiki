@@ -1,0 +1,33 @@
+{
+  "id": "technique:desert-spada",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "desert-spada",
+  "canonical_name_key": "technique.desert-spada.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.desert-spada.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:177"
+      },
+      {
+        "value_key": "technique.desert-spada.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:177"
+      }
+    ],
+    "technique_type": {
+      "value": "devil_fruit_based"
+    }
+  },
+  "relations": [
+    {
+      "type": "enabled-by-fruit",
+      "target": "devil-fruit:suna-suna-no-mi",
+      "qualifiers": {
+        "since": "manga-chapter:177"
+      }
+    }
+  ]
+}

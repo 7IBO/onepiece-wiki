@@ -116,6 +116,13 @@
       "qualifiers": {
         "since": "manga-chapter:1024"
       }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:sube-sube-spur",
+      "qualifiers": {
+        "since": "manga-chapter:100"
+      }
     }
   ]
 }

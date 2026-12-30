@@ -1,0 +1,33 @@
+{
+  "id": "technique:nobori-ryu",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "nobori-ryu",
+  "canonical_name_key": "technique.nobori-ryu.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.nobori-ryu.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:803"
+      },
+      {
+        "value_key": "technique.nobori-ryu.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:803"
+      }
+    ],
+    "technique_type": {
+      "value": "devil_fruit_based"
+    }
+  },
+  "relations": [
+    {
+      "type": "enabled-by-fruit",
+      "target": "devil-fruit:fude-fude-no-mi",
+      "qualifiers": {
+        "since": "manga-chapter:803"
+      }
+    }
+  ]
+}

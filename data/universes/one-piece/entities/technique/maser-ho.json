@@ -1,0 +1,33 @@
+{
+  "id": "technique:maser-ho",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "maser-ho",
+  "canonical_name_key": "technique.maser-ho.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.maser-ho.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:1013"
+      },
+      {
+        "value_key": "technique.maser-ho.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:1013"
+      }
+    ],
+    "technique_type": {
+      "value": "combo"
+    }
+  },
+  "relations": [
+    {
+      "type": "enabled-by-fruit",
+      "target": "devil-fruit:soru-soru-no-mi",
+      "qualifiers": {
+        "since": "manga-chapter:1013"
+      }
+    }
+  ]
+}

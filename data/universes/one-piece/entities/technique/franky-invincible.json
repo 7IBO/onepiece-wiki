@@ -1,0 +1,20 @@
+{
+  "id": "technique:franky-invincible",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "franky-invincible",
+  "canonical_name_key": "technique.franky-invincible.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.franky-invincible.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:372"
+      }
+    ],
+    "technique_type": {
+      "value": "weapon_based"
+    }
+  },
+  "relations": []
+}

@@ -93,6 +93,13 @@
         "relation_kind": "sibling",
         "since": "manga-chapter:962"
       }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:dangirigan",
+      "qualifiers": {
+        "since": "manga-chapter:992"
+      }
     }
   ]
 }

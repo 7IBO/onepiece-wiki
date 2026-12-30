@@ -1,0 +1,33 @@
+{
+  "id": "technique:shinokuni",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "shinokuni",
+  "canonical_name_key": "technique.shinokuni.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.shinokuni.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:691"
+      },
+      {
+        "value_key": "technique.shinokuni.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:691"
+      }
+    ],
+    "technique_type": {
+      "value": "devil_fruit_based"
+    }
+  },
+  "relations": [
+    {
+      "type": "enabled-by-fruit",
+      "target": "devil-fruit:gasu-gasu-no-mi",
+      "qualifiers": {
+        "since": "manga-chapter:691"
+      }
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "id": "technique:tekkai-kenpo-okami-hajiki",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "tekkai-kenpo-okami-hajiki",
+  "canonical_name_key": "technique.tekkai-kenpo-okami-hajiki.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.tekkai-kenpo-okami-hajiki.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:414"
+      },
+      {
+        "value_key": "technique.tekkai-kenpo-okami-hajiki.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:414"
+      }
+    ],
+    "technique_type": {
+      "value": "hand_to_hand"
+    }
+  },
+  "relations": []
+}

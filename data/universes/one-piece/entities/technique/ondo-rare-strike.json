@@ -1,0 +1,25 @@
+{
+  "id": "technique:ondo-rare-strike",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "ondo-rare-strike",
+  "canonical_name_key": "technique.ondo-rare-strike.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.ondo-rare-strike.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:1077"
+      },
+      {
+        "value_key": "technique.ondo-rare-strike.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:1077"
+      }
+    ],
+    "technique_type": {
+      "value": "hand_to_hand"
+    }
+  },
+  "relations": []
+}

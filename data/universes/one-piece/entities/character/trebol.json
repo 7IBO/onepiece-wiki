@@ -76,6 +76,41 @@
       "qualifiers": {
         "since": "manga-chapter:1024"
       }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:beta-beta-chain",
+      "qualifiers": {
+        "since": "manga-chapter:738"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:beta-betton-meteora",
+      "qualifiers": {
+        "since": "manga-chapter:738"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:hanamizu-shinken-shirahadori",
+      "qualifiers": {
+        "since": "manga-chapter:760"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:beto-launcher",
+      "qualifiers": {
+        "since": "manga-chapter:780"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:beta-betton-launcher",
+      "qualifiers": {
+        "since": "manga-chapter:782"
+      }
     }
   ]
 }

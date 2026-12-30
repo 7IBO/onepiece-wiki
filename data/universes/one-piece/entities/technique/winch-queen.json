@@ -1,0 +1,25 @@
+{
+  "id": "technique:winch-queen",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "winch-queen",
+  "canonical_name_key": "technique.winch-queen.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.winch-queen.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:1034"
+      },
+      {
+        "value_key": "technique.winch-queen.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:1034"
+      }
+    ],
+    "technique_type": {
+      "value": "signature"
+    }
+  },
+  "relations": []
+}

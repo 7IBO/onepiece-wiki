@@ -118,6 +118,34 @@
       "qualifiers": {
         "since": "manga-chapter:1024"
       }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:saragi-no-mai",
+      "qualifiers": {
+        "since": "manga-chapter:518"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:heavy-stick",
+      "qualifiers": {
+        "since": "manga-chapter:519"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:modoku",
+      "qualifiers": {
+        "since": "manga-chapter:519"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:hebigami-tsuki-salamander",
+      "qualifiers": {
+        "since": "manga-chapter:520"
+      }
     }
   ]
 }

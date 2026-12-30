@@ -1,0 +1,25 @@
+{
+  "id": "technique:cho-sokuten-tekkai-dama",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "cho-sokuten-tekkai-dama",
+  "canonical_name_key": "technique.cho-sokuten-tekkai-dama.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.cho-sokuten-tekkai-dama.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:406"
+      },
+      {
+        "value_key": "technique.cho-sokuten-tekkai-dama.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:406"
+      }
+    ],
+    "technique_type": {
+      "value": "hand_to_hand"
+    }
+  },
+  "relations": []
+}

@@ -1,0 +1,33 @@
+{
+  "id": "technique:nenshokei-miok-gas",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "nenshokei-miok-gas",
+  "canonical_name_key": "technique.nenshokei-miok-gas.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.nenshokei-miok-gas.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:681"
+      },
+      {
+        "value_key": "technique.nenshokei-miok-gas.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:681"
+      }
+    ],
+    "technique_type": {
+      "value": "devil_fruit_based"
+    }
+  },
+  "relations": [
+    {
+      "type": "enabled-by-fruit",
+      "target": "devil-fruit:gasu-gasu-no-mi",
+      "qualifiers": {
+        "since": "manga-chapter:681"
+      }
+    }
+  ]
+}

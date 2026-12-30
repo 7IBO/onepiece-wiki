@@ -140,6 +140,384 @@
       "qualifiers": {
         "since": "manga-chapter:391"
       }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:clutch",
+      "qualifiers": {
+        "since": "manga-chapter:170"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:seis-fleur",
+      "qualifiers": {
+        "since": "manga-chapter:170"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:tres-fleur",
+      "qualifiers": {
+        "since": "manga-chapter:170"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:dieciseis-fleur",
+      "qualifiers": {
+        "since": "manga-chapter:192"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:strangle",
+      "qualifiers": {
+        "since": "manga-chapter:201"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:ojos-fleur",
+      "qualifiers": {
+        "since": "manga-chapter:237"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:cinco-fleur",
+      "qualifiers": {
+        "since": "manga-chapter:255"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:twist",
+      "qualifiers": {
+        "since": "manga-chapter:258"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:calendula",
+      "qualifiers": {
+        "since": "manga-chapter:264"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:veinte-fleur",
+      "qualifiers": {
+        "since": "manga-chapter:264"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:cien-fleur",
+      "qualifiers": {
+        "since": "manga-chapter:265"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:delphinium",
+      "qualifiers": {
+        "since": "manga-chapter:265"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:hang",
+      "qualifiers": {
+        "since": "manga-chapter:265"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:flip",
+      "qualifiers": {
+        "since": "manga-chapter:307"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:ocho-fleur",
+      "qualifiers": {
+        "since": "manga-chapter:307"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:slap",
+      "qualifiers": {
+        "since": "manga-chapter:420"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:dos-fleur",
+      "qualifiers": {
+        "since": "manga-chapter:437"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:600-000-000-belly-jackpot",
+      "qualifiers": {
+        "since": "manga-chapter:448"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:once-fleur",
+      "qualifiers": {
+        "since": "manga-chapter:452"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:slam",
+      "qualifiers": {
+        "since": "manga-chapter:452"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:wing",
+      "qualifiers": {
+        "since": "manga-chapter:453"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:doce-fleur",
+      "qualifiers": {
+        "since": "manga-chapter:468"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:pierna-fleur",
+      "qualifiers": {
+        "since": "manga-chapter:469"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:robi-cho-suplex",
+      "qualifiers": {
+        "since": "manga-chapter:469"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:spider-net",
+      "qualifiers": {
+        "since": "manga-chapter:470"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:big-tree",
+      "qualifiers": {
+        "since": "manga-chapter:472"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:cuatro-manos",
+      "qualifiers": {
+        "since": "manga-chapter:476"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:hold",
+      "qualifiers": {
+        "since": "manga-chapter:476"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:ochenta-fleur",
+      "qualifiers": {
+        "since": "manga-chapter:476"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:raikotsuken-gavotte-bond-en-avant",
+      "qualifiers": {
+        "since": "manga-chapter:476"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:slalom-vine",
+      "qualifiers": {
+        "since": "manga-chapter:476"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:dos-manos",
+      "qualifiers": {
+        "since": "manga-chapter:494"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:nueve-fleur",
+      "qualifiers": {
+        "since": "manga-chapter:505"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:shock",
+      "qualifiers": {
+        "since": "manga-chapter:510"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:gigantesco-mano",
+      "qualifiers": {
+        "since": "manga-chapter:605"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:mil-fleur",
+      "qualifiers": {
+        "since": "manga-chapter:605"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:stomp",
+      "qualifiers": {
+        "since": "manga-chapter:635"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:doble-clutch",
+      "qualifiers": {
+        "since": "manga-chapter:643"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:rindo",
+      "qualifiers": {
+        "since": "manga-chapter:658"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:cuarenta-fleur",
+      "qualifiers": {
+        "since": "manga-chapter:682"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:spank",
+      "qualifiers": {
+        "since": "manga-chapter:686"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:campo-de-flores",
+      "qualifiers": {
+        "since": "manga-chapter:710"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:diez-fleur",
+      "qualifiers": {
+        "since": "manga-chapter:756"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:cinco-mano",
+      "qualifiers": {
+        "since": "manga-chapter:757"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:kochoran",
+      "qualifiers": {
+        "since": "manga-chapter:773"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:hanagasa",
+      "qualifiers": {
+        "since": "manga-chapter:776"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:freesia",
+      "qualifiers": {
+        "since": "manga-chapter:1020"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:gigante-fleur",
+      "qualifiers": {
+        "since": "manga-chapter:1020"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:tres-mano",
+      "qualifiers": {
+        "since": "manga-chapter:1020"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:demonio-fleur",
+      "qualifiers": {
+        "since": "manga-chapter:1021"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:fish-man-karate-giganteum",
+      "qualifiers": {
+        "since": "manga-chapter:1021"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:gran-jacuzzi-clutch",
+      "qualifiers": {
+        "since": "manga-chapter:1021"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:sea-serpent",
+      "qualifiers": {
+        "since": "manga-chapter:1021"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:craspedia",
+      "qualifiers": {
+        "since": "manga-chapter:1148"
+      }
     }
   ]
 }

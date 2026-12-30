@@ -98,6 +98,41 @@
       "qualifiers": {
         "since": "manga-chapter:1024"
       }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:biken-blue-bird",
+      "qualifiers": {
+        "since": "manga-chapter:708"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:biken-swan-lake",
+      "qualifiers": {
+        "since": "manga-chapter:749"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:biken-zan-t-exupery",
+      "qualifiers": {
+        "since": "manga-chapter:753"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:biken-round-table",
+      "qualifiers": {
+        "since": "manga-chapter:756"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:precious-metal-axe",
+      "qualifiers": {
+        "since": "manga-chapter:783"
+      }
     }
   ]
 }

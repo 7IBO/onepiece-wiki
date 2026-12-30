@@ -107,6 +107,27 @@
       "qualifiers": {
         "since": "manga-chapter:1024"
       }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:yata-no-kagami",
+      "qualifiers": {
+        "since": "manga-chapter:510"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:ama-no-murakumo",
+      "qualifiers": {
+        "since": "manga-chapter:512"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:yasakani-no-magatama",
+      "qualifiers": {
+        "since": "manga-chapter:553"
+      }
     }
   ]
 }

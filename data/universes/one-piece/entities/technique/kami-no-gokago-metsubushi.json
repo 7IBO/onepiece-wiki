@@ -1,0 +1,20 @@
+{
+  "id": "technique:kami-no-gokago-metsubushi",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "kami-no-gokago-metsubushi",
+  "canonical_name_key": "technique.kami-no-gokago-metsubushi.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.kami-no-gokago-metsubushi.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:226"
+      }
+    ],
+    "technique_type": {
+      "value": "signature"
+    }
+  },
+  "relations": []
+}

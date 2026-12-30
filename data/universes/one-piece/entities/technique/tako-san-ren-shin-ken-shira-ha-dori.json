@@ -1,0 +1,25 @@
+{
+  "id": "technique:tako-san-ren-shin-ken-shira-ha-dori",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "tako-san-ren-shin-ken-shira-ha-dori",
+  "canonical_name_key": "technique.tako-san-ren-shin-ken-shira-ha-dori.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.tako-san-ren-shin-ken-shira-ha-dori.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:84"
+      },
+      {
+        "value_key": "technique.tako-san-ren-shin-ken-shira-ha-dori.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:84"
+      }
+    ],
+    "technique_type": {
+      "value": "signature"
+    }
+  },
+  "relations": []
+}

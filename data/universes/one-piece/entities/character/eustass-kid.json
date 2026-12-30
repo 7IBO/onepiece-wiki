@@ -109,6 +109,76 @@
       "qualifiers": {
         "role": "primary_portrait"
       }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:repel",
+      "qualifiers": {
+        "since": "manga-chapter:504"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:punk-rotten",
+      "qualifiers": {
+        "since": "manga-chapter:975"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:punk-gibson",
+      "qualifiers": {
+        "since": "manga-chapter:980"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:punk-vise",
+      "qualifiers": {
+        "since": "manga-chapter:1001"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:slam-gibson",
+      "qualifiers": {
+        "since": "manga-chapter:1002"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:punk-pistols",
+      "qualifiers": {
+        "since": "manga-chapter:1009"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:assign",
+      "qualifiers": {
+        "since": "manga-chapter:1030"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:punk-clash",
+      "qualifiers": {
+        "since": "manga-chapter:1030"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:punk-corna-dio",
+      "qualifiers": {
+        "since": "manga-chapter:1038"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:damned-punk",
+      "qualifiers": {
+        "since": "manga-chapter:1039"
+      }
     }
   ]
 }

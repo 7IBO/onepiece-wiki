@@ -1,0 +1,25 @@
+{
+  "id": "technique:rankyaku-renge",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "rankyaku-renge",
+  "canonical_name_key": "technique.rankyaku-renge.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.rankyaku-renge.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:407"
+      },
+      {
+        "value_key": "technique.rankyaku-renge.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:407"
+      }
+    ],
+    "technique_type": {
+      "value": "hand_to_hand"
+    }
+  },
+  "relations": []
+}

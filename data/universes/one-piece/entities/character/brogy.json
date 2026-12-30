@@ -97,6 +97,34 @@
       "qualifiers": {
         "since": "manga-chapter:116"
       }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:hakoku",
+      "qualifiers": {
+        "since": "manga-chapter:129"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:taiyo-noko",
+      "qualifiers": {
+        "since": "manga-chapter:1110"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:skilja",
+      "qualifiers": {
+        "since": "manga-chapter:1111"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:svalinn",
+      "qualifiers": {
+        "since": "manga-chapter:1111"
+      }
     }
   ]
 }

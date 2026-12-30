@@ -1,0 +1,33 @@
+{
+  "id": "technique:chi-o-hau-bara-bara-ho",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "chi-o-hau-bara-bara-ho",
+  "canonical_name_key": "technique.chi-o-hau-bara-bara-ho.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.chi-o-hau-bara-bara-ho.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:17"
+      },
+      {
+        "value_key": "technique.chi-o-hau-bara-bara-ho.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:17"
+      }
+    ],
+    "technique_type": {
+      "value": "devil_fruit_based"
+    }
+  },
+  "relations": [
+    {
+      "type": "enabled-by-fruit",
+      "target": "devil-fruit:bara-bara-no-mi",
+      "qualifiers": {
+        "since": "manga-chapter:17"
+      }
+    }
+  ]
+}

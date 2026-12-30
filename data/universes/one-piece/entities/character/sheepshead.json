@@ -68,6 +68,13 @@
       "qualifiers": {
         "since": "manga-chapter:1024"
       }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:sheeps-horn",
+      "qualifiers": {
+        "since": "manga-chapter:795"
+      }
     }
   ]
 }

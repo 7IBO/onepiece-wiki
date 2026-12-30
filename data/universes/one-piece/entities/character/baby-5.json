@@ -104,6 +104,48 @@
       "qualifiers": {
         "since": "manga-chapter:1024"
       }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:buki-morphose",
+      "qualifiers": {
+        "since": "manga-chapter:693"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:espada-girl",
+      "qualifiers": {
+        "since": "manga-chapter:693"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:missile-girl",
+      "qualifiers": {
+        "since": "manga-chapter:694"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:revolver-girl",
+      "qualifiers": {
+        "since": "manga-chapter:694"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:sickle-girl",
+      "qualifiers": {
+        "since": "manga-chapter:695"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:revolver-leg",
+      "qualifiers": {
+        "since": "manga-chapter:753"
+      }
     }
   ]
 }

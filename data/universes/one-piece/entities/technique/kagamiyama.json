@@ -1,0 +1,33 @@
+{
+  "id": "technique:kagamiyama",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "kagamiyama",
+  "canonical_name_key": "technique.kagamiyama.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.kagamiyama.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:1025"
+      },
+      {
+        "value_key": "technique.kagamiyama.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:1025"
+      }
+    ],
+    "technique_type": {
+      "value": "devil_fruit_based"
+    }
+  },
+  "relations": [
+    {
+      "type": "enabled-by-fruit",
+      "target": "devil-fruit:inu-inu-no-mi-model-okuchi-no-makami",
+      "qualifiers": {
+        "since": "manga-chapter:1025"
+      }
+    }
+  ]
+}

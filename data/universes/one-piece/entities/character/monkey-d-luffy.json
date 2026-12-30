@@ -236,6 +236,951 @@
       "qualifiers": {
         "since": "manga-chapter:1"
       }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:gomu-gomu-no-pistol",
+      "qualifiers": {
+        "since": "manga-chapter:1"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:gomu-gomu-no-rocket",
+      "qualifiers": {
+        "since": "manga-chapter:4"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:gomu-gomu-no-muchi",
+      "qualifiers": {
+        "since": "manga-chapter:6"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:gomu-gomu-no-tsuchi",
+      "qualifiers": {
+        "since": "manga-chapter:13"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:gomu-gomu-no-fusen",
+      "qualifiers": {
+        "since": "manga-chapter:15"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:gomu-gomu-no-kama",
+      "qualifiers": {
+        "since": "manga-chapter:18"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:gomu-gomu-no-bazooka",
+      "qualifiers": {
+        "since": "manga-chapter:20"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:gomu-gomu-no-gatling",
+      "qualifiers": {
+        "since": "manga-chapter:30"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:gomu-gomu-no-yari",
+      "qualifiers": {
+        "since": "manga-chapter:36"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:gomu-gomu-no-kane",
+      "qualifiers": {
+        "since": "manga-chapter:39"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:gomu-gomu-no-ogama",
+      "qualifiers": {
+        "since": "manga-chapter:53"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:gomu-gomu-no-ono",
+      "qualifiers": {
+        "since": "manga-chapter:59"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:gomu-gomu-no-bullet",
+      "qualifiers": {
+        "since": "manga-chapter:65"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:gomu-gomu-no-ozuchi",
+      "qualifiers": {
+        "since": "manga-chapter:66"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:gomu-gomu-no-kazaguruma",
+      "qualifiers": {
+        "since": "manga-chapter:82"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:gomu-gomu-no-ami",
+      "qualifiers": {
+        "since": "manga-chapter:92"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:gomu-gomu-no-tate",
+      "qualifiers": {
+        "since": "manga-chapter:92"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:gomu-gomu-no-ikebana",
+      "qualifiers": {
+        "since": "manga-chapter:104"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:gomu-gomu-no-tonkachi",
+      "qualifiers": {
+        "since": "manga-chapter:123"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:gomu-gomu-no-stamp",
+      "qualifiers": {
+        "since": "manga-chapter:126"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:armee-de-lair-gomu-shoot",
+      "qualifiers": {
+        "since": "manga-chapter:146"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:gomu-gomu-no-bow-gun",
+      "qualifiers": {
+        "since": "manga-chapter:151"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:gomu-gomu-no-tatsu-epaule-muchi-maki-shoot",
+      "qualifiers": {
+        "since": "manga-chapter:162"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:gomu-gomu-no-dame-da",
+      "qualifiers": {
+        "since": "manga-chapter:167"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:gomu-gomu-no-baku-baku",
+      "qualifiers": {
+        "since": "manga-chapter:178"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:gomu-gomu-no-marunoko",
+      "qualifiers": {
+        "since": "manga-chapter:199"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:gomu-gomu-no-pistol-shot",
+      "qualifiers": {
+        "since": "manga-chapter:200"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:mizu-mizu-no-pistol",
+      "qualifiers": {
+        "since": "manga-chapter:201"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:gomu-gomu-no-storm",
+      "qualifiers": {
+        "since": "manga-chapter:209"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:gomu-gomu-no-hanabi",
+      "qualifiers": {
+        "since": "manga-chapter:242"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:gomu-gomu-no-boh",
+      "qualifiers": {
+        "since": "manga-chapter:281"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:gomu-gomu-no-rifle",
+      "qualifiers": {
+        "since": "manga-chapter:281"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:gomu-gomu-no-tako",
+      "qualifiers": {
+        "since": "manga-chapter:281"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:gomu-gomu-no-tako-hanabi",
+      "qualifiers": {
+        "since": "manga-chapter:281"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:gomu-gomu-no-hanabi-ogon-botan",
+      "qualifiers": {
+        "since": "manga-chapter:282"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:gomu-gomu-no-ogon-rifle",
+      "qualifiers": {
+        "since": "manga-chapter:298"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:gomu-hook",
+      "qualifiers": {
+        "since": "manga-chapter:315"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:gomu-gomu-no-flail",
+      "qualifiers": {
+        "since": "manga-chapter:317"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:gomu-gomu-no-cannon",
+      "qualifiers": {
+        "since": "manga-chapter:330"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:gomu-gomu-no-sanbyaku-pound-cannon",
+      "qualifiers": {
+        "since": "manga-chapter:367"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:gomu-gomu-no-mikata-robo",
+      "qualifiers": {
+        "since": "manga-chapter:377"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:mikata-robo-kick",
+      "qualifiers": {
+        "since": "manga-chapter:377"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:mikata-robo-punch",
+      "qualifiers": {
+        "since": "manga-chapter:377"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:gomu-gomu-no-kazan",
+      "qualifiers": {
+        "since": "manga-chapter:379"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:gomu-gomu-no-jet-bazooka",
+      "qualifiers": {
+        "since": "manga-chapter:388"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:gomu-gomu-no-jet-pistol",
+      "qualifiers": {
+        "since": "manga-chapter:388"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:gomu-gomu-no-jet-stamp",
+      "qualifiers": {
+        "since": "manga-chapter:388"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:gomu-gomu-no-jet-whip",
+      "qualifiers": {
+        "since": "manga-chapter:418"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:gomu-gomu-no-gigant-pistol",
+      "qualifiers": {
+        "since": "manga-chapter:421"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:hone-fusen",
+      "qualifiers": {
+        "since": "manga-chapter:421"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:gomu-gomu-no-gigant-axe",
+      "qualifiers": {
+        "since": "manga-chapter:422"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:gomu-gomu-no-gigant-whip",
+      "qualifiers": {
+        "since": "manga-chapter:422"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:gomu-gomu-no-jet-bullet",
+      "qualifiers": {
+        "since": "manga-chapter:425"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:gomu-gomu-no-twin-jet-pistol",
+      "qualifiers": {
+        "since": "manga-chapter:425"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:gomu-gomu-no-jet-gatling",
+      "qualifiers": {
+        "since": "manga-chapter:427"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:600-000-000-belly-jackpot",
+      "qualifiers": {
+        "since": "manga-chapter:448"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:gomu-gomu-no-gigant-bazooka",
+      "qualifiers": {
+        "since": "manga-chapter:480"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:gomu-gomu-no-gigant-jet-shell",
+      "qualifiers": {
+        "since": "manga-chapter:482"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:gomu-gomu-no-jet-rocket",
+      "qualifiers": {
+        "since": "manga-chapter:482"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:gomu-gomu-no-diable-mouton-jet-roppyaku-pound-cannon",
+      "qualifiers": {
+        "since": "manga-chapter:509"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:gomu-gomu-no-gigant-rifle",
+      "qualifiers": {
+        "since": "manga-chapter:510"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:gomu-gomu-no-tonkachi-rifle",
+      "qualifiers": {
+        "since": "manga-chapter:532"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:gomu-gomu-no-ame",
+      "qualifiers": {
+        "since": "manga-chapter:541"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:gomu-gomu-no-champion-rifle",
+      "qualifiers": {
+        "since": "manga-chapter:546"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:gomu-gomu-no-champion-stamp",
+      "qualifiers": {
+        "since": "manga-chapter:547"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:gomu-gomu-no-gigant-stamp",
+      "qualifiers": {
+        "since": "manga-chapter:547"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:gomu-gomu-no-jet-migawari",
+      "qualifiers": {
+        "since": "manga-chapter:561"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:gomu-gomu-no-migawari",
+      "qualifiers": {
+        "since": "manga-chapter:561"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:gomu-gomu-no-stamp-gatling",
+      "qualifiers": {
+        "since": "manga-chapter:565"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:gomu-gomu-no-gigant-fusen",
+      "qualifiers": {
+        "since": "manga-chapter:571"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:gomu-gomu-no-elephant-gun",
+      "qualifiers": {
+        "since": "manga-chapter:605"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:gomu-gomu-no-jet-hammer",
+      "qualifiers": {
+        "since": "manga-chapter:618"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:atama-buso",
+      "qualifiers": {
+        "since": "manga-chapter:637"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:atama-buso-gomu-gomu-no-kane",
+      "qualifiers": {
+        "since": "manga-chapter:637"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:gomu-gomu-no-snake-shot",
+      "qualifiers": {
+        "since": "manga-chapter:639"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:gear-2-buso",
+      "qualifiers": {
+        "since": "manga-chapter:644"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:gomu-gomu-no-elephant-gatling",
+      "qualifiers": {
+        "since": "manga-chapter:645"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:buso-koka-gomu-gomu-no-gatling",
+      "qualifiers": {
+        "since": "manga-chapter:667"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:gomu-gomu-no-orei-fire",
+      "qualifiers": {
+        "since": "manga-chapter:667"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:gomu-gomu-no-jet-mace",
+      "qualifiers": {
+        "since": "manga-chapter:671"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:gomu-gomu-no-ufo",
+      "qualifiers": {
+        "since": "manga-chapter:678"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:gomu-gomu-no-hawk-gatling",
+      "qualifiers": {
+        "since": "manga-chapter:681"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:gomu-gomu-no-jet-spear",
+      "qualifiers": {
+        "since": "manga-chapter:683"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:gomu-gomu-no-grizzly-magnum",
+      "qualifiers": {
+        "since": "manga-chapter:692"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:gomu-gomu-no-hawk-rifle",
+      "qualifiers": {
+        "since": "manga-chapter:718"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:gomu-gomu-no-thor-elephant-gun",
+      "qualifiers": {
+        "since": "manga-chapter:719"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:gomu-gomu-no-tako-stamp",
+      "qualifiers": {
+        "since": "manga-chapter:761"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:gomu-gomu-no-eagle-bazooka",
+      "qualifiers": {
+        "since": "manga-chapter:782"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:gomu-gomu-no-hawk-whip",
+      "qualifiers": {
+        "since": "manga-chapter:783"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:gomu-gomu-no-culverin",
+      "qualifiers": {
+        "since": "manga-chapter:784"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:gomu-gomu-no-kong-gun",
+      "qualifiers": {
+        "since": "manga-chapter:784"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:gomu-gomu-no-rhino-schneider",
+      "qualifiers": {
+        "since": "manga-chapter:784"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:kinniku-fusen",
+      "qualifiers": {
+        "since": "manga-chapter:784"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:python",
+      "qualifiers": {
+        "since": "manga-chapter:784"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:gomu-gomu-no-double-culverin",
+      "qualifiers": {
+        "since": "manga-chapter:785"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:gomu-gomu-no-leo-bazooka",
+      "qualifiers": {
+        "since": "manga-chapter:785"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:gomu-gomu-no-king-kong-gun",
+      "qualifiers": {
+        "since": "manga-chapter:790"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:gomu-gomu-no-kong-organ",
+      "qualifiers": {
+        "since": "manga-chapter:838"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:gomu-gomu-no-cannonball",
+      "qualifiers": {
+        "since": "manga-chapter:842"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:gomu-gomu-no-hawk-stamp",
+      "qualifiers": {
+        "since": "manga-chapter:879"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:gomu-gomu-no-black-mamba",
+      "qualifiers": {
+        "since": "manga-chapter:895"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:gomu-gomu-no-jet-culverin",
+      "qualifiers": {
+        "since": "manga-chapter:895"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:gomu-gomu-no-king-cobra",
+      "qualifiers": {
+        "since": "manga-chapter:895"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:gomu-gomu-no-gigant-tsuppari",
+      "qualifiers": {
+        "since": "manga-chapter:916"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:gomu-gomu-no-tsuppari",
+      "qualifiers": {
+        "since": "manga-chapter:916"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:gomu-gomu-no-heavy-stamp",
+      "qualifiers": {
+        "since": "manga-chapter:949"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:gomu-gomu-no-red-roc",
+      "qualifiers": {
+        "since": "manga-chapter:1000"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:gomu-gomu-no-kong-gatling",
+      "qualifiers": {
+        "since": "manga-chapter:1002"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:gomu-gomu-no-kong-rifle",
+      "qualifiers": {
+        "since": "manga-chapter:1002"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:gomu-gomu-no-roc-gun",
+      "qualifiers": {
+        "since": "manga-chapter:1036"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:gomu-gomu-no-roc-gatling",
+      "qualifiers": {
+        "since": "manga-chapter:1037"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:gomu-gomu-no-hydra",
+      "qualifiers": {
+        "since": "manga-chapter:1041"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:gomu-gomu-no-over-kong-gun",
+      "qualifiers": {
+        "since": "manga-chapter:1042"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:gomu-gomu-no-dasshutsu-rocket",
+      "qualifiers": {
+        "since": "manga-chapter:1045"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:gomu-gomu-no-gigant",
+      "qualifiers": {
+        "since": "manga-chapter:1045"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:gomu-gomu-no-nawatobi",
+      "qualifiers": {
+        "since": "manga-chapter:1045"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:gomu-gomu-no-kaminari",
+      "qualifiers": {
+        "since": "manga-chapter:1046"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:gomu-gomu-no-bajrang-gun",
+      "qualifiers": {
+        "since": "manga-chapter:1048"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:gomu-gomu-no-mogura-pistol",
+      "qualifiers": {
+        "since": "manga-chapter:1069"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:gomu-gomu-no-dawn-rocket",
+      "qualifiers": {
+        "since": "manga-chapter:1070"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:gomu-gomu-no-dawn-whip",
+      "qualifiers": {
+        "since": "manga-chapter:1070"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:gomu-gomu-no-dawn-stamp",
+      "qualifiers": {
+        "since": "manga-chapter:1093"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:gomu-gomu-no-star-gun",
+      "qualifiers": {
+        "since": "manga-chapter:1094"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:gomu-gomu-no-dawn-gatling",
+      "qualifiers": {
+        "since": "manga-chapter:1107"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:gomu-gomu-no-dawn-cymbal",
+      "qualifiers": {
+        "since": "manga-chapter:1109"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:gomu-gomu-no-dawn-balloon",
+      "qualifiers": {
+        "since": "manga-chapter:1119"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:kaiho-no-nika-punch",
+      "qualifiers": {
+        "since": "manga-chapter:1121"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:gomu-gomu-no-elephant-whip",
+      "qualifiers": {
+        "since": "manga-chapter:1127"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:ifrit-jambe-epaule-gear-3-gomu-gomu-no-elephant",
+      "qualifiers": {
+        "since": "manga-chapter:1127"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:gomu-gomu-no-dawn-pistol",
+      "qualifiers": {
+        "since": "manga-chapter:1128"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:gomu-gomu-no-ude-fusen",
+      "qualifiers": {
+        "since": "manga-chapter:1143"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:gomu-gomu-no-hara-senbei",
+      "qualifiers": {
+        "since": "manga-chapter:1174"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:gomu-gomu-no-dawn-thor-rifle",
+      "qualifiers": {
+        "since": "manga-chapter:1175"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:gomu-gomu-no-majin",
+      "qualifiers": {
+        "since": "manga-chapter:1188"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:gomu-gomu-no-suki-ari-bullet",
+      "qualifiers": {
+        "since": "manga-chapter:1188"
+      }
     }
   ]
 }

@@ -1,0 +1,28 @@
+{
+  "id": "technique:mes",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "mes",
+  "canonical_name_key": "technique.mes.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.mes.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:662"
+      }
+    ],
+    "technique_type": {
+      "value": "devil_fruit_based"
+    }
+  },
+  "relations": [
+    {
+      "type": "enabled-by-fruit",
+      "target": "devil-fruit:ope-ope-no-mi",
+      "qualifiers": {
+        "since": "manga-chapter:662"
+      }
+    }
+  ]
+}

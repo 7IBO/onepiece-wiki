@@ -1,0 +1,25 @@
+{
+  "id": "technique:kaiho-no-nika-punch",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "kaiho-no-nika-punch",
+  "canonical_name_key": "technique.kaiho-no-nika-punch.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.kaiho-no-nika-punch.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:1121"
+      },
+      {
+        "value_key": "technique.kaiho-no-nika-punch.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:1121"
+      }
+    ],
+    "technique_type": {
+      "value": "combo"
+    }
+  },
+  "relations": []
+}

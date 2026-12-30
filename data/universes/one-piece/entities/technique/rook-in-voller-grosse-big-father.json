@@ -1,0 +1,28 @@
+{
+  "id": "technique:rook-in-voller-grosse-big-father",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "rook-in-voller-grosse-big-father",
+  "canonical_name_key": "technique.rook-in-voller-grosse-big-father.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.rook-in-voller-grosse-big-father.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:868"
+      }
+    ],
+    "technique_type": {
+      "value": "devil_fruit_based"
+    }
+  },
+  "relations": [
+    {
+      "type": "enabled-by-fruit",
+      "target": "devil-fruit:shiro-shiro-no-mi",
+      "qualifiers": {
+        "since": "manga-chapter:868"
+      }
+    }
+  ]
+}

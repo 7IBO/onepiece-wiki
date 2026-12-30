@@ -114,6 +114,62 @@
       "qualifiers": {
         "since": "manga-chapter:1024"
       }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:sables",
+      "qualifiers": {
+        "since": "manga-chapter:155"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:barjan",
+      "qualifiers": {
+        "since": "manga-chapter:177"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:desert-girasole",
+      "qualifiers": {
+        "since": "manga-chapter:177"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:desert-spada",
+      "qualifiers": {
+        "since": "manga-chapter:177"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:ground-death",
+      "qualifiers": {
+        "since": "manga-chapter:201"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:ground-secco",
+      "qualifiers": {
+        "since": "manga-chapter:201"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:desert-la-spada",
+      "qualifiers": {
+        "since": "manga-chapter:209"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:sables-pesado",
+      "qualifiers": {
+        "since": "manga-chapter:209"
+      }
     }
   ]
 }

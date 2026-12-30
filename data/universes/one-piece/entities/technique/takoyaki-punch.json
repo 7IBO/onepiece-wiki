@@ -1,0 +1,25 @@
+{
+  "id": "technique:takoyaki-punch",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "takoyaki-punch",
+  "canonical_name_key": "technique.takoyaki-punch.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.takoyaki-punch.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:84"
+      },
+      {
+        "value_key": "technique.takoyaki-punch.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:84"
+      }
+    ],
+    "technique_type": {
+      "value": "signature"
+    }
+  },
+  "relations": []
+}

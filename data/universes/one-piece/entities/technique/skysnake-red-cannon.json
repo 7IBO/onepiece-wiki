@@ -1,0 +1,28 @@
+{
+  "id": "technique:skysnake-red-cannon",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "skysnake-red-cannon",
+  "canonical_name_key": "technique.skysnake-red-cannon.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.skysnake-red-cannon.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:1163"
+      }
+    ],
+    "technique_type": {
+      "value": "devil_fruit_based"
+    }
+  },
+  "relations": [
+    {
+      "type": "enabled-by-fruit",
+      "target": "devil-fruit:bomu-bomu-no-mi",
+      "qualifiers": {
+        "since": "manga-chapter:1163"
+      }
+    }
+  ]
+}

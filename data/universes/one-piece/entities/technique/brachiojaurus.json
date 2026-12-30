@@ -1,0 +1,33 @@
+{
+  "id": "technique:brachiojaurus",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "brachiojaurus",
+  "canonical_name_key": "technique.brachiojaurus.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.brachiojaurus.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:1028"
+      },
+      {
+        "value_key": "technique.brachiojaurus.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:1028"
+      }
+    ],
+    "technique_type": {
+      "value": "devil_fruit_based"
+    }
+  },
+  "relations": [
+    {
+      "type": "enabled-by-fruit",
+      "target": "devil-fruit:ryu-ryu-no-mi-model-brachiosaurus",
+      "qualifiers": {
+        "since": "manga-chapter:1028"
+      }
+    }
+  ]
+}

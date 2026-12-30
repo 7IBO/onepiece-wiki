@@ -1,0 +1,25 @@
+{
+  "id": "technique:dobikkuri-marimo-quatro-hammer",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "dobikkuri-marimo-quatro-hammer",
+  "canonical_name_key": "technique.dobikkuri-marimo-quatro-hammer.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.dobikkuri-marimo-quatro-hammer.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:149"
+      },
+      {
+        "value_key": "technique.dobikkuri-marimo-quatro-hammer.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:149"
+      }
+    ],
+    "technique_type": {
+      "value": "signature"
+    }
+  },
+  "relations": []
+}

@@ -1,0 +1,28 @@
+{
+  "id": "technique:wapol-house",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "wapol-house",
+  "canonical_name_key": "technique.wapol-house.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.wapol-house.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:147"
+      }
+    ],
+    "technique_type": {
+      "value": "devil_fruit_based"
+    }
+  },
+  "relations": [
+    {
+      "type": "enabled-by-fruit",
+      "target": "devil-fruit:baku-baku-no-mi",
+      "qualifiers": {
+        "since": "manga-chapter:147"
+      }
+    }
+  ]
+}

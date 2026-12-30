@@ -1,0 +1,20 @@
+{
+  "id": "technique:general-shield",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "general-shield",
+  "canonical_name_key": "technique.general-shield.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.general-shield.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:693"
+      }
+    ],
+    "technique_type": {
+      "value": "weapon_based"
+    }
+  },
+  "relations": []
+}

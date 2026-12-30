@@ -1,0 +1,28 @@
+{
+  "id": "technique:marianette",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "marianette",
+  "canonical_name_key": "technique.marianette.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.marianette.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:1021"
+      }
+    ],
+    "technique_type": {
+      "value": "devil_fruit_based"
+    }
+  },
+  "relations": [
+    {
+      "type": "enabled-by-fruit",
+      "target": "devil-fruit:kumo-kumo-no-mi-model-rosamygale-grauvogeli",
+      "qualifiers": {
+        "since": "manga-chapter:1021"
+      }
+    }
+  ]
+}

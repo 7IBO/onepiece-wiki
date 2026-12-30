@@ -95,6 +95,20 @@
         "descent": "mixed",
         "since": "manga-chapter:869"
       }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:slow-ballad",
+      "qualifiers": {
+        "since": "manga-chapter:846"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:slow-waltz",
+      "qualifiers": {
+        "since": "manga-chapter:885"
+      }
     }
   ]
 }

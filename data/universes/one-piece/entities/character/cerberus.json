@@ -26,6 +26,13 @@
       "qualifiers": {
         "role": "primary_portrait"
       }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:scramble",
+      "qualifiers": {
+        "since": "manga-chapter:1138"
+      }
     }
   ]
 }

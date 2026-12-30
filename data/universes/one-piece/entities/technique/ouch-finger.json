@@ -1,0 +1,20 @@
+{
+  "id": "technique:ouch-finger",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "ouch-finger",
+  "canonical_name_key": "technique.ouch-finger.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.ouch-finger.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:372"
+      }
+    ],
+    "technique_type": {
+      "value": "weapon_based"
+    }
+  },
+  "relations": []
+}

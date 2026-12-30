@@ -1,0 +1,33 @@
+{
+  "id": "technique:mero-mero-mellow",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "mero-mero-mellow",
+  "canonical_name_key": "technique.mero-mero-mellow.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.mero-mero-mellow.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:516"
+      },
+      {
+        "value_key": "technique.mero-mero-mellow.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:516"
+      }
+    ],
+    "technique_type": {
+      "value": "devil_fruit_based"
+    }
+  },
+  "relations": [
+    {
+      "type": "enabled-by-fruit",
+      "target": "devil-fruit:mero-mero-no-mi",
+      "qualifiers": {
+        "since": "manga-chapter:521"
+      }
+    }
+  ]
+}

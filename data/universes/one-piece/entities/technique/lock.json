@@ -1,0 +1,28 @@
+{
+  "id": "technique:lock",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "lock",
+  "canonical_name_key": "technique.lock.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.lock.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:736"
+      }
+    ],
+    "technique_type": {
+      "value": "devil_fruit_based"
+    }
+  },
+  "relations": [
+    {
+      "type": "enabled-by-fruit",
+      "target": "devil-fruit:hira-hira-no-mi",
+      "qualifiers": {
+        "since": "manga-chapter:736"
+      }
+    }
+  ]
+}

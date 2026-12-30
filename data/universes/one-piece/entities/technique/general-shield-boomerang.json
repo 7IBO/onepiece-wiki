@@ -1,0 +1,20 @@
+{
+  "id": "technique:general-shield-boomerang",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "general-shield-boomerang",
+  "canonical_name_key": "technique.general-shield-boomerang.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.general-shield-boomerang.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:693"
+      }
+    ],
+    "technique_type": {
+      "value": "weapon_based"
+    }
+  },
+  "relations": []
+}

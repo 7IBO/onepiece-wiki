@@ -149,6 +149,139 @@
       "qualifiers": {
         "since": "manga-chapter:498"
       }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:amputate",
+      "qualifiers": {
+        "since": "manga-chapter:504"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:room",
+      "qualifiers": {
+        "since": "manga-chapter:504"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:shambles",
+      "qualifiers": {
+        "since": "manga-chapter:504"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:takt",
+      "qualifiers": {
+        "since": "manga-chapter:660"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:scan",
+      "qualifiers": {
+        "since": "manga-chapter:661"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:mes",
+      "qualifiers": {
+        "since": "manga-chapter:662"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:counter-shock",
+      "qualifiers": {
+        "since": "manga-chapter:667"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:radio-knife",
+      "qualifiers": {
+        "since": "manga-chapter:759"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:injection-shot",
+      "qualifiers": {
+        "since": "manga-chapter:760"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:jinkaku-ishoku-shujutsu",
+      "qualifiers": {
+        "since": "manga-chapter:761"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:gamma-knife",
+      "qualifiers": {
+        "since": "manga-chapter:781"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:sterben",
+      "qualifiers": {
+        "since": "manga-chapter:782"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:curtain",
+      "qualifiers": {
+        "since": "manga-chapter:1010"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:anesthesia",
+      "qualifiers": {
+        "since": "manga-chapter:1030"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:k-room",
+      "qualifiers": {
+        "since": "manga-chapter:1030"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:shock-wille",
+      "qualifiers": {
+        "since": "manga-chapter:1030"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:puncture-wille",
+      "qualifiers": {
+        "since": "manga-chapter:1039"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:r-room",
+      "qualifiers": {
+        "since": "manga-chapter:1040"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:silent-trafalgar-law",
+      "qualifiers": {
+        "since": "manga-chapter:1040"
+      }
     }
   ]
 }

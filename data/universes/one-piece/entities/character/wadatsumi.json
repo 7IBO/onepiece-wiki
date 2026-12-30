@@ -76,6 +76,13 @@
       "qualifiers": {
         "since": "manga-chapter:606"
       }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:mega-nyudo",
+      "qualifiers": {
+        "since": "manga-chapter:642"
+      }
     }
   ]
 }

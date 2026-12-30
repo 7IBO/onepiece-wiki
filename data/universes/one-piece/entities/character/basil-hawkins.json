@@ -119,6 +119,34 @@
       "qualifiers": {
         "since": "manga-chapter:498"
       }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:goma-no-so",
+      "qualifiers": {
+        "since": "manga-chapter:509"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:straw-mans-card",
+      "qualifiers": {
+        "since": "manga-chapter:913"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:death-upright",
+      "qualifiers": {
+        "since": "manga-chapter:1029"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:the-tower",
+      "qualifiers": {
+        "since": "manga-chapter:1029"
+      }
     }
   ]
 }

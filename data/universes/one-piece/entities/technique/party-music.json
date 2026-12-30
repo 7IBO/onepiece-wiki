@@ -1,0 +1,20 @@
+{
+  "id": "technique:party-music",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "party-music",
+  "canonical_name_key": "technique.party-music.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.party-music.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:635"
+      }
+    ],
+    "technique_type": {
+      "value": "weapon_based"
+    }
+  },
+  "relations": []
+}

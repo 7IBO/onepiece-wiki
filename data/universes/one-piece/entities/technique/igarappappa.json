@@ -1,0 +1,20 @@
+{
+  "id": "technique:igarappappa",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "igarappappa",
+  "canonical_name_key": "technique.igarappappa.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.igarappappa.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:110"
+      }
+    ],
+    "technique_type": {
+      "value": "signature"
+    }
+  },
+  "relations": []
+}

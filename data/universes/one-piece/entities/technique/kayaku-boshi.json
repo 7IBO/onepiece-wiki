@@ -1,0 +1,25 @@
+{
+  "id": "technique:kayaku-boshi",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "kayaku-boshi",
+  "canonical_name_key": "technique.kayaku-boshi.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.kayaku-boshi.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:39"
+      },
+      {
+        "value_key": "technique.kayaku-boshi.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:39"
+      }
+    ],
+    "technique_type": {
+      "value": "ranged"
+    }
+  },
+  "relations": []
+}

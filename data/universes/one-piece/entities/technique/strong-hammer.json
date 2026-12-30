@@ -1,0 +1,20 @@
+{
+  "id": "technique:strong-hammer",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "strong-hammer",
+  "canonical_name_key": "technique.strong-hammer.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.strong-hammer.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:370"
+      }
+    ],
+    "technique_type": {
+      "value": "weapon_based"
+    }
+  },
+  "relations": []
+}

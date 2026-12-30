@@ -1,0 +1,25 @@
+{
+  "id": "technique:parage-shot",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "parage-shot",
+  "canonical_name_key": "technique.parage-shot.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.parage-shot.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:372"
+      },
+      {
+        "value_key": "technique.parage-shot.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:372"
+      }
+    ],
+    "technique_type": {
+      "value": "hand_to_hand"
+    }
+  },
+  "relations": []
+}

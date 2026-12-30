@@ -66,6 +66,41 @@
       "qualifiers": {
         "since": "manga-chapter:1024"
       }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:uragiri-no-kuro",
+      "qualifiers": {
+        "since": "manga-chapter:123"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:kanashimi-no-ao",
+      "qualifiers": {
+        "since": "manga-chapter:124"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:nagomi-no-midori",
+      "qualifiers": {
+        "since": "manga-chapter:124"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:togyu-no-aka",
+      "qualifiers": {
+        "since": "manga-chapter:124"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:warai-no-kiiro",
+      "qualifiers": {
+        "since": "manga-chapter:124"
+      }
     }
   ]
 }

@@ -1,0 +1,25 @@
+{
+  "id": "technique:modoku-no-ken",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "modoku-no-ken",
+  "canonical_name_key": "technique.modoku-no-ken.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.modoku-no-ken.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:646"
+      },
+      {
+        "value_key": "technique.modoku-no-ken.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:646"
+      }
+    ],
+    "technique_type": {
+      "value": "swordsmanship"
+    }
+  },
+  "relations": []
+}

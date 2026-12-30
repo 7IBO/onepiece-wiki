@@ -47,6 +47,20 @@
       "qualifiers": {
         "since": "manga-chapter:607"
       }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:utase-ami",
+      "qualifiers": {
+        "since": "manga-chapter:609"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:dorei-tank",
+      "qualifiers": {
+        "since": "manga-chapter:642"
+      }
     }
   ]
 }

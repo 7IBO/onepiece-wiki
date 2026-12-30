@@ -1,0 +1,20 @@
+{
+  "id": "technique:shower-tempo",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "shower-tempo",
+  "canonical_name_key": "technique.shower-tempo.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.shower-tempo.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:654"
+      }
+    ],
+    "technique_type": {
+      "value": "weapon_based"
+    }
+  },
+  "relations": []
+}

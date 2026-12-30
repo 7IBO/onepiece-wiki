@@ -1,0 +1,28 @@
+{
+  "id": "technique:20-000-000-v",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "20-000-000-v",
+  "canonical_name_key": "technique.20-000-000-v.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.20-000-000-v.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:274"
+      }
+    ],
+    "technique_type": {
+      "value": "devil_fruit_based"
+    }
+  },
+  "relations": [
+    {
+      "type": "enabled-by-fruit",
+      "target": "devil-fruit:goro-goro-no-mi",
+      "qualifiers": {
+        "since": "manga-chapter:274"
+      }
+    }
+  ]
+}

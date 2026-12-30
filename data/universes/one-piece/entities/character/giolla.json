@@ -76,6 +76,20 @@
       "qualifiers": {
         "since": "manga-chapter:1024"
       }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:broken-fu-art",
+      "qualifiers": {
+        "since": "manga-chapter:718"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:dying-art",
+      "qualifiers": {
+        "since": "manga-chapter:722"
+      }
     }
   ]
 }

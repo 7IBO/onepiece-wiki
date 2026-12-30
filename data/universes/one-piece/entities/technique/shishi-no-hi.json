@@ -1,0 +1,25 @@
+{
+  "id": "technique:shishi-no-hi",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "shishi-no-hi",
+  "canonical_name_key": "technique.shishi-no-hi.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.shishi-no-hi.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:917"
+      },
+      {
+        "value_key": "technique.shishi-no-hi.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:917"
+      }
+    ],
+    "technique_type": {
+      "value": "signature"
+    }
+  },
+  "relations": []
+}

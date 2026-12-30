@@ -1,0 +1,25 @@
+{
+  "id": "technique:x-calibur",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "x-calibur",
+  "canonical_name_key": "technique.x-calibur.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.x-calibur.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:990"
+      },
+      {
+        "value_key": "technique.x-calibur.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:990"
+      }
+    ],
+    "technique_type": {
+      "value": "signature"
+    }
+  },
+  "relations": []
+}

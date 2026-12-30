@@ -1,0 +1,25 @@
+{
+  "id": "technique:epluchage",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "epluchage",
+  "canonical_name_key": "technique.epluchage.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.epluchage.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:372"
+      },
+      {
+        "value_key": "technique.epluchage.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:372"
+      }
+    ],
+    "technique_type": {
+      "value": "signature"
+    }
+  },
+  "relations": []
+}

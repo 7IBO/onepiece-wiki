@@ -1,0 +1,33 @@
+{
+  "id": "technique:death-enjambre",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "death-enjambre",
+  "canonical_name_key": "technique.death-enjambre.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.death-enjambre.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:776"
+      },
+      {
+        "value_key": "technique.death-enjambre.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:776"
+      }
+    ],
+    "technique_type": {
+      "value": "devil_fruit_based"
+    }
+  },
+  "relations": [
+    {
+      "type": "enabled-by-fruit",
+      "target": "devil-fruit:hira-hira-no-mi",
+      "qualifiers": {
+        "since": "manga-chapter:776"
+      }
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "id": "technique:thunder-lance-tempo",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "thunder-lance-tempo",
+  "canonical_name_key": "technique.thunder-lance-tempo.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.thunder-lance-tempo.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:412"
+      },
+      {
+        "value_key": "technique.thunder-lance-tempo.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:412"
+      }
+    ],
+    "technique_type": {
+      "value": "weapon_based"
+    }
+  },
+  "relations": []
+}

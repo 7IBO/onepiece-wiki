@@ -76,6 +76,20 @@
       "qualifiers": {
         "since": "manga-chapter:613"
       }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:daruma-otoshi",
+      "qualifiers": {
+        "since": "manga-chapter:636"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:hi-daruma-cutter",
+      "qualifiers": {
+        "since": "manga-chapter:643"
+      }
     }
   ]
 }

@@ -1,0 +1,25 @@
+{
+  "id": "technique:zanshu-claw",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "zanshu-claw",
+  "canonical_name_key": "technique.zanshu-claw.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.zanshu-claw.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:1001"
+      },
+      {
+        "value_key": "technique.zanshu-claw.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:1001"
+      }
+    ],
+    "technique_type": {
+      "value": "weapon_based"
+    }
+  },
+  "relations": []
+}

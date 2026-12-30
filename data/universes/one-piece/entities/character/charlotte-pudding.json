@@ -105,6 +105,20 @@
         "descent": "mixed",
         "since": "manga-chapter:853"
       }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:edit",
+      "qualifiers": {
+        "since": "manga-chapter:851"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:memories-fil-flashback",
+      "qualifiers": {
+        "since": "manga-chapter:876"
+      }
     }
   ]
 }

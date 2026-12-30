@@ -69,6 +69,48 @@
       "qualifiers": {
         "since": "manga-chapter:1024"
       }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:fushi-bushi-no-itami",
+      "qualifiers": {
+        "since": "manga-chapter:771"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:g-no-kokuin",
+      "qualifiers": {
+        "since": "manga-chapter:771"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:jioken-kyukyoku-no-higi-sento-ho-ken",
+      "qualifiers": {
+        "since": "manga-chapter:771"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:kata-kori",
+      "qualifiers": {
+        "since": "manga-chapter:771"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:me-no-tsukare",
+      "qualifiers": {
+        "since": "manga-chapter:771"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:yotsu-no-kamae",
+      "qualifiers": {
+        "since": "manga-chapter:771"
+      }
     }
   ]
 }

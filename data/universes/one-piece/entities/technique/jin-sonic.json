@@ -1,0 +1,25 @@
+{
+  "id": "technique:jin-sonic",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "jin-sonic",
+  "canonical_name_key": "technique.jin-sonic.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.jin-sonic.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:1029"
+      },
+      {
+        "value_key": "technique.jin-sonic.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:1029"
+      }
+    ],
+    "technique_type": {
+      "value": "weapon_based"
+    }
+  },
+  "relations": []
+}

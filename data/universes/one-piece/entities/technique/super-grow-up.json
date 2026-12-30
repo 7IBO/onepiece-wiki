@@ -1,0 +1,20 @@
+{
+  "id": "technique:super-grow-up",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "super-grow-up",
+  "canonical_name_key": "technique.super-grow-up.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.super-grow-up.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:758"
+      }
+    ],
+    "technique_type": {
+      "value": "ranged"
+    }
+  },
+  "relations": []
+}

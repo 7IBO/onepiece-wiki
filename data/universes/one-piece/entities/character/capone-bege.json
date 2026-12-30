@@ -125,6 +125,20 @@
       "qualifiers": {
         "since": "manga-chapter:857"
       }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:castle-tank",
+      "qualifiers": {
+        "since": "manga-chapter:813"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:rook-in-voller-grosse-big-father",
+      "qualifiers": {
+        "since": "manga-chapter:868"
+      }
     }
   ]
 }

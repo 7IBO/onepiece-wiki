@@ -1,0 +1,25 @@
+{
+  "id": "technique:me-no-tsukare",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "me-no-tsukare",
+  "canonical_name_key": "technique.me-no-tsukare.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.me-no-tsukare.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:771"
+      },
+      {
+        "value_key": "technique.me-no-tsukare.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:771"
+      }
+    ],
+    "technique_type": {
+      "value": "hand_to_hand"
+    }
+  },
+  "relations": []
+}

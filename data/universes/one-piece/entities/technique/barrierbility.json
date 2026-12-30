@@ -1,0 +1,33 @@
+{
+  "id": "technique:barrierbility",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "barrierbility",
+  "canonical_name_key": "technique.barrierbility.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.barrierbility.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:757"
+      },
+      {
+        "value_key": "technique.barrierbility.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:757"
+      }
+    ],
+    "technique_type": {
+      "value": "devil_fruit_based"
+    }
+  },
+  "relations": [
+    {
+      "type": "enabled-by-fruit",
+      "target": "devil-fruit:bari-bari-no-mi",
+      "qualifiers": {
+        "since": "manga-chapter:757"
+      }
+    }
+  ]
+}

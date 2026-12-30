@@ -1,0 +1,33 @@
+{
+  "id": "technique:shogekiha",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "shogekiha",
+  "canonical_name_key": "technique.shogekiha.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.shogekiha.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:578"
+      },
+      {
+        "value_key": "technique.shogekiha.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:578"
+      }
+    ],
+    "technique_type": {
+      "value": "devil_fruit_based"
+    }
+  },
+  "relations": [
+    {
+      "type": "enabled-by-fruit",
+      "target": "devil-fruit:hito-hito-no-mi-model-daibutsu",
+      "qualifiers": {
+        "since": "manga-chapter:594"
+      }
+    }
+  ]
+}

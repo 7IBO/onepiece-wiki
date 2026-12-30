@@ -1,0 +1,20 @@
+{
+  "id": "technique:screw-drop-kick",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "screw-drop-kick",
+  "canonical_name_key": "technique.screw-drop-kick.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.screw-drop-kick.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:362"
+      }
+    ],
+    "technique_type": {
+      "value": "signature"
+    }
+  },
+  "relations": []
+}

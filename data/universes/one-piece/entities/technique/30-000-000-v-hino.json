@@ -1,0 +1,33 @@
+{
+  "id": "technique:30-000-000-v-hino",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "30-000-000-v-hino",
+  "canonical_name_key": "technique.30-000-000-v-hino.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.30-000-000-v-hino.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:276"
+      },
+      {
+        "value_key": "technique.30-000-000-v-hino.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:276"
+      }
+    ],
+    "technique_type": {
+      "value": "devil_fruit_based"
+    }
+  },
+  "relations": [
+    {
+      "type": "enabled-by-fruit",
+      "target": "devil-fruit:goro-goro-no-mi",
+      "qualifiers": {
+        "since": "manga-chapter:276"
+      }
+    }
+  ]
+}

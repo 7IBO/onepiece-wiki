@@ -67,6 +67,20 @@
       "qualifiers": {
         "since": "manga-chapter:1024"
       }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:bikkuri-tamatsuki",
+      "qualifiers": {
+        "since": "manga-chapter:247"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:bikkuri-tamakazura-tama-dragon",
+      "qualifiers": {
+        "since": "manga-chapter:250"
+      }
     }
   ]
 }

@@ -1,0 +1,33 @@
+{
+  "id": "technique:bara-bara-car",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "bara-bara-car",
+  "canonical_name_key": "technique.bara-bara-car.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.bara-bara-car.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:100"
+      },
+      {
+        "value_key": "technique.bara-bara-car.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:100"
+      }
+    ],
+    "technique_type": {
+      "value": "devil_fruit_based"
+    }
+  },
+  "relations": [
+    {
+      "type": "enabled-by-fruit",
+      "target": "devil-fruit:bara-bara-no-mi",
+      "qualifiers": {
+        "since": "manga-chapter:100"
+      }
+    }
+  ]
+}

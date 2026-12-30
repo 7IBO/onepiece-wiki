@@ -1,0 +1,28 @@
+{
+  "id": "technique:marma-raid",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "marma-raid",
+  "canonical_name_key": "technique.marma-raid.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.marma-raid.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:1029"
+      }
+    ],
+    "technique_type": {
+      "value": "devil_fruit_based"
+    }
+  },
+  "relations": [
+    {
+      "type": "enabled-by-fruit",
+      "target": "devil-fruit:soru-soru-no-mi",
+      "qualifiers": {
+        "since": "manga-chapter:1029"
+      }
+    }
+  ]
+}

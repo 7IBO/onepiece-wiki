@@ -1,0 +1,25 @@
+{
+  "id": "technique:electrical-luna",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "electrical-luna",
+  "canonical_name_key": "technique.electrical-luna.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.electrical-luna.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:849"
+      },
+      {
+        "value_key": "technique.electrical-luna.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:849"
+      }
+    ],
+    "technique_type": {
+      "value": "hand_to_hand"
+    }
+  },
+  "relations": []
+}

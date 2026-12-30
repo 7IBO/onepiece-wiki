@@ -1,0 +1,28 @@
+{
+  "id": "technique:iba-launcher",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "iba-launcher",
+  "canonical_name_key": "technique.iba-launcher.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.iba-launcher.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:1175"
+      }
+    ],
+    "technique_type": {
+      "value": "devil_fruit_based"
+    }
+  },
+  "relations": [
+    {
+      "type": "enabled-by-fruit",
+      "target": "devil-fruit:iba-iba-no-mi",
+      "qualifiers": {
+        "since": "manga-chapter:1175"
+      }
+    }
+  ]
+}

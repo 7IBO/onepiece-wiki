@@ -1,0 +1,28 @@
+{
+  "id": "technique:hard-biscuit",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "hard-biscuit",
+  "canonical_name_key": "technique.hard-biscuit.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.hard-biscuit.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:838"
+      }
+    ],
+    "technique_type": {
+      "value": "devil_fruit_based"
+    }
+  },
+  "relations": [
+    {
+      "type": "enabled-by-fruit",
+      "target": "devil-fruit:bisu-bisu-no-mi",
+      "qualifiers": {
+        "since": "manga-chapter:838"
+      }
+    }
+  ]
+}

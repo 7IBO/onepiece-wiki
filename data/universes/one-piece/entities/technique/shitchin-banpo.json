@@ -1,0 +1,25 @@
+{
+  "id": "technique:shitchin-banpo",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "shitchin-banpo",
+  "canonical_name_key": "technique.shitchin-banpo.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.shitchin-banpo.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:631"
+      },
+      {
+        "value_key": "technique.shitchin-banpo.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:631"
+      }
+    ],
+    "technique_type": {
+      "value": "weapon_based"
+    }
+  },
+  "relations": []
+}

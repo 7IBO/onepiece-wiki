@@ -1,0 +1,25 @@
+{
+  "id": "technique:gungnir",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "gungnir",
+  "canonical_name_key": "technique.gungnir.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.gungnir.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:770"
+      },
+      {
+        "value_key": "technique.gungnir.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:770"
+      }
+    ],
+    "technique_type": {
+      "value": "signature"
+    }
+  },
+  "relations": []
+}

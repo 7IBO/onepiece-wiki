@@ -104,6 +104,48 @@
       "qualifiers": {
         "since": "manga-chapter:1023"
       }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:andon",
+      "qualifiers": {
+        "since": "manga-chapter:1022"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:tankyudon",
+      "qualifiers": {
+        "since": "manga-chapter:1027"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:tempuraudon",
+      "qualifiers": {
+        "since": "manga-chapter:1032"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:barizodon",
+      "qualifiers": {
+        "since": "manga-chapter:1033"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:karyudon",
+      "qualifiers": {
+        "since": "manga-chapter:1035"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:omori-karyudon",
+      "qualifiers": {
+        "since": "manga-chapter:1035"
+      }
     }
   ]
 }

@@ -1,0 +1,28 @@
+{
+  "id": "technique:fish-man-karate-giganteum",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "fish-man-karate-giganteum",
+  "canonical_name_key": "technique.fish-man-karate-giganteum.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.fish-man-karate-giganteum.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:1021"
+      }
+    ],
+    "technique_type": {
+      "value": "devil_fruit_based"
+    }
+  },
+  "relations": [
+    {
+      "type": "enabled-by-fruit",
+      "target": "devil-fruit:hana-hana-no-mi",
+      "qualifiers": {
+        "since": "manga-chapter:1021"
+      }
+    }
+  ]
+}

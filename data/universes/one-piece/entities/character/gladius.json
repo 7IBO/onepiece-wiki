@@ -76,6 +76,69 @@
       "qualifiers": {
         "since": "manga-chapter:1024"
       }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:met-punc",
+      "qualifiers": {
+        "since": "manga-chapter:740"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:jirai-punc",
+      "qualifiers": {
+        "since": "manga-chapter:753"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:punc-bala",
+      "qualifiers": {
+        "since": "manga-chapter:756"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:bracchium",
+      "qualifiers": {
+        "since": "manga-chapter:772"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:catapult-punc",
+      "qualifiers": {
+        "since": "manga-chapter:772"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:punc-rock-fest",
+      "qualifiers": {
+        "since": "manga-chapter:772"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:fashion-punc",
+      "qualifiers": {
+        "since": "manga-chapter:773"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:punc-hair",
+      "qualifiers": {
+        "since": "manga-chapter:773"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:punc-rock-super-arena",
+      "qualifiers": {
+        "since": "manga-chapter:773"
+      }
     }
   ]
 }

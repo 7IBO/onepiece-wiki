@@ -1,0 +1,25 @@
+{
+  "id": "technique:midare-uchi-salt-star",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "midare-uchi-salt-star",
+  "canonical_name_key": "technique.midare-uchi-salt-star.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.midare-uchi-salt-star.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:461"
+      },
+      {
+        "value_key": "technique.midare-uchi-salt-star.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:461"
+      }
+    ],
+    "technique_type": {
+      "value": "ranged"
+    }
+  },
+  "relations": []
+}

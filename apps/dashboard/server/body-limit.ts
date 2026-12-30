@@ -1,7 +1,7 @@
 /**
  * The largest body a write may carry. Images go straight to R2, never
- * through here, and the largest entity of the corpus weighs a few
- * kB: past this size a body is not an edit. A list of invalid items costs
+ * through here, and the largest entity of the corpus (Luffy) weighs
+ * under 30 kB: past this size a body is not an edit. A list of invalid items costs
  * the validator some 250 times its own weight in memory, so the limit
  * is what keeps one request from taking the whole function down.
  */

@@ -90,6 +90,83 @@
       "qualifiers": {
         "since": "manga-chapter:1024"
       }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:jusshigan",
+      "qualifiers": {
+        "since": "manga-chapter:413"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:rankyaku-koro",
+      "qualifiers": {
+        "since": "manga-chapter:414"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:tekkai-kenpo",
+      "qualifiers": {
+        "since": "manga-chapter:414"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:tekkai-kenpo-don-poro",
+      "qualifiers": {
+        "since": "manga-chapter:414"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:tekkai-kenpo-okami-hajiki",
+      "qualifiers": {
+        "since": "manga-chapter:414"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:tekkai-kenpo-roga-no-kamae",
+      "qualifiers": {
+        "since": "manga-chapter:414"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:gekko-jusshigan",
+      "qualifiers": {
+        "since": "manga-chapter:415"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:rankyaku-lupus-fall",
+      "qualifiers": {
+        "since": "manga-chapter:415"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:rokaru-area-network",
+      "qualifiers": {
+        "since": "manga-chapter:415"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:tekkai-kenpo-matenro",
+      "qualifiers": {
+        "since": "manga-chapter:415"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:tekkai-kenpo-roba-no-kamae",
+      "qualifiers": {
+        "since": "manga-chapter:415"
+      }
     }
   ]
 }

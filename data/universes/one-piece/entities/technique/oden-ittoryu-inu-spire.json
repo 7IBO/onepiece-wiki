@@ -1,0 +1,25 @@
+{
+  "id": "technique:oden-ittoryu-inu-spire",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "oden-ittoryu-inu-spire",
+  "canonical_name_key": "technique.oden-ittoryu-inu-spire.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.oden-ittoryu-inu-spire.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:1026"
+      },
+      {
+        "value_key": "technique.oden-ittoryu-inu-spire.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:1026"
+      }
+    ],
+    "technique_type": {
+      "value": "swordsmanship"
+    }
+  },
+  "relations": []
+}

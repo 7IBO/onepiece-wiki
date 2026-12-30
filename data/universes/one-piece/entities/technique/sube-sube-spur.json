@@ -1,0 +1,33 @@
+{
+  "id": "technique:sube-sube-spur",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "sube-sube-spur",
+  "canonical_name_key": "technique.sube-sube-spur.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.sube-sube-spur.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:100"
+      },
+      {
+        "value_key": "technique.sube-sube-spur.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:100"
+      }
+    ],
+    "technique_type": {
+      "value": "devil_fruit_based"
+    }
+  },
+  "relations": [
+    {
+      "type": "enabled-by-fruit",
+      "target": "devil-fruit:sube-sube-no-mi",
+      "qualifiers": {
+        "since": "manga-chapter:100"
+      }
+    }
+  ]
+}

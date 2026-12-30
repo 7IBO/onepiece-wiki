@@ -114,6 +114,34 @@
       "qualifiers": {
         "since": "manga-chapter:498"
       }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:don",
+      "qualifiers": {
+        "since": "manga-chapter:509"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:shan",
+      "qualifiers": {
+        "since": "manga-chapter:509"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:tatakau-music-scratch",
+      "qualifiers": {
+        "since": "manga-chapter:509"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:bon",
+      "qualifiers": {
+        "since": "manga-chapter:980"
+      }
     }
   ]
 }

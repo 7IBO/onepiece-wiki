@@ -148,6 +148,13 @@
       "qualifiers": {
         "since": "manga-chapter:1059"
       }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:hakua",
+      "qualifiers": {
+        "since": "manga-chapter:1163"
+      }
     }
   ]
 }

@@ -1,0 +1,33 @@
+{
+  "id": "technique:zan-giri-mochi",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "zan-giri-mochi",
+  "canonical_name_key": "technique.zan-giri-mochi.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.zan-giri-mochi.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:895"
+      },
+      {
+        "value_key": "technique.zan-giri-mochi.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:895"
+      }
+    ],
+    "technique_type": {
+      "value": "devil_fruit_based"
+    }
+  },
+  "relations": [
+    {
+      "type": "enabled-by-fruit",
+      "target": "devil-fruit:mochi-mochi-no-mi",
+      "qualifiers": {
+        "since": "manga-chapter:895"
+      }
+    }
+  ]
+}

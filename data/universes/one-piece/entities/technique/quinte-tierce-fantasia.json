@@ -1,0 +1,25 @@
+{
+  "id": "technique:quinte-tierce-fantasia",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "quinte-tierce-fantasia",
+  "canonical_name_key": "technique.quinte-tierce-fantasia.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.quinte-tierce-fantasia.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:635"
+      },
+      {
+        "value_key": "technique.quinte-tierce-fantasia.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:635"
+      }
+    ],
+    "technique_type": {
+      "value": "weapon_based"
+    }
+  },
+  "relations": []
+}

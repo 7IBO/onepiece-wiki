@@ -1,0 +1,20 @@
+{
+  "id": "technique:pearl-present",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "pearl-present",
+  "canonical_name_key": "technique.pearl-present.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.pearl-present.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:54"
+      }
+    ],
+    "technique_type": {
+      "value": "signature"
+    }
+  },
+  "relations": []
+}

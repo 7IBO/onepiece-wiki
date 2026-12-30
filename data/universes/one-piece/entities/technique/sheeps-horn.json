@@ -1,0 +1,20 @@
+{
+  "id": "technique:sheeps-horn",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "sheeps-horn",
+  "canonical_name_key": "technique.sheeps-horn.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.sheeps-horn.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:795"
+      }
+    ],
+    "technique_type": {
+      "value": "signature"
+    }
+  },
+  "relations": []
+}

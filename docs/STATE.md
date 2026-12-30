@@ -15,7 +15,17 @@ this file is the current status + the open threads.
 > consciemment, pas à les interdire. Casser + migrer le corpus d'un
 > coup est le mode normal.
 
-**Last updated**: 2026-12-30 (personnages secondaires)
+**Last updated**: 2026-12-30 (techniques)
+
+## 2026-12-30 : techniques
+
+- 1 363 techniques ont leur page, reliées à 263 personnages par 1 448 liens
+  (ADR-157). Une attaque montrée d'abord sans nom attend le chapitre qui la nomme ;
+  un lien attend aussi que son utilisateur soit nommé, ce qui en décale douze.
+- Le lien vers le fruit attend le chapitre qui nomme le fruit et son mangeur.
+- Laissées de côté : environ 450 sans chapitre dans la source, celles que seuls
+  l'anime ou un jeu nomment, et les formes de Chopper. Les six bases du Rokushiki
+  (Soru, Tekkai…) attendent une page de style de combat ; leurs variantes sont là.
 
 ## 2026-12-30 : personnages vus dans un à quatre chapitres
 

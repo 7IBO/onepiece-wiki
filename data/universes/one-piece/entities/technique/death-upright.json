@@ -1,0 +1,28 @@
+{
+  "id": "technique:death-upright",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "death-upright",
+  "canonical_name_key": "technique.death-upright.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.death-upright.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:1029"
+      }
+    ],
+    "technique_type": {
+      "value": "devil_fruit_based"
+    }
+  },
+  "relations": [
+    {
+      "type": "enabled-by-fruit",
+      "target": "devil-fruit:wara-wara-no-mi",
+      "qualifiers": {
+        "since": "manga-chapter:1029"
+      }
+    }
+  ]
+}

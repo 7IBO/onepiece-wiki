@@ -1,0 +1,28 @@
+{
+  "id": "technique:white-launcher",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "white-launcher",
+  "canonical_name_key": "technique.white-launcher.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.white-launcher.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:559"
+      }
+    ],
+    "technique_type": {
+      "value": "devil_fruit_based"
+    }
+  },
+  "relations": [
+    {
+      "type": "enabled-by-fruit",
+      "target": "devil-fruit:moku-moku-no-mi",
+      "qualifiers": {
+        "since": "manga-chapter:559"
+      }
+    }
+  ]
+}

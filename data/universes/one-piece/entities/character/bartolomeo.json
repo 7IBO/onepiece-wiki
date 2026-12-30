@@ -85,6 +85,62 @@
         "role": "captain",
         "since": "manga-chapter:705"
       }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:barrier-crash",
+      "qualifiers": {
+        "since": "manga-chapter:709"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:barrier",
+      "qualifiers": {
+        "since": "manga-chapter:746"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:barrierbility",
+      "qualifiers": {
+        "since": "manga-chapter:757"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:stairs",
+      "qualifiers": {
+        "since": "manga-chapter:757"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:barrier-bulls",
+      "qualifiers": {
+        "since": "manga-chapter:772"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:racket",
+      "qualifiers": {
+        "since": "manga-chapter:772"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:bari-bari-no-pistol",
+      "qualifiers": {
+        "since": "manga-chapter:773"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:barrier-ball",
+      "qualifiers": {
+        "since": "manga-chapter:773"
+      }
     }
   ]
 }

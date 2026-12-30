@@ -1,0 +1,25 @@
+{
+  "id": "technique:furisode-wanyudo",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "furisode-wanyudo",
+  "canonical_name_key": "technique.furisode-wanyudo.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.furisode-wanyudo.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:1020"
+      },
+      {
+        "value_key": "technique.furisode-wanyudo.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:1020"
+      }
+    ],
+    "technique_type": {
+      "value": "signature"
+    }
+  },
+  "relations": []
+}

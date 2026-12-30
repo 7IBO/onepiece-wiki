@@ -1,0 +1,25 @@
+{
+  "id": "technique:gokiburi-boshi",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "gokiburi-boshi",
+  "canonical_name_key": "technique.gokiburi-boshi.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.gokiburi-boshi.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:466"
+      },
+      {
+        "value_key": "technique.gokiburi-boshi.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:466"
+      }
+    ],
+    "technique_type": {
+      "value": "ranged"
+    }
+  },
+  "relations": []
+}

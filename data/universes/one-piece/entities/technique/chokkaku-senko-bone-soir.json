@@ -1,0 +1,20 @@
+{
+  "id": "technique:chokkaku-senko-bone-soir",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "chokkaku-senko-bone-soir",
+  "canonical_name_key": "technique.chokkaku-senko-bone-soir.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.chokkaku-senko-bone-soir.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:368"
+      }
+    ],
+    "technique_type": {
+      "value": "swordsmanship"
+    }
+  },
+  "relations": []
+}

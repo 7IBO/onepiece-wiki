@@ -1,0 +1,33 @@
+{
+  "id": "technique:kyokaen",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "kyokaen",
+  "canonical_name_key": "technique.kyokaen.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.kyokaen.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:572"
+      },
+      {
+        "value_key": "technique.kyokaen.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:572"
+      }
+    ],
+    "technique_type": {
+      "value": "devil_fruit_based"
+    }
+  },
+  "relations": [
+    {
+      "type": "enabled-by-fruit",
+      "target": "devil-fruit:mera-mera-no-mi",
+      "qualifiers": {
+        "since": "manga-chapter:572"
+      }
+    }
+  ]
+}

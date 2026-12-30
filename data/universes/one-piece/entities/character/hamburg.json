@@ -46,6 +46,34 @@
       "qualifiers": {
         "since": "manga-chapter:305"
       }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:gorilla-throw",
+      "qualifiers": {
+        "since": "manga-chapter:310"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:hamburger-hammer",
+      "qualifiers": {
+        "since": "manga-chapter:311"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:size-attack-s-m-l",
+      "qualifiers": {
+        "since": "manga-chapter:311"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:monster-burger",
+      "qualifiers": {
+        "since": "manga-chapter:312"
+      }
     }
   ]
 }

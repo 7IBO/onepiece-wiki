@@ -1,0 +1,25 @@
+{
+  "id": "technique:urabure-swan-butokai",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "urabure-swan-butokai",
+  "canonical_name_key": "technique.urabure-swan-butokai.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.urabure-swan-butokai.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:187"
+      },
+      {
+        "value_key": "technique.urabure-swan-butokai.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:187"
+      }
+    ],
+    "technique_type": {
+      "value": "hand_to_hand"
+    }
+  },
+  "relations": []
+}

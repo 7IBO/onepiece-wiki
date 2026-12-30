@@ -1,0 +1,25 @@
+{
+  "id": "technique:homura-saki",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "homura-saki",
+  "canonical_name_key": "technique.homura-saki.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.homura-saki.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:682"
+      },
+      {
+        "value_key": "technique.homura-saki.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:682"
+      }
+    ],
+    "technique_type": {
+      "value": "swordsmanship"
+    }
+  },
+  "relations": []
+}

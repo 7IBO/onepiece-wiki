@@ -730,7 +730,7 @@ vocabulary, § 5.53.)
 | ------------------ | ----------- | ------------- | ------------------- | ----------------------- |
 | `ate-fruit`        | `character` | `devil-fruit` | `eaten-by`          | since, epistemic_status |
 | `uses-technique`   | `character` | `technique`   | `used-by`           | since, mastery_level    |
-| `enabled-by-fruit` | `technique` | `devil-fruit` | `enables-technique` | -                       |
+| `enabled-by-fruit` | `technique` | `devil-fruit` | `enables-technique` | since                   |
 | `wields-weapon`    | `character` | `weapon`      | `wielded-by`        | since, until            |
 | `forged-by`        | `weapon`    | `character`   | `forged-weapon`     | -                       |
 
@@ -967,7 +967,7 @@ Organization Box carries no type field)
 ### 5.14 `technique-types`
 
 `haki_based`, `devil_fruit_based`, `swordsmanship`, `hand_to_hand`,
-`ranged`, `support`, `defensive`, `combo`, `signature`
+`weapon_based`, `ranged`, `support`, `defensive`, `combo`, `signature`
 
 ### 5.15 `weapon-types`
 

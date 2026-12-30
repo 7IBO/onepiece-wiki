@@ -136,6 +136,83 @@
       "qualifiers": {
         "since": "manga-chapter:1024"
       }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:yanagi-mochi",
+      "qualifiers": {
+        "since": "manga-chapter:881"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:mochi-tsuki",
+      "qualifiers": {
+        "since": "manga-chapter:882"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:nagare-mochi",
+      "qualifiers": {
+        "since": "manga-chapter:882"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:amadare-mochi",
+      "qualifiers": {
+        "since": "manga-chapter:883"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:kagami-mochi",
+      "qualifiers": {
+        "since": "manga-chapter:883"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:kaku-mochi",
+      "qualifiers": {
+        "since": "manga-chapter:883"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:chikara-mochi",
+      "qualifiers": {
+        "since": "manga-chapter:884"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:muso-donuts",
+      "qualifiers": {
+        "since": "manga-chapter:884"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:mochi-ginchaku",
+      "qualifiers": {
+        "since": "manga-chapter:893"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:yaki-mochi",
+      "qualifiers": {
+        "since": "manga-chapter:894"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:zan-giri-mochi",
+      "qualifiers": {
+        "since": "manga-chapter:895"
+      }
     }
   ]
 }

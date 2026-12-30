@@ -1,0 +1,33 @@
+{
+  "id": "technique:gomu-gomu-no-jet-whip",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "gomu-gomu-no-jet-whip",
+  "canonical_name_key": "technique.gomu-gomu-no-jet-whip.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.gomu-gomu-no-jet-whip.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:418"
+      },
+      {
+        "value_key": "technique.gomu-gomu-no-jet-whip.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:418"
+      }
+    ],
+    "technique_type": {
+      "value": "devil_fruit_based"
+    }
+  },
+  "relations": [
+    {
+      "type": "enabled-by-fruit",
+      "target": "devil-fruit:gomu-gomu-no-mi",
+      "qualifiers": {
+        "since": "manga-chapter:418"
+      }
+    }
+  ]
+}

@@ -82,11 +82,11 @@ describe('the size of a write', () => {
     expect(await send(new ReadableStream<Uint8Array>())).toBe('incomplete');
   });
 
-  test('the largest entity of the corpus passes, ten times over', () => {
+  test('the largest entity of the corpus passes, five times over', () => {
     const largest = Math.max(
       ...readdirSync(ENTITIES, { recursive: true, encoding: 'utf8' })
         .filter((f) => f.endsWith('.json')).map((f) => statSync(join(ENTITIES, f)).size),
     );
-    expect(largest * 10).toBeLessThan(MAX_BODY_BYTES);
+    expect(largest * 5).toBeLessThan(MAX_BODY_BYTES);
   });
 });

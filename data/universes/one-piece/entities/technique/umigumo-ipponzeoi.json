@@ -1,0 +1,25 @@
+{
+  "id": "technique:umigumo-ipponzeoi",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "umigumo-ipponzeoi",
+  "canonical_name_key": "technique.umigumo-ipponzeoi.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.umigumo-ipponzeoi.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:1145"
+      },
+      {
+        "value_key": "technique.umigumo-ipponzeoi.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:1145"
+      }
+    ],
+    "technique_type": {
+      "value": "hand_to_hand"
+    }
+  },
+  "relations": []
+}

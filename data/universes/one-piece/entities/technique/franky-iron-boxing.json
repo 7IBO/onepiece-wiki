@@ -1,0 +1,20 @@
+{
+  "id": "technique:franky-iron-boxing",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "franky-iron-boxing",
+  "canonical_name_key": "technique.franky-iron-boxing.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.franky-iron-boxing.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:775"
+      }
+    ],
+    "technique_type": {
+      "value": "weapon_based"
+    }
+  },
+  "relations": []
+}

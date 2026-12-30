@@ -113,6 +113,55 @@
       "qualifiers": {
         "since": "manga-chapter:1024"
       }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:spider",
+      "qualifiers": {
+        "since": "manga-chapter:193"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:spar-claw",
+      "qualifiers": {
+        "since": "manga-chapter:194"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:sparkling-daisy",
+      "qualifiers": {
+        "since": "manga-chapter:194"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:atomic-spar",
+      "qualifiers": {
+        "since": "manga-chapter:195"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:atomic-spurt",
+      "qualifiers": {
+        "since": "manga-chapter:195"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:spar-break",
+      "qualifiers": {
+        "since": "manga-chapter:195"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:spiral-hollow",
+      "qualifiers": {
+        "since": "manga-chapter:195"
+      }
     }
   ]
 }

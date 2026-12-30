@@ -90,6 +90,13 @@
       "qualifiers": {
         "since": "manga-chapter:377"
       }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:oimo-press",
+      "qualifiers": {
+        "since": "manga-chapter:391"
+      }
     }
   ]
 }

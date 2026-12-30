@@ -172,6 +172,440 @@
       "qualifiers": {
         "since": "manga-chapter:41"
       }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:makibishi-jigoku",
+      "qualifiers": {
+        "since": "manga-chapter:29"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:namari-boshi",
+      "qualifiers": {
+        "since": "manga-chapter:29"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:kayaku-boshi",
+      "qualifiers": {
+        "since": "manga-chapter:39"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:tamago-boshi",
+      "qualifiers": {
+        "since": "manga-chapter:72"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:kemuri-boshi",
+      "qualifiers": {
+        "since": "manga-chapter:74"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:kaen-boshi",
+      "qualifiers": {
+        "since": "manga-chapter:83"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:ketchup-boshi",
+      "qualifiers": {
+        "since": "manga-chapter:87"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:usopp-hammer",
+      "qualifiers": {
+        "since": "manga-chapter:87"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:usopp-wagomu",
+      "qualifiers": {
+        "since": "manga-chapter:87"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:shinsen-tamago-boshi",
+      "qualifiers": {
+        "since": "manga-chapter:100"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:tokusei-tabasco-boshi",
+      "qualifiers": {
+        "since": "manga-chapter:126"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:usopp-pound",
+      "qualifiers": {
+        "since": "manga-chapter:185"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:hissatsu-uso-cho-hammer-suisei",
+      "qualifiers": {
+        "since": "manga-chapter:186"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:akahebi-boshi",
+      "qualifiers": {
+        "since": "manga-chapter:203"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:usopp-noise",
+      "qualifiers": {
+        "since": "manga-chapter:204"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:usopp-spell",
+      "qualifiers": {
+        "since": "manga-chapter:284"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:usopp-hopping",
+      "qualifiers": {
+        "since": "manga-chapter:285"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:kayaku-hoshi-boshi",
+      "qualifiers": {
+        "since": "manga-chapter:296"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:rolling-kayaku-boshi",
+      "qualifiers": {
+        "since": "manga-chapter:296"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:sakuretsu-saboten-boshi",
+      "qualifiers": {
+        "since": "manga-chapter:332"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:sanren-kayaku-boshi",
+      "qualifiers": {
+        "since": "manga-chapter:332"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:shuriken-ryuseigun",
+      "qualifiers": {
+        "since": "manga-chapter:332"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:hi-no-tori-boshi",
+      "qualifiers": {
+        "since": "manga-chapter:398"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:meito-hana-arashi",
+      "qualifiers": {
+        "since": "manga-chapter:410"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:himawari-boshi",
+      "qualifiers": {
+        "since": "manga-chapter:413"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:cho-kemuri-boshi",
+      "qualifiers": {
+        "since": "manga-chapter:429"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:rokuren-mamushi-boshi",
+      "qualifiers": {
+        "since": "manga-chapter:457"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:midare-uchi-salt-star",
+      "qualifiers": {
+        "since": "manga-chapter:461"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:kaen-dama",
+      "qualifiers": {
+        "since": "manga-chapter:464"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:kokkara-koko-made-hairu-na-no-jutsu",
+      "qualifiers": {
+        "since": "manga-chapter:464"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:ageha-ryusei",
+      "qualifiers": {
+        "since": "manga-chapter:465"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:atlas-suisei",
+      "qualifiers": {
+        "since": "manga-chapter:465"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:kamakiri-ryusei",
+      "qualifiers": {
+        "since": "manga-chapter:465"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:gokiburi-boshi",
+      "qualifiers": {
+        "since": "manga-chapter:466"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:torimochi-boshi",
+      "qualifiers": {
+        "since": "manga-chapter:466"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:usopp-golden-pound",
+      "qualifiers": {
+        "since": "manga-chapter:466"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:tokuyo-abura-boshi",
+      "qualifiers": {
+        "since": "manga-chapter:472"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:super-size-hi-no-tori-boshi",
+      "qualifiers": {
+        "since": "manga-chapter:475"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:tetsujin-suisei",
+      "qualifiers": {
+        "since": "manga-chapter:475"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:raikotsuken-gavotte-bond-en-avant",
+      "qualifiers": {
+        "since": "manga-chapter:476"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:midori-boshi-devil",
+      "qualifiers": {
+        "since": "manga-chapter:598"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:midori-boshi-sargasso",
+      "qualifiers": {
+        "since": "manga-chapter:607"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:midori-boshi-rafflesia",
+      "qualifiers": {
+        "since": "manga-chapter:617"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:midori-boshi-take-jave-rin",
+      "qualifiers": {
+        "since": "manga-chapter:636"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:midori-boshi-dokuro-bakuhatsu-so",
+      "qualifiers": {
+        "since": "manga-chapter:640"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:midori-boshi-humandrake",
+      "qualifiers": {
+        "since": "manga-chapter:646"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:midori-boshi-impact-wolf",
+      "qualifiers": {
+        "since": "manga-chapter:646"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:midori-boshi-trampolia",
+      "qualifiers": {
+        "since": "manga-chapter:646"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:midori-boshi-boaty-banana",
+      "qualifiers": {
+        "since": "manga-chapter:659"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:midori-boshi-uchiwa-so",
+      "qualifiers": {
+        "since": "manga-chapter:659"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:bakusui-boshi",
+      "qualifiers": {
+        "since": "manga-chapter:665"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:hokaku-boshi",
+      "qualifiers": {
+        "since": "manga-chapter:665"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:grow-up",
+      "qualifiers": {
+        "since": "manga-chapter:692"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:totsugeki-ryuseigun",
+      "qualifiers": {
+        "since": "manga-chapter:695"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:midori-boshi-platanus-shuriken",
+      "qualifiers": {
+        "since": "manga-chapter:741"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:bagworm",
+      "qualifiers": {
+        "since": "manga-chapter:758"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:super-grow-up",
+      "qualifiers": {
+        "since": "manga-chapter:758"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:midori-boshi-nemuri-so",
+      "qualifiers": {
+        "since": "manga-chapter:978"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:kibi-dan-boshi",
+      "qualifiers": {
+        "since": "manga-chapter:1004"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:midori-boshi-baku-bokkuri",
+      "qualifiers": {
+        "since": "manga-chapter:1011"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:midori-boshi-hanabibana",
+      "qualifiers": {
+        "since": "manga-chapter:1011"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:midori-boshi-sprinkler",
+      "qualifiers": {
+        "since": "manga-chapter:1046"
+      }
     }
   ]
 }

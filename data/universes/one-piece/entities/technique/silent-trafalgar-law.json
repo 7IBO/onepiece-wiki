@@ -1,0 +1,33 @@
+{
+  "id": "technique:silent-trafalgar-law",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "silent-trafalgar-law",
+  "canonical_name_key": "technique.silent-trafalgar-law.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.silent-trafalgar-law.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:1040"
+      },
+      {
+        "value_key": "technique.silent-trafalgar-law.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:1040"
+      }
+    ],
+    "technique_type": {
+      "value": "devil_fruit_based"
+    }
+  },
+  "relations": [
+    {
+      "type": "enabled-by-fruit",
+      "target": "devil-fruit:ope-ope-no-mi",
+      "qualifiers": {
+        "since": "manga-chapter:1040"
+      }
+    }
+  ]
+}

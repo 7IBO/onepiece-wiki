@@ -102,6 +102,13 @@
       "qualifiers": {
         "role": "primary_portrait"
       }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:honesty-impact",
+      "qualifiers": {
+        "since": "manga-chapter:1088"
+      }
     }
   ]
 }

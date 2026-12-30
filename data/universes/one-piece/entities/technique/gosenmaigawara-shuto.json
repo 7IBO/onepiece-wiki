@@ -1,0 +1,25 @@
+{
+  "id": "technique:gosenmaigawara-shuto",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "gosenmaigawara-shuto",
+  "canonical_name_key": "technique.gosenmaigawara-shuto.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.gosenmaigawara-shuto.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:1111"
+      },
+      {
+        "value_key": "technique.gosenmaigawara-shuto.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:1111"
+      }
+    ],
+    "technique_type": {
+      "value": "hand_to_hand"
+    }
+  },
+  "relations": []
+}

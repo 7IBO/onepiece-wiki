@@ -148,6 +148,90 @@
       "qualifiers": {
         "since": "manga-chapter:1024"
       }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:kagero",
+      "qualifiers": {
+        "since": "manga-chapter:158"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:hiken",
+      "qualifiers": {
+        "since": "manga-chapter:159"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:enkai",
+      "qualifiers": {
+        "since": "manga-chapter:440"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:hibashira",
+      "qualifiers": {
+        "since": "manga-chapter:440"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:higan",
+      "qualifiers": {
+        "since": "manga-chapter:440"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:shinka-shiranui",
+      "qualifiers": {
+        "since": "manga-chapter:440"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:dai-enkai-entei",
+      "qualifiers": {
+        "since": "manga-chapter:441"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:hidaruma",
+      "qualifiers": {
+        "since": "manga-chapter:441"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:hotarubi",
+      "qualifiers": {
+        "since": "manga-chapter:441"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:jujika",
+      "qualifiers": {
+        "since": "manga-chapter:441"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:enjomo",
+      "qualifiers": {
+        "since": "manga-chapter:552"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:kyokaen",
+      "qualifiers": {
+        "since": "manga-chapter:572"
+      }
     }
   ]
 }

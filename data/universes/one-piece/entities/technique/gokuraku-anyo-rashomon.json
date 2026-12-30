@@ -1,0 +1,25 @@
+{
+  "id": "technique:gokuraku-anyo-rashomon",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "gokuraku-anyo-rashomon",
+  "canonical_name_key": "technique.gokuraku-anyo-rashomon.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.gokuraku-anyo-rashomon.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:1117"
+      },
+      {
+        "value_key": "technique.gokuraku-anyo-rashomon.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:1117"
+      }
+    ],
+    "technique_type": {
+      "value": "swordsmanship"
+    }
+  },
+  "relations": []
+}

@@ -82,6 +82,13 @@
       "qualifiers": {
         "since": "manga-chapter:1024"
       }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:doctor-stop",
+      "qualifiers": {
+        "since": "manga-chapter:148"
+      }
     }
   ]
 }

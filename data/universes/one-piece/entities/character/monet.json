@@ -75,6 +75,62 @@
       "qualifiers": {
         "since": "manga-chapter:1024"
       }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:kamakura",
+      "qualifiers": {
+        "since": "manga-chapter:681"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:kamakura-jussoshi",
+      "qualifiers": {
+        "since": "manga-chapter:683"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:hada-gatana",
+      "qualifiers": {
+        "since": "manga-chapter:686"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:mannen-yuki",
+      "qualifiers": {
+        "since": "manga-chapter:686"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:tabira-yuki",
+      "qualifiers": {
+        "since": "manga-chapter:686"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:yuki-gaki",
+      "qualifiers": {
+        "since": "manga-chapter:686"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:fubuki",
+      "qualifiers": {
+        "since": "manga-chapter:687"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:yuki-rabi",
+      "qualifiers": {
+        "since": "manga-chapter:687"
+      }
     }
   ]
 }

@@ -84,6 +84,20 @@
       "qualifiers": {
         "since": "manga-chapter:1024"
       }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:jet-walk",
+      "qualifiers": {
+        "since": "manga-chapter:739"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:trueno-bastardo",
+      "qualifiers": {
+        "since": "manga-chapter:776"
+      }
     }
   ]
 }

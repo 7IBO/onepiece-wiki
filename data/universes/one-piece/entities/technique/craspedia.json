@@ -1,0 +1,33 @@
+{
+  "id": "technique:craspedia",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "craspedia",
+  "canonical_name_key": "technique.craspedia.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.craspedia.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:1148"
+      },
+      {
+        "value_key": "technique.craspedia.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:1148"
+      }
+    ],
+    "technique_type": {
+      "value": "devil_fruit_based"
+    }
+  },
+  "relations": [
+    {
+      "type": "enabled-by-fruit",
+      "target": "devil-fruit:hana-hana-no-mi",
+      "qualifiers": {
+        "since": "manga-chapter:1148"
+      }
+    }
+  ]
+}

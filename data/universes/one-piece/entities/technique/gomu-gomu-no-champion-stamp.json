@@ -1,0 +1,25 @@
+{
+  "id": "technique:gomu-gomu-no-champion-stamp",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "gomu-gomu-no-champion-stamp",
+  "canonical_name_key": "technique.gomu-gomu-no-champion-stamp.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.gomu-gomu-no-champion-stamp.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:547"
+      },
+      {
+        "value_key": "technique.gomu-gomu-no-champion-stamp.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:547"
+      }
+    ],
+    "technique_type": {
+      "value": "combo"
+    }
+  },
+  "relations": []
+}

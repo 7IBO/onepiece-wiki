@@ -1,0 +1,33 @@
+{
+  "id": "technique:thorheim",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "thorheim",
+  "canonical_name_key": "technique.thorheim.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.thorheim.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:1175"
+      },
+      {
+        "value_key": "technique.thorheim.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:1175"
+      }
+    ],
+    "technique_type": {
+      "value": "devil_fruit_based"
+    }
+  },
+  "relations": [
+    {
+      "type": "enabled-by-fruit",
+      "target": "devil-fruit:ryu-ryu-no-mi-model-nidhoggr",
+      "qualifiers": {
+        "since": "manga-chapter:1175"
+      }
+    }
+  ]
+}

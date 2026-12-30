@@ -1,0 +1,20 @@
+{
+  "id": "technique:fog-tempo",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "fog-tempo",
+  "canonical_name_key": "technique.fog-tempo.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.fog-tempo.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:263"
+      }
+    ],
+    "technique_type": {
+      "value": "weapon_based"
+    }
+  },
+  "relations": []
+}

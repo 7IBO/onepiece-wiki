@@ -1,0 +1,25 @@
+{
+  "id": "technique:kaizoku-hinotama",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "kaizoku-hinotama",
+  "canonical_name_key": "technique.kaizoku-hinotama.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.kaizoku-hinotama.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:1087"
+      },
+      {
+        "value_key": "technique.kaizoku-hinotama.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:1087"
+      }
+    ],
+    "technique_type": {
+      "value": "signature"
+    }
+  },
+  "relations": []
+}

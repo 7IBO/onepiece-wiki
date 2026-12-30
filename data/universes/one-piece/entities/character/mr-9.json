@@ -47,6 +47,20 @@
       "qualifiers": {
         "since": "manga-chapter:1024"
       }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:kattobase-shikomi-bat",
+      "qualifiers": {
+        "since": "manga-chapter:109"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:nekketsu-nine-konjo-bat",
+      "qualifiers": {
+        "since": "manga-chapter:109"
+      }
     }
   ]
 }

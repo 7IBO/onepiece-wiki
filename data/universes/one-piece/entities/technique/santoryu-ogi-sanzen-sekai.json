@@ -1,0 +1,25 @@
+{
+  "id": "technique:santoryu-ogi-sanzen-sekai",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "santoryu-ogi-sanzen-sekai",
+  "canonical_name_key": "technique.santoryu-ogi-sanzen-sekai.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.santoryu-ogi-sanzen-sekai.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:51"
+      },
+      {
+        "value_key": "technique.santoryu-ogi-sanzen-sekai.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:51"
+      }
+    ],
+    "technique_type": {
+      "value": "swordsmanship"
+    }
+  },
+  "relations": []
+}

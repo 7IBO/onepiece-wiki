@@ -1,0 +1,20 @@
+{
+  "id": "technique:axe-mountain",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "axe-mountain",
+  "canonical_name_key": "technique.axe-mountain.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.axe-mountain.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:261"
+      }
+    ],
+    "technique_type": {
+      "value": "weapon_based"
+    }
+  },
+  "relations": []
+}

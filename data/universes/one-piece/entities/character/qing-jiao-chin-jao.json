@@ -134,6 +134,27 @@
       "qualifiers": {
         "since": "manga-chapter:1024"
       }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:buto",
+      "qualifiers": {
+        "since": "manga-chapter:708"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:hasshoken-ogi-kiryu-kirikugi",
+      "qualifiers": {
+        "since": "manga-chapter:719"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:hasshoken-ogi-mukiryu-mukirikugi",
+      "qualifiers": {
+        "since": "manga-chapter:719"
+      }
     }
   ]
 }

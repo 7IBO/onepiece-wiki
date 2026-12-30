@@ -99,6 +99,27 @@
       "qualifiers": {
         "since": "manga-chapter:1024"
       }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:dai-funka",
+      "qualifiers": {
+        "since": "manga-chapter:554"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:ryusei-kazan",
+      "qualifiers": {
+        "since": "manga-chapter:564"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:meigo",
+      "qualifiers": {
+        "since": "manga-chapter:575"
+      }
     }
   ]
 }

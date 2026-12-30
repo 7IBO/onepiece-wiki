@@ -75,6 +75,27 @@
       "qualifiers": {
         "since": "manga-chapter:804"
       }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:eleclaw",
+      "qualifiers": {
+        "since": "manga-chapter:835"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:electrical-luna",
+      "qualifiers": {
+        "since": "manga-chapter:849"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:moon-raid",
+      "qualifiers": {
+        "since": "manga-chapter:995"
+      }
     }
   ]
 }

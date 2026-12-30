@@ -1,0 +1,25 @@
+{
+  "id": "technique:ganmen-spectrum",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "ganmen-spectrum",
+  "canonical_name_key": "technique.ganmen-spectrum.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.ganmen-spectrum.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:560"
+      },
+      {
+        "value_key": "technique.ganmen-spectrum.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:560"
+      }
+    ],
+    "technique_type": {
+      "value": "hand_to_hand"
+    }
+  },
+  "relations": []
+}

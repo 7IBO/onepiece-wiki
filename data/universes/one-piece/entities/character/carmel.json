@@ -77,6 +77,13 @@
       "qualifiers": {
         "since": "manga-chapter:1024"
       }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:geburtstag",
+      "qualifiers": {
+        "since": "manga-chapter:867"
+      }
     }
   ]
 }
