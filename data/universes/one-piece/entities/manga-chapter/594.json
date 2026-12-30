@@ -209,6 +209,10 @@
     {
       "type": "features",
       "target": "character:kasa"
+    },
+    {
+      "type": "features",
+      "target": "character:fishbonen"
     }
   ],
   "slug_history": [

@@ -9,13 +9,13 @@
       {
         "value_key": "character.gode.name.common",
         "name_type": "common",
-        "since": "manga-chapter:254"
+        "since": "manga-chapter:646"
       }
     ],
     "epithet": [
       {
         "value_key": "character.gode.epithet.sage",
-        "since": "manga-chapter:254"
+        "since": "manga-chapter:646"
       }
     ],
     "status": [

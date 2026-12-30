@@ -247,6 +247,10 @@
     {
       "type": "features",
       "target": "character:rindo"
+    },
+    {
+      "type": "features",
+      "target": "character:tibany"
     }
   ],
   "slug_history": [

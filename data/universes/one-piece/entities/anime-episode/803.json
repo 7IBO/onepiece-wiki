@@ -118,6 +118,10 @@
     {
       "type": "features",
       "target": "character:noland"
+    },
+    {
+      "type": "features",
+      "target": "character:vinsmoke-sora"
     }
   ],
   "slug_history": [

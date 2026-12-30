@@ -39,5 +39,13 @@
       "value": "male"
     }
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "organization:marines",
+      "qualifiers": {
+        "since": "manga-chapter:226"
+      }
+    }
+  ]
 }

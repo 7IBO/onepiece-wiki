@@ -130,6 +130,10 @@
     {
       "type": "features",
       "target": "character:poppy"
+    },
+    {
+      "type": "features",
+      "target": "character:pansy"
     }
   ],
   "slug_history": [

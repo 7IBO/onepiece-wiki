@@ -88,6 +88,10 @@
     {
       "type": "features",
       "target": "character:shanba"
+    },
+    {
+      "type": "features",
+      "target": "character:tibany"
     }
   ],
   "slug_history": [

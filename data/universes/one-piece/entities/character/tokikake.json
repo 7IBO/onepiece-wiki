@@ -33,7 +33,13 @@
     ],
     "gender": {
       "value": "male"
-    }
+    },
+    "bounty": [
+      {
+        "value": 500000000,
+        "since": "manga-chapter:1133"
+      }
+    ]
   },
   "relations": [
     {

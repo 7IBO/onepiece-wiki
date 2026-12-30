@@ -37,6 +37,14 @@
       "qualifiers": {
         "since": "manga-chapter:1100"
       }
+    },
+    {
+      "type": "member-of",
+      "target": "crew:night-butterfly-pirates",
+      "qualifiers": {
+        "role": "captain",
+        "since": "manga-chapter:1100"
+      }
     }
   ]
 }

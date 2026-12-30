@@ -34,7 +34,9 @@
       "type": "member-of",
       "target": "organization:mimawarigumi",
       "qualifiers": {
-        "since": "manga-chapter:1024"
+        "since": "manga-chapter:1024",
+        "until": "manga-chapter:1024",
+        "loyalty_status": "former_member"
       }
     }
   ]

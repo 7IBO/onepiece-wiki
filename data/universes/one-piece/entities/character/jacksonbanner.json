@@ -20,10 +20,16 @@
     "occupation": [
       {
         "value": [
+          "pirate"
+        ],
+        "since": "manga-chapter:974"
+      },
+      {
+        "value": [
           "pirate",
           "musician"
         ],
-        "since": "manga-chapter:974"
+        "since": "manga-chapter:1144"
       }
     ],
     "gender": {
