@@ -9,12 +9,12 @@
       {
         "value_key": "weapon.shodai-kitetsu.name.common",
         "name_type": "common",
-        "since": "manga-chapter:233"
+        "since": "manga-chapter:1117"
       },
       {
         "value_key": "weapon.shodai-kitetsu.name.literal-meaning",
         "name_type": "literal_meaning",
-        "since": "manga-chapter:233"
+        "since": "manga-chapter:1117"
       }
     ],
     "weapon_type": {

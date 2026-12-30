@@ -16,13 +16,5 @@
       "value": "unknown"
     }
   },
-  "relations": [
-    {
-      "type": "crewed-by",
-      "target": "crew:krieg-pirates",
-      "qualifiers": {
-        "since": "manga-chapter:440"
-      }
-    }
-  ]
+  "relations": []
 }

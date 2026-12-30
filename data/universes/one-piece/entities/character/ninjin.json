@@ -36,7 +36,8 @@
       "type": "member-of",
       "target": "crew:usopp-pirates",
       "qualifiers": {
-        "since": "manga-chapter:23"
+        "since": "manga-chapter:23",
+        "until": "manga-chapter:41"
       }
     }
   ]

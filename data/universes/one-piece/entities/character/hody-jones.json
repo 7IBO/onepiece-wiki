@@ -42,7 +42,8 @@
       "type": "wields-weapon",
       "target": "weapon:kirisame",
       "qualifiers": {
-        "since": "manga-chapter:638"
+        "since": "manga-chapter:638",
+        "until": "manga-chapter:641"
       }
     }
   ]

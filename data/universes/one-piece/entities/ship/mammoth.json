@@ -21,7 +21,8 @@
       "type": "crewed-by",
       "target": "crew:beasts-pirates",
       "qualifiers": {
-        "since": "manga-chapter:808"
+        "since": "manga-chapter:808",
+        "until": "manga-chapter:821"
       }
     }
   ]

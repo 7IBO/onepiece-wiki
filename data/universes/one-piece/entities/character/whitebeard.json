@@ -69,13 +69,6 @@
         "until": "manga-chapter:576",
         "departure_reason": "deceased"
       }
-    },
-    {
-      "type": "wields-weapon",
-      "target": "weapon:murakumogiri",
-      "qualifiers": {
-        "since": "manga-chapter:942"
-      }
     }
   ]
 }

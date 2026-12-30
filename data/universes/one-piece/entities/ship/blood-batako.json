@@ -16,13 +16,5 @@
       "value": "unknown"
     }
   },
-  "relations": [
-    {
-      "type": "crewed-by",
-      "target": "crew:bluejam-pirates",
-      "qualifiers": {
-        "since": "manga-chapter:1024"
-      }
-    }
-  ]
+  "relations": []
 }

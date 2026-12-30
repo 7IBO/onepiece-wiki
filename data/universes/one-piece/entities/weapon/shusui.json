@@ -9,12 +9,12 @@
       {
         "value_key": "weapon.shusui.name.common",
         "name_type": "common",
-        "since": "manga-chapter:450"
+        "since": "manga-chapter:462"
       },
       {
         "value_key": "weapon.shusui.name.literal-meaning",
         "name_type": "literal_meaning",
-        "since": "manga-chapter:450"
+        "since": "manga-chapter:462"
       }
     ],
     "weapon_type": {

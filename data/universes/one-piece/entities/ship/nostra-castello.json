@@ -21,7 +21,8 @@
       "type": "crewed-by",
       "target": "crew:fire-tank-pirates",
       "qualifiers": {
-        "since": "manga-chapter:882"
+        "since": "manga-chapter:882",
+        "until": "manga-chapter:899"
       }
     }
   ]

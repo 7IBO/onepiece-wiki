@@ -9129,6 +9129,8 @@ list, search or link.
   reason, and `fandom:characters` imports from it. When the evidence is
   thin the later chapter is taken: a name late hides a page a little
   longer, a name early spoils.
+- Fruits, ships and weapons follow the same rule since 30/12: the first
+  imports had dated them at their first drawing.
 - An address can differ from the title of the wiki's page
   (`trafalgar-law`, `whitebeard`, `mr-3`). The ledger keeps the pair.
 - A page can open long after the character is drawn (Rayleigh: 500, drawn

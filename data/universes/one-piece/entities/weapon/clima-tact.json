@@ -9,12 +9,12 @@
       {
         "value_key": "weapon.clima-tact.name.common",
         "name_type": "common",
-        "since": "manga-chapter:165"
+        "since": "manga-chapter:190"
       },
       {
         "value_key": "weapon.clima-tact.name.literal-meaning",
         "name_type": "literal_meaning",
-        "since": "manga-chapter:165"
+        "since": "manga-chapter:190"
       }
     ],
     "weapon_type": {

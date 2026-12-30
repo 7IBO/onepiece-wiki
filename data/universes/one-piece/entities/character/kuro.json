@@ -44,13 +44,5 @@
       }
     ]
   },
-  "relations": [
-    {
-      "type": "wields-weapon",
-      "target": "weapon:cat-claws",
-      "qualifiers": {
-        "since": "manga-chapter:440"
-      }
-    }
-  ]
+  "relations": []
 }

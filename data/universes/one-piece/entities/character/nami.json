@@ -63,14 +63,16 @@
       "type": "wields-weapon",
       "target": "weapon:clima-tact",
       "qualifiers": {
-        "since": "manga-chapter:190"
+        "since": "manga-chapter:190",
+        "until": "manga-chapter:368"
       }
     },
     {
       "type": "wields-weapon",
       "target": "weapon:perfect-clima-tact",
       "qualifiers": {
-        "since": "manga-chapter:381"
+        "since": "manga-chapter:368",
+        "until": "manga-chapter:598"
       }
     },
     {

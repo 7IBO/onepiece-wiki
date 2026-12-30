@@ -68,14 +68,15 @@
       "type": "wields-weapon",
       "target": "weapon:kabuto",
       "qualifiers": {
-        "since": "manga-chapter:413"
+        "since": "manga-chapter:398",
+        "until": "manga-chapter:598"
       }
     },
     {
       "type": "wields-weapon",
       "target": "weapon:ginga-pachinko",
       "qualifiers": {
-        "since": "manga-chapter:27"
+        "since": "manga-chapter:440"
       }
     },
     {

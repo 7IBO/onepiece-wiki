@@ -9,7 +9,7 @@
       {
         "value_key": "ship.victoria-punk.name.common",
         "name_type": "common",
-        "since": "manga-chapter:581"
+        "since": "manga-chapter:1024"
       }
     ],
     "ship_type": {
@@ -21,7 +21,8 @@
       "type": "crewed-by",
       "target": "crew:kid-pirates",
       "qualifiers": {
-        "since": "manga-chapter:581"
+        "since": "manga-chapter:1024",
+        "until": "manga-chapter:1079"
       }
     }
   ]

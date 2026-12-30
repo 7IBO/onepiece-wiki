@@ -16,5 +16,13 @@
       "value": "unknown"
     }
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "crewed-by",
+      "target": "crew:yonta-maria-grand-fleet",
+      "qualifiers": {
+        "since": "manga-chapter:816"
+      }
+    }
+  ]
 }

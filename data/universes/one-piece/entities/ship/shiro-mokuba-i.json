@@ -9,7 +9,7 @@
       {
         "value_key": "ship.shiro-mokuba-i.name.common",
         "name_type": "common",
-        "since": "manga-chapter:220"
+        "since": "manga-chapter:444"
       }
     ],
     "ship_type": {
@@ -21,7 +21,7 @@
       "type": "crewed-by",
       "target": "crew:straw-hat-pirates",
       "qualifiers": {
-        "since": "manga-chapter:220"
+        "since": "manga-chapter:444"
       }
     }
   ]

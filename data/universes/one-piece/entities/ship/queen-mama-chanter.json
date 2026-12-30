@@ -9,7 +9,7 @@
       {
         "value_key": "ship.queen-mama-chanter.name.common",
         "name_type": "common",
-        "since": "manga-chapter:730"
+        "since": "manga-chapter:900"
       }
     ],
     "ship_type": {
@@ -21,7 +21,7 @@
       "type": "crewed-by",
       "target": "crew:big-mom-pirates",
       "qualifiers": {
-        "since": "manga-chapter:730"
+        "since": "manga-chapter:900"
       }
     }
   ]

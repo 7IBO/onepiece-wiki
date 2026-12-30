@@ -47,6 +47,18 @@ describe.skipIf(!existsSync(DB_PATH))('the links of a page', () => {
     );
   });
 
+  test('a link that ended says so, and only once the reader is there', async () => {
+    const endAt = async (manga: number): Promise<string | null | undefined> => {
+      const groups = pageLinks(await characterAt('nami', { manga, anime: null }));
+      const staff = groups.flatMap((group) => group.items)
+        .find((item) => item.target.id === 'weapon:clima-tact');
+      return staff === undefined ? undefined : staff.until?.id ?? null;
+    };
+    expect(await endAt(189)).toBeUndefined();
+    expect(await endAt(367)).toBeNull();
+    expect(await endAt(368)).toBe('manga-chapter:368');
+  });
+
   test('no tab when the overview already shows every link', async () => {
     // At chapter 1, Luffy only holds the fruit his box says he ate.
     const view = await characterAt('monkey-d-luffy', { manga: 1, anime: 0 });

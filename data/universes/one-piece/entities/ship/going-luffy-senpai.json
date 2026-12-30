@@ -21,7 +21,8 @@
       "type": "crewed-by",
       "target": "crew:barto-club",
       "qualifiers": {
-        "since": "manga-chapter:801"
+        "since": "manga-chapter:801",
+        "until": "manga-chapter:1126"
       }
     }
   ]
