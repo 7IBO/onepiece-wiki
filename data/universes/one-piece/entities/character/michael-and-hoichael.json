@@ -21,6 +21,11 @@
     "birthday": {
       "value": "07-18"
     },
+    "age": [
+      {
+        "value": 12
+      }
+    ],
     "gender": {
       "value": "male"
     }

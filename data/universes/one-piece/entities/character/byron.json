@@ -37,6 +37,13 @@
         "since": "manga-chapter:501"
       }
     ],
+    "age": [
+      {
+        "value": 25,
+        "source": "manga-chapter:501",
+        "since": "manga-chapter:501"
+      }
+    ],
     "gender": {
       "value": "male"
     }

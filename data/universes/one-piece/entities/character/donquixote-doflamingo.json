@@ -42,6 +42,38 @@
     "blood_type": {
       "value": "X"
     },
+    "age": [
+      {
+        "value": 39,
+        "source": "sbs:volume-58"
+      },
+      {
+        "value": 41,
+        "since": "manga-chapter:673",
+        "source": "sbs:volume-75"
+      }
+    ],
+    "occupation": [
+      {
+        "value": [
+          "pirate"
+        ],
+        "since": "manga-chapter:303"
+      },
+      {
+        "value": [
+          "pirate",
+          "royalty"
+        ],
+        "since": "manga-chapter:699"
+      },
+      {
+        "value": [
+          "pirate"
+        ],
+        "since": "manga-chapter:801"
+      }
+    ],
     "gender": {
       "value": "male"
     }

@@ -22,6 +22,21 @@
         "since": "manga-chapter:1125"
       }
     ],
+    "occupation": [
+      {
+        "value": [
+          "government_official"
+        ],
+        "since": "manga-chapter:1073"
+      },
+      {
+        "value": [
+          "government_official",
+          "scientist"
+        ],
+        "since": "manga-chapter:1102"
+      }
+    ],
     "gender": {
       "value": "male"
     }

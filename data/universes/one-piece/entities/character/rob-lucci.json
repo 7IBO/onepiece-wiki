@@ -30,6 +30,31 @@
     "blood_type": {
       "value": "XF"
     },
+    "age": [
+      {
+        "value": 28,
+        "source": "sbs:volume-47"
+      },
+      {
+        "value": 30,
+        "since": "manga-chapter:801"
+      }
+    ],
+    "occupation": [
+      {
+        "value": [
+          "shipwright"
+        ],
+        "since": "manga-chapter:327"
+      },
+      {
+        "value": [
+          "government_official",
+          "assassin"
+        ],
+        "since": "manga-chapter:345"
+      }
+    ],
     "gender": {
       "value": "male"
     }

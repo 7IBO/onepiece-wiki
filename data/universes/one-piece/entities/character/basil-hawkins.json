@@ -53,6 +53,17 @@
         "since": "manga-chapter:498"
       }
     ],
+    "age": [
+      {
+        "value": 29,
+        "source": "sbs:volume-68"
+      },
+      {
+        "value": 31,
+        "since": "manga-chapter:664",
+        "source": "databook-card:0512"
+      }
+    ],
     "gender": {
       "value": "male"
     }

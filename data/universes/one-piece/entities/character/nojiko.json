@@ -30,6 +30,18 @@
     "blood_type": {
       "value": "S"
     },
+    "age": [
+      {
+        "value": 20,
+        "source": "manga-chapter:77",
+        "since": "manga-chapter:77"
+      },
+      {
+        "value": 22,
+        "since": "manga-chapter:629",
+        "source": "databook-card:0097"
+      }
+    ],
     "gender": {
       "value": "female"
     }

@@ -63,6 +63,26 @@
     "blood_type": {
       "value": "S"
     },
+    "age": [
+      {
+        "value": 28,
+        "source": "sbs:volume-36"
+      },
+      {
+        "value": 30,
+        "since": "manga-chapter:598",
+        "source": "sbs:volume-69"
+      }
+    ],
+    "occupation": [
+      {
+        "value": [
+          "pirate",
+          "archaeologist"
+        ],
+        "since": "manga-chapter:218"
+      }
+    ],
     "gender": {
       "value": "female"
     }

@@ -30,6 +30,27 @@
     "blood_type": {
       "value": "F"
     },
+    "age": [
+      {
+        "value": 11,
+        "source": "manga-chapter:622",
+        "since": "manga-chapter:622"
+      },
+      {
+        "value": 23,
+        "since": "manga-chapter:731",
+        "source": "sbs:volume-77"
+      }
+    ],
+    "occupation": [
+      {
+        "value": [
+          "revolutionary",
+          "martial_artist"
+        ],
+        "since": "manga-chapter:744"
+      }
+    ],
     "gender": {
       "value": "female"
     }

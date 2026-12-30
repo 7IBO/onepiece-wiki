@@ -18,6 +18,14 @@
         "since": "manga-chapter:1086"
       }
     ],
+    "occupation": [
+      {
+        "value": [
+          "government_official"
+        ],
+        "since": "manga-chapter:1086"
+      }
+    ],
     "gender": {
       "value": "male"
     }

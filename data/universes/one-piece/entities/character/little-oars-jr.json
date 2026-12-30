@@ -23,6 +23,17 @@
     "blood_type": {
       "value": "F"
     },
+    "age": [
+      {
+        "value": 70,
+        "source": "databook-card:0627"
+      }
+    ],
+    "height": [
+      {
+        "value": 6000
+      }
+    ],
     "gender": {
       "value": "male"
     }

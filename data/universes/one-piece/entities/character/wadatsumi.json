@@ -30,6 +30,20 @@
     "blood_type": {
       "value": "F"
     },
+    "height": [
+      {
+        "value": 8000,
+        "source": "databook-card:0737"
+      }
+    ],
+    "occupation": [
+      {
+        "value": [
+          "pirate"
+        ],
+        "since": "manga-chapter:606"
+      }
+    ],
     "gender": {
       "value": "male"
     }

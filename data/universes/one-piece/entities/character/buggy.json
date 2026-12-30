@@ -44,6 +44,37 @@
         "value": "alive"
       }
     ],
+    "age": [
+      {
+        "value": 37,
+        "source": "sbs:volume-84"
+      },
+      {
+        "value": 39,
+        "since": "manga-chapter:700",
+        "source": "sbs:volume-84"
+      }
+    ],
+    "birthday": {
+      "value": "08-08"
+    },
+    "blood_type": {
+      "value": "F"
+    },
+    "height": [
+      {
+        "value": 192,
+        "source": "databook-card:0046"
+      }
+    ],
+    "occupation": [
+      {
+        "value": [
+          "pirate"
+        ],
+        "since": "manga-chapter:9"
+      }
+    ],
     "gender": {
       "value": "male"
     }

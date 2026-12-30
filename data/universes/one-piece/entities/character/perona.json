@@ -36,6 +36,25 @@
     "blood_type": {
       "value": "XF"
     },
+    "age": [
+      {
+        "value": 23,
+        "source": "sbs:volume-82"
+      },
+      {
+        "value": 25,
+        "since": "manga-chapter:602",
+        "source": "sbs:volume-82"
+      }
+    ],
+    "occupation": [
+      {
+        "value": [
+          "pirate"
+        ],
+        "since": "manga-chapter:449"
+      }
+    ],
     "gender": {
       "value": "female"
     }

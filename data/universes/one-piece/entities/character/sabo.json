@@ -36,6 +36,43 @@
         "epistemic_status": "revealed_to_reader"
       }
     ],
+    "age": [
+      {
+        "value": 10,
+        "source": "manga-chapter:583",
+        "since": "manga-chapter:583"
+      },
+      {
+        "value": 22,
+        "since": "manga-chapter:731",
+        "source": "sbs:volume-77"
+      }
+    ],
+    "birthday": {
+      "value": "03-20"
+    },
+    "blood_type": {
+      "value": "X"
+    },
+    "height": [
+      {
+        "value": 100,
+        "source": "databook-card:0659"
+      },
+      {
+        "value": 187,
+        "since": "manga-chapter:731",
+        "source": "sbs:volume-77"
+      }
+    ],
+    "occupation": [
+      {
+        "value": [
+          "revolutionary"
+        ],
+        "since": "manga-chapter:744"
+      }
+    ],
     "gender": {
       "value": "male"
     }

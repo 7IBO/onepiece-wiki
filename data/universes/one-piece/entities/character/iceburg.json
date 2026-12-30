@@ -30,6 +30,26 @@
     "blood_type": {
       "value": "X"
     },
+    "age": [
+      {
+        "value": 38,
+        "source": "manga-chapter:353",
+        "since": "manga-chapter:353"
+      },
+      {
+        "value": 40,
+        "since": "manga-chapter:655",
+        "source": "databook-card:0373"
+      }
+    ],
+    "occupation": [
+      {
+        "value": [
+          "shipwright"
+        ],
+        "since": "manga-chapter:326"
+      }
+    ],
     "gender": {
       "value": "male"
     }

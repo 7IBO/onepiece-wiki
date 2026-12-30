@@ -36,6 +36,25 @@
     "blood_type": {
       "value": "XF"
     },
+    "age": [
+      {
+        "value": 65,
+        "source": "databook-card:0076"
+      },
+      {
+        "value": 67,
+        "since": "manga-chapter:625",
+        "source": "databook-card:0076"
+      }
+    ],
+    "occupation": [
+      {
+        "value": [
+          "cook"
+        ],
+        "since": "manga-chapter:48"
+      }
+    ],
     "gender": {
       "value": "male"
     }

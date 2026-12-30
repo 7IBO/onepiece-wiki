@@ -30,6 +30,23 @@
         "since": "manga-chapter:538"
       }
     ],
+    "age": [
+      {
+        "value": 97,
+        "source": "databook-card:0648"
+      },
+      {
+        "value": 99,
+        "since": "manga-chapter:1080",
+        "source": "databook-card:0648"
+      }
+    ],
+    "height": [
+      {
+        "value": 18000,
+        "source": "databook-card:0648"
+      }
+    ],
     "gender": {
       "value": "male"
     }

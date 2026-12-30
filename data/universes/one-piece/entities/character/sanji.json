@@ -54,6 +54,49 @@
         "review_status": "auto_imported"
       }
     ],
+    "age": [
+      {
+        "value": 19,
+        "source": "sbs:volume-7"
+      },
+      {
+        "value": 21,
+        "since": "manga-chapter:598",
+        "source": "sbs:volume-69"
+      }
+    ],
+    "height": [
+      {
+        "value": 177,
+        "source": "sbs:volume-10"
+      },
+      {
+        "value": 180,
+        "since": "manga-chapter:598",
+        "source": "sbs:volume-69"
+      }
+    ],
+    "birthday": {
+      "value": "03-02"
+    },
+    "blood_type": {
+      "value": "S"
+    },
+    "occupation": [
+      {
+        "value": [
+          "cook"
+        ],
+        "since": "manga-chapter:43"
+      },
+      {
+        "value": [
+          "pirate",
+          "cook"
+        ],
+        "since": "manga-chapter:68"
+      }
+    ],
     "gender": {
       "value": "male"
     }

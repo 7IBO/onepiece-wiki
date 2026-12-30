@@ -35,6 +35,17 @@
     "blood_type": {
       "value": "X"
     },
+    "age": [
+      {
+        "value": 62,
+        "source": "databook-card:0509"
+      },
+      {
+        "value": 64,
+        "since": "manga-chapter:598",
+        "source": "databook-card:0509"
+      }
+    ],
     "gender": {
       "value": "female"
     }
