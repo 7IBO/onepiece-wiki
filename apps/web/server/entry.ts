@@ -12,6 +12,7 @@ import {
   CURSOR_AXES,
   cursorActive,
   isBeforeEverything,
+  isDepartureVisible,
   isSourceVisible,
   isUnpositioned,
   mangaReachedAt,
@@ -299,6 +300,16 @@ export function isEdgeVisible(edge: db.RelationRow, cursor: ProgressCursor): boo
   if (!isSourceVisible(edge.since_source, cursor)) return false;
   if (edge.relation_type === 'available-on') return true;
   return isEntityIdVisible(edge.target_entity_id, cursor);
+}
+
+/**
+ * `until` anchor reached: the relation visibly ended for this reader.
+ * The pure rule lives in `progress.ts` (`isDepartureVisible`) — a
+ * departure beyond the cursor renders as CURRENT (revealing it would
+ * be a spoiler).
+ */
+export function edgeEnded(edge: db.RelationRow, cursor: ProgressCursor): boolean {
+  return isDepartureVisible(edge.until_source, cursor);
 }
 
 /**

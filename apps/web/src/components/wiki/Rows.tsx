@@ -52,8 +52,11 @@ export function Row(
   );
 }
 
-export function RowList({ children }: { readonly children: ReactNode; }): ReactElement {
-  return <div className='list'>{children}</div>;
+/** `cols` sets the rows side by side where the list has the width of the page. */
+export function RowList(
+  { children, cols = false }: { readonly children: ReactNode; readonly cols?: boolean; },
+): ReactElement {
+  return <div className={cols ? 'list cols' : 'list'}>{children}</div>;
 }
 
 /** Past this many numbers, the strip is sent as runs: Luffy has 2,132. */

@@ -26,6 +26,7 @@ import * as db from './db.ts';
 import type { EntityRow, PropertyRow, RelationRow } from './db.ts';
 import {
   debutBesides,
+  edgeEnded,
   entryFor,
   firstBesidesRow,
   isEdgeVisible,
@@ -35,12 +36,14 @@ import {
 } from './entry.ts';
 import { buildFacts, type FactView } from './facts.ts';
 import {
+  facesOf,
   hasPublicPage,
   type ImageView,
   LIVE_ACTION_SCOPE,
   pageImages,
   type PageImageView,
   resolveEntityImage,
+  sightOf,
 } from './images.ts';
 import { type LinkTemplateEntry, resolveAvailabilityUrl } from './links.ts';
 import { arrivalOrder, byArrival, chapterOf, presenceOf } from './order.ts';
@@ -58,7 +61,7 @@ import {
   isSourceVisible,
   type ProgressCursor,
 } from './progress.ts';
-import { unitLabel } from './units.ts';
+import { withUnit } from './units.ts';
 import {
   isSensitive,
   isValueOpen,
@@ -184,6 +187,8 @@ export type EntityListItem = {
   readonly facets: Readonly<Record<string, string>>;
   /** Display image (spoiler-checked) — listings are image-led. */
   readonly image: ImageView | null;
+  /** The faces of a crew's members, of a fruit's eater: what a page with no image of its own shows. */
+  readonly faces: readonly ImageView[];
   /** Type-appropriate identity line (epithet, release date…), spoiler-checked. */
   readonly secondary: string | null;
   readonly subtitle: string | null;
@@ -999,7 +1004,7 @@ function formatNumber(value: number, schema: PropertyType | undefined, locale: L
   const formatted = new Intl.NumberFormat(locale === 'fr' ? 'fr-FR' : 'en-US', options)
     .format(value);
   const unit = schema?.unit;
-  return unit === undefined ? formatted : `${formatted} ${unitLabel(unit, locale)}`;
+  return unit === undefined ? formatted : withUnit(formatted, unit, locale);
 }
 
 function formatDate(value: string, locale: Locale): string {
@@ -1246,16 +1251,6 @@ function latestForInfobox(
     if (lastScoped !== undefined) return lastScoped;
   }
   return entries[entries.length - 1] ?? null;
-}
-
-/**
- * `until` anchor reached: the relation visibly ended for this reader.
- * The pure rule lives in `progress.ts` (`isDepartureVisible`) — a
- * departure beyond the cursor renders as CURRENT (revealing it would
- * be a spoiler).
- */
-function edgeEnded(edge: RelationRow, cursor: ProgressCursor): boolean {
-  return isDepartureVisible(edge.until_source, cursor);
 }
 
 /** The source where a value or a link ends, once the reader has reached it. */
@@ -1728,7 +1723,7 @@ function buildFacets(
     const counts = new Map<string, number>();
     const values = new Map<string, string>();
     for (const row of rows) {
-      const raw = latestRawValue(row, declaration.id, cat, cursor);
+      const raw = latestRawValue(row, declaration.id, cat, sightOf(row.id, cursor) ?? cursor);
       if (typeof raw !== 'string' || raw === '') continue;
       values.set(row.id, raw);
       counts.set(raw, (counts.get(raw) ?? 0) + 1);
@@ -1763,7 +1758,7 @@ function buildFacets(
     const counts = new Map<string, number>();
     const values = new Map<string, string>();
     for (const row of rows) {
-      const raw = latestRawValue(row, declaration.id, cat, cursor);
+      const raw = latestRawValue(row, declaration.id, cat, sightOf(row.id, cursor) ?? cursor);
       if (typeof raw !== 'boolean') continue;
       const key = raw ? 'true' : 'false';
       values.set(row.id, key);
@@ -1810,6 +1805,7 @@ export async function buildTypeListView(
   const items = rows
     .map((row) => {
       const name = resolveEntityName(row, cat, locale, cursor);
+      const edges = db.listRelationsFrom(row.id);
       return {
         slug: row.slug,
         name,
@@ -1818,14 +1814,16 @@ export async function buildTypeListView(
         facets: byRow.get(row.id) ?? {},
         image: resolveEntityImage(
           row.id,
-          db.listRelationsFrom(row.id),
+          edges,
           cat,
           cursor,
           null,
           locale,
           name,
         ),
-        secondary: cardSecondary(row, cat, locale, cursor),
+        faces: facesOf(row.id, edges, cat, cursor, locale),
+        // Its latest look would tell the story: a fruit's true class comes a thousand chapters in.
+        secondary: cardSecondary(row, cat, locale, sightOf(row.id, cursor) ?? cursor),
         subtitle: row.first_appearance_source === null
           ? null
           : chipFor(row.first_appearance_source, cat, locale, cursor)?.name ?? null,

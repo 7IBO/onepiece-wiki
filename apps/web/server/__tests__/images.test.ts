@@ -44,6 +44,33 @@ describe.skipIf(!existsSync(DB_PATH))('images (real artifact)', () => {
     expect(new Set(crew.images.map((image) => image.url)).size).toBe(crew.images.length);
   });
 
+  test('a crew and a fruit show who is there at that chapter, the captain first', async () => {
+    const { buildTypeListView } = await import('../views.ts');
+    const of = async (type: string, slug: string, at: ProgressCursor): Promise<string> => {
+      const list = await buildTypeListView(type, 'en', at);
+      const item = list?.items.find((candidate) => candidate.slug === slug);
+      return JSON.stringify(item?.faces ?? null);
+    };
+    expect(await of('crews', 'straw-hat-pirates', cursor(700))).toMatch(
+      new RegExp(`^[^,]*${LUFFY}`),
+    );
+    expect(await of('devil-fruits', 'gomu-gomu-no-mi', cursor(700))).toContain(LUFFY);
+    // Nobody is shown before the chapter that opens their image.
+    expect(await of('crews', 'straw-hat-pirates', cursor(1))).toBe('[]');
+    // One member alone would pass for the captain: the crew keeps its name.
+    expect(await of('crews', 'straw-hat-pirates', cursor(580))).toBe('[]');
+  });
+
+  test('with no position, a fruit is what it was thought to be when it was first seen', async () => {
+    const { buildTypeListView } = await import('../views.ts');
+    const list = await buildTypeListView('devil-fruits', 'en');
+    const gomu = list?.items.find((item) => item.slug === 'gomu-gomu-no-mi');
+    expect(gomu?.secondary).toBe('Paramecia');
+    // The filter reads the same moment: under another class it would tell what comes later.
+    expect(Object.values(gomu?.facets ?? {})).not.toContain('mythical_zoan');
+    expect(Object.values(gomu?.facets ?? {})).toContain('paramecia');
+  });
+
   test('the switch sends no image and no address of one', async () => {
     process.env['WORK_IMAGES'] = 'off';
     const { buildTypeListView } = await import('../views.ts');
@@ -52,6 +79,7 @@ describe.skipIf(!existsSync(DB_PATH))('images (real artifact)', () => {
     const sent = JSON.stringify([
       await page('character', 'monkey-d-luffy', cursor(1100)),
       await buildTypeListView('characters', 'en', cursor(1100)),
+      await buildTypeListView('crews', 'en', cursor(1100)),
       buildImageCredits(),
       homeImage(await getCatalogue(), cursor(1100), 'en', String),
     ]);

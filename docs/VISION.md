@@ -68,6 +68,11 @@ quotidien qui veut partager, commenter, échanger, découvrir.
 > bien »). C'est la base de tout le site ; les valeurs sont dans
 > `docs/design-system.md`.
 >
+> Le 30/12, devant les pages avec de vraies images : « pas mal, surtout
+> crocodile ça rends vraiment bien ». Demandé : des cartes de personnage
+> qui tiennent aussi sans image, le symbole ฿ au lieu de « Berry », et
+> l'espace, les listes et les grilles repris « en profondeur ».
+>
 > Restent refusés depuis le 16/12 : la direction « produit officiel de
 > franchise » (ADR-111, ADR-112, « ça fait pas du tout moderne »), le
 > bleu nuit, les halos, les capitales espacées, les titres élargis.

@@ -43,9 +43,9 @@ describe.skipIf(!hasArtifact)('a spoiler-sensitive value nothing places', () => 
     expect(mid.has('bounty')).toBe(false);
     expect(mid.get('birthday')).toBe('07-14');
     expect((await boxOf('characters', 'bastille', await endOfBase())).get('bounty')).toBe(
-      '500M Berry',
+      '฿500M',
     );
-    expect((await boxOf('characters', 'bastille', cursor())).get('bounty')).toBe('500M Berry');
+    expect((await boxOf('characters', 'bastille', cursor())).get('bounty')).toBe('฿500M');
   });
 
   test('stays held on a page drawn for a reader who gave no position', async () => {
@@ -64,8 +64,8 @@ describe.skipIf(!hasArtifact)('a spoiler-sensitive value nothing places', () => 
   test('leaves a crew total bounty', async () => {
     const mid = await boxOf('crews', 'big-mom-pirates', cursor(1100, 1100));
     const end = await boxOf('crews', 'big-mom-pirates', await endOfBase());
-    expect(mid.get('derived:total_bounty')).toBe('9.4B Berry');
-    expect(end.get('derived:total_bounty')).toBe('10.1B Berry');
+    expect(mid.get('derived:total_bounty')).toBe('฿9.4B');
+    expect(end.get('derived:total_bounty')).toBe('฿10.1B');
   });
 
   // Black Maria's bounty comes from a databook card, which no chapter places.
@@ -74,7 +74,7 @@ describe.skipIf(!hasArtifact)('a spoiler-sensitive value nothing places', () => 
       false,
     );
     expect((await boxOf('characters', 'black-maria', await endOfBase())).get('bounty'))
-      .toBe('480M Berry');
+      .toBe('฿480M');
   });
 
   // An SBS is printed with its volume, after the volume's last chapter.

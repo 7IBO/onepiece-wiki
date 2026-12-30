@@ -1,15 +1,17 @@
 /**
- * A grid of pages. A card shows its image when it has one; without one
- * it is a full tile of colour that carries the name, with its Japanese
- * drawn large (or its section's character when no source gives one), so
- * a missing portrait never reads as a broken file.
+ * A grid of pages, each a picture zone with the name beneath it, at the
+ * same place whether the page has an image or not. Without one the zone
+ * shows the faces of who belongs there (a crew, a fruit's eater), else
+ * the Japanese name on a quiet tint, so the photographs lead and a
+ * missing one never reads as a broken file. Places and ships, which have
+ * neither face nor picture, are short tiles with their Japanese name.
  */
 import Link from 'next/link';
 import type { CSSProperties, ReactElement, ReactNode } from 'react';
 import type { ImageView } from '../../../server/images';
 import { sectionGlyph } from '../../lib/featured';
 import { hueStyle, pageHue } from '../../lib/hue';
-import { largeName, letterCount } from '../../lib/native-name';
+import { bareName, largeName, letterCount } from '../../lib/native-name';
 import { WorkImage } from './WorkImage';
 
 type CardProps = {
@@ -20,44 +22,68 @@ type CardProps = {
   readonly detail?: ReactNode;
   readonly native: string | null;
   readonly image?: ImageView | null;
+  /** Shown when the page has no image of its own. */
+  readonly faces?: readonly ImageView[];
+  /** What a numbered work draws large without its cover: its number. */
+  readonly number?: number | null;
 };
 
+/** The shape of the picture zone, by type (ADR-091: an unknown type takes the wide one). */
+type Shape = 'tall' | 'wide' | 'cover' | 'short';
+const SHAPES: Readonly<Record<string, Shape>> = {
+  character: 'tall',
+  volume: 'cover',
+  location: 'short',
+  ship: 'short',
+};
+
+function Picture({ image }: { readonly image: ImageView; }): ReactElement {
+  return (
+    <WorkImage src={image.url} alt='' loading='lazy' decoding='async' width={220} height={275} />
+  );
+}
+
 export function Card(
-  { href, type, slug, name, detail = null, native, image = null }: CardProps,
+  { href, type, slug, name, detail = null, native, image = null, faces = [], number = null }:
+    CardProps,
 ): ReactElement {
-  const large = image === null ? largeName(native) ?? sectionGlyph(`/${href.split('/')[1]}`) : null;
+  const shape = SHAPES[type] ?? 'wide';
+  const glyph = sectionGlyph(`/${href.split('/')[1]}`);
+  const large = shape === 'short' ? glyph : largeName(native) ?? glyph;
+  // A place has no epithet: its Japanese name is what sets two of them apart.
+  const said = shape === 'short' && (detail === null || detail === '')
+    ? <span className='jp' lang='ja'>{bareName(native)}</span>
+    : detail;
+  const shown = image === null ? faces : [image];
+  const zone = ['im', image?.role === 'cover' ? 'whole' : '', shown.length > 1 ? 'many' : '']
+    .filter((part) => part !== '').join(' ');
   return (
     <Link
-      className={image === null ? 'card nm hue' : 'card hue'}
+      className={`card hue ${shape}`}
       style={hueStyle(pageHue(type, slug, image?.hue ?? null))}
       href={href}
     >
-      {image === null ? null : (
-        <span className={image.role === 'cover' ? 'im whole' : 'im'}>
-          <WorkImage
-            src={image.url}
-            alt=''
-            loading='lazy'
-            decoding='async'
-            width={220}
-            height={190}
-          />
-        </span>
-      )}
+      <span className={zone}>
+        {/* Under the images: it shows when there is none, or when a file is gone. */}
+        {large === null ? null : (
+          <span
+            className='lg jp'
+            lang='ja'
+            aria-hidden='true'
+            style={{ '--k': Math.max(3, letterCount(large)) } as CSSProperties}
+          >
+            {large}
+          </span>
+        )}
+        {large !== null || number === null
+          ? null
+          : <span className='lg' aria-hidden='true'>{number}</span>}
+        {shown.map((face) => <Picture key={face.url} image={face} />)}
+      </span>
       <span className='tx'>
         <b>{name}</b>
-        {detail === null || detail === '' ? null : <span>{detail}</span>}
+        {said === null || said === '' ? null : <span>{said}</span>}
       </span>
-      {large === null ? null : (
-        <span
-          className='lg jp'
-          lang='ja'
-          aria-hidden='true'
-          style={{ '--k': Math.max(3, letterCount(large)) } as CSSProperties}
-        >
-          {large}
-        </span>
-      )}
     </Link>
   );
 }
