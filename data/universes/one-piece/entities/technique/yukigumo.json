@@ -1,0 +1,25 @@
+{
+  "id": "technique:yukigumo",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "yukigumo",
+  "canonical_name_key": "technique.yukigumo.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.yukigumo.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:718"
+      },
+      {
+        "value_key": "technique.yukigumo.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:718"
+      }
+    ],
+    "technique_type": {
+      "value": "weapon_based"
+    }
+  },
+  "relations": []
+}

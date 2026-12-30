@@ -18,16 +18,8 @@
       }
     ],
     "technique_type": {
-      "value": "devil_fruit_based"
+      "value": "hand_to_hand"
     }
   },
-  "relations": [
-    {
-      "type": "enabled-by-fruit",
-      "target": "devil-fruit:ushi-ushi-no-mi-model-giraffe",
-      "qualifiers": {
-        "since": "manga-chapter:402"
-      }
-    }
-  ]
+  "relations": []
 }

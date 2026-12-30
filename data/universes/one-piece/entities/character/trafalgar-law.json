@@ -168,7 +168,7 @@
       "type": "uses-technique",
       "target": "technique:shambles",
       "qualifiers": {
-        "since": "manga-chapter:506"
+        "since": "manga-chapter:504"
       }
     },
     {
@@ -196,7 +196,7 @@
       "type": "uses-technique",
       "target": "technique:counter-shock",
       "qualifiers": {
-        "since": "manga-chapter:683"
+        "since": "manga-chapter:667"
       }
     },
     {
@@ -278,7 +278,7 @@
     },
     {
       "type": "uses-technique",
-      "target": "technique:silent",
+      "target": "technique:silent-trafalgar-law",
       "qualifiers": {
         "since": "manga-chapter:1040"
       }

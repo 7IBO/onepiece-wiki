@@ -204,20 +204,6 @@
     },
     {
       "type": "uses-technique",
-      "target": "technique:candle-house",
-      "qualifiers": {
-        "since": "manga-chapter:541"
-      }
-    },
-    {
-      "type": "uses-technique",
-      "target": "technique:doru-doru-candle-armor",
-      "qualifiers": {
-        "since": "manga-chapter:546"
-      }
-    },
-    {
-      "type": "uses-technique",
       "target": "technique:gomu-gomu-no-champion-rifle",
       "qualifiers": {
         "since": "manga-chapter:546"

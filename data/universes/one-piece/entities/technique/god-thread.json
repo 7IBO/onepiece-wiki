@@ -9,12 +9,12 @@
       {
         "value_key": "technique.god-thread.name.common",
         "name_type": "common",
-        "since": "manga-chapter:763"
+        "since": "manga-chapter:790"
       },
       {
         "value_key": "technique.god-thread.name.literal-meaning",
         "name_type": "literal_meaning",
-        "since": "manga-chapter:763"
+        "since": "manga-chapter:790"
       }
     ],
     "technique_type": {
@@ -26,7 +26,7 @@
       "type": "enabled-by-fruit",
       "target": "devil-fruit:ito-ito-no-mi",
       "qualifiers": {
-        "since": "manga-chapter:763"
+        "since": "manga-chapter:790"
       }
     }
   ]

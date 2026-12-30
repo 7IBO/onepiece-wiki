@@ -9,12 +9,12 @@
       {
         "value_key": "technique.fujiazami.name.common",
         "name_type": "common",
-        "since": "manga-chapter:553"
+        "since": "manga-chapter:1022"
       },
       {
         "value_key": "technique.fujiazami.name.literal-meaning",
         "name_type": "literal_meaning",
-        "since": "manga-chapter:553"
+        "since": "manga-chapter:1022"
       }
     ],
     "technique_type": {

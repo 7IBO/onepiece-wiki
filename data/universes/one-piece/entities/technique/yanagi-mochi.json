@@ -9,12 +9,12 @@
       {
         "value_key": "technique.yanagi-mochi.name.common",
         "name_type": "common",
-        "since": "manga-chapter:880"
+        "since": "manga-chapter:881"
       },
       {
         "value_key": "technique.yanagi-mochi.name.literal-meaning",
         "name_type": "literal_meaning",
-        "since": "manga-chapter:880"
+        "since": "manga-chapter:881"
       }
     ],
     "technique_type": {
@@ -26,7 +26,7 @@
       "type": "enabled-by-fruit",
       "target": "devil-fruit:mochi-mochi-no-mi",
       "qualifiers": {
-        "since": "manga-chapter:880"
+        "since": "manga-chapter:881"
       }
     }
   ]

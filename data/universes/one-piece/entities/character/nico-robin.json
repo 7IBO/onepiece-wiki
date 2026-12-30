@@ -346,16 +346,16 @@
     },
     {
       "type": "uses-technique",
-      "target": "technique:slalom-vine",
+      "target": "technique:raikotsuken-gavotte-bond-en-avant",
       "qualifiers": {
         "since": "manga-chapter:476"
       }
     },
     {
       "type": "uses-technique",
-      "target": "technique:oreja-fleur",
+      "target": "technique:slalom-vine",
       "qualifiers": {
-        "since": "manga-chapter:486"
+        "since": "manga-chapter:476"
       }
     },
     {
@@ -391,13 +391,6 @@
       "target": "technique:mil-fleur",
       "qualifiers": {
         "since": "manga-chapter:605"
-      }
-    },
-    {
-      "type": "uses-technique",
-      "target": "technique:cuerpo-fleur",
-      "qualifiers": {
-        "since": "manga-chapter:629"
       }
     },
     {

@@ -10,11 +10,6 @@
         "value_key": "technique.grow-up.name.common",
         "name_type": "common",
         "since": "manga-chapter:692"
-      },
-      {
-        "value_key": "technique.grow-up.name.literal-meaning",
-        "name_type": "literal_meaning",
-        "since": "manga-chapter:692"
       }
     ],
     "technique_type": {

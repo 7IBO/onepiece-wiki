@@ -135,6 +135,13 @@
     },
     {
       "type": "uses-technique",
+      "target": "technique:tekkai-go",
+      "qualifiers": {
+        "since": "manga-chapter:407"
+      }
+    },
+    {
+      "type": "uses-technique",
       "target": "technique:yana-gin-jo",
       "qualifiers": {
         "since": "manga-chapter:407"

@@ -115,13 +115,6 @@
     },
     {
       "type": "uses-technique",
-      "target": "technique:rankyaku-sen",
-      "qualifiers": {
-        "since": "manga-chapter:372"
-      }
-    },
-    {
-      "type": "uses-technique",
       "target": "technique:rankyaku-hakurai",
       "qualifiers": {
         "since": "manga-chapter:401"
@@ -151,6 +144,13 @@
     {
       "type": "uses-technique",
       "target": "technique:bigan",
+      "qualifiers": {
+        "since": "manga-chapter:413"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:rankyaku-sen",
       "qualifiers": {
         "since": "manga-chapter:413"
       }

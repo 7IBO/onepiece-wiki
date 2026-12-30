@@ -9,7 +9,7 @@
       {
         "value_key": "technique.bracchium.name.common",
         "name_type": "common",
-        "since": "manga-chapter:740"
+        "since": "manga-chapter:772"
       }
     ],
     "technique_type": {
@@ -21,7 +21,7 @@
       "type": "enabled-by-fruit",
       "target": "devil-fruit:pamu-pamu-no-mi",
       "qualifiers": {
-        "since": "manga-chapter:740"
+        "since": "manga-chapter:772"
       }
     }
   ]

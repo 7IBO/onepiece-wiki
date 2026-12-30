@@ -18,16 +18,8 @@
       }
     ],
     "technique_type": {
-      "value": "signature"
+      "value": "swordsmanship"
     }
   },
-  "relations": [
-    {
-      "type": "enabled-by-fruit",
-      "target": "devil-fruit:soru-soru-no-mi",
-      "qualifiers": {
-        "since": "manga-chapter:874"
-      }
-    }
-  ]
+  "relations": []
 }

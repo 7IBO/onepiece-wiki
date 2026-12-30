@@ -9,12 +9,12 @@
       {
         "value_key": "technique.golems.name.common",
         "name_type": "common",
-        "since": "manga-chapter:1061"
+        "since": "manga-chapter:1080"
       },
       {
         "value_key": "technique.golems.name.literal-meaning",
         "name_type": "literal_meaning",
-        "since": "manga-chapter:1061"
+        "since": "manga-chapter:1080"
       }
     ],
     "technique_type": {

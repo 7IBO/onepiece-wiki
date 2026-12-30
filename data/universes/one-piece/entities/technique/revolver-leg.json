@@ -9,7 +9,7 @@
       {
         "value_key": "technique.revolver-leg.name.common",
         "name_type": "common",
-        "since": "manga-chapter:747"
+        "since": "manga-chapter:753"
       }
     ],
     "technique_type": {
@@ -21,7 +21,7 @@
       "type": "enabled-by-fruit",
       "target": "devil-fruit:buki-buki-no-mi",
       "qualifiers": {
-        "since": "manga-chapter:747"
+        "since": "manga-chapter:753"
       }
     }
   ]

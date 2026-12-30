@@ -9,7 +9,7 @@
       {
         "value_key": "technique.oars-ball.name.common",
         "name_type": "common",
-        "since": "manga-chapter:477"
+        "since": "manga-chapter:476"
       }
     ],
     "technique_type": {
@@ -21,7 +21,7 @@
       "type": "enabled-by-fruit",
       "target": "devil-fruit:kage-kage-no-mi",
       "qualifiers": {
-        "since": "manga-chapter:477"
+        "since": "manga-chapter:476"
       }
     }
   ]

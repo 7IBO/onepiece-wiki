@@ -1,0 +1,20 @@
+{
+  "id": "technique:midori-boshi-sprinkler",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "midori-boshi-sprinkler",
+  "canonical_name_key": "technique.midori-boshi-sprinkler.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.midori-boshi-sprinkler.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:1046"
+      }
+    ],
+    "technique_type": {
+      "value": "ranged"
+    }
+  },
+  "relations": []
+}

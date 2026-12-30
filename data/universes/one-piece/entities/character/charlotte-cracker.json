@@ -130,19 +130,12 @@
       "type": "uses-technique",
       "target": "technique:biscuit-hei",
       "qualifiers": {
-        "since": "manga-chapter:835"
+        "since": "manga-chapter:838"
       }
     },
     {
       "type": "uses-technique",
       "target": "technique:hard-biscuit",
-      "qualifiers": {
-        "since": "manga-chapter:837"
-      }
-    },
-    {
-      "type": "uses-technique",
-      "target": "technique:crush-biscuit",
       "qualifiers": {
         "since": "manga-chapter:838"
       }

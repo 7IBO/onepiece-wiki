@@ -143,7 +143,7 @@
     },
     {
       "type": "uses-technique",
-      "target": "technique:tougen-shirataki",
+      "target": "technique:togen-shirataki",
       "qualifiers": {
         "since": "manga-chapter:961"
       }

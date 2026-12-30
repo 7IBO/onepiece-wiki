@@ -112,13 +112,6 @@
     },
     {
       "type": "uses-technique",
-      "target": "technique:fujiazami",
-      "qualifiers": {
-        "since": "manga-chapter:553"
-      }
-    },
-    {
-      "type": "uses-technique",
       "target": "technique:hoo-in",
       "qualifiers": {
         "since": "manga-chapter:981"
@@ -136,6 +129,13 @@
       "target": "technique:ongle",
       "qualifiers": {
         "since": "manga-chapter:1006"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:fujiazami",
+      "qualifiers": {
+        "since": "manga-chapter:1022"
       }
     }
   ]

@@ -9,12 +9,12 @@
       {
         "value_key": "technique.goshikito.name.common",
         "name_type": "common",
-        "since": "manga-chapter:698"
+        "since": "manga-chapter:724"
       },
       {
         "value_key": "technique.goshikito.name.literal-meaning",
         "name_type": "literal_meaning",
-        "since": "manga-chapter:698"
+        "since": "manga-chapter:724"
       }
     ],
     "technique_type": {

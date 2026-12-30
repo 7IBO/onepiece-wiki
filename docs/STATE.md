@@ -19,12 +19,13 @@ this file is the current status + the open threads.
 
 ## 2026-12-30 : techniques
 
-- 1 313 techniques ont leur page, reliées à 259 personnages par 1 384 liens,
-  chacun au chapitre où ce personnage l'emploie (ADR-157). Le nom attend le
-  chapitre qui le dit quand l'attaque est d'abord montrée sans nom.
+- 1 359 techniques ont leur page, reliées à 262 personnages par 1 444 liens
+  (ADR-157). Une attaque montrée d'abord sans nom attend le chapitre qui la nomme ;
+  un lien attend aussi que son utilisateur soit nommé, ce qui en décale douze.
 - Le lien vers le fruit attend le chapitre qui nomme le fruit et son mangeur.
-- Laissées de côté : 440 sans chapitre dans la source, 34 nommées seulement
-  par l'anime ou un jeu, et 9 dont l'utilisateur n'est pas une personne claire.
+- Laissées de côté : environ 450 sans chapitre dans la source, celles que seuls
+  l'anime ou un jeu nomment, et les formes de Chopper. Les six bases du Rokushiki
+  (Soru, Tekkai…) attendent une page de style de combat ; leurs variantes sont là.
 
 ## 2026-12-30 : personnages vus dans un à quatre chapitres
 

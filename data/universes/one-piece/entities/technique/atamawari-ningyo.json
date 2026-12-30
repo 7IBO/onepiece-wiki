@@ -9,12 +9,12 @@
       {
         "value_key": "technique.atamawari-ningyo.name.common",
         "name_type": "common",
-        "since": "manga-chapter:754"
+        "since": "manga-chapter:756"
       },
       {
         "value_key": "technique.atamawari-ningyo.name.literal-meaning",
         "name_type": "literal_meaning",
-        "since": "manga-chapter:754"
+        "since": "manga-chapter:756"
       }
     ],
     "technique_type": {
@@ -26,7 +26,7 @@
       "type": "enabled-by-fruit",
       "target": "devil-fruit:hobi-hobi-no-mi",
       "qualifiers": {
-        "since": "manga-chapter:754"
+        "since": "manga-chapter:756"
       }
     }
   ]

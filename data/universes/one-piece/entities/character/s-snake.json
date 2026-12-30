@@ -52,6 +52,20 @@
       "qualifiers": {
         "since": "manga-chapter:1074"
       }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:mero-mero-mellow",
+      "qualifiers": {
+        "since": "manga-chapter:1070"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:perfume-femur",
+      "qualifiers": {
+        "since": "manga-chapter:1077"
+      }
     }
   ]
 }

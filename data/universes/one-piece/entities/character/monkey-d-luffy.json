@@ -339,7 +339,7 @@
       "type": "uses-technique",
       "target": "technique:gomu-gomu-no-kazaguruma",
       "qualifiers": {
-        "since": "manga-chapter:80"
+        "since": "manga-chapter:82"
       }
     },
     {
@@ -382,13 +382,6 @@
       "target": "technique:armee-de-lair-gomu-shoot",
       "qualifiers": {
         "since": "manga-chapter:146"
-      }
-    },
-    {
-      "type": "uses-technique",
-      "target": "technique:gomu-gomu-gomu-gomu-no-bazooka",
-      "qualifiers": {
-        "since": "manga-chapter:151"
       }
     },
     {
@@ -575,13 +568,6 @@
     },
     {
       "type": "uses-technique",
-      "target": "technique:soru",
-      "qualifiers": {
-        "since": "manga-chapter:388"
-      }
-    },
-    {
-      "type": "uses-technique",
       "target": "technique:gomu-gomu-no-jet-whip",
       "qualifiers": {
         "since": "manga-chapter:418"
@@ -676,13 +662,6 @@
       "target": "technique:gomu-gomu-no-gigant-rifle",
       "qualifiers": {
         "since": "manga-chapter:510"
-      }
-    },
-    {
-      "type": "uses-technique",
-      "target": "technique:gomu-gomu-no-haragi",
-      "qualifiers": {
-        "since": "manga-chapter:522"
       }
     },
     {

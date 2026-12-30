@@ -60,6 +60,13 @@
     },
     {
       "type": "uses-technique",
+      "target": "technique:gavotte-bond-en-avant",
+      "qualifiers": {
+        "since": "manga-chapter:467"
+      }
+    },
+    {
+      "type": "uses-technique",
       "target": "technique:polka-remise",
       "qualifiers": {
         "since": "manga-chapter:467"

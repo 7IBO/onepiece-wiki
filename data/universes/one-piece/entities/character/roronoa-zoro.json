@@ -324,6 +324,13 @@
     },
     {
       "type": "uses-technique",
+      "target": "technique:meito-hana-arashi",
+      "qualifiers": {
+        "since": "manga-chapter:410"
+      }
+    },
+    {
+      "type": "uses-technique",
       "target": "technique:hirameki",
       "qualifiers": {
         "since": "manga-chapter:416"

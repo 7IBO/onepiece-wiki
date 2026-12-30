@@ -108,14 +108,14 @@
     },
     {
       "type": "uses-technique",
-      "target": "technique:golden-hour",
+      "target": "technique:bubble-master-soap-sheep",
       "qualifiers": {
-        "since": "manga-chapter:403"
+        "since": "manga-chapter:408"
       }
     },
     {
       "type": "uses-technique",
-      "target": "technique:bubble-master-soap-sheep",
+      "target": "technique:golden-hour",
       "qualifiers": {
         "since": "manga-chapter:408"
       }

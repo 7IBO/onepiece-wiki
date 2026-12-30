@@ -45,6 +45,30 @@ test.each([
   expect(undated).toEqual([]);
 });
 
+// Teach took the Gura Gura from Whitebeard, and his page does not say so yet.
+test('the fruit of a technique was eaten by one of its users', async () => {
+  const root = resolve(import.meta.dirname, '../../../../data/universes/one-piece/entities');
+  const eaten = new Set<string>();
+  const wrong: string[] = [];
+  const users = new Map<string, string[]>();
+  for await (const file of new Bun.Glob('character/*.json').scan(root)) {
+    const { id, relations } = await Bun.file(resolve(root, file)).json();
+    for (const link of relations ?? []) {
+      if (link.type === 'ate-fruit') eaten.add(`${id} ${link.target}`);
+      if (link.type !== 'uses-technique') continue;
+      users.set(link.target, [...(users.get(link.target) ?? []), id]);
+    }
+  }
+  for await (const file of new Bun.Glob('technique/*.json').scan(root)) {
+    const { id, relations } = await Bun.file(resolve(root, file)).json();
+    for (const link of relations) {
+      if (link.type !== 'enabled-by-fruit') continue;
+      if (!users.get(id)?.some((user) => eaten.has(`${user} ${link.target}`))) wrong.push(id);
+    }
+  }
+  expect(wrong).toEqual(['technique:gurash']);
+});
+
 // Known by an alias first: neither the title nor an epithet may say the name before its chapter.
 test.skipIf(!existsSync(DB_PATH)).each([
   ['daz-bonez', 217, 'Mr. 1', 'Daz'],

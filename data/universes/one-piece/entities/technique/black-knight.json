@@ -9,12 +9,12 @@
       {
         "value_key": "technique.black-knight.name.common",
         "name_type": "common",
-        "since": "manga-chapter:743"
+        "since": "manga-chapter:759"
       },
       {
         "value_key": "technique.black-knight.name.literal-meaning",
         "name_type": "literal_meaning",
-        "since": "manga-chapter:743"
+        "since": "manga-chapter:759"
       }
     ],
     "technique_type": {
@@ -26,7 +26,7 @@
       "type": "enabled-by-fruit",
       "target": "devil-fruit:ito-ito-no-mi",
       "qualifiers": {
-        "since": "manga-chapter:743"
+        "since": "manga-chapter:759"
       }
     }
   ]

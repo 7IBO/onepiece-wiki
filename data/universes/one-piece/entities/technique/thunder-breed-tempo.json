@@ -1,0 +1,20 @@
+{
+  "id": "technique:thunder-breed-tempo",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "thunder-breed-tempo",
+  "canonical_name_key": "technique.thunder-breed-tempo.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.thunder-breed-tempo.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:695"
+      }
+    ],
+    "technique_type": {
+      "value": "weapon_based"
+    }
+  },
+  "relations": []
+}

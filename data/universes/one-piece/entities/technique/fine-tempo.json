@@ -1,0 +1,20 @@
+{
+  "id": "technique:fine-tempo",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "fine-tempo",
+  "canonical_name_key": "technique.fine-tempo.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.fine-tempo.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:190"
+      }
+    ],
+    "technique_type": {
+      "value": "weapon_based"
+    }
+  },
+  "relations": []
+}

@@ -9,12 +9,12 @@
       {
         "value_key": "technique.gomu-gomu-no-kazaguruma.name.common",
         "name_type": "common",
-        "since": "manga-chapter:80"
+        "since": "manga-chapter:82"
       },
       {
         "value_key": "technique.gomu-gomu-no-kazaguruma.name.literal-meaning",
         "name_type": "literal_meaning",
-        "since": "manga-chapter:80"
+        "since": "manga-chapter:82"
       }
     ],
     "technique_type": {
@@ -26,7 +26,7 @@
       "type": "enabled-by-fruit",
       "target": "devil-fruit:gomu-gomu-no-mi",
       "qualifiers": {
-        "since": "manga-chapter:80"
+        "since": "manga-chapter:82"
       }
     }
   ]

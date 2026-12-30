@@ -152,21 +152,21 @@
     },
     {
       "type": "uses-technique",
-      "target": "technique:sora-no-michi",
-      "qualifiers": {
-        "since": "manga-chapter:694"
-      }
-    },
-    {
-      "type": "uses-technique",
       "target": "technique:goshikito",
       "qualifiers": {
-        "since": "manga-chapter:698"
+        "since": "manga-chapter:724"
       }
     },
     {
       "type": "uses-technique",
       "target": "technique:overheat",
+      "qualifiers": {
+        "since": "manga-chapter:724"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:sora-no-michi",
       "qualifiers": {
         "since": "manga-chapter:724"
       }
@@ -187,13 +187,6 @@
     },
     {
       "type": "uses-technique",
-      "target": "technique:black-knight",
-      "qualifiers": {
-        "since": "manga-chapter:743"
-      }
-    },
-    {
-      "type": "uses-technique",
       "target": "technique:torikago",
       "qualifiers": {
         "since": "manga-chapter:745"
@@ -201,23 +194,16 @@
     },
     {
       "type": "uses-technique",
+      "target": "technique:black-knight",
+      "qualifiers": {
+        "since": "manga-chapter:759"
+      }
+    },
+    {
+      "type": "uses-technique",
       "target": "technique:fulbright",
       "qualifiers": {
         "since": "manga-chapter:760"
-      }
-    },
-    {
-      "type": "uses-technique",
-      "target": "technique:flap-thread",
-      "qualifiers": {
-        "since": "manga-chapter:763"
-      }
-    },
-    {
-      "type": "uses-technique",
-      "target": "technique:god-thread",
-      "qualifiers": {
-        "since": "manga-chapter:763"
       }
     },
     {
@@ -272,6 +258,20 @@
     {
       "type": "uses-technique",
       "target": "technique:ever-white",
+      "qualifiers": {
+        "since": "manga-chapter:790"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:flap-thread",
+      "qualifiers": {
+        "since": "manga-chapter:790"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:god-thread",
       "qualifiers": {
         "since": "manga-chapter:790"
       }

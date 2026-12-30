@@ -1,0 +1,20 @@
+{
+  "id": "technique:milky-road",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "milky-road",
+  "canonical_name_key": "technique.milky-road.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.milky-road.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:655"
+      }
+    ],
+    "technique_type": {
+      "value": "weapon_based"
+    }
+  },
+  "relations": []
+}

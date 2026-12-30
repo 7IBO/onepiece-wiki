@@ -1,0 +1,25 @@
+{
+  "id": "technique:midori-boshi-rafflesia",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "midori-boshi-rafflesia",
+  "canonical_name_key": "technique.midori-boshi-rafflesia.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.midori-boshi-rafflesia.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:617"
+      },
+      {
+        "value_key": "technique.midori-boshi-rafflesia.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:617"
+      }
+    ],
+    "technique_type": {
+      "value": "ranged"
+    }
+  },
+  "relations": []
+}

@@ -1,0 +1,25 @@
+{
+  "id": "technique:makibishi-jigoku",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "makibishi-jigoku",
+  "canonical_name_key": "technique.makibishi-jigoku.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.makibishi-jigoku.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:29"
+      },
+      {
+        "value_key": "technique.makibishi-jigoku.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:29"
+      }
+    ],
+    "technique_type": {
+      "value": "ranged"
+    }
+  },
+  "relations": []
+}

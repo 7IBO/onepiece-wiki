@@ -1,0 +1,20 @@
+{
+  "id": "technique:cool-charge",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "cool-charge",
+  "canonical_name_key": "technique.cool-charge.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.cool-charge.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:410"
+      }
+    ],
+    "technique_type": {
+      "value": "weapon_based"
+    }
+  },
+  "relations": []
+}

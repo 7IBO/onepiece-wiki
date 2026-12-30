@@ -161,9 +161,9 @@
     },
     {
       "type": "uses-technique",
-      "target": "technique:franky-invincible",
+      "target": "technique:coup-de-vent",
       "qualifiers": {
-        "since": "manga-chapter:368"
+        "since": "manga-chapter:338"
       }
     },
     {
@@ -178,6 +178,13 @@
       "target": "technique:strong-hammer",
       "qualifiers": {
         "since": "manga-chapter:370"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:franky-invincible",
+      "qualifiers": {
+        "since": "manga-chapter:372"
       }
     },
     {
@@ -315,6 +322,13 @@
     },
     {
       "type": "uses-technique",
+      "target": "technique:tetsujin-suisei",
+      "qualifiers": {
+        "since": "manga-chapter:475"
+      }
+    },
+    {
+      "type": "uses-technique",
       "target": "technique:franky-nipple-light",
       "qualifiers": {
         "since": "manga-chapter:605"
@@ -409,13 +423,6 @@
       "target": "technique:franky-hair-salon",
       "qualifiers": {
         "since": "manga-chapter:731"
-      }
-    },
-    {
-      "type": "uses-technique",
-      "target": "technique:coup-de-vent",
-      "qualifiers": {
-        "since": "manga-chapter:732"
       }
     },
     {

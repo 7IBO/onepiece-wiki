@@ -151,41 +151,6 @@
     },
     {
       "type": "uses-technique",
-      "target": "technique:kaishin",
-      "qualifiers": {
-        "since": "manga-chapter:552"
-      }
-    },
-    {
-      "type": "uses-technique",
-      "target": "technique:kabutowari",
-      "qualifiers": {
-        "since": "manga-chapter:556"
-      }
-    },
-    {
-      "type": "uses-technique",
-      "target": "technique:gekishin",
-      "qualifiers": {
-        "since": "manga-chapter:564"
-      }
-    },
-    {
-      "type": "uses-technique",
-      "target": "technique:shima-yurashi",
-      "qualifiers": {
-        "since": "manga-chapter:564"
-      }
-    },
-    {
-      "type": "uses-technique",
-      "target": "technique:naginata-rasetsu",
-      "qualifiers": {
-        "since": "manga-chapter:566"
-      }
-    },
-    {
-      "type": "uses-technique",
       "target": "technique:hakua",
       "qualifiers": {
         "since": "manga-chapter:1163"

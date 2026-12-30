@@ -9,12 +9,12 @@
       {
         "value_key": "technique.catapult-punc.name.common",
         "name_type": "common",
-        "since": "manga-chapter:757"
+        "since": "manga-chapter:772"
       },
       {
         "value_key": "technique.catapult-punc.name.literal-meaning",
         "name_type": "literal_meaning",
-        "since": "manga-chapter:757"
+        "since": "manga-chapter:772"
       }
     ],
     "technique_type": {
@@ -26,7 +26,7 @@
       "type": "enabled-by-fruit",
       "target": "devil-fruit:pamu-pamu-no-mi",
       "qualifiers": {
-        "since": "manga-chapter:757"
+        "since": "manga-chapter:772"
       }
     }
   ]

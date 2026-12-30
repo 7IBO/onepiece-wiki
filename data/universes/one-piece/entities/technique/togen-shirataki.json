@@ -1,0 +1,25 @@
+{
+  "id": "technique:togen-shirataki",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "togen-shirataki",
+  "canonical_name_key": "technique.togen-shirataki.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.togen-shirataki.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:961"
+      },
+      {
+        "value_key": "technique.togen-shirataki.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:961"
+      }
+    ],
+    "technique_type": {
+      "value": "swordsmanship"
+    }
+  },
+  "relations": []
+}

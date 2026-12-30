@@ -79,13 +79,6 @@
     },
     {
       "type": "uses-technique",
-      "target": "technique:bracchium",
-      "qualifiers": {
-        "since": "manga-chapter:740"
-      }
-    },
-    {
-      "type": "uses-technique",
       "target": "technique:met-punc",
       "qualifiers": {
         "since": "manga-chapter:740"
@@ -107,9 +100,16 @@
     },
     {
       "type": "uses-technique",
+      "target": "technique:bracchium",
+      "qualifiers": {
+        "since": "manga-chapter:772"
+      }
+    },
+    {
+      "type": "uses-technique",
       "target": "technique:catapult-punc",
       "qualifiers": {
-        "since": "manga-chapter:757"
+        "since": "manga-chapter:772"
       }
     },
     {

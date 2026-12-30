@@ -18,16 +18,8 @@
       }
     ],
     "technique_type": {
-      "value": "devil_fruit_based"
+      "value": "hand_to_hand"
     }
   },
-  "relations": [
-    {
-      "type": "enabled-by-fruit",
-      "target": "devil-fruit:neko-neko-no-mi-model-leopard",
-      "qualifiers": {
-        "since": "manga-chapter:427"
-      }
-    }
-  ]
+  "relations": []
 }

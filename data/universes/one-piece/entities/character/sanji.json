@@ -538,13 +538,6 @@
     },
     {
       "type": "uses-technique",
-      "target": "technique:usopps-special-salt-ball",
-      "qualifiers": {
-        "since": "manga-chapter:463"
-      }
-    },
-    {
-      "type": "uses-technique",
       "target": "technique:extra-hachis",
       "qualifiers": {
         "since": "manga-chapter:464"
@@ -615,6 +608,13 @@
     },
     {
       "type": "uses-technique",
+      "target": "technique:hell-memories",
+      "qualifiers": {
+        "since": "manga-chapter:646"
+      }
+    },
+    {
+      "type": "uses-technique",
       "target": "technique:collier-strike",
       "qualifiers": {
         "since": "manga-chapter:658"
@@ -629,23 +629,9 @@
     },
     {
       "type": "uses-technique",
-      "target": "technique:hormone-soup-with-sea-pork",
-      "qualifiers": {
-        "since": "manga-chapter:696"
-      }
-    },
-    {
-      "type": "uses-technique",
       "target": "technique:crosse-strike",
       "qualifiers": {
         "since": "manga-chapter:870"
-      }
-    },
-    {
-      "type": "uses-technique",
-      "target": "technique:simsim-whip",
-      "qualifiers": {
-        "since": "manga-chapter:880"
       }
     },
     {
@@ -688,13 +674,6 @@
       "target": "technique:ondo-rare-strike",
       "qualifiers": {
         "since": "manga-chapter:1077"
-      }
-    },
-    {
-      "type": "uses-technique",
-      "target": "technique:hell-memories",
-      "qualifiers": {
-        "since": "manga-chapter:1119"
       }
     },
     {

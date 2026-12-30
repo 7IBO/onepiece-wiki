@@ -9,12 +9,12 @@
       {
         "value_key": "technique.coup-de-vent.name.common",
         "name_type": "common",
-        "since": "manga-chapter:732"
+        "since": "manga-chapter:338"
       },
       {
         "value_key": "technique.coup-de-vent.name.literal-meaning",
         "name_type": "literal_meaning",
-        "since": "manga-chapter:732"
+        "since": "manga-chapter:338"
       }
     ],
     "technique_type": {

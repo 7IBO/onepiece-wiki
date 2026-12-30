@@ -1,0 +1,20 @@
+{
+  "id": "technique:cloudy-tempo",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "cloudy-tempo",
+  "canonical_name_key": "technique.cloudy-tempo.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.cloudy-tempo.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:190"
+      }
+    ],
+    "technique_type": {
+      "value": "weapon_based"
+    }
+  },
+  "relations": []
+}

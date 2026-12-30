@@ -1,0 +1,25 @@
+{
+  "id": "technique:midori-boshi-baku-bokkuri",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "midori-boshi-baku-bokkuri",
+  "canonical_name_key": "technique.midori-boshi-baku-bokkuri.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.midori-boshi-baku-bokkuri.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:1011"
+      },
+      {
+        "value_key": "technique.midori-boshi-baku-bokkuri.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:1011"
+      }
+    ],
+    "technique_type": {
+      "value": "ranged"
+    }
+  },
+  "relations": []
+}

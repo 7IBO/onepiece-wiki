@@ -1,0 +1,20 @@
+{
+  "id": "technique:usopp-golden-pound",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "usopp-golden-pound",
+  "canonical_name_key": "technique.usopp-golden-pound.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.usopp-golden-pound.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:466"
+      }
+    ],
+    "technique_type": {
+      "value": "weapon_based"
+    }
+  },
+  "relations": []
+}

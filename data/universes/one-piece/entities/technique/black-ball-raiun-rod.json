@@ -1,0 +1,25 @@
+{
+  "id": "technique:black-ball-raiun-rod",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "black-ball-raiun-rod",
+  "canonical_name_key": "technique.black-ball-raiun-rod.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.black-ball-raiun-rod.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:640"
+      },
+      {
+        "value_key": "technique.black-ball-raiun-rod.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:640"
+      }
+    ],
+    "technique_type": {
+      "value": "weapon_based"
+    }
+  },
+  "relations": []
+}

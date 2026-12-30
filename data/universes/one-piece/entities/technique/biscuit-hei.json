@@ -9,12 +9,12 @@
       {
         "value_key": "technique.biscuit-hei.name.common",
         "name_type": "common",
-        "since": "manga-chapter:835"
+        "since": "manga-chapter:838"
       },
       {
         "value_key": "technique.biscuit-hei.name.literal-meaning",
         "name_type": "literal_meaning",
-        "since": "manga-chapter:835"
+        "since": "manga-chapter:838"
       }
     ],
     "technique_type": {

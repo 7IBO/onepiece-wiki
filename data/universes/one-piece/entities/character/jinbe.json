@@ -211,7 +211,7 @@
     },
     {
       "type": "uses-technique",
-      "target": "technique:murasame",
+      "target": "technique:murasame-jinbe",
       "qualifiers": {
         "since": "manga-chapter:875"
       }

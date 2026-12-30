@@ -9,7 +9,7 @@
       {
         "value_key": "technique.counter-shock.name.common",
         "name_type": "common",
-        "since": "manga-chapter:683"
+        "since": "manga-chapter:667"
       }
     ],
     "technique_type": {
@@ -21,7 +21,7 @@
       "type": "enabled-by-fruit",
       "target": "devil-fruit:ope-ope-no-mi",
       "qualifiers": {
-        "since": "manga-chapter:683"
+        "since": "manga-chapter:667"
       }
     }
   ]

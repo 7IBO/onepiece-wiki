@@ -10,11 +10,6 @@
         "value_key": "technique.silent.name.common",
         "name_type": "common",
         "since": "manga-chapter:764"
-      },
-      {
-        "value_key": "technique.silent.name.literal-meaning",
-        "name_type": "literal_meaning",
-        "since": "manga-chapter:764"
       }
     ],
     "technique_type": {
@@ -24,7 +19,7 @@
   "relations": [
     {
       "type": "enabled-by-fruit",
-      "target": "devil-fruit:ope-ope-no-mi",
+      "target": "devil-fruit:nagi-nagi-no-mi",
       "qualifiers": {
         "since": "manga-chapter:764"
       }

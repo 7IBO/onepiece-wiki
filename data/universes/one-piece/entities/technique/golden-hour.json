@@ -9,12 +9,12 @@
       {
         "value_key": "technique.golden-hour.name.common",
         "name_type": "common",
-        "since": "manga-chapter:403"
+        "since": "manga-chapter:408"
       },
       {
         "value_key": "technique.golden-hour.name.literal-meaning",
         "name_type": "literal_meaning",
-        "since": "manga-chapter:403"
+        "since": "manga-chapter:408"
       }
     ],
     "technique_type": {
