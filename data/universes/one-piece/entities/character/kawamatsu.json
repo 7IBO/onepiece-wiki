@@ -103,7 +103,7 @@
       "type": "belongs-to-race",
       "target": "race:fish-man",
       "qualifiers": {
-        "since": "manga-chapter:974"
+        "since": "manga-chapter:963"
       }
     }
   ]

@@ -9292,13 +9292,18 @@ a mermaid from chapter 424, Kuma a Buccaneer from 1095.
 **Choice**: B.
 
 **Rationale**: a thousand characters are human, and saying so on each page
-tells a reader nothing. A cyborg, a zombie, a clone or a Homie is a state
-or a making, not a people; the Kuja are a nation of humans.
+tells a reader nothing. A cyborg, a zombie, a clone (the Seraphim) or a
+Homie is a state or a making, not a people; the Kuja are a nation of humans.
 
 **Consequences**: fifteen races. `belongs-to-race` takes a `since`, always
 written, and a test keeps it so. `descent: mixed` marks a character whose
-parents are not both of that race. A race told only by the look of a
-character or by a book waits for the chapter that says it. Ancient giants
+parents are not both of that race. An unmistakable look, a tail or a long
+neck, counts from the chapter that draws it; a race known only from a book
+waits for the end of the volume or for chapter 1024. « Birkan » and
+« Skypiean » are the source's words, the work names only their islands.
+Lists read with no position group characters by what their first chapter
+tells, so a filter does not give a late race away. `hybrid-of` waits for a
+`since` of its own. Ancient giants
 are filed under the giants until a page needs them apart.
 
 ## Template for new entries

@@ -19,10 +19,11 @@ this file is the current status + the open threads.
 
 ## 2026-12-30 : races
 
-- Quinze races ont leur page et 198 personnages y sont reliés, chacun au
-  chapitre qui dit sa race (ADR-156). Les sang-mêlé sont marqués comme tels.
-- Les humains n'ont pas de page. Sasaki, Capote, Banshee et Ant de Bonham
-  attendent : aucun chapitre daté ne dit leur race.
+- Quinze races ont leur page et 194 personnages y sont reliés, chacun au
+  chapitre qui dit ou montre sa race (ADR-156). Les sang-mêlé sont marqués comme tels.
+- Les humains n'ont pas de page. Sasaki, Capote, Banshee, Ant de Bonham,
+  Ganryu et Urouge attendent : aucun chapitre daté ne dit leur race. Les
+  Séraphins, des clones, n'en ont pas.
 
 ## 2026-12-30 : lieux d'origine et de résidence
 

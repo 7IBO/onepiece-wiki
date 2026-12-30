@@ -102,7 +102,7 @@
       "type": "belongs-to-race",
       "target": "race:lunarian",
       "qualifiers": {
-        "since": "manga-chapter:1035"
+        "since": "manga-chapter:1023"
       }
     }
   ]

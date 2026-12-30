@@ -87,7 +87,7 @@
       "type": "belongs-to-race",
       "target": "race:longleg",
       "qualifiers": {
-        "since": "manga-chapter:652"
+        "since": "manga-chapter:869"
       }
     }
   ]

@@ -879,7 +879,7 @@ and `held-by` accepts `ship` since ADR-154.
 
 ---
 
-## 5. Vocabularies / Enums (64)
+## 5. Vocabularies / Enums (65)
 
 Each vocabulary lives in `/data/schemas/vocabulary/<id>.json`. All
 values have localized labels (EN, FR at minimum).

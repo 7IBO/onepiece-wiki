@@ -95,7 +95,7 @@
       "type": "belongs-to-race",
       "target": "race:giant",
       "qualifiers": {
-        "since": "manga-chapter:118"
+        "since": "manga-chapter:116"
       }
     }
   ]

@@ -68,3 +68,17 @@ test.skipIf(!existsSync(DB_PATH)).each([
   }
   expect((await at(chapter)).name).toContain(hidden);
 });
+
+test.skipIf(!existsSync(DB_PATH))(
+  'with no position, a filter does not tell a race revealed later',
+  async () => {
+    const { buildTypeListView } = await import('../views.ts');
+    const raceOf = async (slug: string, manga: number | null): Promise<string | undefined> => {
+      const view = await buildTypeListView('character', 'en', { manga, anime: null });
+      return view?.items.find((i) => i.slug === slug)?.facets['belongs-to-race'];
+    };
+    expect(await raceOf('kokoro', null)).toBeUndefined();
+    expect(await raceOf('arlong', null)).toBe('race:fish-man');
+    expect(await raceOf('kokoro', 424)).toBe('race:merfolk');
+  },
+);
