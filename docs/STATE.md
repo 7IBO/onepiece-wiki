@@ -15,7 +15,19 @@ this file is the current status + the open threads.
 > consciemment, pas à les interdire. Casser + migrer le corpus d'un
 > coup est le mode normal.
 
-**Last updated**: 2026-12-30 (vrais noms cachés jusqu'à leur révélation)
+**Last updated**: 2026-12-30 (âges, tailles et métiers)
+
+## 2026-12-30 : âges, tailles et métiers
+
+- 220 personnages ont reçu leur âge, leur taille, leur anniversaire ou leur
+  groupe sanguin, avec l'encart SBS ou la carte qui les donne. L'âge d'après
+  l'ellipse n'apparaît qu'au chapitre où le personnage est revu : avant, il
+  dirait qu'il est vivant.
+- 135 des 200 personnages les plus vus ont leur métier, daté à la main. Le
+  métier d'une identité cachée attend sa révélation. Sans métier, faute de
+  date sûre : ceux qui en ont changé (Aokiji avant 1081, Rayleigh, Wapol).
+- Un âge « au moins 38 » ou « biologiquement 16 » n'est pas repris : le
+  champ ne porte qu'un nombre.
 
 ## 2026-12-30 : dates de diffusion et genres
 

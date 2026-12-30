@@ -37,6 +37,17 @@
     "birthday": {
       "value": "11-22"
     },
+    "age": [
+      {
+        "value": 12,
+        "source": "databook-card:0051"
+      },
+      {
+        "value": 14,
+        "since": "manga-chapter:619",
+        "source": "databook-card:0051"
+      }
+    ],
     "gender": {
       "value": "male"
     }

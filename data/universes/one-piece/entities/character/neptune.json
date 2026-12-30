@@ -42,6 +42,14 @@
     "blood_type": {
       "value": "X"
     },
+    "occupation": [
+      {
+        "value": [
+          "royalty"
+        ],
+        "since": "manga-chapter:612"
+      }
+    ],
     "gender": {
       "value": "male"
     }

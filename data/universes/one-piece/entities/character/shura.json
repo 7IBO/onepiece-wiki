@@ -35,6 +35,12 @@
     "blood_type": {
       "value": "S"
     },
+    "age": [
+      {
+        "value": 31,
+        "source": "databook-card:0290"
+      }
+    ],
     "gender": {
       "value": "male"
     }

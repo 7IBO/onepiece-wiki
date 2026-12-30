@@ -42,6 +42,21 @@
     "blood_type": {
       "value": "X"
     },
+    "occupation": [
+      {
+        "value": [
+          "martial_artist"
+        ],
+        "since": "manga-chapter:715"
+      },
+      {
+        "value": [
+          "pirate",
+          "martial_artist"
+        ],
+        "since": "manga-chapter:800"
+      }
+    ],
     "gender": {
       "value": "male"
     }

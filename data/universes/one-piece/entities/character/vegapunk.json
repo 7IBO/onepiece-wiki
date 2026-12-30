@@ -40,6 +40,14 @@
     "blood_type": {
       "value": "S"
     },
+    "occupation": [
+      {
+        "value": [
+          "scientist"
+        ],
+        "since": "manga-chapter:684"
+      }
+    ],
     "gender": {
       "value": "male"
     }

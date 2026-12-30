@@ -36,6 +36,26 @@
     "blood_type": {
       "value": "S"
     },
+    "age": [
+      {
+        "value": 29,
+        "source": "sbs:volume-47"
+      },
+      {
+        "value": 31,
+        "since": "manga-chapter:1083",
+        "source": "databook-card:0405"
+      }
+    ],
+    "occupation": [
+      {
+        "value": [
+          "government_official",
+          "assassin"
+        ],
+        "since": "manga-chapter:375"
+      }
+    ],
     "gender": {
       "value": "male"
     }

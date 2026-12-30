@@ -36,6 +36,38 @@
     "blood_type": {
       "value": "X"
     },
+    "age": [
+      {
+        "value": 43,
+        "source": "databook-card:0446"
+      },
+      {
+        "value": 45,
+        "since": "manga-chapter:909",
+        "source": "databook-card:0446"
+      }
+    ],
+    "occupation": [
+      {
+        "value": [
+          "pirate"
+        ],
+        "since": "manga-chapter:552"
+      },
+      {
+        "value": [
+          "pirate",
+          "doctor"
+        ],
+        "since": "manga-chapter:909"
+      },
+      {
+        "value": [
+          "doctor"
+        ],
+        "since": "manga-chapter:1059"
+      }
+    ],
     "gender": {
       "value": "male"
     }

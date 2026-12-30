@@ -57,6 +57,42 @@
         "since": "manga-chapter:1"
       }
     ],
+    "age": [
+      {
+        "value": 17,
+        "source": "sbs:volume-4"
+      },
+      {
+        "value": 19,
+        "since": "manga-chapter:598",
+        "source": "sbs:volume-69"
+      }
+    ],
+    "height": [
+      {
+        "value": 172,
+        "source": "sbs:volume-10"
+      },
+      {
+        "value": 174,
+        "since": "manga-chapter:598",
+        "source": "sbs:volume-69"
+      }
+    ],
+    "birthday": {
+      "value": "05-05"
+    },
+    "blood_type": {
+      "value": "F"
+    },
+    "occupation": [
+      {
+        "value": [
+          "pirate"
+        ],
+        "since": "manga-chapter:1"
+      }
+    ],
     "gender": {
       "value": "male"
     }

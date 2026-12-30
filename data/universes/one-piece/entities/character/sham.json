@@ -30,6 +30,12 @@
     "blood_type": {
       "value": "X"
     },
+    "age": [
+      {
+        "value": 21,
+        "source": "databook-card:0067"
+      }
+    ],
     "gender": {
       "value": "male"
     }

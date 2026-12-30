@@ -21,6 +21,13 @@
     "birthday": {
       "value": "02-21"
     },
+    "age": [
+      {
+        "value": 20,
+        "source": "manga-chapter:501",
+        "since": "manga-chapter:501"
+      }
+    ],
     "gender": {
       "value": "female"
     }

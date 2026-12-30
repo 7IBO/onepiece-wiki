@@ -27,6 +27,13 @@
     "birthday": {
       "value": "05-27"
     },
+    "age": [
+      {
+        "value": 81,
+        "since": "manga-chapter:897",
+        "source": "sbs:volume-112"
+      }
+    ],
     "gender": {
       "value": "male"
     }

@@ -35,6 +35,26 @@
     "blood_type": {
       "value": "S"
     },
+    "age": [
+      {
+        "value": 21,
+        "source": "sbs:volume-20"
+      },
+      {
+        "value": 23,
+        "since": "manga-chapter:652",
+        "source": "databook-card:0124"
+      }
+    ],
+    "occupation": [
+      {
+        "value": [
+          "marine",
+          "swordsman"
+        ],
+        "since": "manga-chapter:98"
+      }
+    ],
     "gender": {
       "value": "female"
     }

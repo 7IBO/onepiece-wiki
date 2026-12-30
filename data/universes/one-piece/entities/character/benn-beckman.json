@@ -43,6 +43,22 @@
         "since": "manga-chapter:44"
       }
     ],
+    "age": [
+      {
+        "value": 38,
+        "source": "databook-card:0020"
+      },
+      {
+        "value": 48,
+        "since": "manga-chapter:96",
+        "source": "databook-card:0020"
+      },
+      {
+        "value": 50,
+        "since": "manga-chapter:838",
+        "source": "databook-card:0020"
+      }
+    ],
     "gender": {
       "value": "male"
     }

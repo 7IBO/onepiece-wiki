@@ -54,6 +54,21 @@
     "blood_type": {
       "value": "X"
     },
+    "occupation": [
+      {
+        "value": [
+          "pirate"
+        ],
+        "since": "manga-chapter:651"
+      },
+      {
+        "value": [
+          "pirate",
+          "royalty"
+        ],
+        "since": "manga-chapter:829"
+      }
+    ],
     "gender": {
       "value": "female"
     }

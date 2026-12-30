@@ -36,6 +36,31 @@
     "blood_type": {
       "value": "S"
     },
+    "age": [
+      {
+        "value": 36,
+        "source": "databook-card:0095"
+      },
+      {
+        "value": 38,
+        "since": "manga-chapter:615",
+        "source": "databook-card:0095"
+      }
+    ],
+    "occupation": [
+      {
+        "value": [
+          "pirate"
+        ],
+        "since": "manga-chapter:75"
+      },
+      {
+        "value": [
+          "cook"
+        ],
+        "since": "manga-chapter:496"
+      }
+    ],
     "gender": {
       "value": "male"
     }

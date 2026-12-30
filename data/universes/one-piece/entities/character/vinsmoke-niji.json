@@ -42,6 +42,15 @@
     "blood_type": {
       "value": "S"
     },
+    "occupation": [
+      {
+        "value": [
+          "royalty",
+          "mercenary"
+        ],
+        "since": "manga-chapter:838"
+      }
+    ],
     "gender": {
       "value": "male"
     }

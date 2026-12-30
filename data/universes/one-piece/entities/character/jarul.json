@@ -36,6 +36,18 @@
     "blood_type": {
       "value": "F"
     },
+    "age": [
+      {
+        "value": 345,
+        "source": "manga-chapter:866",
+        "since": "manga-chapter:866"
+      },
+      {
+        "value": 408,
+        "since": "manga-chapter:1135",
+        "source": "manga-chapter:1135"
+      }
+    ],
     "gender": {
       "value": "male"
     }

@@ -35,6 +35,13 @@
     "blood_type": {
       "value": "X"
     },
+    "age": [
+      {
+        "value": 8,
+        "since": "manga-chapter:701",
+        "source": "manga-chapter:701"
+      }
+    ],
     "gender": {
       "value": "male"
     }

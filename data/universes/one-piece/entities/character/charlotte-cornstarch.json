@@ -18,6 +18,14 @@
         "since": "manga-chapter:865"
       }
     ],
+    "age": [
+      {
+        "value": 40
+      }
+    ],
+    "birthday": {
+      "value": "12-16"
+    },
     "gender": {
       "value": "female"
     }

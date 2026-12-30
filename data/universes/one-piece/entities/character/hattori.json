@@ -27,6 +27,17 @@
     "birthday": {
       "value": "08-10"
     },
+    "age": [
+      {
+        "value": 18,
+        "source": "databook-card:0378"
+      },
+      {
+        "value": 20,
+        "since": "manga-chapter:801",
+        "source": "databook-card:0378"
+      }
+    ],
     "gender": {
       "value": "male"
     }

@@ -36,6 +36,17 @@
     "blood_type": {
       "value": "S"
     },
+    "age": [
+      {
+        "value": 36,
+        "source": "sbs:volume-84"
+      },
+      {
+        "value": 38,
+        "since": "manga-chapter:1115",
+        "source": "sbs:volume-84"
+      }
+    ],
     "gender": {
       "value": "male"
     }

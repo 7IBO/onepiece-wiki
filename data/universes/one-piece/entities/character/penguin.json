@@ -23,6 +23,21 @@
     "blood_type": {
       "value": "X"
     },
+    "age": [
+      {
+        "value": 28,
+        "since": "manga-chapter:945",
+        "source": "sbs:volume-84"
+      }
+    ],
+    "occupation": [
+      {
+        "value": [
+          "pirate"
+        ],
+        "since": "manga-chapter:945"
+      }
+    ],
     "gender": {
       "value": "male"
     }

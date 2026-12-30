@@ -52,6 +52,14 @@
     "blood_type": {
       "value": "X"
     },
+    "occupation": [
+      {
+        "value": [
+          "pirate"
+        ],
+        "since": "manga-chapter:843"
+      }
+    ],
     "gender": {
       "value": "male"
     }

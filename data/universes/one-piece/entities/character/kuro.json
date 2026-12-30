@@ -43,6 +43,29 @@
         "review_status": "auto_imported"
       }
     ],
+    "age": [
+      {
+        "value": 33,
+        "source": "sbs:volume-84"
+      },
+      {
+        "value": 35,
+        "since": "manga-chapter:1088",
+        "source": "sbs:volume-84"
+      }
+    ],
+    "height": [
+      {
+        "value": 207,
+        "source": "databook-card:0062"
+      }
+    ],
+    "birthday": {
+      "value": "04-22"
+    },
+    "blood_type": {
+      "value": "X"
+    },
     "gender": {
       "value": "male"
     }

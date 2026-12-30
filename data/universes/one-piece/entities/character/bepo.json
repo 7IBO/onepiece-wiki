@@ -48,6 +48,17 @@
         "since": "manga-chapter:805"
       }
     ],
+    "age": [
+      {
+        "value": 20,
+        "source": "sbs:volume-84"
+      },
+      {
+        "value": 22,
+        "since": "manga-chapter:693",
+        "source": "sbs:volume-84"
+      }
+    ],
     "gender": {
       "value": "male"
     }

@@ -30,6 +30,17 @@
     "blood_type": {
       "value": "S"
     },
+    "age": [
+      {
+        "value": 12,
+        "source": "sbs:volume-90"
+      },
+      {
+        "value": 75,
+        "since": "manga-chapter:901",
+        "source": "sbs:volume-90"
+      }
+    ],
     "gender": {
       "value": "female"
     }

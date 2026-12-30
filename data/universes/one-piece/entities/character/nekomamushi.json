@@ -42,6 +42,14 @@
     "blood_type": {
       "value": "S"
     },
+    "occupation": [
+      {
+        "value": [
+          "samurai"
+        ],
+        "since": "manga-chapter:939"
+      }
+    ],
     "gender": {
       "value": "male"
     }

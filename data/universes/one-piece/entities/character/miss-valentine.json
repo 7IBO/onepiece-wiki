@@ -30,6 +30,17 @@
     "blood_type": {
       "value": "XF"
     },
+    "age": [
+      {
+        "value": 22,
+        "source": "databook-card:0140"
+      },
+      {
+        "value": 24,
+        "since": "manga-chapter:1115",
+        "source": "databook-card:0140"
+      }
+    ],
     "gender": {
       "value": "female"
     }

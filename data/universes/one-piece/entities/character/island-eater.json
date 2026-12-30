@@ -25,6 +25,11 @@
     "birthday": {
       "value": "04-21"
     },
+    "height": [
+      {
+        "value": 71500
+      }
+    ],
     "gender": {
       "value": "male"
     }

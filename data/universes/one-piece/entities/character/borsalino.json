@@ -41,6 +41,23 @@
     "blood_type": {
       "value": "XF"
     },
+    "age": [
+      {
+        "value": 56
+      },
+      {
+        "value": 58,
+        "since": "manga-chapter:801"
+      }
+    ],
+    "occupation": [
+      {
+        "value": [
+          "marine"
+        ],
+        "since": "manga-chapter:504"
+      }
+    ],
     "gender": {
       "value": "male"
     }

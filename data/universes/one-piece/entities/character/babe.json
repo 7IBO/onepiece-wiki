@@ -48,6 +48,12 @@
     "blood_type": {
       "value": "F"
     },
+    "age": [
+      {
+        "value": 28,
+        "source": "databook-card:0180"
+      }
+    ],
     "gender": {
       "value": "male"
     }

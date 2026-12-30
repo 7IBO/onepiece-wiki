@@ -49,6 +49,51 @@
         "review_status": "auto_imported"
       }
     ],
+    "age": [
+      {
+        "value": 18,
+        "source": "sbs:volume-4"
+      },
+      {
+        "value": 20,
+        "since": "manga-chapter:598",
+        "source": "sbs:volume-69"
+      }
+    ],
+    "height": [
+      {
+        "value": 169,
+        "source": "sbs:volume-10"
+      },
+      {
+        "value": 170,
+        "since": "manga-chapter:598",
+        "source": "sbs:volume-69"
+      }
+    ],
+    "birthday": {
+      "value": "07-03"
+    },
+    "blood_type": {
+      "value": "X"
+    },
+    "occupation": [
+      {
+        "value": [
+          "thief",
+          "navigator"
+        ],
+        "since": "manga-chapter:9"
+      },
+      {
+        "value": [
+          "pirate",
+          "navigator",
+          "thief"
+        ],
+        "since": "manga-chapter:95"
+      }
+    ],
     "gender": {
       "value": "female"
     }

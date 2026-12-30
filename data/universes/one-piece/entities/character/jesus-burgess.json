@@ -36,6 +36,21 @@
     "blood_type": {
       "value": "F"
     },
+    "age": [
+      {
+        "value": 29,
+        "since": "manga-chapter:704",
+        "source": "databook-card:0272"
+      }
+    ],
+    "occupation": [
+      {
+        "value": [
+          "pirate"
+        ],
+        "since": "manga-chapter:704"
+      }
+    ],
     "gender": {
       "value": "male"
     }
