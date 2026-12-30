@@ -118,6 +118,13 @@
         "relation_kind": "son",
         "since": "manga-chapter:834"
       }
+    },
+    {
+      "type": "originates-from",
+      "target": "location:west-blue",
+      "qualifiers": {
+        "since": "manga-chapter:857"
+      }
     }
   ]
 }

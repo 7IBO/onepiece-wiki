@@ -69,6 +69,13 @@
       "qualifiers": {
         "since": "manga-chapter:551"
       }
+    },
+    {
+      "type": "originates-from",
+      "target": "location:grand-line",
+      "qualifiers": {
+        "since": "manga-chapter:1024"
+      }
     }
   ]
 }

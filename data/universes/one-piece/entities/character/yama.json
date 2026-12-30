@@ -46,6 +46,13 @@
       "qualifiers": {
         "since": "manga-chapter:261"
       }
+    },
+    {
+      "type": "originates-from",
+      "target": "location:birka",
+      "qualifiers": {
+        "since": "manga-chapter:1024"
+      }
     }
   ]
 }

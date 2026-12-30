@@ -80,6 +80,13 @@
         "relation_kind": "ancestor",
         "since": "manga-chapter:292"
       }
+    },
+    {
+      "type": "originates-from",
+      "target": "location:skypiea",
+      "qualifiers": {
+        "since": "manga-chapter:1024"
+      }
     }
   ]
 }

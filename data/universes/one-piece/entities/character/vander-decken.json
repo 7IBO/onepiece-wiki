@@ -68,6 +68,13 @@
         "since": "manga-chapter:606",
         "role": "captain"
       }
+    },
+    {
+      "type": "originates-from",
+      "target": "location:ryugu-kingdom",
+      "qualifiers": {
+        "since": "manga-chapter:1024"
+      }
     }
   ]
 }

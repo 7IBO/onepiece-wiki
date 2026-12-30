@@ -52,6 +52,13 @@
         "relation_kind": "son",
         "since": "manga-chapter:1139"
       }
+    },
+    {
+      "type": "resides-in",
+      "target": "location:sun-world",
+      "qualifiers": {
+        "since": "manga-chapter:1134"
+      }
     }
   ]
 }

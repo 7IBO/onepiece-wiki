@@ -15,7 +15,15 @@ this file is the current status + the open threads.
 > consciemment, pas à les interdire. Casser + migrer le corpus d'un
 > coup est le mode normal.
 
-**Last updated**: 2026-12-30 (métiers et surnoms)
+**Last updated**: 2026-12-30 (lieux d'origine et de résidence)
+
+## 2026-12-30 : lieux d'origine et de résidence
+
+- 440 personnages ont leur lieu d'origine et 45 de plus leur lieu de
+  résidence, chacun avec le chapitre qui le dit (ADR-155). Les quatre Blues et
+  Grand Line ont leur page.
+- Un lieu sans chapitre n'est pas écrit (73 origines), ni un lieu dont la
+  page n'a pas encore de date (13).
 
 ## 2026-12-30 : métiers et surnoms
 
@@ -24,7 +32,7 @@ this file is the current status + the open threads.
   chapitre n'est pas écrit.
 - 29 surnoms de plus, et trois noms de code (Fujitora, Violet, Chaton). Un
   surnom qui ne vient que d'un livre attend le chapitre 1024.
-- Restent les races (aucune page de race n'existe) et les lieux de résidence.
+- Restent les races : aucune page de race n'existe.
 
 ## 2026-12-30 : 119 personnages absents
 
@@ -721,9 +729,8 @@ déjà écrites, n'avaient jamais été menées au bout.
 Deux sortes de liens lus sur Fandom sont laissées en avertissement,
 parce que le schéma les refuse (`check:coherence`) :
 
-- l'**origine** d'un personnage (51 liens) : `originates-from` part
-  d'une race, et `born-in` dit un lieu de naissance, ce qu'une origine
-  n'est pas toujours. Il faut décider quelle relation la porte ;
+- l'**origine** d'un personnage (51 liens) : `originates-from` la porte
+  depuis le 30/12 (ADR-155), avec son chapitre, écrite à part ;
 - une **appartenance sans source citée** (30) : `member-of` exige
   `since`.
 

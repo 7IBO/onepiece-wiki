@@ -52,6 +52,13 @@
         "relation_kind": "brother",
         "since": "manga-chapter:1172"
       }
+    },
+    {
+      "type": "originates-from",
+      "target": "location:elbaph",
+      "qualifiers": {
+        "since": "manga-chapter:898"
+      }
     }
   ]
 }

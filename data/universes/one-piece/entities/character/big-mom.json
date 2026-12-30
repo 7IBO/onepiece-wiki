@@ -796,6 +796,13 @@
         "relation_kind": "daughter",
         "since": "manga-chapter:894"
       }
+    },
+    {
+      "type": "originates-from",
+      "target": "location:grand-line",
+      "qualifiers": {
+        "since": "manga-chapter:1024"
+      }
     }
   ]
 }

@@ -29,6 +29,13 @@
       "qualifiers": {
         "since": "manga-chapter:814"
       }
+    },
+    {
+      "type": "resides-in",
+      "target": "location:zou",
+      "qualifiers": {
+        "since": "manga-chapter:814"
+      }
     }
   ]
 }

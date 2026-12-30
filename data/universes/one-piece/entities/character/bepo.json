@@ -78,6 +78,13 @@
         "relation_kind": "brother",
         "since": "manga-chapter:870"
       }
+    },
+    {
+      "type": "originates-from",
+      "target": "location:mokomo-dukedom",
+      "qualifiers": {
+        "since": "manga-chapter:805"
+      }
     }
   ]
 }

@@ -25,5 +25,13 @@
       "value": "female"
     }
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "originates-from",
+      "target": "location:east-blue",
+      "qualifiers": {
+        "since": "manga-chapter:1024"
+      }
+    }
+  ]
 }

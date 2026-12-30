@@ -133,6 +133,13 @@
         "since": "manga-chapter:954",
         "until": "manga-chapter:954"
       }
+    },
+    {
+      "type": "originates-from",
+      "target": "location:wano-country",
+      "qualifiers": {
+        "since": "manga-chapter:960"
+      }
     }
   ]
 }

@@ -80,6 +80,13 @@
         "relation_kind": "mother",
         "since": "manga-chapter:827"
       }
+    },
+    {
+      "type": "resides-in",
+      "target": "location:nuts-island",
+      "qualifiers": {
+        "since": "manga-chapter:877"
+      }
     }
   ]
 }

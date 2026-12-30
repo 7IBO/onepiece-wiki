@@ -123,6 +123,13 @@
       "qualifiers": {
         "since": "manga-chapter:754"
       }
+    },
+    {
+      "type": "originates-from",
+      "target": "location:wano-country",
+      "qualifiers": {
+        "since": "manga-chapter:1024"
+      }
     }
   ]
 }

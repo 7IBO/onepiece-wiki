@@ -66,6 +66,13 @@
         "since": "manga-chapter:97",
         "until": "manga-chapter:97"
       }
+    },
+    {
+      "type": "originates-from",
+      "target": "location:shimotsuki-village",
+      "qualifiers": {
+        "since": "manga-chapter:1024"
+      }
     }
   ]
 }

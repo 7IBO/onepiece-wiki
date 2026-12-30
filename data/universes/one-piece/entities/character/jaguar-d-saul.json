@@ -78,6 +78,20 @@
       "qualifiers": {
         "role": "primary_portrait"
       }
+    },
+    {
+      "type": "originates-from",
+      "target": "location:south-blue",
+      "qualifiers": {
+        "since": "manga-chapter:1024"
+      }
+    },
+    {
+      "type": "resides-in",
+      "target": "location:sun-world",
+      "qualifiers": {
+        "since": "manga-chapter:1132"
+      }
     }
   ]
 }

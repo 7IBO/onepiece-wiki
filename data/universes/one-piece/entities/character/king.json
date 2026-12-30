@@ -90,6 +90,13 @@
       "qualifiers": {
         "since": "manga-chapter:930"
       }
+    },
+    {
+      "type": "originates-from",
+      "target": "location:grand-line",
+      "qualifiers": {
+        "since": "manga-chapter:1024"
+      }
     }
   ]
 }

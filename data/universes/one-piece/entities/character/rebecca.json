@@ -101,6 +101,13 @@
         "relation_kind": "aunt",
         "since": "manga-chapter:742"
       }
+    },
+    {
+      "type": "originates-from",
+      "target": "location:dressrosa",
+      "qualifiers": {
+        "since": "manga-chapter:1024"
+      }
     }
   ]
 }

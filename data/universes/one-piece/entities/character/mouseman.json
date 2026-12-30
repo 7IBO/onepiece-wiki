@@ -44,6 +44,13 @@
       "qualifiers": {
         "since": "manga-chapter:915"
       }
+    },
+    {
+      "type": "resides-in",
+      "target": "location:kuri",
+      "qualifiers": {
+        "since": "manga-chapter:915"
+      }
     }
   ]
 }

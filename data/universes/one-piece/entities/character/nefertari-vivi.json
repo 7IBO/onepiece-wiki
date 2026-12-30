@@ -97,6 +97,13 @@
         "relation_kind": "father",
         "since": "manga-chapter:155"
       }
+    },
+    {
+      "type": "originates-from",
+      "target": "location:arabasta-kingdom",
+      "qualifiers": {
+        "since": "manga-chapter:113"
+      }
     }
   ]
 }

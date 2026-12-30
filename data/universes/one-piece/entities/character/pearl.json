@@ -66,6 +66,13 @@
       "qualifiers": {
         "since": "manga-chapter:54"
       }
+    },
+    {
+      "type": "originates-from",
+      "target": "location:east-blue",
+      "qualifiers": {
+        "since": "manga-chapter:1024"
+      }
     }
   ]
 }

@@ -101,6 +101,13 @@
         "until": "manga-chapter:1024",
         "loyalty_status": "former_member"
       }
+    },
+    {
+      "type": "originates-from",
+      "target": "location:north-blue",
+      "qualifiers": {
+        "since": "manga-chapter:1024"
+      }
     }
   ]
 }

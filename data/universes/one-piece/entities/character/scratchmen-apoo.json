@@ -100,6 +100,13 @@
         "role": "captain",
         "since": "manga-chapter:498"
       }
+    },
+    {
+      "type": "originates-from",
+      "target": "location:grand-line",
+      "qualifiers": {
+        "since": "manga-chapter:498"
+      }
     }
   ]
 }

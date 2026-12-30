@@ -67,6 +67,13 @@
       "qualifiers": {
         "since": "manga-chapter:260"
       }
+    },
+    {
+      "type": "originates-from",
+      "target": "location:skypiea",
+      "qualifiers": {
+        "since": "manga-chapter:1024"
+      }
     }
   ]
 }

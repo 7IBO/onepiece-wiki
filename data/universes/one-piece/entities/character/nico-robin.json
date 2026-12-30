@@ -133,6 +133,13 @@
         "relation_kind": "aunt",
         "since": "manga-chapter:392"
       }
+    },
+    {
+      "type": "originates-from",
+      "target": "location:ohara",
+      "qualifiers": {
+        "since": "manga-chapter:391"
+      }
     }
   ]
 }

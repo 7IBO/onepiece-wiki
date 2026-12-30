@@ -97,6 +97,13 @@
         "relation_kind": "spouse",
         "since": "manga-chapter:881"
       }
+    },
+    {
+      "type": "originates-from",
+      "target": "location:north-blue",
+      "qualifiers": {
+        "since": "manga-chapter:1024"
+      }
     }
   ]
 }

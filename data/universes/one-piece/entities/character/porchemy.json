@@ -53,6 +53,13 @@
       "qualifiers": {
         "since": "manga-chapter:583"
       }
+    },
+    {
+      "type": "originates-from",
+      "target": "location:goa-kingdom",
+      "qualifiers": {
+        "since": "manga-chapter:1024"
+      }
     }
   ]
 }

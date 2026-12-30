@@ -49,6 +49,13 @@
       "qualifiers": {
         "since": "manga-chapter:1055"
       }
+    },
+    {
+      "type": "originates-from",
+      "target": "location:west-blue",
+      "qualifiers": {
+        "since": "manga-chapter:1055"
+      }
     }
   ]
 }

@@ -74,6 +74,13 @@
         "until": "manga-chapter:830",
         "loyalty_status": "former_member"
       }
+    },
+    {
+      "type": "originates-from",
+      "target": "location:mokomo-dukedom",
+      "qualifiers": {
+        "since": "manga-chapter:1024"
+      }
     }
   ]
 }

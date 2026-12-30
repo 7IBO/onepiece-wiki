@@ -52,6 +52,13 @@
         "since": "manga-chapter:73",
         "until": "manga-chapter:94"
       }
+    },
+    {
+      "type": "originates-from",
+      "target": "location:grand-line",
+      "qualifiers": {
+        "since": "manga-chapter:1024"
+      }
     }
   ]
 }

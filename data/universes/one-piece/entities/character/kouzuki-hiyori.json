@@ -86,6 +86,13 @@
         "relation_kind": "brother",
         "since": "manga-chapter:955"
       }
+    },
+    {
+      "type": "originates-from",
+      "target": "location:grand-line",
+      "qualifiers": {
+        "since": "manga-chapter:965"
+      }
     }
   ]
 }

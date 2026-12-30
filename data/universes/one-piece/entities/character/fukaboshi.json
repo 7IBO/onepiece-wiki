@@ -109,6 +109,13 @@
         "relation_kind": "sister",
         "since": "manga-chapter:613"
       }
+    },
+    {
+      "type": "originates-from",
+      "target": "location:ryugu-kingdom",
+      "qualifiers": {
+        "since": "manga-chapter:1024"
+      }
     }
   ]
 }

@@ -163,6 +163,7 @@
         "friend-of",
         "member-of",
         "mentor-of",
+        "originates-from",
         "portrayed-by",
         "resides-in",
         "rival-of",
@@ -3159,13 +3160,20 @@
     },
     "originates-from": {
       "valid_from_types": [
+        "character",
         "race"
       ],
       "valid_to_types": [
         "location"
       ],
       "inverse_inferred": true,
-      "qualifiers": {}
+      "qualifiers": {
+        "since": {
+          "value_type": "source_ref",
+          "enum_ref": null,
+          "required": false
+        }
+      }
     },
     "part-of-arc": {
       "valid_from_types": [

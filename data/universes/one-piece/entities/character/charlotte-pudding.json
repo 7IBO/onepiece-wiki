@@ -83,6 +83,20 @@
         "relation_kind": "mother",
         "since": "manga-chapter:812"
       }
+    },
+    {
+      "type": "originates-from",
+      "target": "location:totto-land",
+      "qualifiers": {
+        "since": "manga-chapter:1024"
+      }
+    },
+    {
+      "type": "resides-in",
+      "target": "location:cacao-island",
+      "qualifiers": {
+        "since": "manga-chapter:827"
+      }
     }
   ]
 }

@@ -76,6 +76,13 @@
         "relation_kind": "mother",
         "since": "manga-chapter:802"
       }
+    },
+    {
+      "type": "originates-from",
+      "target": "location:grand-line",
+      "qualifiers": {
+        "since": "manga-chapter:1024"
+      }
     }
   ]
 }

@@ -117,6 +117,13 @@
         "relation_kind": "son",
         "since": "manga-chapter:432"
       }
+    },
+    {
+      "type": "originates-from",
+      "target": "location:goa-kingdom",
+      "qualifiers": {
+        "since": "manga-chapter:1024"
+      }
     }
   ]
 }

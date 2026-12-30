@@ -47,6 +47,13 @@
       "qualifiers": {
         "since": "manga-chapter:186"
       }
+    },
+    {
+      "type": "originates-from",
+      "target": "location:arabasta-kingdom",
+      "qualifiers": {
+        "since": "manga-chapter:1024"
+      }
     }
   ]
 }

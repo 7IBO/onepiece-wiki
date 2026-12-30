@@ -67,6 +67,13 @@
         "relation_kind": "mother",
         "since": "manga-chapter:861"
       }
+    },
+    {
+      "type": "resides-in",
+      "target": "location:fruits-island",
+      "qualifiers": {
+        "since": "manga-chapter:894"
+      }
     }
   ]
 }

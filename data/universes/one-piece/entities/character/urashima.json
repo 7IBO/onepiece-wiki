@@ -30,5 +30,13 @@
       "value": "male"
     }
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "resides-in",
+      "target": "location:flower-capital",
+      "qualifiers": {
+        "since": "manga-chapter:913"
+      }
+    }
+  ]
 }

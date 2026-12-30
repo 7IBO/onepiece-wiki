@@ -48,6 +48,13 @@
         "until": "manga-chapter:1155",
         "loyalty_status": "former_member"
       }
+    },
+    {
+      "type": "originates-from",
+      "target": "location:west-blue",
+      "qualifiers": {
+        "since": "manga-chapter:1155"
+      }
     }
   ]
 }

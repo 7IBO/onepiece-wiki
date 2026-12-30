@@ -117,6 +117,13 @@
         "relation_kind": "brother",
         "since": "manga-chapter:838"
       }
+    },
+    {
+      "type": "originates-from",
+      "target": "location:germa-kingdom",
+      "qualifiers": {
+        "since": "manga-chapter:1024"
+      }
     }
   ]
 }

@@ -167,6 +167,13 @@
         "since": "manga-chapter:97",
         "until": "manga-chapter:426"
       }
+    },
+    {
+      "type": "originates-from",
+      "target": "location:east-blue",
+      "qualifiers": {
+        "since": "manga-chapter:5"
+      }
     }
   ]
 }

@@ -77,6 +77,13 @@
         "relation_kind": "mother",
         "since": "manga-chapter:891"
       }
+    },
+    {
+      "type": "originates-from",
+      "target": "location:totto-land",
+      "qualifiers": {
+        "since": "manga-chapter:1024"
+      }
     }
   ]
 }

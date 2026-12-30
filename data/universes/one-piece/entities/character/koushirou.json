@@ -66,6 +66,13 @@
         "relation_kind": "father",
         "since": "manga-chapter:974"
       }
+    },
+    {
+      "type": "originates-from",
+      "target": "location:east-blue",
+      "qualifiers": {
+        "since": "manga-chapter:1024"
+      }
     }
   ]
 }

@@ -56,6 +56,13 @@
       "qualifiers": {
         "since": "manga-chapter:1030"
       }
+    },
+    {
+      "type": "originates-from",
+      "target": "location:punk-hazard",
+      "qualifiers": {
+        "since": "manga-chapter:1030"
+      }
     }
   ]
 }

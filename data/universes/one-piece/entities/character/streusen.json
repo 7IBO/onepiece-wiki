@@ -85,6 +85,20 @@
       "qualifiers": {
         "role": "primary_portrait"
       }
+    },
+    {
+      "type": "originates-from",
+      "target": "location:grand-line",
+      "qualifiers": {
+        "since": "manga-chapter:1024"
+      }
+    },
+    {
+      "type": "resides-in",
+      "target": "location:whole-cake-island",
+      "qualifiers": {
+        "since": "manga-chapter:858"
+      }
     }
   ]
 }

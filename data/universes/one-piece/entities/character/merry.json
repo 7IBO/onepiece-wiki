@@ -32,6 +32,13 @@
       "qualifiers": {
         "since": "manga-chapter:27"
       }
+    },
+    {
+      "type": "originates-from",
+      "target": "location:syrup-village",
+      "qualifiers": {
+        "since": "manga-chapter:1024"
+      }
     }
   ]
 }

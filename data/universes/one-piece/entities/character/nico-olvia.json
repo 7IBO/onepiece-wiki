@@ -54,6 +54,13 @@
         "relation_kind": "daughter",
         "since": "manga-chapter:395"
       }
+    },
+    {
+      "type": "originates-from",
+      "target": "location:ohara",
+      "qualifiers": {
+        "since": "manga-chapter:1024"
+      }
     }
   ]
 }

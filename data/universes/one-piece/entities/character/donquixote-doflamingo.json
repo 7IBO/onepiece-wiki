@@ -142,6 +142,13 @@
         "relation_kind": "brother",
         "since": "manga-chapter:763"
       }
+    },
+    {
+      "type": "originates-from",
+      "target": "location:mary-geoise",
+      "qualifiers": {
+        "since": "manga-chapter:1024"
+      }
     }
   ]
 }

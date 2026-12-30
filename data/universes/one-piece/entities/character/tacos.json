@@ -33,5 +33,13 @@
       "value": "male"
     }
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "resides-in",
+      "target": "location:shishano-kingdom",
+      "qualifiers": {
+        "since": "manga-chapter:905"
+      }
+    }
+  ]
 }

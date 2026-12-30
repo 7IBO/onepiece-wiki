@@ -32,6 +32,13 @@
       "qualifiers": {
         "since": "manga-chapter:226"
       }
+    },
+    {
+      "type": "originates-from",
+      "target": "location:orange-town",
+      "qualifiers": {
+        "since": "manga-chapter:1024"
+      }
     }
   ]
 }

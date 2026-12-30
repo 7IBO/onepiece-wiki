@@ -100,6 +100,20 @@
         "relation_kind": "mother",
         "since": "manga-chapter:843"
       }
+    },
+    {
+      "type": "originates-from",
+      "target": "location:grand-line",
+      "qualifiers": {
+        "since": "manga-chapter:1024"
+      }
+    },
+    {
+      "type": "resides-in",
+      "target": "location:cheese-island",
+      "qualifiers": {
+        "since": "manga-chapter:894"
+      }
     }
   ]
 }

@@ -30,5 +30,13 @@
       "value": "female"
     }
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "resides-in",
+      "target": "location:roshwan-kingdom",
+      "qualifiers": {
+        "since": "manga-chapter:905"
+      }
+    }
+  ]
 }

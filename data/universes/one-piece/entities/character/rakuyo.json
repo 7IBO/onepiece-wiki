@@ -40,6 +40,13 @@
       "qualifiers": {
         "since": "manga-chapter:573"
       }
+    },
+    {
+      "type": "originates-from",
+      "target": "location:south-blue",
+      "qualifiers": {
+        "since": "manga-chapter:1024"
+      }
     }
   ]
 }

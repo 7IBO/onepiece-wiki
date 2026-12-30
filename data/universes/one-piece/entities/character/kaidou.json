@@ -153,6 +153,13 @@
         "relation_kind": "child",
         "since": "manga-chapter:984"
       }
+    },
+    {
+      "type": "originates-from",
+      "target": "location:grand-line",
+      "qualifiers": {
+        "since": "manga-chapter:1024"
+      }
     }
   ]
 }

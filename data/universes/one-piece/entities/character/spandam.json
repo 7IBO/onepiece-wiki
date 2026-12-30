@@ -93,6 +93,13 @@
         "relation_kind": "father",
         "since": "manga-chapter:419"
       }
+    },
+    {
+      "type": "originates-from",
+      "target": "location:grand-line",
+      "qualifiers": {
+        "since": "manga-chapter:1024"
+      }
     }
   ]
 }

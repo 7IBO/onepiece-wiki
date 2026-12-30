@@ -69,6 +69,13 @@
       "qualifiers": {
         "since": "manga-chapter:1061"
       }
+    },
+    {
+      "type": "originates-from",
+      "target": "location:west-blue",
+      "qualifiers": {
+        "since": "manga-chapter:1061"
+      }
     }
   ]
 }

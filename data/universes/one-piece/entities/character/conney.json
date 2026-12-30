@@ -62,6 +62,13 @@
         "relation_kind": "son",
         "since": "manga-chapter:1099"
       }
+    },
+    {
+      "type": "originates-from",
+      "target": "location:sorbet-kingdom",
+      "qualifiers": {
+        "since": "manga-chapter:1099"
+      }
     }
   ]
 }

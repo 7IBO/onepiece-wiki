@@ -80,6 +80,13 @@
         "relation_kind": "grandson",
         "since": "manga-chapter:884"
       }
+    },
+    {
+      "type": "originates-from",
+      "target": "location:new-world",
+      "qualifiers": {
+        "since": "manga-chapter:1024"
+      }
     }
   ]
 }

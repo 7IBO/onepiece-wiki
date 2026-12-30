@@ -45,6 +45,13 @@
       "qualifiers": {
         "since": "manga-chapter:1076"
       }
+    },
+    {
+      "type": "originates-from",
+      "target": "location:egghead",
+      "qualifiers": {
+        "since": "manga-chapter:1074"
+      }
     }
   ]
 }

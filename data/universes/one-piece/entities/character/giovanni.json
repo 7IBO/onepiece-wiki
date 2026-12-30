@@ -47,6 +47,13 @@
       "qualifiers": {
         "since": "manga-chapter:959"
       }
+    },
+    {
+      "type": "originates-from",
+      "target": "location:mokomo-dukedom",
+      "qualifiers": {
+        "since": "manga-chapter:1024"
+      }
     }
   ]
 }

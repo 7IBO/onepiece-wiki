@@ -119,6 +119,13 @@
       "qualifiers": {
         "role": "primary_portrait"
       }
+    },
+    {
+      "type": "originates-from",
+      "target": "location:esperia-kingdom",
+      "qualifiers": {
+        "since": "manga-chapter:1183"
+      }
     }
   ]
 }

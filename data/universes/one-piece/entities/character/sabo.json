@@ -137,6 +137,13 @@
       "qualifiers": {
         "since": "manga-chapter:744"
       }
+    },
+    {
+      "type": "originates-from",
+      "target": "location:goa-kingdom",
+      "qualifiers": {
+        "since": "manga-chapter:1024"
+      }
     }
   ]
 }

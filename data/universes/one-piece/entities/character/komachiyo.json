@@ -26,6 +26,13 @@
       "qualifiers": {
         "role": "primary_portrait"
       }
+    },
+    {
+      "type": "resides-in",
+      "target": "location:kuri",
+      "qualifiers": {
+        "since": "manga-chapter:912"
+      }
     }
   ]
 }

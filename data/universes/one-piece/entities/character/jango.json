@@ -89,6 +89,13 @@
         "until": "manga-chapter:212",
         "loyalty_status": "former_member"
       }
+    },
+    {
+      "type": "originates-from",
+      "target": "location:east-blue",
+      "qualifiers": {
+        "since": "manga-chapter:1024"
+      }
     }
   ]
 }

@@ -141,6 +141,13 @@
         "since": "manga-chapter:159",
         "until": "manga-chapter:574"
       }
+    },
+    {
+      "type": "originates-from",
+      "target": "location:baterilla",
+      "qualifiers": {
+        "since": "manga-chapter:1024"
+      }
     }
   ]
 }

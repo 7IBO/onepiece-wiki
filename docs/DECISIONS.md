@@ -9251,6 +9251,31 @@ several holders; a fruit still has one. In French it reads « Appartient à »
 and « Possède », since « Détenu par » said custody. A lost ship ends with
 `until`.
 
+## ADR-155: A character originates from a place, dated by chapter
+
+**Date**: 2026-12-30
+
+**Context**: the copy gives the origin of most characters, and no relation
+could hold it: `originates-from` started from a race only, and `born-in`
+says a birthplace, which an origin is not always. Nami's box says the East
+Blue, and nobody knows where she was born. Many origins are also late
+reveals: Shanks's comes at chapter 1158, Bonney's at 1103.
+
+**Options**:
+
+- A: Open `originates-from` to characters, with a `since`.
+- B: Write origins as `born-in`, with a `since`.
+
+**Choice**: A.
+
+**Rationale**: B would state births that no source tells.
+
+**Consequences**: an origin is always written with its chapter; a test
+keeps it so. One place per character, the most precise one the source
+gives, or the sea when that is all it gives: the four Blues and the Grand
+Line become locations of kind `sea`. `born-in` stays for a birth a chapter
+tells, and nothing uses it yet.
+
 ## Template for new entries
 
 ```

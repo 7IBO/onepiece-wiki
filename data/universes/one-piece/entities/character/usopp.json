@@ -165,6 +165,13 @@
         "relation_kind": "mother",
         "since": "manga-chapter:41"
       }
+    },
+    {
+      "type": "originates-from",
+      "target": "location:gecko-islands",
+      "qualifiers": {
+        "since": "manga-chapter:41"
+      }
     }
   ]
 }

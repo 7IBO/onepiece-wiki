@@ -85,6 +85,13 @@
         "relation_kind": "son",
         "since": "manga-chapter:775"
       }
+    },
+    {
+      "type": "originates-from",
+      "target": "location:north-blue",
+      "qualifiers": {
+        "since": "manga-chapter:1024"
+      }
     }
   ]
 }
