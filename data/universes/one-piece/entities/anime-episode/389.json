@@ -9,6 +9,10 @@
     },
     "title_key": {
       "value_key": "anime-episode.389.title"
+    },
+    "released_at": {
+      "value": "2009-02-15",
+      "territory": "jp"
     }
   },
   "relations": [

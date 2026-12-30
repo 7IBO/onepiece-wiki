@@ -17,7 +17,10 @@
         "value": "alive",
         "since": "anime-episode:318"
       }
-    ]
+    ],
+    "gender": {
+      "value": "female"
+    }
   },
   "relations": [
     {

@@ -9,6 +9,10 @@
     },
     "title_key": {
       "value_key": "anime-episode.990.title"
+    },
+    "released_at": {
+      "value": "2021-09-05",
+      "territory": "jp"
     }
   },
   "relations": [

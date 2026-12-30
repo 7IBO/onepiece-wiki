@@ -22,7 +22,10 @@
           "swordsman"
         ]
       }
-    ]
+    ],
+    "gender": {
+      "value": "male"
+    }
   },
   "relations": []
 }

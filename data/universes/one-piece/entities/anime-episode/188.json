@@ -9,6 +9,10 @@
     },
     "title_key": {
       "value_key": "anime-episode.188.title"
+    },
+    "released_at": {
+      "value": "2004-03-28",
+      "territory": "jp"
     }
   },
   "relations": [

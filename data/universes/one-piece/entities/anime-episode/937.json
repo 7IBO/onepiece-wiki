@@ -9,6 +9,10 @@
     },
     "title_key": {
       "value_key": "anime-episode.937.title"
+    },
+    "released_at": {
+      "value": "2020-08-16",
+      "territory": "jp"
     }
   },
   "relations": [

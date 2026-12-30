@@ -25,7 +25,10 @@
       {
         "value": 24000000
       }
-    ]
+    ],
+    "gender": {
+      "value": "female"
+    }
   },
   "relations": []
 }

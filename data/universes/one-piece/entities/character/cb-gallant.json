@@ -24,7 +24,10 @@
         ],
         "since": "manga-chapter:966"
       }
-    ]
+    ],
+    "gender": {
+      "value": "male"
+    }
   },
   "relations": [
     {

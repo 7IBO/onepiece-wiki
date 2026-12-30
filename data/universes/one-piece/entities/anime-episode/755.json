@@ -9,6 +9,10 @@
     },
     "title_key": {
       "value_key": "anime-episode.755.title"
+    },
+    "released_at": {
+      "value": "2016-09-04",
+      "territory": "jp"
     }
   },
   "relations": [

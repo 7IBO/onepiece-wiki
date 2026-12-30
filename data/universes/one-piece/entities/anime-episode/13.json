@@ -9,6 +9,10 @@
     },
     "title_key": {
       "value_key": "anime-episode.13.title"
+    },
+    "released_at": {
+      "value": "2000-02-09",
+      "territory": "jp"
     }
   },
   "relations": [

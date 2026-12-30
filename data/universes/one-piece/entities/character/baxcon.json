@@ -25,7 +25,10 @@
         ],
         "since": "manga-chapter:889"
       }
-    ]
+    ],
+    "gender": {
+      "value": "male"
+    }
   },
   "relations": [
     {

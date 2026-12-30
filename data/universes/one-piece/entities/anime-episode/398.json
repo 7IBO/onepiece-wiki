@@ -9,6 +9,10 @@
     },
     "title_key": {
       "value_key": "anime-episode.398.title"
+    },
+    "released_at": {
+      "value": "2009-04-26",
+      "territory": "jp"
     }
   },
   "relations": [

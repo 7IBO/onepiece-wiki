@@ -9,6 +9,10 @@
     },
     "title_key": {
       "value_key": "anime-episode.503.title"
+    },
+    "released_at": {
+      "value": "2011-06-19",
+      "territory": "jp"
     }
   },
   "relations": [

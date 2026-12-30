@@ -23,7 +23,10 @@
         "value": "alive",
         "since": "anime-episode:50"
       }
-    ]
+    ],
+    "gender": {
+      "value": "male"
+    }
   },
   "relations": [
     {

@@ -41,7 +41,10 @@
         "value": "alive",
         "since": "manga-chapter:3"
       }
-    ]
+    ],
+    "gender": {
+      "value": "male"
+    }
   },
   "relations": [
     {

@@ -9,6 +9,10 @@
     },
     "title_key": {
       "value_key": "anime-episode.1029.title"
+    },
+    "released_at": {
+      "value": "2022-08-14",
+      "territory": "jp"
     }
   },
   "relations": [

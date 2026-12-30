@@ -34,6 +34,9 @@
     },
     "blood_type": {
       "value": "XF"
+    },
+    "gender": {
+      "value": "female"
     }
   },
   "relations": [

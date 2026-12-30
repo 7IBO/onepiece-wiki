@@ -9,6 +9,10 @@
     },
     "title_key": {
       "value_key": "anime-episode.1016.title"
+    },
+    "released_at": {
+      "value": "2022-05-08",
+      "territory": "jp"
     }
   },
   "relations": [

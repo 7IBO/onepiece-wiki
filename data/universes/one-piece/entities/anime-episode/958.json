@@ -9,6 +9,10 @@
     },
     "title_key": {
       "value_key": "anime-episode.958.title"
+    },
+    "released_at": {
+      "value": "2021-01-17",
+      "territory": "jp"
     }
   },
   "relations": [

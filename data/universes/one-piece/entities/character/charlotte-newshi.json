@@ -34,7 +34,10 @@
         ],
         "since": "manga-chapter:854"
       }
-    ]
+    ],
+    "gender": {
+      "value": "male"
+    }
   },
   "relations": [
     {

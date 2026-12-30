@@ -36,7 +36,10 @@
           "musician"
         ]
       }
-    ]
+    ],
+    "gender": {
+      "value": "male"
+    }
   },
   "relations": []
 }

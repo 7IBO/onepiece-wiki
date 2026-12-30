@@ -9,6 +9,10 @@
     },
     "title_key": {
       "value_key": "anime-episode.617.title"
+    },
+    "released_at": {
+      "value": "2013-10-20",
+      "territory": "jp"
     }
   },
   "relations": [

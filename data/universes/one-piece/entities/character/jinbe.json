@@ -54,6 +54,9 @@
     },
     "blood_type": {
       "value": "F"
+    },
+    "gender": {
+      "value": "male"
     }
   },
   "relations": [

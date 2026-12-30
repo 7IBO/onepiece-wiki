@@ -9,6 +9,10 @@
     },
     "title_key": {
       "value_key": "anime-episode.746.title"
+    },
+    "released_at": {
+      "value": "2016-06-19",
+      "territory": "jp"
     }
   },
   "relations": [

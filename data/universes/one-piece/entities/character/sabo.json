@@ -35,7 +35,10 @@
         "since": "manga-chapter:731",
         "epistemic_status": "revealed_to_reader"
       }
-    ]
+    ],
+    "gender": {
+      "value": "male"
+    }
   },
   "relations": [
     {

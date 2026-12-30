@@ -28,7 +28,10 @@
         ],
         "since": "manga-chapter:532"
       }
-    ]
+    ],
+    "gender": {
+      "value": "female"
+    }
   },
   "relations": [
     {

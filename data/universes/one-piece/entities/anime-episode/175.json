@@ -9,6 +9,10 @@
     },
     "title_key": {
       "value_key": "anime-episode.175.title"
+    },
+    "released_at": {
+      "value": "2003-12-21",
+      "territory": "jp"
     }
   },
   "relations": [

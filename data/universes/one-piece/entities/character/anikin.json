@@ -22,7 +22,10 @@
           "bounty_hunter"
         ]
       }
-    ]
+    ],
+    "gender": {
+      "value": "male"
+    }
   },
   "relations": [
     {

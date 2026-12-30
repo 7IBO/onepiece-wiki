@@ -21,7 +21,10 @@
         "value": "dead",
         "since": "manga-chapter:1185"
       }
-    ]
+    ],
+    "gender": {
+      "value": "female"
+    }
   },
   "relations": [
     {

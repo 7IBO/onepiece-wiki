@@ -20,6 +20,9 @@
     ],
     "birthday": {
       "value": "02-17"
+    },
+    "gender": {
+      "value": "male"
     }
   },
   "relations": [

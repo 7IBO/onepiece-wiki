@@ -9,6 +9,10 @@
     },
     "title_key": {
       "value_key": "anime-episode.681.title"
+    },
+    "released_at": {
+      "value": "2015-02-08",
+      "territory": "jp"
     }
   },
   "relations": [

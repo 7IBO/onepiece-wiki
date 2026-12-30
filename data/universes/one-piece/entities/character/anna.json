@@ -20,7 +20,10 @@
       {
         "value": "alive"
       }
-    ]
+    ],
+    "gender": {
+      "value": "female"
+    }
   },
   "relations": []
 }

@@ -24,7 +24,10 @@
         "source": "manga-chapter:722",
         "since": "manga-chapter:722"
       }
-    ]
+    ],
+    "gender": {
+      "value": "female"
+    }
   },
   "relations": [
     {

@@ -25,7 +25,10 @@
         ],
         "since": "anime-episode:326"
       }
-    ]
+    ],
+    "gender": {
+      "value": "male"
+    }
   },
   "relations": [
     {

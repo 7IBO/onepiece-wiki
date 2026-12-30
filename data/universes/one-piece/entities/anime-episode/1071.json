@@ -9,6 +9,10 @@
     },
     "title_key": {
       "value_key": "anime-episode.1071.title"
+    },
+    "released_at": {
+      "value": "2023-08-06",
+      "territory": "jp"
     }
   },
   "relations": [

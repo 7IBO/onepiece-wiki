@@ -53,6 +53,9 @@
     },
     "blood_type": {
       "value": "X"
+    },
+    "gender": {
+      "value": "female"
     }
   },
   "relations": [

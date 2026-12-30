@@ -1392,10 +1392,9 @@ function leadingAxisOf(cat: ValidatedCatalogue, cursor: ProgressCursor): Leading
 /**
  * The newest sources, one list across every axis.
  *
- * Ordered by ORDINAL, not by date: only 10 of 406 chapters and none of
- * the 400 episodes carry `released_at`, so a date sort would show an
- * almost empty block. For a serialised work the ordinal IS the release
- * order, and the date is shown when it happens to be known.
+ * Ordered by ORDINAL, not by date: for a serialised work the ordinal IS
+ * the release order, and the newest sources are the likeliest to miss
+ * their `released_at`. The date is shown when it is known.
  *
  * The date is public, the title is not: a chapter title tells you what
  * happens in it. Beyond the cursor, `title` is null and the caller

@@ -9,6 +9,10 @@
     },
     "title_key": {
       "value_key": "anime-episode.857.title"
+    },
+    "released_at": {
+      "value": "2018-10-14",
+      "territory": "jp"
     }
   },
   "relations": [

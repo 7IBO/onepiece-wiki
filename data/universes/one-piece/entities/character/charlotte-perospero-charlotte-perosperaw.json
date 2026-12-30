@@ -46,6 +46,9 @@
     },
     "blood_type": {
       "value": "X"
+    },
+    "gender": {
+      "value": "male"
     }
   },
   "relations": [

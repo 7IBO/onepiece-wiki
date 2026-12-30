@@ -9,6 +9,10 @@
     },
     "title_key": {
       "value_key": "anime-episode.694.title"
+    },
+    "released_at": {
+      "value": "2015-05-24",
+      "territory": "jp"
     }
   },
   "relations": [

@@ -17,7 +17,10 @@
         "value": "alive",
         "since": "manga-chapter:940"
       }
-    ]
+    ],
+    "gender": {
+      "value": "female"
+    }
   },
   "relations": [
     {

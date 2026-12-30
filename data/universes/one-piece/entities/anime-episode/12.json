@@ -9,6 +9,10 @@
     },
     "title_key": {
       "value_key": "anime-episode.12.title"
+    },
+    "released_at": {
+      "value": "2000-02-02",
+      "territory": "jp"
     }
   },
   "relations": [

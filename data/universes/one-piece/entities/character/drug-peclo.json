@@ -26,7 +26,10 @@
         "value_key": "character.drug-peclo.epithet.major-undertaker",
         "since": "manga-chapter:860"
       }
-    ]
+    ],
+    "gender": {
+      "value": "male"
+    }
   },
   "relations": []
 }

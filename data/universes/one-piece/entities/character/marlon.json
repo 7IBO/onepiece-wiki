@@ -27,7 +27,10 @@
         "value": "dead",
         "since": "manga-chapter:1159"
       }
-    ]
+    ],
+    "gender": {
+      "value": "male"
+    }
   },
   "relations": [
     {

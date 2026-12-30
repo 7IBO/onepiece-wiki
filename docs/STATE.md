@@ -17,6 +17,17 @@ this file is the current status + the open threads.
 
 **Last updated**: 2026-12-30 (vrais noms cachés jusqu'à leur révélation)
 
+## 2026-12-30 : dates de diffusion et genres
+
+- 1 176 épisodes sur 1 180 ont leur date de diffusion au Japon, lue dans la
+  copie officielle. L'épisode 39 y porte juin 2000 entre deux dates d'août et
+  de septembre : c'est le 30 août.
+- 1 047 personnages ont leur genre. Restent vides ceux dont l'histoire en
+  fait une surprise (Kikunojo, Yamato, Imu, Beret, Adele Bascùd, Cornelia,
+  Bacura, le Monstre de la Baie), ceux que la copie ne classe pas (Bentham,
+  Ivankov, Morley) et la plupart des animaux. Le genre n'a pas de date : il se
+  montre dès que la fiche s'ouvre.
+
 ## 2026-12-30 : qui apparaît dans chaque chapitre
 
 - Les apparitions n'étaient comptées que pour 381 personnages. Elles le sont

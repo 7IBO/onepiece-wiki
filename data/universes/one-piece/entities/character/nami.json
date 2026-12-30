@@ -48,7 +48,10 @@
         "assisted_by": "claude-opus-4.7-via-cc",
         "review_status": "auto_imported"
       }
-    ]
+    ],
+    "gender": {
+      "value": "female"
+    }
   },
   "relations": [
     {

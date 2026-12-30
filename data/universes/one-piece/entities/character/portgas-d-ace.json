@@ -34,7 +34,10 @@
         "epistemic_status": "confirmed",
         "event": "event:battle-of-marineford"
       }
-    ]
+    ],
+    "gender": {
+      "value": "male"
+    }
   },
   "relations": [
     {

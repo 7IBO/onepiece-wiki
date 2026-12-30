@@ -47,7 +47,10 @@
         "value_key": "character.edward-weevil.epithet.whitebeard-jr",
         "since": "manga-chapter:802"
       }
-    ]
+    ],
+    "gender": {
+      "value": "male"
+    }
   },
   "relations": [
     {

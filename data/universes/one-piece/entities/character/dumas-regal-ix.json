@@ -25,7 +25,10 @@
         ],
         "since": "manga-chapter:587"
       }
-    ]
+    ],
+    "gender": {
+      "value": "male"
+    }
   },
   "relations": [
     {

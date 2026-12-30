@@ -9,6 +9,10 @@
     },
     "title_key": {
       "value_key": "anime-episode.580.title"
+    },
+    "released_at": {
+      "value": "2013-01-13",
+      "territory": "jp"
     }
   },
   "relations": [

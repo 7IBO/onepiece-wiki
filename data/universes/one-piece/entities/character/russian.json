@@ -17,7 +17,10 @@
         "value": "dead",
         "since": "manga-chapter:775"
       }
-    ]
+    ],
+    "gender": {
+      "value": "female"
+    }
   },
   "relations": []
 }

@@ -9,6 +9,10 @@
     },
     "title_key": {
       "value_key": "anime-episode.738.title"
+    },
+    "released_at": {
+      "value": "2016-04-24",
+      "territory": "jp"
     }
   },
   "relations": [

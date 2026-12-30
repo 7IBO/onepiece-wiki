@@ -45,6 +45,9 @@
     },
     "blood_type": {
       "value": "S"
+    },
+    "gender": {
+      "value": "female"
     }
   },
   "relations": [

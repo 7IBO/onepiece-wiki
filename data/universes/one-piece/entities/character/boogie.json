@@ -24,7 +24,10 @@
         ],
         "since": "manga-chapter:1038"
       }
-    ]
+    ],
+    "gender": {
+      "value": "male"
+    }
   },
   "relations": [
     {

@@ -25,7 +25,10 @@
         ],
         "since": "anime-episode:97"
       }
-    ]
+    ],
+    "gender": {
+      "value": "male"
+    }
   },
   "relations": [
     {

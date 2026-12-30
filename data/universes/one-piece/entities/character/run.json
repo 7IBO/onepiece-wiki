@@ -23,7 +23,10 @@
         "value": "alive",
         "since": "manga-chapter:679"
       }
-    ]
+    ],
+    "gender": {
+      "value": "male"
+    }
   },
   "relations": []
 }

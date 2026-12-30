@@ -48,7 +48,10 @@
         ],
         "since": "manga-chapter:75"
       }
-    ]
+    ],
+    "gender": {
+      "value": "male"
+    }
   },
   "relations": [
     {

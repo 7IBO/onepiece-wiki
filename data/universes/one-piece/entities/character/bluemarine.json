@@ -25,7 +25,10 @@
         ],
         "since": "sbs:volume-112"
       }
-    ]
+    ],
+    "gender": {
+      "value": "male"
+    }
   },
   "relations": [
     {

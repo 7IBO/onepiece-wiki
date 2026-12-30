@@ -9,6 +9,10 @@
     },
     "title_key": {
       "value_key": "anime-episode.485.title"
+    },
+    "released_at": {
+      "value": "2011-01-30",
+      "territory": "jp"
     }
   },
   "relations": [

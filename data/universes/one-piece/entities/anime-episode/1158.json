@@ -9,6 +9,10 @@
     },
     "title_key": {
       "value_key": "anime-episode.1158.title"
+    },
+    "released_at": {
+      "value": "2026-04-19",
+      "territory": "jp"
     }
   },
   "relations": [

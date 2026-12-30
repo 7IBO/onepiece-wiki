@@ -17,7 +17,10 @@
         "value": "dead",
         "since": "manga-chapter:1095"
       }
-    ]
+    ],
+    "gender": {
+      "value": "male"
+    }
   },
   "relations": []
 }

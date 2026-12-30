@@ -9,6 +9,10 @@
     },
     "title_key": {
       "value_key": "anime-episode.1096.title"
+    },
+    "released_at": {
+      "value": "2024-03-03",
+      "territory": "jp"
     }
   },
   "relations": [

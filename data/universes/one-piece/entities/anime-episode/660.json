@@ -9,6 +9,10 @@
     },
     "title_key": {
       "value_key": "anime-episode.660.title"
+    },
+    "released_at": {
+      "value": "2014-09-07",
+      "territory": "jp"
     }
   },
   "relations": [

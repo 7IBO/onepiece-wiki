@@ -17,7 +17,10 @@
         "value": "alive",
         "since": "manga-chapter:1107"
       }
-    ]
+    ],
+    "gender": {
+      "value": "male"
+    }
   },
   "relations": [
     {

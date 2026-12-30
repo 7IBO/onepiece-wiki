@@ -9,6 +9,10 @@
     },
     "title_key": {
       "value_key": "anime-episode.563.title"
+    },
+    "released_at": {
+      "value": "2012-09-09",
+      "territory": "jp"
     }
   },
   "relations": [
