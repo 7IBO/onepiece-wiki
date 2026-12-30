@@ -116,6 +116,13 @@
       "qualifiers": {
         "role": "primary_portrait"
       }
+    },
+    {
+      "type": "ate-fruit",
+      "target": "devil-fruit:fude-fude-no-mi",
+      "qualifiers": {
+        "since": "manga-chapter:754"
+      }
     }
   ]
 }

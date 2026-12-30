@@ -49,11 +49,17 @@
   "relations": [
     {
       "type": "resides-in",
-      "target": "location:reverse-mountain"
+      "target": "location:reverse-mountain",
+      "qualifiers": {
+        "since": "manga-chapter:102"
+      }
     },
     {
       "type": "resides-in",
-      "target": "location:twin-cape"
+      "target": "location:twin-cape",
+      "qualifiers": {
+        "since": "manga-chapter:103"
+      }
     },
     {
       "type": "depicted-by",

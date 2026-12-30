@@ -27,6 +27,7 @@
       "type": "member-of",
       "target": "organization:white-berets",
       "qualifiers": {
+        "role": "leader",
         "since": "manga-chapter:241"
       }
     },

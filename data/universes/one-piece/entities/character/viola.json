@@ -86,6 +86,13 @@
         "relation_kind": "sister",
         "since": "manga-chapter:742"
       }
+    },
+    {
+      "type": "ate-fruit",
+      "target": "devil-fruit:giro-giro-no-mi",
+      "qualifiers": {
+        "since": "manga-chapter:728"
+      }
     }
   ]
 }

@@ -56,7 +56,10 @@
     },
     {
       "type": "ate-fruit",
-      "target": "devil-fruit:gocha-gocha-no-mi"
+      "target": "devil-fruit:gocha-gocha-no-mi",
+      "qualifiers": {
+        "since": "manga-chapter:900"
+      }
     },
     {
       "type": "depicted-by",

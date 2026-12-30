@@ -445,7 +445,8 @@ scope): `name`, `document_kind` (vocabulary `document-kinds`),
 optional `first_source` and `narrative_key`. Relations: `profiles`
 (what/whom the document is about: a wanted poster profiles its
 outlaw), `issued-by` (organization/crew/character that produced it),
-`held-by` (current holder: a vivre card in someone's pocket), and
+`held-by` (current holder: a vivre card in someone's pocket; since
+ADR-154 also whoever sails a ship that no crew owns), and
 `depicted-by` (its image entities). The pre-existing images of such
 objects stay `image` entities; the document entity carries the
 in-universe identity and the images depict it (migration path per

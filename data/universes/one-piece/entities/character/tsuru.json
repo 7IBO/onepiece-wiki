@@ -67,6 +67,13 @@
         "relation_kind": "granddaughter",
         "since": "manga-chapter:1080"
       }
+    },
+    {
+      "type": "ate-fruit",
+      "target": "devil-fruit:woshu-woshu-no-mi",
+      "qualifiers": {
+        "since": "manga-chapter:573"
+      }
     }
   ]
 }

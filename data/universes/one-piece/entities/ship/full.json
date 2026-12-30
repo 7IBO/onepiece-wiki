@@ -16,5 +16,14 @@
       "value": "unknown"
     }
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "held-by",
+      "target": "organization:baroque-works",
+      "qualifiers": {
+        "since": "manga-chapter:212",
+        "until": "manga-chapter:212"
+      }
+    }
+  ]
 }

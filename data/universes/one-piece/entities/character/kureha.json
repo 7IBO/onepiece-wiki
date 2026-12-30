@@ -57,6 +57,7 @@
       "type": "member-of",
       "target": "organization:isshi-20",
       "qualifiers": {
+        "role": "leader",
         "since": "manga-chapter:637"
       }
     },

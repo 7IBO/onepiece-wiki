@@ -82,6 +82,14 @@
         "role": "captain",
         "since": "manga-chapter:118"
       }
+    },
+    {
+      "type": "wields-weapon",
+      "target": "weapon:bruiser-axe",
+      "qualifiers": {
+        "since": "manga-chapter:440",
+        "until": "manga-chapter:440"
+      }
     }
   ]
 }

@@ -25,7 +25,10 @@
   "relations": [
     {
       "type": "resides-in",
-      "target": "location:wano-country"
+      "target": "location:wano-country",
+      "qualifiers": {
+        "since": "manga-chapter:994"
+      }
     },
     {
       "type": "depicted-by",

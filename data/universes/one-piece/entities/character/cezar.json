@@ -25,7 +25,10 @@
   "relations": [
     {
       "type": "resides-in",
-      "target": "location:ilisia-kingdom"
+      "target": "location:ilisia-kingdom",
+      "qualifiers": {
+        "since": "manga-chapter:1024"
+      }
     },
     {
       "type": "depicted-by",

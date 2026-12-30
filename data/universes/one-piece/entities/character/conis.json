@@ -60,6 +60,13 @@
         "relation_kind": "father",
         "since": "manga-chapter:239"
       }
+    },
+    {
+      "type": "wields-weapon",
+      "target": "weapon:burn-bazooka",
+      "qualifiers": {
+        "since": "manga-chapter:260"
+      }
     }
   ]
 }

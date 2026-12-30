@@ -79,7 +79,10 @@
   "relations": [
     {
       "type": "ate-fruit",
-      "target": "devil-fruit:bane-bane-no-mi"
+      "target": "devil-fruit:bane-bane-no-mi",
+      "qualifiers": {
+        "since": "manga-chapter:231"
+      }
     },
     {
       "type": "depicted-by",

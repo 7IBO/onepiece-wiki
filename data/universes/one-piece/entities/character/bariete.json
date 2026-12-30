@@ -25,7 +25,10 @@
   "relations": [
     {
       "type": "resides-in",
-      "target": "location:zou"
+      "target": "location:zou",
+      "qualifiers": {
+        "since": "manga-chapter:804"
+      }
     },
     {
       "type": "depicted-by",

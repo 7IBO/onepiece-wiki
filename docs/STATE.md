@@ -15,7 +15,20 @@ this file is the current status + the open threads.
 > consciemment, pas à les interdire. Casser + migrer le corpus d'un
 > coup est le mode normal.
 
-**Last updated**: 2026-12-30 (familles et Haki)
+**Last updated**: 2026-12-30 (navires, armes, fruits et capitaines)
+
+## 2026-12-30 : navires, armes, fruits et capitaines
+
+- 31 navires ont leur équipage ou leur propriétaire (`held-by`, ADR-154),
+  31 armes leur porteur, 23 fruits leur mangeur, 5 équipages leur capitaine,
+  15 chefs leur rôle. Un nom donné par un livre attend le dernier chapitre
+  que ce livre couvre.
+- 89 liens vers un fruit ou un lieu, visibles sans date, en ont une. Ceux des
+  personnages de films et d'épisodes hors-série restent sans date : leur page
+  ne compte pas en chapitres.
+- Pas repris : Crocodile et Mihawk chefs de la Cross Guild (dit au chapitre
+  1058, leur lien date du 1056), les chefs de familles, les prototypes et les
+  armes sans porteur nommé.
 
 ## 2026-12-30 : familles et Haki
 

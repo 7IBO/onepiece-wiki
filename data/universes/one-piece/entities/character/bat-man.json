@@ -37,7 +37,10 @@
     },
     {
       "type": "ate-fruit",
-      "target": "devil-fruit:smile"
+      "target": "devil-fruit:smile",
+      "qualifiers": {
+        "since": "manga-chapter:914"
+      }
     },
     {
       "type": "depicted-by",

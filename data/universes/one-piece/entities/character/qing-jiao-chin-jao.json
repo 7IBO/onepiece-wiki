@@ -83,7 +83,10 @@
   "relations": [
     {
       "type": "resides-in",
-      "target": "location:kano-country"
+      "target": "location:kano-country",
+      "qualifiers": {
+        "since": "manga-chapter:823"
+      }
     },
     {
       "type": "member-of",
@@ -113,6 +116,16 @@
       "qualifiers": {
         "relation_kind": "grandson",
         "since": "manga-chapter:715"
+      }
+    },
+    {
+      "type": "member-of",
+      "target": "crew:happo-navy",
+      "qualifiers": {
+        "role": "captain",
+        "since": "manga-chapter:719",
+        "until": "manga-chapter:719",
+        "loyalty_status": "former_member"
       }
     }
   ]

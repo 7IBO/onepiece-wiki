@@ -63,7 +63,10 @@
   "relations": [
     {
       "type": "ate-fruit",
-      "target": "devil-fruit:mane-mane-no-mi"
+      "target": "devil-fruit:mane-mane-no-mi",
+      "qualifiers": {
+        "since": "manga-chapter:156"
+      }
     },
     {
       "type": "member-of",

@@ -86,6 +86,14 @@
       "qualifiers": {
         "role": "primary_portrait"
       }
+    },
+    {
+      "type": "wields-weapon",
+      "target": "weapon:terry-sword",
+      "qualifiers": {
+        "since": "manga-chapter:440",
+        "until": "manga-chapter:440"
+      }
     }
   ]
 }

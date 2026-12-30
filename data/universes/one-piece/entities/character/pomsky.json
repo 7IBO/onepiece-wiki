@@ -29,6 +29,13 @@
       "qualifiers": {
         "since": "manga-chapter:1108"
       }
+    },
+    {
+      "type": "ate-fruit",
+      "target": "devil-fruit:rako-rako-no-mi",
+      "qualifiers": {
+        "since": "manga-chapter:1108"
+      }
     }
   ]
 }

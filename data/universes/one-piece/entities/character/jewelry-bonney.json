@@ -106,6 +106,13 @@
         "since": "manga-chapter:1063",
         "until": "manga-chapter:1098"
       }
+    },
+    {
+      "type": "ate-fruit",
+      "target": "devil-fruit:toshi-toshi-no-mi",
+      "qualifiers": {
+        "since": "manga-chapter:1088"
+      }
     }
   ]
 }

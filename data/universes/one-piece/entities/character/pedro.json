@@ -64,6 +64,16 @@
       "qualifiers": {
         "role": "primary_portrait"
       }
+    },
+    {
+      "type": "member-of",
+      "target": "crew:nox-pirates",
+      "qualifiers": {
+        "role": "captain",
+        "since": "manga-chapter:830",
+        "until": "manga-chapter:830",
+        "loyalty_status": "former_member"
+      }
     }
   ]
 }

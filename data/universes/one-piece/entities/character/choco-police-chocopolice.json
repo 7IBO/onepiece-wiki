@@ -29,7 +29,10 @@
   "relations": [
     {
       "type": "resides-in",
-      "target": "location:totto-land"
+      "target": "location:totto-land",
+      "qualifiers": {
+        "since": "manga-chapter:827"
+      }
     },
     {
       "type": "depicted-by",

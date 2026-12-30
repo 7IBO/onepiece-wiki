@@ -103,7 +103,10 @@
     },
     {
       "type": "ate-fruit",
-      "target": "devil-fruit:mochi-mochi-no-mi"
+      "target": "devil-fruit:mochi-mochi-no-mi",
+      "qualifiers": {
+        "since": "manga-chapter:863"
+      }
     },
     {
       "type": "wields-weapon",

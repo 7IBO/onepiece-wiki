@@ -9222,6 +9222,35 @@ stored.
 - A kinship believed, then corrected, is two entries: the first ends
   (`until`) where the second starts.
 
+## ADR-154: A ship can be held by a person or an organization
+
+**Date**: 2026-12-30
+
+**Context**: `crewed-by` links a ship to a crew. A third of the ships
+without an owner belong to one person (Enel's Maxim, Mihawk's coffin
+boat) or to an organization that is not a crew (Baroque Works, the
+Marines), so neither page named the other.
+
+**Options**:
+
+- A: let `crewed-by` point to a character or an organization.
+- B: let `held-by` start from a ship.
+- C: add an `owned-by` relation.
+
+**Choice**: B. Settled on 30/12, Thibault can reopen it.
+
+**Rationale**: `held-by` already means « who has it » and already points
+to a character, an organization or a crew. A would call Enel a crew, and
+C would add a second relation with the same meaning.
+
+**Consequences**: a ship of a crew keeps `crewed-by`; `held-by` is for
+the others, never for both at once. ADR-099 still holds for a ship with a
+crew: its captain is found through the crew, not linked to the ship. Two
+people can own one boat (Yosaku and Johnny), so the relation now allows
+several holders; a fruit still has one. In French it reads « Appartient à »
+and « Possède », since « Détenu par » said custody. A lost ship ends with
+`until`.
+
 ## Template for new entries
 
 ```

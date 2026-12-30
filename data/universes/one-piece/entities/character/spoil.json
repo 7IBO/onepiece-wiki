@@ -30,6 +30,7 @@
       "type": "member-of",
       "target": "organization:thriller-bark-victim-s-association",
       "qualifiers": {
+        "role": "leader",
         "since": "manga-chapter:486"
       }
     }

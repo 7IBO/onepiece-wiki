@@ -32,7 +32,10 @@
   "relations": [
     {
       "type": "resides-in",
-      "target": "location:little-garden"
+      "target": "location:little-garden",
+      "qualifiers": {
+        "since": "manga-chapter:115"
+      }
     },
     {
       "type": "depicted-by",

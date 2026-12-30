@@ -73,6 +73,13 @@
       "qualifiers": {
         "role": "primary_portrait"
       }
+    },
+    {
+      "type": "ate-fruit",
+      "target": "devil-fruit:hito-hito-no-mi-model-daibutsu",
+      "qualifiers": {
+        "since": "manga-chapter:594"
+      }
     }
   ]
 }

@@ -24,11 +24,17 @@
   "relations": [
     {
       "type": "resides-in",
-      "target": "location:wano-country"
+      "target": "location:wano-country",
+      "qualifiers": {
+        "since": "manga-chapter:969"
+      }
     },
     {
       "type": "resides-in",
-      "target": "location:flower-capital"
+      "target": "location:flower-capital",
+      "qualifiers": {
+        "since": "manga-chapter:969"
+      }
     },
     {
       "type": "depicted-by",

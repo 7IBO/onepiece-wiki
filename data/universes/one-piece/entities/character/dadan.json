@@ -55,6 +55,7 @@
       "type": "member-of",
       "target": "organization:dadan-family",
       "qualifiers": {
+        "role": "leader",
         "since": "manga-chapter:568"
       }
     },

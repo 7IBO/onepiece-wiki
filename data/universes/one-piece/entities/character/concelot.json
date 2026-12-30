@@ -43,7 +43,10 @@
   "relations": [
     {
       "type": "resides-in",
-      "target": "location:zou"
+      "target": "location:zou",
+      "qualifiers": {
+        "since": "manga-chapter:809"
+      }
     },
     {
       "type": "member-of",

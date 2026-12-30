@@ -81,6 +81,13 @@
       "qualifiers": {
         "role": "primary_portrait"
       }
+    },
+    {
+      "type": "wields-weapon",
+      "target": "weapon:shodai-kitetsu",
+      "qualifiers": {
+        "since": "manga-chapter:1117"
+      }
     }
   ]
 }

@@ -9,24 +9,24 @@
       {
         "value_key": "devil-fruit.hito-hito-no-mi-model-onyudo.name.common",
         "name_type": "common",
-        "since": "manga-chapter:936"
+        "since": "manga-chapter:1024"
       },
       {
         "value_key": "devil-fruit.hito-hito-no-mi-model-onyudo.name.literal-meaning",
         "name_type": "literal_meaning",
-        "since": "manga-chapter:936"
+        "since": "manga-chapter:1024"
       }
     ],
     "classification": [
       {
         "value": "mythical_zoan",
-        "since": "manga-chapter:936"
+        "since": "manga-chapter:1024"
       }
     ],
     "zoan_model": [
       {
         "value": "Onyudo",
-        "since": "manga-chapter:936"
+        "since": "manga-chapter:1024"
       }
     ]
   },

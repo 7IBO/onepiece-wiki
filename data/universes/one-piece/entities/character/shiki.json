@@ -47,6 +47,20 @@
       "qualifiers": {
         "role": "primary_portrait"
       }
+    },
+    {
+      "type": "ate-fruit",
+      "target": "devil-fruit:fuwa-fuwa-no-mi",
+      "qualifiers": {
+        "since": "manga-chapter:957"
+      }
+    },
+    {
+      "type": "wields-weapon",
+      "target": "weapon:oto-and-kogarashi",
+      "qualifiers": {
+        "since": "manga-chapter:1166"
+      }
     }
   ]
 }

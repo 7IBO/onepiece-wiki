@@ -16,5 +16,14 @@
       "value": "unknown"
     }
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "held-by",
+      "target": "character:enel",
+      "qualifiers": {
+        "since": "manga-chapter:277",
+        "until": "manga-chapter:443"
+      }
+    }
+  ]
 }

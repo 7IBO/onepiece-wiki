@@ -48,7 +48,10 @@
   "relations": [
     {
       "type": "resides-in",
-      "target": "location:orange-town"
+      "target": "location:orange-town",
+      "qualifiers": {
+        "since": "manga-chapter:12"
+      }
     },
     {
       "type": "depicted-by",

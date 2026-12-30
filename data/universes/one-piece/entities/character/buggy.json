@@ -116,6 +116,7 @@
       "type": "member-of",
       "target": "organization:cross-guild",
       "qualifiers": {
+        "role": "leader",
         "since": "manga-chapter:1056"
       }
     },
@@ -140,6 +141,13 @@
       "qualifiers": {
         "role": "captain",
         "since": "manga-chapter:9"
+      }
+    },
+    {
+      "type": "wields-weapon",
+      "target": "weapon:buggy-balls",
+      "qualifiers": {
+        "since": "manga-chapter:10"
       }
     }
   ]

@@ -16,5 +16,20 @@
       "value": "unknown"
     }
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "crewed-by",
+      "target": "crew:saruyama-alliance",
+      "qualifiers": {
+        "since": "manga-chapter:440"
+      }
+    },
+    {
+      "type": "crewed-by",
+      "target": "crew:masira-pirates",
+      "qualifiers": {
+        "since": "manga-chapter:440"
+      }
+    }
+  ]
 }

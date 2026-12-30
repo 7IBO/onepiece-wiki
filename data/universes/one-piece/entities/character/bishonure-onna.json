@@ -25,11 +25,17 @@
   "relations": [
     {
       "type": "resides-in",
-      "target": "location:onigashima"
+      "target": "location:onigashima",
+      "qualifiers": {
+        "since": "manga-chapter:998"
+      }
     },
     {
       "type": "ate-fruit",
-      "target": "devil-fruit:smile"
+      "target": "devil-fruit:smile",
+      "qualifiers": {
+        "since": "manga-chapter:998"
+      }
     },
     {
       "type": "depicted-by",

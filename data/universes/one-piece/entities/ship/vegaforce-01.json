@@ -16,5 +16,14 @@
       "value": "unknown"
     }
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "held-by",
+      "target": "character:vegapunk",
+      "qualifiers": {
+        "since": "manga-chapter:1061",
+        "until": "manga-chapter:1092"
+      }
+    }
+  ]
 }

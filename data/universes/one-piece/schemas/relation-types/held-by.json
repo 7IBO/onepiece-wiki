@@ -8,13 +8,14 @@
       "inverse": "Holds"
     },
     "fr": {
-      "active": "Détenu par",
-      "inverse": "Détient"
+      "active": "Appartient à",
+      "inverse": "Possède"
     }
   },
   "valid_from_types": [
     "devil-fruit",
-    "document"
+    "document",
+    "ship"
   ],
   "valid_to_types": [
     "character",
@@ -39,7 +40,7 @@
       "required": false
     }
   ],
-  "allow_multiple_concurrent": false,
+  "allow_multiple_concurrent": true,
   "inverse_inferred": true,
   "historical": true
 }

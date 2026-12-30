@@ -75,6 +75,13 @@
         "relation_kind": "spouse",
         "since": "manga-chapter:906"
       }
+    },
+    {
+      "type": "ate-fruit",
+      "target": "devil-fruit:baku-baku-no-mi",
+      "qualifiers": {
+        "since": "manga-chapter:131"
+      }
     }
   ]
 }

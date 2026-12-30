@@ -44,7 +44,10 @@
   "relations": [
     {
       "type": "resides-in",
-      "target": "location:kano-country"
+      "target": "location:kano-country",
+      "qualifiers": {
+        "since": "manga-chapter:823"
+      }
     },
     {
       "type": "member-of",

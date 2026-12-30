@@ -43,7 +43,10 @@
     },
     {
       "type": "resides-in",
-      "target": "location:whole-cake-island"
+      "target": "location:whole-cake-island",
+      "qualifiers": {
+        "since": "manga-chapter:651"
+      }
     },
     {
       "type": "depicted-by",

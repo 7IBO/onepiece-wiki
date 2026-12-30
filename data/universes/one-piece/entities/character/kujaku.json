@@ -69,6 +69,13 @@
         "relation_kind": "grandmother",
         "since": "manga-chapter:1080"
       }
+    },
+    {
+      "type": "wields-weapon",
+      "target": "weapon:beethoven",
+      "qualifiers": {
+        "since": "manga-chapter:1088"
+      }
     }
   ]
 }

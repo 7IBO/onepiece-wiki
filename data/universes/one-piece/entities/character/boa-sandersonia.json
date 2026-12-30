@@ -63,7 +63,10 @@
   "relations": [
     {
       "type": "resides-in",
-      "target": "location:amazon-lily"
+      "target": "location:amazon-lily",
+      "qualifiers": {
+        "since": "manga-chapter:516"
+      }
     },
     {
       "type": "ate-fruit",

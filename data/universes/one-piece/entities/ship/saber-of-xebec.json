@@ -9,12 +9,20 @@
       {
         "value_key": "ship.saber-of-xebec.name.common",
         "name_type": "common",
-        "since": "databook-card:0591"
+        "since": "manga-chapter:1024"
       }
     ],
     "ship_type": {
       "value": "unknown"
     }
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "crewed-by",
+      "target": "crew:blackbeard-pirates",
+      "qualifiers": {
+        "since": "manga-chapter:1024"
+      }
+    }
+  ]
 }

@@ -25,7 +25,10 @@
   "relations": [
     {
       "type": "resides-in",
-      "target": "location:mermaid-cove"
+      "target": "location:mermaid-cove",
+      "qualifiers": {
+        "since": "manga-chapter:608"
+      }
     },
     {
       "type": "depicted-by",

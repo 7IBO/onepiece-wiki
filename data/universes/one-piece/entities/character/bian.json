@@ -40,7 +40,10 @@
     },
     {
       "type": "ate-fruit",
-      "target": "devil-fruit:mushi-mushi-no-mi-model-suzumebachi"
+      "target": "devil-fruit:mushi-mushi-no-mi-model-suzumebachi",
+      "qualifiers": {
+        "since": "manga-chapter:718"
+      }
     },
     {
       "type": "depicted-by",
