@@ -11,11 +11,11 @@
     "name": [
       {
         "value_key": "event.roronoa-zoro-vs-butchie-and-sham.name",
-        "since": "manga-chapter:36"
+        "since": "manga-chapter:33"
       }
     ],
     "last_source": {
-      "value": "manga-chapter:36"
+      "value": "manga-chapter:33"
     }
   },
   "relations": [

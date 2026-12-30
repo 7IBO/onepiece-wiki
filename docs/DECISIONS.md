@@ -9383,13 +9383,15 @@ exist already, and one page serves every fighter.
 **Consequences**: the name is dated at the chapter that decides the fight, not
 the one that starts it, so the page, its title and the outcome appear together,
 and a link to it waits on each fighter's page (ADR-143). When the outcome or a
-fighter's identity is told later, the page waits for that chapter; `last_source`
-says where the fight itself ends. The title names the winner first, with the
+fighter's identity is told later, the page waits for that chapter. `last_source`
+says where the fight itself ends, and is left out where it would read as an end
+before the beginning. The title names the winner first, with the
 names known at that chapter, and it is ours: the work names few of its fights.
 A second fight with the same winner and loser says so in its title; the first
 one does not, because that would announce the next. Only fights the source
-calls won or lost are in: not the interrupted ones, the tournaments' mêlées or
-the group battles.
+calls won or lost are in, even when someone else's hand decided them (Brogy over
+Dorry, Kaidou over Luffy at 1043). Out: the fights left undecided, those between
+two groups, and a tournament's mêlée, but not the duel that ends one.
 
 ## Template for new entries
 

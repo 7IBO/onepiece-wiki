@@ -1,0 +1,43 @@
+{
+  "id": "event:machvise-vs-boo",
+  "type": "event",
+  "schema_version": 1,
+  "slug": "machvise-vs-boo",
+  "canonical_name_key": "event.machvise-vs-boo.name",
+  "properties": {
+    "event_subtype": {
+      "value": "battle"
+    },
+    "name": [
+      {
+        "value_key": "event.machvise-vs-boo.name",
+        "since": "manga-chapter:754"
+      }
+    ],
+    "last_source": {
+      "value": "manga-chapter:754"
+    }
+  },
+  "relations": [
+    {
+      "type": "occurs-during-arc",
+      "target": "arc:dressrosa"
+    },
+    {
+      "type": "participant",
+      "target": "character:machvise",
+      "qualifiers": {
+        "role": "combatant",
+        "outcome": "victorious"
+      }
+    },
+    {
+      "type": "participant",
+      "target": "character:boo",
+      "qualifiers": {
+        "role": "combatant",
+        "outcome": "defeated"
+      }
+    }
+  ]
+}

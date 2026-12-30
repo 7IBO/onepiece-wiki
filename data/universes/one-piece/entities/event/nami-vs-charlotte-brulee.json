@@ -1,0 +1,43 @@
+{
+  "id": "event:nami-vs-charlotte-brulee",
+  "type": "event",
+  "schema_version": 1,
+  "slug": "nami-vs-charlotte-brulee",
+  "canonical_name_key": "event.nami-vs-charlotte-brulee.name",
+  "properties": {
+    "event_subtype": {
+      "value": "battle"
+    },
+    "name": [
+      {
+        "value_key": "event.nami-vs-charlotte-brulee.name",
+        "since": "manga-chapter:837"
+      }
+    ],
+    "last_source": {
+      "value": "manga-chapter:837"
+    }
+  },
+  "relations": [
+    {
+      "type": "occurs-during-arc",
+      "target": "arc:whole-cake-island"
+    },
+    {
+      "type": "participant",
+      "target": "character:nami",
+      "qualifiers": {
+        "role": "combatant",
+        "outcome": "victorious"
+      }
+    },
+    {
+      "type": "participant",
+      "target": "character:charlotte-brulee",
+      "qualifiers": {
+        "role": "combatant",
+        "outcome": "defeated"
+      }
+    }
+  ]
+}

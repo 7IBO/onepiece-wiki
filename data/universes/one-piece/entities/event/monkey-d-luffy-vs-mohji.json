@@ -11,11 +11,11 @@
     "name": [
       {
         "value_key": "event.monkey-d-luffy-vs-mohji.name",
-        "since": "manga-chapter:16"
+        "since": "manga-chapter:13"
       }
     ],
     "last_source": {
-      "value": "manga-chapter:16"
+      "value": "manga-chapter:13"
     }
   },
   "relations": [

@@ -11,11 +11,11 @@
     "name": [
       {
         "value_key": "event.monkey-d-luffy-vs-bellamy.name",
-        "since": "manga-chapter:233"
+        "since": "manga-chapter:232"
       }
     ],
     "last_source": {
-      "value": "manga-chapter:233"
+      "value": "manga-chapter:232"
     }
   },
   "relations": [

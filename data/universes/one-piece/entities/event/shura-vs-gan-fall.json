@@ -13,10 +13,7 @@
         "value_key": "event.shura-vs-gan-fall.name",
         "since": "manga-chapter:255"
       }
-    ],
-    "last_source": {
-      "value": "manga-chapter:249"
-    }
+    ]
   },
   "relations": [
     {

@@ -1,0 +1,43 @@
+{
+  "id": "event:sabo-vs-bastille",
+  "type": "event",
+  "schema_version": 1,
+  "slug": "sabo-vs-bastille",
+  "canonical_name_key": "event.sabo-vs-bastille.name",
+  "properties": {
+    "event_subtype": {
+      "value": "battle"
+    },
+    "name": [
+      {
+        "value_key": "event.sabo-vs-bastille.name",
+        "since": "manga-chapter:751"
+      }
+    ],
+    "last_source": {
+      "value": "manga-chapter:751"
+    }
+  },
+  "relations": [
+    {
+      "type": "occurs-during-arc",
+      "target": "arc:dressrosa"
+    },
+    {
+      "type": "participant",
+      "target": "character:sabo",
+      "qualifiers": {
+        "role": "combatant",
+        "outcome": "victorious"
+      }
+    },
+    {
+      "type": "participant",
+      "target": "character:bastille",
+      "qualifiers": {
+        "role": "combatant",
+        "outcome": "defeated"
+      }
+    }
+  ]
+}

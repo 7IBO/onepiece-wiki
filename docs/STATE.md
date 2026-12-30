@@ -19,7 +19,7 @@ this file is the current status + the open threads.
 
 ## 2026-12-30 : grands combats
 
-- 144 combats décidés ont leur page, un évènement de sous-type `battle` avec ses
+- 158 combats décidés ont leur page, un évènement de sous-type `battle` avec ses
   combattants et leur issue (ADR-159). Elle s'ouvre au chapitre qui tranche le
   combat, titre et issue ensemble.
 - Laissés de côté : combats interrompus, mêlées du Colisée, batailles de groupe
