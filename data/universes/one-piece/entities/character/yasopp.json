@@ -46,6 +46,14 @@
         "source": "databook-card:0019"
       }
     ],
+    "haki_types": [
+      {
+        "value": [
+          "observation"
+        ],
+        "since": "manga-chapter:1079"
+      }
+    ],
     "gender": {
       "value": "male"
     }
@@ -63,6 +71,22 @@
       "target": "image:portrait-yasopp",
       "qualifiers": {
         "role": "primary_portrait"
+      }
+    },
+    {
+      "type": "family-of",
+      "target": "character:usopp",
+      "qualifiers": {
+        "relation_kind": "son",
+        "since": "manga-chapter:41"
+      }
+    },
+    {
+      "type": "family-of",
+      "target": "character:bankina",
+      "qualifiers": {
+        "relation_kind": "spouse",
+        "since": "manga-chapter:41"
       }
     }
   ]

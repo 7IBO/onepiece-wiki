@@ -40,5 +40,14 @@
       "value": "female"
     }
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "family-of",
+      "target": "character:arlong",
+      "qualifiers": {
+        "relation_kind": "half_brother",
+        "since": "manga-chapter:667"
+      }
+    }
+  ]
 }

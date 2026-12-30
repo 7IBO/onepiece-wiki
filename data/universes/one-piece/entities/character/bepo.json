@@ -70,6 +70,14 @@
       "qualifiers": {
         "role": "primary_portrait"
       }
+    },
+    {
+      "type": "family-of",
+      "target": "character:zepo",
+      "qualifiers": {
+        "relation_kind": "brother",
+        "since": "manga-chapter:870"
+      }
     }
   ]
 }

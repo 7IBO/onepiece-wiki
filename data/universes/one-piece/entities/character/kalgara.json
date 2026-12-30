@@ -40,5 +40,30 @@
       "value": "male"
     }
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "family-of",
+      "target": "character:mousse",
+      "qualifiers": {
+        "relation_kind": "daughter",
+        "since": "manga-chapter:287"
+      }
+    },
+    {
+      "type": "family-of",
+      "target": "character:herb",
+      "qualifiers": {
+        "relation_kind": "spouse",
+        "since": "manga-chapter:646"
+      }
+    },
+    {
+      "type": "family-of",
+      "target": "character:wyper",
+      "qualifiers": {
+        "relation_kind": "descendant",
+        "since": "manga-chapter:292"
+      }
+    }
+  ]
 }

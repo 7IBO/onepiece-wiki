@@ -58,6 +58,38 @@
       "qualifiers": {
         "role": "primary_portrait"
       }
+    },
+    {
+      "type": "family-of",
+      "target": "character:capone-bege",
+      "qualifiers": {
+        "relation_kind": "father",
+        "since": "manga-chapter:834"
+      }
+    },
+    {
+      "type": "family-of",
+      "target": "character:charlotte-chiffon",
+      "qualifiers": {
+        "relation_kind": "mother",
+        "since": "manga-chapter:834"
+      }
+    },
+    {
+      "type": "family-of",
+      "target": "character:pound",
+      "qualifiers": {
+        "relation_kind": "grandfather",
+        "since": "manga-chapter:884"
+      }
+    },
+    {
+      "type": "family-of",
+      "target": "character:big-mom",
+      "qualifiers": {
+        "relation_kind": "grandmother",
+        "since": "manga-chapter:834"
+      }
     }
   ]
 }

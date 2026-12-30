@@ -98,6 +98,38 @@
         "role": "captain",
         "since": "manga-chapter:476"
       }
+    },
+    {
+      "type": "family-of",
+      "target": "character:pound",
+      "qualifiers": {
+        "relation_kind": "father",
+        "since": "manga-chapter:884"
+      }
+    },
+    {
+      "type": "family-of",
+      "target": "character:gotti",
+      "qualifiers": {
+        "relation_kind": "spouse",
+        "since": "manga-chapter:993"
+      }
+    },
+    {
+      "type": "family-of",
+      "target": "character:charlotte-chiffon",
+      "qualifiers": {
+        "relation_kind": "sister",
+        "since": "manga-chapter:836"
+      }
+    },
+    {
+      "type": "family-of",
+      "target": "character:big-mom",
+      "qualifiers": {
+        "relation_kind": "mother",
+        "since": "manga-chapter:835"
+      }
     }
   ]
 }

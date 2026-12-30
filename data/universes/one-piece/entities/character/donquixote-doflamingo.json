@@ -74,6 +74,15 @@
         "since": "manga-chapter:801"
       }
     ],
+    "haki_types": [
+      {
+        "value": [
+          "armament",
+          "conqueror"
+        ],
+        "since": "manga-chapter:698"
+      }
+    ],
     "gender": {
       "value": "male"
     }
@@ -116,6 +125,22 @@
       "qualifiers": {
         "role": "captain",
         "since": "manga-chapter:303"
+      }
+    },
+    {
+      "type": "family-of",
+      "target": "character:donquixote-homing",
+      "qualifiers": {
+        "relation_kind": "father",
+        "since": "manga-chapter:763"
+      }
+    },
+    {
+      "type": "family-of",
+      "target": "character:corazon",
+      "qualifiers": {
+        "relation_kind": "brother",
+        "since": "manga-chapter:763"
       }
     }
   ]

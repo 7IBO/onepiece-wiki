@@ -26,5 +26,14 @@
       "value": "female"
     }
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "family-of",
+      "target": "character:nico-robin",
+      "qualifiers": {
+        "relation_kind": "niece",
+        "since": "manga-chapter:392"
+      }
+    }
+  ]
 }

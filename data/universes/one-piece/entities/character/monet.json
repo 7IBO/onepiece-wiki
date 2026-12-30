@@ -52,6 +52,14 @@
       "qualifiers": {
         "role": "primary_portrait"
       }
+    },
+    {
+      "type": "family-of",
+      "target": "character:sugar",
+      "qualifiers": {
+        "relation_kind": "sister",
+        "since": "manga-chapter:775"
+      }
     }
   ]
 }

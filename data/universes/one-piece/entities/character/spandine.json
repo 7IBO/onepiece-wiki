@@ -49,6 +49,14 @@
         "until": "manga-chapter:392",
         "loyalty_status": "former_member"
       }
+    },
+    {
+      "type": "family-of",
+      "target": "character:spandam",
+      "qualifiers": {
+        "relation_kind": "son",
+        "since": "manga-chapter:419"
+      }
     }
   ]
 }

@@ -21,5 +21,14 @@
       "value": "male"
     }
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "family-of",
+      "target": "character:komane",
+      "qualifiers": {
+        "relation_kind": "daughter",
+        "since": "manga-chapter:1060"
+      }
+    }
+  ]
 }

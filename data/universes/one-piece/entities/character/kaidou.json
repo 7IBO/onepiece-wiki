@@ -59,6 +59,51 @@
         "since": "manga-chapter:456"
       }
     ],
+    "haki_types": [
+      {
+        "value": [
+          "armament"
+        ],
+        "since": "manga-chapter:923"
+      },
+      {
+        "value": [
+          "armament",
+          "conqueror"
+        ],
+        "since": "manga-chapter:951"
+      },
+      {
+        "value": [
+          "observation",
+          "armament",
+          "advanced_armament",
+          "conqueror"
+        ],
+        "since": "manga-chapter:1009"
+      },
+      {
+        "value": [
+          "observation",
+          "armament",
+          "advanced_armament",
+          "conqueror",
+          "advanced_conqueror"
+        ],
+        "since": "manga-chapter:1010"
+      },
+      {
+        "value": [
+          "observation",
+          "advanced_observation",
+          "armament",
+          "advanced_armament",
+          "conqueror",
+          "advanced_conqueror"
+        ],
+        "since": "manga-chapter:1042"
+      }
+    ],
     "gender": {
       "value": "male"
     }
@@ -99,6 +144,14 @@
       "target": "image:portrait-kaidou",
       "qualifiers": {
         "role": "primary_portrait"
+      }
+    },
+    {
+      "type": "family-of",
+      "target": "character:yamato",
+      "qualifiers": {
+        "relation_kind": "child",
+        "since": "manga-chapter:984"
       }
     }
   ]

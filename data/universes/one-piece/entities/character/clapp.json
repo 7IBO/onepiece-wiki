@@ -22,5 +22,14 @@
       "value": "male"
     }
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "family-of",
+      "target": "character:bartholomew-kuma",
+      "qualifiers": {
+        "relation_kind": "son",
+        "since": "manga-chapter:1095"
+      }
+    }
+  ]
 }

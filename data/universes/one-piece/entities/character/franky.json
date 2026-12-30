@@ -122,6 +122,14 @@
       "qualifiers": {
         "role": "primary_portrait"
       }
+    },
+    {
+      "type": "family-of",
+      "target": "character:queen",
+      "qualifiers": {
+        "relation_kind": "father",
+        "since": "manga-chapter:1155"
+      }
     }
   ]
 }

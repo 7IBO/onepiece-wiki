@@ -29,6 +29,14 @@
         "since": "manga-chapter:715"
       }
     ],
+    "haki_types": [
+      {
+        "value": [
+          "armament"
+        ],
+        "since": "manga-chapter:715"
+      }
+    ],
     "gender": {
       "value": "male"
     }
@@ -50,6 +58,22 @@
       "target": "image:portrait-boo",
       "qualifiers": {
         "role": "primary_portrait"
+      }
+    },
+    {
+      "type": "family-of",
+      "target": "character:qing-jiao-chin-jao",
+      "qualifiers": {
+        "relation_kind": "grandfather",
+        "since": "manga-chapter:715"
+      }
+    },
+    {
+      "type": "family-of",
+      "target": "character:sai",
+      "qualifiers": {
+        "relation_kind": "brother",
+        "since": "manga-chapter:715"
       }
     }
   ]

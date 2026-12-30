@@ -47,6 +47,21 @@
     "blood_type": {
       "value": "X"
     },
+    "haki_types": [
+      {
+        "value": [
+          "armament"
+        ],
+        "since": "manga-chapter:1053"
+      },
+      {
+        "value": [
+          "observation",
+          "armament"
+        ],
+        "since": "manga-chapter:1055"
+      }
+    ],
     "gender": {
       "value": "male"
     }

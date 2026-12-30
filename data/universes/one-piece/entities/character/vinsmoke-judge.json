@@ -101,6 +101,46 @@
       "qualifiers": {
         "role": "primary_portrait"
       }
+    },
+    {
+      "type": "family-of",
+      "target": "character:sanji",
+      "qualifiers": {
+        "relation_kind": "son",
+        "since": "manga-chapter:832"
+      }
+    },
+    {
+      "type": "family-of",
+      "target": "character:vinsmoke-reiju",
+      "qualifiers": {
+        "relation_kind": "daughter",
+        "since": "manga-chapter:832"
+      }
+    },
+    {
+      "type": "family-of",
+      "target": "character:vinsmoke-ichiji",
+      "qualifiers": {
+        "relation_kind": "son",
+        "since": "manga-chapter:838"
+      }
+    },
+    {
+      "type": "family-of",
+      "target": "character:vinsmoke-niji",
+      "qualifiers": {
+        "relation_kind": "son",
+        "since": "manga-chapter:838"
+      }
+    },
+    {
+      "type": "family-of",
+      "target": "character:vinsmoke-yonji",
+      "qualifiers": {
+        "relation_kind": "son",
+        "since": "manga-chapter:832"
+      }
     }
   ]
 }

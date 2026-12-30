@@ -18,6 +18,15 @@
         "since": "manga-chapter:1061"
       }
     ],
+    "haki_types": [
+      {
+        "value": [
+          "armament",
+          "advanced_armament"
+        ],
+        "since": "manga-chapter:1117"
+      }
+    ],
     "gender": {
       "value": "female"
     }

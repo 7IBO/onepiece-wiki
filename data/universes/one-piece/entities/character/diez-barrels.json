@@ -43,6 +43,14 @@
         "since": "manga-chapter:765",
         "role": "captain"
       }
+    },
+    {
+      "type": "family-of",
+      "target": "character:x-drake",
+      "qualifiers": {
+        "relation_kind": "son",
+        "since": "manga-chapter:785"
+      }
     }
   ]
 }

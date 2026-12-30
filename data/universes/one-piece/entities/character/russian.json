@@ -22,5 +22,22 @@
       "value": "female"
     }
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "family-of",
+      "target": "character:senor-pink",
+      "qualifiers": {
+        "relation_kind": "spouse",
+        "since": "manga-chapter:775"
+      }
+    },
+    {
+      "type": "family-of",
+      "target": "character:gimlet",
+      "qualifiers": {
+        "relation_kind": "son",
+        "since": "manga-chapter:775"
+      }
+    }
+  ]
 }

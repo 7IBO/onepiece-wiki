@@ -26,6 +26,29 @@
         "since": "manga-chapter:1086"
       }
     ],
+    "haki_types": [
+      {
+        "value": [
+          "armament"
+        ],
+        "since": "manga-chapter:1110"
+      },
+      {
+        "value": [
+          "observation",
+          "armament"
+        ],
+        "since": "manga-chapter:1115"
+      },
+      {
+        "value": [
+          "observation",
+          "armament",
+          "conqueror"
+        ],
+        "since": "manga-chapter:1117"
+      }
+    ],
     "gender": {
       "value": "male"
     }

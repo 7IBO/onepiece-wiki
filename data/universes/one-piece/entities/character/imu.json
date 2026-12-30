@@ -17,6 +17,21 @@
         "value": "alive",
         "since": "manga-chapter:908"
       }
+    ],
+    "haki_types": [
+      {
+        "value": [
+          "conqueror"
+        ],
+        "since": "manga-chapter:1150"
+      },
+      {
+        "value": [
+          "observation",
+          "conqueror"
+        ],
+        "since": "manga-chapter:1163"
+      }
     ]
   },
   "relations": [

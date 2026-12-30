@@ -21,6 +21,14 @@
     "birthday": {
       "value": "07-27"
     },
+    "haki_types": [
+      {
+        "value": [
+          "armament"
+        ],
+        "since": "manga-chapter:597"
+      }
+    ],
     "gender": {
       "value": "female"
     }

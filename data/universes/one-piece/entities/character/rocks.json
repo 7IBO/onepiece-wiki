@@ -29,6 +29,29 @@
         "source": "sbs:volume-115"
       }
     ],
+    "haki_types": [
+      {
+        "value": [
+          "conqueror"
+        ],
+        "since": "manga-chapter:1155"
+      },
+      {
+        "value": [
+          "conqueror",
+          "advanced_conqueror"
+        ],
+        "since": "manga-chapter:1157"
+      },
+      {
+        "value": [
+          "armament",
+          "conqueror",
+          "advanced_conqueror"
+        ],
+        "since": "manga-chapter:1165"
+      }
+    ],
     "gender": {
       "value": "male"
     }
@@ -51,6 +74,14 @@
         "since": "manga-chapter:1159",
         "until": "manga-chapter:1159",
         "loyalty_status": "former_member"
+      }
+    },
+    {
+      "type": "family-of",
+      "target": "character:blackbeard",
+      "qualifiers": {
+        "relation_kind": "son",
+        "since": "manga-chapter:1154"
       }
     }
   ]

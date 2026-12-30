@@ -62,6 +62,30 @@
       "qualifiers": {
         "role": "primary_portrait"
       }
+    },
+    {
+      "type": "family-of",
+      "target": "character:riku-doldo-iii",
+      "qualifiers": {
+        "relation_kind": "father",
+        "since": "manga-chapter:735"
+      }
+    },
+    {
+      "type": "family-of",
+      "target": "character:rebecca",
+      "qualifiers": {
+        "relation_kind": "niece",
+        "since": "manga-chapter:742"
+      }
+    },
+    {
+      "type": "family-of",
+      "target": "character:scarlett",
+      "qualifiers": {
+        "relation_kind": "sister",
+        "since": "manga-chapter:742"
+      }
     }
   ]
 }

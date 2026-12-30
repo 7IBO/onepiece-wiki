@@ -57,6 +57,21 @@
         "source": "databook-card:0238"
       }
     ],
+    "haki_types": [
+      {
+        "value": [
+          "observation"
+        ],
+        "since": "manga-chapter:708"
+      },
+      {
+        "value": [
+          "observation",
+          "armament"
+        ],
+        "since": "manga-chapter:770"
+      }
+    ],
     "gender": {
       "value": "male"
     }

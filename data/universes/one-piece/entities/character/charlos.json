@@ -59,6 +59,22 @@
       "qualifiers": {
         "since": "manga-chapter:499"
       }
+    },
+    {
+      "type": "family-of",
+      "target": "character:rosward",
+      "qualifiers": {
+        "relation_kind": "father",
+        "since": "manga-chapter:500"
+      }
+    },
+    {
+      "type": "family-of",
+      "target": "character:shalria",
+      "qualifiers": {
+        "relation_kind": "sister",
+        "since": "manga-chapter:500"
+      }
     }
   ]
 }

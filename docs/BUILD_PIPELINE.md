@@ -81,8 +81,8 @@ carries both. Materialized inverse rows carry:
   hidden in both directions)
 
 **Dedup invariant**: when the opposite direction is itself stored in
-the JSON (known double-stored symmetric edges, e.g. the three
-`family-of` pairs ace↔luffy / ace↔sabo / luffy↔sabo), no inverse is
+the JSON (every `family-of` pair, whose two sides name a different
+kinship, ADR-153), no inverse is
 materialized for either side: the two stored rows already cover both
 directions, and the artifact never contains two rows for the same
 (type, source, target) unless the source JSON does.
@@ -90,7 +90,8 @@ directions, and the artifact never contains two rows for the same
 `inverse_inferred` on the relation type remains the editorial signal
 that editors maintain one side only (`check:coherence` reports
 double-storage as info); it no longer gates artifact materialization.
-The dashboard never asks editors to maintain both sides.
+The dashboard never asks editors to maintain both sides, but for
+`family-of` (ADR-153), which it still notes as a duplicate.
 
 ### 6. Derived field computation
 

@@ -15,7 +15,19 @@ this file is the current status + the open threads.
 > consciemment, pas à les interdire. Casser + migrer le corpus d'un
 > coup est le mode normal.
 
-**Last updated**: 2026-12-30 (âges, tailles et métiers)
+**Last updated**: 2026-12-30 (familles et Haki)
+
+## 2026-12-30 : familles et Haki
+
+- 224 personnages ont leurs liens de famille, écrits des deux côtés avec le
+  lien de chacun (ADR-153) et le chapitre qui le dit. Les enfants de Big Mom
+  sont reliés à leur mère, pas entre eux.
+- 101 personnages ont leur Haki. Rien avant le chapitre 597, qui l'explique.
+  Un Haki connu seulement d'une carte ou d'un livre n'est pas repris :
+  aucun chapitre ne le montre (Sengoku, Killer, Pedro).
+- Familles encore incomplètes : Sora et Titi n'ont pas de page, et manquent
+  des liens secondaires (Rayleigh et Shakky, Tom et Den, Jarul et Ylva) dont
+  le chapitre reste à trouver.
 
 ## 2026-12-30 : âges, tailles et métiers
 

@@ -56,6 +56,15 @@
         "since": "manga-chapter:962"
       }
     ],
+    "haki_types": [
+      {
+        "value": [
+          "armament",
+          "advanced_armament"
+        ],
+        "since": "manga-chapter:992"
+      }
+    ],
     "gender": {
       "value": "male"
     }
@@ -75,6 +84,14 @@
       "target": "image:portrait-izou",
       "qualifiers": {
         "role": "primary_portrait"
+      }
+    },
+    {
+      "type": "family-of",
+      "target": "character:kikunojo",
+      "qualifiers": {
+        "relation_kind": "sibling",
+        "since": "manga-chapter:962"
       }
     }
   ]

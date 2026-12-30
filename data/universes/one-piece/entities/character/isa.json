@@ -22,5 +22,14 @@
       "value": "female"
     }
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "family-of",
+      "target": "character:aisa",
+      "qualifiers": {
+        "relation_kind": "daughter",
+        "since": "manga-chapter:646"
+      }
+    }
+  ]
 }

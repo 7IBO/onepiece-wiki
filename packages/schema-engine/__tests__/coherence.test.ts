@@ -16,6 +16,7 @@ type RelationTypeLite = {
   valid_from_types: readonly string[];
   valid_to_types: readonly string[];
   qualifiers: readonly { id: string; required: boolean; }[];
+  inverse_inferred?: boolean;
 };
 
 function catalogue(
@@ -580,5 +581,38 @@ describe('checkCoherence — absent_properties (ADR-114)', () => {
       absent_properties: { favourite_colour: { reason: 'not_in_work' } },
     });
     expect(codes([unknown])).toContain('ABSENT_PROPERTY_UNKNOWN');
+  });
+});
+
+describe('checkCoherence: a pair stored on both sides (ADR-153)', () => {
+  const codes = (inferred: boolean): readonly string[] => {
+    const cat = catalogue({ character: { allowed_relations: ['family-of'] } }, {
+      'family-of': {
+        valid_from_types: ['character'],
+        valid_to_types: ['character'],
+        qualifiers: [{ id: 'relation_kind', required: true }],
+        inverse_inferred: inferred,
+      },
+    });
+    const link = (target: string, kind: string): unknown => ({
+      type: 'family-of',
+      target,
+      qualifiers: { relation_kind: kind },
+    });
+    return checkCoherence(
+      entityMap(
+        entity('character:a', [link('character:b', 'father')]),
+        entity('character:b', [link('character:a', 'daughter')]),
+      ),
+      cat,
+    ).map((f) => f.code);
+  };
+
+  it('warns when the generated inverse would say the same', () => {
+    expect(codes(true)).toContain('SYMMETRIC_RELATION_STORED_TWICE');
+  });
+
+  it('accepts both sides when each must say what the other is', () => {
+    expect(codes(false)).not.toContain('SYMMETRIC_RELATION_STORED_TWICE');
   });
 });

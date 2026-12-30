@@ -49,6 +49,21 @@
         ],
         "since": "manga-chapter:948"
       }
+    ],
+    "haki_types": [
+      {
+        "value": [
+          "armament"
+        ],
+        "since": "manga-chapter:987"
+      },
+      {
+        "value": [
+          "armament",
+          "advanced_armament"
+        ],
+        "since": "manga-chapter:992"
+      }
     ]
   },
   "relations": [
@@ -71,6 +86,14 @@
       "target": "image:portrait-kikunojo",
       "qualifiers": {
         "role": "primary_portrait"
+      }
+    },
+    {
+      "type": "family-of",
+      "target": "character:izou",
+      "qualifiers": {
+        "relation_kind": "brother",
+        "since": "manga-chapter:962"
       }
     }
   ]

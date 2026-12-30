@@ -25,5 +25,14 @@
       "value": "male"
     }
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "family-of",
+      "target": "character:mousse",
+      "qualifiers": {
+        "relation_kind": "spouse",
+        "since": "manga-chapter:292"
+      }
+    }
+  ]
 }

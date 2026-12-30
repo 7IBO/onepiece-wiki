@@ -21,10 +21,19 @@ export function linksAmong(
   cursor: ProgressCursor,
 ): readonly NeighbourEdge[] {
   if (ids.length < 2) return [];
+  // A family link is written on both sides: the map draws one line for it.
+  const drawn = new Set<string>();
   return db.listLinksAmong(ids)
-    .filter((edge) =>
-      isEdgeVisible(edge, cursor) && isEntityIdVisible(edge.source_entity_id, cursor)
-    )
+    .filter((edge) => {
+      if (!isEdgeVisible(edge, cursor) || !isEntityIdVisible(edge.source_entity_id, cursor)) {
+        return false;
+      }
+      const ends = [edge.source_entity_id, edge.target_entity_id].sort().join(' ');
+      const key = `${edge.relation_type} ${ends}`;
+      if (drawn.has(key)) return false;
+      drawn.add(key);
+      return true;
+    })
     .map((edge) => ({
       from: edge.source_entity_id,
       to: edge.target_entity_id,

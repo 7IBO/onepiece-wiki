@@ -73,6 +73,14 @@
         "since": "manga-chapter:744"
       }
     ],
+    "haki_types": [
+      {
+        "value": [
+          "armament"
+        ],
+        "since": "manga-chapter:737"
+      }
+    ],
     "gender": {
       "value": "male"
     }
@@ -99,6 +107,22 @@
       "target": "image:portrait-sabo",
       "qualifiers": {
         "role": "primary_portrait"
+      }
+    },
+    {
+      "type": "family-of",
+      "target": "character:monkey-d-luffy",
+      "qualifiers": {
+        "relation_kind": "sworn_brother",
+        "since": "manga-chapter:585"
+      }
+    },
+    {
+      "type": "family-of",
+      "target": "character:portgas-d-ace",
+      "qualifiers": {
+        "relation_kind": "sworn_brother",
+        "since": "manga-chapter:585"
       }
     }
   ]

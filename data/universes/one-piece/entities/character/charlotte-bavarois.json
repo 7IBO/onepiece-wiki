@@ -44,6 +44,14 @@
       "qualifiers": {
         "since": "manga-chapter:888"
       }
+    },
+    {
+      "type": "family-of",
+      "target": "character:big-mom",
+      "qualifiers": {
+        "relation_kind": "mother",
+        "since": "manga-chapter:888"
+      }
     }
   ]
 }

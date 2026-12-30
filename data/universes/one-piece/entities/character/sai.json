@@ -57,6 +57,14 @@
         "since": "manga-chapter:800"
       }
     ],
+    "haki_types": [
+      {
+        "value": [
+          "armament"
+        ],
+        "since": "manga-chapter:771"
+      }
+    ],
     "gender": {
       "value": "male"
     }
@@ -81,6 +89,30 @@
       "target": "crew:happo-navy",
       "qualifiers": {
         "role": "captain",
+        "since": "manga-chapter:715"
+      }
+    },
+    {
+      "type": "family-of",
+      "target": "character:qing-jiao-chin-jao",
+      "qualifiers": {
+        "relation_kind": "grandfather",
+        "since": "manga-chapter:715"
+      }
+    },
+    {
+      "type": "family-of",
+      "target": "character:baby-5",
+      "qualifiers": {
+        "relation_kind": "spouse",
+        "since": "manga-chapter:881"
+      }
+    },
+    {
+      "type": "family-of",
+      "target": "character:boo",
+      "qualifiers": {
+        "relation_kind": "brother",
         "since": "manga-chapter:715"
       }
     }

@@ -61,6 +61,22 @@
       "qualifiers": {
         "role": "primary_portrait"
       }
+    },
+    {
+      "type": "family-of",
+      "target": "character:russian",
+      "qualifiers": {
+        "relation_kind": "spouse",
+        "since": "manga-chapter:775"
+      }
+    },
+    {
+      "type": "family-of",
+      "target": "character:gimlet",
+      "qualifiers": {
+        "relation_kind": "son",
+        "since": "manga-chapter:775"
+      }
     }
   ]
 }

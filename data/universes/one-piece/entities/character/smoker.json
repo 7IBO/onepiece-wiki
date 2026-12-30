@@ -59,6 +59,21 @@
         "since": "manga-chapter:98"
       }
     ],
+    "haki_types": [
+      {
+        "value": [
+          "observation"
+        ],
+        "since": "manga-chapter:661"
+      },
+      {
+        "value": [
+          "observation",
+          "armament"
+        ],
+        "since": "manga-chapter:684"
+      }
+    ],
     "gender": {
       "value": "male"
     }

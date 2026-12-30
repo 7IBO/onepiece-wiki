@@ -60,6 +60,22 @@
       "qualifiers": {
         "role": "primary_portrait"
       }
+    },
+    {
+      "type": "family-of",
+      "target": "character:figarland-garling",
+      "qualifiers": {
+        "relation_kind": "father",
+        "since": "manga-chapter:1137"
+      }
+    },
+    {
+      "type": "family-of",
+      "target": "character:shanks",
+      "qualifiers": {
+        "relation_kind": "brother",
+        "since": "manga-chapter:1138"
+      }
     }
   ]
 }

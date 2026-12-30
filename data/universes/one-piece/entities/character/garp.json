@@ -66,6 +66,23 @@
         "since": "manga-chapter:112"
       }
     ],
+    "haki_types": [
+      {
+        "value": [
+          "armament"
+        ],
+        "since": "manga-chapter:719"
+      },
+      {
+        "value": [
+          "armament",
+          "advanced_armament",
+          "conqueror",
+          "advanced_conqueror"
+        ],
+        "since": "manga-chapter:1080"
+      }
+    ],
     "gender": {
       "value": "male"
     }
@@ -83,6 +100,22 @@
       "target": "image:portrait-garp",
       "qualifiers": {
         "role": "primary_portrait"
+      }
+    },
+    {
+      "type": "family-of",
+      "target": "character:monkey-d-luffy",
+      "qualifiers": {
+        "relation_kind": "grandson",
+        "since": "manga-chapter:432"
+      }
+    },
+    {
+      "type": "family-of",
+      "target": "character:dragon",
+      "qualifiers": {
+        "relation_kind": "son",
+        "since": "manga-chapter:432"
       }
     }
   ]

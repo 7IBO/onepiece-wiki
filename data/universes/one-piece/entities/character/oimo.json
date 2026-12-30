@@ -68,6 +68,14 @@
       "qualifiers": {
         "role": "primary_portrait"
       }
+    },
+    {
+      "type": "family-of",
+      "target": "character:olav",
+      "qualifiers": {
+        "relation_kind": "grandson",
+        "since": "manga-chapter:1147"
+      }
     }
   ]
 }

@@ -59,6 +59,14 @@
       "qualifiers": {
         "role": "primary_portrait"
       }
+    },
+    {
+      "type": "family-of",
+      "target": "character:kujaku",
+      "qualifiers": {
+        "relation_kind": "granddaughter",
+        "since": "manga-chapter:1080"
+      }
     }
   ]
 }

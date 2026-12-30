@@ -50,6 +50,15 @@
         "since": "manga-chapter:948"
       }
     ],
+    "haki_types": [
+      {
+        "value": [
+          "armament",
+          "advanced_armament"
+        ],
+        "since": "manga-chapter:948"
+      }
+    ],
     "gender": {
       "value": "male"
     }

@@ -67,6 +67,14 @@
         "since": "manga-chapter:131",
         "until": "manga-chapter:153"
       }
+    },
+    {
+      "type": "family-of",
+      "target": "character:kinderella",
+      "qualifiers": {
+        "relation_kind": "spouse",
+        "since": "manga-chapter:906"
+      }
     }
   ]
 }

@@ -26,5 +26,22 @@
       "value": "female"
     }
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "family-of",
+      "target": "character:hajrudin",
+      "qualifiers": {
+        "relation_kind": "son",
+        "since": "manga-chapter:1153"
+      }
+    },
+    {
+      "type": "family-of",
+      "target": "character:harald",
+      "qualifiers": {
+        "relation_kind": "partner",
+        "since": "manga-chapter:1153"
+      }
+    }
+  ]
 }

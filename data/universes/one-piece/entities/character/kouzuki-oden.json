@@ -44,6 +44,29 @@
         "since": "manga-chapter:818"
       }
     ],
+    "haki_types": [
+      {
+        "value": [
+          "conqueror"
+        ],
+        "since": "manga-chapter:924"
+      },
+      {
+        "value": [
+          "armament",
+          "conqueror"
+        ],
+        "since": "manga-chapter:963"
+      },
+      {
+        "value": [
+          "armament",
+          "advanced_armament",
+          "conqueror"
+        ],
+        "since": "manga-chapter:970"
+      }
+    ],
     "gender": {
       "value": "male"
     }
@@ -61,6 +84,38 @@
       "target": "image:portrait-kouzuki-oden",
       "qualifiers": {
         "role": "primary_portrait"
+      }
+    },
+    {
+      "type": "family-of",
+      "target": "character:tenguyama-hitetsu",
+      "qualifiers": {
+        "relation_kind": "father",
+        "since": "manga-chapter:1053"
+      }
+    },
+    {
+      "type": "family-of",
+      "target": "character:kouzuki-toki",
+      "qualifiers": {
+        "relation_kind": "spouse",
+        "since": "manga-chapter:920"
+      }
+    },
+    {
+      "type": "family-of",
+      "target": "character:momonosuke",
+      "qualifiers": {
+        "relation_kind": "son",
+        "since": "manga-chapter:819"
+      }
+    },
+    {
+      "type": "family-of",
+      "target": "character:kouzuki-hiyori",
+      "qualifiers": {
+        "relation_kind": "daughter",
+        "since": "manga-chapter:955"
       }
     }
   ]

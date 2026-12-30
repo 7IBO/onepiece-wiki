@@ -26,6 +26,14 @@
     "birthday": {
       "value": "03-23"
     },
+    "haki_types": [
+      {
+        "value": [
+          "armament"
+        ],
+        "since": "manga-chapter:897"
+      }
+    ],
     "gender": {
       "value": "male"
     }
@@ -50,6 +58,14 @@
       "target": "image:portrait-charlotte-raisin",
       "qualifiers": {
         "role": "primary_portrait"
+      }
+    },
+    {
+      "type": "family-of",
+      "target": "character:big-mom",
+      "qualifiers": {
+        "relation_kind": "mother",
+        "since": "manga-chapter:894"
       }
     }
   ]

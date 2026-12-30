@@ -91,6 +91,14 @@
         "since": "manga-chapter:41"
       }
     ],
+    "haki_types": [
+      {
+        "value": [
+          "observation"
+        ],
+        "since": "manga-chapter:758"
+      }
+    ],
     "gender": {
       "value": "male"
     }
@@ -140,6 +148,22 @@
       "target": "image:portrait-usopp",
       "qualifiers": {
         "role": "primary_portrait"
+      }
+    },
+    {
+      "type": "family-of",
+      "target": "character:yasopp",
+      "qualifiers": {
+        "relation_kind": "father",
+        "since": "manga-chapter:41"
+      }
+    },
+    {
+      "type": "family-of",
+      "target": "character:bankina",
+      "qualifiers": {
+        "relation_kind": "mother",
+        "since": "manga-chapter:41"
       }
     }
   ]

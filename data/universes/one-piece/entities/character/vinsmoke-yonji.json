@@ -77,6 +77,46 @@
       "qualifiers": {
         "role": "primary_portrait"
       }
+    },
+    {
+      "type": "family-of",
+      "target": "character:vinsmoke-judge",
+      "qualifiers": {
+        "relation_kind": "father",
+        "since": "manga-chapter:832"
+      }
+    },
+    {
+      "type": "family-of",
+      "target": "character:sanji",
+      "qualifiers": {
+        "relation_kind": "brother",
+        "since": "manga-chapter:838"
+      }
+    },
+    {
+      "type": "family-of",
+      "target": "character:vinsmoke-reiju",
+      "qualifiers": {
+        "relation_kind": "sister",
+        "since": "manga-chapter:838"
+      }
+    },
+    {
+      "type": "family-of",
+      "target": "character:vinsmoke-ichiji",
+      "qualifiers": {
+        "relation_kind": "brother",
+        "since": "manga-chapter:838"
+      }
+    },
+    {
+      "type": "family-of",
+      "target": "character:vinsmoke-niji",
+      "qualifiers": {
+        "relation_kind": "brother",
+        "since": "manga-chapter:838"
+      }
     }
   ]
 }

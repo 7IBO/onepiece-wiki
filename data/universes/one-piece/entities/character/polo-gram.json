@@ -45,6 +45,14 @@
         "loyalty_status": "former_member",
         "role": "captain"
       }
+    },
+    {
+      "type": "family-of",
+      "target": "character:marco",
+      "qualifiers": {
+        "relation_kind": "son",
+        "since": "manga-chapter:1179"
+      }
     }
   ]
 }

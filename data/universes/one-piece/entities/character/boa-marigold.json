@@ -47,6 +47,15 @@
         "source": "databook-card:0559"
       }
     ],
+    "haki_types": [
+      {
+        "value": [
+          "armament",
+          "advanced_armament"
+        ],
+        "since": "manga-chapter:597"
+      }
+    ],
     "gender": {
       "value": "female"
     }
@@ -82,6 +91,22 @@
       "target": "image:portrait-boa-marigold",
       "qualifiers": {
         "role": "primary_portrait"
+      }
+    },
+    {
+      "type": "family-of",
+      "target": "character:boa-hancock",
+      "qualifiers": {
+        "relation_kind": "sister",
+        "since": "manga-chapter:517"
+      }
+    },
+    {
+      "type": "family-of",
+      "target": "character:boa-sandersonia",
+      "qualifiers": {
+        "relation_kind": "sister",
+        "since": "manga-chapter:517"
       }
     }
   ]

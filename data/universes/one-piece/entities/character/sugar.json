@@ -55,6 +55,14 @@
       "qualifiers": {
         "role": "primary_portrait"
       }
+    },
+    {
+      "type": "family-of",
+      "target": "character:monet",
+      "qualifiers": {
+        "relation_kind": "sister",
+        "since": "manga-chapter:775"
+      }
     }
   ]
 }

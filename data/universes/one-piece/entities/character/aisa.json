@@ -41,6 +41,14 @@
         "source": "databook-card:0292"
       }
     ],
+    "haki_types": [
+      {
+        "value": [
+          "observation"
+        ],
+        "since": "manga-chapter:597"
+      }
+    ],
     "gender": {
       "value": "female"
     }
@@ -51,6 +59,14 @@
       "target": "image:portrait-aisa",
       "qualifiers": {
         "role": "primary_portrait"
+      }
+    },
+    {
+      "type": "family-of",
+      "target": "character:isa",
+      "qualifiers": {
+        "relation_kind": "mother",
+        "since": "manga-chapter:646"
       }
     }
   ]

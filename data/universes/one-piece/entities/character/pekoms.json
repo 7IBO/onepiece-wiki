@@ -41,6 +41,14 @@
     "blood_type": {
       "value": "S"
     },
+    "haki_types": [
+      {
+        "value": [
+          "armament"
+        ],
+        "since": "manga-chapter:652"
+      }
+    ],
     "gender": {
       "value": "male"
     }

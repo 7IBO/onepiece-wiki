@@ -117,6 +117,22 @@
       "qualifiers": {
         "role": "primary_portrait"
       }
+    },
+    {
+      "type": "family-of",
+      "target": "character:nico-olvia",
+      "qualifiers": {
+        "relation_kind": "mother",
+        "since": "manga-chapter:395"
+      }
+    },
+    {
+      "type": "family-of",
+      "target": "character:roji",
+      "qualifiers": {
+        "relation_kind": "aunt",
+        "since": "manga-chapter:392"
+      }
     }
   ]
 }

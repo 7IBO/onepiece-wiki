@@ -52,6 +52,14 @@
         "since": "manga-chapter:908"
       }
     ],
+    "haki_types": [
+      {
+        "value": [
+          "armament"
+        ],
+        "since": "manga-chapter:1103"
+      }
+    ],
     "gender": {
       "value": "male"
     }
@@ -96,6 +104,31 @@
       "target": "image:portrait-bartholomew-kuma",
       "qualifiers": {
         "role": "primary_portrait"
+      }
+    },
+    {
+      "type": "family-of",
+      "target": "character:jewelry-bonney",
+      "qualifiers": {
+        "relation_kind": "adopted_daughter",
+        "since": "manga-chapter:1098"
+      }
+    },
+    {
+      "type": "family-of",
+      "target": "character:jewelry-bonney",
+      "qualifiers": {
+        "relation_kind": "daughter",
+        "since": "manga-chapter:1063",
+        "until": "manga-chapter:1098"
+      }
+    },
+    {
+      "type": "family-of",
+      "target": "character:clapp",
+      "qualifiers": {
+        "relation_kind": "father",
+        "since": "manga-chapter:1095"
       }
     }
   ]

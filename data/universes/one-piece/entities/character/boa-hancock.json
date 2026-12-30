@@ -65,6 +65,16 @@
         "since": "manga-chapter:516"
       }
     ],
+    "haki_types": [
+      {
+        "value": [
+          "observation",
+          "armament",
+          "conqueror"
+        ],
+        "since": "manga-chapter:597"
+      }
+    ],
     "gender": {
       "value": "female"
     }
@@ -106,6 +116,22 @@
       "target": "image:portrait-boa-hancock",
       "qualifiers": {
         "role": "primary_portrait"
+      }
+    },
+    {
+      "type": "family-of",
+      "target": "character:boa-sandersonia",
+      "qualifiers": {
+        "relation_kind": "sister",
+        "since": "manga-chapter:517"
+      }
+    },
+    {
+      "type": "family-of",
+      "target": "character:boa-marigold",
+      "qualifiers": {
+        "relation_kind": "sister",
+        "since": "manga-chapter:517"
       }
     }
   ]

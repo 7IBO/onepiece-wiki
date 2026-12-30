@@ -25,5 +25,30 @@
       "value": "female"
     }
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "family-of",
+      "target": "character:kalgara",
+      "qualifiers": {
+        "relation_kind": "father",
+        "since": "manga-chapter:287"
+      }
+    },
+    {
+      "type": "family-of",
+      "target": "character:herb",
+      "qualifiers": {
+        "relation_kind": "mother",
+        "since": "manga-chapter:646"
+      }
+    },
+    {
+      "type": "family-of",
+      "target": "character:seto",
+      "qualifiers": {
+        "relation_kind": "spouse",
+        "since": "manga-chapter:292"
+      }
+    }
+  ]
 }

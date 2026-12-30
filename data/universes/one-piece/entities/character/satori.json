@@ -41,6 +41,14 @@
         "source": "databook-card:0288"
       }
     ],
+    "haki_types": [
+      {
+        "value": [
+          "observation"
+        ],
+        "since": "manga-chapter:597"
+      }
+    ],
     "gender": {
       "value": "male"
     }

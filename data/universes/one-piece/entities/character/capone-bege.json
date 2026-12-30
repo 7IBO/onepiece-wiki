@@ -102,6 +102,22 @@
         "role": "captain",
         "since": "manga-chapter:498"
       }
+    },
+    {
+      "type": "family-of",
+      "target": "character:charlotte-chiffon",
+      "qualifiers": {
+        "relation_kind": "spouse",
+        "since": "manga-chapter:834"
+      }
+    },
+    {
+      "type": "family-of",
+      "target": "character:capone-pez",
+      "qualifiers": {
+        "relation_kind": "son",
+        "since": "manga-chapter:834"
+      }
     }
   ]
 }

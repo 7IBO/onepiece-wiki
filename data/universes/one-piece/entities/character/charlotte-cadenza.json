@@ -26,6 +26,14 @@
     "birthday": {
       "value": "09-29"
     },
+    "haki_types": [
+      {
+        "value": [
+          "armament"
+        ],
+        "since": "manga-chapter:846"
+      }
+    ],
     "gender": {
       "value": "male"
     }
@@ -50,6 +58,14 @@
       "target": "image:portrait-charlotte-cadenza",
       "qualifiers": {
         "role": "primary_portrait"
+      }
+    },
+    {
+      "type": "family-of",
+      "target": "character:big-mom",
+      "qualifiers": {
+        "relation_kind": "mother",
+        "since": "manga-chapter:845"
       }
     }
   ]

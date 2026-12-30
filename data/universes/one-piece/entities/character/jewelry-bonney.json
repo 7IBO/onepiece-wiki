@@ -54,6 +54,14 @@
         "since": "manga-chapter:498"
       }
     ],
+    "haki_types": [
+      {
+        "value": [
+          "armament"
+        ],
+        "since": "manga-chapter:1119"
+      }
+    ],
     "gender": {
       "value": "female"
     }
@@ -72,6 +80,31 @@
       "target": "image:portrait-jewelry-bonney",
       "qualifiers": {
         "role": "primary_portrait"
+      }
+    },
+    {
+      "type": "family-of",
+      "target": "character:bartholomew-kuma",
+      "qualifiers": {
+        "relation_kind": "adoptive_father",
+        "since": "manga-chapter:1098"
+      }
+    },
+    {
+      "type": "family-of",
+      "target": "character:ginny",
+      "qualifiers": {
+        "relation_kind": "mother",
+        "since": "manga-chapter:1098"
+      }
+    },
+    {
+      "type": "family-of",
+      "target": "character:bartholomew-kuma",
+      "qualifiers": {
+        "relation_kind": "father",
+        "since": "manga-chapter:1063",
+        "until": "manga-chapter:1098"
       }
     }
   ]

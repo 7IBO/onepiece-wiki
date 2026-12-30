@@ -69,6 +69,46 @@
       "qualifiers": {
         "role": "primary_portrait"
       }
+    },
+    {
+      "type": "family-of",
+      "target": "character:neptune",
+      "qualifiers": {
+        "relation_kind": "father",
+        "since": "manga-chapter:612"
+      }
+    },
+    {
+      "type": "family-of",
+      "target": "character:otohime",
+      "qualifiers": {
+        "relation_kind": "mother",
+        "since": "manga-chapter:621"
+      }
+    },
+    {
+      "type": "family-of",
+      "target": "character:fukaboshi",
+      "qualifiers": {
+        "relation_kind": "brother",
+        "since": "manga-chapter:613"
+      }
+    },
+    {
+      "type": "family-of",
+      "target": "character:ryuboshi",
+      "qualifiers": {
+        "relation_kind": "brother",
+        "since": "manga-chapter:613"
+      }
+    },
+    {
+      "type": "family-of",
+      "target": "character:shirahoshi",
+      "qualifiers": {
+        "relation_kind": "sister",
+        "since": "manga-chapter:613"
+      }
     }
   ]
 }

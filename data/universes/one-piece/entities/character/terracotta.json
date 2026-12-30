@@ -25,5 +25,14 @@
       "value": "female"
     }
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "family-of",
+      "target": "character:igaram",
+      "qualifiers": {
+        "relation_kind": "spouse",
+        "since": "manga-chapter:213"
+      }
+    }
+  ]
 }

@@ -55,6 +55,14 @@
       "qualifiers": {
         "role": "primary_portrait"
       }
+    },
+    {
+      "type": "family-of",
+      "target": "character:cricket",
+      "qualifiers": {
+        "relation_kind": "descendant",
+        "since": "manga-chapter:228"
+      }
     }
   ]
 }

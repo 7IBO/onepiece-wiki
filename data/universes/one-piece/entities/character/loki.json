@@ -54,6 +54,23 @@
         "since": "manga-chapter:858"
       }
     ],
+    "haki_types": [
+      {
+        "value": [
+          "conqueror",
+          "advanced_conqueror"
+        ],
+        "since": "manga-chapter:1170"
+      },
+      {
+        "value": [
+          "observation",
+          "conqueror",
+          "advanced_conqueror"
+        ],
+        "since": "manga-chapter:1179"
+      }
+    ],
     "gender": {
       "value": "male"
     }
@@ -64,6 +81,30 @@
       "target": "devil-fruit:ryu-ryu-no-mi-model-nidhoggr",
       "qualifiers": {
         "since": "manga-chapter:1175"
+      }
+    },
+    {
+      "type": "family-of",
+      "target": "character:harald",
+      "qualifiers": {
+        "relation_kind": "father",
+        "since": "manga-chapter:1130"
+      }
+    },
+    {
+      "type": "family-of",
+      "target": "character:estrid",
+      "qualifiers": {
+        "relation_kind": "mother",
+        "since": "manga-chapter:1153"
+      }
+    },
+    {
+      "type": "family-of",
+      "target": "character:hajrudin",
+      "qualifiers": {
+        "relation_kind": "half_brother",
+        "since": "manga-chapter:1137"
       }
     }
   ]

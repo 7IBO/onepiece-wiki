@@ -66,6 +66,14 @@
       "qualifiers": {
         "role": "primary_portrait"
       }
+    },
+    {
+      "type": "family-of",
+      "target": "character:helmeppo",
+      "qualifiers": {
+        "relation_kind": "son",
+        "since": "manga-chapter:4"
+      }
     }
   ]
 }

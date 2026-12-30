@@ -26,6 +26,21 @@
         "since": "manga-chapter:1086"
       }
     ],
+    "haki_types": [
+      {
+        "value": [
+          "conqueror"
+        ],
+        "since": "manga-chapter:1111"
+      },
+      {
+        "value": [
+          "observation",
+          "conqueror"
+        ],
+        "since": "manga-chapter:1118"
+      }
+    ],
     "gender": {
       "value": "male"
     }

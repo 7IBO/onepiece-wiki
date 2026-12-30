@@ -34,5 +34,22 @@
       "value": "female"
     }
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "family-of",
+      "target": "character:koushirou",
+      "qualifiers": {
+        "relation_kind": "father",
+        "since": "manga-chapter:194"
+      }
+    },
+    {
+      "type": "family-of",
+      "target": "character:shimotsuki-kouzaburou",
+      "qualifiers": {
+        "relation_kind": "grandfather",
+        "since": "manga-chapter:974"
+      }
+    }
+  ]
 }

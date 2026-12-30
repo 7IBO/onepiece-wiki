@@ -34,6 +34,14 @@
         "until": "manga-chapter:1162",
         "loyalty_status": "former_member"
       }
+    },
+    {
+      "type": "family-of",
+      "target": "character:blackbeard",
+      "qualifiers": {
+        "relation_kind": "son",
+        "since": "manga-chapter:1161"
+      }
     }
   ]
 }

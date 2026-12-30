@@ -60,6 +60,14 @@
         "since": "manga-chapter:802",
         "until": "manga-chapter:956"
       }
+    },
+    {
+      "type": "family-of",
+      "target": "character:buckingham-stussy",
+      "qualifiers": {
+        "relation_kind": "mother",
+        "since": "manga-chapter:802"
+      }
     }
   ]
 }

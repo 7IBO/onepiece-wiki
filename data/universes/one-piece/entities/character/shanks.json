@@ -64,6 +64,25 @@
         "since": "manga-chapter:1"
       }
     ],
+    "haki_types": [
+      {
+        "value": [
+          "armament",
+          "conqueror"
+        ],
+        "since": "manga-chapter:597"
+      },
+      {
+        "value": [
+          "observation",
+          "advanced_observation",
+          "armament",
+          "conqueror",
+          "advanced_conqueror"
+        ],
+        "since": "manga-chapter:1079"
+      }
+    ],
     "gender": {
       "value": "male"
     }
@@ -111,6 +130,22 @@
       "qualifiers": {
         "role": "captain",
         "since": "manga-chapter:1"
+      }
+    },
+    {
+      "type": "family-of",
+      "target": "character:figarland-garling",
+      "qualifiers": {
+        "relation_kind": "father",
+        "since": "manga-chapter:1138"
+      }
+    },
+    {
+      "type": "family-of",
+      "target": "character:figarland-shamrock",
+      "qualifiers": {
+        "relation_kind": "brother",
+        "since": "manga-chapter:1138"
       }
     }
   ]

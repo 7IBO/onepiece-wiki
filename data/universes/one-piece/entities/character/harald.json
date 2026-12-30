@@ -18,6 +18,14 @@
         "since": "manga-chapter:1130"
       }
     ],
+    "haki_types": [
+      {
+        "value": [
+          "conqueror"
+        ],
+        "since": "manga-chapter:1155"
+      }
+    ],
     "gender": {
       "value": "male"
     }
@@ -37,6 +45,38 @@
       "target": "image:portrait-harald",
       "qualifiers": {
         "role": "primary_portrait"
+      }
+    },
+    {
+      "type": "family-of",
+      "target": "character:loki",
+      "qualifiers": {
+        "relation_kind": "son",
+        "since": "manga-chapter:1130"
+      }
+    },
+    {
+      "type": "family-of",
+      "target": "character:hajrudin",
+      "qualifiers": {
+        "relation_kind": "son",
+        "since": "manga-chapter:1137"
+      }
+    },
+    {
+      "type": "family-of",
+      "target": "character:estrid",
+      "qualifiers": {
+        "relation_kind": "spouse",
+        "since": "manga-chapter:1153"
+      }
+    },
+    {
+      "type": "family-of",
+      "target": "character:ida",
+      "qualifiers": {
+        "relation_kind": "partner",
+        "since": "manga-chapter:1153"
       }
     }
   ]

@@ -26,6 +26,14 @@
         "since": "manga-chapter:1086"
       }
     ],
+    "haki_types": [
+      {
+        "value": [
+          "observation"
+        ],
+        "since": "manga-chapter:1118"
+      }
+    ],
     "gender": {
       "value": "male"
     }

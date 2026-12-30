@@ -32,6 +32,8 @@
     "spouse": { "labels": { "en": "Spouse", "fr": "Conjoint·e" } },
     "partner": { "labels": { "en": "Partner", "fr": "Compagnon·gne" } },
     "ancestor": { "labels": { "en": "Ancestor", "fr": "Ancêtre" } },
-    "descendant": { "labels": { "en": "Descendant", "fr": "Descendant·e" } }
+    "descendant": { "labels": { "en": "Descendant", "fr": "Descendant·e" } },
+    "child": { "labels": { "en": "Child", "fr": "Enfant" } },
+    "sibling": { "labels": { "en": "Sibling", "fr": "Frère ou sœur" } }
   }
 }

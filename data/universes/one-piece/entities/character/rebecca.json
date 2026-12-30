@@ -43,6 +43,14 @@
     "blood_type": {
       "value": "S"
     },
+    "haki_types": [
+      {
+        "value": [
+          "observation"
+        ],
+        "since": "manga-chapter:725"
+      }
+    ],
     "gender": {
       "value": "female"
     }
@@ -60,6 +68,38 @@
       "target": "image:portrait-rebecca",
       "qualifiers": {
         "role": "primary_portrait"
+      }
+    },
+    {
+      "type": "family-of",
+      "target": "character:kyros",
+      "qualifiers": {
+        "relation_kind": "father",
+        "since": "manga-chapter:742"
+      }
+    },
+    {
+      "type": "family-of",
+      "target": "character:scarlett",
+      "qualifiers": {
+        "relation_kind": "mother",
+        "since": "manga-chapter:742"
+      }
+    },
+    {
+      "type": "family-of",
+      "target": "character:riku-doldo-iii",
+      "qualifiers": {
+        "relation_kind": "grandfather",
+        "since": "manga-chapter:735"
+      }
+    },
+    {
+      "type": "family-of",
+      "target": "character:viola",
+      "qualifiers": {
+        "relation_kind": "aunt",
+        "since": "manga-chapter:742"
       }
     }
   ]

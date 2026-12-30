@@ -31,6 +31,14 @@
         "until": "manga-chapter:850",
         "loyalty_status": "former_member"
       }
+    },
+    {
+      "type": "family-of",
+      "target": "character:bepo",
+      "qualifiers": {
+        "relation_kind": "brother",
+        "since": "manga-chapter:870"
+      }
     }
   ]
 }
