@@ -1,0 +1,43 @@
+{
+  "id": "event:monkey-d-luffy-vs-hody-jones",
+  "type": "event",
+  "schema_version": 1,
+  "slug": "monkey-d-luffy-vs-hody-jones",
+  "canonical_name_key": "event.monkey-d-luffy-vs-hody-jones.name",
+  "properties": {
+    "event_subtype": {
+      "value": "battle"
+    },
+    "name": [
+      {
+        "value_key": "event.monkey-d-luffy-vs-hody-jones.name",
+        "since": "manga-chapter:645"
+      }
+    ],
+    "last_source": {
+      "value": "manga-chapter:645"
+    }
+  },
+  "relations": [
+    {
+      "type": "occurs-during-arc",
+      "target": "arc:fish-man-island"
+    },
+    {
+      "type": "participant",
+      "target": "character:monkey-d-luffy",
+      "qualifiers": {
+        "role": "combatant",
+        "outcome": "victorious"
+      }
+    },
+    {
+      "type": "participant",
+      "target": "character:hody-jones",
+      "qualifiers": {
+        "role": "combatant",
+        "outcome": "defeated"
+      }
+    }
+  ]
+}

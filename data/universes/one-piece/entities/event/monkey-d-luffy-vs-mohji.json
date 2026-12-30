@@ -1,0 +1,43 @@
+{
+  "id": "event:monkey-d-luffy-vs-mohji",
+  "type": "event",
+  "schema_version": 1,
+  "slug": "monkey-d-luffy-vs-mohji",
+  "canonical_name_key": "event.monkey-d-luffy-vs-mohji.name",
+  "properties": {
+    "event_subtype": {
+      "value": "battle"
+    },
+    "name": [
+      {
+        "value_key": "event.monkey-d-luffy-vs-mohji.name",
+        "since": "manga-chapter:16"
+      }
+    ],
+    "last_source": {
+      "value": "manga-chapter:16"
+    }
+  },
+  "relations": [
+    {
+      "type": "occurs-during-arc",
+      "target": "arc:orange-town"
+    },
+    {
+      "type": "participant",
+      "target": "character:monkey-d-luffy",
+      "qualifiers": {
+        "role": "combatant",
+        "outcome": "victorious"
+      }
+    },
+    {
+      "type": "participant",
+      "target": "character:mohji",
+      "qualifiers": {
+        "role": "combatant",
+        "outcome": "defeated"
+      }
+    }
+  ]
+}

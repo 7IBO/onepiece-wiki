@@ -1,0 +1,43 @@
+{
+  "id": "event:bartolomeo-vs-gladius",
+  "type": "event",
+  "schema_version": 1,
+  "slug": "bartolomeo-vs-gladius",
+  "canonical_name_key": "event.bartolomeo-vs-gladius.name",
+  "properties": {
+    "event_subtype": {
+      "value": "battle"
+    },
+    "name": [
+      {
+        "value_key": "event.bartolomeo-vs-gladius.name",
+        "since": "manga-chapter:773"
+      }
+    ],
+    "last_source": {
+      "value": "manga-chapter:773"
+    }
+  },
+  "relations": [
+    {
+      "type": "occurs-during-arc",
+      "target": "arc:dressrosa"
+    },
+    {
+      "type": "participant",
+      "target": "character:bartolomeo",
+      "qualifiers": {
+        "role": "combatant",
+        "outcome": "victorious"
+      }
+    },
+    {
+      "type": "participant",
+      "target": "character:gladius",
+      "qualifiers": {
+        "role": "combatant",
+        "outcome": "defeated"
+      }
+    }
+  ]
+}

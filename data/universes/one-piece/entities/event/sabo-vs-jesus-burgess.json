@@ -1,0 +1,43 @@
+{
+  "id": "event:sabo-vs-jesus-burgess",
+  "type": "event",
+  "schema_version": 1,
+  "slug": "sabo-vs-jesus-burgess",
+  "canonical_name_key": "event.sabo-vs-jesus-burgess.name",
+  "properties": {
+    "event_subtype": {
+      "value": "battle"
+    },
+    "name": [
+      {
+        "value_key": "event.sabo-vs-jesus-burgess.name",
+        "since": "manga-chapter:792"
+      }
+    ],
+    "last_source": {
+      "value": "manga-chapter:792"
+    }
+  },
+  "relations": [
+    {
+      "type": "occurs-during-arc",
+      "target": "arc:dressrosa"
+    },
+    {
+      "type": "participant",
+      "target": "character:sabo",
+      "qualifiers": {
+        "role": "combatant",
+        "outcome": "victorious"
+      }
+    },
+    {
+      "type": "participant",
+      "target": "character:jesus-burgess",
+      "qualifiers": {
+        "role": "combatant",
+        "outcome": "defeated"
+      }
+    }
+  ]
+}

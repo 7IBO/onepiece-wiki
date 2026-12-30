@@ -1,0 +1,67 @@
+{
+  "id": "event:borsalino-vs-basil-hawkins-x-drake-urouge-and-scratchmen",
+  "type": "event",
+  "schema_version": 1,
+  "slug": "borsalino-vs-basil-hawkins-x-drake-urouge-and-scratchmen",
+  "canonical_name_key": "event.borsalino-vs-basil-hawkins-x-drake-urouge-and-scratchmen.name",
+  "properties": {
+    "event_subtype": {
+      "value": "battle"
+    },
+    "name": [
+      {
+        "value_key": "event.borsalino-vs-basil-hawkins-x-drake-urouge-and-scratchmen.name",
+        "since": "manga-chapter:510"
+      }
+    ],
+    "last_source": {
+      "value": "manga-chapter:510"
+    }
+  },
+  "relations": [
+    {
+      "type": "occurs-during-arc",
+      "target": "arc:sabaody-archipelago"
+    },
+    {
+      "type": "participant",
+      "target": "character:borsalino",
+      "qualifiers": {
+        "role": "combatant",
+        "outcome": "victorious"
+      }
+    },
+    {
+      "type": "participant",
+      "target": "character:basil-hawkins",
+      "qualifiers": {
+        "role": "combatant",
+        "outcome": "defeated"
+      }
+    },
+    {
+      "type": "participant",
+      "target": "character:x-drake",
+      "qualifiers": {
+        "role": "combatant",
+        "outcome": "defeated"
+      }
+    },
+    {
+      "type": "participant",
+      "target": "character:urouge",
+      "qualifiers": {
+        "role": "combatant",
+        "outcome": "defeated"
+      }
+    },
+    {
+      "type": "participant",
+      "target": "character:scratchmen-apoo",
+      "qualifiers": {
+        "role": "combatant",
+        "outcome": "defeated"
+      }
+    }
+  ]
+}

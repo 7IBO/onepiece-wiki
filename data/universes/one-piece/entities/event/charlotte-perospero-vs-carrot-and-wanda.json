@@ -1,0 +1,51 @@
+{
+  "id": "event:charlotte-perospero-vs-carrot-and-wanda",
+  "type": "event",
+  "schema_version": 1,
+  "slug": "charlotte-perospero-vs-carrot-and-wanda",
+  "canonical_name_key": "event.charlotte-perospero-vs-carrot-and-wanda.name",
+  "properties": {
+    "event_subtype": {
+      "value": "battle"
+    },
+    "name": [
+      {
+        "value_key": "event.charlotte-perospero-vs-carrot-and-wanda.name",
+        "since": "manga-chapter:1006"
+      }
+    ],
+    "last_source": {
+      "value": "manga-chapter:1006"
+    }
+  },
+  "relations": [
+    {
+      "type": "occurs-during-arc",
+      "target": "arc:wano-country"
+    },
+    {
+      "type": "participant",
+      "target": "character:charlotte-perospero-charlotte-perosperaw",
+      "qualifiers": {
+        "role": "combatant",
+        "outcome": "victorious"
+      }
+    },
+    {
+      "type": "participant",
+      "target": "character:carrot",
+      "qualifiers": {
+        "role": "combatant",
+        "outcome": "defeated"
+      }
+    },
+    {
+      "type": "participant",
+      "target": "character:wanda",
+      "qualifiers": {
+        "role": "combatant",
+        "outcome": "defeated"
+      }
+    }
+  ]
+}

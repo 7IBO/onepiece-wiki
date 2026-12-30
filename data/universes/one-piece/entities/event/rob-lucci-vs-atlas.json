@@ -1,0 +1,43 @@
+{
+  "id": "event:rob-lucci-vs-atlas",
+  "type": "event",
+  "schema_version": 1,
+  "slug": "rob-lucci-vs-atlas",
+  "canonical_name_key": "event.rob-lucci-vs-atlas.name",
+  "properties": {
+    "event_subtype": {
+      "value": "battle"
+    },
+    "name": [
+      {
+        "value_key": "event.rob-lucci-vs-atlas.name",
+        "since": "manga-chapter:1068"
+      }
+    ],
+    "last_source": {
+      "value": "manga-chapter:1068"
+    }
+  },
+  "relations": [
+    {
+      "type": "occurs-during-arc",
+      "target": "arc:egghead"
+    },
+    {
+      "type": "participant",
+      "target": "character:rob-lucci",
+      "qualifiers": {
+        "role": "combatant",
+        "outcome": "victorious"
+      }
+    },
+    {
+      "type": "participant",
+      "target": "character:atlas",
+      "qualifiers": {
+        "role": "combatant",
+        "outcome": "defeated"
+      }
+    }
+  ]
+}

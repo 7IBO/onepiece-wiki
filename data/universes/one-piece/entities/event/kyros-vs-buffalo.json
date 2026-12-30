@@ -1,0 +1,43 @@
+{
+  "id": "event:kyros-vs-buffalo",
+  "type": "event",
+  "schema_version": 1,
+  "slug": "kyros-vs-buffalo",
+  "canonical_name_key": "event.kyros-vs-buffalo.name",
+  "properties": {
+    "event_subtype": {
+      "value": "battle"
+    },
+    "name": [
+      {
+        "value_key": "event.kyros-vs-buffalo.name",
+        "since": "manga-chapter:744"
+      }
+    ],
+    "last_source": {
+      "value": "manga-chapter:744"
+    }
+  },
+  "relations": [
+    {
+      "type": "occurs-during-arc",
+      "target": "arc:dressrosa"
+    },
+    {
+      "type": "participant",
+      "target": "character:kyros",
+      "qualifiers": {
+        "role": "combatant",
+        "outcome": "victorious"
+      }
+    },
+    {
+      "type": "participant",
+      "target": "character:buffalo",
+      "qualifiers": {
+        "role": "combatant",
+        "outcome": "defeated"
+      }
+    }
+  ]
+}

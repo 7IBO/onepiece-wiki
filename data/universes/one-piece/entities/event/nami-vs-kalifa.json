@@ -1,0 +1,43 @@
+{
+  "id": "event:nami-vs-kalifa",
+  "type": "event",
+  "schema_version": 1,
+  "slug": "nami-vs-kalifa",
+  "canonical_name_key": "event.nami-vs-kalifa.name",
+  "properties": {
+    "event_subtype": {
+      "value": "battle"
+    },
+    "name": [
+      {
+        "value_key": "event.nami-vs-kalifa.name",
+        "since": "manga-chapter:412"
+      }
+    ],
+    "last_source": {
+      "value": "manga-chapter:412"
+    }
+  },
+  "relations": [
+    {
+      "type": "occurs-during-arc",
+      "target": "arc:enies-lobby"
+    },
+    {
+      "type": "participant",
+      "target": "character:nami",
+      "qualifiers": {
+        "role": "combatant",
+        "outcome": "victorious"
+      }
+    },
+    {
+      "type": "participant",
+      "target": "character:kalifa",
+      "qualifiers": {
+        "role": "combatant",
+        "outcome": "defeated"
+      }
+    }
+  ]
+}

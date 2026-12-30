@@ -9363,6 +9363,34 @@ Supervision and canon are two facts, and each has its property.
 story the manga would take in. A character the manga also names keeps the scope
 `manga`, whatever the film tells of them.
 
+## ADR-159: A decided fight is an event that opens when it is decided
+
+**Date**: 2026-12-30
+
+**Context**: the wiki had two events. Readers look for who beat whom, and the
+outcome of a fight is a spoiler of its own.
+
+**Options**:
+
+- A: A property on each character listing wins and losses.
+- B: One `event` of subtype `battle` per fight, with its participants.
+
+**Choice**: B.
+
+**Rationale**: the type, its `participant` relation and the `outcome` qualifier
+exist already, and one page serves every fighter.
+
+**Consequences**: the name is dated at the chapter that decides the fight, not
+the one that starts it, so the page, its title and the outcome appear together,
+and a link to it waits on each fighter's page (ADR-143). When the outcome or a
+fighter's identity is told later, the page waits for that chapter; `last_source`
+says where the fight itself ends. The title names the winner first, with the
+names known at that chapter, and it is ours: the work names few of its fights.
+A second fight with the same winner and loser says so in its title; the first
+one does not, because that would announce the next. Only fights the source
+calls won or lost are in: not the interrupted ones, the tournaments' mêlées or
+the group battles.
+
 ## Template for new entries
 
 ```

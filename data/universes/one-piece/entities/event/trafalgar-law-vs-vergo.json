@@ -1,0 +1,43 @@
+{
+  "id": "event:trafalgar-law-vs-vergo",
+  "type": "event",
+  "schema_version": 1,
+  "slug": "trafalgar-law-vs-vergo",
+  "canonical_name_key": "event.trafalgar-law-vs-vergo.name",
+  "properties": {
+    "event_subtype": {
+      "value": "battle"
+    },
+    "name": [
+      {
+        "value_key": "event.trafalgar-law-vs-vergo.name",
+        "since": "manga-chapter:691"
+      }
+    ],
+    "last_source": {
+      "value": "manga-chapter:691"
+    }
+  },
+  "relations": [
+    {
+      "type": "occurs-during-arc",
+      "target": "arc:punk-hazard"
+    },
+    {
+      "type": "participant",
+      "target": "character:trafalgar-law",
+      "qualifiers": {
+        "role": "combatant",
+        "outcome": "victorious"
+      }
+    },
+    {
+      "type": "participant",
+      "target": "character:vergo",
+      "qualifiers": {
+        "role": "combatant",
+        "outcome": "defeated"
+      }
+    }
+  ]
+}

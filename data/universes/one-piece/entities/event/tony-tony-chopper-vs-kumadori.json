@@ -1,0 +1,43 @@
+{
+  "id": "event:tony-tony-chopper-vs-kumadori",
+  "type": "event",
+  "schema_version": 1,
+  "slug": "tony-tony-chopper-vs-kumadori",
+  "canonical_name_key": "event.tony-tony-chopper-vs-kumadori.name",
+  "properties": {
+    "event_subtype": {
+      "value": "battle"
+    },
+    "name": [
+      {
+        "value_key": "event.tony-tony-chopper-vs-kumadori.name",
+        "since": "manga-chapter:408"
+      }
+    ],
+    "last_source": {
+      "value": "manga-chapter:408"
+    }
+  },
+  "relations": [
+    {
+      "type": "occurs-during-arc",
+      "target": "arc:enies-lobby"
+    },
+    {
+      "type": "participant",
+      "target": "character:tony-tony-chopper",
+      "qualifiers": {
+        "role": "combatant",
+        "outcome": "victorious"
+      }
+    },
+    {
+      "type": "participant",
+      "target": "character:kumadori",
+      "qualifiers": {
+        "role": "combatant",
+        "outcome": "defeated"
+      }
+    }
+  ]
+}

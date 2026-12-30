@@ -1,0 +1,51 @@
+{
+  "id": "event:roronoa-zoro-vs-butchie-and-sham",
+  "type": "event",
+  "schema_version": 1,
+  "slug": "roronoa-zoro-vs-butchie-and-sham",
+  "canonical_name_key": "event.roronoa-zoro-vs-butchie-and-sham.name",
+  "properties": {
+    "event_subtype": {
+      "value": "battle"
+    },
+    "name": [
+      {
+        "value_key": "event.roronoa-zoro-vs-butchie-and-sham.name",
+        "since": "manga-chapter:36"
+      }
+    ],
+    "last_source": {
+      "value": "manga-chapter:36"
+    }
+  },
+  "relations": [
+    {
+      "type": "occurs-during-arc",
+      "target": "arc:syrup-village"
+    },
+    {
+      "type": "participant",
+      "target": "character:roronoa-zoro",
+      "qualifiers": {
+        "role": "combatant",
+        "outcome": "victorious"
+      }
+    },
+    {
+      "type": "participant",
+      "target": "character:butchie",
+      "qualifiers": {
+        "role": "combatant",
+        "outcome": "defeated"
+      }
+    },
+    {
+      "type": "participant",
+      "target": "character:sham",
+      "qualifiers": {
+        "role": "combatant",
+        "outcome": "defeated"
+      }
+    }
+  ]
+}

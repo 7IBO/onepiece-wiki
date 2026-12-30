@@ -1,0 +1,43 @@
+{
+  "id": "event:edward-newgate-vs-john-giant",
+  "type": "event",
+  "schema_version": 1,
+  "slug": "edward-newgate-vs-john-giant",
+  "canonical_name_key": "event.edward-newgate-vs-john-giant.name",
+  "properties": {
+    "event_subtype": {
+      "value": "battle"
+    },
+    "name": [
+      {
+        "value_key": "event.edward-newgate-vs-john-giant.name",
+        "since": "manga-chapter:564"
+      }
+    ],
+    "last_source": {
+      "value": "manga-chapter:564"
+    }
+  },
+  "relations": [
+    {
+      "type": "occurs-during-arc",
+      "target": "arc:marineford"
+    },
+    {
+      "type": "participant",
+      "target": "character:whitebeard",
+      "qualifiers": {
+        "role": "combatant",
+        "outcome": "victorious"
+      }
+    },
+    {
+      "type": "participant",
+      "target": "character:john-giant",
+      "qualifiers": {
+        "role": "combatant",
+        "outcome": "defeated"
+      }
+    }
+  ]
+}

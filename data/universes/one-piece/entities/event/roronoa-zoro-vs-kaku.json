@@ -1,0 +1,43 @@
+{
+  "id": "event:roronoa-zoro-vs-kaku",
+  "type": "event",
+  "schema_version": 1,
+  "slug": "roronoa-zoro-vs-kaku",
+  "canonical_name_key": "event.roronoa-zoro-vs-kaku.name",
+  "properties": {
+    "event_subtype": {
+      "value": "battle"
+    },
+    "name": [
+      {
+        "value_key": "event.roronoa-zoro-vs-kaku.name",
+        "since": "manga-chapter:417"
+      }
+    ],
+    "last_source": {
+      "value": "manga-chapter:417"
+    }
+  },
+  "relations": [
+    {
+      "type": "occurs-during-arc",
+      "target": "arc:enies-lobby"
+    },
+    {
+      "type": "participant",
+      "target": "character:roronoa-zoro",
+      "qualifiers": {
+        "role": "combatant",
+        "outcome": "victorious"
+      }
+    },
+    {
+      "type": "participant",
+      "target": "character:kaku",
+      "qualifiers": {
+        "role": "combatant",
+        "outcome": "defeated"
+      }
+    }
+  ]
+}

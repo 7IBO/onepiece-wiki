@@ -1,0 +1,43 @@
+{
+  "id": "event:jewelry-bonney-vs-pomsky",
+  "type": "event",
+  "schema_version": 1,
+  "slug": "jewelry-bonney-vs-pomsky",
+  "canonical_name_key": "event.jewelry-bonney-vs-pomsky.name",
+  "properties": {
+    "event_subtype": {
+      "value": "battle"
+    },
+    "name": [
+      {
+        "value_key": "event.jewelry-bonney-vs-pomsky.name",
+        "since": "manga-chapter:1112"
+      }
+    ],
+    "last_source": {
+      "value": "manga-chapter:1112"
+    }
+  },
+  "relations": [
+    {
+      "type": "occurs-during-arc",
+      "target": "arc:egghead"
+    },
+    {
+      "type": "participant",
+      "target": "character:jewelry-bonney",
+      "qualifiers": {
+        "role": "combatant",
+        "outcome": "victorious"
+      }
+    },
+    {
+      "type": "participant",
+      "target": "character:pomsky",
+      "qualifiers": {
+        "role": "combatant",
+        "outcome": "defeated"
+      }
+    }
+  ]
+}

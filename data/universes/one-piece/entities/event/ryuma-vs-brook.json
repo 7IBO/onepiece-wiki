@@ -1,0 +1,43 @@
+{
+  "id": "event:ryuma-vs-brook",
+  "type": "event",
+  "schema_version": 1,
+  "slug": "ryuma-vs-brook",
+  "canonical_name_key": "event.ryuma-vs-brook.name",
+  "properties": {
+    "event_subtype": {
+      "value": "battle"
+    },
+    "name": [
+      {
+        "value_key": "event.ryuma-vs-brook.name",
+        "since": "manga-chapter:462"
+      }
+    ],
+    "last_source": {
+      "value": "manga-chapter:462"
+    }
+  },
+  "relations": [
+    {
+      "type": "occurs-during-arc",
+      "target": "arc:thriller-bark"
+    },
+    {
+      "type": "participant",
+      "target": "character:ryuma",
+      "qualifiers": {
+        "role": "combatant",
+        "outcome": "victorious"
+      }
+    },
+    {
+      "type": "participant",
+      "target": "character:brook",
+      "qualifiers": {
+        "role": "combatant",
+        "outcome": "defeated"
+      }
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "id": "event:jabra-vs-sogeking",
+  "type": "event",
+  "schema_version": 1,
+  "slug": "jabra-vs-sogeking",
+  "canonical_name_key": "event.jabra-vs-sogeking.name",
+  "properties": {
+    "event_subtype": {
+      "value": "battle"
+    },
+    "name": [
+      {
+        "value_key": "event.jabra-vs-sogeking.name",
+        "since": "manga-chapter:413"
+      }
+    ],
+    "last_source": {
+      "value": "manga-chapter:413"
+    }
+  },
+  "relations": [
+    {
+      "type": "occurs-during-arc",
+      "target": "arc:enies-lobby"
+    },
+    {
+      "type": "participant",
+      "target": "character:jabra",
+      "qualifiers": {
+        "role": "combatant",
+        "outcome": "victorious"
+      }
+    },
+    {
+      "type": "participant",
+      "target": "character:usopp",
+      "qualifiers": {
+        "role": "combatant",
+        "outcome": "defeated"
+      }
+    }
+  ]
+}

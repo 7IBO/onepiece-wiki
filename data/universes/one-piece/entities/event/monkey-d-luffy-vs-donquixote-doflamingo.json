@@ -1,0 +1,43 @@
+{
+  "id": "event:monkey-d-luffy-vs-donquixote-doflamingo",
+  "type": "event",
+  "schema_version": 1,
+  "slug": "monkey-d-luffy-vs-donquixote-doflamingo",
+  "canonical_name_key": "event.monkey-d-luffy-vs-donquixote-doflamingo.name",
+  "properties": {
+    "event_subtype": {
+      "value": "battle"
+    },
+    "name": [
+      {
+        "value_key": "event.monkey-d-luffy-vs-donquixote-doflamingo.name",
+        "since": "manga-chapter:791"
+      }
+    ],
+    "last_source": {
+      "value": "manga-chapter:791"
+    }
+  },
+  "relations": [
+    {
+      "type": "occurs-during-arc",
+      "target": "arc:dressrosa"
+    },
+    {
+      "type": "participant",
+      "target": "character:monkey-d-luffy",
+      "qualifiers": {
+        "role": "combatant",
+        "outcome": "victorious"
+      }
+    },
+    {
+      "type": "participant",
+      "target": "character:donquixote-doflamingo",
+      "qualifiers": {
+        "role": "combatant",
+        "outcome": "defeated"
+      }
+    }
+  ]
+}

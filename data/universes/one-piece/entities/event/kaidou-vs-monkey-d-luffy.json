@@ -1,0 +1,43 @@
+{
+  "id": "event:kaidou-vs-monkey-d-luffy",
+  "type": "event",
+  "schema_version": 1,
+  "slug": "kaidou-vs-monkey-d-luffy",
+  "canonical_name_key": "event.kaidou-vs-monkey-d-luffy.name",
+  "properties": {
+    "event_subtype": {
+      "value": "battle"
+    },
+    "name": [
+      {
+        "value_key": "event.kaidou-vs-monkey-d-luffy.name",
+        "since": "manga-chapter:923"
+      }
+    ],
+    "last_source": {
+      "value": "manga-chapter:923"
+    }
+  },
+  "relations": [
+    {
+      "type": "occurs-during-arc",
+      "target": "arc:wano-country"
+    },
+    {
+      "type": "participant",
+      "target": "character:kaidou",
+      "qualifiers": {
+        "role": "combatant",
+        "outcome": "victorious"
+      }
+    },
+    {
+      "type": "participant",
+      "target": "character:monkey-d-luffy",
+      "qualifiers": {
+        "role": "combatant",
+        "outcome": "defeated"
+      }
+    }
+  ]
+}

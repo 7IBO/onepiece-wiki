@@ -1,0 +1,43 @@
+{
+  "id": "event:sanji-vs-kuroobi",
+  "type": "event",
+  "schema_version": 1,
+  "slug": "sanji-vs-kuroobi",
+  "canonical_name_key": "event.sanji-vs-kuroobi.name",
+  "properties": {
+    "event_subtype": {
+      "value": "battle"
+    },
+    "name": [
+      {
+        "value_key": "event.sanji-vs-kuroobi.name",
+        "since": "manga-chapter:86"
+      }
+    ],
+    "last_source": {
+      "value": "manga-chapter:86"
+    }
+  },
+  "relations": [
+    {
+      "type": "occurs-during-arc",
+      "target": "arc:arlong-park"
+    },
+    {
+      "type": "participant",
+      "target": "character:sanji",
+      "qualifiers": {
+        "role": "combatant",
+        "outcome": "victorious"
+      }
+    },
+    {
+      "type": "participant",
+      "target": "character:kuroobi",
+      "qualifiers": {
+        "role": "combatant",
+        "outcome": "defeated"
+      }
+    }
+  ]
+}

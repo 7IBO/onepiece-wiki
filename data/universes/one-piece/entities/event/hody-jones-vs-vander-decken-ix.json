@@ -1,0 +1,43 @@
+{
+  "id": "event:hody-jones-vs-vander-decken-ix",
+  "type": "event",
+  "schema_version": 1,
+  "slug": "hody-jones-vs-vander-decken-ix",
+  "canonical_name_key": "event.hody-jones-vs-vander-decken-ix.name",
+  "properties": {
+    "event_subtype": {
+      "value": "battle"
+    },
+    "name": [
+      {
+        "value_key": "event.hody-jones-vs-vander-decken-ix.name",
+        "since": "manga-chapter:639"
+      }
+    ],
+    "last_source": {
+      "value": "manga-chapter:639"
+    }
+  },
+  "relations": [
+    {
+      "type": "occurs-during-arc",
+      "target": "arc:fish-man-island"
+    },
+    {
+      "type": "participant",
+      "target": "character:hody-jones",
+      "qualifiers": {
+        "role": "combatant",
+        "outcome": "victorious"
+      }
+    },
+    {
+      "type": "participant",
+      "target": "character:vander-decken",
+      "qualifiers": {
+        "role": "combatant",
+        "outcome": "defeated"
+      }
+    }
+  ]
+}

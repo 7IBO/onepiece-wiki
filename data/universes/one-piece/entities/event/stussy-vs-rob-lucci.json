@@ -1,0 +1,43 @@
+{
+  "id": "event:stussy-vs-rob-lucci",
+  "type": "event",
+  "schema_version": 1,
+  "slug": "stussy-vs-rob-lucci",
+  "canonical_name_key": "event.stussy-vs-rob-lucci.name",
+  "properties": {
+    "event_subtype": {
+      "value": "battle"
+    },
+    "name": [
+      {
+        "value_key": "event.stussy-vs-rob-lucci.name",
+        "since": "manga-chapter:1073"
+      }
+    ],
+    "last_source": {
+      "value": "manga-chapter:1073"
+    }
+  },
+  "relations": [
+    {
+      "type": "occurs-during-arc",
+      "target": "arc:egghead"
+    },
+    {
+      "type": "participant",
+      "target": "character:stussy",
+      "qualifiers": {
+        "role": "combatant",
+        "outcome": "victorious"
+      }
+    },
+    {
+      "type": "participant",
+      "target": "character:rob-lucci",
+      "qualifiers": {
+        "role": "combatant",
+        "outcome": "defeated"
+      }
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "id": "event:cavendish-vs-dellinger",
+  "type": "event",
+  "schema_version": 1,
+  "slug": "cavendish-vs-dellinger",
+  "canonical_name_key": "event.cavendish-vs-dellinger.name",
+  "properties": {
+    "event_subtype": {
+      "value": "battle"
+    },
+    "name": [
+      {
+        "value_key": "event.cavendish-vs-dellinger.name",
+        "since": "manga-chapter:772"
+      }
+    ],
+    "last_source": {
+      "value": "manga-chapter:772"
+    }
+  },
+  "relations": [
+    {
+      "type": "occurs-during-arc",
+      "target": "arc:dressrosa"
+    },
+    {
+      "type": "participant",
+      "target": "character:cavendish",
+      "qualifiers": {
+        "role": "combatant",
+        "outcome": "victorious"
+      }
+    },
+    {
+      "type": "participant",
+      "target": "character:dellinger",
+      "qualifiers": {
+        "role": "combatant",
+        "outcome": "defeated"
+      }
+    }
+  ]
+}

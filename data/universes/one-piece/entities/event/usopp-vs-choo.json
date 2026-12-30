@@ -1,0 +1,43 @@
+{
+  "id": "event:usopp-vs-choo",
+  "type": "event",
+  "schema_version": 1,
+  "slug": "usopp-vs-choo",
+  "canonical_name_key": "event.usopp-vs-choo.name",
+  "properties": {
+    "event_subtype": {
+      "value": "battle"
+    },
+    "name": [
+      {
+        "value_key": "event.usopp-vs-choo.name",
+        "since": "manga-chapter:88"
+      }
+    ],
+    "last_source": {
+      "value": "manga-chapter:88"
+    }
+  },
+  "relations": [
+    {
+      "type": "occurs-during-arc",
+      "target": "arc:arlong-park"
+    },
+    {
+      "type": "participant",
+      "target": "character:usopp",
+      "qualifiers": {
+        "role": "combatant",
+        "outcome": "victorious"
+      }
+    },
+    {
+      "type": "participant",
+      "target": "character:choo",
+      "qualifiers": {
+        "role": "combatant",
+        "outcome": "defeated"
+      }
+    }
+  ]
+}

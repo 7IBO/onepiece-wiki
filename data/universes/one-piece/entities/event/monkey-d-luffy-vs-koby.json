@@ -1,0 +1,43 @@
+{
+  "id": "event:monkey-d-luffy-vs-koby",
+  "type": "event",
+  "schema_version": 1,
+  "slug": "monkey-d-luffy-vs-koby",
+  "canonical_name_key": "event.monkey-d-luffy-vs-koby.name",
+  "properties": {
+    "event_subtype": {
+      "value": "battle"
+    },
+    "name": [
+      {
+        "value_key": "event.monkey-d-luffy-vs-koby.name",
+        "since": "manga-chapter:569"
+      }
+    ],
+    "last_source": {
+      "value": "manga-chapter:569"
+    }
+  },
+  "relations": [
+    {
+      "type": "occurs-during-arc",
+      "target": "arc:marineford"
+    },
+    {
+      "type": "participant",
+      "target": "character:monkey-d-luffy",
+      "qualifiers": {
+        "role": "combatant",
+        "outcome": "victorious"
+      }
+    },
+    {
+      "type": "participant",
+      "target": "character:koby",
+      "qualifiers": {
+        "role": "combatant",
+        "outcome": "defeated"
+      }
+    }
+  ]
+}

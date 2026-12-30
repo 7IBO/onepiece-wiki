@@ -1,0 +1,43 @@
+{
+  "id": "event:tony-tony-chopper-vs-gedatsu",
+  "type": "event",
+  "schema_version": 1,
+  "slug": "tony-tony-chopper-vs-gedatsu",
+  "canonical_name_key": "event.tony-tony-chopper-vs-gedatsu.name",
+  "properties": {
+    "event_subtype": {
+      "value": "battle"
+    },
+    "name": [
+      {
+        "value_key": "event.tony-tony-chopper-vs-gedatsu.name",
+        "since": "manga-chapter:262"
+      }
+    ],
+    "last_source": {
+      "value": "manga-chapter:262"
+    }
+  },
+  "relations": [
+    {
+      "type": "occurs-during-arc",
+      "target": "arc:skypiea"
+    },
+    {
+      "type": "participant",
+      "target": "character:tony-tony-chopper",
+      "qualifiers": {
+        "role": "combatant",
+        "outcome": "victorious"
+      }
+    },
+    {
+      "type": "participant",
+      "target": "character:gedatsu",
+      "qualifiers": {
+        "role": "combatant",
+        "outcome": "defeated"
+      }
+    }
+  ]
+}

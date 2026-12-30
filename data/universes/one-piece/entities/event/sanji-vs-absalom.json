@@ -1,0 +1,43 @@
+{
+  "id": "event:sanji-vs-absalom",
+  "type": "event",
+  "schema_version": 1,
+  "slug": "sanji-vs-absalom",
+  "canonical_name_key": "event.sanji-vs-absalom.name",
+  "properties": {
+    "event_subtype": {
+      "value": "battle"
+    },
+    "name": [
+      {
+        "value_key": "event.sanji-vs-absalom.name",
+        "since": "manga-chapter:464"
+      }
+    ],
+    "last_source": {
+      "value": "manga-chapter:464"
+    }
+  },
+  "relations": [
+    {
+      "type": "occurs-during-arc",
+      "target": "arc:thriller-bark"
+    },
+    {
+      "type": "participant",
+      "target": "character:sanji",
+      "qualifiers": {
+        "role": "combatant",
+        "outcome": "victorious"
+      }
+    },
+    {
+      "type": "participant",
+      "target": "character:absalom",
+      "qualifiers": {
+        "role": "combatant",
+        "outcome": "defeated"
+      }
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "id": "event:brook-vs-tararan",
+  "type": "event",
+  "schema_version": 1,
+  "slug": "brook-vs-tararan",
+  "canonical_name_key": "event.brook-vs-tararan.name",
+  "properties": {
+    "event_subtype": {
+      "value": "battle"
+    },
+    "name": [
+      {
+        "value_key": "event.brook-vs-tararan.name",
+        "since": "manga-chapter:454"
+      }
+    ],
+    "last_source": {
+      "value": "manga-chapter:454"
+    }
+  },
+  "relations": [
+    {
+      "type": "occurs-during-arc",
+      "target": "arc:thriller-bark"
+    },
+    {
+      "type": "participant",
+      "target": "character:brook",
+      "qualifiers": {
+        "role": "combatant",
+        "outcome": "victorious"
+      }
+    },
+    {
+      "type": "participant",
+      "target": "character:tararan",
+      "qualifiers": {
+        "role": "combatant",
+        "outcome": "defeated"
+      }
+    }
+  ]
+}

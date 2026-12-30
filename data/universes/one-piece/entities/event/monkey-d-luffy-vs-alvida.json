@@ -1,0 +1,43 @@
+{
+  "id": "event:monkey-d-luffy-vs-alvida",
+  "type": "event",
+  "schema_version": 1,
+  "slug": "monkey-d-luffy-vs-alvida",
+  "canonical_name_key": "event.monkey-d-luffy-vs-alvida.name",
+  "properties": {
+    "event_subtype": {
+      "value": "battle"
+    },
+    "name": [
+      {
+        "value_key": "event.monkey-d-luffy-vs-alvida.name",
+        "since": "manga-chapter:2"
+      }
+    ],
+    "last_source": {
+      "value": "manga-chapter:2"
+    }
+  },
+  "relations": [
+    {
+      "type": "occurs-during-arc",
+      "target": "arc:romance-dawn"
+    },
+    {
+      "type": "participant",
+      "target": "character:monkey-d-luffy",
+      "qualifiers": {
+        "role": "combatant",
+        "outcome": "victorious"
+      }
+    },
+    {
+      "type": "participant",
+      "target": "character:alvida",
+      "qualifiers": {
+        "role": "combatant",
+        "outcome": "defeated"
+      }
+    }
+  ]
+}

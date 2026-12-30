@@ -1,0 +1,43 @@
+{
+  "id": "event:usopp-vs-sugar",
+  "type": "event",
+  "schema_version": 1,
+  "slug": "usopp-vs-sugar",
+  "canonical_name_key": "event.usopp-vs-sugar.name",
+  "properties": {
+    "event_subtype": {
+      "value": "battle"
+    },
+    "name": [
+      {
+        "value_key": "event.usopp-vs-sugar.name",
+        "since": "manga-chapter:758"
+      }
+    ],
+    "last_source": {
+      "value": "manga-chapter:758"
+    }
+  },
+  "relations": [
+    {
+      "type": "occurs-during-arc",
+      "target": "arc:dressrosa"
+    },
+    {
+      "type": "participant",
+      "target": "character:usopp",
+      "qualifiers": {
+        "role": "combatant",
+        "outcome": "victorious"
+      }
+    },
+    {
+      "type": "participant",
+      "target": "character:sugar",
+      "qualifiers": {
+        "role": "combatant",
+        "outcome": "defeated"
+      }
+    }
+  ]
+}

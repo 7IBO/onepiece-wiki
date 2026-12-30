@@ -1,0 +1,43 @@
+{
+  "id": "event:brook-vs-giolla",
+  "type": "event",
+  "schema_version": 1,
+  "slug": "brook-vs-giolla",
+  "canonical_name_key": "event.brook-vs-giolla.name",
+  "properties": {
+    "event_subtype": {
+      "value": "battle"
+    },
+    "name": [
+      {
+        "value_key": "event.brook-vs-giolla.name",
+        "since": "manga-chapter:722"
+      }
+    ],
+    "last_source": {
+      "value": "manga-chapter:722"
+    }
+  },
+  "relations": [
+    {
+      "type": "occurs-during-arc",
+      "target": "arc:dressrosa"
+    },
+    {
+      "type": "participant",
+      "target": "character:brook",
+      "qualifiers": {
+        "role": "combatant",
+        "outcome": "victorious"
+      }
+    },
+    {
+      "type": "participant",
+      "target": "character:giolla",
+      "qualifiers": {
+        "role": "combatant",
+        "outcome": "defeated"
+      }
+    }
+  ]
+}

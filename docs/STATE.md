@@ -15,7 +15,15 @@ this file is the current status + the open threads.
 > consciemment, pas à les interdire. Casser + migrer le corpus d'un
 > coup est le mode normal.
 
-**Last updated**: 2026-12-30 (films et mini-aventures)
+**Last updated**: 2026-12-30 (grands combats)
+
+## 2026-12-30 : grands combats
+
+- 144 combats décidés ont leur page, un évènement de sous-type `battle` avec ses
+  combattants et leur issue (ADR-159). Elle s'ouvre au chapitre qui tranche le
+  combat, titre et issue ensemble.
+- Laissés de côté : combats interrompus, mêlées du Colisée, batailles de groupe
+  (Marineford n'a encore que deux participants), et ce que seul l'anime montre.
 
 ## 2026-12-30 : mini-aventures de couverture et films
 

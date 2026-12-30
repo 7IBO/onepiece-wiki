@@ -1,0 +1,43 @@
+{
+  "id": "event:scopper-gaban-vs-shepherd-sommers",
+  "type": "event",
+  "schema_version": 1,
+  "slug": "scopper-gaban-vs-shepherd-sommers",
+  "canonical_name_key": "event.scopper-gaban-vs-shepherd-sommers.name",
+  "properties": {
+    "event_subtype": {
+      "value": "battle"
+    },
+    "name": [
+      {
+        "value_key": "event.scopper-gaban-vs-shepherd-sommers.name",
+        "since": "manga-chapter:1149"
+      }
+    ],
+    "last_source": {
+      "value": "manga-chapter:1149"
+    }
+  },
+  "relations": [
+    {
+      "type": "occurs-during-arc",
+      "target": "arc:elbaph"
+    },
+    {
+      "type": "participant",
+      "target": "character:scopper-gaban",
+      "qualifiers": {
+        "role": "combatant",
+        "outcome": "victorious"
+      }
+    },
+    {
+      "type": "participant",
+      "target": "character:shepherd-sommers",
+      "qualifiers": {
+        "role": "combatant",
+        "outcome": "defeated"
+      }
+    }
+  ]
+}

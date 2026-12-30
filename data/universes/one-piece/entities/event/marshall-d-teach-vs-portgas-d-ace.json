@@ -1,0 +1,43 @@
+{
+  "id": "event:marshall-d-teach-vs-portgas-d-ace",
+  "type": "event",
+  "schema_version": 1,
+  "slug": "marshall-d-teach-vs-portgas-d-ace",
+  "canonical_name_key": "event.marshall-d-teach-vs-portgas-d-ace.name",
+  "properties": {
+    "event_subtype": {
+      "value": "battle"
+    },
+    "name": [
+      {
+        "value_key": "event.marshall-d-teach-vs-portgas-d-ace.name",
+        "since": "manga-chapter:486"
+      }
+    ],
+    "last_source": {
+      "value": "manga-chapter:441"
+    }
+  },
+  "relations": [
+    {
+      "type": "occurs-during-arc",
+      "target": "arc:post-enies-lobby"
+    },
+    {
+      "type": "participant",
+      "target": "character:blackbeard",
+      "qualifiers": {
+        "role": "combatant",
+        "outcome": "victorious"
+      }
+    },
+    {
+      "type": "participant",
+      "target": "character:portgas-d-ace",
+      "qualifiers": {
+        "role": "combatant",
+        "outcome": "defeated"
+      }
+    }
+  ]
+}

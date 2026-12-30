@@ -1,0 +1,43 @@
+{
+  "id": "event:usopp-vs-perona",
+  "type": "event",
+  "schema_version": 1,
+  "slug": "usopp-vs-perona",
+  "canonical_name_key": "event.usopp-vs-perona.name",
+  "properties": {
+    "event_subtype": {
+      "value": "battle"
+    },
+    "name": [
+      {
+        "value_key": "event.usopp-vs-perona.name",
+        "since": "manga-chapter:466"
+      }
+    ],
+    "last_source": {
+      "value": "manga-chapter:466"
+    }
+  },
+  "relations": [
+    {
+      "type": "occurs-during-arc",
+      "target": "arc:thriller-bark"
+    },
+    {
+      "type": "participant",
+      "target": "character:usopp",
+      "qualifiers": {
+        "role": "combatant",
+        "outcome": "victorious"
+      }
+    },
+    {
+      "type": "participant",
+      "target": "character:perona",
+      "qualifiers": {
+        "role": "combatant",
+        "outcome": "defeated"
+      }
+    }
+  ]
+}

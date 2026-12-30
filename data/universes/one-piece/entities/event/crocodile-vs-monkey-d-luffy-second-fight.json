@@ -1,0 +1,43 @@
+{
+  "id": "event:crocodile-vs-monkey-d-luffy-second-fight",
+  "type": "event",
+  "schema_version": 1,
+  "slug": "crocodile-vs-monkey-d-luffy-second-fight",
+  "canonical_name_key": "event.crocodile-vs-monkey-d-luffy-second-fight.name",
+  "properties": {
+    "event_subtype": {
+      "value": "battle"
+    },
+    "name": [
+      {
+        "value_key": "event.crocodile-vs-monkey-d-luffy-second-fight.name",
+        "since": "manga-chapter:201"
+      }
+    ],
+    "last_source": {
+      "value": "manga-chapter:201"
+    }
+  },
+  "relations": [
+    {
+      "type": "occurs-during-arc",
+      "target": "arc:arabasta"
+    },
+    {
+      "type": "participant",
+      "target": "character:crocodile",
+      "qualifiers": {
+        "role": "combatant",
+        "outcome": "victorious"
+      }
+    },
+    {
+      "type": "participant",
+      "target": "character:monkey-d-luffy",
+      "qualifiers": {
+        "role": "combatant",
+        "outcome": "defeated"
+      }
+    }
+  ]
+}
