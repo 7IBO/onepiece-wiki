@@ -51,6 +51,13 @@
       "qualifiers": {
         "role": "primary_portrait"
       }
+    },
+    {
+      "type": "belongs-to-race",
+      "target": "race:dwarf",
+      "qualifiers": {
+        "since": "manga-chapter:717"
+      }
     }
   ]
 }

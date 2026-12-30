@@ -49,6 +49,13 @@
         "relation_kind": "spouse",
         "since": "manga-chapter:292"
       }
+    },
+    {
+      "type": "belongs-to-race",
+      "target": "race:shandia",
+      "qualifiers": {
+        "since": "manga-chapter:287"
+      }
     }
   ]
 }

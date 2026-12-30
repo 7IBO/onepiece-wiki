@@ -137,6 +137,14 @@
       "qualifiers": {
         "since": "manga-chapter:1095"
       }
+    },
+    {
+      "type": "belongs-to-race",
+      "target": "race:buccaneer",
+      "qualifiers": {
+        "descent": "mixed",
+        "since": "manga-chapter:1095"
+      }
     }
   ]
 }

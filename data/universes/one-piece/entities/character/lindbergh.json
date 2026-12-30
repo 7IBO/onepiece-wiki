@@ -62,6 +62,13 @@
       "qualifiers": {
         "role": "primary_portrait"
       }
+    },
+    {
+      "type": "belongs-to-race",
+      "target": "race:mink",
+      "qualifiers": {
+        "since": "manga-chapter:1024"
+      }
     }
   ]
 }

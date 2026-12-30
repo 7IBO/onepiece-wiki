@@ -1,0 +1,16 @@
+{
+  "$schema": "../../../packages/schema-engine/meta-schemas/qualifier-type.schema.json",
+  "id": "descent",
+  "schema_version": 1,
+  "kind": "common",
+  "value_type": "string",
+  "order": 42,
+  "labels": {
+    "en": "Descent",
+    "fr": "Ascendance"
+  },
+  "descriptions": {
+    "en": "Whether the parents of a character are both of that race.",
+    "fr": "Dit si les deux parents du personnage sont de cette race."
+  }
+}

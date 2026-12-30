@@ -41,6 +41,13 @@
         "until": "manga-chapter:866",
         "loyalty_status": "former_member"
       }
+    },
+    {
+      "type": "belongs-to-race",
+      "target": "race:giant",
+      "qualifiers": {
+        "since": "manga-chapter:866"
+      }
     }
   ]
 }

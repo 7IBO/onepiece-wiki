@@ -1,0 +1,16 @@
+{
+  "id": "race:merfolk",
+  "type": "race",
+  "schema_version": 1,
+  "slug": "merfolk",
+  "canonical_name_key": "race.merfolk.name",
+  "properties": {
+    "name": [
+      {
+        "value_key": "race.merfolk.name",
+        "since": "manga-chapter:195"
+      }
+    ]
+  },
+  "relations": []
+}

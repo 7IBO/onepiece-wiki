@@ -90,6 +90,13 @@
         "since": "manga-chapter:440",
         "until": "manga-chapter:440"
       }
+    },
+    {
+      "type": "belongs-to-race",
+      "target": "race:giant",
+      "qualifiers": {
+        "since": "manga-chapter:116"
+      }
     }
   ]
 }

@@ -1,0 +1,13 @@
+{
+  "$schema": "../../../packages/schema-engine/meta-schemas/vocabulary.schema.json",
+  "id": "race-descents",
+  "schema_version": 1,
+  "values": {
+    "mixed": {
+      "labels": {
+        "en": "Mixed blood",
+        "fr": "Sang mêlé"
+      }
+    }
+  }
+}

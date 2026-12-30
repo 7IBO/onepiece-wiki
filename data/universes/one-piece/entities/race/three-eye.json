@@ -1,0 +1,16 @@
+{
+  "id": "race:three-eye",
+  "type": "race",
+  "schema_version": 1,
+  "slug": "three-eye",
+  "canonical_name_key": "race.three-eye.name",
+  "properties": {
+    "name": [
+      {
+        "value_key": "race.three-eye.name",
+        "since": "manga-chapter:853"
+      }
+    ]
+  },
+  "relations": []
+}

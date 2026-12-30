@@ -1093,7 +1093,8 @@ creating a schema file; no code changes.
 - `technique`
 - `weapon`
 - `ship`
-- `race`
+- `race` (a people; a member's link says its chapter, and `descent: mixed`
+  when the parents are not both of it, ADR-156)
 - `manga-chapter`
 - `anime-episode`
 - `film`

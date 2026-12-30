@@ -36,6 +36,13 @@
       "qualifiers": {
         "since": "manga-chapter:814"
       }
+    },
+    {
+      "type": "belongs-to-race",
+      "target": "race:mink",
+      "qualifiers": {
+        "since": "manga-chapter:814"
+      }
     }
   ]
 }

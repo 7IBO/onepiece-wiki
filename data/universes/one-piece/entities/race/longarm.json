@@ -1,0 +1,16 @@
+{
+  "id": "race:longarm",
+  "type": "race",
+  "schema_version": 1,
+  "slug": "longarm",
+  "canonical_name_key": "race.longarm.name",
+  "properties": {
+    "name": [
+      {
+        "value_key": "race.longarm.name",
+        "since": "manga-chapter:498"
+      }
+    ]
+  },
+  "relations": []
+}

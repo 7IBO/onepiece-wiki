@@ -25,5 +25,13 @@
       "value": "female"
     }
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "belongs-to-race",
+      "target": "race:fish-man",
+      "qualifiers": {
+        "since": "manga-chapter:203"
+      }
+    }
+  ]
 }

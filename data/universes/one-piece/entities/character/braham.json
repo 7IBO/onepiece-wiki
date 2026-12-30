@@ -73,6 +73,13 @@
       "qualifiers": {
         "since": "manga-chapter:1024"
       }
+    },
+    {
+      "type": "belongs-to-race",
+      "target": "race:shandia",
+      "qualifiers": {
+        "since": "manga-chapter:249"
+      }
     }
   ]
 }

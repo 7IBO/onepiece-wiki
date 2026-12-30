@@ -22,5 +22,13 @@
       "value": "male"
     }
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "belongs-to-race",
+      "target": "race:dwarf",
+      "qualifiers": {
+        "since": "manga-chapter:755"
+      }
+    }
+  ]
 }

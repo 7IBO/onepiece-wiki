@@ -97,6 +97,14 @@
       "qualifiers": {
         "since": "manga-chapter:1024"
       }
+    },
+    {
+      "type": "belongs-to-race",
+      "target": "race:longleg",
+      "qualifiers": {
+        "descent": "mixed",
+        "since": "manga-chapter:869"
+      }
     }
   ]
 }

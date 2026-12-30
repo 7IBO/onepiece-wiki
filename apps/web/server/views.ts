@@ -1659,9 +1659,11 @@ function buildFacets(
   if (candidate.size > 0) {
     for (const row of rows) {
       const seen = new Map<string, string>();
+      // With no position, a link told after the first sight would give the story away.
+      const sight = sightOf(row.id, cursor) ?? cursor;
       for (const edge of db.listRelationsFrom(row.id)) {
         if (!candidate.has(edge.relation_type)) continue;
-        if (!isEdgeVisible(edge, cursor)) continue;
+        if (!isEdgeVisible(edge, sight)) continue;
         const already = seen.get(edge.relation_type);
         // Deux conteneurs pour une entite : ce n'est plus un
         // conteneur, c'est une appartenance multiple, et un filtre a

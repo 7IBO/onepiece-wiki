@@ -97,6 +97,13 @@
       "qualifiers": {
         "since": "manga-chapter:1024"
       }
+    },
+    {
+      "type": "belongs-to-race",
+      "target": "race:lunarian",
+      "qualifiers": {
+        "since": "manga-chapter:1023"
+      }
     }
   ]
 }

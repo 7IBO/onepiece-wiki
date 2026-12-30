@@ -97,6 +97,14 @@
       "qualifiers": {
         "since": "manga-chapter:827"
       }
+    },
+    {
+      "type": "belongs-to-race",
+      "target": "race:three-eye",
+      "qualifiers": {
+        "descent": "mixed",
+        "since": "manga-chapter:853"
+      }
     }
   ]
 }

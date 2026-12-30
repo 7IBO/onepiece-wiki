@@ -76,6 +76,13 @@
       "qualifiers": {
         "since": "manga-chapter:1024"
       }
+    },
+    {
+      "type": "belongs-to-race",
+      "target": "race:skypiean",
+      "qualifiers": {
+        "since": "manga-chapter:255"
+      }
     }
   ]
 }

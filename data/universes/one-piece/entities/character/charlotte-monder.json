@@ -72,6 +72,14 @@
         "relation_kind": "mother",
         "since": "manga-chapter:854"
       }
+    },
+    {
+      "type": "belongs-to-race",
+      "target": "race:snakeneck",
+      "qualifiers": {
+        "descent": "mixed",
+        "since": "manga-chapter:1024"
+      }
     }
   ]
 }

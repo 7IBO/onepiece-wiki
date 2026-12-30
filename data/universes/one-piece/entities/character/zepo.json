@@ -47,6 +47,13 @@
         "relation_kind": "brother",
         "since": "manga-chapter:870"
       }
+    },
+    {
+      "type": "belongs-to-race",
+      "target": "race:mink",
+      "qualifiers": {
+        "since": "manga-chapter:850"
+      }
     }
   ]
 }

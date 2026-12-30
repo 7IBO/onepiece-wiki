@@ -74,6 +74,14 @@
       "qualifiers": {
         "since": "manga-chapter:1024"
       }
+    },
+    {
+      "type": "belongs-to-race",
+      "target": "race:merfolk",
+      "qualifiers": {
+        "descent": "mixed",
+        "since": "manga-chapter:1024"
+      }
     }
   ]
 }

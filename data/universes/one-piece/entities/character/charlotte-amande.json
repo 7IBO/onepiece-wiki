@@ -87,6 +87,14 @@
       "qualifiers": {
         "since": "manga-chapter:877"
       }
+    },
+    {
+      "type": "belongs-to-race",
+      "target": "race:snakeneck",
+      "qualifiers": {
+        "descent": "mixed",
+        "since": "manga-chapter:869"
+      }
     }
   ]
 }

@@ -1,0 +1,16 @@
+{
+  "id": "race:skypiean",
+  "type": "race",
+  "schema_version": 1,
+  "slug": "skypiean",
+  "canonical_name_key": "race.skypiean.name",
+  "properties": {
+    "name": [
+      {
+        "value_key": "race.skypiean.name",
+        "since": "manga-chapter:255"
+      }
+    ]
+  },
+  "relations": []
+}

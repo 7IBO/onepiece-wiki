@@ -86,6 +86,13 @@
         "relation_kind": "partner",
         "since": "manga-chapter:1153"
       }
+    },
+    {
+      "type": "belongs-to-race",
+      "target": "race:giant",
+      "qualifiers": {
+        "since": "manga-chapter:1137"
+      }
     }
   ]
 }

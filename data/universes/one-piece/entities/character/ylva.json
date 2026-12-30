@@ -35,6 +35,13 @@
       "qualifiers": {
         "since": "manga-chapter:1142"
       }
+    },
+    {
+      "type": "belongs-to-race",
+      "target": "race:giant",
+      "qualifiers": {
+        "since": "manga-chapter:1142"
+      }
     }
   ]
 }

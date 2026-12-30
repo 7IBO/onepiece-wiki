@@ -28,8 +28,8 @@ test.skipIf(!existsSync(DB_PATH))(
   },
 );
 
-// Without a chapter, an origin would show to every reader (ADR-155).
-test('every origin of a character says its chapter', async () => {
+// Without a chapter, an origin or a race would show to every reader (ADR-155, ADR-156).
+test('every origin and race of a character says its chapter', async () => {
   const root = resolve(
     import.meta.dirname,
     '../../../../data/universes/one-piece/entities/character',
@@ -38,7 +38,8 @@ test('every origin of a character says its chapter', async () => {
   for await (const file of new Bun.Glob('*.json').scan(root)) {
     const { relations } = await Bun.file(resolve(root, file)).json();
     for (const link of relations ?? []) {
-      if (link.type === 'originates-from' && !link.qualifiers?.since) undated.push(file);
+      if (!['originates-from', 'belongs-to-race'].includes(link.type)) continue;
+      if (!link.qualifiers?.since) undated.push(file);
     }
   }
   expect(undated).toEqual([]);
@@ -67,3 +68,17 @@ test.skipIf(!existsSync(DB_PATH)).each([
   }
   expect((await at(chapter)).name).toContain(hidden);
 });
+
+test.skipIf(!existsSync(DB_PATH))(
+  'with no position, a filter does not tell a race revealed later',
+  async () => {
+    const { buildTypeListView } = await import('../views.ts');
+    const raceOf = async (slug: string, manga: number | null): Promise<string | undefined> => {
+      const view = await buildTypeListView('character', 'en', { manga, anime: null });
+      return view?.items.find((i) => i.slug === slug)?.facets['belongs-to-race'];
+    };
+    expect(await raceOf('kokoro', null)).toBeUndefined();
+    expect(await raceOf('arlong', null)).toBe('race:fish-man');
+    expect(await raceOf('kokoro', 424)).toBe('race:merfolk');
+  },
+);
