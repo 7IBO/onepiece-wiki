@@ -9,12 +9,12 @@
       {
         "value_key": "weapon.eisen-whip.name.common",
         "name_type": "common",
-        "since": "manga-chapter:252"
+        "since": "manga-chapter:440"
       },
       {
         "value_key": "weapon.eisen-whip.name.literal-meaning",
         "name_type": "literal_meaning",
-        "since": "manga-chapter:252"
+        "since": "manga-chapter:440"
       }
     ],
     "weapon_type": {

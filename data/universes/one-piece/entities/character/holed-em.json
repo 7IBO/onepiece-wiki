@@ -46,6 +46,13 @@
       }
     },
     {
+      "type": "wields-weapon",
+      "target": "weapon:karakuri-sword",
+      "qualifiers": {
+        "since": "manga-chapter:917"
+      }
+    },
+    {
       "type": "depicted-by",
       "target": "image:portrait-holed-em",
       "qualifiers": {

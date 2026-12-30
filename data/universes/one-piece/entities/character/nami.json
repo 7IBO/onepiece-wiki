@@ -60,6 +60,29 @@
       }
     },
     {
+      "type": "wields-weapon",
+      "target": "weapon:clima-tact",
+      "qualifiers": {
+        "since": "manga-chapter:190",
+        "until": "manga-chapter:368"
+      }
+    },
+    {
+      "type": "wields-weapon",
+      "target": "weapon:perfect-clima-tact",
+      "qualifiers": {
+        "since": "manga-chapter:368",
+        "until": "manga-chapter:598"
+      }
+    },
+    {
+      "type": "wields-weapon",
+      "target": "weapon:sorcery-clima-tact",
+      "qualifiers": {
+        "since": "manga-chapter:636"
+      }
+    },
+    {
       "type": "depicted-by",
       "target": "image:portrait-nami",
       "qualifiers": {

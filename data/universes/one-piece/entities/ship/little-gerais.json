@@ -9,12 +9,20 @@
       {
         "value_key": "ship.little-gerais.name.common",
         "name_type": "common",
-        "since": "manga-chapter:551"
+        "since": "manga-chapter:1024"
       }
     ],
     "ship_type": {
       "value": "unknown"
     }
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "crewed-by",
+      "target": "crew:little-pirates",
+      "qualifiers": {
+        "since": "manga-chapter:1024"
+      }
+    }
+  ]
 }

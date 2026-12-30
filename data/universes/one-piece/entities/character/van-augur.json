@@ -60,6 +60,13 @@
       }
     },
     {
+      "type": "wields-weapon",
+      "target": "weapon:senriku",
+      "qualifiers": {
+        "since": "manga-chapter:440"
+      }
+    },
+    {
       "type": "depicted-by",
       "target": "image:portrait-van-augur",
       "qualifiers": {

@@ -9,12 +9,12 @@
       {
         "value_key": "weapon.kirisame.name.common",
         "name_type": "common",
-        "since": "manga-chapter:637"
+        "since": "manga-chapter:638"
       },
       {
         "value_key": "weapon.kirisame.name.literal-meaning",
         "name_type": "literal_meaning",
-        "since": "manga-chapter:637"
+        "since": "manga-chapter:638"
       }
     ],
     "weapon_type": {

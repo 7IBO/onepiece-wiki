@@ -57,6 +57,13 @@
       }
     },
     {
+      "type": "member-of",
+      "target": "crew:kuja-pirates",
+      "qualifiers": {
+        "since": "manga-chapter:517"
+      }
+    },
+    {
       "type": "depicted-by",
       "target": "image:portrait-boa-sandersonia",
       "qualifiers": {

@@ -55,6 +55,13 @@
       }
     },
     {
+      "type": "wields-weapon",
+      "target": "weapon:punishers",
+      "qualifiers": {
+        "since": "manga-chapter:1001"
+      }
+    },
+    {
       "type": "depicted-by",
       "target": "image:portrait-killer",
       "qualifiers": {

@@ -9,12 +9,12 @@
       {
         "value_key": "weapon.ginga-pachinko.name.common",
         "name_type": "common",
-        "since": "manga-chapter:27"
+        "since": "manga-chapter:440"
       },
       {
         "value_key": "weapon.ginga-pachinko.name.literal-meaning",
         "name_type": "literal_meaning",
-        "since": "manga-chapter:27"
+        "since": "manga-chapter:440"
       }
     ],
     "weapon_type": {

@@ -39,6 +39,14 @@
   },
   "relations": [
     {
+      "type": "wields-weapon",
+      "target": "weapon:kirisame",
+      "qualifiers": {
+        "since": "manga-chapter:638",
+        "until": "manga-chapter:641"
+      }
+    },
+    {
       "type": "depicted-by",
       "target": "image:portrait-hody-jones",
       "qualifiers": {

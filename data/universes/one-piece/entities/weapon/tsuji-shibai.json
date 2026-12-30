@@ -9,12 +9,12 @@
       {
         "value_key": "weapon.tsuji-shibai.name.common",
         "name_type": "common",
-        "since": "manga-chapter:754"
+        "since": "manga-chapter:1024"
       },
       {
         "value_key": "weapon.tsuji-shibai.name.literal-meaning",
         "name_type": "literal_meaning",
-        "since": "manga-chapter:754"
+        "since": "manga-chapter:1024"
       }
     ],
     "weapon_type": {

@@ -1,0 +1,20 @@
+{
+  "id": "ship:puffing-tom",
+  "type": "ship",
+  "schema_version": 1,
+  "slug": "puffing-tom",
+  "canonical_name_key": "ship.puffing-tom.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "ship.puffing-tom.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:322"
+      }
+    ],
+    "ship_type": {
+      "value": "unknown"
+    }
+  },
+  "relations": []
+}

@@ -33,6 +33,13 @@
   },
   "relations": [
     {
+      "type": "wields-weapon",
+      "target": "weapon:kessui",
+      "qualifiers": {
+        "since": "manga-chapter:541"
+      }
+    },
+    {
       "type": "depicted-by",
       "target": "image:portrait-hannyabal",
       "qualifiers": {

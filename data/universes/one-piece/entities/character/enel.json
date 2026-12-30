@@ -46,6 +46,13 @@
       }
     },
     {
+      "type": "wields-weapon",
+      "target": "weapon:nonosama-bo",
+      "qualifiers": {
+        "since": "manga-chapter:440"
+      }
+    },
+    {
       "type": "depicted-by",
       "target": "image:portrait-enel",
       "qualifiers": {

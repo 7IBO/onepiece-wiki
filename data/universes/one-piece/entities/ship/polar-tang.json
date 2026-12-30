@@ -9,12 +9,21 @@
       {
         "value_key": "ship.polar-tang.name.common",
         "name_type": "common",
-        "since": "manga-chapter:578"
+        "since": "manga-chapter:827"
       }
     ],
     "ship_type": {
       "value": "unknown"
     }
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "crewed-by",
+      "target": "crew:heart-pirates",
+      "qualifiers": {
+        "since": "manga-chapter:827",
+        "until": "manga-chapter:1081"
+      }
+    }
+  ]
 }

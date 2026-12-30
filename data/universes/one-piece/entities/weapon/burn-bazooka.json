@@ -9,12 +9,12 @@
       {
         "value_key": "weapon.burn-bazooka.name.common",
         "name_type": "common",
-        "since": "manga-chapter:237"
+        "since": "manga-chapter:260"
       },
       {
         "value_key": "weapon.burn-bazooka.name.literal-meaning",
         "name_type": "literal_meaning",
-        "since": "manga-chapter:237"
+        "since": "manga-chapter:260"
       }
     ],
     "weapon_type": {

@@ -29,6 +29,13 @@
       "qualifiers": {
         "since": "manga-chapter:305"
       }
+    },
+    {
+      "type": "wields-weapon",
+      "target": "weapon:cutie-baton",
+      "qualifiers": {
+        "since": "manga-chapter:308"
+      }
     }
   ]
 }

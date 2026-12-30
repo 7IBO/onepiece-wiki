@@ -9,12 +9,20 @@
       {
         "value_key": "ship.liberal-hind.name.common",
         "name_type": "common",
-        "since": "manga-chapter:581"
+        "since": "manga-chapter:1024"
       }
     ],
     "ship_type": {
       "value": "unknown"
     }
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "crewed-by",
+      "target": "crew:drake-pirates",
+      "qualifiers": {
+        "since": "manga-chapter:1024"
+      }
+    }
+  ]
 }

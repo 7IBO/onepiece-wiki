@@ -45,6 +45,13 @@
   },
   "relations": [
     {
+      "type": "wields-weapon",
+      "target": "weapon:kiribachi",
+      "qualifiers": {
+        "since": "manga-chapter:92"
+      }
+    },
+    {
       "type": "depicted-by",
       "target": "image:portrait-arlong",
       "qualifiers": {

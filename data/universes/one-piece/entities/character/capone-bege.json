@@ -60,6 +60,13 @@
       }
     },
     {
+      "type": "wields-weapon",
+      "target": "weapon:kx-launcher",
+      "qualifiers": {
+        "since": "manga-chapter:859"
+      }
+    },
+    {
       "type": "depicted-by",
       "target": "image:portrait-capone-bege",
       "qualifiers": {

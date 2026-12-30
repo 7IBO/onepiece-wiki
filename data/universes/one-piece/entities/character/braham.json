@@ -40,6 +40,13 @@
       }
     },
     {
+      "type": "wields-weapon",
+      "target": "weapon:flash-gun",
+      "qualifiers": {
+        "since": "manga-chapter:440"
+      }
+    },
+    {
       "type": "depicted-by",
       "target": "image:portrait-braham",
       "qualifiers": {

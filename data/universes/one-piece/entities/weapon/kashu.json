@@ -9,12 +9,12 @@
       {
         "value_key": "weapon.kashu.name.common",
         "name_type": "common",
-        "since": "manga-chapter:128"
+        "since": "manga-chapter:440"
       },
       {
         "value_key": "weapon.kashu.name.literal-meaning",
         "name_type": "literal_meaning",
-        "since": "manga-chapter:128"
+        "since": "manga-chapter:440"
       }
     ],
     "weapon_type": {

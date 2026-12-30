@@ -9,12 +9,12 @@
       {
         "value_key": "weapon.warabide-sword.name.common",
         "name_type": "common",
-        "since": "manga-chapter:498"
+        "since": "manga-chapter:913"
       },
       {
         "value_key": "weapon.warabide-sword.name.literal-meaning",
         "name_type": "literal_meaning",
-        "since": "manga-chapter:498"
+        "since": "manga-chapter:913"
       }
     ],
     "weapon_type": {

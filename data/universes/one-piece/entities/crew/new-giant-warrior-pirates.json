@@ -13,5 +13,13 @@
       }
     ]
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "subordinate-to",
+      "target": "crew:straw-hat-grand-fleet",
+      "qualifiers": {
+        "since": "manga-chapter:800"
+      }
+    }
+  ]
 }

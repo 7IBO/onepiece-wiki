@@ -58,6 +58,43 @@
       "qualifiers": {
         "role": "primary_portrait"
       }
+    },
+    {
+      "type": "wields-weapon",
+      "target": "weapon:enma",
+      "qualifiers": {
+        "since": "manga-chapter:955"
+      }
+    },
+    {
+      "type": "wields-weapon",
+      "target": "weapon:sandai-kitetsu",
+      "qualifiers": {
+        "since": "manga-chapter:97"
+      }
+    },
+    {
+      "type": "wields-weapon",
+      "target": "weapon:shusui",
+      "qualifiers": {
+        "since": "manga-chapter:467",
+        "until": "manga-chapter:954"
+      }
+    },
+    {
+      "type": "wields-weapon",
+      "target": "weapon:wado-ichimonji",
+      "qualifiers": {
+        "since": "manga-chapter:97"
+      }
+    },
+    {
+      "type": "wields-weapon",
+      "target": "weapon:yubashiri",
+      "qualifiers": {
+        "since": "manga-chapter:97",
+        "until": "manga-chapter:426"
+      }
     }
   ]
 }

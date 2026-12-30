@@ -13,8 +13,9 @@ import type { ProgressCursor } from '../../../server/progress';
 import type { EntityChip, EntityView } from '../../../server/views';
 import { formatCount, type Locale, t, tf } from '../../lib/chrome';
 import { buildLinkGraph, GRAPH_MAX, type LinkGraph, neighboursOf } from '../../lib/link-graph';
-import { type PageLinkGroup, pageLinks } from '../../lib/page-links';
+import { type PageLink, type PageLinkGroup, pageLinks } from '../../lib/page-links';
 import { hrefOf } from '../../lib/refs';
+import { Dated } from './Infobox';
 import { Ref } from './Ref';
 import { Row, RowList } from './Rows';
 
@@ -101,6 +102,15 @@ function Between({ graph, locale }: {
   );
 }
 
+/** When the link starts, or that it is over: a lost ship must not read as one still sailed. */
+function LinkDate({ item, locale }: {
+  readonly item: PageLink;
+  readonly locale: Locale;
+}): ReactElement | null {
+  if (item.until !== null) return <Dated locale={locale} keyName='until' chip={item.until} />;
+  return item.since === null ? null : <Ref chip={item.since} locale={locale} />;
+}
+
 function Groups({ groups, locale }: {
   readonly groups: readonly PageLinkGroup[];
   readonly locale: Locale;
@@ -118,7 +128,7 @@ function Groups({ groups, locale }: {
                 name={item.target.name}
                 image={item.image}
                 detail={item.detail}
-                meta={item.since === null ? null : <Ref chip={item.since} locale={locale} />}
+                meta={<LinkDate item={item} locale={locale} />}
               />
             ))}
           </RowList>

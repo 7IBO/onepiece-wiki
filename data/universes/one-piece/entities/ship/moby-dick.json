@@ -9,12 +9,21 @@
       {
         "value_key": "ship.moby-dick.name.common",
         "name_type": "common",
-        "since": "manga-chapter:234"
+        "since": "manga-chapter:440"
       }
     ],
     "ship_type": {
       "value": "unknown"
     }
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "crewed-by",
+      "target": "crew:whitebeard-pirates",
+      "qualifiers": {
+        "since": "manga-chapter:440",
+        "until": "manga-chapter:565"
+      }
+    }
+  ]
 }

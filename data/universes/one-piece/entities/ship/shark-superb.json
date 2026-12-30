@@ -9,12 +9,20 @@
       {
         "value_key": "ship.shark-superb.name.common",
         "name_type": "common",
-        "since": "manga-chapter:77"
+        "since": "manga-chapter:440"
       }
     ],
     "ship_type": {
       "value": "unknown"
     }
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "crewed-by",
+      "target": "crew:arlong-pirates",
+      "qualifiers": {
+        "since": "manga-chapter:440"
+      }
+    }
+  ]
 }

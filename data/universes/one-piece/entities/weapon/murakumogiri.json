@@ -9,12 +9,12 @@
       {
         "value_key": "weapon.murakumogiri.name.common",
         "name_type": "common",
-        "since": "manga-chapter:434"
+        "since": "manga-chapter:942"
       },
       {
         "value_key": "weapon.murakumogiri.name.literal-meaning",
         "name_type": "literal_meaning",
-        "since": "manga-chapter:434"
+        "since": "manga-chapter:942"
       }
     ],
     "weapon_type": {

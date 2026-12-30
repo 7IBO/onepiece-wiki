@@ -76,6 +76,13 @@
       }
     },
     {
+      "type": "wields-weapon",
+      "target": "weapon:hassaikai",
+      "qualifiers": {
+        "since": "manga-chapter:1015"
+      }
+    },
+    {
       "type": "depicted-by",
       "target": "image:portrait-kaidou",
       "qualifiers": {

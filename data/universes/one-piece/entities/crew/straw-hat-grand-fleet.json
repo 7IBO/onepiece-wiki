@@ -1,0 +1,25 @@
+{
+  "id": "crew:straw-hat-grand-fleet",
+  "type": "crew",
+  "schema_version": 1,
+  "slug": "straw-hat-grand-fleet",
+  "canonical_name_key": "crew.straw-hat-grand-fleet.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "crew.straw-hat-grand-fleet.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:800"
+      }
+    ]
+  },
+  "relations": [
+    {
+      "type": "subordinate-to",
+      "target": "crew:straw-hat-pirates",
+      "qualifiers": {
+        "since": "manga-chapter:800"
+      }
+    }
+  ]
+}

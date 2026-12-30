@@ -9,12 +9,12 @@
       {
         "value_key": "weapon.wado-ichimonji.name.common",
         "name_type": "common",
-        "since": "manga-chapter:5"
+        "since": "manga-chapter:97"
       },
       {
         "value_key": "weapon.wado-ichimonji.name.literal-meaning",
         "name_type": "literal_meaning",
-        "since": "manga-chapter:5"
+        "since": "manga-chapter:97"
       }
     ],
     "weapon_type": {

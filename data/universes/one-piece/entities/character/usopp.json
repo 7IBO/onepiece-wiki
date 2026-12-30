@@ -65,6 +65,37 @@
       }
     },
     {
+      "type": "wields-weapon",
+      "target": "weapon:kabuto",
+      "qualifiers": {
+        "since": "manga-chapter:398",
+        "until": "manga-chapter:598"
+      }
+    },
+    {
+      "type": "wields-weapon",
+      "target": "weapon:ginga-pachinko",
+      "qualifiers": {
+        "since": "manga-chapter:440"
+      }
+    },
+    {
+      "type": "wields-weapon",
+      "target": "weapon:kuro-kabuto",
+      "qualifiers": {
+        "since": "manga-chapter:613"
+      }
+    },
+    {
+      "type": "member-of",
+      "target": "crew:usopp-pirates",
+      "qualifiers": {
+        "role": "captain",
+        "since": "manga-chapter:23",
+        "until": "manga-chapter:41"
+      }
+    },
+    {
       "type": "depicted-by",
       "target": "image:portrait-usopp",
       "qualifiers": {

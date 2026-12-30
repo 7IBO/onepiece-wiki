@@ -46,6 +46,13 @@
       }
     },
     {
+      "type": "wields-weapon",
+      "target": "weapon:burn-bazooka",
+      "qualifiers": {
+        "since": "manga-chapter:260"
+      }
+    },
+    {
       "type": "depicted-by",
       "target": "image:portrait-wyper",
       "qualifiers": {

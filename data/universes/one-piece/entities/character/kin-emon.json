@@ -70,6 +70,13 @@
       }
     },
     {
+      "type": "wields-weapon",
+      "target": "weapon:sukesan-and-kakusan",
+      "qualifiers": {
+        "since": "manga-chapter:1024"
+      }
+    },
+    {
       "type": "depicted-by",
       "target": "image:portrait-kin-emon",
       "qualifiers": {

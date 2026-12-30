@@ -1,0 +1,20 @@
+{
+  "id": "ship:bondola",
+  "type": "ship",
+  "schema_version": 1,
+  "slug": "bondola",
+  "canonical_name_key": "ship.bondola.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "ship.bondola.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:905"
+      }
+    ],
+    "ship_type": {
+      "value": "unknown"
+    }
+  },
+  "relations": []
+}

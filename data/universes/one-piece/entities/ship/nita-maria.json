@@ -9,12 +9,20 @@
       {
         "value_key": "ship.nita-maria.name.common",
         "name_type": "common",
-        "since": "manga-chapter:799"
+        "since": "manga-chapter:816"
       }
     ],
     "ship_type": {
       "value": "unknown"
     }
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "crewed-by",
+      "target": "crew:yonta-maria-grand-fleet",
+      "qualifiers": {
+        "since": "manga-chapter:816"
+      }
+    }
+  ]
 }

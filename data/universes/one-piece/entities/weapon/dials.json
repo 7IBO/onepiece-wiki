@@ -1,0 +1,20 @@
+{
+  "id": "weapon:dials",
+  "type": "weapon",
+  "schema_version": 1,
+  "slug": "dials",
+  "canonical_name_key": "weapon.dials.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "weapon.dials.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:239"
+      }
+    ],
+    "weapon_type": {
+      "value": "unknown"
+    }
+  },
+  "relations": []
+}

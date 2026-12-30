@@ -37,5 +37,13 @@
       "value": "X"
     }
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "wields-weapon",
+      "target": "weapon:royal-drum-crown-7-shot-bliking-cannon",
+      "qualifiers": {
+        "since": "manga-chapter:150"
+      }
+    }
+  ]
 }

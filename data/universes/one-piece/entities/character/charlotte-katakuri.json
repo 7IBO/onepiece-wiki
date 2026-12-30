@@ -63,6 +63,13 @@
       "target": "devil-fruit:mochi-mochi-no-mi"
     },
     {
+      "type": "wields-weapon",
+      "target": "weapon:mogura",
+      "qualifiers": {
+        "since": "manga-chapter:882"
+      }
+    },
+    {
       "type": "depicted-by",
       "target": "image:portrait-charlotte-katakuri",
       "qualifiers": {

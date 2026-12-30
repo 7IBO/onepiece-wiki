@@ -9,12 +9,20 @@
       {
         "value_key": "ship.sexy-foxy.name.common",
         "name_type": "common",
-        "since": "manga-chapter:304"
+        "since": "manga-chapter:313"
       }
     ],
     "ship_type": {
       "value": "unknown"
     }
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "crewed-by",
+      "target": "crew:foxy-pirates",
+      "qualifiers": {
+        "since": "manga-chapter:313"
+      }
+    }
+  ]
 }

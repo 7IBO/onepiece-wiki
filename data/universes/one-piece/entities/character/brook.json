@@ -82,6 +82,13 @@
       }
     },
     {
+      "type": "wields-weapon",
+      "target": "weapon:soul-solid",
+      "qualifiers": {
+        "since": "manga-chapter:643"
+      }
+    },
+    {
       "type": "depicted-by",
       "target": "image:portrait-brook",
       "qualifiers": {

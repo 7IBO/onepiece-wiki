@@ -9,12 +9,12 @@
       {
         "value_key": "weapon.karakuri-sword.name.common",
         "name_type": "common",
-        "since": "manga-chapter:916"
+        "since": "manga-chapter:917"
       },
       {
         "value_key": "weapon.karakuri-sword.name.literal-meaning",
         "name_type": "literal_meaning",
-        "since": "manga-chapter:916"
+        "since": "manga-chapter:917"
       }
     ],
     "weapon_type": {

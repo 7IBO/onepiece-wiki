@@ -72,6 +72,14 @@
       }
     },
     {
+      "type": "member-of",
+      "target": "crew:kuja-pirates",
+      "qualifiers": {
+        "role": "captain",
+        "since": "manga-chapter:516"
+      }
+    },
+    {
       "type": "depicted-by",
       "target": "image:portrait-boa-hancock",
       "qualifiers": {

@@ -22,7 +22,13 @@ const chip = (id: string): EntityChip => ({
 const group = (key: string, ids: readonly string[]): PageLinkGroup => ({
   key,
   label: key,
-  items: ids.map((id) => ({ target: chip(id), image: null, detail: null, since: null })),
+  items: ids.map((id) => ({
+    target: chip(id),
+    image: null,
+    detail: null,
+    since: null,
+    until: null,
+  })),
 });
 const many = (n: number): readonly PageLinkGroup[] => [
   group('first', ['n0']),

@@ -9,12 +9,20 @@
       {
         "value_key": "ship.usoland.name.common",
         "name_type": "common",
-        "since": "manga-chapter:892"
+        "since": "manga-chapter:893"
       }
     ],
     "ship_type": {
       "value": "unknown"
     }
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "crewed-by",
+      "target": "crew:tontatta-pirates",
+      "qualifiers": {
+        "since": "manga-chapter:893"
+      }
+    }
+  ]
 }

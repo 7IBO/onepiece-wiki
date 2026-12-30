@@ -9,12 +9,12 @@
       {
         "value_key": "weapon.kuro-kabuto.name.common",
         "name_type": "common",
-        "since": "manga-chapter:598"
+        "since": "manga-chapter:613"
       },
       {
         "value_key": "weapon.kuro-kabuto.name.literal-meaning",
         "name_type": "literal_meaning",
-        "since": "manga-chapter:598"
+        "since": "manga-chapter:613"
       }
     ],
     "weapon_type": {

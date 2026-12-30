@@ -46,6 +46,13 @@
         "since": "manga-chapter:110",
         "until": "manga-chapter:211"
       }
+    },
+    {
+      "type": "wields-weapon",
+      "target": "weapon:flintlock-44-caliber-6-shot-revolver",
+      "qualifiers": {
+        "since": "manga-chapter:124"
+      }
     }
   ]
 }

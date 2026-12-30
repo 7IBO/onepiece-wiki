@@ -1,0 +1,17 @@
+{
+  "id": "crew:kuja-pirates",
+  "type": "crew",
+  "schema_version": 1,
+  "slug": "kuja-pirates",
+  "canonical_name_key": "crew.kuja-pirates.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "crew.kuja-pirates.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:516"
+      }
+    ]
+  },
+  "relations": []
+}

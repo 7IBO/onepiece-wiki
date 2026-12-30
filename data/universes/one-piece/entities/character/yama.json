@@ -30,5 +30,13 @@
       "value": "F"
     }
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "wields-weapon",
+      "target": "weapon:ten-fold-axe",
+      "qualifiers": {
+        "since": "manga-chapter:261"
+      }
+    }
+  ]
 }

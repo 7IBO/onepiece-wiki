@@ -9,12 +9,12 @@
       {
         "value_key": "weapon.yoru.name.common",
         "name_type": "common",
-        "since": "manga-chapter:49"
+        "since": "manga-chapter:51"
       },
       {
         "value_key": "weapon.yoru.name.literal-meaning",
         "name_type": "literal_meaning",
-        "since": "manga-chapter:49"
+        "since": "manga-chapter:51"
       }
     ],
     "weapon_type": {
@@ -23,7 +23,7 @@
     "is_black_blade": [
       {
         "value": true,
-        "since": "manga-chapter:49"
+        "since": "manga-chapter:51"
       }
     ],
     "weapon_grade": {

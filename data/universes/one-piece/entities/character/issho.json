@@ -52,6 +52,13 @@
       }
     },
     {
+      "type": "wields-weapon",
+      "target": "weapon:yakuza-kasen",
+      "qualifiers": {
+        "since": "manga-chapter:1110"
+      }
+    },
+    {
       "type": "depicted-by",
       "target": "image:portrait-issho",
       "qualifiers": {

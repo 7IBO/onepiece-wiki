@@ -9,12 +9,20 @@
       {
         "value_key": "ship.bezan-black.name.common",
         "name_type": "common",
-        "since": "manga-chapter:26"
+        "since": "manga-chapter:440"
       }
     ],
     "ship_type": {
       "value": "unknown"
     }
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "crewed-by",
+      "target": "crew:black-cat-pirates",
+      "qualifiers": {
+        "since": "manga-chapter:440"
+      }
+    }
+  ]
 }

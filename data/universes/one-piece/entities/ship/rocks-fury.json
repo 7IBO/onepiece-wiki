@@ -9,12 +9,20 @@
       {
         "value_key": "ship.rocks-fury.name.common",
         "name_type": "common",
-        "since": "manga-chapter:957"
+        "since": "manga-chapter:1166"
       }
     ],
     "ship_type": {
       "value": "unknown"
     }
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "crewed-by",
+      "target": "crew:rocks-pirates",
+      "qualifiers": {
+        "since": "manga-chapter:1166"
+      }
+    }
+  ]
 }

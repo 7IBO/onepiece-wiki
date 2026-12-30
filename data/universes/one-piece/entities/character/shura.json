@@ -38,6 +38,13 @@
   },
   "relations": [
     {
+      "type": "wields-weapon",
+      "target": "weapon:heat-javelin",
+      "qualifiers": {
+        "since": "manga-chapter:440"
+      }
+    },
+    {
       "type": "depicted-by",
       "target": "image:portrait-shura",
       "qualifiers": {

@@ -9,12 +9,20 @@
       {
         "value_key": "ship.sleeping-white-horse-of-the-forest.name.common",
         "name_type": "common",
-        "since": "manga-chapter:800"
+        "since": "manga-chapter:816"
       }
     ],
     "ship_type": {
       "value": "unknown"
     }
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "crewed-by",
+      "target": "crew:beautiful-pirates",
+      "qualifiers": {
+        "since": "manga-chapter:816"
+      }
+    }
+  ]
 }

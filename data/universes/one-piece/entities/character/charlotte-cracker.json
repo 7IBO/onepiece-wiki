@@ -72,6 +72,13 @@
       }
     },
     {
+      "type": "wields-weapon",
+      "target": "weapon:pretzel",
+      "qualifiers": {
+        "since": "manga-chapter:837"
+      }
+    },
+    {
       "type": "depicted-by",
       "target": "image:portrait-charlotte-cracker",
       "qualifiers": {

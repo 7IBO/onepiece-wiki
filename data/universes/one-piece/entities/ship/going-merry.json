@@ -16,5 +16,14 @@
       "value": "unknown"
     }
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "crewed-by",
+      "target": "crew:straw-hat-pirates",
+      "qualifiers": {
+        "since": "manga-chapter:41",
+        "until": "manga-chapter:430"
+      }
+    }
+  ]
 }

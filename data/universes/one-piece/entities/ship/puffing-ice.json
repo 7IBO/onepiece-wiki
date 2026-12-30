@@ -1,0 +1,20 @@
+{
+  "id": "ship:puffing-ice",
+  "type": "ship",
+  "schema_version": 1,
+  "slug": "puffing-ice",
+  "canonical_name_key": "ship.puffing-ice.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "ship.puffing-ice.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:656"
+      }
+    ],
+    "ship_type": {
+      "value": "unknown"
+    }
+  },
+  "relations": []
+}

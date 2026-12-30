@@ -17,6 +17,8 @@ export type PageLink = {
   /** What the link says (a role in a crew), else who the page is. */
   readonly detail: string | null;
   readonly since: EntityChip | null;
+  /** Where the link ended: a ship lost, a sword given back. */
+  readonly until: EntityChip | null;
 };
 
 export type PageLinkGroup = {
@@ -45,6 +47,7 @@ function fromItem(item: RelationItemView): PageLink {
     // An arc's second line is its bare number: it says nothing beside a name.
     detail: item.epistemic?.label ?? (/^\d+$/.test(item.secondary ?? '') ? null : item.secondary),
     since: item.since,
+    until: item.until,
   };
 }
 
@@ -59,6 +62,7 @@ function overviewGroups(view: EntityView): PageLinkGroup[] {
         detail: [crew.role, crew.rank].filter((part) => part !== null).join(' · ') || null,
         // The dates of the crews are an import's default, not yet checked.
         since: null,
+        until: null,
       };
       const known = groups[0];
       if (known === undefined) groups.push({ key: 'member-of', label: crew.label, items: [item] });
@@ -74,7 +78,7 @@ function overviewGroups(view: EntityView): PageLinkGroup[] {
       items: row.chips.map((target) => {
         const same = held?.items.find((item) => item.target.id === target.id);
         return same === undefined
-          ? { target, image: null, detail: null, since: null }
+          ? { target, image: null, detail: null, since: null, until: null }
           : fromItem(same);
       }),
     });

@@ -45,6 +45,13 @@
       }
     },
     {
+      "type": "wields-weapon",
+      "target": "weapon:shigure",
+      "qualifiers": {
+        "since": "manga-chapter:98"
+      }
+    },
+    {
       "type": "depicted-by",
       "target": "image:portrait-tashigi",
       "qualifiers": {

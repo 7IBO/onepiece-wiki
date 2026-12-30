@@ -9,12 +9,12 @@
       {
         "value_key": "weapon.beethoven.name.common",
         "name_type": "common",
-        "since": "manga-chapter:1061"
+        "since": "manga-chapter:1088"
       },
       {
         "value_key": "weapon.beethoven.name.literal-meaning",
         "name_type": "literal_meaning",
-        "since": "manga-chapter:1061"
+        "since": "manga-chapter:1088"
       }
     ],
     "weapon_type": {
