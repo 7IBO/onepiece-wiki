@@ -1,0 +1,42 @@
+{
+  "id": "character:zodia",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "zodia",
+  "canonical_name_key": "character.zodia.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.zodia.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:594"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:594"
+      }
+    ],
+    "occupation": [
+      {
+        "value": [
+          "pirate"
+        ],
+        "since": "manga-chapter:594"
+      }
+    ],
+    "gender": {
+      "value": "male"
+    }
+  },
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "crew:whitebeard-pirates",
+      "qualifiers": {
+        "since": "manga-chapter:594"
+      }
+    }
+  ]
+}

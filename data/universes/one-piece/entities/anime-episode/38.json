@@ -79,6 +79,10 @@
     {
       "type": "features",
       "target": "character:momoo"
+    },
+    {
+      "type": "features",
+      "target": "character:take"
     }
   ],
   "slug_history": [

@@ -1,0 +1,29 @@
+{
+  "id": "character:samurai-batts",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "samurai-batts",
+  "canonical_name_key": "character.samurai-batts.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.samurai-batts.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:226"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:226"
+      }
+    ],
+    "birthday": {
+      "value": "03-08"
+    },
+    "gender": {
+      "value": "male"
+    }
+  },
+  "relations": []
+}

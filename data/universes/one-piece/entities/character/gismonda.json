@@ -1,0 +1,42 @@
+{
+  "id": "character:gismonda",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "gismonda",
+  "canonical_name_key": "character.gismonda.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.gismonda.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:1055"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:1055"
+      }
+    ],
+    "occupation": [
+      {
+        "value": [
+          "government_official"
+        ],
+        "since": "manga-chapter:1055"
+      }
+    ],
+    "gender": {
+      "value": "male"
+    }
+  },
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "organization:cp0",
+      "qualifiers": {
+        "since": "manga-chapter:1055"
+      }
+    }
+  ]
+}

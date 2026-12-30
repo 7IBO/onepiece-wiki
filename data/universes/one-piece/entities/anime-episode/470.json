@@ -267,6 +267,42 @@
     {
       "type": "features",
       "target": "character:palms"
+    },
+    {
+      "type": "features",
+      "target": "character:pansy",
+      "qualifiers": {
+        "appearance_type": "imagined"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:speed-jiru",
+      "qualifiers": {
+        "appearance_type": "imagined"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:tsunokkov",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:francois",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:elmy"
+    },
+    {
+      "type": "features",
+      "target": "character:wallem"
     }
   ],
   "slug_history": [

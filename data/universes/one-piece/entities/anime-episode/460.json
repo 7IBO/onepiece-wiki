@@ -168,6 +168,10 @@
     {
       "type": "features",
       "target": "character:ramba"
+    },
+    {
+      "type": "features",
+      "target": "character:elmy"
     }
   ],
   "slug_history": [

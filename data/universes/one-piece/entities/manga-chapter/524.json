@@ -195,6 +195,10 @@
     {
       "type": "features",
       "target": "character:shanba"
+    },
+    {
+      "type": "features",
+      "target": "character:shine"
     }
   ],
   "slug_history": [

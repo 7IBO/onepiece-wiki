@@ -65,6 +65,14 @@
       "qualifiers": {
         "appearance_type": "flashback"
       }
+    },
+    {
+      "type": "features",
+      "target": "character:sukoshiba-kanishitoru"
+    },
+    {
+      "type": "features",
+      "target": "character:kinoko"
     }
   ],
   "slug_history": [

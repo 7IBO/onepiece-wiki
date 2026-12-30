@@ -1,0 +1,25 @@
+{
+  "id": "character:dobby-ibadonbo",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "dobby-ibadonbo",
+  "canonical_name_key": "character.dobby-ibadonbo.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.dobby-ibadonbo.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:1024"
+      }
+    ],
+    "status": [
+      {
+        "value": "unknown"
+      }
+    ],
+    "gender": {
+      "value": "male"
+    }
+  },
+  "relations": []
+}

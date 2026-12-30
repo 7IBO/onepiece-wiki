@@ -1,0 +1,41 @@
+{
+  "id": "character:quincy",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "quincy",
+  "canonical_name_key": "character.quincy.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.quincy.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:1039"
+      }
+    ],
+    "status": [
+      {
+        "value": "unknown"
+      }
+    ],
+    "occupation": [
+      {
+        "value": [
+          "pirate"
+        ],
+        "since": "manga-chapter:1039"
+      }
+    ],
+    "gender": {
+      "value": "female"
+    }
+  },
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "crew:kid-pirates",
+      "qualifiers": {
+        "since": "manga-chapter:1039"
+      }
+    }
+  ]
+}

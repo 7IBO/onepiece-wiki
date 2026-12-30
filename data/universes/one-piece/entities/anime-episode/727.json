@@ -198,6 +198,25 @@
     {
       "type": "features",
       "target": "character:pellini"
+    },
+    {
+      "type": "features",
+      "target": "character:shin-jaiya"
+    },
+    {
+      "type": "features",
+      "target": "character:shin-detamaruka"
+    },
+    {
+      "type": "features",
+      "target": "character:tegata-ringana"
+    },
+    {
+      "type": "features",
+      "target": "character:gismonda",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
     }
   ],
   "slug_history": [

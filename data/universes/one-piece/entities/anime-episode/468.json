@@ -146,6 +146,14 @@
     {
       "type": "features",
       "target": "character:usakkov"
+    },
+    {
+      "type": "features",
+      "target": "character:islewan"
+    },
+    {
+      "type": "features",
+      "target": "character:tsunokkov"
     }
   ],
   "slug_history": [

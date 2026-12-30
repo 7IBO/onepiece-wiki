@@ -262,6 +262,18 @@
     {
       "type": "features",
       "target": "character:uni"
+    },
+    {
+      "type": "features",
+      "target": "character:keith"
+    },
+    {
+      "type": "features",
+      "target": "character:ginnosuke"
+    },
+    {
+      "type": "features",
+      "target": "character:uk"
     }
   ],
   "slug_history": [

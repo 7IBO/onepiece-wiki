@@ -153,6 +153,14 @@
     {
       "type": "features",
       "target": "character:gig"
+    },
+    {
+      "type": "features",
+      "target": "character:emma"
+    },
+    {
+      "type": "features",
+      "target": "character:reck"
     }
   ],
   "slug_history": [

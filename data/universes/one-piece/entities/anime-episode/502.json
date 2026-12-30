@@ -74,6 +74,14 @@
     {
       "type": "features",
       "target": "character:jalmack"
+    },
+    {
+      "type": "features",
+      "target": "character:didit"
+    },
+    {
+      "type": "features",
+      "target": "character:outlook-iii"
     }
   ],
   "slug_history": [

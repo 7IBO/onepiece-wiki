@@ -117,6 +117,14 @@
       "qualifiers": {
         "appearance_type": "cover_story"
       }
+    },
+    {
+      "type": "features",
+      "target": "character:makko"
+    },
+    {
+      "type": "features",
+      "target": "character:yoshimoto"
     }
   ],
   "slug_history": [

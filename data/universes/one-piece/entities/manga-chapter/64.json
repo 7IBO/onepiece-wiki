@@ -58,6 +58,10 @@
     {
       "type": "features",
       "target": "character:zeff"
+    },
+    {
+      "type": "features",
+      "target": "character:kagikko"
     }
   ],
   "slug_history": [

@@ -101,6 +101,14 @@
     {
       "type": "features",
       "target": "character:lulu"
+    },
+    {
+      "type": "features",
+      "target": "character:kakukaku"
+    },
+    {
+      "type": "features",
+      "target": "character:kyukyu"
     }
   ],
   "slug_history": [

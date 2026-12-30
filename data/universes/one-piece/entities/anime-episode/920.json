@@ -74,6 +74,13 @@
     {
       "type": "features",
       "target": "character:tsugaru-umi"
+    },
+    {
+      "type": "features",
+      "target": "character:hara",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
     }
   ],
   "slug_history": [

@@ -130,6 +130,10 @@
     {
       "type": "features",
       "target": "character:pappag"
+    },
+    {
+      "type": "features",
+      "target": "character:jean-noueilles"
     }
   ],
   "slug_history": [

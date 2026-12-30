@@ -1,0 +1,34 @@
+{
+  "id": "character:sennorikyuru",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "sennorikyuru",
+  "canonical_name_key": "character.sennorikyuru.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.sennorikyuru.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:1055"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:1055"
+      }
+    ],
+    "occupation": [
+      {
+        "value": [
+          "cook"
+        ],
+        "since": "manga-chapter:1055"
+      }
+    ],
+    "gender": {
+      "value": "male"
+    }
+  },
+  "relations": []
+}

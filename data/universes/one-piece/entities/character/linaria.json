@@ -1,0 +1,50 @@
+{
+  "id": "character:linaria",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "linaria",
+  "canonical_name_key": "character.linaria.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.linaria.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:1100"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:1100"
+      }
+    ],
+    "occupation": [
+      {
+        "value": [
+          "pirate"
+        ],
+        "since": "manga-chapter:1100"
+      }
+    ],
+    "gender": {
+      "value": "female"
+    }
+  },
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "crew:red-hair-pirates",
+      "qualifiers": {
+        "since": "manga-chapter:1100"
+      }
+    },
+    {
+      "type": "member-of",
+      "target": "crew:night-butterfly-pirates",
+      "qualifiers": {
+        "role": "captain",
+        "since": "manga-chapter:1100"
+      }
+    }
+  ]
+}

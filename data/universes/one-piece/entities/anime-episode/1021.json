@@ -188,6 +188,10 @@
     {
       "type": "features",
       "target": "character:izou"
+    },
+    {
+      "type": "features",
+      "target": "character:yamanba"
     }
   ],
   "slug_history": [

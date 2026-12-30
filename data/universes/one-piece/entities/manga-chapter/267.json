@@ -92,6 +92,10 @@
     {
       "type": "features",
       "target": "character:holy"
+    },
+    {
+      "type": "features",
+      "target": "character:gode"
     }
   ],
   "slug_history": [

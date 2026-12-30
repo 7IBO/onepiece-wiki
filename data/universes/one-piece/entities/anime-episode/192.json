@@ -125,6 +125,13 @@
     {
       "type": "features",
       "target": "character:shandia-chief"
+    },
+    {
+      "type": "features",
+      "target": "character:ubau",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
     }
   ],
   "slug_history": [

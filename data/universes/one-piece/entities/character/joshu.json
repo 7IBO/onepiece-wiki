@@ -1,0 +1,31 @@
+{
+  "id": "character:joshu",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "joshu",
+  "canonical_name_key": "character.joshu.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.joshu.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:1076"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:1076"
+      }
+    ]
+  },
+  "relations": [
+    {
+      "type": "resides-in",
+      "target": "location:egghead",
+      "qualifiers": {
+        "since": "manga-chapter:1076"
+      }
+    }
+  ]
+}

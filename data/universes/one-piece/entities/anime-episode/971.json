@@ -137,6 +137,10 @@
     {
       "type": "features",
       "target": "character:tsugaru-umi"
+    },
+    {
+      "type": "features",
+      "target": "character:taka"
     }
   ],
   "slug_history": [

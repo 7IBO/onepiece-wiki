@@ -99,6 +99,10 @@
     {
       "type": "features",
       "target": "character:pandaman"
+    },
+    {
+      "type": "features",
+      "target": "character:ultraking"
     }
   ],
   "slug_history": [

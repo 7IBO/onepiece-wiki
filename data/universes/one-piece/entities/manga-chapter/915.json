@@ -96,6 +96,29 @@
       "qualifiers": {
         "appearance_type": "flashback"
       }
+    },
+    {
+      "type": "features",
+      "target": "character:hiroshi"
+    },
+    {
+      "type": "features",
+      "target": "character:wakasa"
+    },
+    {
+      "type": "features",
+      "target": "character:saikoro"
+    },
+    {
+      "type": "features",
+      "target": "character:yokan"
+    },
+    {
+      "type": "features",
+      "target": "character:serizawa",
+      "qualifiers": {
+        "appearance_type": "cover_story"
+      }
     }
   ],
   "slug_history": [

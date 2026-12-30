@@ -90,6 +90,10 @@
     {
       "type": "features",
       "target": "character:hammond"
+    },
+    {
+      "type": "features",
+      "target": "character:kasagoba"
     }
   ],
   "slug_history": [

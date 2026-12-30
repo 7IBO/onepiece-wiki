@@ -179,6 +179,14 @@
     {
       "type": "features",
       "target": "character:kikunojo"
+    },
+    {
+      "type": "features",
+      "target": "character:genrin"
+    },
+    {
+      "type": "features",
+      "target": "character:noriko"
     }
   ],
   "slug_history": [

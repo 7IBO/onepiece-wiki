@@ -162,6 +162,10 @@
     {
       "type": "features",
       "target": "character:gama-pyonnosuke"
+    },
+    {
+      "type": "features",
+      "target": "character:pudos"
     }
   ],
   "slug_history": [

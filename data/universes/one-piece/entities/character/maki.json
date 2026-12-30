@@ -1,0 +1,42 @@
+{
+  "id": "character:maki",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "maki",
+  "canonical_name_key": "character.maki.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.maki.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:1024"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:1024"
+      }
+    ],
+    "occupation": [
+      {
+        "value": [
+          "pirate"
+        ],
+        "since": "manga-chapter:1024"
+      }
+    ],
+    "gender": {
+      "value": "female"
+    }
+  },
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "crew:blackbeard-pirates",
+      "qualifiers": {
+        "since": "manga-chapter:1024"
+      }
+    }
+  ]
+}

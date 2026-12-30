@@ -391,6 +391,14 @@
     {
       "type": "features",
       "target": "character:gab"
+    },
+    {
+      "type": "features",
+      "target": "character:dive"
+    },
+    {
+      "type": "features",
+      "target": "character:jaguar"
     }
   ],
   "slug_history": [

@@ -1,0 +1,34 @@
+{
+  "id": "character:tsurube",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "tsurube",
+  "canonical_name_key": "character.tsurube.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.tsurube.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:1024"
+      }
+    ],
+    "status": [
+      {
+        "value": "dead",
+        "since": "manga-chapter:1024"
+      }
+    ],
+    "gender": {
+      "value": "male"
+    }
+  },
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "organization:kurozumi-family",
+      "qualifiers": {
+        "since": "manga-chapter:1024"
+      }
+    }
+  ]
+}

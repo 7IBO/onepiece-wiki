@@ -135,6 +135,10 @@
     {
       "type": "features",
       "target": "character:urashima"
+    },
+    {
+      "type": "features",
+      "target": "character:rabbitman"
     }
   ],
   "slug_history": [

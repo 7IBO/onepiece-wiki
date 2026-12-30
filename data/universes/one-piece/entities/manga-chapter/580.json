@@ -277,6 +277,14 @@
     {
       "type": "features",
       "target": "character:mashikaku"
+    },
+    {
+      "type": "features",
+      "target": "character:islewan"
+    },
+    {
+      "type": "features",
+      "target": "character:kinoko"
     }
   ],
   "slug_history": [

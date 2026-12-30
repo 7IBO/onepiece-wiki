@@ -67,6 +67,14 @@
     {
       "type": "features",
       "target": "character:pisaro"
+    },
+    {
+      "type": "features",
+      "target": "character:shioyaki"
+    },
+    {
+      "type": "features",
+      "target": "character:take"
     }
   ],
   "slug_history": [

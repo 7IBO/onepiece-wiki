@@ -105,6 +105,10 @@
       "qualifiers": {
         "appearance_type": "flashback"
       }
+    },
+    {
+      "type": "features",
+      "target": "character:stevie"
     }
   ],
   "slug_history": [

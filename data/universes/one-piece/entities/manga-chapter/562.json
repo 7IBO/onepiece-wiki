@@ -141,6 +141,14 @@
     {
       "type": "features",
       "target": "character:fossa"
+    },
+    {
+      "type": "features",
+      "target": "character:namur"
+    },
+    {
+      "type": "features",
+      "target": "character:speed-jiru"
     }
   ],
   "slug_history": [

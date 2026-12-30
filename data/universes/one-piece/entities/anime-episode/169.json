@@ -93,6 +93,10 @@
     {
       "type": "features",
       "target": "character:raki"
+    },
+    {
+      "type": "features",
+      "target": "character:gode"
     }
   ],
   "slug_history": [

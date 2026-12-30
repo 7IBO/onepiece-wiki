@@ -199,6 +199,10 @@
     {
       "type": "features",
       "target": "character:atlas"
+    },
+    {
+      "type": "features",
+      "target": "character:iyan-eno-chinode"
     }
   ],
   "slug_history": [

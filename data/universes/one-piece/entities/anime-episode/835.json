@@ -227,6 +227,13 @@
     {
       "type": "features",
       "target": "character:gotti"
+    },
+    {
+      "type": "features",
+      "target": "character:vinsmoke-sora",
+      "qualifiers": {
+        "appearance_type": "imagined"
+      }
     }
   ],
   "slug_history": [

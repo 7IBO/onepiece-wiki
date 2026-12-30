@@ -77,6 +77,10 @@
     {
       "type": "features",
       "target": "character:pandaman"
+    },
+    {
+      "type": "features",
+      "target": "character:samurai-batts"
     }
   ],
   "slug_history": [

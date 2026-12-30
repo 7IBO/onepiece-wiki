@@ -136,6 +136,14 @@
     {
       "type": "features",
       "target": "character:totts"
+    },
+    {
+      "type": "features",
+      "target": "character:potato"
+    },
+    {
+      "type": "features",
+      "target": "character:part"
     }
   ],
   "slug_history": [

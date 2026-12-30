@@ -129,6 +129,10 @@
     {
       "type": "features",
       "target": "character:kazekage"
+    },
+    {
+      "type": "features",
+      "target": "character:tsurue-monnosuke"
     }
   ],
   "slug_history": [

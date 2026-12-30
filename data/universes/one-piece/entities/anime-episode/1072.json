@@ -177,6 +177,29 @@
     {
       "type": "features",
       "target": "character:ikkaku"
+    },
+    {
+      "type": "features",
+      "target": "character:papas"
+    },
+    {
+      "type": "features",
+      "target": "character:reck"
+    },
+    {
+      "type": "features",
+      "target": "character:jaguar"
+    },
+    {
+      "type": "features",
+      "target": "character:hip"
+    },
+    {
+      "type": "features",
+      "target": "character:dragon-number-thirteen",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
     }
   ],
   "slug_history": [

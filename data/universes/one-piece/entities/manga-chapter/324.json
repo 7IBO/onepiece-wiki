@@ -80,6 +80,10 @@
       "qualifiers": {
         "appearance_type": "cover_story"
       }
+    },
+    {
+      "type": "features",
+      "target": "character:mishoin-cashible"
     }
   ],
   "slug_history": [

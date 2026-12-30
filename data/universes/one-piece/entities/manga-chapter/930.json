@@ -163,6 +163,10 @@
       "qualifiers": {
         "appearance_type": "flashback"
       }
+    },
+    {
+      "type": "features",
+      "target": "character:koito"
     }
   ],
   "slug_history": [

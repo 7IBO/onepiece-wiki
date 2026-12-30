@@ -103,6 +103,14 @@
     {
       "type": "features",
       "target": "character:gyukimaru"
+    },
+    {
+      "type": "features",
+      "target": "character:uwattsura"
+    },
+    {
+      "type": "features",
+      "target": "character:nokotti"
     }
   ],
   "slug_history": [

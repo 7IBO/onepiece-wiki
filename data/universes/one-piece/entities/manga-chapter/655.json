@@ -103,6 +103,10 @@
       "qualifiers": {
         "appearance_type": "cover_story"
       }
+    },
+    {
+      "type": "features",
+      "target": "character:dragon-number-thirteen"
     }
   ],
   "slug_history": [

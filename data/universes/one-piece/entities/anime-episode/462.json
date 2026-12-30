@@ -273,6 +273,26 @@
     {
       "type": "features",
       "target": "character:ramba"
+    },
+    {
+      "type": "features",
+      "target": "character:speed-jiru"
+    },
+    {
+      "type": "features",
+      "target": "character:namur"
+    },
+    {
+      "type": "features",
+      "target": "character:tsunokkov"
+    },
+    {
+      "type": "features",
+      "target": "character:zodia"
+    },
+    {
+      "type": "features",
+      "target": "character:islewan"
     }
   ],
   "slug_history": [

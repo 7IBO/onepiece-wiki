@@ -85,6 +85,10 @@
     {
       "type": "features",
       "target": "character:tamanegi"
+    },
+    {
+      "type": "features",
+      "target": "character:mornin"
     }
   ],
   "slug_history": [

@@ -145,6 +145,22 @@
     {
       "type": "features",
       "target": "character:epoida"
+    },
+    {
+      "type": "features",
+      "target": "character:skull"
+    },
+    {
+      "type": "features",
+      "target": "character:wallem"
+    },
+    {
+      "type": "features",
+      "target": "character:zodia"
+    },
+    {
+      "type": "features",
+      "target": "character:great-michael"
     }
   ],
   "slug_history": [

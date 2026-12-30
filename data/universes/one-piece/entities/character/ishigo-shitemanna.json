@@ -1,0 +1,26 @@
+{
+  "id": "character:ishigo-shitemanna",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "ishigo-shitemanna",
+  "canonical_name_key": "character.ishigo-shitemanna.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.ishigo-shitemanna.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:646"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:646"
+      }
+    ],
+    "gender": {
+      "value": "male"
+    }
+  },
+  "relations": []
+}

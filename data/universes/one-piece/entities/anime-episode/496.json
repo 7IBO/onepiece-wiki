@@ -35,6 +35,17 @@
     {
       "type": "features",
       "target": "character:magra"
+    },
+    {
+      "type": "features",
+      "target": "character:outlook-iii"
+    },
+    {
+      "type": "features",
+      "target": "character:didit",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
     }
   ],
   "slug_history": [

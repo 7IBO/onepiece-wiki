@@ -1,0 +1,34 @@
+{
+  "id": "character:goo",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "goo",
+  "canonical_name_key": "character.goo.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.goo.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:646"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:646"
+      }
+    ],
+    "occupation": [
+      {
+        "value": [
+          "pirate"
+        ],
+        "since": "manga-chapter:646"
+      }
+    ],
+    "gender": {
+      "value": "male"
+    }
+  },
+  "relations": []
+}

@@ -123,6 +123,14 @@
     {
       "type": "features",
       "target": "character:kojuro"
+    },
+    {
+      "type": "features",
+      "target": "character:genrin"
+    },
+    {
+      "type": "features",
+      "target": "character:hoisassa"
     }
   ],
   "slug_history": [

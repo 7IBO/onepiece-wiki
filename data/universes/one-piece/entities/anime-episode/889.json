@@ -380,6 +380,47 @@
       "qualifiers": {
         "appearance_type": "flashback"
       }
+    },
+    {
+      "type": "features",
+      "target": "character:tibany",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:humphrey",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:nora-gitsune",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:lemoncheese"
+    },
+    {
+      "type": "features",
+      "target": "character:jeep"
+    },
+    {
+      "type": "features",
+      "target": "character:ramen"
+    },
+    {
+      "type": "features",
+      "target": "character:furrari"
+    },
+    {
+      "type": "features",
+      "target": "character:tea-iv"
     }
   ],
   "slug_history": [

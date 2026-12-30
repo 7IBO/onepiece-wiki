@@ -1,0 +1,26 @@
+{
+  "id": "character:miss-thursday",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "miss-thursday",
+  "canonical_name_key": "character.miss-thursday.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.miss-thursday.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:155"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:155"
+      }
+    ],
+    "gender": {
+      "value": "female"
+    }
+  },
+  "relations": []
+}

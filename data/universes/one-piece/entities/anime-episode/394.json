@@ -157,6 +157,14 @@
     {
       "type": "features",
       "target": "character:wire"
+    },
+    {
+      "type": "features",
+      "target": "character:judy"
+    },
+    {
+      "type": "features",
+      "target": "character:marin"
     }
   ],
   "slug_history": [

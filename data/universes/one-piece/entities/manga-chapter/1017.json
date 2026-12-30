@@ -161,6 +161,14 @@
     {
       "type": "features",
       "target": "character:gorishiro"
+    },
+    {
+      "type": "features",
+      "target": "character:kamakirigirl"
+    },
+    {
+      "type": "features",
+      "target": "character:jumper"
     }
   ],
   "slug_history": [

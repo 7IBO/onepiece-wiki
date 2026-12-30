@@ -237,6 +237,14 @@
     {
       "type": "features",
       "target": "character:mugren"
+    },
+    {
+      "type": "features",
+      "target": "character:jacksonbanner"
+    },
+    {
+      "type": "features",
+      "target": "character:fishbonen"
     }
   ],
   "slug_history": [

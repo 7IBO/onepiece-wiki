@@ -160,6 +160,14 @@
     {
       "type": "features",
       "target": "character:kingdew"
+    },
+    {
+      "type": "features",
+      "target": "character:speed-jiru"
+    },
+    {
+      "type": "features",
+      "target": "character:namur"
     }
   ],
   "slug_history": [

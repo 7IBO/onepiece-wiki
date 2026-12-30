@@ -61,6 +61,14 @@
     {
       "type": "features",
       "target": "character:usakkov"
+    },
+    {
+      "type": "features",
+      "target": "character:tsunokkov"
+    },
+    {
+      "type": "features",
+      "target": "character:francois"
     }
   ],
   "slug_history": [

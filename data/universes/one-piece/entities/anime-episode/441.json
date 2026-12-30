@@ -93,6 +93,17 @@
     {
       "type": "features",
       "target": "character:usakkov"
+    },
+    {
+      "type": "features",
+      "target": "character:tsunokkov"
+    },
+    {
+      "type": "features",
+      "target": "character:kinoko",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
     }
   ],
   "slug_history": [

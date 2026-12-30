@@ -121,6 +121,13 @@
     {
       "type": "features",
       "target": "character:gram"
+    },
+    {
+      "type": "features",
+      "target": "character:oran",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
     }
   ],
   "slug_history": [

@@ -1,0 +1,26 @@
+{
+  "id": "character:natto",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "natto",
+  "canonical_name_key": "character.natto.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.natto.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:226"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:226"
+      }
+    ],
+    "gender": {
+      "value": "male"
+    }
+  },
+  "relations": []
+}

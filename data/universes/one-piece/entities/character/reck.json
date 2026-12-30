@@ -1,0 +1,41 @@
+{
+  "id": "character:reck",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "reck",
+  "canonical_name_key": "character.reck.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.reck.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:1038"
+      }
+    ],
+    "status": [
+      {
+        "value": "unknown"
+      }
+    ],
+    "occupation": [
+      {
+        "value": [
+          "pirate"
+        ],
+        "since": "manga-chapter:1038"
+      }
+    ],
+    "gender": {
+      "value": "male"
+    }
+  },
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "crew:kid-pirates",
+      "qualifiers": {
+        "since": "manga-chapter:1038"
+      }
+    }
+  ]
+}

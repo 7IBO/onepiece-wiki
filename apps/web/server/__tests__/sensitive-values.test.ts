@@ -36,27 +36,27 @@ const boxOf = async (
 };
 
 describe.skipIf(!hasArtifact)('a spoiler-sensitive value nothing places', () => {
-  // Bastille's bounty carries no date in the base; his birthday neither,
+  // Devil Dias's bounty carries no date in the base; his birthday neither,
   // but a birthday tells nothing of the story.
   test('waits until the end of the base, while other undated values show', async () => {
-    const mid = await boxOf('characters', 'bastille', cursor(1100, 1100));
+    const mid = await boxOf('characters', 'devil-dias-devil', cursor(1100, 1100));
     expect(mid.has('bounty')).toBe(false);
-    expect(mid.get('birthday')).toBe('07-14');
-    expect((await boxOf('characters', 'bastille', await endOfBase())).get('bounty')).toBe(
-      '฿500M',
+    expect(mid.get('birthday')).toBe('09-18');
+    expect((await boxOf('characters', 'devil-dias-devil', await endOfBase())).get('bounty')).toBe(
+      '฿60M',
     );
-    expect((await boxOf('characters', 'bastille', cursor())).get('bounty')).toBe('฿500M');
+    expect((await boxOf('characters', 'devil-dias-devil', cursor())).get('bounty')).toBe('฿60M');
   });
 
   test('stays held on a page drawn for a reader who gave no position', async () => {
     const drawn: UnpositionedCursor = { manga: 1100, anime: 1100, unpositioned: true };
-    expect((await boxOf('characters', 'bastille', drawn)).has('bounty')).toBe(false);
+    expect((await boxOf('characters', 'devil-dias-devil', drawn)).has('bounty')).toBe(false);
   });
 
   test('stays held for a reader at the end of the manga alone', async () => {
     const { maxOrdinal } = await import('../db.ts');
     const mangaOnly = cursor(maxOrdinal('manga-chapter'), null);
-    expect((await boxOf('characters', 'bastille', mangaOnly)).has('bounty')).toBe(false);
+    expect((await boxOf('characters', 'devil-dias-devil', mangaOnly)).has('bounty')).toBe(false);
   });
 
   // The total sums the bounties the reader may see: three come from

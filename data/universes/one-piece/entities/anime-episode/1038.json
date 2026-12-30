@@ -209,6 +209,14 @@
     {
       "type": "features",
       "target": "character:gorishiro"
+    },
+    {
+      "type": "features",
+      "target": "character:horseman"
+    },
+    {
+      "type": "features",
+      "target": "character:kamakirigirl"
     }
   ],
   "slug_history": [

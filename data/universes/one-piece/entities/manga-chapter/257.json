@@ -111,6 +111,10 @@
       "qualifiers": {
         "appearance_type": "cover_story"
       }
+    },
+    {
+      "type": "features",
+      "target": "character:gode"
     }
   ],
   "slug_history": [

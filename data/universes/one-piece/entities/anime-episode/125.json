@@ -110,6 +110,10 @@
       "qualifiers": {
         "appearance_type": "flashback"
       }
+    },
+    {
+      "type": "features",
+      "target": "character:mr-love"
     }
   ],
   "slug_history": [

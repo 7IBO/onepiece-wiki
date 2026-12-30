@@ -133,6 +133,13 @@
       "qualifiers": {
         "appearance_type": "imagined"
       }
+    },
+    {
+      "type": "features",
+      "target": "character:okame",
+      "qualifiers": {
+        "appearance_type": "imagined"
+      }
     }
   ],
   "slug_history": [

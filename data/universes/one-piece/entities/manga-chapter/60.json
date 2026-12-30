@@ -83,6 +83,10 @@
     {
       "type": "features",
       "target": "character:zeff"
+    },
+    {
+      "type": "features",
+      "target": "character:hustle"
     }
   ],
   "slug_history": [

@@ -162,6 +162,50 @@
     {
       "type": "features",
       "target": "character:limejuice"
+    },
+    {
+      "type": "features",
+      "target": "character:papas"
+    },
+    {
+      "type": "features",
+      "target": "character:house"
+    },
+    {
+      "type": "features",
+      "target": "character:hip"
+    },
+    {
+      "type": "features",
+      "target": "character:dive"
+    },
+    {
+      "type": "features",
+      "target": "character:quincy"
+    },
+    {
+      "type": "features",
+      "target": "character:jaguar"
+    },
+    {
+      "type": "features",
+      "target": "character:reck"
+    },
+    {
+      "type": "features",
+      "target": "character:uk"
+    },
+    {
+      "type": "features",
+      "target": "character:hop"
+    },
+    {
+      "type": "features",
+      "target": "character:linaria"
+    },
+    {
+      "type": "features",
+      "target": "character:emma"
     }
   ],
   "slug_history": [

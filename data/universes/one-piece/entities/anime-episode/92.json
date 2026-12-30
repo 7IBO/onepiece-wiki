@@ -75,6 +75,10 @@
     {
       "type": "features",
       "target": "character:karoo"
+    },
+    {
+      "type": "features",
+      "target": "character:puppu"
     }
   ],
   "slug_history": [

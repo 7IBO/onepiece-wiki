@@ -163,6 +163,10 @@
     {
       "type": "features",
       "target": "character:milky"
+    },
+    {
+      "type": "features",
+      "target": "character:keith"
     }
   ],
   "slug_history": [

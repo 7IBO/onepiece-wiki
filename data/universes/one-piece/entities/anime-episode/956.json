@@ -186,6 +186,10 @@
     {
       "type": "features",
       "target": "character:gama-pyonnosuke"
+    },
+    {
+      "type": "features",
+      "target": "character:shinosuke"
     }
   ],
   "slug_history": [

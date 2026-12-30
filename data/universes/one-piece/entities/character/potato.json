@@ -1,0 +1,42 @@
+{
+  "id": "character:potato",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "potato",
+  "canonical_name_key": "character.potato.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.potato.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:1101"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:1101"
+      }
+    ],
+    "occupation": [
+      {
+        "value": [
+          "pirate"
+        ],
+        "since": "manga-chapter:1101"
+      }
+    ],
+    "gender": {
+      "value": "male"
+    }
+  },
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "crew:bonney-pirates",
+      "qualifiers": {
+        "since": "manga-chapter:1101"
+      }
+    }
+  ]
+}

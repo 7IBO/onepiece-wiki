@@ -220,6 +220,13 @@
     {
       "type": "features",
       "target": "character:footbianco"
+    },
+    {
+      "type": "features",
+      "target": "character:samurai-batts",
+      "qualifiers": {
+        "appearance_type": "cover_story"
+      }
     }
   ],
   "slug_history": [

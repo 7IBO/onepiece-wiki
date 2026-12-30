@@ -207,6 +207,14 @@
       "qualifiers": {
         "appearance_type": "flashback"
       }
+    },
+    {
+      "type": "features",
+      "target": "character:genrin"
+    },
+    {
+      "type": "features",
+      "target": "character:noriko"
     }
   ],
   "slug_history": [

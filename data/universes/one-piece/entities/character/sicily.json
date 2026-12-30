@@ -1,0 +1,51 @@
+{
+  "id": "character:sicily",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "sicily",
+  "canonical_name_key": "character.sicily.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.sicily.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:646"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:646"
+      }
+    ],
+    "bounty": [
+      {
+        "value": 200000000,
+        "since": "manga-chapter:1133"
+      }
+    ],
+    "birthday": {
+      "value": "06-05"
+    },
+    "occupation": [
+      {
+        "value": [
+          "marine"
+        ],
+        "since": "manga-chapter:646"
+      }
+    ],
+    "gender": {
+      "value": "male"
+    }
+  },
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "organization:marines",
+      "qualifiers": {
+        "since": "manga-chapter:646"
+      }
+    }
+  ]
+}

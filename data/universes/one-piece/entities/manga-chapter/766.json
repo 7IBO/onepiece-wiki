@@ -115,6 +115,10 @@
     {
       "type": "features",
       "target": "character:tsuru"
+    },
+    {
+      "type": "features",
+      "target": "character:hototogisu"
     }
   ],
   "slug_history": [

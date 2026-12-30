@@ -1,0 +1,42 @@
+{
+  "id": "character:kikipatsu",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "kikipatsu",
+  "canonical_name_key": "character.kikipatsu.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.kikipatsu.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:1024"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:1024"
+      }
+    ],
+    "occupation": [
+      {
+        "value": [
+          "pirate"
+        ],
+        "since": "manga-chapter:1024"
+      }
+    ],
+    "gender": {
+      "value": "male"
+    }
+  },
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "crew:blackbeard-pirates",
+      "qualifiers": {
+        "since": "manga-chapter:1024"
+      }
+    }
+  ]
+}

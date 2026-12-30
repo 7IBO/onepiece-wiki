@@ -137,6 +137,10 @@
     {
       "type": "features",
       "target": "character:hikoichi"
+    },
+    {
+      "type": "features",
+      "target": "character:okame"
     }
   ],
   "slug_history": [

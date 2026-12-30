@@ -152,6 +152,13 @@
     {
       "type": "features",
       "target": "character:pellini"
+    },
+    {
+      "type": "features",
+      "target": "character:mukkashimi-tower",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
     }
   ],
   "slug_history": [

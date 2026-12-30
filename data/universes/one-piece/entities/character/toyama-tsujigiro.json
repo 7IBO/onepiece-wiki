@@ -1,0 +1,25 @@
+{
+  "id": "character:toyama-tsujigiro",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "toyama-tsujigiro",
+  "canonical_name_key": "character.toyama-tsujigiro.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.toyama-tsujigiro.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:1024"
+      }
+    ],
+    "status": [
+      {
+        "value": "unknown"
+      }
+    ],
+    "gender": {
+      "value": "male"
+    }
+  },
+  "relations": []
+}

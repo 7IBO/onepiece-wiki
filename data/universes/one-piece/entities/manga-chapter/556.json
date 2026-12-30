@@ -148,6 +148,14 @@
       "qualifiers": {
         "appearance_type": "cover_story"
       }
+    },
+    {
+      "type": "features",
+      "target": "character:hangan"
+    },
+    {
+      "type": "features",
+      "target": "character:reforte"
     }
   ],
   "slug_history": [

@@ -1,0 +1,34 @@
+{
+  "id": "character:tegata-ringana",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "tegata-ringana",
+  "canonical_name_key": "character.tegata-ringana.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.tegata-ringana.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:816"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:816"
+      }
+    ],
+    "occupation": [
+      {
+        "value": [
+          "doctor"
+        ],
+        "since": "manga-chapter:816"
+      }
+    ],
+    "gender": {
+      "value": "male"
+    }
+  },
+  "relations": []
+}

@@ -1,0 +1,34 @@
+{
+  "id": "character:george-mach",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "george-mach",
+  "canonical_name_key": "character.george-mach.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.george-mach.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:313"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:313"
+      }
+    ],
+    "occupation": [
+      {
+        "value": [
+          "pirate"
+        ],
+        "since": "manga-chapter:313"
+      }
+    ],
+    "gender": {
+      "value": "male"
+    }
+  },
+  "relations": []
+}

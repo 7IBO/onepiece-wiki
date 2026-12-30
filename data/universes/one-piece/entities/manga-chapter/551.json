@@ -198,6 +198,14 @@
     {
       "type": "features",
       "target": "character:ramba"
+    },
+    {
+      "type": "features",
+      "target": "character:elmy"
+    },
+    {
+      "type": "features",
+      "target": "character:royder"
     }
   ],
   "slug_history": [

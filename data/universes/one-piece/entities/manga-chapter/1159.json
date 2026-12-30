@@ -194,6 +194,10 @@
     {
       "type": "features",
       "target": "character:mr-momora"
+    },
+    {
+      "type": "features",
+      "target": "character:magnolia"
     }
   ],
   "slug_history": [

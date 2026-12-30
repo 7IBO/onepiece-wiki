@@ -163,6 +163,14 @@
     {
       "type": "features",
       "target": "character:himuro"
+    },
+    {
+      "type": "features",
+      "target": "character:hatsume"
+    },
+    {
+      "type": "features",
+      "target": "character:garudan"
     }
   ],
   "slug_history": [

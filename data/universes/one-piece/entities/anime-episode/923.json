@@ -187,6 +187,10 @@
     {
       "type": "features",
       "target": "character:napoleon"
+    },
+    {
+      "type": "features",
+      "target": "character:koito"
     }
   ],
   "slug_history": [

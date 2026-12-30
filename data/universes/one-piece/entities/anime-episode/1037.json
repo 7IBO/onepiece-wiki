@@ -228,6 +228,10 @@
     {
       "type": "features",
       "target": "character:uni"
+    },
+    {
+      "type": "features",
+      "target": "character:horseman"
     }
   ],
   "slug_history": [

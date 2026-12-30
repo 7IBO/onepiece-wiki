@@ -115,6 +115,14 @@
       "qualifiers": {
         "appearance_type": "cover_story"
       }
+    },
+    {
+      "type": "features",
+      "target": "character:nokotti"
+    },
+    {
+      "type": "features",
+      "target": "character:uwattsura"
     }
   ],
   "slug_history": [

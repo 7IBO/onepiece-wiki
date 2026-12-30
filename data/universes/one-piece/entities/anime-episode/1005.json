@@ -138,6 +138,10 @@
     {
       "type": "features",
       "target": "character:kobe"
+    },
+    {
+      "type": "features",
+      "target": "character:waruno-furishiro"
     }
   ],
   "slug_history": [

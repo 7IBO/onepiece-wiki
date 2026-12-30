@@ -70,6 +70,10 @@
       "qualifiers": {
         "appearance_type": "flashback"
       }
+    },
+    {
+      "type": "features",
+      "target": "character:mishoin-cashible"
     }
   ],
   "slug_history": [

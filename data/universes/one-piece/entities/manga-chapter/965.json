@@ -175,6 +175,31 @@
     {
       "type": "features",
       "target": "character:doringo"
+    },
+    {
+      "type": "features",
+      "target": "character:kinga"
+    },
+    {
+      "type": "features",
+      "target": "character:sukare-tainen",
+      "qualifiers": {
+        "appearance_type": "cover_story"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:mezasuzowan-pisuo",
+      "qualifiers": {
+        "appearance_type": "cover_story"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:sukare-karehosui",
+      "qualifiers": {
+        "appearance_type": "cover_story"
+      }
     }
   ],
   "slug_history": [

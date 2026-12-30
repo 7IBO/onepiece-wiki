@@ -131,6 +131,10 @@
     {
       "type": "features",
       "target": "character:miss-monday"
+    },
+    {
+      "type": "features",
+      "target": "character:negikuma-maria"
     }
   ],
   "slug_history": [

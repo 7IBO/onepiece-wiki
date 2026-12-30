@@ -84,6 +84,10 @@
     {
       "type": "features",
       "target": "character:miss-goldenweek"
+    },
+    {
+      "type": "features",
+      "target": "character:samurai-batts"
     }
   ],
   "slug_history": [

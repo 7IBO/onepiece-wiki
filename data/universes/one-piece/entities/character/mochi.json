@@ -1,0 +1,26 @@
+{
+  "id": "character:mochi",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "mochi",
+  "canonical_name_key": "character.mochi.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.mochi.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:646"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:646"
+      }
+    ],
+    "gender": {
+      "value": "male"
+    }
+  },
+  "relations": []
+}

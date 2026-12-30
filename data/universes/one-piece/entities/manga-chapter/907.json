@@ -220,6 +220,18 @@
     {
       "type": "features",
       "target": "character:stussy"
+    },
+    {
+      "type": "features",
+      "target": "character:wheel"
+    },
+    {
+      "type": "features",
+      "target": "character:tritobu"
+    },
+    {
+      "type": "features",
+      "target": "character:gismonda"
     }
   ],
   "slug_history": [

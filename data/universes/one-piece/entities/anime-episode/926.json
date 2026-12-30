@@ -167,6 +167,14 @@
     {
       "type": "features",
       "target": "character:kazekage"
+    },
+    {
+      "type": "features",
+      "target": "character:yazaemon"
+    },
+    {
+      "type": "features",
+      "target": "character:inukai"
     }
   ],
   "slug_history": [

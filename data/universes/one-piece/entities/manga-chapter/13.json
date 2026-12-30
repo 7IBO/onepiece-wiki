@@ -65,6 +65,13 @@
     {
       "type": "features",
       "target": "character:richie"
+    },
+    {
+      "type": "features",
+      "target": "character:hocker",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
     }
   ],
   "slug_history": [

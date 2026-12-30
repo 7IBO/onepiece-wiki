@@ -75,6 +75,14 @@
       "qualifiers": {
         "appearance_type": "flashback"
       }
+    },
+    {
+      "type": "features",
+      "target": "character:outlook-iii"
+    },
+    {
+      "type": "features",
+      "target": "character:didit"
     }
   ],
   "slug_history": [

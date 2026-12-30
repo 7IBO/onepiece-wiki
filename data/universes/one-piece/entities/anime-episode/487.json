@@ -182,6 +182,10 @@
     {
       "type": "features",
       "target": "character:haruta"
+    },
+    {
+      "type": "features",
+      "target": "character:happygun"
     }
   ],
   "slug_history": [

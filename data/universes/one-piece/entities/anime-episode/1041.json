@@ -162,6 +162,13 @@
     {
       "type": "features",
       "target": "character:uni"
+    },
+    {
+      "type": "features",
+      "target": "character:kamakirigirl",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
     }
   ],
   "slug_history": [

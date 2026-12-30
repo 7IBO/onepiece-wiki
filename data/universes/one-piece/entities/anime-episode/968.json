@@ -175,6 +175,10 @@
     {
       "type": "features",
       "target": "character:petermoo"
+    },
+    {
+      "type": "features",
+      "target": "character:jacksonbanner"
     }
   ],
   "slug_history": [

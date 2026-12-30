@@ -61,6 +61,13 @@
     {
       "type": "features",
       "target": "character:tsurujo"
+    },
+    {
+      "type": "features",
+      "target": "character:mihar",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
     }
   ],
   "slug_history": [

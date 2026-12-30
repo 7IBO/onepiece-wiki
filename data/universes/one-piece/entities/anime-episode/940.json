@@ -169,6 +169,21 @@
     {
       "type": "features",
       "target": "character:kojuro"
+    },
+    {
+      "type": "features",
+      "target": "character:hoisassa"
+    },
+    {
+      "type": "features",
+      "target": "character:jigokukamabuta-megatenpanchiro",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:genrin"
     }
   ],
   "slug_history": [

@@ -261,6 +261,43 @@
     {
       "type": "features",
       "target": "character:morgans"
+    },
+    {
+      "type": "features",
+      "target": "character:uraya-mashikatta"
+    },
+    {
+      "type": "features",
+      "target": "character:jabari"
+    },
+    {
+      "type": "features",
+      "target": "character:nashi"
+    },
+    {
+      "type": "features",
+      "target": "character:vincent"
+    },
+    {
+      "type": "features",
+      "target": "character:sauce",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:ramen",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:furrari",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
     }
   ],
   "slug_history": [

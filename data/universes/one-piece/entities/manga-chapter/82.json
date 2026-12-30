@@ -93,6 +93,14 @@
     {
       "type": "features",
       "target": "character:johnny"
+    },
+    {
+      "type": "features",
+      "target": "character:kaneshiro"
+    },
+    {
+      "type": "features",
+      "target": "character:shioyaki"
     }
   ],
   "slug_history": [

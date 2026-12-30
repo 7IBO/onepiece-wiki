@@ -119,6 +119,10 @@
     {
       "type": "features",
       "target": "character:honner"
+    },
+    {
+      "type": "features",
+      "target": "character:ubau"
     }
   ],
   "slug_history": [

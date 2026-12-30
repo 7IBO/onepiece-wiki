@@ -233,6 +233,22 @@
     {
       "type": "features",
       "target": "character:kojuro"
+    },
+    {
+      "type": "features",
+      "target": "character:garudan"
+    },
+    {
+      "type": "features",
+      "target": "character:hatsume"
+    },
+    {
+      "type": "features",
+      "target": "character:hikkomitsukumai"
+    },
+    {
+      "type": "features",
+      "target": "character:tamikebao"
     }
   ],
   "slug_history": [

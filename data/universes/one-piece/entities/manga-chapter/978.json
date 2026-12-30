@@ -264,6 +264,10 @@
     {
       "type": "features",
       "target": "character:kojuro"
+    },
+    {
+      "type": "features",
+      "target": "character:usunoro"
     }
   ],
   "slug_history": [

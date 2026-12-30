@@ -110,6 +110,18 @@
     {
       "type": "features",
       "target": "character:seira"
+    },
+    {
+      "type": "features",
+      "target": "character:kasagoba"
+    },
+    {
+      "type": "features",
+      "target": "character:kairen"
+    },
+    {
+      "type": "features",
+      "target": "character:sora"
     }
   ],
   "slug_history": [

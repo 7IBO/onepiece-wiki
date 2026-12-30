@@ -63,6 +63,18 @@
     {
       "type": "features",
       "target": "character:dobon"
+    },
+    {
+      "type": "features",
+      "target": "character:waruno-furishiro"
+    },
+    {
+      "type": "features",
+      "target": "character:ibiributsu"
+    },
+    {
+      "type": "features",
+      "target": "character:donannoyo"
     }
   ],
   "slug_history": [

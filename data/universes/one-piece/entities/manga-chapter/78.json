@@ -88,6 +88,10 @@
     {
       "type": "features",
       "target": "character:pisaro"
+    },
+    {
+      "type": "features",
+      "target": "character:kaneshiro"
     }
   ],
   "slug_history": [

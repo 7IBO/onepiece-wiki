@@ -82,6 +82,10 @@
     {
       "type": "features",
       "target": "character:pandaman"
+    },
+    {
+      "type": "features",
+      "target": "character:unigaro"
     }
   ],
   "slug_history": [

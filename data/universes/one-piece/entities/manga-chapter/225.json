@@ -132,6 +132,10 @@
     {
       "type": "features",
       "target": "character:muret"
+    },
+    {
+      "type": "features",
+      "target": "character:terry"
     }
   ],
   "slug_history": [

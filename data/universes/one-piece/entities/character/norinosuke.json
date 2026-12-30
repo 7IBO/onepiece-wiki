@@ -1,0 +1,25 @@
+{
+  "id": "character:norinosuke",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "norinosuke",
+  "canonical_name_key": "character.norinosuke.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.norinosuke.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:1024"
+      }
+    ],
+    "status": [
+      {
+        "value": "unknown"
+      }
+    ],
+    "gender": {
+      "value": "male"
+    }
+  },
+  "relations": []
+}

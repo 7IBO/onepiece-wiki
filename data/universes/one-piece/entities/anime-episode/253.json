@@ -115,6 +115,10 @@
     {
       "type": "features",
       "target": "character:gonbe"
+    },
+    {
+      "type": "features",
+      "target": "character:stevie"
     }
   ],
   "slug_history": [

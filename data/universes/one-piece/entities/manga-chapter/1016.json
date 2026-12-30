@@ -140,6 +140,10 @@
     {
       "type": "features",
       "target": "character:tsugaru-umi"
+    },
+    {
+      "type": "features",
+      "target": "character:horseman"
     }
   ],
   "slug_history": [

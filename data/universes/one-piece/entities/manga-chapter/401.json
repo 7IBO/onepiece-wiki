@@ -86,6 +86,10 @@
     {
       "type": "features",
       "target": "character:jabra"
+    },
+    {
+      "type": "features",
+      "target": "character:suzume"
     }
   ],
   "slug_history": [

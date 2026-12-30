@@ -75,6 +75,10 @@
     {
       "type": "features",
       "target": "character:robson"
+    },
+    {
+      "type": "features",
+      "target": "character:negikuma-maria"
     }
   ],
   "slug_history": [

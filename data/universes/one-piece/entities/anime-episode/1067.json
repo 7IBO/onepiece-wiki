@@ -289,6 +289,26 @@
     {
       "type": "features",
       "target": "character:gig"
+    },
+    {
+      "type": "features",
+      "target": "character:quincy"
+    },
+    {
+      "type": "features",
+      "target": "character:house"
+    },
+    {
+      "type": "features",
+      "target": "character:hip"
+    },
+    {
+      "type": "features",
+      "target": "character:reck"
+    },
+    {
+      "type": "features",
+      "target": "character:jaguar"
     }
   ],
   "slug_history": [

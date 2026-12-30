@@ -157,6 +157,17 @@
     {
       "type": "features",
       "target": "character:manjaro"
+    },
+    {
+      "type": "features",
+      "target": "character:nora-gitsune"
+    },
+    {
+      "type": "features",
+      "target": "character:humphrey",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
     }
   ],
   "slug_history": [

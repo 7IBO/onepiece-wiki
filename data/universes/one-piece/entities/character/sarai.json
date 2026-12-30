@@ -1,0 +1,43 @@
+{
+  "id": "character:sarai",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "sarai",
+  "canonical_name_key": "character.sarai.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.sarai.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:1024"
+      }
+    ],
+    "status": [
+      {
+        "value": "unknown"
+      }
+    ],
+    "occupation": [
+      {
+        "value": [
+          "pirate"
+        ],
+        "since": "manga-chapter:1024"
+      }
+    ],
+    "gender": {
+      "value": "male"
+    }
+  },
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "crew:takotopus-pirates",
+      "qualifiers": {
+        "since": "manga-chapter:1024",
+        "until": "manga-chapter:1024",
+        "loyalty_status": "former_member"
+      }
+    }
+  ]
+}

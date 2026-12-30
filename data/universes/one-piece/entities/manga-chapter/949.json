@@ -131,6 +131,10 @@
     {
       "type": "features",
       "target": "character:tama"
+    },
+    {
+      "type": "features",
+      "target": "character:uzuki-namida"
     }
   ],
   "slug_history": [

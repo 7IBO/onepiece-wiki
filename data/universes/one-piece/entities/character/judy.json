@@ -1,0 +1,29 @@
+{
+  "id": "character:judy",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "judy",
+  "canonical_name_key": "character.judy.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.judy.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:646"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:646"
+      }
+    ],
+    "birthday": {
+      "value": "11-02"
+    },
+    "gender": {
+      "value": "male"
+    }
+  },
+  "relations": []
+}

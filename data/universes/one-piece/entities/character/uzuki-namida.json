@@ -1,0 +1,42 @@
+{
+  "id": "character:uzuki-namida",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "uzuki-namida",
+  "canonical_name_key": "character.uzuki-namida.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.uzuki-namida.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:1024"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:1024"
+      }
+    ],
+    "occupation": [
+      {
+        "value": [
+          "samurai"
+        ],
+        "since": "manga-chapter:1024"
+      }
+    ],
+    "gender": {
+      "value": "male"
+    }
+  },
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "organization:uzuki-family",
+      "qualifiers": {
+        "since": "manga-chapter:1024"
+      }
+    }
+  ]
+}

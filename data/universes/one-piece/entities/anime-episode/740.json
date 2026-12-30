@@ -129,6 +129,22 @@
     {
       "type": "features",
       "target": "character:leo"
+    },
+    {
+      "type": "features",
+      "target": "character:hototogisu"
+    },
+    {
+      "type": "features",
+      "target": "character:shin-detamaruka"
+    },
+    {
+      "type": "features",
+      "target": "character:shin-jaiya"
+    },
+    {
+      "type": "features",
+      "target": "character:tegata-ringana"
     }
   ],
   "slug_history": [

@@ -1,0 +1,29 @@
+{
+  "id": "character:mummy-mee",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "mummy-mee",
+  "canonical_name_key": "character.mummy-mee.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.mummy-mee.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:226"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:226"
+      }
+    ],
+    "birthday": {
+      "value": "11-21"
+    },
+    "gender": {
+      "value": "female"
+    }
+  },
+  "relations": []
+}

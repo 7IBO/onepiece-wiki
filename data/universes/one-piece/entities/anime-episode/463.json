@@ -154,6 +154,10 @@
     {
       "type": "features",
       "target": "character:fossa"
+    },
+    {
+      "type": "features",
+      "target": "character:namur"
     }
   ],
   "slug_history": [

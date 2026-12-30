@@ -87,6 +87,14 @@
     {
       "type": "features",
       "target": "character:tsugaru-umi"
+    },
+    {
+      "type": "features",
+      "target": "character:toyama-tsujigiro"
+    },
+    {
+      "type": "features",
+      "target": "character:giro-chintaro"
     }
   ],
   "slug_history": [

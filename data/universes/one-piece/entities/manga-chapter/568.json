@@ -113,6 +113,18 @@
     {
       "type": "features",
       "target": "character:fossa"
+    },
+    {
+      "type": "features",
+      "target": "character:pavlik"
+    },
+    {
+      "type": "features",
+      "target": "character:rush"
+    },
+    {
+      "type": "features",
+      "target": "character:elmy"
     }
   ],
   "slug_history": [

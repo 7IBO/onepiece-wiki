@@ -83,6 +83,10 @@
     {
       "type": "features",
       "target": "character:senor-pink"
+    },
+    {
+      "type": "features",
+      "target": "character:x-drake"
     }
   ],
   "slug_history": [

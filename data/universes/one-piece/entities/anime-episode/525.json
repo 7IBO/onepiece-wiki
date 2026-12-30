@@ -85,6 +85,14 @@
     {
       "type": "features",
       "target": "character:wadatsumi"
+    },
+    {
+      "type": "features",
+      "target": "character:tibany"
+    },
+    {
+      "type": "features",
+      "target": "character:surume"
     }
   ],
   "slug_history": [

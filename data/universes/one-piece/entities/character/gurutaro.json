@@ -1,0 +1,43 @@
+{
+  "id": "character:gurutaro",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "gurutaro",
+  "canonical_name_key": "character.gurutaro.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.gurutaro.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:1024"
+      }
+    ],
+    "status": [
+      {
+        "value": "unknown"
+      }
+    ],
+    "occupation": [
+      {
+        "value": [
+          "samurai"
+        ],
+        "since": "manga-chapter:1024"
+      }
+    ],
+    "gender": {
+      "value": "male"
+    }
+  },
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "organization:mimawarigumi",
+      "qualifiers": {
+        "since": "manga-chapter:1024",
+        "until": "manga-chapter:1024",
+        "loyalty_status": "former_member"
+      }
+    }
+  ]
+}

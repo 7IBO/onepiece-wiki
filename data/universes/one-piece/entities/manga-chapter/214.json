@@ -124,6 +124,10 @@
     {
       "type": "features",
       "target": "character:hikoichi"
+    },
+    {
+      "type": "features",
+      "target": "character:shine"
     }
   ],
   "slug_history": [

@@ -1,0 +1,34 @@
+{
+  "id": "character:gattenshochinosukeo",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "gattenshochinosukeo",
+  "canonical_name_key": "character.gattenshochinosukeo.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.gattenshochinosukeo.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:1024"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:1024"
+      }
+    ],
+    "occupation": [
+      {
+        "value": [
+          "shipwright"
+        ],
+        "since": "manga-chapter:1024"
+      }
+    ],
+    "gender": {
+      "value": "male"
+    }
+  },
+  "relations": []
+}

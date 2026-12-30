@@ -1,0 +1,42 @@
+{
+  "id": "character:pavlik",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "pavlik",
+  "canonical_name_key": "character.pavlik.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.pavlik.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:594"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:594"
+      }
+    ],
+    "occupation": [
+      {
+        "value": [
+          "pirate"
+        ],
+        "since": "manga-chapter:594"
+      }
+    ],
+    "gender": {
+      "value": "male"
+    }
+  },
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "crew:whitebeard-pirates",
+      "qualifiers": {
+        "since": "manga-chapter:594"
+      }
+    }
+  ]
+}

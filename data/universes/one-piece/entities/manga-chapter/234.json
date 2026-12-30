@@ -132,6 +132,14 @@
     {
       "type": "features",
       "target": "character:stainless"
+    },
+    {
+      "type": "features",
+      "target": "character:tate"
+    },
+    {
+      "type": "features",
+      "target": "character:mozambia"
     }
   ],
   "slug_history": [

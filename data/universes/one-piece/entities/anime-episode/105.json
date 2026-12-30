@@ -114,6 +114,14 @@
     {
       "type": "features",
       "target": "character:pandaman"
+    },
+    {
+      "type": "features",
+      "target": "character:natto"
+    },
+    {
+      "type": "features",
+      "target": "character:okame"
     }
   ],
   "slug_history": [

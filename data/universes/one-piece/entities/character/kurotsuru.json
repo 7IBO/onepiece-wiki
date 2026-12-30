@@ -1,0 +1,33 @@
+{
+  "id": "character:kurotsuru",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "kurotsuru",
+  "canonical_name_key": "character.kurotsuru.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.kurotsuru.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:646"
+      }
+    ],
+    "status": [
+      {
+        "value": "unknown"
+      }
+    ],
+    "occupation": [
+      {
+        "value": [
+          "doctor"
+        ],
+        "since": "manga-chapter:646"
+      }
+    ],
+    "gender": {
+      "value": "male"
+    }
+  },
+  "relations": []
+}

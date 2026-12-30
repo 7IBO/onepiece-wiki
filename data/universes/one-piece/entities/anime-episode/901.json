@@ -108,6 +108,18 @@
     {
       "type": "features",
       "target": "character:trafalgar-law"
+    },
+    {
+      "type": "features",
+      "target": "character:hiroshi"
+    },
+    {
+      "type": "features",
+      "target": "character:wakasa"
+    },
+    {
+      "type": "features",
+      "target": "character:saikoro"
     }
   ],
   "slug_history": [

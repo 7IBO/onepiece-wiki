@@ -217,6 +217,18 @@
     {
       "type": "features",
       "target": "character:kojuro"
+    },
+    {
+      "type": "features",
+      "target": "character:kamekichi"
+    },
+    {
+      "type": "features",
+      "target": "character:dotaku"
+    },
+    {
+      "type": "features",
+      "target": "character:waruno-furishiro"
     }
   ],
   "slug_history": [

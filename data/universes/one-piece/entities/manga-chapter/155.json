@@ -217,6 +217,24 @@
       "qualifiers": {
         "appearance_type": "portrait"
       }
+    },
+    {
+      "type": "features",
+      "target": "character:puppu"
+    },
+    {
+      "type": "features",
+      "target": "character:miss-thursday",
+      "qualifiers": {
+        "appearance_type": "mentioned"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:miss-saturday",
+      "qualifiers": {
+        "appearance_type": "mentioned"
+      }
     }
   ],
   "slug_history": [

@@ -96,6 +96,10 @@
     {
       "type": "features",
       "target": "character:mashikaku"
+    },
+    {
+      "type": "features",
+      "target": "character:yoshimoto"
     }
   ],
   "slug_history": [

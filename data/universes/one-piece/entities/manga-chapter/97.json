@@ -95,6 +95,10 @@
     {
       "type": "features",
       "target": "character:ipponume"
+    },
+    {
+      "type": "features",
+      "target": "character:hanger"
     }
   ],
   "slug_history": [

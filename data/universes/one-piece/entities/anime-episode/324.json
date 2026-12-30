@@ -235,6 +235,10 @@
     {
       "type": "features",
       "target": "character:footbianco"
+    },
+    {
+      "type": "features",
+      "target": "character:terry-gilteo"
     }
   ],
   "slug_history": [

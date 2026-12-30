@@ -101,6 +101,10 @@
     {
       "type": "features",
       "target": "character:minokoala"
+    },
+    {
+      "type": "features",
+      "target": "character:dobby-ibadonbo"
     }
   ],
   "slug_history": [

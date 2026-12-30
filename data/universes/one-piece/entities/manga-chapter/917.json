@@ -99,6 +99,18 @@
       "qualifiers": {
         "appearance_type": "flashback"
       }
+    },
+    {
+      "type": "features",
+      "target": "character:inoichibannosuke"
+    },
+    {
+      "type": "features",
+      "target": "character:yame"
+    },
+    {
+      "type": "features",
+      "target": "character:kinbo"
     }
   ],
   "slug_history": [

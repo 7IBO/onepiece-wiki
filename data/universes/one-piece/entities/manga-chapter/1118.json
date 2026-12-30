@@ -161,6 +161,14 @@
     {
       "type": "features",
       "target": "character:emet"
+    },
+    {
+      "type": "features",
+      "target": "character:miss-catherina"
+    },
+    {
+      "type": "features",
+      "target": "character:nanday"
     }
   ],
   "slug_history": [

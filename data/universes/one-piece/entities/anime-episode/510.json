@@ -121,6 +121,10 @@
     {
       "type": "features",
       "target": "character:shanba"
+    },
+    {
+      "type": "features",
+      "target": "character:tsunokkov"
     }
   ],
   "slug_history": [

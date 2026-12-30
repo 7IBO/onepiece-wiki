@@ -1,0 +1,25 @@
+{
+  "id": "character:oiwa",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "oiwa",
+  "canonical_name_key": "character.oiwa.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.oiwa.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:1024"
+      }
+    ],
+    "status": [
+      {
+        "value": "unknown"
+      }
+    ],
+    "gender": {
+      "value": "male"
+    }
+  },
+  "relations": []
+}

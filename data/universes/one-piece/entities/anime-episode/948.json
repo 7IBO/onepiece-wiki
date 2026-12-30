@@ -83,6 +83,14 @@
     {
       "type": "features",
       "target": "character:killer"
+    },
+    {
+      "type": "features",
+      "target": "character:hareji"
+    },
+    {
+      "type": "features",
+      "target": "character:zangirimaru"
     }
   ],
   "slug_history": [

@@ -148,6 +148,10 @@
     {
       "type": "features",
       "target": "character:rakuyo"
+    },
+    {
+      "type": "features",
+      "target": "character:namur"
     }
   ],
   "slug_history": [

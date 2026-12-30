@@ -15,7 +15,17 @@ this file is the current status + the open threads.
 > consciemment, pas à les interdire. Casser + migrer le corpus d'un
 > coup est le mode normal.
 
-**Last updated**: 2026-12-30 (races)
+**Last updated**: 2026-12-30 (personnages secondaires)
+
+## 2026-12-30 : personnages vus dans un à quatre chapitres
+
+- 263 personnages de plus ont leur page : nom, équipage ou famille, métier et
+  1 074 apparitions. Le nom attend le chapitre, ou le dernier chapitre du livre,
+  qui le donne (`data/import/character-names.json`).
+- Laissés de côté : ceux dont aucune source ne date le nom, ceux des films et
+  de l'anime, les groupes, et quatre homonymes (Ganryu, Ikkaku, Kagero, Kaku).
+- Le tome 111 donne la prime minimale des Marines par grade : 30 de plus l'ont,
+  et toutes attendent le dernier chapitre du tome (1133).
 
 ## 2026-12-30 : races
 
@@ -184,8 +194,6 @@ this file is the current status + the open threads.
   au chapitre qui donne son nom. Le wiki compte 891 personnages.
 - Une identité cachée le reste : le gardien du pont est Gyukimaru jusqu'au
   953, et le noble Mjosgard ne dit pas sa famille avant le 907.
-- Les primes du Cross Guild sur les vice-amiraux n'ont pas de chapitre dans
-  la copie : laissées de côté.
 
 ## 2026-12-30 : les autres fiches prennent leur nom français
 
@@ -225,8 +233,6 @@ this file is the current status + the open threads.
   272 à 300.
 - Un âge donné par un chapitre ne s'affiche plus avant lui : l'import le
   datait mal, douze fiches sont corrigées.
-- Les primes du Cross Guild sur Tsuru, Momonga, Doberman et Strawberry n'ont
-  pas de chapitre dans la copie : elles sont laissées de côté.
 
 ## 2026-12-29 : 28 lieux ajoutés, les autres rangés
 

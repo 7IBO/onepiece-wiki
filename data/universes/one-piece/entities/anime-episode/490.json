@@ -207,6 +207,17 @@
     {
       "type": "features",
       "target": "character:usakkov"
+    },
+    {
+      "type": "features",
+      "target": "character:dobby-ibadonbo",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:tsunokkov"
     }
   ],
   "slug_history": [

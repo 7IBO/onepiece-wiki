@@ -170,6 +170,10 @@
     {
       "type": "features",
       "target": "character:suleiman"
+    },
+    {
+      "type": "features",
+      "target": "character:hototogisu"
     }
   ],
   "slug_history": [

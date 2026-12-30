@@ -232,6 +232,14 @@
     {
       "type": "features",
       "target": "character:dragon"
+    },
+    {
+      "type": "features",
+      "target": "character:ramen"
+    },
+    {
+      "type": "features",
+      "target": "character:tea-iv"
     }
   ],
   "slug_history": [

@@ -83,6 +83,22 @@
     {
       "type": "features",
       "target": "character:trafalgar-law"
+    },
+    {
+      "type": "features",
+      "target": "character:rabbitman"
+    },
+    {
+      "type": "features",
+      "target": "character:kinbo"
+    },
+    {
+      "type": "features",
+      "target": "character:yame"
+    },
+    {
+      "type": "features",
+      "target": "character:inoichibannosuke"
     }
   ],
   "slug_history": [

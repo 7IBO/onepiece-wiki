@@ -1,0 +1,41 @@
+{
+  "id": "character:emma",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "emma",
+  "canonical_name_key": "character.emma.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.emma.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:1071"
+      }
+    ],
+    "status": [
+      {
+        "value": "unknown"
+      }
+    ],
+    "occupation": [
+      {
+        "value": [
+          "pirate"
+        ],
+        "since": "manga-chapter:1071"
+      }
+    ],
+    "gender": {
+      "value": "female"
+    }
+  },
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "crew:kid-pirates",
+      "qualifiers": {
+        "since": "manga-chapter:1071"
+      }
+    }
+  ]
+}

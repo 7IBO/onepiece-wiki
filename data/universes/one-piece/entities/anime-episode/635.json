@@ -110,6 +110,10 @@
     {
       "type": "features",
       "target": "character:momonosuke"
+    },
+    {
+      "type": "features",
+      "target": "character:gismonda"
     }
   ],
   "slug_history": [

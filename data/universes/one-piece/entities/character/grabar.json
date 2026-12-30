@@ -1,0 +1,26 @@
+{
+  "id": "character:grabar",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "grabar",
+  "canonical_name_key": "character.grabar.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.grabar.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:731"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:731"
+      }
+    ],
+    "gender": {
+      "value": "female"
+    }
+  },
+  "relations": []
+}

@@ -201,6 +201,18 @@
     {
       "type": "features",
       "target": "character:wire"
+    },
+    {
+      "type": "features",
+      "target": "character:haritsu-kendiyo"
+    },
+    {
+      "type": "features",
+      "target": "character:kasa"
+    },
+    {
+      "type": "features",
+      "target": "character:fishbonen"
     }
   ],
   "slug_history": [

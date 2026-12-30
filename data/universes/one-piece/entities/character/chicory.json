@@ -1,0 +1,42 @@
+{
+  "id": "character:chicory",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "chicory",
+  "canonical_name_key": "character.chicory.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.chicory.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:1024"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:1024"
+      }
+    ],
+    "occupation": [
+      {
+        "value": [
+          "pirate"
+        ],
+        "since": "manga-chapter:1024"
+      }
+    ],
+    "gender": {
+      "value": "female"
+    }
+  },
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "crew:tontatta-pirates",
+      "qualifiers": {
+        "since": "manga-chapter:1024"
+      }
+    }
+  ]
+}

@@ -95,6 +95,14 @@
     {
       "type": "features",
       "target": "character:muret"
+    },
+    {
+      "type": "features",
+      "target": "character:okome"
+    },
+    {
+      "type": "features",
+      "target": "character:terry"
     }
   ],
   "slug_history": [

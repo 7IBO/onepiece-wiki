@@ -125,6 +125,13 @@
     {
       "type": "features",
       "target": "character:turco"
+    },
+    {
+      "type": "features",
+      "target": "character:nora-gitsune",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
     }
   ],
   "slug_history": [

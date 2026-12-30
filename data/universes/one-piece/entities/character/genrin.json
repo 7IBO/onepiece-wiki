@@ -1,0 +1,26 @@
+{
+  "id": "character:genrin",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "genrin",
+  "canonical_name_key": "character.genrin.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.genrin.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:1024"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:1024"
+      }
+    ],
+    "gender": {
+      "value": "male"
+    }
+  },
+  "relations": []
+}

@@ -185,6 +185,10 @@
     {
       "type": "features",
       "target": "character:nokokuwa-police"
+    },
+    {
+      "type": "features",
+      "target": "character:kamakirigirl"
     }
   ],
   "slug_history": [

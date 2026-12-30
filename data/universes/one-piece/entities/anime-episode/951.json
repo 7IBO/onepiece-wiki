@@ -190,6 +190,18 @@
     {
       "type": "features",
       "target": "character:ikkaku"
+    },
+    {
+      "type": "features",
+      "target": "character:garudan"
+    },
+    {
+      "type": "features",
+      "target": "character:hatsume"
+    },
+    {
+      "type": "features",
+      "target": "character:hikkomitsukumai"
     }
   ],
   "slug_history": [

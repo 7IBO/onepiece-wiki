@@ -118,6 +118,10 @@
     {
       "type": "features",
       "target": "character:epoida"
+    },
+    {
+      "type": "features",
+      "target": "character:sarai"
     }
   ],
   "slug_history": [

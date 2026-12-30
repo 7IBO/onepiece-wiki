@@ -214,6 +214,25 @@
     {
       "type": "features",
       "target": "character:clione"
+    },
+    {
+      "type": "features",
+      "target": "character:haritsu-kendiyo",
+      "qualifiers": {
+        "appearance_type": "imagined"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:papas"
+    },
+    {
+      "type": "features",
+      "target": "character:quincy"
+    },
+    {
+      "type": "features",
+      "target": "character:hip"
     }
   ],
   "slug_history": [

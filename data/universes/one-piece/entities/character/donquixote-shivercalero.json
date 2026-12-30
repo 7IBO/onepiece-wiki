@@ -1,0 +1,42 @@
+{
+  "id": "character:donquixote-shivercalero",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "donquixote-shivercalero",
+  "canonical_name_key": "character.donquixote-shivercalero.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.donquixote-shivercalero.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:1024"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:1024"
+      }
+    ],
+    "occupation": [
+      {
+        "value": [
+          "noble"
+        ],
+        "since": "manga-chapter:1024"
+      }
+    ],
+    "gender": {
+      "value": "male"
+    }
+  },
+  "relations": [
+    {
+      "type": "resides-in",
+      "target": "location:mary-geoise",
+      "qualifiers": {
+        "since": "manga-chapter:1024"
+      }
+    }
+  ]
+}

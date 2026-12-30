@@ -108,6 +108,10 @@
     {
       "type": "features",
       "target": "character:kebi"
+    },
+    {
+      "type": "features",
+      "target": "character:natto"
     }
   ],
   "slug_history": [

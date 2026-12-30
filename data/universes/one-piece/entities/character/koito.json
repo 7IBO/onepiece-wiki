@@ -1,0 +1,26 @@
+{
+  "id": "character:koito",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "koito",
+  "canonical_name_key": "character.koito.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.koito.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:1024"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:1024"
+      }
+    ],
+    "gender": {
+      "value": "female"
+    }
+  },
+  "relations": []
+}

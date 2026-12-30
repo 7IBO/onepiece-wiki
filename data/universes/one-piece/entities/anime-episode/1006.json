@@ -257,6 +257,18 @@
     {
       "type": "features",
       "target": "character:gangaru"
+    },
+    {
+      "type": "features",
+      "target": "character:jumper"
+    },
+    {
+      "type": "features",
+      "target": "character:usunoro"
+    },
+    {
+      "type": "features",
+      "target": "character:hatsume"
     }
   ],
   "slug_history": [

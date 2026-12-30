@@ -1,0 +1,33 @@
+{
+  "id": "character:jigokukamabuta-megatenpanchiro",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "jigokukamabuta-megatenpanchiro",
+  "canonical_name_key": "character.jigokukamabuta-megatenpanchiro.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.jigokukamabuta-megatenpanchiro.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:1024"
+      }
+    ],
+    "status": [
+      {
+        "value": "unknown"
+      }
+    ],
+    "gender": {
+      "value": "male"
+    }
+  },
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "organization:shimotsuki-family",
+      "qualifiers": {
+        "since": "manga-chapter:1024"
+      }
+    }
+  ]
+}

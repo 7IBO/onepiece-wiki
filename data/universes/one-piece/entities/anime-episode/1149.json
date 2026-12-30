@@ -424,6 +424,14 @@
     {
       "type": "features",
       "target": "character:silvers-rayleigh"
+    },
+    {
+      "type": "features",
+      "target": "character:sam"
+    },
+    {
+      "type": "features",
+      "target": "character:iyan-eno-chinode"
     }
   ],
   "slug_history": [

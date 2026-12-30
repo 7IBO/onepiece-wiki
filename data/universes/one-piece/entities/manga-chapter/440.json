@@ -213,6 +213,14 @@
       "qualifiers": {
         "appearance_type": "cover_story"
       }
+    },
+    {
+      "type": "features",
+      "target": "character:terry-gilteo"
+    },
+    {
+      "type": "features",
+      "target": "character:negikuma-maria"
     }
   ],
   "slug_history": [

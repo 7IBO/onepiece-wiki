@@ -1,0 +1,26 @@
+{
+  "id": "character:serizawa",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "serizawa",
+  "canonical_name_key": "character.serizawa.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.serizawa.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:1024"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:1024"
+      }
+    ],
+    "gender": {
+      "value": "male"
+    }
+  },
+  "relations": []
+}

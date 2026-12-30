@@ -162,6 +162,13 @@
     {
       "type": "features",
       "target": "character:rakuyo"
+    },
+    {
+      "type": "features",
+      "target": "character:renona-topakka",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
     }
   ],
   "slug_history": [

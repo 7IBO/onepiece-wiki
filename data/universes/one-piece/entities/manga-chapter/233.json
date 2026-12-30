@@ -146,6 +146,14 @@
     {
       "type": "features",
       "target": "character:muret"
+    },
+    {
+      "type": "features",
+      "target": "character:jobo"
+    },
+    {
+      "type": "features",
+      "target": "character:master"
     }
   ],
   "slug_history": [

@@ -1,0 +1,29 @@
+{
+  "id": "character:moodie",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "moodie",
+  "canonical_name_key": "character.moodie.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.moodie.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:226"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:226"
+      }
+    ],
+    "birthday": {
+      "value": "11-17"
+    },
+    "gender": {
+      "value": "female"
+    }
+  },
+  "relations": []
+}

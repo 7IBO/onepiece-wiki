@@ -104,6 +104,14 @@
       "qualifiers": {
         "appearance_type": "flashback"
       }
+    },
+    {
+      "type": "features",
+      "target": "character:goo"
+    },
+    {
+      "type": "features",
+      "target": "character:egana"
     }
   ],
   "slug_history": [

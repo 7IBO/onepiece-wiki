@@ -234,6 +234,18 @@
     {
       "type": "features",
       "target": "character:fossa"
+    },
+    {
+      "type": "features",
+      "target": "character:pavlik"
+    },
+    {
+      "type": "features",
+      "target": "character:happygun"
+    },
+    {
+      "type": "features",
+      "target": "character:wallem"
     }
   ],
   "slug_history": [

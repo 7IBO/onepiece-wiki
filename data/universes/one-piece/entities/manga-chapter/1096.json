@@ -157,6 +157,10 @@
     {
       "type": "features",
       "target": "character:totts"
+    },
+    {
+      "type": "features",
+      "target": "character:yui"
     }
   ],
   "slug_history": [

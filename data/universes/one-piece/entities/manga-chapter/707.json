@@ -164,6 +164,10 @@
     {
       "type": "features",
       "target": "character:jeet"
+    },
+    {
+      "type": "features",
+      "target": "character:mukkashimi-tower"
     }
   ],
   "slug_history": [

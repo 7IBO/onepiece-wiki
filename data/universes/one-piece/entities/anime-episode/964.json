@@ -115,6 +115,14 @@
     {
       "type": "features",
       "target": "character:fossa"
+    },
+    {
+      "type": "features",
+      "target": "character:kinga"
+    },
+    {
+      "type": "features",
+      "target": "character:urbain"
     }
   ],
   "slug_history": [

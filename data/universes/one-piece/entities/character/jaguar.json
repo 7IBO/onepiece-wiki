@@ -1,0 +1,41 @@
+{
+  "id": "character:jaguar",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "jaguar",
+  "canonical_name_key": "character.jaguar.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.jaguar.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:1039"
+      }
+    ],
+    "status": [
+      {
+        "value": "unknown"
+      }
+    ],
+    "occupation": [
+      {
+        "value": [
+          "pirate"
+        ],
+        "since": "manga-chapter:1039"
+      }
+    ],
+    "gender": {
+      "value": "male"
+    }
+  },
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "crew:kid-pirates",
+      "qualifiers": {
+        "since": "manga-chapter:1039"
+      }
+    }
+  ]
+}

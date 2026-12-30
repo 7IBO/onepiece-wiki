@@ -139,6 +139,13 @@
     {
       "type": "features",
       "target": "character:minozebra"
+    },
+    {
+      "type": "features",
+      "target": "character:tibany",
+      "qualifiers": {
+        "appearance_type": "cover_story"
+      }
     }
   ],
   "slug_history": [

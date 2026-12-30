@@ -185,6 +185,14 @@
     {
       "type": "features",
       "target": "character:fillonce"
+    },
+    {
+      "type": "features",
+      "target": "character:miles"
+    },
+    {
+      "type": "features",
+      "target": "character:sora"
     }
   ],
   "slug_history": [

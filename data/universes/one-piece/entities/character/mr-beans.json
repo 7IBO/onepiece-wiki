@@ -1,0 +1,37 @@
+{
+  "id": "character:mr-beans",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "mr-beans",
+  "canonical_name_key": "character.mr-beans.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.mr-beans.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:226"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:226"
+      }
+    ],
+    "birthday": {
+      "value": "02-24"
+    },
+    "occupation": [
+      {
+        "value": [
+          "bounty_hunter"
+        ],
+        "since": "manga-chapter:226"
+      }
+    ],
+    "gender": {
+      "value": "male"
+    }
+  },
+  "relations": []
+}

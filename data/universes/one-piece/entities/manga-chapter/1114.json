@@ -227,6 +227,14 @@
     {
       "type": "features",
       "target": "character:hound"
+    },
+    {
+      "type": "features",
+      "target": "character:tonsfer"
+    },
+    {
+      "type": "features",
+      "target": "character:tonjil"
     }
   ],
   "slug_history": [

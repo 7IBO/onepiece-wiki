@@ -152,6 +152,18 @@
     {
       "type": "features",
       "target": "character:mosh"
+    },
+    {
+      "type": "features",
+      "target": "character:quincy"
+    },
+    {
+      "type": "features",
+      "target": "character:jaguar"
+    },
+    {
+      "type": "features",
+      "target": "character:papas"
     }
   ],
   "slug_history": [

@@ -160,6 +160,18 @@
       "qualifiers": {
         "appearance_type": "flashback"
       }
+    },
+    {
+      "type": "features",
+      "target": "character:kasagoba"
+    },
+    {
+      "type": "features",
+      "target": "character:sora"
+    },
+    {
+      "type": "features",
+      "target": "character:kairen"
     }
   ],
   "slug_history": [

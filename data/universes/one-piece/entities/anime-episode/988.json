@@ -351,6 +351,20 @@
     {
       "type": "features",
       "target": "character:uni"
+    },
+    {
+      "type": "features",
+      "target": "character:namur",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:speed-jiru",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
     }
   ],
   "slug_history": [

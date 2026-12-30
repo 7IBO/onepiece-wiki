@@ -120,6 +120,14 @@
     {
       "type": "features",
       "target": "character:nokokuwa-police"
+    },
+    {
+      "type": "features",
+      "target": "character:redwolf"
+    },
+    {
+      "type": "features",
+      "target": "character:nightcrab-girl"
     }
   ],
   "slug_history": [

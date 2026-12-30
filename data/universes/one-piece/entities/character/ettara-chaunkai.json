@@ -1,0 +1,26 @@
+{
+  "id": "character:ettara-chaunkai",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "ettara-chaunkai",
+  "canonical_name_key": "character.ettara-chaunkai.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.ettara-chaunkai.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:1024"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:1024"
+      }
+    ],
+    "gender": {
+      "value": "female"
+    }
+  },
+  "relations": []
+}

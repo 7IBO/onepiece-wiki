@@ -1,0 +1,22 @@
+{
+  "id": "character:saikoro",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "saikoro",
+  "canonical_name_key": "character.saikoro.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.saikoro.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:1024"
+      }
+    ],
+    "status": [
+      {
+        "value": "unknown"
+      }
+    ]
+  },
+  "relations": []
+}

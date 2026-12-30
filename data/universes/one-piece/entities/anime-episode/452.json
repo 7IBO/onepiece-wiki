@@ -133,6 +133,10 @@
     {
       "type": "features",
       "target": "character:pandaman"
+    },
+    {
+      "type": "features",
+      "target": "character:tsunokkov"
     }
   ],
   "slug_history": [

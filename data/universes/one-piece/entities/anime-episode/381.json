@@ -116,6 +116,14 @@
       "qualifiers": {
         "appearance_type": "flashback"
       }
+    },
+    {
+      "type": "features",
+      "target": "character:koda"
+    },
+    {
+      "type": "features",
+      "target": "character:kyuji"
     }
   ],
   "slug_history": [

@@ -149,6 +149,18 @@
     {
       "type": "features",
       "target": "character:epoida"
+    },
+    {
+      "type": "features",
+      "target": "character:ninth"
+    },
+    {
+      "type": "features",
+      "target": "character:rush"
+    },
+    {
+      "type": "features",
+      "target": "character:zodia"
     }
   ],
   "slug_history": [

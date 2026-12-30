@@ -427,6 +427,13 @@
     {
       "type": "features",
       "target": "character:jewelry-bonney"
+    },
+    {
+      "type": "features",
+      "target": "character:ramen",
+      "qualifiers": {
+        "appearance_type": "imagined"
+      }
     }
   ],
   "slug_history": [

@@ -102,6 +102,10 @@
     {
       "type": "features",
       "target": "character:pisaro"
+    },
+    {
+      "type": "features",
+      "target": "character:mummy-mee"
     }
   ],
   "slug_history": [

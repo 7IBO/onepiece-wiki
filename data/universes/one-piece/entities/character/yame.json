@@ -1,0 +1,26 @@
+{
+  "id": "character:yame",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "yame",
+  "canonical_name_key": "character.yame.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.yame.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:1024"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:1024"
+      }
+    ],
+    "gender": {
+      "value": "female"
+    }
+  },
+  "relations": []
+}

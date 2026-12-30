@@ -1,0 +1,48 @@
+{
+  "id": "character:kinoko",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "kinoko",
+  "canonical_name_key": "character.kinoko.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.kinoko.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:1024"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:1024"
+      }
+    ],
+    "bounty": [
+      {
+        "value": 100000000,
+        "since": "manga-chapter:1024"
+      }
+    ],
+    "occupation": [
+      {
+        "value": [
+          "pirate"
+        ],
+        "since": "manga-chapter:1024"
+      }
+    ],
+    "gender": {
+      "value": "male"
+    }
+  },
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "crew:buggy-pirates",
+      "qualifiers": {
+        "since": "manga-chapter:1024"
+      }
+    }
+  ]
+}

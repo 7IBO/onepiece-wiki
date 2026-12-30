@@ -55,6 +55,10 @@
     {
       "type": "features",
       "target": "character:dragon"
+    },
+    {
+      "type": "features",
+      "target": "character:outlook-iii"
     }
   ],
   "slug_history": [

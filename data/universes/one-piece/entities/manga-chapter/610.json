@@ -100,6 +100,14 @@
     {
       "type": "features",
       "target": "character:mero"
+    },
+    {
+      "type": "features",
+      "target": "character:kasagoba"
+    },
+    {
+      "type": "features",
+      "target": "character:kairen"
     }
   ],
   "slug_history": [

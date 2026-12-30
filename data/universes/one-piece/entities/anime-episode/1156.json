@@ -198,6 +198,14 @@
     {
       "type": "features",
       "target": "character:gab"
+    },
+    {
+      "type": "features",
+      "target": "character:kikipatsu"
+    },
+    {
+      "type": "features",
+      "target": "character:maki"
     }
   ],
   "slug_history": [

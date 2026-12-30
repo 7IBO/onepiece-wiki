@@ -178,6 +178,10 @@
     {
       "type": "features",
       "target": "character:wire"
+    },
+    {
+      "type": "features",
+      "target": "character:potato"
     }
   ],
   "slug_history": [

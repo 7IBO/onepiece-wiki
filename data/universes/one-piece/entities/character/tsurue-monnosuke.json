@@ -1,0 +1,26 @@
+{
+  "id": "character:tsurue-monnosuke",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "tsurue-monnosuke",
+  "canonical_name_key": "character.tsurue-monnosuke.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.tsurue-monnosuke.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:1024"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:1024"
+      }
+    ],
+    "gender": {
+      "value": "male"
+    }
+  },
+  "relations": []
+}

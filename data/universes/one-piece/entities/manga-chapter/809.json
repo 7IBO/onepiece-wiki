@@ -140,6 +140,13 @@
     {
       "type": "features",
       "target": "character:tristan"
+    },
+    {
+      "type": "features",
+      "target": "character:keith",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
     }
   ],
   "slug_history": [

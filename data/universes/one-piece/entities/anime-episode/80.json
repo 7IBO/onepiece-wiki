@@ -67,6 +67,10 @@
     {
       "type": "features",
       "target": "character:wapol"
+    },
+    {
+      "type": "features",
+      "target": "character:negikuma-maria"
     }
   ],
   "slug_history": [

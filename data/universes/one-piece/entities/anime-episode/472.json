@@ -162,6 +162,10 @@
     {
       "type": "features",
       "target": "character:palms"
+    },
+    {
+      "type": "features",
+      "target": "character:elmy"
     }
   ],
   "slug_history": [

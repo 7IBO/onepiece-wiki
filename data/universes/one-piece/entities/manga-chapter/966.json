@@ -230,6 +230,14 @@
     {
       "type": "features",
       "target": "character:moon-isaac-jr"
+    },
+    {
+      "type": "features",
+      "target": "character:islewan"
+    },
+    {
+      "type": "features",
+      "target": "character:yui"
     }
   ],
   "slug_history": [

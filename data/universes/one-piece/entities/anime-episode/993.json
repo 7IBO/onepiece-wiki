@@ -196,6 +196,10 @@
       "qualifiers": {
         "appearance_type": "flashback"
       }
+    },
+    {
+      "type": "features",
+      "target": "character:rabbitman"
     }
   ],
   "slug_history": [

@@ -189,6 +189,10 @@
     {
       "type": "features",
       "target": "character:hound"
+    },
+    {
+      "type": "features",
+      "target": "character:jean-goen"
     }
   ],
   "slug_history": [

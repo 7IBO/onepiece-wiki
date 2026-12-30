@@ -1,0 +1,26 @@
+{
+  "id": "character:tibany",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "tibany",
+  "canonical_name_key": "character.tibany.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.tibany.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:646"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:646"
+      }
+    ],
+    "birthday": {
+      "value": "06-19"
+    }
+  },
+  "relations": []
+}

@@ -115,6 +115,10 @@
     {
       "type": "features",
       "target": "character:footbianco"
+    },
+    {
+      "type": "features",
+      "target": "character:stevie"
     }
   ],
   "slug_history": [

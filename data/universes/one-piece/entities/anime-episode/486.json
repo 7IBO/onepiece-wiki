@@ -230,6 +230,24 @@
     {
       "type": "features",
       "target": "character:rakuyo"
+    },
+    {
+      "type": "features",
+      "target": "character:speed-jiru",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:namur"
+    },
+    {
+      "type": "features",
+      "target": "character:tsunokkov",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
     }
   ],
   "slug_history": [

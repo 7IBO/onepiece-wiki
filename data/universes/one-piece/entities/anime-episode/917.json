@@ -261,6 +261,39 @@
       "qualifiers": {
         "appearance_type": "flashback"
       }
+    },
+    {
+      "type": "features",
+      "target": "character:tea-iv",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:jeep",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:lemoncheese",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:maki"
+    },
+    {
+      "type": "features",
+      "target": "character:tori"
+    },
+    {
+      "type": "features",
+      "target": "character:kikipatsu"
     }
   ],
   "slug_history": [

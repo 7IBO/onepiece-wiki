@@ -145,6 +145,10 @@
     {
       "type": "features",
       "target": "character:wire"
+    },
+    {
+      "type": "features",
+      "target": "character:marin"
     }
   ],
   "slug_history": [

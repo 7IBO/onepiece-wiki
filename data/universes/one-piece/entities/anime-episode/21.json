@@ -67,6 +67,14 @@
     {
       "type": "features",
       "target": "character:pandaman"
+    },
+    {
+      "type": "features",
+      "target": "character:lines"
+    },
+    {
+      "type": "features",
+      "target": "character:motzel"
     }
   ],
   "slug_history": [

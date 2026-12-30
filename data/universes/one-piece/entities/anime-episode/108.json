@@ -105,6 +105,10 @@
     {
       "type": "features",
       "target": "character:kebi"
+    },
+    {
+      "type": "features",
+      "target": "character:ultraking"
     }
   ],
   "slug_history": [

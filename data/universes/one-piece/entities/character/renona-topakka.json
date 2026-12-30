@@ -1,0 +1,26 @@
+{
+  "id": "character:renona-topakka",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "renona-topakka",
+  "canonical_name_key": "character.renona-topakka.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.renona-topakka.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:1024"
+      }
+    ],
+    "status": [
+      {
+        "value": "dead",
+        "since": "manga-chapter:1024"
+      }
+    ],
+    "gender": {
+      "value": "female"
+    }
+  },
+  "relations": []
+}

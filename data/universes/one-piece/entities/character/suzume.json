@@ -1,0 +1,25 @@
+{
+  "id": "character:suzume",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "suzume",
+  "canonical_name_key": "character.suzume.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.suzume.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:1024"
+      }
+    ],
+    "status": [
+      {
+        "value": "unknown"
+      }
+    ],
+    "gender": {
+      "value": "male"
+    }
+  },
+  "relations": []
+}

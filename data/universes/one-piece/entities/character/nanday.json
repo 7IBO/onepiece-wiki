@@ -1,0 +1,26 @@
+{
+  "id": "character:nanday",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "nanday",
+  "canonical_name_key": "character.nanday.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.nanday.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:1024"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:1024"
+      }
+    ],
+    "gender": {
+      "value": "male"
+    }
+  },
+  "relations": []
+}

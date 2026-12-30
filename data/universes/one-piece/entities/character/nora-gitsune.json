@@ -1,0 +1,49 @@
+{
+  "id": "character:nora-gitsune",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "nora-gitsune",
+  "canonical_name_key": "character.nora-gitsune.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.nora-gitsune.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:646"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:646"
+      }
+    ],
+    "age": [
+      {
+        "value": 13,
+        "source": "databook-card:0687"
+      }
+    ],
+    "height": [
+      {
+        "value": 103,
+        "source": "databook-card:0687"
+      }
+    ],
+    "birthday": {
+      "value": "04-10"
+    },
+    "gender": {
+      "value": "male"
+    }
+  },
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "crew:fake-straw-hat-crew",
+      "qualifiers": {
+        "since": "manga-chapter:646"
+      }
+    }
+  ]
+}

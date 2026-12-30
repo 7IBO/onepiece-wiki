@@ -126,6 +126,14 @@
     {
       "type": "features",
       "target": "character:gama-pyonnosuke"
+    },
+    {
+      "type": "features",
+      "target": "character:toyama-tsujigiro"
+    },
+    {
+      "type": "features",
+      "target": "character:massui"
     }
   ],
   "slug_history": [

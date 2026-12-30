@@ -1,0 +1,37 @@
+{
+  "id": "character:sapi",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "sapi",
+  "canonical_name_key": "character.sapi.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.sapi.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:226"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:226"
+      }
+    ],
+    "birthday": {
+      "value": "03-22"
+    },
+    "occupation": [
+      {
+        "value": [
+          "merchant"
+        ],
+        "since": "manga-chapter:226"
+      }
+    ],
+    "gender": {
+      "value": "male"
+    }
+  },
+  "relations": []
+}
