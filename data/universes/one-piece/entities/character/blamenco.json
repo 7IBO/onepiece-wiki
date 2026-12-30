@@ -40,7 +40,10 @@
     },
     {
       "type": "ate-fruit",
-      "target": "devil-fruit:poke-poke-no-mi"
+      "target": "devil-fruit:poke-poke-no-mi",
+      "qualifiers": {
+        "since": "manga-chapter:994"
+      }
     }
   ]
 }

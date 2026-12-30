@@ -43,7 +43,10 @@
     },
     {
       "type": "ate-fruit",
-      "target": "devil-fruit:kuri-kuri-no-mi"
+      "target": "devil-fruit:kuri-kuri-no-mi",
+      "qualifiers": {
+        "since": "manga-chapter:910"
+      }
     }
   ]
 }

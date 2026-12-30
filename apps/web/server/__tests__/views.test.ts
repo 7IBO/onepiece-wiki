@@ -906,10 +906,11 @@ describe.skipIf(!hasArtifact)('where a page is drawn for a reader with no positi
     }
     const clover = await entity('characters', 'clou-d-clover', 'en', cursor(1100, 1150));
     expect(clover.firstBesides).toBeNull();
-    const ao = await entity('characters', 'a-o', 'en', cursor(1100, 1150));
-    expect(ao.firstBesides?.id).toBe('anime-episode:460');
+    const aggie = await entity('characters', 'aggie-68', 'en', cursor(1100, 1150));
+    expect(aggie.firstBesides?.id).toBe('anime-episode:461');
     // Not named before the reader reaches it.
-    expect((await entity('characters', 'a-o', 'en', cursor(1100, null))).firstBesides).toBeNull();
+    expect((await entity('characters', 'aggie-68', 'en', cursor(1100, null))).firstBesides)
+      .toBeNull();
   });
 
   test('a page first seen outside the manga and the anime is still drawn at a chapter or an episode', async () => {

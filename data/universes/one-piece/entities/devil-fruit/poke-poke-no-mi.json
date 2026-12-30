@@ -9,18 +9,18 @@
       {
         "value_key": "devil-fruit.poke-poke-no-mi.name.common",
         "name_type": "common",
-        "since": "manga-chapter:553"
+        "since": "manga-chapter:994"
       },
       {
         "value_key": "devil-fruit.poke-poke-no-mi.name.literal-meaning",
         "name_type": "literal_meaning",
-        "since": "manga-chapter:553"
+        "since": "manga-chapter:994"
       }
     ],
     "classification": [
       {
         "value": "paramecia",
-        "since": "manga-chapter:553"
+        "since": "manga-chapter:994"
       }
     ]
   },
@@ -29,7 +29,7 @@
       "type": "held-by",
       "target": "character:blamenco",
       "qualifiers": {
-        "since": "manga-chapter:553"
+        "since": "manga-chapter:994"
       }
     }
   ]

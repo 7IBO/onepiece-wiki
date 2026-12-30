@@ -44,7 +44,10 @@
     },
     {
       "type": "ate-fruit",
-      "target": "devil-fruit:bata-bata-no-mi"
+      "target": "devil-fruit:bata-bata-no-mi",
+      "qualifiers": {
+        "since": "manga-chapter:921"
+      }
     }
   ]
 }

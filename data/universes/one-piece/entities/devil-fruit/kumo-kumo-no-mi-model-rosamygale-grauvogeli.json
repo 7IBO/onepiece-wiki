@@ -9,24 +9,24 @@
       {
         "value_key": "devil-fruit.kumo-kumo-no-mi-model-rosamygale-grauvogeli.name.common",
         "name_type": "common",
-        "since": "manga-chapter:997"
+        "since": "manga-chapter:998"
       },
       {
         "value_key": "devil-fruit.kumo-kumo-no-mi-model-rosamygale-grauvogeli.name.literal-meaning",
         "name_type": "literal_meaning",
-        "since": "manga-chapter:997"
+        "since": "manga-chapter:998"
       }
     ],
     "classification": [
       {
         "value": "ancient_zoan",
-        "since": "manga-chapter:997"
+        "since": "manga-chapter:998"
       }
     ],
     "zoan_model": [
       {
         "value": "Rosamygale Grauvogeli",
-        "since": "manga-chapter:997"
+        "since": "manga-chapter:998"
       }
     ]
   },
@@ -35,7 +35,7 @@
       "type": "held-by",
       "target": "character:black-maria",
       "qualifiers": {
-        "since": "manga-chapter:997"
+        "since": "manga-chapter:998"
       }
     }
   ]

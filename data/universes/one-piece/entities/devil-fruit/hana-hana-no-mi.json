@@ -9,18 +9,18 @@
       {
         "value_key": "devil-fruit.hana-hana-no-mi.name.common",
         "name_type": "common",
-        "since": "manga-chapter:114"
+        "since": "manga-chapter:170"
       },
       {
         "value_key": "devil-fruit.hana-hana-no-mi.name.literal-meaning",
         "name_type": "literal_meaning",
-        "since": "manga-chapter:114"
+        "since": "manga-chapter:170"
       }
     ],
     "classification": [
       {
         "value": "paramecia",
-        "since": "manga-chapter:114"
+        "since": "manga-chapter:170"
       }
     ]
   },

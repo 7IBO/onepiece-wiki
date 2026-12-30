@@ -348,7 +348,9 @@ export function debutBesides(id: string, own: AxisPoint): AxisPoint | null {
   const reached = mangaReachedAt(episode, adaptations);
   if (reached === null) return null;
   // The extra axis may only open what the page's own debut already holds.
-  return Math.abs(reached - chapter) <= DEBUT_DRIFT ? best : null;
+  // An episode far before a page that opens late is a drawing without a name.
+  const drift = own.axis === 'manga' ? Math.abs(reached - chapter) : chapter - reached;
+  return drift <= DEBUT_DRIFT ? best : null;
 }
 
 /**

@@ -9,7 +9,7 @@
       {
         "value_key": "character.candy.name.common",
         "name_type": "common",
-        "since": "manga-chapter:510"
+        "since": "manga-chapter:1024"
       }
     ],
     "status": [
@@ -26,7 +26,7 @@
       "type": "member-of",
       "target": "crew:candy-pirates",
       "qualifiers": {
-        "since": "manga-chapter:510"
+        "since": "manga-chapter:1024"
       }
     }
   ]

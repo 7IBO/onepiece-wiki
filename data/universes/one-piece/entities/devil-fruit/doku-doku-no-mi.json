@@ -9,18 +9,18 @@
       {
         "value_key": "devil-fruit.doku-doku-no-mi.name.common",
         "name_type": "common",
-        "since": "manga-chapter:534"
+        "since": "manga-chapter:528"
       },
       {
         "value_key": "devil-fruit.doku-doku-no-mi.name.literal-meaning",
         "name_type": "literal_meaning",
-        "since": "manga-chapter:534"
+        "since": "manga-chapter:528"
       }
     ],
     "classification": [
       {
         "value": "paramecia",
-        "since": "manga-chapter:534"
+        "since": "manga-chapter:528"
       }
     ]
   },
