@@ -1,0 +1,43 @@
+{
+  "id": "event:franky-vs-fukurou",
+  "type": "event",
+  "schema_version": 1,
+  "slug": "franky-vs-fukurou",
+  "canonical_name_key": "event.franky-vs-fukurou.name",
+  "properties": {
+    "event_subtype": {
+      "value": "battle"
+    },
+    "name": [
+      {
+        "value_key": "event.franky-vs-fukurou.name",
+        "since": "manga-chapter:406"
+      }
+    ],
+    "last_source": {
+      "value": "manga-chapter:406"
+    }
+  },
+  "relations": [
+    {
+      "type": "occurs-during-arc",
+      "target": "arc:enies-lobby"
+    },
+    {
+      "type": "participant",
+      "target": "character:franky",
+      "qualifiers": {
+        "role": "combatant",
+        "outcome": "victorious"
+      }
+    },
+    {
+      "type": "participant",
+      "target": "character:fukurou",
+      "qualifiers": {
+        "role": "combatant",
+        "outcome": "defeated"
+      }
+    }
+  ]
+}

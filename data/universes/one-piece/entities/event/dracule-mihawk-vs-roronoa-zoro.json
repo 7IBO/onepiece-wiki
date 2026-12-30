@@ -1,0 +1,43 @@
+{
+  "id": "event:dracule-mihawk-vs-roronoa-zoro",
+  "type": "event",
+  "schema_version": 1,
+  "slug": "dracule-mihawk-vs-roronoa-zoro",
+  "canonical_name_key": "event.dracule-mihawk-vs-roronoa-zoro.name",
+  "properties": {
+    "event_subtype": {
+      "value": "battle"
+    },
+    "name": [
+      {
+        "value_key": "event.dracule-mihawk-vs-roronoa-zoro.name",
+        "since": "manga-chapter:51"
+      }
+    ],
+    "last_source": {
+      "value": "manga-chapter:51"
+    }
+  },
+  "relations": [
+    {
+      "type": "occurs-during-arc",
+      "target": "arc:baratie"
+    },
+    {
+      "type": "participant",
+      "target": "character:dracule-mihawk",
+      "qualifiers": {
+        "role": "combatant",
+        "outcome": "victorious"
+      }
+    },
+    {
+      "type": "participant",
+      "target": "character:roronoa-zoro",
+      "qualifiers": {
+        "role": "combatant",
+        "outcome": "defeated"
+      }
+    }
+  ]
+}

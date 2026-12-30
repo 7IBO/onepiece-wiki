@@ -1,0 +1,43 @@
+{
+  "id": "event:trafalgar-law-vs-smoker",
+  "type": "event",
+  "schema_version": 1,
+  "slug": "trafalgar-law-vs-smoker",
+  "canonical_name_key": "event.trafalgar-law-vs-smoker.name",
+  "properties": {
+    "event_subtype": {
+      "value": "battle"
+    },
+    "name": [
+      {
+        "value_key": "event.trafalgar-law-vs-smoker.name",
+        "since": "manga-chapter:662"
+      }
+    ],
+    "last_source": {
+      "value": "manga-chapter:662"
+    }
+  },
+  "relations": [
+    {
+      "type": "occurs-during-arc",
+      "target": "arc:punk-hazard"
+    },
+    {
+      "type": "participant",
+      "target": "character:trafalgar-law",
+      "qualifiers": {
+        "role": "combatant",
+        "outcome": "victorious"
+      }
+    },
+    {
+      "type": "participant",
+      "target": "character:smoker",
+      "qualifiers": {
+        "role": "combatant",
+        "outcome": "defeated"
+      }
+    }
+  ]
+}

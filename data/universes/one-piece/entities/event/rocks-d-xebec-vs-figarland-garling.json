@@ -1,0 +1,43 @@
+{
+  "id": "event:rocks-d-xebec-vs-figarland-garling",
+  "type": "event",
+  "schema_version": 1,
+  "slug": "rocks-d-xebec-vs-figarland-garling",
+  "canonical_name_key": "event.rocks-d-xebec-vs-figarland-garling.name",
+  "properties": {
+    "event_subtype": {
+      "value": "battle"
+    },
+    "name": [
+      {
+        "value_key": "event.rocks-d-xebec-vs-figarland-garling.name",
+        "since": "manga-chapter:1162"
+      }
+    ],
+    "last_source": {
+      "value": "manga-chapter:1162"
+    }
+  },
+  "relations": [
+    {
+      "type": "occurs-during-arc",
+      "target": "arc:elbaph"
+    },
+    {
+      "type": "participant",
+      "target": "character:rocks",
+      "qualifiers": {
+        "role": "combatant",
+        "outcome": "victorious"
+      }
+    },
+    {
+      "type": "participant",
+      "target": "character:figarland-garling",
+      "qualifiers": {
+        "role": "combatant",
+        "outcome": "defeated"
+      }
+    }
+  ]
+}

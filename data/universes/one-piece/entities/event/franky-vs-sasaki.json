@@ -1,0 +1,43 @@
+{
+  "id": "event:franky-vs-sasaki",
+  "type": "event",
+  "schema_version": 1,
+  "slug": "franky-vs-sasaki",
+  "canonical_name_key": "event.franky-vs-sasaki.name",
+  "properties": {
+    "event_subtype": {
+      "value": "battle"
+    },
+    "name": [
+      {
+        "value_key": "event.franky-vs-sasaki.name",
+        "since": "manga-chapter:1019"
+      }
+    ],
+    "last_source": {
+      "value": "manga-chapter:1019"
+    }
+  },
+  "relations": [
+    {
+      "type": "occurs-during-arc",
+      "target": "arc:wano-country"
+    },
+    {
+      "type": "participant",
+      "target": "character:franky",
+      "qualifiers": {
+        "role": "combatant",
+        "outcome": "victorious"
+      }
+    },
+    {
+      "type": "participant",
+      "target": "character:sasaki",
+      "qualifiers": {
+        "role": "combatant",
+        "outcome": "defeated"
+      }
+    }
+  ]
+}

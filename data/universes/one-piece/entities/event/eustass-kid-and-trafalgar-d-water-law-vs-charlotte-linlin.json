@@ -1,0 +1,51 @@
+{
+  "id": "event:eustass-kid-and-trafalgar-d-water-law-vs-charlotte-linlin",
+  "type": "event",
+  "schema_version": 1,
+  "slug": "eustass-kid-and-trafalgar-d-water-law-vs-charlotte-linlin",
+  "canonical_name_key": "event.eustass-kid-and-trafalgar-d-water-law-vs-charlotte-linlin.name",
+  "properties": {
+    "event_subtype": {
+      "value": "battle"
+    },
+    "name": [
+      {
+        "value_key": "event.eustass-kid-and-trafalgar-d-water-law-vs-charlotte-linlin.name",
+        "since": "manga-chapter:1040"
+      }
+    ],
+    "last_source": {
+      "value": "manga-chapter:1040"
+    }
+  },
+  "relations": [
+    {
+      "type": "occurs-during-arc",
+      "target": "arc:wano-country"
+    },
+    {
+      "type": "participant",
+      "target": "character:eustass-kid",
+      "qualifiers": {
+        "role": "combatant",
+        "outcome": "victorious"
+      }
+    },
+    {
+      "type": "participant",
+      "target": "character:trafalgar-law",
+      "qualifiers": {
+        "role": "combatant",
+        "outcome": "victorious"
+      }
+    },
+    {
+      "type": "participant",
+      "target": "character:big-mom",
+      "qualifiers": {
+        "role": "combatant",
+        "outcome": "defeated"
+      }
+    }
+  ]
+}

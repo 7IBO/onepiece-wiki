@@ -1,0 +1,43 @@
+{
+  "id": "event:inuarashi-vs-jack",
+  "type": "event",
+  "schema_version": 1,
+  "slug": "inuarashi-vs-jack",
+  "canonical_name_key": "event.inuarashi-vs-jack.name",
+  "properties": {
+    "event_subtype": {
+      "value": "battle"
+    },
+    "name": [
+      {
+        "value_key": "event.inuarashi-vs-jack.name",
+        "since": "manga-chapter:1026"
+      }
+    ],
+    "last_source": {
+      "value": "manga-chapter:1026"
+    }
+  },
+  "relations": [
+    {
+      "type": "occurs-during-arc",
+      "target": "arc:wano-country"
+    },
+    {
+      "type": "participant",
+      "target": "character:inuarashi",
+      "qualifiers": {
+        "role": "combatant",
+        "outcome": "victorious"
+      }
+    },
+    {
+      "type": "participant",
+      "target": "character:jack",
+      "qualifiers": {
+        "role": "combatant",
+        "outcome": "defeated"
+      }
+    }
+  ]
+}

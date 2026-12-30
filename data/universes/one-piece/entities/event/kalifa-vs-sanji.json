@@ -1,0 +1,43 @@
+{
+  "id": "event:kalifa-vs-sanji",
+  "type": "event",
+  "schema_version": 1,
+  "slug": "kalifa-vs-sanji",
+  "canonical_name_key": "event.kalifa-vs-sanji.name",
+  "properties": {
+    "event_subtype": {
+      "value": "battle"
+    },
+    "name": [
+      {
+        "value_key": "event.kalifa-vs-sanji.name",
+        "since": "manga-chapter:403"
+      }
+    ],
+    "last_source": {
+      "value": "manga-chapter:403"
+    }
+  },
+  "relations": [
+    {
+      "type": "occurs-during-arc",
+      "target": "arc:enies-lobby"
+    },
+    {
+      "type": "participant",
+      "target": "character:kalifa",
+      "qualifiers": {
+        "role": "combatant",
+        "outcome": "victorious"
+      }
+    },
+    {
+      "type": "participant",
+      "target": "character:sanji",
+      "qualifiers": {
+        "role": "combatant",
+        "outcome": "defeated"
+      }
+    }
+  ]
+}

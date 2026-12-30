@@ -1,0 +1,43 @@
+{
+  "id": "event:monkey-d-luffy-vs-kuro",
+  "type": "event",
+  "schema_version": 1,
+  "slug": "monkey-d-luffy-vs-kuro",
+  "canonical_name_key": "event.monkey-d-luffy-vs-kuro.name",
+  "properties": {
+    "event_subtype": {
+      "value": "battle"
+    },
+    "name": [
+      {
+        "value_key": "event.monkey-d-luffy-vs-kuro.name",
+        "since": "manga-chapter:40"
+      }
+    ],
+    "last_source": {
+      "value": "manga-chapter:39"
+    }
+  },
+  "relations": [
+    {
+      "type": "occurs-during-arc",
+      "target": "arc:syrup-village"
+    },
+    {
+      "type": "participant",
+      "target": "character:monkey-d-luffy",
+      "qualifiers": {
+        "role": "combatant",
+        "outcome": "victorious"
+      }
+    },
+    {
+      "type": "participant",
+      "target": "character:kuro",
+      "qualifiers": {
+        "role": "combatant",
+        "outcome": "defeated"
+      }
+    }
+  ]
+}

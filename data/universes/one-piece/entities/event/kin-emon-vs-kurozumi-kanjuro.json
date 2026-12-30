@@ -1,0 +1,43 @@
+{
+  "id": "event:kin-emon-vs-kurozumi-kanjuro",
+  "type": "event",
+  "schema_version": 1,
+  "slug": "kin-emon-vs-kurozumi-kanjuro",
+  "canonical_name_key": "event.kin-emon-vs-kurozumi-kanjuro.name",
+  "properties": {
+    "event_subtype": {
+      "value": "battle"
+    },
+    "name": [
+      {
+        "value_key": "event.kin-emon-vs-kurozumi-kanjuro.name",
+        "since": "manga-chapter:1014"
+      }
+    ],
+    "last_source": {
+      "value": "manga-chapter:1014"
+    }
+  },
+  "relations": [
+    {
+      "type": "occurs-during-arc",
+      "target": "arc:wano-country"
+    },
+    {
+      "type": "participant",
+      "target": "character:kin-emon",
+      "qualifiers": {
+        "role": "combatant",
+        "outcome": "victorious"
+      }
+    },
+    {
+      "type": "participant",
+      "target": "character:kanjuro",
+      "qualifiers": {
+        "role": "combatant",
+        "outcome": "defeated"
+      }
+    }
+  ]
+}

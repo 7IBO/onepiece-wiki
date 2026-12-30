@@ -1,0 +1,43 @@
+{
+  "id": "event:nami-vs-absalom",
+  "type": "event",
+  "schema_version": 1,
+  "slug": "nami-vs-absalom",
+  "canonical_name_key": "event.nami-vs-absalom.name",
+  "properties": {
+    "event_subtype": {
+      "value": "battle"
+    },
+    "name": [
+      {
+        "value_key": "event.nami-vs-absalom.name",
+        "since": "manga-chapter:471"
+      }
+    ],
+    "last_source": {
+      "value": "manga-chapter:471"
+    }
+  },
+  "relations": [
+    {
+      "type": "occurs-during-arc",
+      "target": "arc:thriller-bark"
+    },
+    {
+      "type": "participant",
+      "target": "character:nami",
+      "qualifiers": {
+        "role": "combatant",
+        "outcome": "victorious"
+      }
+    },
+    {
+      "type": "participant",
+      "target": "character:absalom",
+      "qualifiers": {
+        "role": "combatant",
+        "outcome": "defeated"
+      }
+    }
+  ]
+}

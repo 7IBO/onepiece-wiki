@@ -1,0 +1,43 @@
+{
+  "id": "event:charlotte-linlin-vs-page-one",
+  "type": "event",
+  "schema_version": 1,
+  "slug": "charlotte-linlin-vs-page-one",
+  "canonical_name_key": "event.charlotte-linlin-vs-page-one.name",
+  "properties": {
+    "event_subtype": {
+      "value": "battle"
+    },
+    "name": [
+      {
+        "value_key": "event.charlotte-linlin-vs-page-one.name",
+        "since": "manga-chapter:1012"
+      }
+    ],
+    "last_source": {
+      "value": "manga-chapter:1012"
+    }
+  },
+  "relations": [
+    {
+      "type": "occurs-during-arc",
+      "target": "arc:wano-country"
+    },
+    {
+      "type": "participant",
+      "target": "character:big-mom",
+      "qualifiers": {
+        "role": "combatant",
+        "outcome": "victorious"
+      }
+    },
+    {
+      "type": "participant",
+      "target": "character:page-one",
+      "qualifiers": {
+        "role": "combatant",
+        "outcome": "defeated"
+      }
+    }
+  ]
+}

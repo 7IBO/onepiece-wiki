@@ -1,0 +1,43 @@
+{
+  "id": "event:dellinger-vs-suleiman",
+  "type": "event",
+  "schema_version": 1,
+  "slug": "dellinger-vs-suleiman",
+  "canonical_name_key": "event.dellinger-vs-suleiman.name",
+  "properties": {
+    "event_subtype": {
+      "value": "battle"
+    },
+    "name": [
+      {
+        "value_key": "event.dellinger-vs-suleiman.name",
+        "since": "manga-chapter:753"
+      }
+    ],
+    "last_source": {
+      "value": "manga-chapter:753"
+    }
+  },
+  "relations": [
+    {
+      "type": "occurs-during-arc",
+      "target": "arc:dressrosa"
+    },
+    {
+      "type": "participant",
+      "target": "character:dellinger",
+      "qualifiers": {
+        "role": "combatant",
+        "outcome": "victorious"
+      }
+    },
+    {
+      "type": "participant",
+      "target": "character:suleiman",
+      "qualifiers": {
+        "role": "combatant",
+        "outcome": "defeated"
+      }
+    }
+  ]
+}

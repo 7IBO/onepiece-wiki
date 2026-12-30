@@ -1,0 +1,43 @@
+{
+  "id": "event:franky-vs-red-king",
+  "type": "event",
+  "schema_version": 1,
+  "slug": "franky-vs-red-king",
+  "canonical_name_key": "event.franky-vs-red-king.name",
+  "properties": {
+    "event_subtype": {
+      "value": "battle"
+    },
+    "name": [
+      {
+        "value_key": "event.franky-vs-red-king.name",
+        "since": "manga-chapter:1112"
+      }
+    ],
+    "last_source": {
+      "value": "manga-chapter:1112"
+    }
+  },
+  "relations": [
+    {
+      "type": "occurs-during-arc",
+      "target": "arc:egghead"
+    },
+    {
+      "type": "participant",
+      "target": "character:franky",
+      "qualifiers": {
+        "role": "combatant",
+        "outcome": "victorious"
+      }
+    },
+    {
+      "type": "participant",
+      "target": "character:red-king",
+      "qualifiers": {
+        "role": "combatant",
+        "outcome": "defeated"
+      }
+    }
+  ]
+}

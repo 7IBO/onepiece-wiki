@@ -1,0 +1,43 @@
+{
+  "id": "event:raizo-vs-fukurokuju",
+  "type": "event",
+  "schema_version": 1,
+  "slug": "raizo-vs-fukurokuju",
+  "canonical_name_key": "event.raizo-vs-fukurokuju.name",
+  "properties": {
+    "event_subtype": {
+      "value": "battle"
+    },
+    "name": [
+      {
+        "value_key": "event.raizo-vs-fukurokuju.name",
+        "since": "manga-chapter:1041"
+      }
+    ],
+    "last_source": {
+      "value": "manga-chapter:1041"
+    }
+  },
+  "relations": [
+    {
+      "type": "occurs-during-arc",
+      "target": "arc:wano-country"
+    },
+    {
+      "type": "participant",
+      "target": "character:raizo",
+      "qualifiers": {
+        "role": "combatant",
+        "outcome": "victorious"
+      }
+    },
+    {
+      "type": "participant",
+      "target": "character:fukurokuju",
+      "qualifiers": {
+        "role": "combatant",
+        "outcome": "defeated"
+      }
+    }
+  ]
+}

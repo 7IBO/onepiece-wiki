@@ -1,0 +1,43 @@
+{
+  "id": "event:nico-robin-vs-black-maria",
+  "type": "event",
+  "schema_version": 1,
+  "slug": "nico-robin-vs-black-maria",
+  "canonical_name_key": "event.nico-robin-vs-black-maria.name",
+  "properties": {
+    "event_subtype": {
+      "value": "battle"
+    },
+    "name": [
+      {
+        "value_key": "event.nico-robin-vs-black-maria.name",
+        "since": "manga-chapter:1021"
+      }
+    ],
+    "last_source": {
+      "value": "manga-chapter:1021"
+    }
+  },
+  "relations": [
+    {
+      "type": "occurs-during-arc",
+      "target": "arc:wano-country"
+    },
+    {
+      "type": "participant",
+      "target": "character:nico-robin",
+      "qualifiers": {
+        "role": "combatant",
+        "outcome": "victorious"
+      }
+    },
+    {
+      "type": "participant",
+      "target": "character:black-maria",
+      "qualifiers": {
+        "role": "combatant",
+        "outcome": "defeated"
+      }
+    }
+  ]
+}

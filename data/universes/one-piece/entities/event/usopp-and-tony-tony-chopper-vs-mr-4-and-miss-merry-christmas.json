@@ -1,0 +1,59 @@
+{
+  "id": "event:usopp-and-tony-tony-chopper-vs-mr-4-and-miss-merry-christmas",
+  "type": "event",
+  "schema_version": 1,
+  "slug": "usopp-and-tony-tony-chopper-vs-mr-4-and-miss-merry-christmas",
+  "canonical_name_key": "event.usopp-and-tony-tony-chopper-vs-mr-4-and-miss-merry-christmas.name",
+  "properties": {
+    "event_subtype": {
+      "value": "battle"
+    },
+    "name": [
+      {
+        "value_key": "event.usopp-and-tony-tony-chopper-vs-mr-4-and-miss-merry-christmas.name",
+        "since": "manga-chapter:186"
+      }
+    ],
+    "last_source": {
+      "value": "manga-chapter:186"
+    }
+  },
+  "relations": [
+    {
+      "type": "occurs-during-arc",
+      "target": "arc:arabasta"
+    },
+    {
+      "type": "participant",
+      "target": "character:usopp",
+      "qualifiers": {
+        "role": "combatant",
+        "outcome": "victorious"
+      }
+    },
+    {
+      "type": "participant",
+      "target": "character:tony-tony-chopper",
+      "qualifiers": {
+        "role": "combatant",
+        "outcome": "victorious"
+      }
+    },
+    {
+      "type": "participant",
+      "target": "character:babe",
+      "qualifiers": {
+        "role": "combatant",
+        "outcome": "defeated"
+      }
+    },
+    {
+      "type": "participant",
+      "target": "character:miss-merry-christmas",
+      "qualifiers": {
+        "role": "combatant",
+        "outcome": "defeated"
+      }
+    }
+  ]
+}

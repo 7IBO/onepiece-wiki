@@ -1,0 +1,43 @@
+{
+  "id": "event:nico-robin-vs-tashigi",
+  "type": "event",
+  "schema_version": 1,
+  "slug": "nico-robin-vs-tashigi",
+  "canonical_name_key": "event.nico-robin-vs-tashigi.name",
+  "properties": {
+    "event_subtype": {
+      "value": "battle"
+    },
+    "name": [
+      {
+        "value_key": "event.nico-robin-vs-tashigi.name",
+        "since": "manga-chapter:202"
+      }
+    ],
+    "last_source": {
+      "value": "manga-chapter:202"
+    }
+  },
+  "relations": [
+    {
+      "type": "occurs-during-arc",
+      "target": "arc:arabasta"
+    },
+    {
+      "type": "participant",
+      "target": "character:nico-robin",
+      "qualifiers": {
+        "role": "combatant",
+        "outcome": "victorious"
+      }
+    },
+    {
+      "type": "participant",
+      "target": "character:tashigi",
+      "qualifiers": {
+        "role": "combatant",
+        "outcome": "defeated"
+      }
+    }
+  ]
+}

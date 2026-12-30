@@ -1,0 +1,43 @@
+{
+  "id": "event:loki-vs-harald",
+  "type": "event",
+  "schema_version": 1,
+  "slug": "loki-vs-harald",
+  "canonical_name_key": "event.loki-vs-harald.name",
+  "properties": {
+    "event_subtype": {
+      "value": "battle"
+    },
+    "name": [
+      {
+        "value_key": "event.loki-vs-harald.name",
+        "since": "manga-chapter:1170"
+      }
+    ],
+    "last_source": {
+      "value": "manga-chapter:1170"
+    }
+  },
+  "relations": [
+    {
+      "type": "occurs-during-arc",
+      "target": "arc:elbaph"
+    },
+    {
+      "type": "participant",
+      "target": "character:loki",
+      "qualifiers": {
+        "role": "combatant",
+        "outcome": "victorious"
+      }
+    },
+    {
+      "type": "participant",
+      "target": "character:harald",
+      "qualifiers": {
+        "role": "combatant",
+        "outcome": "defeated"
+      }
+    }
+  ]
+}

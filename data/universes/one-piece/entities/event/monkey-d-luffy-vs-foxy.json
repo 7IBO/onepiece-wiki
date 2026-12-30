@@ -1,0 +1,43 @@
+{
+  "id": "event:monkey-d-luffy-vs-foxy",
+  "type": "event",
+  "schema_version": 1,
+  "slug": "monkey-d-luffy-vs-foxy",
+  "canonical_name_key": "event.monkey-d-luffy-vs-foxy.name",
+  "properties": {
+    "event_subtype": {
+      "value": "battle"
+    },
+    "name": [
+      {
+        "value_key": "event.monkey-d-luffy-vs-foxy.name",
+        "since": "manga-chapter:318"
+      }
+    ],
+    "last_source": {
+      "value": "manga-chapter:318"
+    }
+  },
+  "relations": [
+    {
+      "type": "occurs-during-arc",
+      "target": "arc:long-ring-long-land"
+    },
+    {
+      "type": "participant",
+      "target": "character:monkey-d-luffy",
+      "qualifiers": {
+        "role": "combatant",
+        "outcome": "victorious"
+      }
+    },
+    {
+      "type": "participant",
+      "target": "character:foxy",
+      "qualifiers": {
+        "role": "combatant",
+        "outcome": "defeated"
+      }
+    }
+  ]
+}

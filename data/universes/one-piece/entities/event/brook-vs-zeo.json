@@ -1,0 +1,43 @@
+{
+  "id": "event:brook-vs-zeo",
+  "type": "event",
+  "schema_version": 1,
+  "slug": "brook-vs-zeo",
+  "canonical_name_key": "event.brook-vs-zeo.name",
+  "properties": {
+    "event_subtype": {
+      "value": "battle"
+    },
+    "name": [
+      {
+        "value_key": "event.brook-vs-zeo.name",
+        "since": "manga-chapter:646"
+      }
+    ],
+    "last_source": {
+      "value": "manga-chapter:646"
+    }
+  },
+  "relations": [
+    {
+      "type": "occurs-during-arc",
+      "target": "arc:fish-man-island"
+    },
+    {
+      "type": "participant",
+      "target": "character:brook",
+      "qualifiers": {
+        "role": "combatant",
+        "outcome": "victorious"
+      }
+    },
+    {
+      "type": "participant",
+      "target": "character:zeo",
+      "qualifiers": {
+        "role": "combatant",
+        "outcome": "defeated"
+      }
+    }
+  ]
+}

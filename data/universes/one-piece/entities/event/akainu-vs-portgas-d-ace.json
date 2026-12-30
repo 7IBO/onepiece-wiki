@@ -1,0 +1,43 @@
+{
+  "id": "event:akainu-vs-portgas-d-ace",
+  "type": "event",
+  "schema_version": 1,
+  "slug": "akainu-vs-portgas-d-ace",
+  "canonical_name_key": "event.akainu-vs-portgas-d-ace.name",
+  "properties": {
+    "event_subtype": {
+      "value": "battle"
+    },
+    "name": [
+      {
+        "value_key": "event.akainu-vs-portgas-d-ace.name",
+        "since": "manga-chapter:574"
+      }
+    ],
+    "last_source": {
+      "value": "manga-chapter:574"
+    }
+  },
+  "relations": [
+    {
+      "type": "occurs-during-arc",
+      "target": "arc:marineford"
+    },
+    {
+      "type": "participant",
+      "target": "character:akainu",
+      "qualifiers": {
+        "role": "combatant",
+        "outcome": "victorious"
+      }
+    },
+    {
+      "type": "participant",
+      "target": "character:portgas-d-ace",
+      "qualifiers": {
+        "role": "combatant",
+        "outcome": "killed"
+      }
+    }
+  ]
+}

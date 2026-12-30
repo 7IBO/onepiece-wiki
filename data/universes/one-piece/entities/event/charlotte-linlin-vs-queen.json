@@ -1,0 +1,43 @@
+{
+  "id": "event:charlotte-linlin-vs-queen",
+  "type": "event",
+  "schema_version": 1,
+  "slug": "charlotte-linlin-vs-queen",
+  "canonical_name_key": "event.charlotte-linlin-vs-queen.name",
+  "properties": {
+    "event_subtype": {
+      "value": "battle"
+    },
+    "name": [
+      {
+        "value_key": "event.charlotte-linlin-vs-queen.name",
+        "since": "manga-chapter:946"
+      }
+    ],
+    "last_source": {
+      "value": "manga-chapter:946"
+    }
+  },
+  "relations": [
+    {
+      "type": "occurs-during-arc",
+      "target": "arc:wano-country"
+    },
+    {
+      "type": "participant",
+      "target": "character:big-mom",
+      "qualifiers": {
+        "role": "combatant",
+        "outcome": "victorious"
+      }
+    },
+    {
+      "type": "participant",
+      "target": "character:queen",
+      "qualifiers": {
+        "role": "combatant",
+        "outcome": "defeated"
+      }
+    }
+  ]
+}

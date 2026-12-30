@@ -1,0 +1,40 @@
+{
+  "id": "event:shura-vs-gan-fall",
+  "type": "event",
+  "schema_version": 1,
+  "slug": "shura-vs-gan-fall",
+  "canonical_name_key": "event.shura-vs-gan-fall.name",
+  "properties": {
+    "event_subtype": {
+      "value": "battle"
+    },
+    "name": [
+      {
+        "value_key": "event.shura-vs-gan-fall.name",
+        "since": "manga-chapter:255"
+      }
+    ]
+  },
+  "relations": [
+    {
+      "type": "occurs-during-arc",
+      "target": "arc:skypiea"
+    },
+    {
+      "type": "participant",
+      "target": "character:shura",
+      "qualifiers": {
+        "role": "combatant",
+        "outcome": "victorious"
+      }
+    },
+    {
+      "type": "participant",
+      "target": "character:gan-fall",
+      "qualifiers": {
+        "role": "combatant",
+        "outcome": "defeated"
+      }
+    }
+  ]
+}

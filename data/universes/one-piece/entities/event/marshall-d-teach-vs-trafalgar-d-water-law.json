@@ -1,0 +1,43 @@
+{
+  "id": "event:marshall-d-teach-vs-trafalgar-d-water-law",
+  "type": "event",
+  "schema_version": 1,
+  "slug": "marshall-d-teach-vs-trafalgar-d-water-law",
+  "canonical_name_key": "event.marshall-d-teach-vs-trafalgar-d-water-law.name",
+  "properties": {
+    "event_subtype": {
+      "value": "battle"
+    },
+    "name": [
+      {
+        "value_key": "event.marshall-d-teach-vs-trafalgar-d-water-law.name",
+        "since": "manga-chapter:1081"
+      }
+    ],
+    "last_source": {
+      "value": "manga-chapter:1081"
+    }
+  },
+  "relations": [
+    {
+      "type": "occurs-during-arc",
+      "target": "arc:egghead"
+    },
+    {
+      "type": "participant",
+      "target": "character:blackbeard",
+      "qualifiers": {
+        "role": "combatant",
+        "outcome": "victorious"
+      }
+    },
+    {
+      "type": "participant",
+      "target": "character:trafalgar-law",
+      "qualifiers": {
+        "role": "combatant",
+        "outcome": "defeated"
+      }
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "id": "event:monkey-d-luffy-vs-blueno",
+  "type": "event",
+  "schema_version": 1,
+  "slug": "monkey-d-luffy-vs-blueno",
+  "canonical_name_key": "event.monkey-d-luffy-vs-blueno.name",
+  "properties": {
+    "event_subtype": {
+      "value": "battle"
+    },
+    "name": [
+      {
+        "value_key": "event.monkey-d-luffy-vs-blueno.name",
+        "since": "manga-chapter:388"
+      }
+    ],
+    "last_source": {
+      "value": "manga-chapter:388"
+    }
+  },
+  "relations": [
+    {
+      "type": "occurs-during-arc",
+      "target": "arc:enies-lobby"
+    },
+    {
+      "type": "participant",
+      "target": "character:monkey-d-luffy",
+      "qualifiers": {
+        "role": "combatant",
+        "outcome": "victorious"
+      }
+    },
+    {
+      "type": "participant",
+      "target": "character:blueno",
+      "qualifiers": {
+        "role": "combatant",
+        "outcome": "defeated"
+      }
+    }
+  ]
+}

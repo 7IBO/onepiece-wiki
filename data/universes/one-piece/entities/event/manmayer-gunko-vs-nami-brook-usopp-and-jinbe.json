@@ -1,0 +1,67 @@
+{
+  "id": "event:manmayer-gunko-vs-nami-brook-usopp-and-jinbe",
+  "type": "event",
+  "schema_version": 1,
+  "slug": "manmayer-gunko-vs-nami-brook-usopp-and-jinbe",
+  "canonical_name_key": "event.manmayer-gunko-vs-nami-brook-usopp-and-jinbe.name",
+  "properties": {
+    "event_subtype": {
+      "value": "battle"
+    },
+    "name": [
+      {
+        "value_key": "event.manmayer-gunko-vs-nami-brook-usopp-and-jinbe.name",
+        "since": "manga-chapter:1146"
+      }
+    ],
+    "last_source": {
+      "value": "manga-chapter:1146"
+    }
+  },
+  "relations": [
+    {
+      "type": "occurs-during-arc",
+      "target": "arc:elbaph"
+    },
+    {
+      "type": "participant",
+      "target": "character:gunko",
+      "qualifiers": {
+        "role": "combatant",
+        "outcome": "victorious"
+      }
+    },
+    {
+      "type": "participant",
+      "target": "character:nami",
+      "qualifiers": {
+        "role": "combatant",
+        "outcome": "defeated"
+      }
+    },
+    {
+      "type": "participant",
+      "target": "character:brook",
+      "qualifiers": {
+        "role": "combatant",
+        "outcome": "defeated"
+      }
+    },
+    {
+      "type": "participant",
+      "target": "character:usopp",
+      "qualifiers": {
+        "role": "combatant",
+        "outcome": "defeated"
+      }
+    },
+    {
+      "type": "participant",
+      "target": "character:jinbe",
+      "qualifiers": {
+        "role": "combatant",
+        "outcome": "defeated"
+      }
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "id": "event:sanji-vs-wanze",
+  "type": "event",
+  "schema_version": 1,
+  "slug": "sanji-vs-wanze",
+  "canonical_name_key": "event.sanji-vs-wanze.name",
+  "properties": {
+    "event_subtype": {
+      "value": "battle"
+    },
+    "name": [
+      {
+        "value_key": "event.sanji-vs-wanze.name",
+        "since": "manga-chapter:372"
+      }
+    ],
+    "last_source": {
+      "value": "manga-chapter:372"
+    }
+  },
+  "relations": [
+    {
+      "type": "occurs-during-arc",
+      "target": "arc:water-7"
+    },
+    {
+      "type": "participant",
+      "target": "character:sanji",
+      "qualifiers": {
+        "role": "combatant",
+        "outcome": "victorious"
+      }
+    },
+    {
+      "type": "participant",
+      "target": "character:wanze",
+      "qualifiers": {
+        "role": "combatant",
+        "outcome": "defeated"
+      }
+    }
+  ]
+}

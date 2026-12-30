@@ -1,0 +1,40 @@
+{
+  "id": "event:akainu-vs-kuzan",
+  "type": "event",
+  "schema_version": 1,
+  "slug": "akainu-vs-kuzan",
+  "canonical_name_key": "event.akainu-vs-kuzan.name",
+  "properties": {
+    "event_subtype": {
+      "value": "battle"
+    },
+    "name": [
+      {
+        "value_key": "event.akainu-vs-kuzan.name",
+        "since": "manga-chapter:650"
+      }
+    ]
+  },
+  "relations": [
+    {
+      "type": "occurs-during-arc",
+      "target": "arc:fish-man-island"
+    },
+    {
+      "type": "participant",
+      "target": "character:akainu",
+      "qualifiers": {
+        "role": "combatant",
+        "outcome": "victorious"
+      }
+    },
+    {
+      "type": "participant",
+      "target": "character:aokiji",
+      "qualifiers": {
+        "role": "combatant",
+        "outcome": "defeated"
+      }
+    }
+  ]
+}

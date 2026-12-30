@@ -1,0 +1,43 @@
+{
+  "id": "event:monkey-d-luffy-vs-bellamy",
+  "type": "event",
+  "schema_version": 1,
+  "slug": "monkey-d-luffy-vs-bellamy",
+  "canonical_name_key": "event.monkey-d-luffy-vs-bellamy.name",
+  "properties": {
+    "event_subtype": {
+      "value": "battle"
+    },
+    "name": [
+      {
+        "value_key": "event.monkey-d-luffy-vs-bellamy.name",
+        "since": "manga-chapter:232"
+      }
+    ],
+    "last_source": {
+      "value": "manga-chapter:232"
+    }
+  },
+  "relations": [
+    {
+      "type": "occurs-during-arc",
+      "target": "arc:jaya"
+    },
+    {
+      "type": "participant",
+      "target": "character:monkey-d-luffy",
+      "qualifiers": {
+        "role": "combatant",
+        "outcome": "victorious"
+      }
+    },
+    {
+      "type": "participant",
+      "target": "character:bellamy",
+      "qualifiers": {
+        "role": "combatant",
+        "outcome": "defeated"
+      }
+    }
+  ]
+}

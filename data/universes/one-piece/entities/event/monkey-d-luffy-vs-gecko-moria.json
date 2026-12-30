@@ -1,0 +1,43 @@
+{
+  "id": "event:monkey-d-luffy-vs-gecko-moria",
+  "type": "event",
+  "schema_version": 1,
+  "slug": "monkey-d-luffy-vs-gecko-moria",
+  "canonical_name_key": "event.monkey-d-luffy-vs-gecko-moria.name",
+  "properties": {
+    "event_subtype": {
+      "value": "battle"
+    },
+    "name": [
+      {
+        "value_key": "event.monkey-d-luffy-vs-gecko-moria.name",
+        "since": "manga-chapter:482"
+      }
+    ],
+    "last_source": {
+      "value": "manga-chapter:482"
+    }
+  },
+  "relations": [
+    {
+      "type": "occurs-during-arc",
+      "target": "arc:thriller-bark"
+    },
+    {
+      "type": "participant",
+      "target": "character:monkey-d-luffy",
+      "qualifiers": {
+        "role": "combatant",
+        "outcome": "victorious"
+      }
+    },
+    {
+      "type": "participant",
+      "target": "character:gecko-moria",
+      "qualifiers": {
+        "role": "combatant",
+        "outcome": "defeated"
+      }
+    }
+  ]
+}

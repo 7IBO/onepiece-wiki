@@ -1,0 +1,43 @@
+{
+  "id": "event:sanji-vs-queen",
+  "type": "event",
+  "schema_version": 1,
+  "slug": "sanji-vs-queen",
+  "canonical_name_key": "event.sanji-vs-queen.name",
+  "properties": {
+    "event_subtype": {
+      "value": "battle"
+    },
+    "name": [
+      {
+        "value_key": "event.sanji-vs-queen.name",
+        "since": "manga-chapter:1035"
+      }
+    ],
+    "last_source": {
+      "value": "manga-chapter:1035"
+    }
+  },
+  "relations": [
+    {
+      "type": "occurs-during-arc",
+      "target": "arc:wano-country"
+    },
+    {
+      "type": "participant",
+      "target": "character:sanji",
+      "qualifiers": {
+        "role": "combatant",
+        "outcome": "victorious"
+      }
+    },
+    {
+      "type": "participant",
+      "target": "character:queen",
+      "qualifiers": {
+        "role": "combatant",
+        "outcome": "defeated"
+      }
+    }
+  ]
+}

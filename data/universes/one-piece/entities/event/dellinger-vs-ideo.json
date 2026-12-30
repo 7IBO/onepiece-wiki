@@ -1,0 +1,43 @@
+{
+  "id": "event:dellinger-vs-ideo",
+  "type": "event",
+  "schema_version": 1,
+  "slug": "dellinger-vs-ideo",
+  "canonical_name_key": "event.dellinger-vs-ideo.name",
+  "properties": {
+    "event_subtype": {
+      "value": "battle"
+    },
+    "name": [
+      {
+        "value_key": "event.dellinger-vs-ideo.name",
+        "since": "manga-chapter:772"
+      }
+    ],
+    "last_source": {
+      "value": "manga-chapter:772"
+    }
+  },
+  "relations": [
+    {
+      "type": "occurs-during-arc",
+      "target": "arc:dressrosa"
+    },
+    {
+      "type": "participant",
+      "target": "character:dellinger",
+      "qualifiers": {
+        "role": "combatant",
+        "outcome": "victorious"
+      }
+    },
+    {
+      "type": "participant",
+      "target": "character:ideo",
+      "qualifiers": {
+        "role": "combatant",
+        "outcome": "defeated"
+      }
+    }
+  ]
+}

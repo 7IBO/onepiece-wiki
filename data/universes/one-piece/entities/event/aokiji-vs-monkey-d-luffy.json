@@ -1,0 +1,43 @@
+{
+  "id": "event:aokiji-vs-monkey-d-luffy",
+  "type": "event",
+  "schema_version": 1,
+  "slug": "aokiji-vs-monkey-d-luffy",
+  "canonical_name_key": "event.aokiji-vs-monkey-d-luffy.name",
+  "properties": {
+    "event_subtype": {
+      "value": "battle"
+    },
+    "name": [
+      {
+        "value_key": "event.aokiji-vs-monkey-d-luffy.name",
+        "since": "manga-chapter:321"
+      }
+    ],
+    "last_source": {
+      "value": "manga-chapter:321"
+    }
+  },
+  "relations": [
+    {
+      "type": "occurs-during-arc",
+      "target": "arc:long-ring-long-land"
+    },
+    {
+      "type": "participant",
+      "target": "character:aokiji",
+      "qualifiers": {
+        "role": "combatant",
+        "outcome": "victorious"
+      }
+    },
+    {
+      "type": "participant",
+      "target": "character:monkey-d-luffy",
+      "qualifiers": {
+        "role": "combatant",
+        "outcome": "defeated"
+      }
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "id": "event:monkey-d-luffy-vs-wapol",
+  "type": "event",
+  "schema_version": 1,
+  "slug": "monkey-d-luffy-vs-wapol",
+  "canonical_name_key": "event.monkey-d-luffy-vs-wapol.name",
+  "properties": {
+    "event_subtype": {
+      "value": "battle"
+    },
+    "name": [
+      {
+        "value_key": "event.monkey-d-luffy-vs-wapol.name",
+        "since": "manga-chapter:151"
+      }
+    ],
+    "last_source": {
+      "value": "manga-chapter:151"
+    }
+  },
+  "relations": [
+    {
+      "type": "occurs-during-arc",
+      "target": "arc:drum-island"
+    },
+    {
+      "type": "participant",
+      "target": "character:monkey-d-luffy",
+      "qualifiers": {
+        "role": "combatant",
+        "outcome": "victorious"
+      }
+    },
+    {
+      "type": "participant",
+      "target": "character:wapol",
+      "qualifiers": {
+        "role": "combatant",
+        "outcome": "defeated"
+      }
+    }
+  ]
+}
