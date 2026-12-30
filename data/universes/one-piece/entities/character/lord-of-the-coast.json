@@ -1,0 +1,26 @@
+{
+  "id": "character:lord-of-the-coast",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "lord-of-the-coast",
+  "canonical_name_key": "character.lord-of-the-coast.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.lord-of-the-coast.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:1"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:1"
+      }
+    ],
+    "birthday": {
+      "value": "09-14"
+    }
+  },
+  "relations": []
+}

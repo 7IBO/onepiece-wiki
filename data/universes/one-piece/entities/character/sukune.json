@@ -1,0 +1,31 @@
+{
+  "id": "character:sukune",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "sukune",
+  "canonical_name_key": "character.sukune.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.sukune.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:1151"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:1151"
+      }
+    ]
+  },
+  "relations": [
+    {
+      "type": "resides-in",
+      "target": "location:wano-country",
+      "qualifiers": {
+        "since": "manga-chapter:1151"
+      }
+    }
+  ]
+}

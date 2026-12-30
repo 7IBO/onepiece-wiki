@@ -9,13 +9,13 @@
       {
         "value_key": "character.lucky-roux.name.common",
         "name_type": "common",
-        "since": "manga-chapter:1"
+        "since": "manga-chapter:44"
       }
     ],
     "status": [
       {
         "value": "alive",
-        "since": "manga-chapter:1"
+        "since": "manga-chapter:44"
       }
     ],
     "height": [
@@ -36,7 +36,7 @@
       "type": "member-of",
       "target": "crew:red-hair-pirates",
       "qualifiers": {
-        "since": "manga-chapter:1"
+        "since": "manga-chapter:44"
       }
     }
   ]

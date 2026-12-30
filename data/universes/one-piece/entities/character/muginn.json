@@ -1,0 +1,23 @@
+{
+  "id": "character:muginn",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "muginn",
+  "canonical_name_key": "character.muginn.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.muginn.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:1129"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:1129"
+      }
+    ]
+  },
+  "relations": []
+}

@@ -47,6 +47,13 @@
   },
   "relations": [
     {
+      "type": "ate-fruit",
+      "target": "devil-fruit:bara-bara-no-mi",
+      "qualifiers": {
+        "since": "manga-chapter:11"
+      }
+    },
+    {
       "type": "member-of",
       "target": "organization:seven-warlords-of-the-sea",
       "qualifiers": {

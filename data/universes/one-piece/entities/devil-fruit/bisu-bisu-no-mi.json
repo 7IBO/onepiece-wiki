@@ -9,18 +9,18 @@
       {
         "value_key": "devil-fruit.bisu-bisu-no-mi.name.common",
         "name_type": "common",
-        "since": "manga-chapter:835"
+        "since": "manga-chapter:838"
       },
       {
         "value_key": "devil-fruit.bisu-bisu-no-mi.name.literal-meaning",
         "name_type": "literal_meaning",
-        "since": "manga-chapter:835"
+        "since": "manga-chapter:838"
       }
     ],
     "classification": [
       {
         "value": "paramecia",
-        "since": "manga-chapter:835"
+        "since": "manga-chapter:838"
       }
     ]
   },
@@ -29,7 +29,7 @@
       "type": "held-by",
       "target": "character:charlotte-cracker",
       "qualifiers": {
-        "since": "manga-chapter:835"
+        "since": "manga-chapter:838"
       }
     }
   ]

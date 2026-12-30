@@ -9,13 +9,13 @@
       {
         "value_key": "character.bonk-punch.name.common",
         "name_type": "common",
-        "since": "manga-chapter:1"
+        "since": "manga-chapter:1025"
       }
     ],
     "status": [
       {
         "value": "alive",
-        "since": "manga-chapter:1"
+        "since": "manga-chapter:1025"
       }
     ],
     "occupation": [
@@ -24,7 +24,7 @@
           "pirate",
           "musician"
         ],
-        "since": "manga-chapter:1"
+        "since": "manga-chapter:1025"
       }
     ]
   },
@@ -33,7 +33,7 @@
       "type": "member-of",
       "target": "crew:red-hair-pirates",
       "qualifiers": {
-        "since": "manga-chapter:1"
+        "since": "manga-chapter:1025"
       }
     },
     {

@@ -71,7 +71,10 @@
     },
     {
       "type": "ate-fruit",
-      "target": "devil-fruit:wara-wara-no-mi"
+      "target": "devil-fruit:wara-wara-no-mi",
+      "qualifiers": {
+        "since": "manga-chapter:1024"
+      }
     },
     {
       "type": "depicted-by",

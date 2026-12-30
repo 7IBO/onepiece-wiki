@@ -1,0 +1,23 @@
+{
+  "id": "character:iscat",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "iscat",
+  "canonical_name_key": "character.iscat.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.iscat.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:1128"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:1128"
+      }
+    ]
+  },
+  "relations": []
+}

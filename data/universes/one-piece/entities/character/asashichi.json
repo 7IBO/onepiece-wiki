@@ -9,13 +9,13 @@
       {
         "value_key": "character.asashichi.name.common",
         "name_type": "common",
-        "since": "manga-chapter:930"
+        "since": "manga-chapter:1024"
       }
     ],
     "status": [
       {
         "value": "alive",
-        "since": "manga-chapter:930"
+        "since": "manga-chapter:1024"
       }
     ]
   },
@@ -24,14 +24,14 @@
       "type": "resides-in",
       "target": "location:wano-country",
       "qualifiers": {
-        "since": "manga-chapter:930"
+        "since": "manga-chapter:1024"
       }
     },
     {
       "type": "resides-in",
       "target": "location:flower-capital",
       "qualifiers": {
-        "since": "manga-chapter:930"
+        "since": "manga-chapter:1024"
       }
     },
     {

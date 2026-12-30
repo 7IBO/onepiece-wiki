@@ -1,0 +1,23 @@
+{
+  "id": "character:glutbunny",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "glutbunny",
+  "canonical_name_key": "character.glutbunny.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.glutbunny.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:1129"
+      }
+    ],
+    "status": [
+      {
+        "value": "dead",
+        "since": "manga-chapter:1129"
+      }
+    ]
+  },
+  "relations": []
+}

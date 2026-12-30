@@ -9,24 +9,24 @@
       {
         "value_key": "devil-fruit.ryu-ryu-no-mi-model-nidhoggr.name.common",
         "name_type": "common",
-        "since": "manga-chapter:1170"
+        "since": "manga-chapter:1175"
       },
       {
         "value_key": "devil-fruit.ryu-ryu-no-mi-model-nidhoggr.name.literal-meaning",
         "name_type": "literal_meaning",
-        "since": "manga-chapter:1170"
+        "since": "manga-chapter:1175"
       }
     ],
     "classification": [
       {
         "value": "mythical_zoan",
-        "since": "manga-chapter:1170"
+        "since": "manga-chapter:1175"
       }
     ],
     "zoan_model": [
       {
         "value": "Nidhöggr",
-        "since": "manga-chapter:1170"
+        "since": "manga-chapter:1175"
       }
     ]
   },

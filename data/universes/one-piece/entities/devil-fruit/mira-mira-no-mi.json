@@ -9,18 +9,18 @@
       {
         "value_key": "devil-fruit.mira-mira-no-mi.name.common",
         "name_type": "common",
-        "since": "manga-chapter:831"
+        "since": "manga-chapter:835"
       },
       {
         "value_key": "devil-fruit.mira-mira-no-mi.name.literal-meaning",
         "name_type": "literal_meaning",
-        "since": "manga-chapter:831"
+        "since": "manga-chapter:835"
       }
     ],
     "classification": [
       {
         "value": "paramecia",
-        "since": "manga-chapter:831"
+        "since": "manga-chapter:835"
       }
     ]
   },
@@ -29,7 +29,7 @@
       "type": "held-by",
       "target": "character:charlotte-brulee",
       "qualifiers": {
-        "since": "manga-chapter:831"
+        "since": "manga-chapter:835"
       }
     }
   ]

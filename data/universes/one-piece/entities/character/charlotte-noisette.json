@@ -9,13 +9,13 @@
       {
         "value_key": "character.charlotte-noisette.name.common",
         "name_type": "common",
-        "since": "manga-chapter:862"
+        "since": "manga-chapter:900"
       }
     ],
     "status": [
       {
         "value": "alive",
-        "since": "manga-chapter:862"
+        "since": "manga-chapter:900"
       }
     ],
     "age": [
@@ -33,14 +33,14 @@
       "type": "member-of",
       "target": "organization:charlotte-family",
       "qualifiers": {
-        "since": "manga-chapter:864"
+        "since": "manga-chapter:900"
       }
     },
     {
       "type": "member-of",
       "target": "crew:big-mom-pirates",
       "qualifiers": {
-        "since": "manga-chapter:864"
+        "since": "manga-chapter:900"
       }
     },
     {

@@ -1,0 +1,43 @@
+{
+  "id": "character:uzuki-tempura",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "uzuki-tempura",
+  "canonical_name_key": "character.uzuki-tempura.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.uzuki-tempura.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:1025"
+      }
+    ],
+    "status": [
+      {
+        "value": "dead",
+        "since": "manga-chapter:1025"
+      }
+    ],
+    "height": [
+      {
+        "value": 334,
+        "source": "databook-card:1635"
+      }
+    ],
+    "birthday": {
+      "value": "07-23"
+    },
+    "blood_type": {
+      "value": "X"
+    }
+  },
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "organization:uzuki-family",
+      "qualifiers": {
+        "since": "manga-chapter:1025"
+      }
+    }
+  ]
+}

@@ -9,7 +9,7 @@
       {
         "value_key": "character.bubblegum.name.common",
         "name_type": "common",
-        "since": "manga-chapter:1024"
+        "since": "manga-chapter:1035"
       }
     ],
     "status": [
@@ -22,7 +22,7 @@
         "value": [
           "pirate"
         ],
-        "since": "manga-chapter:1024"
+        "since": "manga-chapter:1035"
       }
     ]
   },
@@ -31,7 +31,7 @@
       "type": "member-of",
       "target": "crew:kid-pirates",
       "qualifiers": {
-        "since": "manga-chapter:1024"
+        "since": "manga-chapter:1035"
       }
     },
     {

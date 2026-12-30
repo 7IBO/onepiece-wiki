@@ -52,7 +52,10 @@
   "relations": [
     {
       "type": "ate-fruit",
-      "target": "devil-fruit:numa-numa-no-mi"
+      "target": "devil-fruit:numa-numa-no-mi",
+      "qualifiers": {
+        "since": "manga-chapter:612"
+      }
     },
     {
       "type": "depicted-by",

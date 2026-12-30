@@ -9,13 +9,13 @@
       {
         "value_key": "character.cancer.name.common",
         "name_type": "common",
-        "since": "manga-chapter:96"
+        "since": "manga-chapter:646"
       }
     ],
     "status": [
       {
         "value": "alive",
-        "since": "manga-chapter:96"
+        "since": "manga-chapter:646"
       }
     ],
     "bounty": [
@@ -29,7 +29,7 @@
       "type": "member-of",
       "target": "organization:marines",
       "qualifiers": {
-        "since": "manga-chapter:96"
+        "since": "manga-chapter:646"
       }
     },
     {

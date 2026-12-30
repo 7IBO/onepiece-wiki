@@ -9,13 +9,13 @@
       {
         "value_key": "character.cosmos.name.common",
         "name_type": "common",
-        "since": "manga-chapter:516"
+        "since": "manga-chapter:532"
       }
     ],
     "status": [
       {
         "value": "alive",
-        "since": "manga-chapter:516"
+        "since": "manga-chapter:532"
       }
     ],
     "birthday": {
@@ -26,7 +26,7 @@
         "value": [
           "pirate"
         ],
-        "since": "manga-chapter:516"
+        "since": "manga-chapter:532"
       }
     ]
   },

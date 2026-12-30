@@ -9,17 +9,13 @@
       {
         "value_key": "character.banzaburo.name.common",
         "name_type": "common",
-        "since": "manga-chapter:960"
+        "since": "manga-chapter:994"
       }
     ],
     "status": [
       {
-        "value": "alive",
-        "since": "manga-chapter:960"
-      },
-      {
         "value": "dead",
-        "since": "manga-chapter:973"
+        "since": "manga-chapter:994"
       }
     ]
   },

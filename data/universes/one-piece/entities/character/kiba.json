@@ -1,0 +1,33 @@
+{
+  "id": "character:kiba",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "kiba",
+  "canonical_name_key": "character.kiba.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.kiba.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:1142"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:1142"
+      }
+    ]
+  },
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "crew:giant-warrior-pirates",
+      "qualifiers": {
+        "since": "manga-chapter:1142",
+        "until": "manga-chapter:1142",
+        "loyalty_status": "former_member"
+      }
+    }
+  ]
+}

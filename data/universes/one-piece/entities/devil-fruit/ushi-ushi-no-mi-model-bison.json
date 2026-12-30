@@ -9,24 +9,24 @@
       {
         "value_key": "devil-fruit.ushi-ushi-no-mi-model-bison.name.common",
         "name_type": "common",
-        "since": "manga-chapter:135"
+        "since": "manga-chapter:136"
       },
       {
         "value_key": "devil-fruit.ushi-ushi-no-mi-model-bison.name.literal-meaning",
         "name_type": "literal_meaning",
-        "since": "manga-chapter:135"
+        "since": "manga-chapter:136"
       }
     ],
     "classification": [
       {
         "value": "zoan",
-        "since": "manga-chapter:135"
+        "since": "manga-chapter:136"
       }
     ],
     "zoan_model": [
       {
         "value": "Bison",
-        "since": "manga-chapter:135"
+        "since": "manga-chapter:136"
       }
     ]
   },
@@ -35,7 +35,7 @@
       "type": "held-by",
       "target": "character:dalton",
       "qualifiers": {
-        "since": "manga-chapter:135"
+        "since": "manga-chapter:136"
       }
     }
   ]

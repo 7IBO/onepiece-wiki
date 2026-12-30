@@ -9,13 +9,13 @@
       {
         "value_key": "character.ahiru.name.common",
         "name_type": "common",
-        "since": "manga-chapter:905"
+        "since": "manga-chapter:942"
       }
     ],
     "status": [
       {
         "value": "alive",
-        "since": "manga-chapter:905"
+        "since": "manga-chapter:942"
       }
     ]
   },
@@ -24,7 +24,7 @@
       "type": "member-of",
       "target": "organization:revolutionary-army",
       "qualifiers": {
-        "since": "manga-chapter:905"
+        "since": "manga-chapter:942"
       }
     },
     {
