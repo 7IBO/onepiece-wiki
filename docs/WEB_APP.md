@@ -564,7 +564,9 @@ One switch, `src/lib/images.ts`, shows or hides every image of the work;
 what may be shown and how to take it down are in `docs/IMAGES.md`. The
 rules of choice are in `server/images.ts`: the top of the page, the cards
 and the rows take the best image the reader may see, and the page takes
-that image's hue. The band at the foot of a page (`PageImages`) lists its
+that image's hue. A list's card with no image of its own takes the
+faces of a crew's members or of a fruit's eater (`facesOf`), each under
+both gates, its link's and its image's. The band at the foot of a page (`PageImages`) lists its
 images and opens a window with their credit. There is no gallery tab: an
 old address with `tab=gallery` opens the page's first tab.
 

@@ -98,22 +98,36 @@ function MemberCards({ members, locale, limit }: {
   );
 }
 
-function ThumbCards({ members }: { readonly members: readonly MemberThumbView[]; }): ReactElement {
+/** A long cast shows its first cards; the rest opens in place, with no script. */
+function ThumbCards({ members, locale }: {
+  readonly members: readonly MemberThumbView[];
+  readonly locale: Locale;
+}): ReactElement {
+  const card = (member: MemberThumbView): ReactElement => (
+    <Card
+      key={member.chip.id}
+      href={hrefOf(member.chip)}
+      type={member.chip.type}
+      slug={member.chip.slug}
+      name={member.chip.name}
+      native={member.native}
+      image={member.image}
+      detail={member.note ?? member.secondary}
+    />
+  );
+  const rest = members.slice(LIST_PREVIEW);
   return (
-    <CardGrid>
-      {members.map((member) => (
-        <Card
-          key={member.chip.id}
-          href={hrefOf(member.chip)}
-          type={member.chip.type}
-          slug={member.chip.slug}
-          name={member.chip.name}
-          native={member.native}
-          image={member.image}
-          detail={member.note ?? member.secondary}
-        />
-      ))}
-    </CardGrid>
+    <>
+      <CardGrid>{members.slice(0, LIST_PREVIEW).map(card)}</CardGrid>
+      {rest.length === 0 ? null : (
+        <details className='rest'>
+          <summary>
+            {tf(locale, 'seeAll', { n: formatCount(locale, members.length) })}
+          </summary>
+          <CardGrid>{rest.map(card)}</CardGrid>
+        </details>
+      )}
+    </>
   );
 }
 
@@ -270,7 +284,7 @@ export function Overview(
           </p>
         }
       >
-        {crew.members.length === 0 ? null : <ThumbCards members={crew.members} />}
+        {crew.members.length === 0 ? null : <ThumbCards members={crew.members} locale={locale} />}
       </Section>
     ))
     : null;
@@ -379,7 +393,7 @@ export function Overview(
           key={group.type}
           title={tf(locale, 'labelled', { label: t(locale, 'cast'), value: group.typeLabel })}
         >
-          <ThumbCards members={group.items} />
+          <ThumbCards members={group.items} locale={locale} />
         </Section>
       ))}
 

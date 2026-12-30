@@ -74,11 +74,12 @@ export function applyListQuery(
  */
 export function sortsOf(items: readonly EntityListItem[]): readonly Sort[] {
   if (items.some((item) => item.ordinal !== null)) return [];
-  const mostly = (has: (item: EntityListItem) => boolean): boolean =>
-    items.filter(has).length * 2 >= items.length;
-  if (items.length < 2 || !mostly((item) => item.arrival !== null)) return [];
-  // Crews and ships have few counted appearances: ranking them would put the counted ones first.
-  return mostly((item) => item.presence > 0) ? SORTS : ['arrival', 'name'];
+  const share = (has: (item: EntityListItem) => boolean): number =>
+    items.filter(has).length / items.length;
+  if (items.length < 2 || share((item) => item.arrival !== null) < 1 / 2) return [];
+  // From a quarter: most of a cast is seen once and never counted, and the
+  // people a reader knows must come first. Crews and ships stay under it.
+  return share((item) => item.presence > 0) >= 1 / 4 ? SORTS : ['arrival', 'name'];
 }
 
 export function sortItems(

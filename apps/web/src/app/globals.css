@@ -65,7 +65,7 @@ a.ch:hover { color: var(--color-fg); }
 
 /* ---------- Header ---------- */
 /* Every band shares one measure: 1200 px of content, a gutter on each side. */
-.hdr, .main, .foot { padding-inline: max(var(--gut), calc((100% - 1200px) / 2)); }
+.hdr, .main, .foot { padding-inline: max(var(--gut), calc((100% - var(--page)) / 2)); }
 .hdr { position: sticky; top: 0; z-index: 10; display: flex; align-items: center; gap: 20px; height: var(--hdr); background: var(--color-bg); }
 .brand { flex: none; display: flex; align-items: center; min-height: 44px; font: 800 22px/1 var(--font-title); letter-spacing: -0.02em; }
 .tops { display: flex; flex: none; gap: 2px; }
@@ -153,23 +153,6 @@ a.ch:hover { color: var(--color-fg); }
 .steps a:hover { background: var(--color-sun-2); }
 .steps b { display: block; margin-bottom: 6px; font: 700 20px/1.2 var(--font-title); }
 .steps span { display: block; font-size: 15px; line-height: 1.45; color: var(--color-fg-2); }
-
-/* ---------- Cards ---------- */
-.cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(208px, 1fr)); gap: 16px; }
-.card { position: relative; display: flex; flex-direction: column; min-width: 0; border-radius: 18px; background: var(--color-bg-2); overflow: hidden; transition: background-color var(--t1) var(--ease-out); }
-.card:hover { background: var(--color-sun-2); }
-.card .im { height: 190px; background: var(--hero); }
-.card .im img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: 50% 0; }
-.card .tx { padding: 14px 16px 16px; }
-.card b { display: block; text-wrap: balance; font: 700 20px/1.2 var(--font-title); overflow-wrap: break-word; }
-.card .tx > span { display: block; text-wrap: balance; margin-top: 4px; font-size: 15px; line-height: 1.35; color: var(--color-fg-2); }
-.card small { display: block; font-size: inherit; }
-.card.nm { justify-content: space-between; gap: 16px; min-height: 184px; background: var(--hero); }
-.card.nm:hover { background: var(--deep); }
-.card.nm b { font-size: 23px; font-weight: 750; line-height: 1.12; }
-.card.nm .tx > span { color: var(--color-fg); }
-.card.nm .lg { padding: 0 14px 14px; font-weight: 700; font-size: min(58px, calc(176px / var(--k))); line-height: 1; white-space: nowrap; color: var(--deep); transition: color var(--t1) var(--ease-out); }
-.card.nm:hover .lg { color: var(--hero); }
 
 /* ---------- A sum and the ones before it ---------- */
 .sum { display: grid; grid-template-columns: minmax(0, auto) minmax(200px, 1fr); gap: 16px 44px; align-items: center; padding: 26px 30px; border-radius: var(--radius-xl); background: var(--color-sun-2); font-variant-numeric: tabular-nums; }
@@ -373,15 +356,7 @@ a[aria-current] .cnt { color: var(--color-fg); }
   .lead { font-size: 18px; }
   .hero { flex-direction: column-reverse; align-items: stretch; gap: 14px; min-height: 0; padding-block: 26px 28px; }
   .hero .big { font-size: min(76px, calc((100vw - 32px) / var(--k))); }
-  .cards { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
-  .card.nm { min-height: 148px; }
   .route .lab span:not(.cur) { display: none; }
-  .sorts { margin-inline: -16px; padding-inline: 16px; }
-  .sorts a { padding: 0 14px; }
-  .card.nm b { font-size: 20px; }
-  .card .im { height: 150px; }
-  .card .tx { padding: 14px 14px 12px; }
-  .card.nm .lg { padding: 0 12px 12px; font-size: min(46px, calc(140px / var(--k))); }
   .sum { grid-template-columns: minmax(0, 1fr); padding: 22px 20px; }
   .sum .v { font-size: 34px; }
   .sum li { min-height: 44px; align-items: center; }
@@ -480,10 +455,6 @@ a[aria-current] .cnt { color: var(--color-fg); }
 .ddm a:hover { background: var(--color-hover); color: var(--color-fg); }
 .ddm a[aria-current] { color: var(--color-fg); background: var(--color-active); }
 .lsec { margin-top: 24px; }
-.sorts { display: flex; gap: 8px; margin-top: 12px; overflow-x: auto; scrollbar-width: none; }
-.sorts a { display: flex; flex: none; align-items: center; height: 44px; padding: 0 16px; border-radius: var(--radius-md); background: var(--color-bg-2); font-weight: 600; transition: background-color var(--t1) var(--ease-out); }
-.sorts a:hover { background: var(--color-hover); }
-.sorts a[aria-current] { background: var(--color-fg); color: var(--color-bg); }
 @media (max-width: 860px) {
   .fld { flex: 1 1 100%; height: 44px; }
   .dd { height: 44px; }

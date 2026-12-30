@@ -38,7 +38,7 @@ const luffy = {
   kind: 'entity',
   name: 'Monkey D. Luffy',
   typeLabel: 'Character',
-  infobox: [row('Name', 'Monkey D. Luffy'), row('Epithet', 'Straw Hat'), row('Bounty', '3B Berry')],
+  infobox: [row('Name', 'Monkey D. Luffy'), row('Epithet', 'Straw Hat'), row('Bounty', '฿3B')],
   infoboxRelations: [{
     key: 'ate-fruit',
     label: 'Ate fruit',
@@ -76,7 +76,7 @@ describe('entityDescription', () => {
       'Monkey D. Luffy (Character, One Piece): facts, connections and appearances, '
         + 'shown only up to the chapter or episode you have reached.',
     );
-    for (const fact of ['Straw Hat', '3B Berry', 'Gomu Gomu no Mi', 'Romance Dawn']) {
+    for (const fact of ['Straw Hat', '฿3B', 'Gomu Gomu no Mi', 'Romance Dawn']) {
       expect(text).not.toContain(fact);
     }
   });

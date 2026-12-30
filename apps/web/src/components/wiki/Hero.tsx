@@ -18,14 +18,16 @@ type Props = {
   readonly large?: string | null;
   readonly image?: ImageView | null;
   readonly crumb?: ReactNode;
+  /** A shorter band, for a page whose content is the list under it. */
+  readonly low?: boolean;
   readonly children?: ReactNode;
 };
 
 export function Hero(
-  { hue, title, large = null, image = null, crumb = null, children }: Props,
+  { hue, title, large = null, image = null, crumb = null, low = false, children }: Props,
 ): ReactElement {
   const whole = image?.role === 'cover';
-  const classes = ['hero', 'hue', image === null ? '' : whole ? 'cover' : 'face']
+  const classes = ['hero', 'hue', low ? 'low' : '', image === null ? '' : whole ? 'cover' : 'face']
     .filter((name) => name !== '').join(' ');
   return (
     <header className={classes} style={hueStyle(hue)}>

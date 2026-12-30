@@ -9,7 +9,14 @@ import type { ValidatedCatalogue } from '@onepiece-wiki/schema-engine';
 import { workImagesShown } from '../src/lib/images.ts';
 import * as db from './db.ts';
 import type { EntityRow, RelationRow } from './db.ts';
-import { entryOf, isEdgeVisible, isEntityVisible, isSensitiveValueOpen } from './entry.ts';
+import {
+  edgeEnded,
+  entryOf,
+  isEdgeVisible,
+  isEntityVisible,
+  isSensitiveValueOpen,
+} from './entry.ts';
+import { arrivalOrder } from './order.ts';
 import { axisPointOf, cursorActive, type ProgressCursor } from './progress.ts';
 import { lastRawValue, rawPropertyEntries, visibleRawEntries } from './values.ts';
 import type { EntityChip, Locale } from './views.ts';
@@ -180,6 +187,50 @@ export function resolveEntityImage(
   name: string,
 ): ImageView | null {
   return depictionsOf(id, edges, cat, cursor, scope, locale, name)[0]?.view ?? null;
+}
+
+/** The links whose other end lends its face to a page (ADR-091: absent, no face). */
+const FACE_LINKS: ReadonlySet<string> = new Set(['member-of.inverse', 'ate-fruit.inverse']);
+const LEADERS: ReadonlySet<string> = new Set(['captain', 'leader']);
+const FACES_MAX = 4;
+
+/**
+ * The faces a card shows for a page that has no image of its own: a
+ * crew's members, its captain first, a fruit's eater. Only those there at
+ * the reader's position; at the page's first sight, for one who gave none.
+ */
+export function facesOf(
+  id: string,
+  edges: readonly RelationRow[],
+  cat: ValidatedCatalogue,
+  reader: ProgressCursor,
+  locale: Locale,
+): readonly ImageView[] {
+  const links = edges.filter((edge) => FACE_LINKS.has(edge.relation_type));
+  const cursor = links.length > 0 && workImagesShown() ? sightOf(id, reader) : null;
+  if (cursor === null) return [];
+  const rank = (edge: RelationRow): number => LEADERS.has(roleOf(edge) ?? '') ? 0 : 1;
+  const order = links
+    .filter((edge) => isEdgeVisible(edge, cursor) && !edgeEnded(edge, cursor))
+    .sort((a, b) =>
+      rank(a) - rank(b) || arrivalOrder(a.since_source) - arrivalOrder(b.since_source)
+    );
+  const faces: ImageView[] = [];
+  for (const edge of order) {
+    const target = edge.target_entity_id;
+    const face = resolveEntityImage(
+      target,
+      db.listRelationsFrom(target),
+      cat,
+      cursor,
+      null,
+      locale,
+      '',
+    );
+    if (face !== null) faces.push(face);
+    if (faces.length === FACES_MAX) break;
+  }
+  return faces;
 }
 
 type PageImagesInput = {

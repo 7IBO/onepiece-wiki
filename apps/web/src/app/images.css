@@ -11,7 +11,7 @@
 .strip li { flex: none; width: 150px; }
 .strip button { width: 100%; text-align: left; border-radius: var(--radius-lg); }
 .strip img { display: block; width: 150px; height: 150px; border-radius: var(--radius-lg); background: var(--color-bg-3); object-fit: cover; object-position: 50% 0; transition: opacity var(--t1) var(--ease-out); }
-.strip img.whole, .card .im.whole img, .it > .th.whole img { object-fit: contain; object-position: 50% 50%; }
+.strip img.whole, .card:not(.cover) .im.whole img, .it > .th.whole img { object-fit: contain; object-position: 50% 50%; }
 .strip button:hover img { opacity: 0.85; }
 .strip span { display: block; margin-top: 8px; font-size: 15px; font-weight: 600; line-height: 1.35; }
 .strip small { display: block; font-size: 15px; line-height: 1.35; color: var(--color-fg-3); }

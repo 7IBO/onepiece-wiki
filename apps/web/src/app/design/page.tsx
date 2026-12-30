@@ -146,11 +146,28 @@ export default async function DesignPage(): Promise<ReactElement> {
             native='ニコ・ロビン'
           />
           <Card
+            href='/characters/usopp'
+            type='character'
+            slug='usopp'
+            name='Usopp'
+            detail='Sniper'
+            native='ウソップ'
+          />
+        </CardGrid>
+        <CardGrid>
+          <Card
             href='/locations/syrup-village'
             type='location'
             slug='syrup-village'
             name='Syrup Village'
-            native={null}
+            native='シロップ村'
+          />
+          <Card
+            href='/ships/going-merry'
+            type='ship'
+            slug='going-merry'
+            name='Going Merry'
+            native='ゴーイング・メリー号'
           />
         </CardGrid>
       </Section>

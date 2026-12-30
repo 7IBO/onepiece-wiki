@@ -515,10 +515,10 @@ describe.skipIf(!hasArtifact)('reader view models (real artifact)', () => {
     const luffy = crew.template.members.find((m) => m.chip.slug === 'monkey-d-luffy');
     expect(luffy?.secondary).toBe('Straw Hat');
     expect(luffy?.role).toBe('Captain');
-    expect(luffy?.stat).toBe('3B Berry'); // currency_short, like the infobox
+    expect(luffy?.stat).toBe('฿3B'); // currency_short, like the infobox
     const zoro = crew.template.members.find((m) => m.chip.slug === 'roronoa-zoro');
     expect(zoro?.secondary).toBe('Pirate Hunter');
-    expect(zoro?.stat).toBe('1.1B Berry');
+    expect(zoro?.stat).toBe('฿1.1B');
   });
 
   test('card epithet and bounty respect the spoiler cursor', async () => {
@@ -527,7 +527,7 @@ describe.skipIf(!hasArtifact)('reader view models (real artifact)', () => {
     if (at100.template.kind !== 'crew') return;
     const luffy100 = at100.template.members.find((m) => m.chip.slug === 'monkey-d-luffy');
     expect(luffy100?.secondary).toBe('Straw Hat'); // boundary inclusive
-    expect(luffy100?.stat).toBe('30M Berry'); // NOT the later 3B
+    expect(luffy100?.stat).toBe('฿30M'); // NOT the later 3B
     const at95 = await entity('crew', 'straw-hat-pirates', 'en', cursor(95));
     if (at95.template.kind !== 'crew') return;
     const luffy95 = at95.template.members.find((m) => m.chip.slug === 'monkey-d-luffy');

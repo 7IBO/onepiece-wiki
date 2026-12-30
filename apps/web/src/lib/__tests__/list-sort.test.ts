@@ -15,6 +15,7 @@ function item(
     ordinal,
     facets: {},
     image: null,
+    faces: [],
     secondary: null,
     subtitle: null,
     tag: null,
@@ -47,8 +48,16 @@ describe('the order of a list', () => {
   });
 
   it('does not rank a type where few appearances were counted', () => {
-    const crews = [item('buggy', 9, 9), item('straw-hats', 0, 1), item('arlong', 0, 69)];
+    const crews = [
+      item('buggy', 9, 9),
+      ...['straw-hats', 'arlong', 'krieg', 'kuro'].map((slug, i) => item(slug, 0, i)),
+    ];
     expect(sortsOf(crews)).toEqual(['arrival', 'name']);
+  });
+
+  it('ranks a cast of which a quarter was counted: the known faces come first', () => {
+    const cast = [item('luffy', 9, 1), ...['a', 'b', 'c'].map((slug) => item(slug, 0, 1))];
+    expect(sortsOf(cast)[0]).toBe('presence');
   });
 
   it('leaves numbered works, and types nothing dates, in their own order', () => {
