@@ -24,6 +24,8 @@ type CardProps = {
   readonly image?: ImageView | null;
   /** Shown when the page has no image of its own. */
   readonly faces?: readonly ImageView[];
+  /** What a numbered work draws large without its cover: its number. */
+  readonly number?: number | null;
 };
 
 /** The shape of the picture zone, by type (ADR-091: an unknown type takes the wide one). */
@@ -42,7 +44,8 @@ function Picture({ image }: { readonly image: ImageView; }): ReactElement {
 }
 
 export function Card(
-  { href, type, slug, name, detail = null, native, image = null, faces = [] }: CardProps,
+  { href, type, slug, name, detail = null, native, image = null, faces = [], number = null }:
+    CardProps,
 ): ReactElement {
   const shape = SHAPES[type] ?? 'wide';
   const glyph = sectionGlyph(`/${href.split('/')[1]}`);
@@ -73,6 +76,9 @@ export function Card(
             {large}
           </span>
         )}
+        {large !== null || number === null
+          ? null
+          : <span className='lg' aria-hidden='true'>{number}</span>}
         {shown.map((face) => <Picture key={face.url} image={face} />)}
       </span>
       <span className='tx'>

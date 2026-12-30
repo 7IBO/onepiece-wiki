@@ -27,6 +27,16 @@ this file is the current status + the open threads.
   copie ne dit pas quel chapitre les donne.
 - Kaku du pays des Wa attend : son adresse est celle de Kaku du CP9.
 
+## 2026-12-30 : cartes, listes et grilles du site public
+
+- Une carte garde la même forme avec ou sans image ; un équipage montre ses
+  membres, un fruit son détenteur, à la position du lecteur (`facesOf`).
+- « ฿ » remplace « Berry » ; les listes vont côte à côte ; filtres et ordre sur
+  une ligne ; l'ordre par présence dès qu'un quart de la liste est compté.
+- Sans position, un fruit porte sa classe du premier regard. Restent à dater de
+  même les noms et les filtres d'une liste sans position (« Mort », une classe
+  révélée tard).
+
 ## 2026-12-30 : encore 118 personnages
 
 - Fisher Tiger, Hiriluk, Tom, Nico Olvia, Makino, Woop Slap, Kalgara, Gaimon,

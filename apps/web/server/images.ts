@@ -114,7 +114,7 @@ function imageView(
  * its image too: a later look in the list of everyone would tell a new
  * reader the story. Null when nothing dates the page.
  */
-function sightOf(id: string, cursor: ProgressCursor): ProgressCursor | null {
+export function sightOf(id: string, cursor: ProgressCursor): ProgressCursor | null {
   if (cursorActive(cursor)) return cursor;
   const sight = axisPointOf(entryOf(id) ?? id);
   return sight === null ? null : { manga: 0, anime: 0, [sight.axis]: sight.n };

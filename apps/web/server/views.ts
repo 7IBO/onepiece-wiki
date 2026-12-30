@@ -43,6 +43,7 @@ import {
   pageImages,
   type PageImageView,
   resolveEntityImage,
+  sightOf,
 } from './images.ts';
 import { type LinkTemplateEntry, resolveAvailabilityUrl } from './links.ts';
 import { arrivalOrder, byArrival, chapterOf, presenceOf } from './order.ts';
@@ -1821,7 +1822,8 @@ export async function buildTypeListView(
           name,
         ),
         faces: facesOf(row.id, edges, cat, cursor, locale),
-        secondary: cardSecondary(row, cat, locale, cursor),
+        // Its latest look would tell the story: a fruit's true class comes a thousand chapters in.
+        secondary: cardSecondary(row, cat, locale, sightOf(row.id, cursor) ?? cursor),
         subtitle: row.first_appearance_source === null
           ? null
           : chipFor(row.first_appearance_source, cat, locale, cursor)?.name ?? null,

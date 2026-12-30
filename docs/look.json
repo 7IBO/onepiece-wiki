@@ -12,8 +12,12 @@
   "scheme": "light",
   "allow": [
     {
-      "selector": ".hero .big, .card.nm .lg, .tile .jp",
+      "selector": ".hero .big, .card .lg, .tile .jp",
       "why": "The large Japanese name is decoration, hidden from screen readers: the name is written in ink beside it (ADR-149)"
+    },
+    {
+      "selector": ".card .im",
+      "why": "The picture zone of a card keeps its ratio without an image, so the grid stays even; the Japanese name stands in its middle"
     },
     {
       "selector": ".foot .note",

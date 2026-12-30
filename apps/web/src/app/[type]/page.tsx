@@ -232,6 +232,7 @@ export default async function TypeListPage({ params, searchParams }: Props): Pro
                   native={item.native}
                   image={item.image}
                   faces={item.faces}
+                  number={item.ordinal}
                   detail={told(item)}
                 />
               ))}

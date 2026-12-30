@@ -17,6 +17,7 @@
 .card.wide .im.many { grid-template-columns: none; grid-auto-flow: column; grid-auto-columns: minmax(0, 1fr); }
 .card .lg { font-weight: 700; line-height: 1; white-space: nowrap; color: var(--deep); font-size: min(60px, calc(210px / var(--k))); }
 .card.tall .lg { writing-mode: vertical-rl; }
+.card.cover .lg { font-family: var(--font-title); font-size: 72px; }
 .card .tx { display: block; padding: 10px 2px 0; }
 .card b { display: block; font: 700 18px/1.25 var(--font-title); overflow-wrap: break-word; text-wrap: balance; text-decoration: underline transparent; text-underline-offset: 3px; transition: text-decoration-color var(--t1) var(--ease-out); }
 .card:hover b { text-decoration-color: var(--ul); }
@@ -54,6 +55,7 @@
 /* ---------- Rows side by side: a line of text needs no more than a third of a screen ---------- */
 .list.cols { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 340px), 1fr)); column-gap: 40px; border-top: 0; }
 .duo { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); gap: 48px 56px; margin-top: 48px; }
+.duo:empty { display: none; }
 .duo > .sec { margin-top: 0; min-width: 0; }
 
 /* ---------- The band of a list: its name and its count, the list starts on the first screen ---------- */

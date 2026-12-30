@@ -59,6 +59,13 @@ describe.skipIf(!existsSync(DB_PATH))('images (real artifact)', () => {
     expect(await of('crews', 'straw-hat-pirates', cursor(1))).toBe('[]');
   });
 
+  test('with no position, a fruit is what it was thought to be when it was first seen', async () => {
+    const { buildTypeListView } = await import('../views.ts');
+    const list = await buildTypeListView('devil-fruits', 'en');
+    const gomu = list?.items.find((item) => item.slug === 'gomu-gomu-no-mi');
+    expect(gomu?.secondary).toBe('Paramecia');
+  });
+
   test('the switch sends no image and no address of one', async () => {
     process.env['WORK_IMAGES'] = 'off';
     const { buildTypeListView } = await import('../views.ts');
