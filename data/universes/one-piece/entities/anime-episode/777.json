@@ -204,6 +204,14 @@
     {
       "type": "features",
       "target": "character:pedro"
+    },
+    {
+      "type": "features",
+      "target": "character:tea-iv"
+    },
+    {
+      "type": "features",
+      "target": "character:ramen"
     }
   ],
   "slug_history": [

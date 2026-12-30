@@ -1,0 +1,26 @@
+{
+  "id": "character:yotsubane",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "yotsubane",
+  "canonical_name_key": "character.yotsubane.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.yotsubane.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:646"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:646"
+      }
+    ],
+    "gender": {
+      "value": "male"
+    }
+  },
+  "relations": []
+}

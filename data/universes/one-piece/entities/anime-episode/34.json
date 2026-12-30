@@ -115,6 +115,14 @@
     {
       "type": "features",
       "target": "character:nako"
+    },
+    {
+      "type": "features",
+      "target": "character:take"
+    },
+    {
+      "type": "features",
+      "target": "character:shioyaki"
     }
   ],
   "slug_history": [

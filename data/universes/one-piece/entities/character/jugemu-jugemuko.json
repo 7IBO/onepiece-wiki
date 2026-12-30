@@ -1,0 +1,26 @@
+{
+  "id": "character:jugemu-jugemuko",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "jugemu-jugemuko",
+  "canonical_name_key": "character.jugemu-jugemuko.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.jugemu-jugemuko.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:1024"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:1024"
+      }
+    ],
+    "gender": {
+      "value": "female"
+    }
+  },
+  "relations": []
+}

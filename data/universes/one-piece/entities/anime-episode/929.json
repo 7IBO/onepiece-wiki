@@ -207,6 +207,10 @@
     {
       "type": "features",
       "target": "character:gama-pyonnosuke"
+    },
+    {
+      "type": "features",
+      "target": "character:ibiributsu"
     }
   ],
   "slug_history": [

@@ -231,6 +231,10 @@
     {
       "type": "features",
       "target": "character:nubon"
+    },
+    {
+      "type": "features",
+      "target": "character:eikon"
     }
   ],
   "slug_history": [

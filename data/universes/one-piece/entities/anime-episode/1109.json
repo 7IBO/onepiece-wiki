@@ -227,6 +227,22 @@
     {
       "type": "features",
       "target": "character:wire"
+    },
+    {
+      "type": "features",
+      "target": "character:quincy"
+    },
+    {
+      "type": "features",
+      "target": "character:uk"
+    },
+    {
+      "type": "features",
+      "target": "character:dive"
+    },
+    {
+      "type": "features",
+      "target": "character:jaguar"
     }
   ],
   "slug_history": [

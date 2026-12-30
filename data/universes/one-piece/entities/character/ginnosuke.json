@@ -1,0 +1,26 @@
+{
+  "id": "character:ginnosuke",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "ginnosuke",
+  "canonical_name_key": "character.ginnosuke.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.ginnosuke.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:1024"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:1024"
+      }
+    ],
+    "gender": {
+      "value": "male"
+    }
+  },
+  "relations": []
+}

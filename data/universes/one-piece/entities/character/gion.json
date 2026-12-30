@@ -9,23 +9,24 @@
       {
         "value_key": "character.gion.name.common",
         "name_type": "common",
-        "since": "sbs:volume-74"
+        "since": "manga-chapter:742"
       },
       {
         "value_key": "character.gion.name.momousagi",
         "name_type": "alias",
-        "since": "sbs:volume-74"
+        "since": "manga-chapter:742"
       }
     ],
     "status": [
       {
         "value": "alive",
-        "since": "sbs:volume-74"
+        "since": "manga-chapter:742"
       }
     ],
     "bounty": [
       {
-        "value": 500000000
+        "value": 500000000,
+        "since": "manga-chapter:1133"
       }
     ],
     "gender": {

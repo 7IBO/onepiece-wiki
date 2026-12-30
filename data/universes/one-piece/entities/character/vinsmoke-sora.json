@@ -1,0 +1,45 @@
+{
+  "id": "character:vinsmoke-sora",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "vinsmoke-sora",
+  "canonical_name_key": "character.vinsmoke-sora.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.vinsmoke-sora.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:852"
+      }
+    ],
+    "status": [
+      {
+        "value": "dead",
+        "since": "manga-chapter:852"
+      }
+    ],
+    "birthday": {
+      "value": "07-09"
+    },
+    "occupation": [
+      {
+        "value": [
+          "royalty"
+        ],
+        "since": "manga-chapter:852"
+      }
+    ],
+    "gender": {
+      "value": "female"
+    }
+  },
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "organization:vinsmoke-family",
+      "qualifiers": {
+        "since": "manga-chapter:852"
+      }
+    }
+  ]
+}

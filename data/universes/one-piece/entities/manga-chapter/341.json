@@ -121,6 +121,10 @@
       "qualifiers": {
         "appearance_type": "cover_story"
       }
+    },
+    {
+      "type": "features",
+      "target": "character:happa-yamao"
     }
   ],
   "slug_history": [

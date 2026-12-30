@@ -158,6 +158,30 @@
     {
       "type": "features",
       "target": "character:mosh"
+    },
+    {
+      "type": "features",
+      "target": "character:house"
+    },
+    {
+      "type": "features",
+      "target": "character:jaguar"
+    },
+    {
+      "type": "features",
+      "target": "character:moai"
+    },
+    {
+      "type": "features",
+      "target": "character:hip"
+    },
+    {
+      "type": "features",
+      "target": "character:hop"
+    },
+    {
+      "type": "features",
+      "target": "character:disc-j"
     }
   ],
   "slug_history": [

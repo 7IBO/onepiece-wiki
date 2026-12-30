@@ -191,6 +191,18 @@
     {
       "type": "features",
       "target": "character:mani"
+    },
+    {
+      "type": "features",
+      "target": "character:jobo"
+    },
+    {
+      "type": "features",
+      "target": "character:mozambia"
+    },
+    {
+      "type": "features",
+      "target": "character:tate"
     }
   ],
   "slug_history": [

@@ -1,0 +1,25 @@
+{
+  "id": "character:koiwa",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "koiwa",
+  "canonical_name_key": "character.koiwa.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.koiwa.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:1024"
+      }
+    ],
+    "status": [
+      {
+        "value": "unknown"
+      }
+    ],
+    "gender": {
+      "value": "male"
+    }
+  },
+  "relations": []
+}

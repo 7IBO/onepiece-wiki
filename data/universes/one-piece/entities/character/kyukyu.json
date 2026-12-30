@@ -1,0 +1,34 @@
+{
+  "id": "character:kyukyu",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "kyukyu",
+  "canonical_name_key": "character.kyukyu.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.kyukyu.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:646"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:646"
+      }
+    ],
+    "occupation": [
+      {
+        "value": [
+          "doctor"
+        ],
+        "since": "manga-chapter:646"
+      }
+    ],
+    "gender": {
+      "value": "male"
+    }
+  },
+  "relations": []
+}

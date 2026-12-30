@@ -229,6 +229,13 @@
     {
       "type": "features",
       "target": "character:gama-pyonnosuke"
+    },
+    {
+      "type": "features",
+      "target": "character:ginnosuke",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
     }
   ],
   "slug_history": [

@@ -144,6 +144,14 @@
       "qualifiers": {
         "appearance_type": "flashback"
       }
+    },
+    {
+      "type": "features",
+      "target": "character:papaneel"
+    },
+    {
+      "type": "features",
+      "target": "character:zururin"
     }
   ],
   "slug_history": [

@@ -80,6 +80,39 @@
       "qualifiers": {
         "appearance_type": "cover_story"
       }
+    },
+    {
+      "type": "features",
+      "target": "character:norinosuke"
+    },
+    {
+      "type": "features",
+      "target": "character:oiwa"
+    },
+    {
+      "type": "features",
+      "target": "character:koyama"
+    },
+    {
+      "type": "features",
+      "target": "character:koiwa",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:nakaiwa",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:mouthto-mouthyan",
+      "qualifiers": {
+        "appearance_type": "cover_story"
+      }
     }
   ],
   "slug_history": [

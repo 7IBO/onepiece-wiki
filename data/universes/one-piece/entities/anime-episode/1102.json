@@ -131,6 +131,10 @@
     {
       "type": "features",
       "target": "character:york"
+    },
+    {
+      "type": "features",
+      "target": "character:joshu"
     }
   ],
   "slug_history": [

@@ -111,6 +111,10 @@
     {
       "type": "features",
       "target": "character:rampo"
+    },
+    {
+      "type": "features",
+      "target": "character:grabar"
     }
   ],
   "slug_history": [

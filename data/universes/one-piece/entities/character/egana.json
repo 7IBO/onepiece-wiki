@@ -1,0 +1,26 @@
+{
+  "id": "character:egana",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "egana",
+  "canonical_name_key": "character.egana.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.egana.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:646"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:646"
+      }
+    ],
+    "gender": {
+      "value": "male"
+    }
+  },
+  "relations": []
+}

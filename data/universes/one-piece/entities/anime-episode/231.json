@@ -79,6 +79,10 @@
     {
       "type": "features",
       "target": "character:kop"
+    },
+    {
+      "type": "features",
+      "target": "character:ishigo-shitemanna"
     }
   ],
   "slug_history": [

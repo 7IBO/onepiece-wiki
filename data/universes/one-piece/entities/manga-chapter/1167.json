@@ -232,6 +232,10 @@
     {
       "type": "features",
       "target": "character:mato"
+    },
+    {
+      "type": "features",
+      "target": "character:royder"
     }
   ],
   "slug_history": [

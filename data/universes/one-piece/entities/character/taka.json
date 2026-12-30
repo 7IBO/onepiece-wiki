@@ -1,0 +1,26 @@
+{
+  "id": "character:taka",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "taka",
+  "canonical_name_key": "character.taka.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.taka.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:1024"
+      }
+    ],
+    "status": [
+      {
+        "value": "dead",
+        "since": "manga-chapter:1024"
+      }
+    ],
+    "gender": {
+      "value": "female"
+    }
+  },
+  "relations": []
+}

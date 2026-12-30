@@ -191,6 +191,10 @@
       "qualifiers": {
         "appearance_type": "imagined"
       }
+    },
+    {
+      "type": "features",
+      "target": "character:hoisassa"
     }
   ],
   "slug_history": [

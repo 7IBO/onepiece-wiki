@@ -154,6 +154,10 @@
     {
       "type": "features",
       "target": "character:joseph"
+    },
+    {
+      "type": "features",
+      "target": "character:gismonda"
     }
   ],
   "slug_history": [

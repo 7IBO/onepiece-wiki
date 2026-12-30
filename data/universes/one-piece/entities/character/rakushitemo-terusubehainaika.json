@@ -1,0 +1,43 @@
+{
+  "id": "character:rakushitemo-terusubehainaika",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "rakushitemo-terusubehainaika",
+  "canonical_name_key": "character.rakushitemo-terusubehainaika.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.rakushitemo-terusubehainaika.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:1024"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:1024"
+      }
+    ],
+    "occupation": [
+      {
+        "value": [
+          "pirate",
+          "scientist"
+        ],
+        "since": "manga-chapter:1024"
+      }
+    ],
+    "gender": {
+      "value": "male"
+    }
+  },
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "crew:germ-pirates",
+      "qualifiers": {
+        "since": "manga-chapter:1024"
+      }
+    }
+  ]
+}

@@ -130,6 +130,13 @@
     {
       "type": "features",
       "target": "character:roche"
+    },
+    {
+      "type": "features",
+      "target": "character:oran",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
     }
   ],
   "slug_history": [

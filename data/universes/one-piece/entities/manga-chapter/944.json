@@ -152,6 +152,10 @@
     {
       "type": "features",
       "target": "character:hidayu"
+    },
+    {
+      "type": "features",
+      "target": "character:hoisassa"
     }
   ],
   "slug_history": [

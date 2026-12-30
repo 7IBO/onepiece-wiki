@@ -1,0 +1,34 @@
+{
+  "id": "character:giro-chintaro",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "giro-chintaro",
+  "canonical_name_key": "character.giro-chintaro.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.giro-chintaro.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:1024"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:1024"
+      }
+    ],
+    "occupation": [
+      {
+        "value": [
+          "samurai"
+        ],
+        "since": "manga-chapter:1024"
+      }
+    ],
+    "gender": {
+      "value": "male"
+    }
+  },
+  "relations": []
+}

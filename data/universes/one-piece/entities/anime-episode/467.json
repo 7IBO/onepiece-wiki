@@ -166,6 +166,14 @@
     {
       "type": "features",
       "target": "character:epoida"
+    },
+    {
+      "type": "features",
+      "target": "character:speed-jiru"
+    },
+    {
+      "type": "features",
+      "target": "character:kinga"
     }
   ],
   "slug_history": [

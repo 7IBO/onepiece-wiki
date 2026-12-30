@@ -169,6 +169,14 @@
     {
       "type": "features",
       "target": "character:ramba"
+    },
+    {
+      "type": "features",
+      "target": "character:hangan"
+    },
+    {
+      "type": "features",
+      "target": "character:kinga"
     }
   ],
   "slug_history": [

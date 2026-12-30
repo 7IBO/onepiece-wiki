@@ -1,0 +1,41 @@
+{
+  "id": "character:yui",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "yui",
+  "canonical_name_key": "character.yui.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.yui.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:974"
+      }
+    ],
+    "status": [
+      {
+        "value": "unknown"
+      }
+    ],
+    "occupation": [
+      {
+        "value": [
+          "pirate"
+        ],
+        "since": "manga-chapter:974"
+      }
+    ],
+    "gender": {
+      "value": "male"
+    }
+  },
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "crew:roger-pirates",
+      "qualifiers": {
+        "since": "manga-chapter:974"
+      }
+    }
+  ]
+}

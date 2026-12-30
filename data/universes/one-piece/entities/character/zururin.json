@@ -1,0 +1,34 @@
+{
+  "id": "character:zururin",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "zururin",
+  "canonical_name_key": "character.zururin.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.zururin.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:1024"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:1024"
+      }
+    ],
+    "gender": {
+      "value": "male"
+    }
+  },
+  "relations": [
+    {
+      "type": "resides-in",
+      "target": "location:ryugu-kingdom",
+      "qualifiers": {
+        "since": "manga-chapter:1024"
+      }
+    }
+  ]
+}

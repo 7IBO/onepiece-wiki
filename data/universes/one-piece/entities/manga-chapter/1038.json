@@ -161,6 +161,18 @@
     {
       "type": "features",
       "target": "character:mosh"
+    },
+    {
+      "type": "features",
+      "target": "character:reck"
+    },
+    {
+      "type": "features",
+      "target": "character:house"
+    },
+    {
+      "type": "features",
+      "target": "character:hip"
     }
   ],
   "slug_history": [

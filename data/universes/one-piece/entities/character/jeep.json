@@ -1,0 +1,34 @@
+{
+  "id": "character:jeep",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "jeep",
+  "canonical_name_key": "character.jeep.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.jeep.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:1024"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:1024"
+      }
+    ],
+    "occupation": [
+      {
+        "value": [
+          "royalty"
+        ],
+        "since": "manga-chapter:1024"
+      }
+    ],
+    "gender": {
+      "value": "male"
+    }
+  },
+  "relations": []
+}

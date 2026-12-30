@@ -1,0 +1,29 @@
+{
+  "id": "character:motzel",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "motzel",
+  "canonical_name_key": "character.motzel.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.motzel.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:71"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:71"
+      }
+    ],
+    "birthday": {
+      "value": "09-07"
+    },
+    "gender": {
+      "value": "male"
+    }
+  },
+  "relations": []
+}

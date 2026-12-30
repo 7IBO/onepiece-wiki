@@ -247,6 +247,14 @@
       "qualifiers": {
         "appearance_type": "flashback"
       }
+    },
+    {
+      "type": "features",
+      "target": "character:hawkman"
+    },
+    {
+      "type": "features",
+      "target": "character:koshi-falcon"
     }
   ],
   "slug_history": [

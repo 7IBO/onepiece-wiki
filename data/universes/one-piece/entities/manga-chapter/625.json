@@ -96,6 +96,10 @@
       "qualifiers": {
         "appearance_type": "cover_story"
       }
+    },
+    {
+      "type": "features",
+      "target": "character:donquixote-shivercalero"
     }
   ],
   "slug_history": [

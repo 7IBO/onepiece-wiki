@@ -86,6 +86,10 @@
     {
       "type": "features",
       "target": "character:sterry"
+    },
+    {
+      "type": "features",
+      "target": "character:outlook-iii"
     }
   ],
   "slug_history": [

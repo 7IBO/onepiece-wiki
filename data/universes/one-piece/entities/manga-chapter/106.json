@@ -102,6 +102,14 @@
     {
       "type": "features",
       "target": "character:miss-friday"
+    },
+    {
+      "type": "features",
+      "target": "character:miss-catherina"
+    },
+    {
+      "type": "features",
+      "target": "character:mr-beans"
     }
   ],
   "slug_history": [

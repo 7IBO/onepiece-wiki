@@ -156,6 +156,10 @@
     {
       "type": "features",
       "target": "character:fossa"
+    },
+    {
+      "type": "features",
+      "target": "character:nosgarl"
     }
   ],
   "slug_history": [

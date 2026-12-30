@@ -154,6 +154,10 @@
       "qualifiers": {
         "appearance_type": "cover_story"
       }
+    },
+    {
+      "type": "features",
+      "target": "character:pankuta-dakeyan"
     }
   ],
   "slug_history": [

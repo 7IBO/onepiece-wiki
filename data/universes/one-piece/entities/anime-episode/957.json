@@ -620,6 +620,39 @@
     {
       "type": "features",
       "target": "character:ran"
+    },
+    {
+      "type": "features",
+      "target": "character:ramen",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:tea-iv",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:furrari",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:jabari"
+    },
+    {
+      "type": "features",
+      "target": "character:uraya-mashikatta"
+    },
+    {
+      "type": "features",
+      "target": "character:vincent"
     }
   ],
   "slug_history": [

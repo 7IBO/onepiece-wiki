@@ -244,6 +244,18 @@
     {
       "type": "features",
       "target": "character:usagihebi"
+    },
+    {
+      "type": "features",
+      "target": "character:miss-catherina"
+    },
+    {
+      "type": "features",
+      "target": "character:nanday"
+    },
+    {
+      "type": "features",
+      "target": "character:iyan-eno-chinode"
     }
   ],
   "slug_history": [

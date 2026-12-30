@@ -1,0 +1,31 @@
+{
+  "id": "character:gode",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "gode",
+  "canonical_name_key": "character.gode.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.gode.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:254"
+      }
+    ],
+    "epithet": [
+      {
+        "value_key": "character.gode.epithet.sage",
+        "since": "manga-chapter:254"
+      }
+    ],
+    "status": [
+      {
+        "value": "unknown"
+      }
+    ],
+    "gender": {
+      "value": "male"
+    }
+  },
+  "relations": []
+}

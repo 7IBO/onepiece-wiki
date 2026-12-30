@@ -87,6 +87,10 @@
     {
       "type": "features",
       "target": "character:tank-lepanto"
+    },
+    {
+      "type": "features",
+      "target": "character:mukkashimi-tower"
     }
   ],
   "slug_history": [

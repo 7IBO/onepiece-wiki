@@ -1,0 +1,46 @@
+{
+  "id": "character:kaneshiro",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "kaneshiro",
+  "canonical_name_key": "character.kaneshiro.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.kaneshiro.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:226"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:226"
+      }
+    ],
+    "birthday": {
+      "value": "12-02"
+    },
+    "occupation": [
+      {
+        "value": [
+          "pirate",
+          "shipwright"
+        ],
+        "since": "manga-chapter:226"
+      }
+    ],
+    "gender": {
+      "value": "male"
+    }
+  },
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "crew:arlong-pirates",
+      "qualifiers": {
+        "since": "manga-chapter:226"
+      }
+    }
+  ]
+}

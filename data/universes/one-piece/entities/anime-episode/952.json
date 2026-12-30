@@ -167,6 +167,14 @@
     {
       "type": "features",
       "target": "character:gama-pyonnosuke"
+    },
+    {
+      "type": "features",
+      "target": "character:genrin"
+    },
+    {
+      "type": "features",
+      "target": "character:tamikebao"
     }
   ],
   "slug_history": [

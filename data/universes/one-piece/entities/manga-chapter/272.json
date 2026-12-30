@@ -94,6 +94,10 @@
     {
       "type": "features",
       "target": "character:holy"
+    },
+    {
+      "type": "features",
+      "target": "character:moyle"
     }
   ],
   "slug_history": [

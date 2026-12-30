@@ -98,6 +98,14 @@
     {
       "type": "features",
       "target": "character:spoil"
+    },
+    {
+      "type": "features",
+      "target": "character:goo"
+    },
+    {
+      "type": "features",
+      "target": "character:egana"
     }
   ],
   "slug_history": [

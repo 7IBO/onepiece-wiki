@@ -1,0 +1,26 @@
+{
+  "id": "character:mouthto-mouthyan",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "mouthto-mouthyan",
+  "canonical_name_key": "character.mouthto-mouthyan.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.mouthto-mouthyan.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:1024"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:1024"
+      }
+    ],
+    "gender": {
+      "value": "male"
+    }
+  },
+  "relations": []
+}

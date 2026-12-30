@@ -1,0 +1,29 @@
+{
+  "id": "character:pankuta-dakeyan",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "pankuta-dakeyan",
+  "canonical_name_key": "character.pankuta-dakeyan.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.pankuta-dakeyan.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:1024"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:1024"
+      }
+    ],
+    "birthday": {
+      "value": "06-29"
+    },
+    "gender": {
+      "value": "male"
+    }
+  },
+  "relations": []
+}

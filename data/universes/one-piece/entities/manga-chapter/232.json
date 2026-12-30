@@ -119,6 +119,10 @@
     {
       "type": "features",
       "target": "character:muret"
+    },
+    {
+      "type": "features",
+      "target": "character:jobo"
     }
   ],
   "slug_history": [

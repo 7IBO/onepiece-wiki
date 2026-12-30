@@ -129,6 +129,10 @@
     {
       "type": "features",
       "target": "character:wapol"
+    },
+    {
+      "type": "features",
+      "target": "character:iyan-eno-chinode"
     }
   ],
   "slug_history": [

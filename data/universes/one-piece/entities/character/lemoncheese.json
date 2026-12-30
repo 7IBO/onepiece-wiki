@@ -1,0 +1,34 @@
+{
+  "id": "character:lemoncheese",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "lemoncheese",
+  "canonical_name_key": "character.lemoncheese.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.lemoncheese.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:1024"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:1024"
+      }
+    ],
+    "occupation": [
+      {
+        "value": [
+          "royalty"
+        ],
+        "since": "manga-chapter:1024"
+      }
+    ],
+    "gender": {
+      "value": "female"
+    }
+  },
+  "relations": []
+}

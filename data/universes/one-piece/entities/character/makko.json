@@ -1,0 +1,48 @@
+{
+  "id": "character:makko",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "makko",
+  "canonical_name_key": "character.makko.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.makko.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:226"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:226"
+      }
+    ],
+    "bounty": [
+      {
+        "value": 1000000,
+        "since": "manga-chapter:1133"
+      }
+    ],
+    "occupation": [
+      {
+        "value": [
+          "marine"
+        ],
+        "since": "manga-chapter:226"
+      }
+    ],
+    "gender": {
+      "value": "male"
+    }
+  },
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "organization:marines",
+      "qualifiers": {
+        "since": "manga-chapter:226"
+      }
+    }
+  ]
+}

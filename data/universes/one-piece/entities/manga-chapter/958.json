@@ -211,6 +211,10 @@
     {
       "type": "features",
       "target": "character:gangaru"
+    },
+    {
+      "type": "features",
+      "target": "character:hatsume"
     }
   ],
   "slug_history": [

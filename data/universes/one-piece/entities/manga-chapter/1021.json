@@ -129,6 +129,10 @@
     {
       "type": "features",
       "target": "character:clione"
+    },
+    {
+      "type": "features",
+      "target": "character:yamanba"
     }
   ],
   "slug_history": [

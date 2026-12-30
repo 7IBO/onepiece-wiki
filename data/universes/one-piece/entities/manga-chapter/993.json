@@ -257,6 +257,18 @@
     {
       "type": "features",
       "target": "character:saitank"
+    },
+    {
+      "type": "features",
+      "target": "character:jumper"
+    },
+    {
+      "type": "features",
+      "target": "character:usunoro"
+    },
+    {
+      "type": "features",
+      "target": "character:waruno-furishiro"
     }
   ],
   "slug_history": [

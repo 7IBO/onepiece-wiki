@@ -1,0 +1,29 @@
+{
+  "id": "character:roxanne",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "roxanne",
+  "canonical_name_key": "character.roxanne.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.roxanne.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:1024"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:1024"
+      }
+    ],
+    "birthday": {
+      "value": "01-23"
+    },
+    "gender": {
+      "value": "female"
+    }
+  },
+  "relations": []
+}

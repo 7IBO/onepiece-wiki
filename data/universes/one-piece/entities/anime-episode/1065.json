@@ -125,6 +125,14 @@
     {
       "type": "features",
       "target": "character:uni"
+    },
+    {
+      "type": "features",
+      "target": "character:reck"
+    },
+    {
+      "type": "features",
+      "target": "character:hip"
     }
   ],
   "slug_history": [

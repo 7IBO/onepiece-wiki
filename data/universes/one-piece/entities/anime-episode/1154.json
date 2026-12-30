@@ -315,6 +315,10 @@
       "qualifiers": {
         "appearance_type": "photograph"
       }
+    },
+    {
+      "type": "features",
+      "target": "character:iyan-eno-chinode"
     }
   ],
   "slug_history": [

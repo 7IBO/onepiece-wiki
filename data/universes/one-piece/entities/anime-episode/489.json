@@ -309,6 +309,18 @@
     {
       "type": "features",
       "target": "character:epoida"
+    },
+    {
+      "type": "features",
+      "target": "character:zucca"
+    },
+    {
+      "type": "features",
+      "target": "character:islewan"
+    },
+    {
+      "type": "features",
+      "target": "character:royder"
     }
   ],
   "slug_history": [

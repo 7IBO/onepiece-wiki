@@ -147,6 +147,10 @@
     {
       "type": "features",
       "target": "character:sengoku"
+    },
+    {
+      "type": "features",
+      "target": "character:hototogisu"
     }
   ],
   "slug_history": [

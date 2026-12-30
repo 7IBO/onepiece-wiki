@@ -123,6 +123,10 @@
     {
       "type": "features",
       "target": "character:haruta"
+    },
+    {
+      "type": "features",
+      "target": "character:pavlik"
     }
   ],
   "slug_history": [

@@ -113,6 +113,18 @@
       "qualifiers": {
         "appearance_type": "imagined"
       }
+    },
+    {
+      "type": "features",
+      "target": "character:hareji"
+    },
+    {
+      "type": "features",
+      "target": "character:zangirimaru"
+    },
+    {
+      "type": "features",
+      "target": "character:uzuki-namida"
     }
   ],
   "slug_history": [

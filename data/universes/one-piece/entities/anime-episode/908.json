@@ -74,6 +74,18 @@
     {
       "type": "features",
       "target": "character:kamijiro"
+    },
+    {
+      "type": "features",
+      "target": "character:rabbitman"
+    },
+    {
+      "type": "features",
+      "target": "character:yame"
+    },
+    {
+      "type": "features",
+      "target": "character:kinbo"
     }
   ],
   "slug_history": [

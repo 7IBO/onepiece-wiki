@@ -135,6 +135,26 @@
     {
       "type": "features",
       "target": "character:gama-pyonnosuke"
+    },
+    {
+      "type": "features",
+      "target": "character:ibiributsu"
+    },
+    {
+      "type": "features",
+      "target": "character:donannoyo"
+    },
+    {
+      "type": "features",
+      "target": "character:kamekichi"
+    },
+    {
+      "type": "features",
+      "target": "character:dotaku"
+    },
+    {
+      "type": "features",
+      "target": "character:waruno-furishiro"
     }
   ],
   "slug_history": [

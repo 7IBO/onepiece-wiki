@@ -308,6 +308,18 @@
     {
       "type": "features",
       "target": "character:fossa"
+    },
+    {
+      "type": "features",
+      "target": "character:zodia"
+    },
+    {
+      "type": "features",
+      "target": "character:namur"
+    },
+    {
+      "type": "features",
+      "target": "character:islewan"
     }
   ],
   "slug_history": [

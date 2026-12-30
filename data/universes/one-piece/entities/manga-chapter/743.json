@@ -216,6 +216,10 @@
     {
       "type": "features",
       "target": "character:inhel"
+    },
+    {
+      "type": "features",
+      "target": "character:chicory"
     }
   ],
   "slug_history": [

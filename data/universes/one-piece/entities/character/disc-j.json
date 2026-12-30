@@ -1,0 +1,41 @@
+{
+  "id": "character:disc-j",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "disc-j",
+  "canonical_name_key": "character.disc-j.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.disc-j.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:1040"
+      }
+    ],
+    "status": [
+      {
+        "value": "unknown"
+      }
+    ],
+    "occupation": [
+      {
+        "value": [
+          "pirate"
+        ],
+        "since": "manga-chapter:1040"
+      }
+    ],
+    "gender": {
+      "value": "male"
+    }
+  },
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "crew:kid-pirates",
+      "qualifiers": {
+        "since": "manga-chapter:1040"
+      }
+    }
+  ]
+}

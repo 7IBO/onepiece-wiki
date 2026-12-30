@@ -178,6 +178,10 @@
     {
       "type": "features",
       "target": "character:kop"
+    },
+    {
+      "type": "features",
+      "target": "character:stevie"
     }
   ],
   "slug_history": [

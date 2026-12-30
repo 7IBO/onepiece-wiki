@@ -148,6 +148,56 @@
     {
       "type": "features",
       "target": "character:epoida"
+    },
+    {
+      "type": "features",
+      "target": "character:jigokukamabuta-megatenpanchiro"
+    },
+    {
+      "type": "features",
+      "target": "character:koyama"
+    },
+    {
+      "type": "features",
+      "target": "character:renona-topakka",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:sukare-tainen",
+      "qualifiers": {
+        "appearance_type": "cover_story"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:shikon-kettai",
+      "qualifiers": {
+        "appearance_type": "cover_story"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:rakushitemo-terusubehainaika",
+      "qualifiers": {
+        "appearance_type": "cover_story"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:mezasuzowan-pisuo",
+      "qualifiers": {
+        "appearance_type": "cover_story"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:sukare-karehosui",
+      "qualifiers": {
+        "appearance_type": "cover_story"
+      }
     }
   ],
   "slug_history": [

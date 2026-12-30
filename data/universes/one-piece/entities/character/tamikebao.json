@@ -1,0 +1,34 @@
+{
+  "id": "character:tamikebao",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "tamikebao",
+  "canonical_name_key": "character.tamikebao.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.tamikebao.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:1024"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:1024"
+      }
+    ],
+    "gender": {
+      "value": "male"
+    }
+  },
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "organization:kurozumi-family",
+      "qualifiers": {
+        "since": "manga-chapter:1024"
+      }
+    }
+  ]
+}

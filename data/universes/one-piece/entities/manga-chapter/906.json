@@ -257,6 +257,42 @@
       "qualifiers": {
         "appearance_type": "flashback"
       }
+    },
+    {
+      "type": "features",
+      "target": "character:nashi"
+    },
+    {
+      "type": "features",
+      "target": "character:mari"
+    },
+    {
+      "type": "features",
+      "target": "character:sauce"
+    },
+    {
+      "type": "features",
+      "target": "character:neggy"
+    },
+    {
+      "type": "features",
+      "target": "character:lemoncheese"
+    },
+    {
+      "type": "features",
+      "target": "character:jeep"
+    },
+    {
+      "type": "features",
+      "target": "character:wheel"
+    },
+    {
+      "type": "features",
+      "target": "character:furrari"
+    },
+    {
+      "type": "features",
+      "target": "character:tritobu"
     }
   ],
   "slug_history": [

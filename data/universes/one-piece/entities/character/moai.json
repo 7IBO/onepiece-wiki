@@ -1,0 +1,41 @@
+{
+  "id": "character:moai",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "moai",
+  "canonical_name_key": "character.moai.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.moai.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:1040"
+      }
+    ],
+    "status": [
+      {
+        "value": "unknown"
+      }
+    ],
+    "occupation": [
+      {
+        "value": [
+          "pirate"
+        ],
+        "since": "manga-chapter:1040"
+      }
+    ],
+    "gender": {
+      "value": "male"
+    }
+  },
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "crew:kid-pirates",
+      "qualifiers": {
+        "since": "manga-chapter:1040"
+      }
+    }
+  ]
+}

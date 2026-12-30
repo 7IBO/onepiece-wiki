@@ -1,0 +1,26 @@
+{
+  "id": "character:mishoin-cashible",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "mishoin-cashible",
+  "canonical_name_key": "character.mishoin-cashible.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.mishoin-cashible.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:1024"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:1024"
+      }
+    ],
+    "gender": {
+      "value": "male"
+    }
+  },
+  "relations": []
+}

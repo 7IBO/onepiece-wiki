@@ -186,6 +186,10 @@
     {
       "type": "features",
       "target": "character:epoida"
+    },
+    {
+      "type": "features",
+      "target": "character:great-michael"
     }
   ],
   "slug_history": [

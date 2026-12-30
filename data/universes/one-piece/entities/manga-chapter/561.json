@@ -118,6 +118,14 @@
     {
       "type": "features",
       "target": "character:palms"
+    },
+    {
+      "type": "features",
+      "target": "character:elmy"
+    },
+    {
+      "type": "features",
+      "target": "character:wallem"
     }
   ],
   "slug_history": [

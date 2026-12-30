@@ -165,6 +165,10 @@
     {
       "type": "features",
       "target": "character:tsugaru-umi"
+    },
+    {
+      "type": "features",
+      "target": "character:pudos"
     }
   ],
   "slug_history": [

@@ -105,6 +105,26 @@
     {
       "type": "features",
       "target": "character:hyougoro"
+    },
+    {
+      "type": "features",
+      "target": "character:nodoi-wakan"
+    },
+    {
+      "type": "features",
+      "target": "character:hippan-natte"
+    },
+    {
+      "type": "features",
+      "target": "character:neoki"
+    },
+    {
+      "type": "features",
+      "target": "character:hareji"
+    },
+    {
+      "type": "features",
+      "target": "character:zangirimaru"
     }
   ],
   "slug_history": [

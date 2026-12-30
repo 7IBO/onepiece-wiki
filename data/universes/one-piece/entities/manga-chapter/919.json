@@ -161,6 +161,14 @@
     {
       "type": "features",
       "target": "character:tsugaru-umi"
+    },
+    {
+      "type": "features",
+      "target": "character:ginnosuke"
+    },
+    {
+      "type": "features",
+      "target": "character:hara"
     }
   ],
   "slug_history": [

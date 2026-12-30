@@ -98,6 +98,10 @@
     {
       "type": "features",
       "target": "character:gill-bastar"
+    },
+    {
+      "type": "features",
+      "target": "character:unigaro"
     }
   ],
   "slug_history": [

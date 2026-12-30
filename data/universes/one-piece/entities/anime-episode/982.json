@@ -210,6 +210,10 @@
     {
       "type": "features",
       "target": "character:nokokuwa-police"
+    },
+    {
+      "type": "features",
+      "target": "character:usunoro"
     }
   ],
   "slug_history": [

@@ -188,6 +188,14 @@
     {
       "type": "features",
       "target": "character:mero"
+    },
+    {
+      "type": "features",
+      "target": "character:sora"
+    },
+    {
+      "type": "features",
+      "target": "character:kairen"
     }
   ],
   "slug_history": [

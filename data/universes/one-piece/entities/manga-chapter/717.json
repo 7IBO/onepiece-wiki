@@ -157,6 +157,10 @@
     {
       "type": "features",
       "target": "character:mansherry"
+    },
+    {
+      "type": "features",
+      "target": "character:grabar"
     }
   ],
   "slug_history": [

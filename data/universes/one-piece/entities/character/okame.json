@@ -1,0 +1,26 @@
+{
+  "id": "character:okame",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "okame",
+  "canonical_name_key": "character.okame.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.okame.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:226"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:226"
+      }
+    ],
+    "gender": {
+      "value": "female"
+    }
+  },
+  "relations": []
+}

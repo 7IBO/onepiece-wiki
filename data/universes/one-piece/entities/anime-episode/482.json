@@ -132,6 +132,10 @@
     {
       "type": "features",
       "target": "character:kingdew"
+    },
+    {
+      "type": "features",
+      "target": "character:speed-jiru"
     }
   ],
   "slug_history": [

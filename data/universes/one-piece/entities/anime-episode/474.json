@@ -163,6 +163,14 @@
     {
       "type": "features",
       "target": "character:rakuyo"
+    },
+    {
+      "type": "features",
+      "target": "character:royder"
+    },
+    {
+      "type": "features",
+      "target": "character:reforte"
     }
   ],
   "slug_history": [

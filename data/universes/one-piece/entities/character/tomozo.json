@@ -1,0 +1,33 @@
+{
+  "id": "character:tomozo",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "tomozo",
+  "canonical_name_key": "character.tomozo.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.tomozo.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:1024"
+      }
+    ],
+    "status": [
+      {
+        "value": "unknown"
+      }
+    ],
+    "occupation": [
+      {
+        "value": [
+          "merchant"
+        ],
+        "since": "manga-chapter:1024"
+      }
+    ],
+    "gender": {
+      "value": "male"
+    }
+  },
+  "relations": []
+}

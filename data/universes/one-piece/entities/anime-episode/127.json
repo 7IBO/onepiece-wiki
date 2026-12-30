@@ -163,6 +163,10 @@
     {
       "type": "features",
       "target": "character:mashikaku"
+    },
+    {
+      "type": "features",
+      "target": "character:natto"
     }
   ],
   "slug_history": [

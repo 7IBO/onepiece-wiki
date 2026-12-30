@@ -1,0 +1,42 @@
+{
+  "id": "character:donannoyo",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "donannoyo",
+  "canonical_name_key": "character.donannoyo.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.donannoyo.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:1024"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:1024"
+      }
+    ],
+    "occupation": [
+      {
+        "value": [
+          "pirate"
+        ],
+        "since": "manga-chapter:1024"
+      }
+    ],
+    "gender": {
+      "value": "male"
+    }
+  },
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "crew:beasts-pirates",
+      "qualifiers": {
+        "since": "manga-chapter:1024"
+      }
+    }
+  ]
+}

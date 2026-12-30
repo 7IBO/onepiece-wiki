@@ -1,0 +1,33 @@
+{
+  "id": "character:puppu",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "puppu",
+  "canonical_name_key": "character.puppu.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.puppu.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:226"
+      }
+    ],
+    "status": [
+      {
+        "value": "unknown"
+      }
+    ],
+    "occupation": [
+      {
+        "value": [
+          "pirate"
+        ],
+        "since": "manga-chapter:226"
+      }
+    ],
+    "gender": {
+      "value": "male"
+    }
+  },
+  "relations": []
+}

@@ -206,6 +206,27 @@
     {
       "type": "features",
       "target": "character:oimo"
+    },
+    {
+      "type": "features",
+      "target": "character:stevie",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:kanezenny",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:nigeratta",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
     }
   ],
   "slug_history": [

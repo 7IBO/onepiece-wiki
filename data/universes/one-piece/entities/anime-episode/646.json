@@ -129,6 +129,13 @@
     {
       "type": "features",
       "target": "character:diamante"
+    },
+    {
+      "type": "features",
+      "target": "character:tibany",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
     }
   ],
   "slug_history": [

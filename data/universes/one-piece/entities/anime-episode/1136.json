@@ -249,6 +249,28 @@
       "qualifiers": {
         "appearance_type": "imagined"
       }
+    },
+    {
+      "type": "features",
+      "target": "character:potato"
+    },
+    {
+      "type": "features",
+      "target": "character:part"
+    },
+    {
+      "type": "features",
+      "target": "character:namur",
+      "qualifiers": {
+        "appearance_type": "imagined"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:speed-jiru",
+      "qualifiers": {
+        "appearance_type": "imagined"
+      }
     }
   ],
   "slug_history": [

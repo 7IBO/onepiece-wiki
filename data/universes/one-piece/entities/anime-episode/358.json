@@ -91,6 +91,10 @@
     {
       "type": "features",
       "target": "character:mocdonald"
+    },
+    {
+      "type": "features",
+      "target": "character:unigaro"
     }
   ],
   "slug_history": [

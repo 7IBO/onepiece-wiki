@@ -75,6 +75,26 @@
     {
       "type": "features",
       "target": "character:raizo"
+    },
+    {
+      "type": "features",
+      "target": "character:oiwa"
+    },
+    {
+      "type": "features",
+      "target": "character:koiwa"
+    },
+    {
+      "type": "features",
+      "target": "character:nakaiwa"
+    },
+    {
+      "type": "features",
+      "target": "character:koyama"
+    },
+    {
+      "type": "features",
+      "target": "character:norinosuke"
     }
   ],
   "slug_history": [

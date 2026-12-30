@@ -1,0 +1,40 @@
+{
+  "id": "character:iyan-eno-chinode",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "iyan-eno-chinode",
+  "canonical_name_key": "character.iyan-eno-chinode.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.iyan-eno-chinode.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:1088"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:1088"
+      }
+    ],
+    "age": [
+      {
+        "value": 24,
+        "source": "sbs:volume-107"
+      }
+    ],
+    "gender": {
+      "value": "female"
+    }
+  },
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "organization:world-economy-news-paper",
+      "qualifiers": {
+        "since": "manga-chapter:1088"
+      }
+    }
+  ]
+}

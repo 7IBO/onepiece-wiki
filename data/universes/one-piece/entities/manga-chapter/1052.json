@@ -308,6 +308,30 @@
     {
       "type": "features",
       "target": "character:gig"
+    },
+    {
+      "type": "features",
+      "target": "character:hip"
+    },
+    {
+      "type": "features",
+      "target": "character:moai"
+    },
+    {
+      "type": "features",
+      "target": "character:house"
+    },
+    {
+      "type": "features",
+      "target": "character:uk"
+    },
+    {
+      "type": "features",
+      "target": "character:disc-j"
+    },
+    {
+      "type": "features",
+      "target": "character:ginnosuke"
     }
   ],
   "slug_history": [

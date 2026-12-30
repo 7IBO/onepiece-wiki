@@ -115,6 +115,18 @@
     {
       "type": "features",
       "target": "character:holy"
+    },
+    {
+      "type": "features",
+      "target": "character:yotsubane"
+    },
+    {
+      "type": "features",
+      "target": "character:mayushika"
+    },
+    {
+      "type": "features",
+      "target": "character:warashi"
     }
   ],
   "slug_history": [

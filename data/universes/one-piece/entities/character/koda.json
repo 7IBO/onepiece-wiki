@@ -1,0 +1,34 @@
+{
+  "id": "character:koda",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "koda",
+  "canonical_name_key": "character.koda.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.koda.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:646"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:646"
+      }
+    ],
+    "occupation": [
+      {
+        "value": [
+          "cook"
+        ],
+        "since": "manga-chapter:646"
+      }
+    ],
+    "gender": {
+      "value": "female"
+    }
+  },
+  "relations": []
+}

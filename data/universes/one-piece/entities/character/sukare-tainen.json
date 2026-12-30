@@ -1,0 +1,42 @@
+{
+  "id": "character:sukare-tainen",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "sukare-tainen",
+  "canonical_name_key": "character.sukare-tainen.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.sukare-tainen.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:1024"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:1024"
+      }
+    ],
+    "occupation": [
+      {
+        "value": [
+          "pirate"
+        ],
+        "since": "manga-chapter:1024"
+      }
+    ],
+    "gender": {
+      "value": "male"
+    }
+  },
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "crew:germ-pirates",
+      "qualifiers": {
+        "since": "manga-chapter:1024"
+      }
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "id": "character:pluming",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "pluming",
+  "canonical_name_key": "character.pluming.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.pluming.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:1083"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:1083"
+      }
+    ],
+    "occupation": [
+      {
+        "value": [
+          "noble"
+        ],
+        "since": "manga-chapter:1083"
+      }
+    ],
+    "gender": {
+      "value": "male"
+    }
+  },
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "organization:world-government",
+      "qualifiers": {
+        "since": "manga-chapter:1083"
+      }
+    }
+  ]
+}

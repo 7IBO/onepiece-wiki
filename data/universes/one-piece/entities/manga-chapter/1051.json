@@ -220,6 +220,10 @@
       "qualifiers": {
         "appearance_type": "cover_story"
       }
+    },
+    {
+      "type": "features",
+      "target": "character:jugemu-jugemuko"
     }
   ],
   "slug_history": [

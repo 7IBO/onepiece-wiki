@@ -93,6 +93,10 @@
     {
       "type": "features",
       "target": "character:pellini"
+    },
+    {
+      "type": "features",
+      "target": "character:chicory"
     }
   ],
   "slug_history": [

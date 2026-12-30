@@ -1,0 +1,26 @@
+{
+  "id": "character:shin-detamaruka",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "shin-detamaruka",
+  "canonical_name_key": "character.shin-detamaruka.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.shin-detamaruka.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:816"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:816"
+      }
+    ],
+    "gender": {
+      "value": "female"
+    }
+  },
+  "relations": []
+}

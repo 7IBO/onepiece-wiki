@@ -208,6 +208,10 @@
       "qualifiers": {
         "appearance_type": "flashback"
       }
+    },
+    {
+      "type": "features",
+      "target": "character:hototogisu"
     }
   ],
   "slug_history": [

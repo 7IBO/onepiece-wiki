@@ -15,7 +15,16 @@ this file is the current status + the open threads.
 > consciemment, pas à les interdire. Casser + migrer le corpus d'un
 > coup est le mode normal.
 
-**Last updated**: 2026-12-30 (races)
+**Last updated**: 2026-12-30 (personnages secondaires)
+
+## 2026-12-30 : personnages vus dans un à quatre chapitres
+
+- 263 personnages de plus ont leur page : nom, équipage ou famille, métier et
+  1 063 apparitions. Le nom attend le chapitre, ou le dernier chapitre du livre,
+  qui le donne (`data/import/character-names.json`).
+- Laissés de côté : ceux dont aucune source ne date le nom, ceux des films et
+  de l'anime, les groupes, et quatre homonymes (Ganryu, Ikkaku, Kagero, Kaku).
+- Les primes de Marines, données par le tome 111, attendent son dernier chapitre.
 
 ## 2026-12-30 : races
 

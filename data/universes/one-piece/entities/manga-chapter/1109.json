@@ -194,6 +194,10 @@
     {
       "type": "features",
       "target": "character:morgans"
+    },
+    {
+      "type": "features",
+      "target": "character:iyan-eno-chinode"
     }
   ],
   "slug_history": [

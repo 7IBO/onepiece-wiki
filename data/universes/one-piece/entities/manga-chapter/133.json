@@ -73,6 +73,10 @@
     {
       "type": "features",
       "target": "character:karoo"
+    },
+    {
+      "type": "features",
+      "target": "character:negikuma-maria"
     }
   ],
   "slug_history": [

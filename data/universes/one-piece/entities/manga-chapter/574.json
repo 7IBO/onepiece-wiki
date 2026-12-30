@@ -137,6 +137,22 @@
     {
       "type": "features",
       "target": "character:ramba"
+    },
+    {
+      "type": "features",
+      "target": "character:speed-jiru"
+    },
+    {
+      "type": "features",
+      "target": "character:hangan"
+    },
+    {
+      "type": "features",
+      "target": "character:zucca"
+    },
+    {
+      "type": "features",
+      "target": "character:rush"
     }
   ],
   "slug_history": [

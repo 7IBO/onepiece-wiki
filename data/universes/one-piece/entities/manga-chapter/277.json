@@ -89,6 +89,13 @@
     {
       "type": "features",
       "target": "character:nola"
+    },
+    {
+      "type": "features",
+      "target": "character:kurotsuru",
+      "qualifiers": {
+        "appearance_type": "cover_story"
+      }
     }
   ],
   "slug_history": [

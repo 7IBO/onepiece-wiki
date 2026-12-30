@@ -172,6 +172,30 @@
     {
       "type": "features",
       "target": "character:limejuice"
+    },
+    {
+      "type": "features",
+      "target": "character:hip"
+    },
+    {
+      "type": "features",
+      "target": "character:reck"
+    },
+    {
+      "type": "features",
+      "target": "character:emma"
+    },
+    {
+      "type": "features",
+      "target": "character:uk"
+    },
+    {
+      "type": "features",
+      "target": "character:dive"
+    },
+    {
+      "type": "features",
+      "target": "character:linaria"
     }
   ],
   "slug_history": [

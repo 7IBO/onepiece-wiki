@@ -1,0 +1,45 @@
+{
+  "id": "character:elmy",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "elmy",
+  "canonical_name_key": "character.elmy.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.elmy.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:594"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:594"
+      }
+    ],
+    "birthday": {
+      "value": "06-30"
+    },
+    "occupation": [
+      {
+        "value": [
+          "pirate"
+        ],
+        "since": "manga-chapter:594"
+      }
+    ],
+    "gender": {
+      "value": "female"
+    }
+  },
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "crew:whitebeard-pirates",
+      "qualifiers": {
+        "since": "manga-chapter:594"
+      }
+    }
+  ]
+}

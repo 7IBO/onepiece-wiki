@@ -8212,6 +8212,2636 @@
           "why": "The SBS of volume 97 gives the full name."
         }
       ]
+    },
+    {
+      "page": "Miss Catherina",
+      "names": [
+        {
+          "text": "Miss Catherina",
+          "since": "manga-chapter:226",
+          "why": "The databook Blue names the character, dated at the last chapter it covers."
+        }
+      ]
+    },
+    {
+      "page": "Natto",
+      "names": [
+        {
+          "text": "Natto",
+          "since": "manga-chapter:226",
+          "why": "The databook Blue names the character, dated at the last chapter it covers."
+        }
+      ]
+    },
+    {
+      "page": "Namur",
+      "names": [
+        {
+          "text": "Namur",
+          "since": "manga-chapter:573",
+          "why": "The SBS of volume 58 names the character, dated at the last chapter of the volume."
+        }
+      ]
+    },
+    {
+      "page": "Speed Jiru",
+      "names": [
+        {
+          "text": "Speed Jiru",
+          "since": "manga-chapter:573",
+          "why": "The SBS of volume 58 names the character, dated at the last chapter of the volume."
+        }
+      ]
+    },
+    {
+      "page": "Islewan",
+      "names": [
+        {
+          "text": "Islewan",
+          "since": "manga-chapter:594",
+          "why": "The databook Green names the character, dated at the last chapter it covers."
+        }
+      ]
+    },
+    {
+      "page": "Rush",
+      "names": [
+        {
+          "text": "Rush",
+          "since": "manga-chapter:594",
+          "why": "The databook Green names the character, dated at the last chapter it covers."
+        }
+      ]
+    },
+    {
+      "page": "Outlook III",
+      "names": [
+        {
+          "text": "Outlook III",
+          "since": "manga-chapter:646",
+          "why": "The databook Blue Deep names the character, dated at the last chapter it covers."
+        }
+      ]
+    },
+    {
+      "page": "Kasagoba",
+      "names": [
+        {
+          "text": "Kasagoba",
+          "since": "manga-chapter:646",
+          "why": "The databook Blue Deep names the character, dated at the last chapter it covers."
+        }
+      ]
+    },
+    {
+      "page": "Kairen",
+      "names": [
+        {
+          "text": "Kairen",
+          "since": "manga-chapter:646",
+          "why": "The SBS of volume 65 names the character, dated at the last chapter of the volume."
+        }
+      ]
+    },
+    {
+      "page": "Unigaro",
+      "names": [
+        {
+          "text": "Unigaro",
+          "since": "manga-chapter:646",
+          "why": "The databook Blue Deep names the character, dated at the last chapter it covers."
+        }
+      ]
+    },
+    {
+      "page": "Gode",
+      "names": [
+        {
+          "text": "Gode",
+          "since": "manga-chapter:254",
+          "why": "The databook Blue names the character, dated at the last chapter it covers."
+        }
+      ]
+    },
+    {
+      "page": "Moyle",
+      "names": [
+        {
+          "text": "Moyle",
+          "since": "manga-chapter:646",
+          "why": "The databook Blue Deep names the character, dated at the last chapter it covers."
+        }
+      ]
+    },
+    {
+      "page": "Oran",
+      "names": [
+        {
+          "text": "Oran",
+          "since": "manga-chapter:646",
+          "why": "The databook Blue Deep names the character, dated at the last chapter it covers."
+        }
+      ]
+    },
+    {
+      "page": "Skull",
+      "names": [
+        {
+          "text": "Skull",
+          "since": "manga-chapter:1024",
+          "why": "One Piece Magazine names the character, dated with the Vivre Cards."
+        }
+      ]
+    },
+    {
+      "page": "Ginnosuke",
+      "names": [
+        {
+          "text": "Ginnosuke",
+          "since": "manga-chapter:1024",
+          "why": "A Vivre Card names the character, dated at the last chapter the set covers."
+        }
+      ]
+    },
+    {
+      "page": "UK",
+      "names": [
+        {
+          "text": "UK",
+          "since": "manga-chapter:1035",
+          "why": "The SBS of volume 102 names the character, dated at the last chapter of the volume."
+        }
+      ]
+    },
+    {
+      "page": "Hip",
+      "names": [
+        {
+          "text": "Hip",
+          "since": "manga-chapter:1038",
+          "why": "The SBS of volume 102 names the character, dated at the last chapter of the volume."
+        }
+      ]
+    },
+    {
+      "page": "Jaguar",
+      "names": [
+        {
+          "text": "Jaguar",
+          "since": "manga-chapter:1039",
+          "why": "The SBS of volume 102 names the character, dated at the last chapter of the volume."
+        }
+      ]
+    },
+    {
+      "page": "Gismonda",
+      "names": [
+        {
+          "text": "Gismonda",
+          "since": "manga-chapter:1055",
+          "why": "The SBS of volume 104 names the character, dated at the last chapter of the volume."
+        }
+      ]
+    },
+    {
+      "page": "Hototogisu",
+      "names": [
+        {
+          "text": "Hototogisu",
+          "since": "manga-chapter:1100",
+          "why": "The SBS of volume 108 names the character, dated at the last chapter of the volume."
+        }
+      ]
+    },
+    {
+      "page": "Part",
+      "names": [
+        {
+          "text": "Part",
+          "since": "manga-chapter:1110",
+          "why": "The SBS of volume 109 names the character, dated at the last chapter of the volume."
+        }
+      ]
+    },
+    {
+      "page": "Hatsume",
+      "names": [
+        {
+          "text": "Hatsume",
+          "since": "manga-chapter:1024",
+          "why": "A Vivre Card names the character, dated at the last chapter the set covers."
+        }
+      ]
+    },
+    {
+      "page": "Hoisassa",
+      "names": [
+        {
+          "text": "Hoisassa",
+          "since": "manga-chapter:1024",
+          "why": "A Vivre Card names the character, dated at the last chapter the set covers."
+        }
+      ]
+    },
+    {
+      "page": "Negikuma Maria",
+      "names": [
+        {
+          "text": "Negikuma Maria",
+          "since": "manga-chapter:145",
+          "why": "The SBS of volume 16 names the character, dated at the last chapter of the volume."
+        }
+      ]
+    },
+    {
+      "page": "Kaneshiro",
+      "names": [
+        {
+          "text": "Kaneshiro",
+          "since": "manga-chapter:226",
+          "why": "The databook Blue names the character, dated at the last chapter it covers."
+        }
+      ]
+    },
+    {
+      "page": "Terry",
+      "names": [
+        {
+          "text": "Terry",
+          "since": "manga-chapter:226",
+          "why": "The databook Blue names the character, dated at the last chapter it covers."
+        }
+      ]
+    },
+    {
+      "page": "Shine",
+      "names": [
+        {
+          "text": "Shine",
+          "since": "manga-chapter:226",
+          "why": "The databook Blue names the character, dated at the last chapter it covers."
+        }
+      ]
+    },
+    {
+      "page": "Hocker",
+      "names": [
+        {
+          "text": "Hocker",
+          "since": "manga-chapter:226",
+          "why": "The databook Blue names the character, dated at the last chapter it covers."
+        }
+      ]
+    },
+    {
+      "page": "Mr. Beans",
+      "names": [
+        {
+          "text": "Mr. Beans",
+          "since": "manga-chapter:226",
+          "why": "The databook Blue names the character, dated at the last chapter it covers."
+        }
+      ]
+    },
+    {
+      "page": "Okame",
+      "names": [
+        {
+          "text": "Okame",
+          "since": "manga-chapter:226",
+          "why": "The databook Blue names the character, dated at the last chapter it covers."
+        }
+      ]
+    },
+    {
+      "page": "Tibany",
+      "names": [
+        {
+          "text": "Tibany",
+          "since": "manga-chapter:646",
+          "why": "The databook Blue Deep names the character, dated at the last chapter it covers."
+        }
+      ]
+    },
+    {
+      "page": "Mozambia",
+      "names": [
+        {
+          "text": "Mozambia",
+          "since": "manga-chapter:646",
+          "why": "The databook Blue Deep names the character, dated at the last chapter it covers."
+        }
+      ]
+    },
+    {
+      "page": "Koda",
+      "names": [
+        {
+          "text": "Koda",
+          "since": "manga-chapter:646",
+          "why": "The databook Blue Deep names the character, dated at the last chapter it covers."
+        }
+      ]
+    },
+    {
+      "page": "Sora",
+      "names": [
+        {
+          "text": "Sora",
+          "since": "manga-chapter:646",
+          "why": "The databook Blue Deep names the character, dated at the last chapter it covers."
+        }
+      ]
+    },
+    {
+      "page": "Warashi",
+      "names": [
+        {
+          "text": "Warashi",
+          "since": "manga-chapter:646",
+          "why": "The databook Blue Deep names the character, dated at the last chapter it covers."
+        }
+      ]
+    },
+    {
+      "page": "Mayushika",
+      "names": [
+        {
+          "text": "Mayushika",
+          "since": "manga-chapter:646",
+          "why": "The databook Blue Deep names the character, dated at the last chapter it covers."
+        }
+      ]
+    },
+    {
+      "page": "Stevie",
+      "names": [
+        {
+          "text": "Stevie",
+          "since": "manga-chapter:646",
+          "why": "The databook Blue Deep names the character, dated at the last chapter it covers."
+        }
+      ]
+    },
+    {
+      "page": "Royder",
+      "names": [
+        {
+          "text": "Royder",
+          "since": "manga-chapter:646",
+          "why": "The databook Blue Deep names the character, dated at the last chapter it covers."
+        }
+      ]
+    },
+    {
+      "page": "Mukkashimi Tower",
+      "names": [
+        {
+          "text": "Mukkashimi Tower",
+          "since": "manga-chapter:752",
+          "why": "The SBS of volume 75 names the character, dated at the last chapter of the volume."
+        }
+      ]
+    },
+    {
+      "page": "Mihar",
+      "names": [
+        {
+          "text": "Mihar",
+          "since": "manga-chapter:1024",
+          "why": "One Piece Magazine names the character, dated with the Vivre Cards."
+        }
+      ]
+    },
+    {
+      "page": "Dragon Number Thirteen",
+      "names": [
+        {
+          "text": "Dragon Number Thirteen",
+          "since": "manga-chapter:1024",
+          "why": "A Vivre Card names the character, dated at the last chapter the set covers."
+        }
+      ]
+    },
+    {
+      "page": "Tsunokkov",
+      "names": [
+        {
+          "text": "Tsunokkov",
+          "since": "manga-chapter:1024",
+          "why": "A Vivre Card names the character, dated at the last chapter the set covers."
+        }
+      ]
+    },
+    {
+      "page": "Ramen",
+      "names": [
+        {
+          "text": "Ramen",
+          "since": "manga-chapter:1024",
+          "why": "A Vivre Card names the character, dated at the last chapter the set covers."
+        }
+      ]
+    },
+    {
+      "page": "Didit",
+      "names": [
+        {
+          "text": "Didit",
+          "since": "manga-chapter:1024",
+          "why": "A Vivre Card names the character, dated at the last chapter the set covers."
+        }
+      ]
+    },
+    {
+      "page": "Keith",
+      "names": [
+        {
+          "text": "Keith",
+          "since": "manga-chapter:1024",
+          "why": "A Vivre Card names the character, dated at the last chapter the set covers."
+        }
+      ]
+    },
+    {
+      "page": "Koyama",
+      "names": [
+        {
+          "text": "Koyama",
+          "since": "manga-chapter:963",
+          "why": "The chapter names the character."
+        }
+      ]
+    },
+    {
+      "page": "Yui",
+      "names": [
+        {
+          "text": "Yui",
+          "since": "manga-chapter:974",
+          "why": "The SBS of volume 96 names the character, dated at the last chapter of the volume."
+        }
+      ]
+    },
+    {
+      "page": "Jacksonbanner",
+      "names": [
+        {
+          "text": "Jacksonbanner",
+          "since": "manga-chapter:974",
+          "why": "The SBS of volume 96 names the character, dated at the last chapter of the volume."
+        }
+      ]
+    },
+    {
+      "page": "Sauce",
+      "names": [
+        {
+          "text": "Sauce",
+          "since": "manga-chapter:1024",
+          "why": "A Vivre Card names the character, dated at the last chapter the set covers."
+        }
+      ]
+    },
+    {
+      "page": "Wheel",
+      "names": [
+        {
+          "text": "Wheel",
+          "since": "manga-chapter:1024",
+          "why": "A Vivre Card names the character, dated at the last chapter the set covers."
+        }
+      ]
+    },
+    {
+      "page": "Furrari",
+      "names": [
+        {
+          "text": "Furrari",
+          "since": "manga-chapter:1024",
+          "why": "A Vivre Card names the character, dated at the last chapter the set covers."
+        }
+      ]
+    },
+    {
+      "page": "Tritobu",
+      "names": [
+        {
+          "text": "Tritobu",
+          "since": "manga-chapter:1024",
+          "why": "A Vivre Card names the character, dated at the last chapter the set covers."
+        }
+      ]
+    },
+    {
+      "page": "Genrin",
+      "names": [
+        {
+          "text": "Genrin",
+          "since": "manga-chapter:1024",
+          "why": "A Vivre Card names the character, dated at the last chapter the set covers."
+        }
+      ]
+    },
+    {
+      "page": "Dive",
+      "names": [
+        {
+          "text": "Dive",
+          "since": "manga-chapter:1035",
+          "why": "The SBS of volume 102 names the character, dated at the last chapter of the volume."
+        }
+      ]
+    },
+    {
+      "page": "House",
+      "names": [
+        {
+          "text": "House",
+          "since": "manga-chapter:1038",
+          "why": "The SBS of volume 102 names the character, dated at the last chapter of the volume."
+        }
+      ]
+    },
+    {
+      "page": "Reck",
+      "names": [
+        {
+          "text": "Reck",
+          "since": "manga-chapter:1038",
+          "why": "The SBS of volume 102 names the character, dated at the last chapter of the volume."
+        }
+      ]
+    },
+    {
+      "page": "Iyan'eno Chinode",
+      "names": [
+        {
+          "text": "Iyan'eno Chinode",
+          "since": "manga-chapter:1088",
+          "why": "The SBS of volume 107 names the character, dated at the last chapter of the volume."
+        }
+      ]
+    },
+    {
+      "page": "Potato",
+      "names": [
+        {
+          "text": "Potato",
+          "since": "manga-chapter:1101",
+          "why": "The chapter names the character."
+        }
+      ]
+    },
+    {
+      "page": "Jumper",
+      "names": [
+        {
+          "text": "Jumper",
+          "since": "manga-chapter:1024",
+          "why": "A Vivre Card names the character, dated at the last chapter the set covers."
+        }
+      ]
+    },
+    {
+      "page": "Kamakirigirl",
+      "names": [
+        {
+          "text": "Kamakirigirl",
+          "since": "manga-chapter:1024",
+          "why": "A Vivre Card names the character, dated at the last chapter the set covers."
+        }
+      ]
+    },
+    {
+      "page": "Yamanba",
+      "names": [
+        {
+          "text": "Yamanba",
+          "since": "manga-chapter:1024",
+          "why": "A Vivre Card names the character, dated at the last chapter the set covers."
+        }
+      ]
+    },
+    {
+      "page": "Sukare Tainen",
+      "names": [
+        {
+          "text": "Sukare Tainen",
+          "since": "manga-chapter:1024",
+          "why": "A Vivre Card names the character, dated at the last chapter the set covers."
+        }
+      ]
+    },
+    {
+      "page": "Mezasuzowan Pisuo",
+      "names": [
+        {
+          "text": "Mezasuzowan Pisuo",
+          "since": "manga-chapter:1024",
+          "why": "A Vivre Card names the character, dated at the last chapter the set covers."
+        }
+      ]
+    },
+    {
+      "page": "Magnolia",
+      "names": [
+        {
+          "text": "Magnolia",
+          "since": "manga-chapter:1166",
+          "why": "The SBS of volume 114 names the character, dated at the last chapter of the volume."
+        }
+      ]
+    },
+    {
+      "page": "Kurotsuru",
+      "names": [
+        {
+          "text": "Kurotsuru",
+          "since": "manga-chapter:646",
+          "why": "The databook Blue Deep names the character, dated at the last chapter it covers."
+        }
+      ]
+    },
+    {
+      "page": "Shioyaki",
+      "names": [
+        {
+          "text": "Shioyaki",
+          "since": "manga-chapter:226",
+          "why": "The databook Blue names the character, dated at the last chapter it covers."
+        }
+      ]
+    },
+    {
+      "page": "Makko",
+      "names": [
+        {
+          "text": "Makko",
+          "since": "manga-chapter:226",
+          "why": "The databook Blue names the character, dated at the last chapter it covers."
+        }
+      ]
+    },
+    {
+      "page": "Mornin",
+      "names": [
+        {
+          "text": "Mornin",
+          "since": "manga-chapter:226",
+          "why": "The databook Blue names the character, dated at the last chapter it covers."
+        }
+      ]
+    },
+    {
+      "page": "Samurai Batts",
+      "names": [
+        {
+          "text": "Samurai Batts",
+          "since": "manga-chapter:226",
+          "why": "The databook Blue names the character, dated at the last chapter it covers."
+        }
+      ]
+    },
+    {
+      "page": "Poppy",
+      "names": [
+        {
+          "text": "Poppy",
+          "since": "manga-chapter:1024",
+          "why": "A Vivre Card names the character, dated at the last chapter the set covers."
+        }
+      ]
+    },
+    {
+      "page": "Nora Gitsune",
+      "names": [
+        {
+          "text": "Nora Gitsune",
+          "since": "manga-chapter:646",
+          "why": "The databook Blue Deep names the character, dated at the last chapter it covers."
+        }
+      ]
+    },
+    {
+      "page": "Kinga",
+      "names": [
+        {
+          "text": "Kinga",
+          "since": "manga-chapter:594",
+          "why": "The databook Green names the character, dated at the last chapter it covers."
+        }
+      ]
+    },
+    {
+      "page": "Sicily",
+      "names": [
+        {
+          "text": "Sicily",
+          "since": "manga-chapter:646",
+          "why": "The databook Blue Deep names the character, dated at the last chapter it covers."
+        }
+      ]
+    },
+    {
+      "page": "Fishbonen",
+      "names": [
+        {
+          "text": "Fishbonen",
+          "since": "manga-chapter:646",
+          "why": "The databook Blue Deep names the character, dated at the last chapter it covers."
+        }
+      ]
+    },
+    {
+      "page": "Terry Gilteo",
+      "names": [
+        {
+          "text": "Terry Gilteo",
+          "since": "manga-chapter:646",
+          "why": "The databook Blue Deep names the character, dated at the last chapter it covers."
+        }
+      ]
+    },
+    {
+      "page": "Kanezenny",
+      "names": [
+        {
+          "text": "Kanezenny",
+          "since": "manga-chapter:646",
+          "why": "The databook Blue Deep names the character, dated at the last chapter it covers."
+        }
+      ]
+    },
+    {
+      "page": "Jobo",
+      "names": [
+        {
+          "text": "Jobo",
+          "since": "manga-chapter:646",
+          "why": "The databook Blue Deep names the character, dated at the last chapter it covers."
+        }
+      ]
+    },
+    {
+      "page": "Yotsubane",
+      "names": [
+        {
+          "text": "Yotsubane",
+          "since": "manga-chapter:646",
+          "why": "The databook Blue Deep names the character, dated at the last chapter it covers."
+        }
+      ]
+    },
+    {
+      "page": "Pansy",
+      "names": [
+        {
+          "text": "Pansy",
+          "since": "manga-chapter:1024",
+          "why": "A Vivre Card names the character, dated at the last chapter the set covers."
+        }
+      ]
+    },
+    {
+      "page": "Tegata Ringana",
+      "names": [
+        {
+          "text": "Tegata Ringana",
+          "since": "manga-chapter:816",
+          "why": "The SBS of volume 81 names the character, dated at the last chapter of the volume."
+        }
+      ]
+    },
+    {
+      "page": "Vinsmoke Sora",
+      "names": [
+        {
+          "text": "Vinsmoke Sora",
+          "since": "manga-chapter:852",
+          "why": "The chapter names the character."
+        }
+      ]
+    },
+    {
+      "page": "Kotatsu",
+      "names": [
+        {
+          "text": "Kotatsu",
+          "since": "manga-chapter:1024",
+          "why": "One Piece Magazine names the character, dated with the Vivre Cards."
+        }
+      ]
+    },
+    {
+      "page": "Nefertari Titi",
+      "names": [
+        {
+          "text": "Nefertari Titi",
+          "since": "manga-chapter:226",
+          "why": "The databook Blue names the character, dated at the last chapter it covers."
+        }
+      ]
+    },
+    {
+      "page": "Jean Goen",
+      "names": [
+        {
+          "text": "Jean Goen",
+          "since": "manga-chapter:1024",
+          "why": "A Vivre Card names the character, dated at the last chapter the set covers."
+        }
+      ]
+    },
+    {
+      "page": "Dobby Ibadonbo",
+      "names": [
+        {
+          "text": "Dobby Ibadonbo",
+          "since": "manga-chapter:1024",
+          "why": "A Vivre Card names the character, dated at the last chapter the set covers."
+        }
+      ]
+    },
+    {
+      "page": "Kinoko",
+      "names": [
+        {
+          "text": "Kinoko",
+          "since": "manga-chapter:1024",
+          "why": "A Vivre Card names the character, dated at the last chapter the set covers."
+        }
+      ]
+    },
+    {
+      "page": "Tea IV",
+      "names": [
+        {
+          "text": "Tea IV",
+          "since": "manga-chapter:1024",
+          "why": "A Vivre Card names the character, dated at the last chapter the set covers."
+        }
+      ]
+    },
+    {
+      "page": "Lemoncheese",
+      "names": [
+        {
+          "text": "Lemoncheese",
+          "since": "manga-chapter:1024",
+          "why": "A Vivre Card names the character, dated at the last chapter the set covers."
+        }
+      ]
+    },
+    {
+      "page": "Jeep",
+      "names": [
+        {
+          "text": "Jeep",
+          "since": "manga-chapter:1024",
+          "why": "A Vivre Card names the character, dated at the last chapter the set covers."
+        }
+      ]
+    },
+    {
+      "page": "Eikon",
+      "names": [
+        {
+          "text": "Eikon",
+          "since": "manga-chapter:1024",
+          "why": "One Piece Magazine names the character, dated with the Vivre Cards."
+        }
+      ]
+    },
+    {
+      "page": "Chicory",
+      "names": [
+        {
+          "text": "Chicory",
+          "since": "manga-chapter:1024",
+          "why": "One Piece Magazine names the character, dated with the Vivre Cards."
+        }
+      ]
+    },
+    {
+      "page": "Rabbitman",
+      "names": [
+        {
+          "text": "Rabbitman",
+          "since": "manga-chapter:1024",
+          "why": "A Vivre Card names the character, dated at the last chapter the set covers."
+        }
+      ]
+    },
+    {
+      "page": "Yamon",
+      "names": [
+        {
+          "text": "Yamon",
+          "since": "manga-chapter:1158",
+          "why": "The SBS of volume 96 names the character, dated at the last chapter of the volume."
+        }
+      ]
+    },
+    {
+      "page": "Yazaemon",
+      "names": [
+        {
+          "text": "Yazaemon",
+          "since": "manga-chapter:984",
+          "why": "The SBS of volume 97 names the character, dated at the last chapter of the volume."
+        }
+      ]
+    },
+    {
+      "page": "Hareji",
+      "names": [
+        {
+          "text": "Hareji",
+          "since": "manga-chapter:1024",
+          "why": "A Vivre Card names the character, dated at the last chapter the set covers."
+        }
+      ]
+    },
+    {
+      "page": "Oide",
+      "names": [
+        {
+          "text": "Oide",
+          "since": "manga-chapter:1024",
+          "why": "A Vivre Card names the character, dated at the last chapter the set covers."
+        }
+      ]
+    },
+    {
+      "page": "Neggy",
+      "names": [
+        {
+          "text": "Neggy",
+          "since": "manga-chapter:1024",
+          "why": "A Vivre Card names the character, dated at the last chapter the set covers."
+        }
+      ]
+    },
+    {
+      "page": "Nashi",
+      "names": [
+        {
+          "text": "Nashi",
+          "since": "manga-chapter:1024",
+          "why": "A Vivre Card names the character, dated at the last chapter the set covers."
+        }
+      ]
+    },
+    {
+      "page": "Mari",
+      "names": [
+        {
+          "text": "Mari",
+          "since": "manga-chapter:1024",
+          "why": "A Vivre Card names the character, dated at the last chapter the set covers."
+        }
+      ]
+    },
+    {
+      "page": "Waruno Furishiro",
+      "names": [
+        {
+          "text": "Waruno Furishiro",
+          "since": "manga-chapter:1024",
+          "why": "A Vivre Card names the character, dated at the last chapter the set covers."
+        }
+      ]
+    },
+    {
+      "page": "Dotaku",
+      "names": [
+        {
+          "text": "Dotaku",
+          "since": "manga-chapter:1024",
+          "why": "A Vivre Card names the character, dated at the last chapter the set covers."
+        }
+      ]
+    },
+    {
+      "page": "Emma",
+      "names": [
+        {
+          "text": "Emma",
+          "since": "manga-chapter:1071",
+          "why": "The SBS of volume 102 names the character, dated at the last chapter of the volume."
+        }
+      ]
+    },
+    {
+      "page": "Disc J",
+      "names": [
+        {
+          "text": "Disc J",
+          "since": "manga-chapter:1040",
+          "why": "The SBS of volume 102 names the character, dated at the last chapter of the volume."
+        }
+      ]
+    },
+    {
+      "page": "Moai",
+      "names": [
+        {
+          "text": "Moai",
+          "since": "manga-chapter:1040",
+          "why": "The SBS of volume 102 names the character, dated at the last chapter of the volume."
+        }
+      ]
+    },
+    {
+      "page": "Garudan",
+      "names": [
+        {
+          "text": "Garudan",
+          "since": "manga-chapter:1024",
+          "why": "A Vivre Card names the character, dated at the last chapter the set covers."
+        }
+      ]
+    },
+    {
+      "page": "Jigokukamabuta Megatenpanchiro",
+      "names": [
+        {
+          "text": "Jigokukamabuta Megatenpanchiro",
+          "since": "manga-chapter:1024",
+          "why": "A Vivre Card names the character, dated at the last chapter the set covers."
+        }
+      ]
+    },
+    {
+      "page": "Hawkman",
+      "names": [
+        {
+          "text": "Hawkman",
+          "since": "manga-chapter:1024",
+          "why": "A Vivre Card names the character, dated at the last chapter the set covers."
+        }
+      ]
+    },
+    {
+      "page": "Koshi Falcon",
+      "names": [
+        {
+          "text": "Koshi Falcon",
+          "since": "manga-chapter:1024",
+          "why": "A Vivre Card names the character, dated at the last chapter the set covers."
+        }
+      ]
+    },
+    {
+      "page": "Jugemu Jugemuko",
+      "names": [
+        {
+          "text": "Jugemu Jugemuko",
+          "since": "manga-chapter:1024",
+          "why": "A Vivre Card names the character, dated at the last chapter the set covers."
+        }
+      ]
+    },
+    {
+      "page": "Nanday",
+      "names": [
+        {
+          "text": "Nanday",
+          "since": "manga-chapter:1024",
+          "why": "A Vivre Card names the character, dated at the last chapter the set covers."
+        }
+      ]
+    },
+    {
+      "page": "Tonjil",
+      "names": [
+        {
+          "text": "Tonjil",
+          "since": "manga-chapter:1024",
+          "why": "A Vivre Card names the character, dated at the last chapter the set covers."
+        }
+      ]
+    },
+    {
+      "page": "Tonsfer",
+      "names": [
+        {
+          "text": "Tonsfer",
+          "since": "manga-chapter:1024",
+          "why": "A Vivre Card names the character, dated at the last chapter the set covers."
+        }
+      ]
+    },
+    {
+      "page": "Shikon Kettai",
+      "names": [
+        {
+          "text": "Shikon Kettai",
+          "since": "manga-chapter:1024",
+          "why": "A Vivre Card names the character, dated at the last chapter the set covers."
+        }
+      ]
+    },
+    {
+      "page": "Nakaiwa",
+      "names": [
+        {
+          "text": "Nakaiwa",
+          "since": "manga-chapter:1024",
+          "why": "A Vivre Card names the character, dated at the last chapter the set covers."
+        }
+      ]
+    },
+    {
+      "page": "Koiwa",
+      "names": [
+        {
+          "text": "Koiwa",
+          "since": "manga-chapter:1024",
+          "why": "A Vivre Card names the character, dated at the last chapter the set covers."
+        }
+      ]
+    },
+    {
+      "page": "Oiwa",
+      "names": [
+        {
+          "text": "Oiwa",
+          "since": "manga-chapter:1024",
+          "why": "A Vivre Card names the character, dated at the last chapter the set covers."
+        }
+      ]
+    },
+    {
+      "page": "Nugire Yainu",
+      "names": [
+        {
+          "text": "Nugire Yainu",
+          "since": "manga-chapter:226",
+          "why": "The databook Blue names the character, dated at the last chapter it covers."
+        }
+      ]
+    },
+    {
+      "page": "Yu",
+      "names": [
+        {
+          "text": "Yu",
+          "since": "manga-chapter:226",
+          "why": "The databook Blue names the character, dated at the last chapter it covers."
+        }
+      ]
+    },
+    {
+      "page": "Sapi",
+      "names": [
+        {
+          "text": "Sapi",
+          "since": "manga-chapter:226",
+          "why": "The databook Blue names the character, dated at the last chapter it covers."
+        }
+      ]
+    },
+    {
+      "page": "Ideaman",
+      "names": [
+        {
+          "text": "Ideaman",
+          "since": "manga-chapter:226",
+          "why": "The databook Blue names the character, dated at the last chapter it covers."
+        }
+      ]
+    },
+    {
+      "page": "Hustle",
+      "names": [
+        {
+          "text": "Hustle",
+          "since": "manga-chapter:226",
+          "why": "The databook Blue names the character, dated at the last chapter it covers."
+        }
+      ]
+    },
+    {
+      "page": "Kagikko",
+      "names": [
+        {
+          "text": "Kagikko",
+          "since": "manga-chapter:226",
+          "why": "The databook Blue names the character, dated at the last chapter it covers."
+        }
+      ]
+    },
+    {
+      "page": "Take",
+      "names": [
+        {
+          "text": "Take",
+          "since": "manga-chapter:226",
+          "why": "The databook Blue names the character, dated at the last chapter it covers."
+        }
+      ]
+    },
+    {
+      "page": "Yuki",
+      "names": [
+        {
+          "text": "Yuki",
+          "since": "manga-chapter:226",
+          "why": "The databook Blue names the character, dated at the last chapter it covers."
+        }
+      ]
+    },
+    {
+      "page": "Lines",
+      "names": [
+        {
+          "text": "Lines",
+          "since": "manga-chapter:226",
+          "why": "The databook Blue names the character, dated at the last chapter it covers."
+        }
+      ]
+    },
+    {
+      "page": "Puppu",
+      "names": [
+        {
+          "text": "Puppu",
+          "since": "manga-chapter:226",
+          "why": "The databook Blue names the character, dated at the last chapter it covers."
+        }
+      ]
+    },
+    {
+      "page": "Gyoru",
+      "names": [
+        {
+          "text": "Gyoru",
+          "since": "manga-chapter:226",
+          "why": "The databook Blue names the character, dated at the last chapter it covers."
+        }
+      ]
+    },
+    {
+      "page": "Pinky",
+      "names": [
+        {
+          "text": "Pinky",
+          "since": "manga-chapter:226",
+          "why": "The databook Blue names the character, dated at the last chapter it covers."
+        }
+      ]
+    },
+    {
+      "page": "Mr. Shimizu",
+      "names": [
+        {
+          "text": "Mr. Shimizu",
+          "since": "manga-chapter:226",
+          "why": "The databook Blue names the character, dated at the last chapter it covers."
+        }
+      ]
+    },
+    {
+      "page": "Motzel",
+      "names": [
+        {
+          "text": "Motzel",
+          "since": "manga-chapter:71",
+          "why": "The SBS of volume 8 names the character, dated at the last chapter of the volume."
+        }
+      ]
+    },
+    {
+      "page": "Moodie",
+      "names": [
+        {
+          "text": "Moodie",
+          "since": "manga-chapter:226",
+          "why": "The databook Blue names the character, dated at the last chapter it covers."
+        }
+      ]
+    },
+    {
+      "page": "Mummy Mee",
+      "names": [
+        {
+          "text": "Mummy Mee",
+          "since": "manga-chapter:226",
+          "why": "The databook Blue names the character, dated at the last chapter it covers."
+        }
+      ]
+    },
+    {
+      "page": "Potsun",
+      "names": [
+        {
+          "text": "Potsun",
+          "since": "manga-chapter:226",
+          "why": "The databook Blue names the character, dated at the last chapter it covers."
+        }
+      ]
+    },
+    {
+      "page": "Mr. Love",
+      "names": [
+        {
+          "text": "Mr. Love",
+          "since": "manga-chapter:226",
+          "why": "The databook Blue names the character, dated at the last chapter it covers."
+        }
+      ]
+    },
+    {
+      "page": "Spector",
+      "names": [
+        {
+          "text": "Spector",
+          "since": "manga-chapter:226",
+          "why": "The databook Blue names the character, dated at the last chapter it covers."
+        }
+      ]
+    },
+    {
+      "page": "Marilyn",
+      "names": [
+        {
+          "text": "Marilyn",
+          "since": "manga-chapter:336",
+          "why": "The SBS of volume 35 names the character, dated at the last chapter of the volume."
+        }
+      ]
+    },
+    {
+      "page": "Happa Yamao",
+      "names": [
+        {
+          "text": "Happa Yamao",
+          "since": "manga-chapter:419",
+          "why": "The SBS of volume 43 names the character, dated at the last chapter of the volume."
+        }
+      ]
+    },
+    {
+      "page": "Kakukaku",
+      "names": [
+        {
+          "text": "Kakukaku",
+          "since": "manga-chapter:419",
+          "why": "The SBS of volume 43 names the character, dated at the last chapter of the volume."
+        }
+      ]
+    },
+    {
+      "page": "Nosgarl",
+      "names": [
+        {
+          "text": "Nosgarl",
+          "since": "manga-chapter:594",
+          "why": "The databook Green names the character, dated at the last chapter it covers."
+        }
+      ]
+    },
+    {
+      "page": "Kasa",
+      "names": [
+        {
+          "text": "Kasa",
+          "since": "manga-chapter:646",
+          "why": "The databook Blue Deep names the character, dated at the last chapter it covers."
+        }
+      ]
+    },
+    {
+      "page": "Papaneel",
+      "names": [
+        {
+          "text": "Papaneel",
+          "since": "manga-chapter:646",
+          "why": "The databook Blue Deep names the character, dated at the last chapter it covers."
+        }
+      ]
+    },
+    {
+      "page": "Judy",
+      "names": [
+        {
+          "text": "Judy",
+          "since": "manga-chapter:646",
+          "why": "The databook Blue Deep names the character, dated at the last chapter it covers."
+        }
+      ]
+    },
+    {
+      "page": "Kyukyu",
+      "names": [
+        {
+          "text": "Kyukyu",
+          "since": "manga-chapter:646",
+          "why": "The databook Blue Deep names the character, dated at the last chapter it covers."
+        }
+      ]
+    },
+    {
+      "page": "Egana",
+      "names": [
+        {
+          "text": "Egana",
+          "since": "manga-chapter:646",
+          "why": "The databook Blue Deep names the character, dated at the last chapter it covers."
+        }
+      ]
+    },
+    {
+      "page": "Goo",
+      "names": [
+        {
+          "text": "Goo",
+          "since": "manga-chapter:646",
+          "why": "The databook Blue Deep names the character, dated at the last chapter it covers."
+        }
+      ]
+    },
+    {
+      "page": "Junan",
+      "names": [
+        {
+          "text": "Junan",
+          "since": "manga-chapter:646",
+          "why": "The databook Blue Deep names the character, dated at the last chapter it covers."
+        }
+      ]
+    },
+    {
+      "page": "Humphrey",
+      "names": [
+        {
+          "text": "Humphrey",
+          "since": "manga-chapter:646",
+          "why": "The databook Blue Deep names the character, dated at the last chapter it covers."
+        }
+      ]
+    },
+    {
+      "page": "Nigeratta",
+      "names": [
+        {
+          "text": "Nigeratta",
+          "since": "manga-chapter:646",
+          "why": "The databook Blue Deep names the character, dated at the last chapter it covers."
+        }
+      ]
+    },
+    {
+      "page": "Mochi",
+      "names": [
+        {
+          "text": "Mochi",
+          "since": "manga-chapter:646",
+          "why": "The databook Blue Deep names the character, dated at the last chapter it covers."
+        }
+      ]
+    },
+    {
+      "page": "Ishigo Shitemanna",
+      "names": [
+        {
+          "text": "Ishigo Shitemanna",
+          "since": "manga-chapter:646",
+          "why": "The databook Blue Deep names the character, dated at the last chapter it covers."
+        }
+      ]
+    },
+    {
+      "page": "Mizuira",
+      "names": [
+        {
+          "text": "Mizuira",
+          "since": "manga-chapter:646",
+          "why": "The databook Blue Deep names the character, dated at the last chapter it covers."
+        }
+      ]
+    },
+    {
+      "page": "Kyuji",
+      "names": [
+        {
+          "text": "Kyuji",
+          "since": "manga-chapter:646",
+          "why": "The databook Blue Deep names the character, dated at the last chapter it covers."
+        }
+      ]
+    },
+    {
+      "page": "Haritsu Kendiyo",
+      "names": [
+        {
+          "text": "Haritsu Kendiyo",
+          "since": "manga-chapter:646",
+          "why": "The databook Blue Deep names the character, dated at the last chapter it covers."
+        }
+      ]
+    },
+    {
+      "page": "George Mach",
+      "names": [
+        {
+          "text": "George Mach",
+          "since": "manga-chapter:313",
+          "why": "The chapter names the character."
+        }
+      ]
+    },
+    {
+      "page": "Mountain Ricky",
+      "names": [
+        {
+          "text": "Mountain Ricky",
+          "since": "manga-chapter:313",
+          "why": "The chapter names the character."
+        }
+      ]
+    },
+    {
+      "page": "Grabar",
+      "names": [
+        {
+          "text": "Grabar",
+          "since": "manga-chapter:731",
+          "why": "The SBS of volume 73 names the character, dated at the last chapter of the volume."
+        }
+      ]
+    },
+    {
+      "page": "Shin Jaiya",
+      "names": [
+        {
+          "text": "Shin Jaiya",
+          "since": "manga-chapter:816",
+          "why": "The SBS of volume 81 names the character, dated at the last chapter of the volume."
+        }
+      ]
+    },
+    {
+      "page": "Shin Detamaruka",
+      "names": [
+        {
+          "text": "Shin Detamaruka",
+          "since": "manga-chapter:816",
+          "why": "The SBS of volume 81 names the character, dated at the last chapter of the volume."
+        }
+      ]
+    },
+    {
+      "page": "Wallace",
+      "names": [
+        {
+          "text": "Wallace",
+          "since": "manga-chapter:1024",
+          "why": "One Piece Magazine names the character, dated with the Vivre Cards."
+        }
+      ]
+    },
+    {
+      "page": "Kukai",
+      "names": [
+        {
+          "text": "Kukai",
+          "since": "manga-chapter:1024",
+          "why": "One Piece Magazine names the character, dated with the Vivre Cards."
+        }
+      ]
+    },
+    {
+      "page": "Francois",
+      "names": [
+        {
+          "text": "Francois",
+          "since": "manga-chapter:1024",
+          "why": "A Vivre Card names the character, dated at the last chapter the set covers."
+        }
+      ]
+    },
+    {
+      "page": "Sukoshiba Kanishitoru",
+      "names": [
+        {
+          "text": "Sukoshiba Kanishitoru",
+          "since": "manga-chapter:1024",
+          "why": "A Vivre Card names the character, dated at the last chapter the set covers."
+        }
+      ]
+    },
+    {
+      "page": "Zangirimaru",
+      "names": [
+        {
+          "text": "Zangirimaru",
+          "since": "manga-chapter:1024",
+          "why": "A Vivre Card names the character, dated at the last chapter the set covers."
+        }
+      ]
+    },
+    {
+      "page": "Toyama Tsujigiro",
+      "names": [
+        {
+          "text": "Toyama Tsujigiro",
+          "since": "manga-chapter:1024",
+          "why": "A Vivre Card names the character, dated at the last chapter the set covers."
+        }
+      ]
+    },
+    {
+      "page": "Master",
+      "names": [
+        {
+          "text": "Master",
+          "since": "manga-chapter:1024",
+          "why": "A Vivre Card names the character, dated at the last chapter the set covers."
+        }
+      ]
+    },
+    {
+      "page": "Tate",
+      "names": [
+        {
+          "text": "Tate",
+          "since": "manga-chapter:1024",
+          "why": "A Vivre Card names the character, dated at the last chapter the set covers."
+        }
+      ]
+    },
+    {
+      "page": "Massui",
+      "names": [
+        {
+          "text": "Massui",
+          "since": "manga-chapter:1024",
+          "why": "A Vivre Card names the character, dated at the last chapter the set covers."
+        }
+      ]
+    },
+    {
+      "page": "Giro Chintaro",
+      "names": [
+        {
+          "text": "Giro Chintaro",
+          "since": "manga-chapter:1024",
+          "why": "A Vivre Card names the character, dated at the last chapter the set covers."
+        }
+      ]
+    },
+    {
+      "page": "Tarara",
+      "names": [
+        {
+          "text": "Tarara",
+          "since": "manga-chapter:1024",
+          "why": "One Piece Magazine names the character, dated with the Vivre Cards."
+        }
+      ]
+    },
+    {
+      "page": "Ubau",
+      "names": [
+        {
+          "text": "Ubau",
+          "since": "manga-chapter:1024",
+          "why": "A Vivre Card names the character, dated at the last chapter the set covers."
+        }
+      ]
+    },
+    {
+      "page": "Saikoro",
+      "names": [
+        {
+          "text": "Saikoro",
+          "since": "manga-chapter:1024",
+          "why": "A Vivre Card names the character, dated at the last chapter the set covers."
+        }
+      ]
+    },
+    {
+      "page": "Kikipatsu",
+      "names": [
+        {
+          "text": "Kikipatsu",
+          "since": "manga-chapter:1024",
+          "why": "A Vivre Card names the character, dated at the last chapter the set covers."
+        }
+      ]
+    },
+    {
+      "page": "Hiroshi",
+      "names": [
+        {
+          "text": "Hiroshi",
+          "since": "manga-chapter:1024",
+          "why": "A Vivre Card names the character, dated at the last chapter the set covers."
+        }
+      ]
+    },
+    {
+      "page": "Wakasa",
+      "names": [
+        {
+          "text": "Wakasa",
+          "since": "manga-chapter:1024",
+          "why": "A Vivre Card names the character, dated at the last chapter the set covers."
+        }
+      ]
+    },
+    {
+      "page": "Serizawa",
+      "names": [
+        {
+          "text": "Serizawa",
+          "since": "manga-chapter:1024",
+          "why": "A Vivre Card names the character, dated at the last chapter the set covers."
+        }
+      ]
+    },
+    {
+      "page": "Pudos",
+      "names": [
+        {
+          "text": "Pudos",
+          "since": "manga-chapter:1024",
+          "why": "A Vivre Card names the character, dated at the last chapter the set covers."
+        }
+      ]
+    },
+    {
+      "page": "Inoichibannosuke",
+      "names": [
+        {
+          "text": "Inoichibannosuke",
+          "since": "manga-chapter:1024",
+          "why": "A Vivre Card names the character, dated at the last chapter the set covers."
+        }
+      ]
+    },
+    {
+      "page": "Stroganoff",
+      "names": [
+        {
+          "text": "Stroganoff",
+          "since": "manga-chapter:1024",
+          "why": "A Vivre Card names the character, dated at the last chapter the set covers."
+        }
+      ]
+    },
+    {
+      "page": "Kamekichi",
+      "names": [
+        {
+          "text": "Kamekichi",
+          "since": "manga-chapter:1024",
+          "why": "A Vivre Card names the character, dated at the last chapter the set covers."
+        }
+      ]
+    },
+    {
+      "page": "Yokan",
+      "names": [
+        {
+          "text": "Yokan",
+          "since": "manga-chapter:1024",
+          "why": "A Vivre Card names the character, dated at the last chapter the set covers."
+        }
+      ]
+    },
+    {
+      "page": "Hara",
+      "names": [
+        {
+          "text": "Hara",
+          "since": "manga-chapter:1024",
+          "why": "A Vivre Card names the character, dated at the last chapter the set covers."
+        }
+      ]
+    },
+    {
+      "page": "Kinbo",
+      "names": [
+        {
+          "text": "Kinbo",
+          "since": "manga-chapter:1024",
+          "why": "A Vivre Card names the character, dated at the last chapter the set covers."
+        }
+      ]
+    },
+    {
+      "page": "Yame",
+      "names": [
+        {
+          "text": "Yame",
+          "since": "manga-chapter:1024",
+          "why": "A Vivre Card names the character, dated at the last chapter the set covers."
+        }
+      ]
+    },
+    {
+      "page": "Shinosuke",
+      "names": [
+        {
+          "text": "Shinosuke",
+          "since": "manga-chapter:1015",
+          "why": "The SBS of volume 100 names the character, dated at the last chapter of the volume."
+        }
+      ]
+    },
+    {
+      "page": "Ibiributsu",
+      "names": [
+        {
+          "text": "Ibiributsu",
+          "since": "manga-chapter:1024",
+          "why": "A Vivre Card names the character, dated at the last chapter the set covers."
+        }
+      ]
+    },
+    {
+      "page": "Donannoyo",
+      "names": [
+        {
+          "text": "Donannoyo",
+          "since": "manga-chapter:1024",
+          "why": "A Vivre Card names the character, dated at the last chapter the set covers."
+        }
+      ]
+    },
+    {
+      "page": "Nokotti",
+      "names": [
+        {
+          "text": "Nokotti",
+          "since": "manga-chapter:1024",
+          "why": "A Vivre Card names the character, dated at the last chapter the set covers."
+        }
+      ]
+    },
+    {
+      "page": "Uwattsura",
+      "names": [
+        {
+          "text": "Uwattsura",
+          "since": "manga-chapter:1024",
+          "why": "A Vivre Card names the character, dated at the last chapter the set covers."
+        }
+      ]
+    },
+    {
+      "page": "Noriko",
+      "names": [
+        {
+          "text": "Noriko",
+          "since": "manga-chapter:1024",
+          "why": "A Vivre Card names the character, dated at the last chapter the set covers."
+        }
+      ]
+    },
+    {
+      "page": "Inukai",
+      "names": [
+        {
+          "text": "Inukai",
+          "since": "manga-chapter:1024",
+          "why": "A Vivre Card names the character, dated at the last chapter the set covers."
+        }
+      ]
+    },
+    {
+      "page": "Tsurue Monnosuke",
+      "names": [
+        {
+          "text": "Tsurue Monnosuke",
+          "since": "manga-chapter:1024",
+          "why": "A Vivre Card names the character, dated at the last chapter the set covers."
+        }
+      ]
+    },
+    {
+      "page": "Sandayu",
+      "names": [
+        {
+          "text": "Sandayu",
+          "since": "manga-chapter:1024",
+          "why": "A Vivre Card names the character, dated at the last chapter the set covers."
+        }
+      ]
+    },
+    {
+      "page": "Hanji",
+      "names": [
+        {
+          "text": "Hanji",
+          "since": "manga-chapter:1024",
+          "why": "A Vivre Card names the character, dated at the last chapter the set covers."
+        }
+      ]
+    },
+    {
+      "page": "Koito",
+      "names": [
+        {
+          "text": "Koito",
+          "since": "manga-chapter:1024",
+          "why": "A Vivre Card names the character, dated at the last chapter the set covers."
+        }
+      ]
+    },
+    {
+      "page": "Quincy",
+      "names": [
+        {
+          "text": "Quincy",
+          "since": "manga-chapter:1039",
+          "why": "The SBS of volume 102 names the character, dated at the last chapter of the volume."
+        }
+      ]
+    },
+    {
+      "page": "Papas",
+      "names": [
+        {
+          "text": "Papas",
+          "since": "manga-chapter:1039",
+          "why": "The SBS of volume 102 names the character, dated at the last chapter of the volume."
+        }
+      ]
+    },
+    {
+      "page": "Hop",
+      "names": [
+        {
+          "text": "Hop",
+          "since": "manga-chapter:1040",
+          "why": "The SBS of volume 102 names the character, dated at the last chapter of the volume."
+        }
+      ]
+    },
+    {
+      "page": "Sennorikyuru",
+      "names": [
+        {
+          "text": "Sennorikyuru",
+          "since": "manga-chapter:1055",
+          "why": "The SBS of volume 104 names the character, dated at the last chapter of the volume."
+        }
+      ]
+    },
+    {
+      "page": "Joshu",
+      "names": [
+        {
+          "text": "Joshu",
+          "since": "manga-chapter:1076",
+          "why": "The SBS of volume 106 names the character, dated at the last chapter of the volume."
+        }
+      ]
+    },
+    {
+      "page": "Linaria",
+      "names": [
+        {
+          "text": "Linaria",
+          "since": "manga-chapter:1100",
+          "why": "The SBS of volume 108 names the character, dated at the last chapter of the volume."
+        }
+      ]
+    },
+    {
+      "page": "Mishoin Cashible",
+      "names": [
+        {
+          "text": "Mishoin Cashible",
+          "since": "manga-chapter:1024",
+          "why": "A Vivre Card names the character, dated at the last chapter the set covers."
+        }
+      ]
+    },
+    {
+      "page": "Uzuki Namida",
+      "names": [
+        {
+          "text": "Uzuki Namida",
+          "since": "manga-chapter:1024",
+          "why": "A Vivre Card names the character, dated at the last chapter the set covers."
+        }
+      ]
+    },
+    {
+      "page": "Nodoi Wakan",
+      "names": [
+        {
+          "text": "Nodoi Wakan",
+          "since": "manga-chapter:1024",
+          "why": "A Vivre Card names the character, dated at the last chapter the set covers."
+        }
+      ]
+    },
+    {
+      "page": "Hippan Natte",
+      "names": [
+        {
+          "text": "Hippan Natte",
+          "since": "manga-chapter:1024",
+          "why": "A Vivre Card names the character, dated at the last chapter the set covers."
+        }
+      ]
+    },
+    {
+      "page": "Neoki",
+      "names": [
+        {
+          "text": "Neoki",
+          "since": "manga-chapter:1024",
+          "why": "A Vivre Card names the character, dated at the last chapter the set covers."
+        }
+      ]
+    },
+    {
+      "page": "Hikkomitsukumai",
+      "names": [
+        {
+          "text": "Hikkomitsukumai",
+          "since": "manga-chapter:1024",
+          "why": "A Vivre Card names the character, dated at the last chapter the set covers."
+        }
+      ]
+    },
+    {
+      "page": "Tamikebao",
+      "names": [
+        {
+          "text": "Tamikebao",
+          "since": "manga-chapter:1024",
+          "why": "A Vivre Card names the character, dated at the last chapter the set covers."
+        }
+      ]
+    },
+    {
+      "page": "Gattenshochinosukeo",
+      "names": [
+        {
+          "text": "Gattenshochinosukeo",
+          "since": "manga-chapter:1024",
+          "why": "A Vivre Card names the character, dated at the last chapter the set covers."
+        }
+      ]
+    },
+    {
+      "page": "Horseman",
+      "names": [
+        {
+          "text": "Horseman",
+          "since": "manga-chapter:1024",
+          "why": "A Vivre Card names the character, dated at the last chapter the set covers."
+        }
+      ]
+    },
+    {
+      "page": "Redwolf",
+      "names": [
+        {
+          "text": "Redwolf",
+          "since": "manga-chapter:1024",
+          "why": "A Vivre Card names the character, dated at the last chapter the set covers."
+        }
+      ]
+    },
+    {
+      "page": "Nightcrab Girl",
+      "names": [
+        {
+          "text": "Nightcrab Girl",
+          "since": "manga-chapter:1024",
+          "why": "A Vivre Card names the character, dated at the last chapter the set covers."
+        }
+      ]
+    },
+    {
+      "page": "Suzume",
+      "names": [
+        {
+          "text": "Suzume",
+          "since": "manga-chapter:1024",
+          "why": "A Vivre Card names the character, dated at the last chapter the set covers."
+        }
+      ]
+    },
+    {
+      "page": "Norinosuke",
+      "names": [
+        {
+          "text": "Norinosuke",
+          "since": "manga-chapter:1024",
+          "why": "A Vivre Card names the character, dated at the last chapter the set covers."
+        }
+      ]
+    },
+    {
+      "page": "Muti",
+      "names": [
+        {
+          "text": "Muti",
+          "since": "manga-chapter:1024",
+          "why": "A Vivre Card names the character, dated at the last chapter the set covers."
+        }
+      ]
+    },
+    {
+      "page": "Donquixote Shivercalero",
+      "names": [
+        {
+          "text": "Donquixote Shivercalero",
+          "since": "manga-chapter:1024",
+          "why": "A Vivre Card names the character, dated at the last chapter the set covers."
+        }
+      ]
+    },
+    {
+      "page": "Jabari",
+      "names": [
+        {
+          "text": "Jabari",
+          "since": "manga-chapter:1024",
+          "why": "A Vivre Card names the character, dated at the last chapter the set covers."
+        }
+      ]
+    },
+    {
+      "page": "Renona Topakka",
+      "names": [
+        {
+          "text": "Renona Topakka",
+          "since": "manga-chapter:1024",
+          "why": "A Vivre Card names the character, dated at the last chapter the set covers."
+        }
+      ]
+    },
+    {
+      "page": "Uraya Mashikatta",
+      "names": [
+        {
+          "text": "Uraya Mashikatta",
+          "since": "manga-chapter:1024",
+          "why": "A Vivre Card names the character, dated at the last chapter the set covers."
+        }
+      ]
+    },
+    {
+      "page": "Urbain",
+      "names": [
+        {
+          "text": "Urbain",
+          "since": "manga-chapter:1024",
+          "why": "A Vivre Card names the character, dated at the last chapter the set covers."
+        }
+      ]
+    },
+    {
+      "page": "Mouthto Mouthyan",
+      "names": [
+        {
+          "text": "Mouthto Mouthyan",
+          "since": "manga-chapter:1024",
+          "why": "A Vivre Card names the character, dated at the last chapter the set covers."
+        }
+      ]
+    },
+    {
+      "page": "Ettara Chaunkai",
+      "names": [
+        {
+          "text": "Ettara Chaunkai",
+          "since": "manga-chapter:1024",
+          "why": "A Vivre Card names the character, dated at the last chapter the set covers."
+        }
+      ]
+    },
+    {
+      "page": "Sarai",
+      "names": [
+        {
+          "text": "Sarai",
+          "since": "manga-chapter:1024",
+          "why": "A Vivre Card names the character, dated at the last chapter the set covers."
+        }
+      ]
+    },
+    {
+      "page": "Furika",
+      "names": [
+        {
+          "text": "Furika",
+          "since": "manga-chapter:1024",
+          "why": "A Vivre Card names the character, dated at the last chapter the set covers."
+        }
+      ]
+    },
+    {
+      "page": "Taka",
+      "names": [
+        {
+          "text": "Taka",
+          "since": "manga-chapter:1024",
+          "why": "A Vivre Card names the character, dated at the last chapter the set covers."
+        }
+      ]
+    },
+    {
+      "page": "Gurutaro",
+      "names": [
+        {
+          "text": "Gurutaro",
+          "since": "manga-chapter:1024",
+          "why": "A Vivre Card names the character, dated at the last chapter the set covers."
+        }
+      ]
+    },
+    {
+      "page": "Tomozo",
+      "names": [
+        {
+          "text": "Tomozo",
+          "since": "manga-chapter:1024",
+          "why": "A Vivre Card names the character, dated at the last chapter the set covers."
+        }
+      ]
+    },
+    {
+      "page": "Zururin",
+      "names": [
+        {
+          "text": "Zururin",
+          "since": "manga-chapter:1024",
+          "why": "A Vivre Card names the character, dated at the last chapter the set covers."
+        }
+      ]
+    },
+    {
+      "page": "Elmy",
+      "names": [
+        {
+          "text": "Elmy",
+          "since": "manga-chapter:594",
+          "why": "The databook Green names the character, dated at the last chapter it covers."
+        }
+      ]
+    },
+    {
+      "page": "Zodia",
+      "names": [
+        {
+          "text": "Zodia",
+          "since": "manga-chapter:594",
+          "why": "The databook Green names the character, dated at the last chapter it covers."
+        }
+      ]
+    },
+    {
+      "page": "Hangan",
+      "names": [
+        {
+          "text": "Hangan",
+          "since": "manga-chapter:594",
+          "why": "The databook Green names the character, dated at the last chapter it covers."
+        }
+      ]
+    },
+    {
+      "page": "Wallem",
+      "names": [
+        {
+          "text": "Wallem",
+          "since": "manga-chapter:594",
+          "why": "The databook Green names the character, dated at the last chapter it covers."
+        }
+      ]
+    },
+    {
+      "page": "Pavlik",
+      "names": [
+        {
+          "text": "Pavlik",
+          "since": "manga-chapter:594",
+          "why": "The databook Green names the character, dated at the last chapter it covers."
+        }
+      ]
+    },
+    {
+      "page": "Great Michael",
+      "names": [
+        {
+          "text": "Great Michael",
+          "since": "manga-chapter:594",
+          "why": "The databook Green names the character, dated at the last chapter it covers."
+        }
+      ]
+    },
+    {
+      "page": "Zucca",
+      "names": [
+        {
+          "text": "Zucca",
+          "since": "manga-chapter:594",
+          "why": "The databook Green names the character, dated at the last chapter it covers."
+        }
+      ]
+    },
+    {
+      "page": "Ninth",
+      "names": [
+        {
+          "text": "Ninth",
+          "since": "manga-chapter:594",
+          "why": "The databook Green names the character, dated at the last chapter it covers."
+        }
+      ]
+    },
+    {
+      "page": "Kechatch",
+      "names": [
+        {
+          "text": "Kechatch",
+          "since": "manga-chapter:594",
+          "why": "The databook Green names the character, dated at the last chapter it covers."
+        }
+      ]
+    },
+    {
+      "page": "Happygun",
+      "names": [
+        {
+          "text": "Happygun",
+          "since": "manga-chapter:594",
+          "why": "The databook Green names the character, dated at the last chapter it covers."
+        }
+      ]
+    },
+    {
+      "page": "Reforte",
+      "names": [
+        {
+          "text": "Reforte",
+          "since": "manga-chapter:594",
+          "why": "The databook Green names the character, dated at the last chapter it covers."
+        }
+      ]
+    },
+    {
+      "page": "Forliewbs",
+      "names": [
+        {
+          "text": "Forliewbs",
+          "since": "manga-chapter:594",
+          "why": "The databook Green names the character, dated at the last chapter it covers."
+        }
+      ]
+    },
+    {
+      "page": "Ultraking",
+      "names": [
+        {
+          "text": "Ultraking",
+          "since": "manga-chapter:226",
+          "why": "The databook Blue names the character, dated at the last chapter it covers."
+        }
+      ]
+    },
+    {
+      "page": "Ho",
+      "names": [
+        {
+          "text": "Ho",
+          "since": "manga-chapter:226",
+          "why": "The databook Blue names the character, dated at the last chapter it covers."
+        }
+      ]
+    },
+    {
+      "page": "Okome",
+      "names": [
+        {
+          "text": "Okome",
+          "since": "manga-chapter:226",
+          "why": "The databook Blue names the character, dated at the last chapter it covers."
+        }
+      ]
+    },
+    {
+      "page": "Yoshimoto",
+      "names": [
+        {
+          "text": "Yoshimoto",
+          "since": "manga-chapter:226",
+          "why": "The databook Blue names the character, dated at the last chapter it covers."
+        }
+      ]
+    },
+    {
+      "page": "Ducky Bree",
+      "names": [
+        {
+          "text": "Ducky Bree",
+          "since": "manga-chapter:1024",
+          "why": "One Piece Magazine names the character, dated with the Vivre Cards."
+        }
+      ]
+    },
+    {
+      "page": "Saber",
+      "names": [
+        {
+          "text": "Saber",
+          "since": "manga-chapter:1024",
+          "why": "One Piece Magazine names the character, dated with the Vivre Cards."
+        }
+      ]
+    },
+    {
+      "page": "Miss Thursday",
+      "names": [
+        {
+          "text": "Miss Thursday",
+          "since": "manga-chapter:155",
+          "why": "The chapter names the character."
+        }
+      ]
+    },
+    {
+      "page": "Miss Saturday",
+      "names": [
+        {
+          "text": "Miss Saturday",
+          "since": "manga-chapter:155",
+          "why": "The chapter names the character."
+        }
+      ]
+    },
+    {
+      "page": "Pluming",
+      "names": [
+        {
+          "text": "Pluming",
+          "since": "manga-chapter:1083",
+          "why": "The chapter names the character."
+        }
+      ]
+    },
+    {
+      "page": "Usunoro",
+      "names": [
+        {
+          "text": "Usunoro",
+          "since": "manga-chapter:1024",
+          "why": "A Vivre Card names the character, dated at the last chapter the set covers."
+        }
+      ]
+    },
+    {
+      "page": "Sam",
+      "names": [
+        {
+          "text": "Sam",
+          "since": "manga-chapter:1024",
+          "why": "A Vivre Card names the character, dated at the last chapter the set covers."
+        }
+      ]
+    },
+    {
+      "page": "Jean Noueilles",
+      "names": [
+        {
+          "text": "Jean Noueilles",
+          "since": "manga-chapter:1024",
+          "why": "A Vivre Card names the character, dated at the last chapter the set covers."
+        }
+      ]
+    },
+    {
+      "page": "Sukare Karehosui",
+      "names": [
+        {
+          "text": "Sukare Karehosui",
+          "since": "manga-chapter:1024",
+          "why": "A Vivre Card names the character, dated at the last chapter the set covers."
+        }
+      ]
+    },
+    {
+      "page": "Hanger",
+      "names": [
+        {
+          "text": "Hanger",
+          "since": "manga-chapter:1024",
+          "why": "A Vivre Card names the character, dated at the last chapter the set covers."
+        }
+      ]
+    },
+    {
+      "page": "Gatherine",
+      "names": [
+        {
+          "text": "Gatherine",
+          "since": "manga-chapter:1024",
+          "why": "A Vivre Card names the character, dated at the last chapter the set covers."
+        }
+      ]
+    },
+    {
+      "page": "Marin",
+      "names": [
+        {
+          "text": "Marin",
+          "since": "manga-chapter:1024",
+          "why": "A Vivre Card names the character, dated at the last chapter the set covers."
+        }
+      ]
+    },
+    {
+      "page": "Roxanne",
+      "names": [
+        {
+          "text": "Roxanne",
+          "since": "manga-chapter:1024",
+          "why": "A Vivre Card names the character, dated at the last chapter the set covers."
+        }
+      ]
+    },
+    {
+      "page": "Pankuta Dakeyan",
+      "names": [
+        {
+          "text": "Pankuta Dakeyan",
+          "since": "manga-chapter:1024",
+          "why": "A Vivre Card names the character, dated at the last chapter the set covers."
+        }
+      ]
+    },
+    {
+      "page": "Maki",
+      "names": [
+        {
+          "text": "Maki",
+          "since": "manga-chapter:1024",
+          "why": "A Vivre Card names the character, dated at the last chapter the set covers."
+        }
+      ]
+    },
+    {
+      "page": "Tori",
+      "names": [
+        {
+          "text": "Tori",
+          "since": "manga-chapter:1024",
+          "why": "A Vivre Card names the character, dated at the last chapter the set covers."
+        }
+      ]
+    },
+    {
+      "page": "Vincent",
+      "names": [
+        {
+          "text": "Vincent",
+          "since": "manga-chapter:1024",
+          "why": "A Vivre Card names the character, dated at the last chapter the set covers."
+        }
+      ]
+    },
+    {
+      "page": "Rakushitemo Terusubehainaika",
+      "names": [
+        {
+          "text": "Rakushitemo Terusubehainaika",
+          "since": "manga-chapter:1024",
+          "why": "A Vivre Card names the character, dated at the last chapter the set covers."
+        }
+      ]
+    },
+    {
+      "page": "Tsurube",
+      "names": [
+        {
+          "text": "Tsurube",
+          "since": "manga-chapter:1024",
+          "why": "A Vivre Card names the character, dated at the last chapter the set covers."
+        }
+      ]
+    },
+    {
+      "page": "Miles",
+      "names": [
+        {
+          "text": "Miles",
+          "since": "manga-chapter:1024",
+          "why": "A Vivre Card names the character, dated at the last chapter the set covers."
+        }
+      ]
     }
   ]
 }

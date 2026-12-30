@@ -1,0 +1,42 @@
+{
+  "id": "character:jacksonbanner",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "jacksonbanner",
+  "canonical_name_key": "character.jacksonbanner.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.jacksonbanner.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:974"
+      }
+    ],
+    "status": [
+      {
+        "value": "unknown"
+      }
+    ],
+    "occupation": [
+      {
+        "value": [
+          "pirate",
+          "musician"
+        ],
+        "since": "manga-chapter:974"
+      }
+    ],
+    "gender": {
+      "value": "male"
+    }
+  },
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "crew:roger-pirates",
+      "qualifiers": {
+        "since": "manga-chapter:974"
+      }
+    }
+  ]
+}

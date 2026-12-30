@@ -238,6 +238,34 @@
     {
       "type": "features",
       "target": "character:palms"
+    },
+    {
+      "type": "features",
+      "target": "character:speed-jiru"
+    },
+    {
+      "type": "features",
+      "target": "character:skull"
+    },
+    {
+      "type": "features",
+      "target": "character:islewan"
+    },
+    {
+      "type": "features",
+      "target": "character:zodia"
+    },
+    {
+      "type": "features",
+      "target": "character:kechatch"
+    },
+    {
+      "type": "features",
+      "target": "character:pavlik"
+    },
+    {
+      "type": "features",
+      "target": "character:mozambia"
     }
   ],
   "slug_history": [

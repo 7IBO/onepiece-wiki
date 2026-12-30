@@ -1,0 +1,32 @@
+{
+  "id": "character:mukkashimi-tower",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "mukkashimi-tower",
+  "canonical_name_key": "character.mukkashimi-tower.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.mukkashimi-tower.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:752"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:752"
+      }
+    ],
+    "age": [
+      {
+        "value": 56,
+        "source": "sbs:volume-75"
+      }
+    ],
+    "gender": {
+      "value": "male"
+    }
+  },
+  "relations": []
+}

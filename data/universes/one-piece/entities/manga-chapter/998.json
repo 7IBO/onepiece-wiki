@@ -173,6 +173,10 @@
       "qualifiers": {
         "appearance_type": "cover_story"
       }
+    },
+    {
+      "type": "features",
+      "target": "character:yamanba"
     }
   ],
   "slug_history": [

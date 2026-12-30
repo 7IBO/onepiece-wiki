@@ -1,0 +1,26 @@
+{
+  "id": "character:wakasa",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "wakasa",
+  "canonical_name_key": "character.wakasa.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.wakasa.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:1024"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:1024"
+      }
+    ],
+    "gender": {
+      "value": "female"
+    }
+  },
+  "relations": []
+}

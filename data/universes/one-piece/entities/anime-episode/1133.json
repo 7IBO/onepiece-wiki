@@ -98,6 +98,10 @@
     {
       "type": "features",
       "target": "character:shanba"
+    },
+    {
+      "type": "features",
+      "target": "character:part"
     }
   ],
   "slug_history": [

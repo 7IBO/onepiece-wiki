@@ -132,6 +132,10 @@
     {
       "type": "features",
       "target": "character:peterman"
+    },
+    {
+      "type": "features",
+      "target": "character:judy"
     }
   ],
   "slug_history": [

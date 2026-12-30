@@ -167,6 +167,10 @@
     {
       "type": "features",
       "target": "character:schollzo"
+    },
+    {
+      "type": "features",
+      "target": "character:gatherine"
     }
   ],
   "slug_history": [

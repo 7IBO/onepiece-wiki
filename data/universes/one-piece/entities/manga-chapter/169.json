@@ -80,6 +80,10 @@
     {
       "type": "features",
       "target": "character:crocodile"
+    },
+    {
+      "type": "features",
+      "target": "character:ultraking"
     }
   ],
   "slug_history": [

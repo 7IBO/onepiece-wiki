@@ -1,0 +1,45 @@
+{
+  "id": "character:kagikko",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "kagikko",
+  "canonical_name_key": "character.kagikko.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.kagikko.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:226"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:226"
+      }
+    ],
+    "birthday": {
+      "value": "10-27"
+    },
+    "occupation": [
+      {
+        "value": [
+          "pirate"
+        ],
+        "since": "manga-chapter:226"
+      }
+    ],
+    "gender": {
+      "value": "male"
+    }
+  },
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "crew:krieg-pirates",
+      "qualifiers": {
+        "since": "manga-chapter:226"
+      }
+    }
+  ]
+}

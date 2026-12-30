@@ -67,6 +67,18 @@
     {
       "type": "features",
       "target": "character:pandaman"
+    },
+    {
+      "type": "features",
+      "target": "character:mr-beans"
+    },
+    {
+      "type": "features",
+      "target": "character:miss-catherina"
+    },
+    {
+      "type": "features",
+      "target": "character:mr-shimizu"
     }
   ],
   "slug_history": [

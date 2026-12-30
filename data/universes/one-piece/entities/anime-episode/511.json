@@ -173,6 +173,18 @@
     {
       "type": "features",
       "target": "character:faust"
+    },
+    {
+      "type": "features",
+      "target": "character:fishbonen"
+    },
+    {
+      "type": "features",
+      "target": "character:haritsu-kendiyo"
+    },
+    {
+      "type": "features",
+      "target": "character:kasa"
     }
   ],
   "slug_history": [

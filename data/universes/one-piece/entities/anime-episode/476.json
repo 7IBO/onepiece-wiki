@@ -145,6 +145,10 @@
     {
       "type": "features",
       "target": "character:palms"
+    },
+    {
+      "type": "features",
+      "target": "character:islewan"
     }
   ],
   "slug_history": [

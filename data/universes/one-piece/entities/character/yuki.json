@@ -1,0 +1,28 @@
+{
+  "id": "character:yuki",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "yuki",
+  "canonical_name_key": "character.yuki.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.yuki.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:226"
+      }
+    ],
+    "status": [
+      {
+        "value": "unknown"
+      }
+    ],
+    "birthday": {
+      "value": "12-17"
+    },
+    "gender": {
+      "value": "female"
+    }
+  },
+  "relations": []
+}

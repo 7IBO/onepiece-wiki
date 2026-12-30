@@ -1,0 +1,29 @@
+{
+  "id": "character:hanger",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "hanger",
+  "canonical_name_key": "character.hanger.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.hanger.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:1024"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:1024"
+      }
+    ],
+    "birthday": {
+      "value": "09-23"
+    },
+    "gender": {
+      "value": "male"
+    }
+  },
+  "relations": []
+}

@@ -110,6 +110,13 @@
     {
       "type": "features",
       "target": "character:island-eater"
+    },
+    {
+      "type": "features",
+      "target": "character:yuki",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
     }
   ],
   "slug_history": [

@@ -131,6 +131,10 @@
     {
       "type": "features",
       "target": "character:pandaman"
+    },
+    {
+      "type": "features",
+      "target": "character:humphrey"
     }
   ],
   "slug_history": [

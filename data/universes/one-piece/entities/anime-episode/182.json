@@ -74,6 +74,13 @@
     {
       "type": "features",
       "target": "character:wyper"
+    },
+    {
+      "type": "features",
+      "target": "character:moyle",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
     }
   ],
   "slug_history": [

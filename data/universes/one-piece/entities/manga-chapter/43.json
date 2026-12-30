@@ -116,6 +116,14 @@
       "qualifiers": {
         "appearance_type": "cover_story"
       }
+    },
+    {
+      "type": "features",
+      "target": "character:moodie"
+    },
+    {
+      "type": "features",
+      "target": "character:motzel"
     }
   ],
   "slug_history": [

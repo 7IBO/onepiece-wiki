@@ -127,6 +127,10 @@
     {
       "type": "features",
       "target": "character:schollzo"
+    },
+    {
+      "type": "features",
+      "target": "character:happa-yamao"
     }
   ],
   "slug_history": [

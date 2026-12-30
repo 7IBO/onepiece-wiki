@@ -1,0 +1,26 @@
+{
+  "id": "character:pudos",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "pudos",
+  "canonical_name_key": "character.pudos.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.pudos.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:1024"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:1024"
+      }
+    ],
+    "gender": {
+      "value": "male"
+    }
+  },
+  "relations": []
+}

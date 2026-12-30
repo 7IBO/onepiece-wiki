@@ -1,0 +1,45 @@
+{
+  "id": "character:speed-jiru",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "speed-jiru",
+  "canonical_name_key": "character.speed-jiru.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.speed-jiru.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:573"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:573"
+      }
+    ],
+    "birthday": {
+      "value": "04-06"
+    },
+    "occupation": [
+      {
+        "value": [
+          "pirate"
+        ],
+        "since": "manga-chapter:573"
+      }
+    ],
+    "gender": {
+      "value": "male"
+    }
+  },
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "crew:whitebeard-pirates",
+      "qualifiers": {
+        "since": "manga-chapter:573"
+      }
+    }
+  ]
+}

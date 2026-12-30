@@ -95,6 +95,14 @@
     {
       "type": "features",
       "target": "character:pell"
+    },
+    {
+      "type": "features",
+      "target": "character:mishoin-cashible"
+    },
+    {
+      "type": "features",
+      "target": "character:hocker"
     }
   ],
   "slug_history": [

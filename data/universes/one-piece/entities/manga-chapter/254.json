@@ -82,6 +82,10 @@
     {
       "type": "features",
       "target": "character:yama"
+    },
+    {
+      "type": "features",
+      "target": "character:gode"
     }
   ],
   "slug_history": [

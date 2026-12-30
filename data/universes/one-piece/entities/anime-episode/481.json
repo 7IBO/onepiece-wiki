@@ -193,6 +193,18 @@
     {
       "type": "features",
       "target": "character:rakuyo"
+    },
+    {
+      "type": "features",
+      "target": "character:zodia"
+    },
+    {
+      "type": "features",
+      "target": "character:speed-jiru"
+    },
+    {
+      "type": "features",
+      "target": "character:namur"
     }
   ],
   "slug_history": [

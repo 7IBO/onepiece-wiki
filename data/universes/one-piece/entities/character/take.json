@@ -1,0 +1,45 @@
+{
+  "id": "character:take",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "take",
+  "canonical_name_key": "character.take.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.take.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:226"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:226"
+      }
+    ],
+    "birthday": {
+      "value": "08-21"
+    },
+    "occupation": [
+      {
+        "value": [
+          "pirate"
+        ],
+        "since": "manga-chapter:226"
+      }
+    ],
+    "gender": {
+      "value": "male"
+    }
+  },
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "crew:arlong-pirates",
+      "qualifiers": {
+        "since": "manga-chapter:226"
+      }
+    }
+  ]
+}

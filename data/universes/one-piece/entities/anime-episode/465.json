@@ -170,6 +170,18 @@
     {
       "type": "features",
       "target": "character:fossa"
+    },
+    {
+      "type": "features",
+      "target": "character:namur"
+    },
+    {
+      "type": "features",
+      "target": "character:hangan"
+    },
+    {
+      "type": "features",
+      "target": "character:reforte"
     }
   ],
   "slug_history": [

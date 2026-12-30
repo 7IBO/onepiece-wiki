@@ -1,0 +1,41 @@
+{
+  "id": "character:house",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "house",
+  "canonical_name_key": "character.house.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.house.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:1038"
+      }
+    ],
+    "status": [
+      {
+        "value": "unknown"
+      }
+    ],
+    "occupation": [
+      {
+        "value": [
+          "pirate"
+        ],
+        "since": "manga-chapter:1038"
+      }
+    ],
+    "gender": {
+      "value": "female"
+    }
+  },
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "crew:kid-pirates",
+      "qualifiers": {
+        "since": "manga-chapter:1038"
+      }
+    }
+  ]
+}

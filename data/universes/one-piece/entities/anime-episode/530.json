@@ -116,6 +116,10 @@
     {
       "type": "features",
       "target": "character:splash-and-splatter"
+    },
+    {
+      "type": "features",
+      "target": "character:junan"
     }
   ],
   "slug_history": [

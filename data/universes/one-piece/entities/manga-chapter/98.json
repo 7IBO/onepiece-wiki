@@ -103,6 +103,14 @@
     {
       "type": "features",
       "target": "character:mashikaku"
+    },
+    {
+      "type": "features",
+      "target": "character:sapi"
+    },
+    {
+      "type": "features",
+      "target": "character:yu"
     }
   ],
   "slug_history": [

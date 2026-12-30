@@ -156,6 +156,14 @@
     {
       "type": "features",
       "target": "character:turco"
+    },
+    {
+      "type": "features",
+      "target": "character:nora-gitsune"
+    },
+    {
+      "type": "features",
+      "target": "character:humphrey"
     }
   ],
   "slug_history": [

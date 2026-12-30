@@ -128,6 +128,13 @@
     {
       "type": "features",
       "target": "character:holy"
+    },
+    {
+      "type": "features",
+      "target": "character:moyle",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
     }
   ],
   "slug_history": [

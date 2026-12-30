@@ -223,6 +223,14 @@
     {
       "type": "features",
       "target": "character:kojuro"
+    },
+    {
+      "type": "features",
+      "target": "character:hawkman"
+    },
+    {
+      "type": "features",
+      "target": "character:koshi-falcon"
     }
   ],
   "slug_history": [

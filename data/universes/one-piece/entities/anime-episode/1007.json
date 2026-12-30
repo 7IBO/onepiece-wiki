@@ -168,6 +168,10 @@
     {
       "type": "features",
       "target": "character:nokokuwa-police"
+    },
+    {
+      "type": "features",
+      "target": "character:hatsume"
     }
   ],
   "slug_history": [

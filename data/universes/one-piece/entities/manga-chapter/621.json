@@ -127,6 +127,14 @@
     {
       "type": "features",
       "target": "character:pisaro"
+    },
+    {
+      "type": "features",
+      "target": "character:papaneel"
+    },
+    {
+      "type": "features",
+      "target": "character:zururin"
     }
   ],
   "slug_history": [

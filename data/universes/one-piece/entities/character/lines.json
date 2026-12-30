@@ -1,0 +1,43 @@
+{
+  "id": "character:lines",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "lines",
+  "canonical_name_key": "character.lines.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.lines.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:226"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:226"
+      }
+    ],
+    "bounty": [
+      {
+        "value": 100000,
+        "since": "manga-chapter:1133"
+      }
+    ],
+    "birthday": {
+      "value": "12-27"
+    },
+    "occupation": [
+      {
+        "value": [
+          "marine"
+        ],
+        "since": "manga-chapter:226"
+      }
+    ],
+    "gender": {
+      "value": "male"
+    }
+  },
+  "relations": []
+}

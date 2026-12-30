@@ -1,0 +1,30 @@
+{
+  "id": "character:koyama",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "koyama",
+  "canonical_name_key": "character.koyama.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.koyama.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:963"
+      }
+    ],
+    "status": [
+      {
+        "value": "unknown"
+      }
+    ]
+  },
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "organization:kouzuki-family",
+      "qualifiers": {
+        "since": "manga-chapter:963"
+      }
+    }
+  ]
+}

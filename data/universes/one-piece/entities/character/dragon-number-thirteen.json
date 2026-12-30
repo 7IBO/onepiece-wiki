@@ -1,0 +1,29 @@
+{
+  "id": "character:dragon-number-thirteen",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "dragon-number-thirteen",
+  "canonical_name_key": "character.dragon-number-thirteen.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.dragon-number-thirteen.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:1024"
+      }
+    ],
+    "status": [
+      {
+        "value": "dead",
+        "since": "manga-chapter:1024"
+      }
+    ],
+    "birthday": {
+      "value": "06-03"
+    },
+    "gender": {
+      "value": "male"
+    }
+  },
+  "relations": []
+}

@@ -222,6 +222,14 @@
     {
       "type": "features",
       "target": "character:ran"
+    },
+    {
+      "type": "features",
+      "target": "character:pansy"
+    },
+    {
+      "type": "features",
+      "target": "character:poppy"
     }
   ],
   "slug_history": [

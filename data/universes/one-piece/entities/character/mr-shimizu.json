@@ -1,0 +1,37 @@
+{
+  "id": "character:mr-shimizu",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "mr-shimizu",
+  "canonical_name_key": "character.mr-shimizu.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.mr-shimizu.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:226"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:226"
+      }
+    ],
+    "birthday": {
+      "value": "12-11"
+    },
+    "occupation": [
+      {
+        "value": [
+          "bounty_hunter"
+        ],
+        "since": "manga-chapter:226"
+      }
+    ],
+    "gender": {
+      "value": "male"
+    }
+  },
+  "relations": []
+}

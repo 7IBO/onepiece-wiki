@@ -173,6 +173,22 @@
     {
       "type": "features",
       "target": "character:sarutobi"
+    },
+    {
+      "type": "features",
+      "target": "character:dotaku"
+    },
+    {
+      "type": "features",
+      "target": "character:garudan"
+    },
+    {
+      "type": "features",
+      "target": "character:hatsume"
+    },
+    {
+      "type": "features",
+      "target": "character:yazaemon"
     }
   ],
   "slug_history": [

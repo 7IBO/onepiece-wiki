@@ -1,0 +1,26 @@
+{
+  "id": "character:marilyn",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "marilyn",
+  "canonical_name_key": "character.marilyn.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.marilyn.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:336"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:336"
+      }
+    ],
+    "gender": {
+      "value": "female"
+    }
+  },
+  "relations": []
+}

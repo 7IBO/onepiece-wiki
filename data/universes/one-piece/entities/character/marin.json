@@ -1,0 +1,37 @@
+{
+  "id": "character:marin",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "marin",
+  "canonical_name_key": "character.marin.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.marin.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:1024"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:1024"
+      }
+    ],
+    "birthday": {
+      "value": "10-17"
+    },
+    "occupation": [
+      {
+        "value": [
+          "slave"
+        ],
+        "since": "manga-chapter:1024"
+      }
+    ],
+    "gender": {
+      "value": "male"
+    }
+  },
+  "relations": []
+}

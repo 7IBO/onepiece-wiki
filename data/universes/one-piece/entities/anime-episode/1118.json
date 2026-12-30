@@ -123,6 +123,14 @@
     {
       "type": "features",
       "target": "character:morley"
+    },
+    {
+      "type": "features",
+      "target": "character:wheel"
+    },
+    {
+      "type": "features",
+      "target": "character:tritobu"
     }
   ],
   "slug_history": [

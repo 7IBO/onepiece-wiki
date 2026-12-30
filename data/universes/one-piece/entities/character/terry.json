@@ -1,0 +1,34 @@
+{
+  "id": "character:terry",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "terry",
+  "canonical_name_key": "character.terry.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.terry.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:226"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:226"
+      }
+    ],
+    "gender": {
+      "value": "male"
+    }
+  },
+  "relations": [
+    {
+      "type": "resides-in",
+      "target": "location:mock-town",
+      "qualifiers": {
+        "since": "manga-chapter:226"
+      }
+    }
+  ]
+}

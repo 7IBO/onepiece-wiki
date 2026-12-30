@@ -1,0 +1,67 @@
+{
+  "id": "character:yazaemon",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "yazaemon",
+  "canonical_name_key": "character.yazaemon.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.yazaemon.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:984"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:984"
+      }
+    ],
+    "age": [
+      {
+        "value": 24,
+        "source": "databook-card:1354"
+      }
+    ],
+    "height": [
+      {
+        "value": 180,
+        "source": "sbs:volume-97"
+      }
+    ],
+    "birthday": {
+      "value": "08-08"
+    },
+    "blood_type": {
+      "value": "S"
+    },
+    "occupation": [
+      {
+        "value": [
+          "ninja"
+        ],
+        "since": "manga-chapter:984"
+      },
+      {
+        "value": [
+          "ninja",
+          "pirate"
+        ],
+        "since": "manga-chapter:986"
+      }
+    ],
+    "gender": {
+      "value": "male"
+    }
+  },
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "crew:beasts-pirates",
+      "qualifiers": {
+        "since": "manga-chapter:986"
+      }
+    }
+  ]
+}

@@ -144,6 +144,14 @@
     {
       "type": "features",
       "target": "character:nerine"
+    },
+    {
+      "type": "features",
+      "target": "character:pansy"
+    },
+    {
+      "type": "features",
+      "target": "character:poppy"
     }
   ],
   "slug_history": [

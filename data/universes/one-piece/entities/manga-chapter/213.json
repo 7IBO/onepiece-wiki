@@ -82,6 +82,10 @@
     {
       "type": "features",
       "target": "character:matsuge"
+    },
+    {
+      "type": "features",
+      "target": "character:ho"
     }
   ],
   "slug_history": [

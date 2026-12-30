@@ -297,6 +297,10 @@
     {
       "type": "features",
       "target": "character:emet"
+    },
+    {
+      "type": "features",
+      "target": "character:oide"
     }
   ],
   "slug_history": [

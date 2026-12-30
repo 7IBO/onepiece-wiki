@@ -83,6 +83,10 @@
     {
       "type": "features",
       "target": "character:lao-g"
+    },
+    {
+      "type": "features",
+      "target": "character:hototogisu"
     }
   ],
   "slug_history": [

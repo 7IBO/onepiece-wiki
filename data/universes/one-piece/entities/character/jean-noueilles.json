@@ -1,0 +1,42 @@
+{
+  "id": "character:jean-noueilles",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "jean-noueilles",
+  "canonical_name_key": "character.jean-noueilles.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.jean-noueilles.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:1024"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:1024"
+      }
+    ],
+    "occupation": [
+      {
+        "value": [
+          "pirate"
+        ],
+        "since": "manga-chapter:1024"
+      }
+    ],
+    "gender": {
+      "value": "male"
+    }
+  },
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "crew:new-fish-man-pirates",
+      "qualifiers": {
+        "since": "manga-chapter:1024"
+      }
+    }
+  ]
+}

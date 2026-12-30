@@ -1,0 +1,26 @@
+{
+  "id": "character:oran",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "oran",
+  "canonical_name_key": "character.oran.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.oran.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:646"
+      }
+    ],
+    "status": [
+      {
+        "value": "dead",
+        "since": "manga-chapter:646"
+      }
+    ],
+    "gender": {
+      "value": "male"
+    }
+  },
+  "relations": []
+}

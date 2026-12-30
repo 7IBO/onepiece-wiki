@@ -1,0 +1,29 @@
+{
+  "id": "character:pinky",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "pinky",
+  "canonical_name_key": "character.pinky.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.pinky.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:226"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:226"
+      }
+    ],
+    "birthday": {
+      "value": "09-29"
+    },
+    "gender": {
+      "value": "male"
+    }
+  },
+  "relations": []
+}

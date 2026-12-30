@@ -124,6 +124,10 @@
     {
       "type": "features",
       "target": "character:miss-father-s-day"
+    },
+    {
+      "type": "features",
+      "target": "character:mr-love"
     }
   ],
   "slug_history": [

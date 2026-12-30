@@ -125,6 +125,10 @@
     {
       "type": "features",
       "target": "character:fukurou"
+    },
+    {
+      "type": "features",
+      "target": "character:gatherine"
     }
   ],
   "slug_history": [

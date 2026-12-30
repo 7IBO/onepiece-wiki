@@ -159,6 +159,18 @@
     {
       "type": "features",
       "target": "character:totts"
+    },
+    {
+      "type": "features",
+      "target": "character:potato"
+    },
+    {
+      "type": "features",
+      "target": "character:part"
+    },
+    {
+      "type": "features",
+      "target": "character:terry-gilteo"
     }
   ],
   "slug_history": [

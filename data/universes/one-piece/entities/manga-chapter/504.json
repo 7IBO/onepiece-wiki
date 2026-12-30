@@ -198,6 +198,10 @@
     {
       "type": "features",
       "target": "character:wire"
+    },
+    {
+      "type": "features",
+      "target": "character:sicily"
     }
   ],
   "slug_history": [

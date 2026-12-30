@@ -218,6 +218,26 @@
       "qualifiers": {
         "appearance_type": "flashback"
       }
+    },
+    {
+      "type": "features",
+      "target": "character:hareji"
+    },
+    {
+      "type": "features",
+      "target": "character:zangirimaru"
+    },
+    {
+      "type": "features",
+      "target": "character:nodoi-wakan"
+    },
+    {
+      "type": "features",
+      "target": "character:hippan-natte"
+    },
+    {
+      "type": "features",
+      "target": "character:neoki"
     }
   ],
   "slug_history": [

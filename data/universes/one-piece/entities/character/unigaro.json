@@ -1,0 +1,34 @@
+{
+  "id": "character:unigaro",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "unigaro",
+  "canonical_name_key": "character.unigaro.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.unigaro.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:646"
+      }
+    ],
+    "status": [
+      {
+        "value": "dead",
+        "since": "manga-chapter:646"
+      }
+    ],
+    "gender": {
+      "value": "male"
+    }
+  },
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "crew:thriller-bark-pirates",
+      "qualifiers": {
+        "since": "manga-chapter:646"
+      }
+    }
+  ]
+}

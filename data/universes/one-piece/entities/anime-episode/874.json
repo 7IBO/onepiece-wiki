@@ -169,6 +169,13 @@
     {
       "type": "features",
       "target": "character:wadatsumi"
+    },
+    {
+      "type": "features",
+      "target": "character:vinsmoke-sora",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
     }
   ],
   "slug_history": [

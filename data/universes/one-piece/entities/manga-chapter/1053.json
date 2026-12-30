@@ -321,6 +321,22 @@
     {
       "type": "features",
       "target": "character:kakunoshin"
+    },
+    {
+      "type": "features",
+      "target": "character:dive"
+    },
+    {
+      "type": "features",
+      "target": "character:jaguar"
+    },
+    {
+      "type": "features",
+      "target": "character:ginnosuke"
+    },
+    {
+      "type": "features",
+      "target": "character:sennorikyuru"
     }
   ],
   "slug_history": [

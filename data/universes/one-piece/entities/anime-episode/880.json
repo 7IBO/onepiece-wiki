@@ -162,6 +162,13 @@
     {
       "type": "features",
       "target": "character:hack"
+    },
+    {
+      "type": "features",
+      "target": "character:gismonda",
+      "qualifiers": {
+        "appearance_type": "imagined"
+      }
     }
   ],
   "slug_history": [

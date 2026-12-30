@@ -183,6 +183,14 @@
     {
       "type": "features",
       "target": "character:pandaman"
+    },
+    {
+      "type": "features",
+      "target": "character:yui"
+    },
+    {
+      "type": "features",
+      "target": "character:yamon"
     }
   ],
   "slug_history": [

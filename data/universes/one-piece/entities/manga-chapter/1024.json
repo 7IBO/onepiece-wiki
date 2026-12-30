@@ -124,6 +124,10 @@
     {
       "type": "features",
       "target": "character:gig"
+    },
+    {
+      "type": "features",
+      "target": "character:dive"
     }
   ],
   "slug_history": [

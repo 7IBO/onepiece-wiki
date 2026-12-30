@@ -107,6 +107,14 @@
     {
       "type": "features",
       "target": "character:kop"
+    },
+    {
+      "type": "features",
+      "target": "character:kakukaku"
+    },
+    {
+      "type": "features",
+      "target": "character:kyukyu"
     }
   ],
   "slug_history": [

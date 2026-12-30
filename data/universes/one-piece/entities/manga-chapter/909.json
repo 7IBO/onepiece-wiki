@@ -159,6 +159,22 @@
     {
       "type": "features",
       "target": "character:gama-pyonnosuke"
+    },
+    {
+      "type": "features",
+      "target": "character:toyama-tsujigiro"
+    },
+    {
+      "type": "features",
+      "target": "character:giro-chintaro"
+    },
+    {
+      "type": "features",
+      "target": "character:keith"
+    },
+    {
+      "type": "features",
+      "target": "character:oide"
     }
   ],
   "slug_history": [

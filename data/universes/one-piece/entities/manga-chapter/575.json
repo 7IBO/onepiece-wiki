@@ -142,6 +142,10 @@
     {
       "type": "features",
       "target": "character:haruta"
+    },
+    {
+      "type": "features",
+      "target": "character:zodia"
     }
   ],
   "slug_history": [

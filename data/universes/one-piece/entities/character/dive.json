@@ -1,0 +1,41 @@
+{
+  "id": "character:dive",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "dive",
+  "canonical_name_key": "character.dive.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.dive.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:1035"
+      }
+    ],
+    "status": [
+      {
+        "value": "unknown"
+      }
+    ],
+    "occupation": [
+      {
+        "value": [
+          "pirate"
+        ],
+        "since": "manga-chapter:1035"
+      }
+    ],
+    "gender": {
+      "value": "female"
+    }
+  },
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "crew:kid-pirates",
+      "qualifiers": {
+        "since": "manga-chapter:1035"
+      }
+    }
+  ]
+}

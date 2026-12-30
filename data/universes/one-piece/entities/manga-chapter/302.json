@@ -121,6 +121,20 @@
     {
       "type": "features",
       "target": "character:shandia-chief"
+    },
+    {
+      "type": "features",
+      "target": "character:koda",
+      "qualifiers": {
+        "appearance_type": "cover_story"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:kyuji",
+      "qualifiers": {
+        "appearance_type": "cover_story"
+      }
     }
   ],
   "slug_history": [

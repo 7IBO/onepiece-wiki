@@ -1,0 +1,43 @@
+{
+  "id": "character:hatsume",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "hatsume",
+  "canonical_name_key": "character.hatsume.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.hatsume.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:1024"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:1024"
+      }
+    ],
+    "occupation": [
+      {
+        "value": [
+          "pirate",
+          "samurai"
+        ],
+        "since": "manga-chapter:1024"
+      }
+    ],
+    "gender": {
+      "value": "female"
+    }
+  },
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "crew:beasts-pirates",
+      "qualifiers": {
+        "since": "manga-chapter:1024"
+      }
+    }
+  ]
+}

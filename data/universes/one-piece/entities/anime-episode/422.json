@@ -137,6 +137,10 @@
     {
       "type": "features",
       "target": "character:domino"
+    },
+    {
+      "type": "features",
+      "target": "character:pankuta-dakeyan"
     }
   ],
   "slug_history": [

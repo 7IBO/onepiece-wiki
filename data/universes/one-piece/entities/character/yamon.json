@@ -1,0 +1,30 @@
+{
+  "id": "character:yamon",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "yamon",
+  "canonical_name_key": "character.yamon.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.yamon.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:1158"
+      }
+    ],
+    "status": [
+      {
+        "value": "unknown"
+      }
+    ],
+    "occupation": [
+      {
+        "value": [
+          "pirate"
+        ],
+        "since": "manga-chapter:1158"
+      }
+    ]
+  },
+  "relations": []
+}

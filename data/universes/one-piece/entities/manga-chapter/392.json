@@ -96,6 +96,10 @@
     {
       "type": "features",
       "target": "character:roche"
+    },
+    {
+      "type": "features",
+      "target": "character:oran"
     }
   ],
   "slug_history": [

@@ -1,0 +1,43 @@
+{
+  "id": "character:fishbonen",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "fishbonen",
+  "canonical_name_key": "character.fishbonen.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.fishbonen.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:646"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:646"
+      }
+    ],
+    "occupation": [
+      {
+        "value": [
+          "marine",
+          "doctor"
+        ],
+        "since": "manga-chapter:646"
+      }
+    ],
+    "gender": {
+      "value": "male"
+    }
+  },
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "organization:marines",
+      "qualifiers": {
+        "since": "manga-chapter:646"
+      }
+    }
+  ]
+}

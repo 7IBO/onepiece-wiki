@@ -227,6 +227,14 @@
     {
       "type": "features",
       "target": "character:jujiro"
+    },
+    {
+      "type": "features",
+      "target": "character:gattenshochinosukeo"
+    },
+    {
+      "type": "features",
+      "target": "character:jugemu-jugemuko"
     }
   ],
   "slug_history": [

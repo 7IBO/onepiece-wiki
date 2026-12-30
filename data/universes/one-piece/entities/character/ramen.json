@@ -1,0 +1,34 @@
+{
+  "id": "character:ramen",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "ramen",
+  "canonical_name_key": "character.ramen.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.ramen.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:1024"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:1024"
+      }
+    ],
+    "occupation": [
+      {
+        "value": [
+          "royalty"
+        ],
+        "since": "manga-chapter:1024"
+      }
+    ],
+    "gender": {
+      "value": "male"
+    }
+  },
+  "relations": []
+}

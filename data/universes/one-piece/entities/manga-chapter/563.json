@@ -165,6 +165,14 @@
     {
       "type": "features",
       "target": "character:ramba"
+    },
+    {
+      "type": "features",
+      "target": "character:rush"
+    },
+    {
+      "type": "features",
+      "target": "character:great-michael"
     }
   ],
   "slug_history": [

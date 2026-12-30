@@ -194,6 +194,10 @@
     {
       "type": "features",
       "target": "character:mugren"
+    },
+    {
+      "type": "features",
+      "target": "character:yui"
     }
   ],
   "slug_history": [

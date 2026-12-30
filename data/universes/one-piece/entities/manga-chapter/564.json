@@ -109,6 +109,10 @@
     {
       "type": "features",
       "target": "character:emporio-ivankov"
+    },
+    {
+      "type": "features",
+      "target": "character:zucca"
     }
   ],
   "slug_history": [

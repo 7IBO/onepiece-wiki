@@ -1,0 +1,29 @@
+{
+  "id": "character:hocker",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "hocker",
+  "canonical_name_key": "character.hocker.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.hocker.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:226"
+      }
+    ],
+    "status": [
+      {
+        "value": "dead",
+        "since": "manga-chapter:226"
+      }
+    ],
+    "birthday": {
+      "value": "05-17"
+    },
+    "gender": {
+      "value": "male"
+    }
+  },
+  "relations": []
+}

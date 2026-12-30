@@ -133,6 +133,10 @@
       "qualifiers": {
         "appearance_type": "flashback"
       }
+    },
+    {
+      "type": "features",
+      "target": "character:jean-noueilles"
     }
   ],
   "slug_history": [

@@ -199,6 +199,10 @@
       "qualifiers": {
         "appearance_type": "cover_story"
       }
+    },
+    {
+      "type": "features",
+      "target": "character:joshu"
     }
   ],
   "slug_history": [

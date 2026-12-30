@@ -1,0 +1,37 @@
+{
+  "id": "character:negikuma-maria",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "negikuma-maria",
+  "canonical_name_key": "character.negikuma-maria.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.negikuma-maria.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:145"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:145"
+      }
+    ],
+    "birthday": {
+      "value": "11-14"
+    },
+    "gender": {
+      "value": "female"
+    }
+  },
+  "relations": [
+    {
+      "type": "resides-in",
+      "target": "location:bighorn",
+      "qualifiers": {
+        "since": "manga-chapter:145"
+      }
+    }
+  ]
+}

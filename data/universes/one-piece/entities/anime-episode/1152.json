@@ -285,6 +285,14 @@
     {
       "type": "features",
       "target": "character:hound"
+    },
+    {
+      "type": "features",
+      "target": "character:jean-goen"
+    },
+    {
+      "type": "features",
+      "target": "character:oide"
     }
   ],
   "slug_history": [

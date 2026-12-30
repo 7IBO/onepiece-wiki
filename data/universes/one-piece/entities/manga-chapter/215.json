@@ -133,6 +133,13 @@
       "qualifiers": {
         "appearance_type": "cover_story"
       }
+    },
+    {
+      "type": "features",
+      "target": "character:nefertari-titi",
+      "qualifiers": {
+        "appearance_type": "photograph"
+      }
     }
   ],
   "slug_history": [

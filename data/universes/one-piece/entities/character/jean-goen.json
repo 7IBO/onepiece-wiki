@@ -1,0 +1,29 @@
+{
+  "id": "character:jean-goen",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "jean-goen",
+  "canonical_name_key": "character.jean-goen.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.jean-goen.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:1024"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:1024"
+      }
+    ],
+    "birthday": {
+      "value": "09-24"
+    },
+    "gender": {
+      "value": "male"
+    }
+  },
+  "relations": []
+}

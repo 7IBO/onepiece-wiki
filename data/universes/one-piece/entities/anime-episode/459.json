@@ -155,6 +155,10 @@
     {
       "type": "features",
       "target": "character:mashikaku"
+    },
+    {
+      "type": "features",
+      "target": "character:royder"
     }
   ],
   "slug_history": [

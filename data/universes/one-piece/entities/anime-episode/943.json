@@ -170,6 +170,10 @@
     {
       "type": "features",
       "target": "character:sarutobi"
+    },
+    {
+      "type": "features",
+      "target": "character:yazaemon"
     }
   ],
   "slug_history": [

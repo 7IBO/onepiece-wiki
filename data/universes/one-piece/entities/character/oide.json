@@ -1,0 +1,26 @@
+{
+  "id": "character:oide",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "oide",
+  "canonical_name_key": "character.oide.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.oide.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:1024"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:1024"
+      }
+    ],
+    "gender": {
+      "value": "female"
+    }
+  },
+  "relations": []
+}

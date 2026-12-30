@@ -181,6 +181,10 @@
     {
       "type": "features",
       "target": "character:kojuro"
+    },
+    {
+      "type": "features",
+      "target": "character:shinosuke"
     }
   ],
   "slug_history": [

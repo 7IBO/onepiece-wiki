@@ -123,6 +123,10 @@
     {
       "type": "features",
       "target": "character:monster"
+    },
+    {
+      "type": "features",
+      "target": "character:gyoru"
     }
   ],
   "slug_history": [

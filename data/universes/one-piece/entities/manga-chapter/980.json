@@ -150,6 +150,22 @@
     {
       "type": "features",
       "target": "character:nokokuwa-police"
+    },
+    {
+      "type": "features",
+      "target": "character:jumper"
+    },
+    {
+      "type": "features",
+      "target": "character:usunoro"
+    },
+    {
+      "type": "features",
+      "target": "character:nightcrab-girl"
+    },
+    {
+      "type": "features",
+      "target": "character:redwolf"
     }
   ],
   "slug_history": [

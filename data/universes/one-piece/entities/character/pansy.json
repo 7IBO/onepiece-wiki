@@ -1,0 +1,29 @@
+{
+  "id": "character:pansy",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "pansy",
+  "canonical_name_key": "character.pansy.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.pansy.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:1024"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:1024"
+      }
+    ],
+    "birthday": {
+      "value": "07-20"
+    },
+    "gender": {
+      "value": "female"
+    }
+  },
+  "relations": []
+}

@@ -1,0 +1,42 @@
+{
+  "id": "character:ducky-bree",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "ducky-bree",
+  "canonical_name_key": "character.ducky-bree.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.ducky-bree.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:1024"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:1024"
+      }
+    ],
+    "occupation": [
+      {
+        "value": [
+          "pirate"
+        ],
+        "since": "manga-chapter:1024"
+      }
+    ],
+    "gender": {
+      "value": "male"
+    }
+  },
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "crew:spade-pirates",
+      "qualifiers": {
+        "since": "manga-chapter:1024"
+      }
+    }
+  ]
+}

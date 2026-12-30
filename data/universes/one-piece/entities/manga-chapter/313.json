@@ -94,6 +94,14 @@
     {
       "type": "features",
       "target": "character:pickles"
+    },
+    {
+      "type": "features",
+      "target": "character:george-mach"
+    },
+    {
+      "type": "features",
+      "target": "character:mountain-ricky"
     }
   ],
   "slug_history": [

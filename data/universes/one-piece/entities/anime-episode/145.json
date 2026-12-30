@@ -75,6 +75,10 @@
     {
       "type": "features",
       "target": "character:richie"
+    },
+    {
+      "type": "features",
+      "target": "character:master"
     }
   ],
   "slug_history": [

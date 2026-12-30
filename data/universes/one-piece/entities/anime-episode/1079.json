@@ -248,6 +248,22 @@
     {
       "type": "features",
       "target": "character:gig"
+    },
+    {
+      "type": "features",
+      "target": "character:ginnosuke"
+    },
+    {
+      "type": "features",
+      "target": "character:hip"
+    },
+    {
+      "type": "features",
+      "target": "character:disc-j"
+    },
+    {
+      "type": "features",
+      "target": "character:uk"
     }
   ],
   "slug_history": [

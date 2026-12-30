@@ -111,6 +111,18 @@
     {
       "type": "features",
       "target": "character:hewitt"
+    },
+    {
+      "type": "features",
+      "target": "character:okome"
+    },
+    {
+      "type": "features",
+      "target": "character:spector"
+    },
+    {
+      "type": "features",
+      "target": "character:terry"
     }
   ],
   "slug_history": [

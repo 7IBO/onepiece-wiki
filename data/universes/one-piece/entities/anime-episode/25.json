@@ -58,6 +58,10 @@
     {
       "type": "features",
       "target": "character:gin"
+    },
+    {
+      "type": "features",
+      "target": "character:ideaman"
     }
   ],
   "slug_history": [

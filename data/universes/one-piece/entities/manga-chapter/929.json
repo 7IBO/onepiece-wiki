@@ -177,6 +177,10 @@
     {
       "type": "features",
       "target": "character:yomo"
+    },
+    {
+      "type": "features",
+      "target": "character:hanji"
     }
   ],
   "slug_history": [

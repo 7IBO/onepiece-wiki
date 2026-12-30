@@ -110,6 +110,10 @@
     {
       "type": "features",
       "target": "character:komachiyo"
+    },
+    {
+      "type": "features",
+      "target": "character:rabbitman"
     }
   ],
   "slug_history": [

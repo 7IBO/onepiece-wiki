@@ -1,0 +1,29 @@
+{
+  "id": "character:poppy",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "poppy",
+  "canonical_name_key": "character.poppy.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.poppy.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:1024"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:1024"
+      }
+    ],
+    "birthday": {
+      "value": "05-17"
+    },
+    "gender": {
+      "value": "female"
+    }
+  },
+  "relations": []
+}
