@@ -67,6 +67,14 @@
         "relation_kind": "mother",
         "since": "manga-chapter:894"
       }
+    },
+    {
+      "type": "belongs-to-race",
+      "target": "race:longarm",
+      "qualifiers": {
+        "descent": "mixed",
+        "since": "manga-chapter:894"
+      }
     }
   ]
 }

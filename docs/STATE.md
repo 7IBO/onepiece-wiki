@@ -15,7 +15,14 @@ this file is the current status + the open threads.
 > consciemment, pas à les interdire. Casser + migrer le corpus d'un
 > coup est le mode normal.
 
-**Last updated**: 2026-12-30 (lieux d'origine et de résidence)
+**Last updated**: 2026-12-30 (races)
+
+## 2026-12-30 : races
+
+- Quinze races ont leur page et 198 personnages y sont reliés, chacun au
+  chapitre qui dit sa race (ADR-156). Les sang-mêlé sont marqués comme tels.
+- Les humains n'ont pas de page. Sasaki, Capote, Banshee et Ant de Bonham
+  attendent : aucun chapitre daté ne dit leur race.
 
 ## 2026-12-30 : lieux d'origine et de résidence
 
@@ -32,7 +39,6 @@ this file is the current status + the open threads.
   chapitre n'est pas écrit.
 - 29 surnoms de plus, et trois noms de code (Fujitora, Violet, Chaton). Un
   surnom qui ne vient que d'un livre attend le chapitre 1024.
-- Restent les races : aucune page de race n'existe.
 
 ## 2026-12-30 : 119 personnages absents
 

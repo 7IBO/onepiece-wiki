@@ -41,6 +41,13 @@
         "since": "manga-chapter:964",
         "role": "captain"
       }
+    },
+    {
+      "type": "belongs-to-race",
+      "target": "race:fish-man",
+      "qualifiers": {
+        "since": "manga-chapter:964"
+      }
     }
   ]
 }

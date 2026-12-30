@@ -43,6 +43,13 @@
         "relation_kind": "grandfather",
         "since": "manga-chapter:1147"
       }
+    },
+    {
+      "type": "belongs-to-race",
+      "target": "race:giant",
+      "qualifiers": {
+        "since": "manga-chapter:1147"
+      }
     }
   ]
 }

@@ -1,0 +1,16 @@
+{
+  "id": "race:longleg",
+  "type": "race",
+  "schema_version": 1,
+  "slug": "longleg",
+  "canonical_name_key": "race.longleg.name",
+  "properties": {
+    "name": [
+      {
+        "value_key": "race.longleg.name",
+        "since": "manga-chapter:501"
+      }
+    ]
+  },
+  "relations": []
+}

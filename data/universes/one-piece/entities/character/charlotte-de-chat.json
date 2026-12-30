@@ -49,6 +49,14 @@
         "relation_kind": "mother",
         "since": "manga-chapter:845"
       }
+    },
+    {
+      "type": "belongs-to-race",
+      "target": "race:fish-man",
+      "qualifiers": {
+        "descent": "mixed",
+        "since": "manga-chapter:845"
+      }
     }
   ]
 }

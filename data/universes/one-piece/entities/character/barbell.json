@@ -43,6 +43,13 @@
       "qualifiers": {
         "role": "primary_portrait"
       }
+    },
+    {
+      "type": "belongs-to-race",
+      "target": "race:fish-man",
+      "qualifiers": {
+        "since": "manga-chapter:1096"
+      }
     }
   ]
 }

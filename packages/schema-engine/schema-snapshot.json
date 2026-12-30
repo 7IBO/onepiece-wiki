@@ -2457,7 +2457,18 @@
         "race"
       ],
       "inverse_inferred": true,
-      "qualifiers": {}
+      "qualifiers": {
+        "descent": {
+          "value_type": "enum",
+          "enum_ref": "race-descents",
+          "required": false
+        },
+        "since": {
+          "value_type": "source_ref",
+          "enum_ref": null,
+          "required": false
+        }
+      }
     },
     "born-in": {
       "valid_from_types": [
@@ -4408,6 +4419,9 @@
       "tw",
       "uk",
       "us"
+    ],
+    "race-descents": [
+      "mixed"
     ],
     "reference-kinds": [
       "article",

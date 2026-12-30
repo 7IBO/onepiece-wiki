@@ -115,6 +115,13 @@
       "qualifiers": {
         "since": "manga-chapter:1024"
       }
+    },
+    {
+      "type": "belongs-to-race",
+      "target": "race:merfolk",
+      "qualifiers": {
+        "since": "manga-chapter:612"
+      }
     }
   ]
 }

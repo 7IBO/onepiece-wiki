@@ -1,0 +1,16 @@
+{
+  "id": "race:snakeneck",
+  "type": "race",
+  "schema_version": 1,
+  "slug": "snakeneck",
+  "canonical_name_key": "race.snakeneck.name",
+  "properties": {
+    "name": [
+      {
+        "value_key": "race.snakeneck.name",
+        "since": "manga-chapter:501"
+      }
+    ]
+  },
+  "relations": []
+}

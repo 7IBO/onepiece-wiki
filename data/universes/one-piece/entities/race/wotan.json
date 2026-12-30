@@ -1,0 +1,16 @@
+{
+  "id": "race:wotan",
+  "type": "race",
+  "schema_version": 1,
+  "slug": "wotan",
+  "canonical_name_key": "race.wotan.name",
+  "properties": {
+    "name": [
+      {
+        "value_key": "race.wotan.name",
+        "since": "manga-chapter:310"
+      }
+    ]
+  },
+  "relations": []
+}

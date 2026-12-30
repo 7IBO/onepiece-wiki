@@ -1,0 +1,16 @@
+{
+  "id": "race:shandia",
+  "type": "race",
+  "schema_version": 1,
+  "slug": "shandia",
+  "canonical_name_key": "race.shandia.name",
+  "properties": {
+    "name": [
+      {
+        "value_key": "race.shandia.name",
+        "since": "manga-chapter:249"
+      }
+    ]
+  },
+  "relations": []
+}

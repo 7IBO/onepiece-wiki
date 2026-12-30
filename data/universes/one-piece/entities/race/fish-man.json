@@ -1,0 +1,16 @@
+{
+  "id": "race:fish-man",
+  "type": "race",
+  "schema_version": 1,
+  "slug": "fish-man",
+  "canonical_name_key": "race.fish-man.name",
+  "properties": {
+    "name": [
+      {
+        "value_key": "race.fish-man.name",
+        "since": "manga-chapter:69"
+      }
+    ]
+  },
+  "relations": []
+}

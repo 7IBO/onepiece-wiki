@@ -745,13 +745,13 @@ vocabulary, § 5.53.)
 
 ### 4.4 Race & origin
 
-| Type              | From                | To         | Inverse           | Qualifiers   |
-| ----------------- | ------------------- | ---------- | ----------------- | ------------ |
-| `belongs-to-race` | `character`         | `race`     | `has-member-race` | -            |
-| `hybrid-of`       | `race`              | `race`     | `has-hybrid`      | -            |
-| `born-in`         | `character`         | `location` | `birthplace-of`   | -            |
-| `resides-in`      | `character`         | `location` | `home-of`         | since, until |
-| `originates-from` | `race`, `character` | `location` | `origin-of`       | since        |
+| Type              | From                | To         | Inverse           | Qualifiers     |
+| ----------------- | ------------------- | ---------- | ----------------- | -------------- |
+| `belongs-to-race` | `character`         | `race`     | `has-member-race` | descent, since |
+| `hybrid-of`       | `race`              | `race`     | `has-hybrid`      | -              |
+| `born-in`         | `character`         | `location` | `birthplace-of`   | -              |
+| `resides-in`      | `character`         | `location` | `home-of`         | since, until   |
+| `originates-from` | `race`, `character` | `location` | `origin-of`       | since          |
 
 ### 4.5 Geographic
 
@@ -1248,6 +1248,10 @@ interview · social_post · official_site · article · video · scan · fan_dat
 ### 5.65 `document-kinds` (ADR-094, one-piece)
 
 wanted_poster · vivre_card · newspaper · letter · map · photograph · flag · manuscript · other
+
+### 5.66 `race-descents` (ADR-156)
+
+`mixed`
 
 ## 6. Universal qualifiers
 

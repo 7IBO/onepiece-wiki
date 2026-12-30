@@ -50,6 +50,13 @@
         "relation_kind": "brother",
         "since": "manga-chapter:1172"
       }
+    },
+    {
+      "type": "belongs-to-race",
+      "target": "race:giant",
+      "qualifiers": {
+        "since": "manga-chapter:1134"
+      }
     }
   ]
 }

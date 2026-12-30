@@ -1,0 +1,16 @@
+{
+  "id": "race:lunarian",
+  "type": "race",
+  "schema_version": 1,
+  "slug": "lunarian",
+  "canonical_name_key": "race.lunarian.name",
+  "properties": {
+    "name": [
+      {
+        "value_key": "race.lunarian.name",
+        "since": "manga-chapter:1023"
+      }
+    ]
+  },
+  "relations": []
+}

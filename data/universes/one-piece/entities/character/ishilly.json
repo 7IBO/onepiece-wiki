@@ -25,5 +25,13 @@
       "value": "female"
     }
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "belongs-to-race",
+      "target": "race:merfolk",
+      "qualifiers": {
+        "since": "manga-chapter:610"
+      }
+    }
+  ]
 }

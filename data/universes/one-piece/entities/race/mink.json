@@ -1,0 +1,16 @@
+{
+  "id": "race:mink",
+  "type": "race",
+  "schema_version": 1,
+  "slug": "mink",
+  "canonical_name_key": "race.mink.name",
+  "properties": {
+    "name": [
+      {
+        "value_key": "race.mink.name",
+        "since": "manga-chapter:501"
+      }
+    ]
+  },
+  "relations": []
+}

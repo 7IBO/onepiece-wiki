@@ -45,6 +45,13 @@
       "qualifiers": {
         "since": "manga-chapter:1095"
       }
+    },
+    {
+      "type": "belongs-to-race",
+      "target": "race:buccaneer",
+      "qualifiers": {
+        "since": "manga-chapter:1095"
+      }
     }
   ]
 }

@@ -37,6 +37,13 @@
       "qualifiers": {
         "since": "manga-chapter:799"
       }
+    },
+    {
+      "type": "belongs-to-race",
+      "target": "race:dwarf",
+      "qualifiers": {
+        "since": "manga-chapter:731"
+      }
     }
   ]
 }

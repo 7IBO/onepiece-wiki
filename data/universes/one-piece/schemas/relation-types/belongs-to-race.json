@@ -8,7 +8,19 @@
   },
   "valid_from_types": ["character"],
   "valid_to_types": ["race"],
-  "qualifiers": [],
+  "qualifiers": [
+    {
+      "id": "descent",
+      "value_type": "enum",
+      "enum_ref": "race-descents",
+      "required": false
+    },
+    {
+      "id": "since",
+      "value_type": "source_ref",
+      "required": false
+    }
+  ],
   "allow_multiple_concurrent": true,
   "inverse_inferred": true
 }

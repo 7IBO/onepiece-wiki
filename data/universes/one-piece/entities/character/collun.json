@@ -59,6 +59,14 @@
         "relation_kind": "mother",
         "since": "manga-chapter:1139"
       }
+    },
+    {
+      "type": "belongs-to-race",
+      "target": "race:giant",
+      "qualifiers": {
+        "descent": "mixed",
+        "since": "manga-chapter:1135"
+      }
     }
   ]
 }

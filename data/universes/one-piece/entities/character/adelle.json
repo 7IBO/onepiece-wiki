@@ -36,6 +36,13 @@
       "qualifiers": {
         "role": "primary_portrait"
       }
+    },
+    {
+      "type": "belongs-to-race",
+      "target": "race:merfolk",
+      "qualifiers": {
+        "since": "manga-chapter:608"
+      }
     }
   ]
 }

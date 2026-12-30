@@ -9276,6 +9276,31 @@ gives, or the sea when that is all it gives: the four Blues and the Grand
 Line become locations of kind `sea`. `born-in` stays for a birth a chapter
 tells, and nothing uses it yet.
 
+## ADR-156: Races have their page, humans do not
+
+**Date**: 2026-12-30
+
+**Context**: the race type and `belongs-to-race` existed with no race in
+them, and the relation had no date. Many races are late reveals: Kokoro is
+a mermaid from chapter 424, Kuma a Buccaneer from 1095.
+
+**Options**:
+
+- A: Write every race of the source, humans, cyborgs and clones included.
+- B: Write the peoples a chapter or a book names, with a dated link.
+
+**Choice**: B.
+
+**Rationale**: a thousand characters are human, and saying so on each page
+tells a reader nothing. A cyborg, a zombie, a clone or a Homie is a state
+or a making, not a people; the Kuja are a nation of humans.
+
+**Consequences**: fifteen races. `belongs-to-race` takes a `since`, always
+written, and a test keeps it so. `descent: mixed` marks a character whose
+parents are not both of that race. A race told only by the look of a
+character or by a book waits for the chapter that says it. Ancient giants
+are filed under the giants until a page needs them apart.
+
 ## Template for new entries
 
 ```

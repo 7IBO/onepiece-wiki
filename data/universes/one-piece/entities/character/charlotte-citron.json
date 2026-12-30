@@ -67,6 +67,14 @@
         "relation_kind": "mother",
         "since": "manga-chapter:861"
       }
+    },
+    {
+      "type": "belongs-to-race",
+      "target": "race:longleg",
+      "qualifiers": {
+        "descent": "mixed",
+        "since": "manga-chapter:869"
+      }
     }
   ]
 }

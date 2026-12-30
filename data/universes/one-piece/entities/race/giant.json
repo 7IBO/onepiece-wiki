@@ -1,0 +1,16 @@
+{
+  "id": "race:giant",
+  "type": "race",
+  "schema_version": 1,
+  "slug": "giant",
+  "canonical_name_key": "race.giant.name",
+  "properties": {
+    "name": [
+      {
+        "value_key": "race.giant.name",
+        "since": "manga-chapter:115"
+      }
+    ]
+  },
+  "relations": []
+}

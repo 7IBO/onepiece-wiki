@@ -131,6 +131,13 @@
       "qualifiers": {
         "since": "manga-chapter:646"
       }
+    },
+    {
+      "type": "belongs-to-race",
+      "target": "race:fish-man",
+      "qualifiers": {
+        "since": "manga-chapter:528"
+      }
     }
   ]
 }

@@ -113,6 +113,13 @@
       "qualifiers": {
         "since": "manga-chapter:866"
       }
+    },
+    {
+      "type": "belongs-to-race",
+      "target": "race:giant",
+      "qualifiers": {
+        "since": "manga-chapter:866"
+      }
     }
   ]
 }

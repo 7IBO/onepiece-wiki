@@ -95,6 +95,13 @@
         "relation_kind": "half_sister",
         "since": "manga-chapter:667"
       }
+    },
+    {
+      "type": "belongs-to-race",
+      "target": "race:fish-man",
+      "qualifiers": {
+        "since": "manga-chapter:69"
+      }
     }
   ]
 }

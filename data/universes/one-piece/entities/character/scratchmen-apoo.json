@@ -107,6 +107,13 @@
       "qualifiers": {
         "since": "manga-chapter:498"
       }
+    },
+    {
+      "type": "belongs-to-race",
+      "target": "race:longarm",
+      "qualifiers": {
+        "since": "manga-chapter:498"
+      }
     }
   ]
 }
