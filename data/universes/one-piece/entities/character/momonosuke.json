@@ -42,6 +42,14 @@
         "source": "manga-chapter:701"
       }
     ],
+    "haki_types": [
+      {
+        "value": [
+          "observation"
+        ],
+        "since": "manga-chapter:1008"
+      }
+    ],
     "gender": {
       "value": "male"
     }

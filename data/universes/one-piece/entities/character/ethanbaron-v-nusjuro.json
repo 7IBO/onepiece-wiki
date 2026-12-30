@@ -35,6 +35,14 @@
       },
       {
         "value": [
+          "observation",
+          "armament"
+        ],
+        "since": "manga-chapter:1115"
+      },
+      {
+        "value": [
+          "observation",
           "armament",
           "conqueror"
         ],

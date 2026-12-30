@@ -46,14 +46,6 @@
     "blood_type": {
       "value": "F"
     },
-    "haki_types": [
-      {
-        "value": [
-          "observation"
-        ],
-        "since": "manga-chapter:805"
-      }
-    ],
     "gender": {
       "value": "male"
     }

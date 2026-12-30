@@ -83,7 +83,16 @@
       "target": "character:toko",
       "qualifiers": {
         "relation_kind": "adopted_daughter",
-        "since": "manga-chapter:942"
+        "since": "manga-chapter:1004"
+      }
+    },
+    {
+      "type": "family-of",
+      "target": "character:toko",
+      "qualifiers": {
+        "relation_kind": "daughter",
+        "since": "manga-chapter:942",
+        "until": "manga-chapter:1004"
       }
     }
   ]

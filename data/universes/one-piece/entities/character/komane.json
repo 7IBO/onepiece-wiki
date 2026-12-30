@@ -21,5 +21,14 @@
       "value": "female"
     }
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "family-of",
+      "target": "character:seki",
+      "qualifiers": {
+        "relation_kind": "father",
+        "since": "manga-chapter:1060"
+      }
+    }
+  ]
 }

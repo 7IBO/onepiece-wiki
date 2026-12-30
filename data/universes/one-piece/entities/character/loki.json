@@ -57,14 +57,16 @@
     "haki_types": [
       {
         "value": [
-          "conqueror"
+          "conqueror",
+          "advanced_conqueror"
         ],
-        "since": "manga-chapter:1151"
+        "since": "manga-chapter:1170"
       },
       {
         "value": [
           "observation",
-          "conqueror"
+          "conqueror",
+          "advanced_conqueror"
         ],
         "since": "manga-chapter:1179"
       }

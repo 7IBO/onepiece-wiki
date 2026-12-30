@@ -62,27 +62,46 @@
     "haki_types": [
       {
         "value": [
-          "armament",
-          "conqueror"
+          "armament"
         ],
         "since": "manga-chapter:923"
       },
       {
         "value": [
-          "observation",
           "armament",
           "conqueror"
         ],
-        "since": "manga-chapter:1001"
+        "since": "manga-chapter:951"
       },
       {
         "value": [
           "observation",
           "armament",
+          "advanced_armament",
+          "conqueror"
+        ],
+        "since": "manga-chapter:1009"
+      },
+      {
+        "value": [
+          "observation",
+          "armament",
+          "advanced_armament",
           "conqueror",
           "advanced_conqueror"
         ],
         "since": "manga-chapter:1010"
+      },
+      {
+        "value": [
+          "observation",
+          "advanced_observation",
+          "armament",
+          "advanced_armament",
+          "conqueror",
+          "advanced_conqueror"
+        ],
+        "since": "manga-chapter:1042"
       }
     ],
     "gender": {

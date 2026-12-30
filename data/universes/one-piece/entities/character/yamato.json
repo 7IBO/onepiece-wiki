@@ -56,6 +56,23 @@
           "conqueror"
         ],
         "since": "manga-chapter:1016"
+      },
+      {
+        "value": [
+          "armament",
+          "conqueror",
+          "advanced_conqueror"
+        ],
+        "since": "manga-chapter:1024"
+      },
+      {
+        "value": [
+          "observation",
+          "armament",
+          "conqueror",
+          "advanced_conqueror"
+        ],
+        "since": "manga-chapter:1059"
       }
     ]
   },

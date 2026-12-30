@@ -68,6 +68,7 @@
     "haki_types": [
       {
         "value": [
+          "observation",
           "armament",
           "conqueror"
         ],

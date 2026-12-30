@@ -74,6 +74,22 @@
         "relation_kind": "mother",
         "since": "manga-chapter:834"
       }
+    },
+    {
+      "type": "family-of",
+      "target": "character:pound",
+      "qualifiers": {
+        "relation_kind": "grandfather",
+        "since": "manga-chapter:884"
+      }
+    },
+    {
+      "type": "family-of",
+      "target": "character:big-mom",
+      "qualifiers": {
+        "relation_kind": "grandmother",
+        "since": "manga-chapter:834"
+      }
     }
   ]
 }

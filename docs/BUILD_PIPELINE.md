@@ -81,8 +81,8 @@ carries both. Materialized inverse rows carry:
   hidden in both directions)
 
 **Dedup invariant**: when the opposite direction is itself stored in
-the JSON (known double-stored symmetric edges, e.g. the three
-`family-of` pairs ace↔luffy / ace↔sabo / luffy↔sabo), no inverse is
+the JSON (every `family-of` pair, whose two sides name a different
+kinship, ADR-153), no inverse is
 materialized for either side: the two stored rows already cover both
 directions, and the artifact never contains two rows for the same
 (type, source, target) unless the source JSON does.

@@ -67,6 +67,14 @@
         "since": "manga-chapter:236"
       }
     ],
+    "haki_types": [
+      {
+        "value": [
+          "armament"
+        ],
+        "since": "manga-chapter:1059"
+      }
+    ],
     "gender": {
       "value": "male"
     }
@@ -121,6 +129,22 @@
       "target": "image:portrait-blackbeard",
       "qualifiers": {
         "role": "primary_portrait"
+      }
+    },
+    {
+      "type": "family-of",
+      "target": "character:rocks",
+      "qualifiers": {
+        "relation_kind": "father",
+        "since": "manga-chapter:1154"
+      }
+    },
+    {
+      "type": "family-of",
+      "target": "character:eris",
+      "qualifiers": {
+        "relation_kind": "mother",
+        "since": "manga-chapter:1161"
       }
     }
   ]

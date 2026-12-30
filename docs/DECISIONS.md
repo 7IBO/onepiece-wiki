@@ -9190,6 +9190,37 @@ income, and one switch that takes everything down.
   `unverified-external`) comes with the first images, which replace the
   three fixtures.
 
+## ADR-153: A family link is written on both sides
+
+**Date**: 2026-12-30
+
+**Context**: ADR-086 keeps one direction in the JSON and generates the
+other with the same qualifiers. A family link carries `relation_kind`,
+what the target is to the character: the generated side of « Vivi, father:
+Cobra » would call Vivi the father of Cobra.
+
+**Options**:
+
+- A: write one side, and teach the pipeline the inverse of each kinship.
+- B: write both sides, each with its own kinship.
+
+**Choice**: B. Settled on 30/12, Thibault can reopen it.
+
+**Rationale**: the inverse of a kinship depends on the gender of the
+other person (a father has a son or a daughter), which the story can
+leave open. The pipeline already generates nothing when both sides are
+stored.
+
+**Consequences**:
+
+- `check:coherence` no longer warns of a pair stored twice when the
+  relation type has a required qualifier. `family-of` is the only one
+  written this way today.
+- `child` and `sibling` join `family-relations`, for a character whose
+  gender the story leaves open (Yamato, Kikunojo).
+- A kinship believed, then corrected, is two entries: the first ends
+  (`until`) where the second starts.
+
 ## Template for new entries
 
 ```

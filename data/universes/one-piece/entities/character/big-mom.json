@@ -74,7 +74,7 @@
         "value": [
           "conqueror"
         ],
-        "since": "manga-chapter:865"
+        "since": "manga-chapter:859"
       },
       {
         "value": [
@@ -82,6 +82,24 @@
           "conqueror"
         ],
         "since": "manga-chapter:871"
+      },
+      {
+        "value": [
+          "observation",
+          "armament",
+          "conqueror"
+        ],
+        "since": "manga-chapter:1002"
+      },
+      {
+        "value": [
+          "observation",
+          "armament",
+          "advanced_armament",
+          "conqueror",
+          "advanced_conqueror"
+        ],
+        "since": "manga-chapter:1011"
       }
     ],
     "gender": {
@@ -135,6 +153,14 @@
     },
     {
       "type": "family-of",
+      "target": "character:capone-pez",
+      "qualifiers": {
+        "relation_kind": "grandson",
+        "since": "manga-chapter:834"
+      }
+    },
+    {
+      "type": "family-of",
       "target": "character:charlotte-marble",
       "qualifiers": {
         "relation_kind": "daughter",
@@ -163,6 +189,14 @@
       "qualifiers": {
         "relation_kind": "daughter",
         "since": "manga-chapter:861"
+      }
+    },
+    {
+      "type": "family-of",
+      "target": "character:charlotte-mascarpone",
+      "qualifiers": {
+        "relation_kind": "son",
+        "since": "manga-chapter:870"
       }
     },
     {
@@ -327,6 +361,14 @@
     },
     {
       "type": "family-of",
+      "target": "character:kato",
+      "qualifiers": {
+        "relation_kind": "son",
+        "since": "manga-chapter:854"
+      }
+    },
+    {
+      "type": "family-of",
       "target": "character:charlotte-opera",
       "qualifiers": {
         "relation_kind": "son",
@@ -451,6 +493,14 @@
       "qualifiers": {
         "relation_kind": "son",
         "since": "manga-chapter:894"
+      }
+    },
+    {
+      "type": "family-of",
+      "target": "character:charlotte-joscarpone",
+      "qualifiers": {
+        "relation_kind": "daughter",
+        "since": "manga-chapter:870"
       }
     },
     {

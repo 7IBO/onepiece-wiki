@@ -29,6 +29,22 @@
       "qualifiers": {
         "role": "primary_portrait"
       }
+    },
+    {
+      "type": "family-of",
+      "target": "character:koza",
+      "qualifiers": {
+        "relation_kind": "son",
+        "since": "manga-chapter:226"
+      }
+    },
+    {
+      "type": "family-of",
+      "target": "character:toto",
+      "qualifiers": {
+        "relation_kind": "spouse",
+        "since": "manga-chapter:226"
+      }
     }
   ]
 }

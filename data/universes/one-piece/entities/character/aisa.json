@@ -60,6 +60,14 @@
       "qualifiers": {
         "role": "primary_portrait"
       }
+    },
+    {
+      "type": "family-of",
+      "target": "character:isa",
+      "qualifiers": {
+        "relation_kind": "mother",
+        "since": "manga-chapter:646"
+      }
     }
   ]
 }

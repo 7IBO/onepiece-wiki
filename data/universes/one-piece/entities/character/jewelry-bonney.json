@@ -54,6 +54,14 @@
         "since": "manga-chapter:498"
       }
     ],
+    "haki_types": [
+      {
+        "value": [
+          "armament"
+        ],
+        "since": "manga-chapter:1119"
+      }
+    ],
     "gender": {
       "value": "female"
     }
@@ -88,6 +96,15 @@
       "qualifiers": {
         "relation_kind": "mother",
         "since": "manga-chapter:1098"
+      }
+    },
+    {
+      "type": "family-of",
+      "target": "character:bartholomew-kuma",
+      "qualifiers": {
+        "relation_kind": "father",
+        "since": "manga-chapter:1062",
+        "until": "manga-chapter:1098"
       }
     }
   ]

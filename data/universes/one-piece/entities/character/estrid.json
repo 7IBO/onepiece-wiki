@@ -34,6 +34,14 @@
         "relation_kind": "son",
         "since": "manga-chapter:1153"
       }
+    },
+    {
+      "type": "family-of",
+      "target": "character:harald",
+      "qualifiers": {
+        "relation_kind": "spouse",
+        "since": "manga-chapter:1153"
+      }
     }
   ]
 }

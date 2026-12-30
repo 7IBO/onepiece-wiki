@@ -113,6 +113,23 @@
         "relation_kind": "adopted_daughter",
         "since": "manga-chapter:1098"
       }
+    },
+    {
+      "type": "family-of",
+      "target": "character:jewelry-bonney",
+      "qualifiers": {
+        "relation_kind": "daughter",
+        "since": "manga-chapter:1062",
+        "until": "manga-chapter:1098"
+      }
+    },
+    {
+      "type": "family-of",
+      "target": "character:clapp",
+      "qualifiers": {
+        "relation_kind": "father",
+        "since": "manga-chapter:1095"
+      }
     }
   ]
 }

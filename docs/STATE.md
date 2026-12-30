@@ -19,14 +19,15 @@ this file is the current status + the open threads.
 
 ## 2026-12-30 : familles et Haki
 
-- 204 personnages ont leurs liens de famille, écrits dans les deux sens, avec
-  le lien de chaque côté (père d'un côté, fille de l'autre) et le chapitre qui
-  le dit. Les 76 enfants de Big Mom sont reliés à leur mère, pas entre eux.
-- `child` et `sibling` entrent dans le vocabulaire des liens de famille, pour
-  Yamato et Kikunojo, dont la page laisse le genre ouvert.
-- 95 personnages ont leur Haki. Rien avant le chapitre 597, qui l'explique :
-  plus tôt, le mot dirait ce que l'histoire garde encore.
-- Manquent, faute de page : Sora, Titi, Colon.
+- 224 personnages ont leurs liens de famille, écrits des deux côtés avec le
+  lien de chacun (ADR-153) et le chapitre qui le dit. Les enfants de Big Mom
+  sont reliés à leur mère, pas entre eux.
+- 101 personnages ont leur Haki. Rien avant le chapitre 597, qui l'explique.
+  Un Haki connu seulement d'une carte ou d'un livre n'est pas repris :
+  aucun chapitre ne le montre (Sengoku, Killer, Pedro).
+- Familles encore incomplètes : Sora et Titi n'ont pas de page, et manquent
+  des liens secondaires (Rayleigh et Shakky, Tom et Den, Jarul et Ylva) dont
+  le chapitre reste à trouver.
 
 ## 2026-12-30 : âges, tailles et métiers
 

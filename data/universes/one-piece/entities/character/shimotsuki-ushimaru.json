@@ -30,6 +30,14 @@
     "blood_type": {
       "value": "XF"
     },
+    "haki_types": [
+      {
+        "value": [
+          "armament"
+        ],
+        "since": "manga-chapter:1024"
+      }
+    ],
     "gender": {
       "value": "male"
     }

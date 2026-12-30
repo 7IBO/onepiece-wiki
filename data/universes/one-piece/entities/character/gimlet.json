@@ -22,5 +22,22 @@
       "value": "male"
     }
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "family-of",
+      "target": "character:senor-pink",
+      "qualifiers": {
+        "relation_kind": "father",
+        "since": "manga-chapter:775"
+      }
+    },
+    {
+      "type": "family-of",
+      "target": "character:russian",
+      "qualifiers": {
+        "relation_kind": "mother",
+        "since": "manga-chapter:775"
+      }
+    }
+  ]
 }

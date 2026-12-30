@@ -71,7 +71,8 @@
       {
         "value": [
           "observation",
-          "armament"
+          "armament",
+          "advanced_armament"
         ],
         "since": "manga-chapter:1088"
       }

@@ -67,10 +67,10 @@
       {
         "value": [
           "observation",
-          "armament",
-          "conqueror"
+          "advanced_observation",
+          "armament"
         ],
-        "since": "manga-chapter:868"
+        "since": "manga-chapter:882"
       },
       {
         "value": [
@@ -79,7 +79,7 @@
           "armament",
           "conqueror"
         ],
-        "since": "manga-chapter:882"
+        "since": "manga-chapter:893"
       }
     ],
     "gender": {

@@ -60,6 +60,13 @@
     "haki_types": [
       {
         "value": [
+          "observation"
+        ],
+        "since": "manga-chapter:708"
+      },
+      {
+        "value": [
+          "observation",
           "armament"
         ],
         "since": "manga-chapter:770"

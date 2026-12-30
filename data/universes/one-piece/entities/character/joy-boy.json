@@ -18,6 +18,14 @@
         "since": "manga-chapter:1115"
       }
     ],
+    "haki_types": [
+      {
+        "value": [
+          "conqueror"
+        ],
+        "since": "manga-chapter:1122"
+      }
+    ],
     "gender": {
       "value": "male"
     }

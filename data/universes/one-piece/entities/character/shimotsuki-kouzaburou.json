@@ -49,6 +49,14 @@
         "relation_kind": "son",
         "since": "manga-chapter:974"
       }
+    },
+    {
+      "type": "family-of",
+      "target": "character:kuina",
+      "qualifiers": {
+        "relation_kind": "granddaughter",
+        "since": "manga-chapter:974"
+      }
     }
   ]
 }

@@ -64,6 +64,12 @@
     "haki_types": [
       {
         "value": [
+          "conqueror"
+        ],
+        "since": "manga-chapter:715"
+      },
+      {
+        "value": [
           "armament",
           "conqueror"
         ],

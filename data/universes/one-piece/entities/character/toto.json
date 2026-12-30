@@ -40,6 +40,14 @@
         "relation_kind": "son",
         "since": "manga-chapter:163"
       }
+    },
+    {
+      "type": "family-of",
+      "target": "character:aswa",
+      "qualifiers": {
+        "relation_kind": "spouse",
+        "since": "manga-chapter:226"
+      }
     }
   ]
 }

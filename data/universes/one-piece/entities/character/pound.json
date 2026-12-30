@@ -72,6 +72,14 @@
         "relation_kind": "daughter",
         "since": "manga-chapter:884"
       }
+    },
+    {
+      "type": "family-of",
+      "target": "character:capone-pez",
+      "qualifiers": {
+        "relation_kind": "grandson",
+        "since": "manga-chapter:884"
+      }
     }
   ]
 }

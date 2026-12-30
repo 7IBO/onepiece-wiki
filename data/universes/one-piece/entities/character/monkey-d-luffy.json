@@ -129,6 +129,17 @@
           "observation",
           "advanced_observation",
           "armament",
+          "advanced_armament",
+          "conqueror"
+        ],
+        "since": "manga-chapter:955"
+      },
+      {
+        "value": [
+          "observation",
+          "advanced_observation",
+          "armament",
+          "advanced_armament",
           "conqueror",
           "advanced_conqueror"
         ],
@@ -200,6 +211,23 @@
       "qualifiers": {
         "relation_kind": "grandfather",
         "since": "manga-chapter:432"
+      }
+    },
+    {
+      "type": "family-of",
+      "target": "character:portgas-d-ace",
+      "qualifiers": {
+        "relation_kind": "brother",
+        "since": "manga-chapter:159",
+        "until": "manga-chapter:585"
+      }
+    },
+    {
+      "type": "family-of",
+      "target": "character:portgas-d-ace",
+      "qualifiers": {
+        "relation_kind": "sworn_brother",
+        "since": "manga-chapter:585"
       }
     }
   ]

@@ -90,7 +90,14 @@
         "value": [
           "armament"
         ],
-        "since": "manga-chapter:690"
+        "since": "manga-chapter:668"
+      },
+      {
+        "value": [
+          "observation",
+          "armament"
+        ],
+        "since": "manga-chapter:1043"
       }
     ],
     "gender": {

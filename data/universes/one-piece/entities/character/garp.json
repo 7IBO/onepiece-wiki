@@ -76,7 +76,9 @@
       {
         "value": [
           "armament",
-          "conqueror"
+          "advanced_armament",
+          "conqueror",
+          "advanced_conqueror"
         ],
         "since": "manga-chapter:1080"
       }

@@ -43,6 +43,22 @@
       "qualifiers": {
         "role": "primary_portrait"
       }
+    },
+    {
+      "type": "family-of",
+      "target": "character:scopper-gaban",
+      "qualifiers": {
+        "relation_kind": "father",
+        "since": "manga-chapter:1139"
+      }
+    },
+    {
+      "type": "family-of",
+      "target": "character:ripley",
+      "qualifiers": {
+        "relation_kind": "mother",
+        "since": "manga-chapter:1139"
+      }
     }
   ]
 }

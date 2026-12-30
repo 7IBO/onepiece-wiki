@@ -70,6 +70,14 @@
         "relation_kind": "father",
         "since": "manga-chapter:163"
       }
+    },
+    {
+      "type": "family-of",
+      "target": "character:aswa",
+      "qualifiers": {
+        "relation_kind": "mother",
+        "since": "manga-chapter:226"
+      }
     }
   ]
 }

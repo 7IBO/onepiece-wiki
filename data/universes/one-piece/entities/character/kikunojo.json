@@ -56,6 +56,13 @@
           "armament"
         ],
         "since": "manga-chapter:987"
+      },
+      {
+        "value": [
+          "armament",
+          "advanced_armament"
+        ],
+        "since": "manga-chapter:992"
       }
     ]
   },

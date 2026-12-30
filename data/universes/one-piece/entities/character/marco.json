@@ -87,5 +87,14 @@
       "value": "male"
     }
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "family-of",
+      "target": "character:polo-gram",
+      "qualifiers": {
+        "relation_kind": "father",
+        "since": "manga-chapter:1165"
+      }
+    }
+  ]
 }

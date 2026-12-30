@@ -108,6 +108,22 @@
       "qualifiers": {
         "role": "primary_portrait"
       }
+    },
+    {
+      "type": "family-of",
+      "target": "character:monkey-d-luffy",
+      "qualifiers": {
+        "relation_kind": "sworn_brother",
+        "since": "manga-chapter:585"
+      }
+    },
+    {
+      "type": "family-of",
+      "target": "character:portgas-d-ace",
+      "qualifiers": {
+        "relation_kind": "sworn_brother",
+        "since": "manga-chapter:585"
+      }
     }
   ]
 }
