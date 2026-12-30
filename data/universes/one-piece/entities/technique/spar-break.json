@@ -1,0 +1,33 @@
+{
+  "id": "technique:spar-break",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "spar-break",
+  "canonical_name_key": "technique.spar-break.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.spar-break.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:195"
+      },
+      {
+        "value_key": "technique.spar-break.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:195"
+      }
+    ],
+    "technique_type": {
+      "value": "devil_fruit_based"
+    }
+  },
+  "relations": [
+    {
+      "type": "enabled-by-fruit",
+      "target": "devil-fruit:supa-supa-no-mi",
+      "qualifiers": {
+        "since": "manga-chapter:195"
+      }
+    }
+  ]
+}

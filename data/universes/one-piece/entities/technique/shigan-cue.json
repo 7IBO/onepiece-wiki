@@ -1,0 +1,25 @@
+{
+  "id": "technique:shigan-cue",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "shigan-cue",
+  "canonical_name_key": "technique.shigan-cue.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.shigan-cue.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:406"
+      },
+      {
+        "value_key": "technique.shigan-cue.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:406"
+      }
+    ],
+    "technique_type": {
+      "value": "signature"
+    }
+  },
+  "relations": []
+}

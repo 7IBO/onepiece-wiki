@@ -95,6 +95,20 @@
       "qualifiers": {
         "since": "manga-chapter:1024"
       }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:havoc-sonar",
+      "qualifiers": {
+        "since": "manga-chapter:226"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:search-sonar",
+      "qualifiers": {
+        "since": "manga-chapter:226"
+      }
     }
   ]
 }

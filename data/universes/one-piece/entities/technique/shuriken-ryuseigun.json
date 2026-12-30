@@ -1,0 +1,25 @@
+{
+  "id": "technique:shuriken-ryuseigun",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "shuriken-ryuseigun",
+  "canonical_name_key": "technique.shuriken-ryuseigun.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.shuriken-ryuseigun.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:332"
+      },
+      {
+        "value_key": "technique.shuriken-ryuseigun.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:332"
+      }
+    ],
+    "technique_type": {
+      "value": "ranged"
+    }
+  },
+  "relations": []
+}

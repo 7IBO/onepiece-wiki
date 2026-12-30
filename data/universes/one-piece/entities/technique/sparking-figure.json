@@ -1,0 +1,25 @@
+{
+  "id": "technique:sparking-figure",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "sparking-figure",
+  "canonical_name_key": "technique.sparking-figure.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.sparking-figure.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:871"
+      },
+      {
+        "value_key": "technique.sparking-figure.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:871"
+      }
+    ],
+    "technique_type": {
+      "value": "signature"
+    }
+  },
+  "relations": []
+}

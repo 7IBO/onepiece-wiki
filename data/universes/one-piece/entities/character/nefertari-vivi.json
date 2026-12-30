@@ -104,6 +104,34 @@
       "qualifiers": {
         "since": "manga-chapter:113"
       }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:kujakki-slasher",
+      "qualifiers": {
+        "since": "manga-chapter:110"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:miwaku-no-memai-dance",
+      "qualifiers": {
+        "since": "manga-chapter:110"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:kujakki-string-slasher",
+      "qualifiers": {
+        "since": "manga-chapter:170"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:kujakki-string-slasher-runback",
+      "qualifiers": {
+        "since": "manga-chapter:207"
+      }
     }
   ]
 }

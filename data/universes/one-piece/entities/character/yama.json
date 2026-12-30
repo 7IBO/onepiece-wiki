@@ -60,6 +60,34 @@
       "qualifiers": {
         "since": "manga-chapter:1024"
       }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:axe-mountain",
+      "qualifiers": {
+        "since": "manga-chapter:261"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:punch-mountain",
+      "qualifiers": {
+        "since": "manga-chapter:264"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:stomach-mountain",
+      "qualifiers": {
+        "since": "manga-chapter:264"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:drop-mountain",
+      "qualifiers": {
+        "since": "manga-chapter:265"
+      }
     }
   ]
 }

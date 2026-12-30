@@ -1,0 +1,20 @@
+{
+  "id": "technique:anti-manner-kick-course",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "anti-manner-kick-course",
+  "canonical_name_key": "technique.anti-manner-kick-course.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.anti-manner-kick-course.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:175"
+      }
+    ],
+    "technique_type": {
+      "value": "hand_to_hand"
+    }
+  },
+  "relations": []
+}

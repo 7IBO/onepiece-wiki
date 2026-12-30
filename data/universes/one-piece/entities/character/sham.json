@@ -62,6 +62,27 @@
       "qualifiers": {
         "since": "manga-chapter:1024"
       }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:neko-baba",
+      "qualifiers": {
+        "since": "manga-chapter:31"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:neko-yanagi-daikoshin",
+      "qualifiers": {
+        "since": "manga-chapter:32"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:nekoze",
+      "qualifiers": {
+        "since": "manga-chapter:32"
+      }
     }
   ]
 }

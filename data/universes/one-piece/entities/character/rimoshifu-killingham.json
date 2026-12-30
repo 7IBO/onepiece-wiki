@@ -64,6 +64,27 @@
       "qualifiers": {
         "since": "manga-chapter:1189"
       }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:mma",
+      "qualifiers": {
+        "since": "manga-chapter:1142"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:minei-ka",
+      "qualifiers": {
+        "since": "manga-chapter:1146"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:nightmare-holes",
+      "qualifiers": {
+        "since": "manga-chapter:1150"
+      }
     }
   ]
 }

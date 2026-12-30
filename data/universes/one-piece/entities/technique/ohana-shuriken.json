@@ -1,0 +1,25 @@
+{
+  "id": "technique:ohana-shuriken",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "ohana-shuriken",
+  "canonical_name_key": "technique.ohana-shuriken.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.ohana-shuriken.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:308"
+      },
+      {
+        "value_key": "technique.ohana-shuriken.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:308"
+      }
+    ],
+    "technique_type": {
+      "value": "weapon_based"
+    }
+  },
+  "relations": []
+}

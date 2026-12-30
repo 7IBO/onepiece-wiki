@@ -123,6 +123,34 @@
       "qualifiers": {
         "since": "manga-chapter:1024"
       }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:henry-needle",
+      "qualifiers": {
+        "since": "manga-chapter:840"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:stealth",
+      "qualifiers": {
+        "since": "manga-chapter:840"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:black-bug",
+      "qualifiers": {
+        "since": "manga-chapter:871"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:kosoku-no-ken-henry-blazer",
+      "qualifiers": {
+        "since": "manga-chapter:898"
+      }
     }
   ]
 }

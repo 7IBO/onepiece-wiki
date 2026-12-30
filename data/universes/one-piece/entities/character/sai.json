@@ -122,6 +122,20 @@
       "qualifiers": {
         "since": "manga-chapter:1024"
       }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:bujaogen",
+      "qualifiers": {
+        "since": "manga-chapter:771"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:hasshoken-ogi-kiryu-kirikugi",
+      "qualifiers": {
+        "since": "manga-chapter:771"
+      }
     }
   ]
 }

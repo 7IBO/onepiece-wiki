@@ -1,0 +1,33 @@
+{
+  "id": "technique:ibarush",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "ibarush",
+  "canonical_name_key": "technique.ibarush.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.ibarush.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:1149"
+      },
+      {
+        "value_key": "technique.ibarush.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:1149"
+      }
+    ],
+    "technique_type": {
+      "value": "devil_fruit_based"
+    }
+  },
+  "relations": [
+    {
+      "type": "enabled-by-fruit",
+      "target": "devil-fruit:iba-iba-no-mi",
+      "qualifiers": {
+        "since": "manga-chapter:1149"
+      }
+    }
+  ]
+}

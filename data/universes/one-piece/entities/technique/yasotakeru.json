@@ -1,0 +1,25 @@
+{
+  "id": "technique:yasotakeru",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "yasotakeru",
+  "canonical_name_key": "technique.yasotakeru.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.yasotakeru.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:1140"
+      },
+      {
+        "value_key": "technique.yasotakeru.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:1140"
+      }
+    ],
+    "technique_type": {
+      "value": "signature"
+    }
+  },
+  "relations": []
+}

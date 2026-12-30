@@ -1,0 +1,28 @@
+{
+  "id": "technique:hold",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "hold",
+  "canonical_name_key": "technique.hold.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.hold.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:476"
+      }
+    ],
+    "technique_type": {
+      "value": "devil_fruit_based"
+    }
+  },
+  "relations": [
+    {
+      "type": "enabled-by-fruit",
+      "target": "devil-fruit:hana-hana-no-mi",
+      "qualifiers": {
+        "since": "manga-chapter:476"
+      }
+    }
+  ]
+}

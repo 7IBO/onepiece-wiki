@@ -126,6 +126,111 @@
       "qualifiers": {
         "since": "manga-chapter:1183"
       }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:aubade-coup-droit",
+      "qualifiers": {
+        "since": "manga-chapter:466"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:gavotte-bond-en-avant",
+      "qualifiers": {
+        "since": "manga-chapter:476"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:raikotsuken-gavotte-bond-en-avant",
+      "qualifiers": {
+        "since": "manga-chapter:476"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:nemuriuta-flanc",
+      "qualifiers": {
+        "since": "manga-chapter:493"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:swallow-bond-en-avant",
+      "qualifiers": {
+        "since": "manga-chapter:510"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:party-music",
+      "qualifiers": {
+        "since": "manga-chapter:635"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:quinte-tierce-fantasia",
+      "qualifiers": {
+        "since": "manga-chapter:635"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:kasuriuta-fubuki-giri",
+      "qualifiers": {
+        "since": "manga-chapter:646"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:ekakiuta-hitoyogiri",
+      "qualifiers": {
+        "since": "manga-chapter:722"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:soul-parade",
+      "qualifiers": {
+        "since": "manga-chapter:795"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:eisbahn",
+      "qualifiers": {
+        "since": "manga-chapter:810"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:swallow-banderole",
+      "qualifiers": {
+        "since": "manga-chapter:849"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:hanauta-sancho-tyamasi-no-yahazu-giri",
+      "qualifiers": {
+        "since": "manga-chapter:890"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:cold-soul",
+      "qualifiers": {
+        "since": "manga-chapter:1020"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:phrase-darmes-orchestra",
+      "qualifiers": {
+        "since": "manga-chapter:1021"
+      }
     }
   ]
 }

@@ -64,6 +64,34 @@
       "qualifiers": {
         "since": "manga-chapter:1189"
       }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:guren-jigoku",
+      "qualifiers": {
+        "since": "manga-chapter:1149"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:ibarrier",
+      "qualifiers": {
+        "since": "manga-chapter:1149"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:ibarush",
+      "qualifiers": {
+        "since": "manga-chapter:1149"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:iba-launcher",
+      "qualifiers": {
+        "since": "manga-chapter:1175"
+      }
     }
   ]
 }

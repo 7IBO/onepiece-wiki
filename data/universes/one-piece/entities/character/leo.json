@@ -90,6 +90,13 @@
       "qualifiers": {
         "since": "manga-chapter:710"
       }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:haute-couture-patchwork",
+      "qualifiers": {
+        "since": "manga-chapter:774"
+      }
     }
   ]
 }

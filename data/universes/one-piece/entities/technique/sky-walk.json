@@ -1,0 +1,20 @@
+{
+  "id": "technique:sky-walk",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "sky-walk",
+  "canonical_name_key": "technique.sky-walk.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.sky-walk.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:635"
+      }
+    ],
+    "technique_type": {
+      "value": "hand_to_hand"
+    }
+  },
+  "relations": []
+}

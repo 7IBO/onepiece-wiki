@@ -1,0 +1,25 @@
+{
+  "id": "technique:bagworm",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "bagworm",
+  "canonical_name_key": "technique.bagworm.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.bagworm.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:758"
+      },
+      {
+        "value_key": "technique.bagworm.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:758"
+      }
+    ],
+    "technique_type": {
+      "value": "ranged"
+    }
+  },
+  "relations": []
+}

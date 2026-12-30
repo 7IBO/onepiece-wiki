@@ -1,0 +1,33 @@
+{
+  "id": "technique:amadare-mochi",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "amadare-mochi",
+  "canonical_name_key": "technique.amadare-mochi.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.amadare-mochi.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:883"
+      },
+      {
+        "value_key": "technique.amadare-mochi.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:883"
+      }
+    ],
+    "technique_type": {
+      "value": "devil_fruit_based"
+    }
+  },
+  "relations": [
+    {
+      "type": "enabled-by-fruit",
+      "target": "devil-fruit:mochi-mochi-no-mi",
+      "qualifiers": {
+        "since": "manga-chapter:883"
+      }
+    }
+  ]
+}

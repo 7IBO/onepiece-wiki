@@ -83,6 +83,20 @@
       "qualifiers": {
         "role": "primary_portrait"
       }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:aloe",
+      "qualifiers": {
+        "since": "manga-chapter:1146"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:gavotte-bond-en-avant",
+      "qualifiers": {
+        "since": "manga-chapter:1186"
+      }
     }
   ]
 }

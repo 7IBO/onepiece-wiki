@@ -1,0 +1,25 @@
+{
+  "id": "technique:yarinami",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "yarinami",
+  "canonical_name_key": "technique.yarinami.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.yarinami.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:546"
+      },
+      {
+        "value_key": "technique.yarinami.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:546"
+      }
+    ],
+    "technique_type": {
+      "value": "hand_to_hand"
+    }
+  },
+  "relations": []
+}

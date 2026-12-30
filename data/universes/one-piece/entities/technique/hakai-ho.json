@@ -1,0 +1,25 @@
+{
+  "id": "technique:hakai-ho",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "hakai-ho",
+  "canonical_name_key": "technique.hakai-ho.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.hakai-ho.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:715"
+      },
+      {
+        "value_key": "technique.hakai-ho.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:715"
+      }
+    ],
+    "technique_type": {
+      "value": "signature"
+    }
+  },
+  "relations": []
+}

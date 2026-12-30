@@ -1,0 +1,28 @@
+{
+  "id": "technique:sickle-girl",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "sickle-girl",
+  "canonical_name_key": "technique.sickle-girl.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.sickle-girl.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:695"
+      }
+    ],
+    "technique_type": {
+      "value": "devil_fruit_based"
+    }
+  },
+  "relations": [
+    {
+      "type": "enabled-by-fruit",
+      "target": "devil-fruit:buki-buki-no-mi",
+      "qualifiers": {
+        "since": "manga-chapter:695"
+      }
+    }
+  ]
+}

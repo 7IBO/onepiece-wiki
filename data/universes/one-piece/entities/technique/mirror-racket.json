@@ -1,0 +1,28 @@
+{
+  "id": "technique:mirror-racket",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "mirror-racket",
+  "canonical_name_key": "technique.mirror-racket.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.mirror-racket.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:316"
+      }
+    ],
+    "technique_type": {
+      "value": "devil_fruit_based"
+    }
+  },
+  "relations": [
+    {
+      "type": "enabled-by-fruit",
+      "target": "devil-fruit:noro-noro-no-mi",
+      "qualifiers": {
+        "since": "manga-chapter:316"
+      }
+    }
+  ]
+}

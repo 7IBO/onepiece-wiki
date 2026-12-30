@@ -1,0 +1,20 @@
+{
+  "id": "technique:600-000-000-belly-jackpot",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "600-000-000-belly-jackpot",
+  "canonical_name_key": "technique.600-000-000-belly-jackpot.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.600-000-000-belly-jackpot.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:448"
+      }
+    ],
+    "technique_type": {
+      "value": "combo"
+    }
+  },
+  "relations": []
+}

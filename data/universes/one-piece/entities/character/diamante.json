@@ -76,6 +76,55 @@
       "qualifiers": {
         "since": "manga-chapter:1024"
       }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:corrida-glaive",
+      "qualifiers": {
+        "since": "manga-chapter:736"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:lock",
+      "qualifiers": {
+        "since": "manga-chapter:736"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:army-bandera",
+      "qualifiers": {
+        "since": "manga-chapter:768"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:vipera-glaive",
+      "qualifiers": {
+        "since": "manga-chapter:772"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:death-enjambre",
+      "qualifiers": {
+        "since": "manga-chapter:776"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:hangetsu-glaive",
+      "qualifiers": {
+        "since": "manga-chapter:776"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:hira-release",
+      "qualifiers": {
+        "since": "manga-chapter:776"
+      }
     }
   ]
 }

@@ -1,0 +1,25 @@
+{
+  "id": "technique:kanashimi-no-ao",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "kanashimi-no-ao",
+  "canonical_name_key": "technique.kanashimi-no-ao.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.kanashimi-no-ao.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:124"
+      },
+      {
+        "value_key": "technique.kanashimi-no-ao.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:124"
+      }
+    ],
+    "technique_type": {
+      "value": "support"
+    }
+  },
+  "relations": []
+}

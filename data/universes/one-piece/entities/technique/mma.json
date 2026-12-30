@@ -1,0 +1,28 @@
+{
+  "id": "technique:mma",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "mma",
+  "canonical_name_key": "technique.mma.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.mma.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:1142"
+      }
+    ],
+    "technique_type": {
+      "value": "devil_fruit_based"
+    }
+  },
+  "relations": [
+    {
+      "type": "enabled-by-fruit",
+      "target": "devil-fruit:ryu-ryu-no-mi-model-kirin",
+      "qualifiers": {
+        "since": "manga-chapter:1143"
+      }
+    }
+  ]
+}

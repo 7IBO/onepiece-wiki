@@ -1,0 +1,25 @@
+{
+  "id": "technique:kaku-zara-to",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "kaku-zara-to",
+  "canonical_name_key": "technique.kaku-zara-to.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.kaku-zara-to.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:468"
+      },
+      {
+        "value_key": "technique.kaku-zara-to.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:468"
+      }
+    ],
+    "technique_type": {
+      "value": "signature"
+    }
+  },
+  "relations": []
+}

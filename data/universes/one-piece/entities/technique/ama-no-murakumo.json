@@ -1,0 +1,33 @@
+{
+  "id": "technique:ama-no-murakumo",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "ama-no-murakumo",
+  "canonical_name_key": "technique.ama-no-murakumo.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.ama-no-murakumo.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:512"
+      },
+      {
+        "value_key": "technique.ama-no-murakumo.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:512"
+      }
+    ],
+    "technique_type": {
+      "value": "devil_fruit_based"
+    }
+  },
+  "relations": [
+    {
+      "type": "enabled-by-fruit",
+      "target": "devil-fruit:pika-pika-no-mi",
+      "qualifiers": {
+        "since": "manga-chapter:512"
+      }
+    }
+  ]
+}

@@ -76,6 +76,13 @@
       "qualifiers": {
         "since": "manga-chapter:897"
       }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:gigantromma",
+      "qualifiers": {
+        "since": "manga-chapter:1177"
+      }
     }
   ]
 }

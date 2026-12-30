@@ -33,5 +33,13 @@
       "value": "female"
     }
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "uses-technique",
+      "target": "technique:kami-no-gokago-metsubushi",
+      "qualifiers": {
+        "since": "manga-chapter:226"
+      }
+    }
+  ]
 }

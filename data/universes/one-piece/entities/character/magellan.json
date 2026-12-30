@@ -67,6 +67,48 @@
       "qualifiers": {
         "since": "manga-chapter:1024"
       }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:hydra",
+      "qualifiers": {
+        "since": "manga-chapter:531"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:chloro-ball",
+      "qualifiers": {
+        "since": "manga-chapter:534"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:venom-road",
+      "qualifiers": {
+        "since": "manga-chapter:534"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:doku-fugu",
+      "qualifiers": {
+        "since": "manga-chapter:535"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:doku-gumo",
+      "qualifiers": {
+        "since": "manga-chapter:535"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:venom-demon-jigoku-no-shinpan",
+      "qualifiers": {
+        "since": "manga-chapter:547"
+      }
     }
   ]
 }

@@ -159,6 +159,41 @@
       "qualifiers": {
         "since": "manga-chapter:77"
       }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:shiawase-punch",
+      "qualifiers": {
+        "since": "manga-chapter:213"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:grow-up",
+      "qualifiers": {
+        "since": "manga-chapter:822"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:zeus-breeze-tempo",
+      "qualifiers": {
+        "since": "manga-chapter:875"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:mirai-kick",
+      "qualifiers": {
+        "since": "manga-chapter:1065"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:thunder-shark-tempo",
+      "qualifiers": {
+        "since": "manga-chapter:1146"
+      }
     }
   ]
 }

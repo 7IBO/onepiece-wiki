@@ -1,0 +1,25 @@
+{
+  "id": "technique:aramitama",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "aramitama",
+  "canonical_name_key": "technique.aramitama.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.aramitama.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:1156"
+      },
+      {
+        "value_key": "technique.aramitama.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:1156"
+      }
+    ],
+    "technique_type": {
+      "value": "signature"
+    }
+  },
+  "relations": []
+}

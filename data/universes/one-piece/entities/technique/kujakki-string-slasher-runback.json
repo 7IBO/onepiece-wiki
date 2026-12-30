@@ -1,0 +1,25 @@
+{
+  "id": "technique:kujakki-string-slasher-runback",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "kujakki-string-slasher-runback",
+  "canonical_name_key": "technique.kujakki-string-slasher-runback.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.kujakki-string-slasher-runback.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:207"
+      },
+      {
+        "value_key": "technique.kujakki-string-slasher-runback.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:207"
+      }
+    ],
+    "technique_type": {
+      "value": "weapon_based"
+    }
+  },
+  "relations": []
+}

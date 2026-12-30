@@ -1,0 +1,25 @@
+{
+  "id": "technique:nekomimi-punch",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "nekomimi-punch",
+  "canonical_name_key": "technique.nekomimi-punch.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.nekomimi-punch.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:755"
+      },
+      {
+        "value_key": "technique.nekomimi-punch.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:755"
+      }
+    ],
+    "technique_type": {
+      "value": "signature"
+    }
+  },
+  "relations": []
+}

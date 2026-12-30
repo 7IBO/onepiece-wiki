@@ -1,0 +1,25 @@
+{
+  "id": "technique:shiawase-punch",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "shiawase-punch",
+  "canonical_name_key": "technique.shiawase-punch.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.shiawase-punch.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:213"
+      },
+      {
+        "value_key": "technique.shiawase-punch.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:213"
+      }
+    ],
+    "technique_type": {
+      "value": "signature"
+    }
+  },
+  "relations": []
+}

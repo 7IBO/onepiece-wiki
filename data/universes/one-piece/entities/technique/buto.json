@@ -1,0 +1,25 @@
+{
+  "id": "technique:buto",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "buto",
+  "canonical_name_key": "technique.buto.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.buto.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:708"
+      },
+      {
+        "value_key": "technique.buto.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:708"
+      }
+    ],
+    "technique_type": {
+      "value": "hand_to_hand"
+    }
+  },
+  "relations": []
+}

@@ -1,0 +1,20 @@
+{
+  "id": "technique:super-strong-dexter",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "super-strong-dexter",
+  "canonical_name_key": "technique.super-strong-dexter.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.super-strong-dexter.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:1176"
+      }
+    ],
+    "technique_type": {
+      "value": "weapon_based"
+    }
+  },
+  "relations": []
+}

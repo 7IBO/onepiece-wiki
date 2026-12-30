@@ -1,0 +1,20 @@
+{
+  "id": "technique:digestion-punch",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "digestion-punch",
+  "canonical_name_key": "technique.digestion-punch.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.digestion-punch.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:1065"
+      }
+    ],
+    "technique_type": {
+      "value": "signature"
+    }
+  },
+  "relations": []
+}

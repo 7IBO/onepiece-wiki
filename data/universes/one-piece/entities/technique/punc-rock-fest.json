@@ -1,0 +1,28 @@
+{
+  "id": "technique:punc-rock-fest",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "punc-rock-fest",
+  "canonical_name_key": "technique.punc-rock-fest.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.punc-rock-fest.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:772"
+      }
+    ],
+    "technique_type": {
+      "value": "devil_fruit_based"
+    }
+  },
+  "relations": [
+    {
+      "type": "enabled-by-fruit",
+      "target": "devil-fruit:pamu-pamu-no-mi",
+      "qualifiers": {
+        "since": "manga-chapter:772"
+      }
+    }
+  ]
+}

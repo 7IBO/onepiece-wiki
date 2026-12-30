@@ -1,0 +1,25 @@
+{
+  "id": "technique:gomu-gomu-no-heavy-stamp",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "gomu-gomu-no-heavy-stamp",
+  "canonical_name_key": "technique.gomu-gomu-no-heavy-stamp.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.gomu-gomu-no-heavy-stamp.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:949"
+      },
+      {
+        "value_key": "technique.gomu-gomu-no-heavy-stamp.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:949"
+      }
+    ],
+    "technique_type": {
+      "value": "combo"
+    }
+  },
+  "relations": []
+}

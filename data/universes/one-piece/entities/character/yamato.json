@@ -112,6 +112,55 @@
       "qualifiers": {
         "since": "manga-chapter:985"
       }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:raimei-hakke",
+      "qualifiers": {
+        "since": "manga-chapter:984"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:narikabura",
+      "qualifiers": {
+        "since": "manga-chapter:996"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:namuji-hyoga",
+      "qualifiers": {
+        "since": "manga-chapter:1020"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:himorogiri",
+      "qualifiers": {
+        "since": "manga-chapter:1025"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:kagamiyama",
+      "qualifiers": {
+        "since": "manga-chapter:1025"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:shinsoku-hakujaku",
+      "qualifiers": {
+        "since": "manga-chapter:1025"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:mahoroba",
+      "qualifiers": {
+        "since": "manga-chapter:1038"
+      }
     }
   ]
 }

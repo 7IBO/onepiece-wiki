@@ -1,0 +1,25 @@
+{
+  "id": "technique:1-0-cola-ho-coup-de-boo",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "1-0-cola-ho-coup-de-boo",
+  "canonical_name_key": "technique.1-0-cola-ho-coup-de-boo.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.1-0-cola-ho-coup-de-boo.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:405"
+      },
+      {
+        "value_key": "technique.1-0-cola-ho-coup-de-boo.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:405"
+      }
+    ],
+    "technique_type": {
+      "value": "weapon_based"
+    }
+  },
+  "relations": []
+}

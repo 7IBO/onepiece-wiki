@@ -122,6 +122,13 @@
       "qualifiers": {
         "since": "manga-chapter:612"
       }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:ultramarine",
+      "qualifiers": {
+        "since": "manga-chapter:619"
+      }
     }
   ]
 }

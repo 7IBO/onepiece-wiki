@@ -1,0 +1,25 @@
+{
+  "id": "technique:dozo-okamai-knuckle",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "dozo-okamai-knuckle",
+  "canonical_name_key": "technique.dozo-okamai-knuckle.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.dozo-okamai-knuckle.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:187"
+      },
+      {
+        "value_key": "technique.dozo-okamai-knuckle.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:187"
+      }
+    ],
+    "technique_type": {
+      "value": "hand_to_hand"
+    }
+  },
+  "relations": []
+}

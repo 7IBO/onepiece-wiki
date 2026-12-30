@@ -1,0 +1,33 @@
+{
+  "id": "technique:ice-age",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "ice-age",
+  "canonical_name_key": "technique.ice-age.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.ice-age.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:319"
+      },
+      {
+        "value_key": "technique.ice-age.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:319"
+      }
+    ],
+    "technique_type": {
+      "value": "devil_fruit_based"
+    }
+  },
+  "relations": [
+    {
+      "type": "enabled-by-fruit",
+      "target": "devil-fruit:hie-hie-no-mi",
+      "qualifiers": {
+        "since": "manga-chapter:319"
+      }
+    }
+  ]
+}

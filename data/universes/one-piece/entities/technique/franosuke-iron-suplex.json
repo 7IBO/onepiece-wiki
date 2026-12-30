@@ -1,0 +1,20 @@
+{
+  "id": "technique:franosuke-iron-suplex",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "franosuke-iron-suplex",
+  "canonical_name_key": "technique.franosuke-iron-suplex.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.franosuke-iron-suplex.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:927"
+      }
+    ],
+    "technique_type": {
+      "value": "weapon_based"
+    }
+  },
+  "relations": []
+}

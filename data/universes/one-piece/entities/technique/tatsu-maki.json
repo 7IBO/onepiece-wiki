@@ -1,0 +1,25 @@
+{
+  "id": "technique:tatsu-maki",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "tatsu-maki",
+  "canonical_name_key": "technique.tatsu-maki.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.tatsu-maki.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:85"
+      },
+      {
+        "value_key": "technique.tatsu-maki.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:85"
+      }
+    ],
+    "technique_type": {
+      "value": "swordsmanship"
+    }
+  },
+  "relations": []
+}

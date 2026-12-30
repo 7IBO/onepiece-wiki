@@ -1,0 +1,33 @@
+{
+  "id": "technique:hoo-in",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "hoo-in",
+  "canonical_name_key": "technique.hoo-in.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.hoo-in.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:981"
+      },
+      {
+        "value_key": "technique.hoo-in.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:981"
+      }
+    ],
+    "technique_type": {
+      "value": "devil_fruit_based"
+    }
+  },
+  "relations": [
+    {
+      "type": "enabled-by-fruit",
+      "target": "devil-fruit:tori-tori-no-mi-model-phoenix",
+      "qualifiers": {
+        "since": "manga-chapter:1024"
+      }
+    }
+  ]
+}

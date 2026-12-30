@@ -99,6 +99,13 @@
       "qualifiers": {
         "since": "manga-chapter:858"
       }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:veranderung-gourmet",
+      "qualifiers": {
+        "since": "manga-chapter:872"
+      }
     }
   ]
 }

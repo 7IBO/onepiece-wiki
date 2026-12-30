@@ -1,0 +1,33 @@
+{
+  "id": "technique:scope",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "scope",
+  "canonical_name_key": "technique.scope.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.scope.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:149"
+      },
+      {
+        "value_key": "technique.scope.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:149"
+      }
+    ],
+    "technique_type": {
+      "value": "devil_fruit_based"
+    }
+  },
+  "relations": [
+    {
+      "type": "enabled-by-fruit",
+      "target": "devil-fruit:hito-hito-no-mi",
+      "qualifiers": {
+        "since": "manga-chapter:149"
+      }
+    }
+  ]
+}

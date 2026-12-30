@@ -1,0 +1,25 @@
+{
+  "id": "technique:oiran-knuckle",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "oiran-knuckle",
+  "canonical_name_key": "technique.oiran-knuckle.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.oiran-knuckle.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:1021"
+      },
+      {
+        "value_key": "technique.oiran-knuckle.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:1021"
+      }
+    ],
+    "technique_type": {
+      "value": "signature"
+    }
+  },
+  "relations": []
+}

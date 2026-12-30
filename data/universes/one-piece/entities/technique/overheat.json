@@ -1,0 +1,33 @@
+{
+  "id": "technique:overheat",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "overheat",
+  "canonical_name_key": "technique.overheat.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.overheat.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:724"
+      },
+      {
+        "value_key": "technique.overheat.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:724"
+      }
+    ],
+    "technique_type": {
+      "value": "devil_fruit_based"
+    }
+  },
+  "relations": [
+    {
+      "type": "enabled-by-fruit",
+      "target": "devil-fruit:ito-ito-no-mi",
+      "qualifiers": {
+        "since": "manga-chapter:724"
+      }
+    }
+  ]
+}

@@ -145,6 +145,27 @@
         "descent": "mixed",
         "since": "manga-chapter:1095"
       }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:pad-ho",
+      "qualifiers": {
+        "since": "manga-chapter:483"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:tsuppari-pad-ho",
+      "qualifiers": {
+        "since": "manga-chapter:484"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:ursus-shock",
+      "qualifiers": {
+        "since": "manga-chapter:484"
+      }
     }
   ]
 }

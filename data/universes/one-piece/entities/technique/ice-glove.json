@@ -1,0 +1,33 @@
+{
+  "id": "technique:ice-glove",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "ice-glove",
+  "canonical_name_key": "technique.ice-glove.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.ice-glove.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:1087"
+      },
+      {
+        "value_key": "technique.ice-glove.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:1087"
+      }
+    ],
+    "technique_type": {
+      "value": "devil_fruit_based"
+    }
+  },
+  "relations": [
+    {
+      "type": "enabled-by-fruit",
+      "target": "devil-fruit:hie-hie-no-mi",
+      "qualifiers": {
+        "since": "manga-chapter:1087"
+      }
+    }
+  ]
+}

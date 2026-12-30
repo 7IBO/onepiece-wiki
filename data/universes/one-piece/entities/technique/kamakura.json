@@ -1,0 +1,33 @@
+{
+  "id": "technique:kamakura",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "kamakura",
+  "canonical_name_key": "technique.kamakura.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.kamakura.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:681"
+      },
+      {
+        "value_key": "technique.kamakura.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:681"
+      }
+    ],
+    "technique_type": {
+      "value": "devil_fruit_based"
+    }
+  },
+  "relations": [
+    {
+      "type": "enabled-by-fruit",
+      "target": "devil-fruit:yuki-yuki-no-mi",
+      "qualifiers": {
+        "since": "manga-chapter:685"
+      }
+    }
+  ]
+}

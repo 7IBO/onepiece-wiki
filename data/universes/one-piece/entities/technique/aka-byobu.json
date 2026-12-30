@@ -1,0 +1,25 @@
+{
+  "id": "technique:aka-byobu",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "aka-byobu",
+  "canonical_name_key": "technique.aka-byobu.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.aka-byobu.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:992"
+      },
+      {
+        "value_key": "technique.aka-byobu.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:992"
+      }
+    ],
+    "technique_type": {
+      "value": "hand_to_hand"
+    }
+  },
+  "relations": []
+}

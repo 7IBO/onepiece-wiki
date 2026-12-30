@@ -1,0 +1,28 @@
+{
+  "id": "technique:kicky-bomb",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "kicky-bomb",
+  "canonical_name_key": "technique.kicky-bomb.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.kicky-bomb.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:120"
+      }
+    ],
+    "technique_type": {
+      "value": "devil_fruit_based"
+    }
+  },
+  "relations": [
+    {
+      "type": "enabled-by-fruit",
+      "target": "devil-fruit:bomu-bomu-no-mi",
+      "qualifiers": {
+        "since": "manga-chapter:120"
+      }
+    }
+  ]
+}

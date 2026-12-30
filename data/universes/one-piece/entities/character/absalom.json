@@ -96,6 +96,34 @@
       "qualifiers": {
         "since": "manga-chapter:1024"
       }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:shisha-no-te",
+      "qualifiers": {
+        "since": "manga-chapter:463"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:skating",
+      "qualifiers": {
+        "since": "manga-chapter:463"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:kaijin-no-ashi",
+      "qualifiers": {
+        "since": "manga-chapter:464"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:kaijin-no-te",
+      "qualifiers": {
+        "since": "manga-chapter:464"
+      }
     }
   ]
 }

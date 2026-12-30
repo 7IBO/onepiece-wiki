@@ -109,6 +109,62 @@
       "qualifiers": {
         "since": "manga-chapter:834"
       }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:candy-man",
+      "qualifiers": {
+        "since": "manga-chapter:834"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:candy-escalator",
+      "qualifiers": {
+        "since": "manga-chapter:860"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:candy-wall",
+      "qualifiers": {
+        "since": "manga-chapter:869"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:candy-maiden",
+      "qualifiers": {
+        "since": "manga-chapter:877"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:candy-wave",
+      "qualifiers": {
+        "since": "manga-chapter:877"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:candy-armor",
+      "qualifiers": {
+        "since": "manga-chapter:878"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:ame-umiushi",
+      "qualifiers": {
+        "since": "manga-chapter:879"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:candy-shower",
+      "qualifiers": {
+        "since": "manga-chapter:1015"
+      }
     }
   ]
 }

@@ -1,0 +1,33 @@
+{
+  "id": "technique:barjan",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "barjan",
+  "canonical_name_key": "technique.barjan.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.barjan.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:177"
+      },
+      {
+        "value_key": "technique.barjan.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:177"
+      }
+    ],
+    "technique_type": {
+      "value": "devil_fruit_based"
+    }
+  },
+  "relations": [
+    {
+      "type": "enabled-by-fruit",
+      "target": "devil-fruit:suna-suna-no-mi",
+      "qualifiers": {
+        "since": "manga-chapter:177"
+      }
+    }
+  ]
+}

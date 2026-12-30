@@ -50,6 +50,13 @@
       "qualifiers": {
         "since": "manga-chapter:805"
       }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:mo-golova",
+      "qualifiers": {
+        "since": "manga-chapter:805"
+      }
     }
   ]
 }

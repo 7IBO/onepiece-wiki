@@ -115,6 +115,41 @@
       "qualifiers": {
         "since": "manga-chapter:1024"
       }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:white-blow",
+      "qualifiers": {
+        "since": "manga-chapter:100"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:white-out",
+      "qualifiers": {
+        "since": "manga-chapter:100"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:white-snake",
+      "qualifiers": {
+        "since": "manga-chapter:158"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:white-vine",
+      "qualifiers": {
+        "since": "manga-chapter:168"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:white-launcher",
+      "qualifiers": {
+        "since": "manga-chapter:559"
+      }
     }
   ]
 }

@@ -80,6 +80,48 @@
       "qualifiers": {
         "since": "manga-chapter:1024"
       }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:negative-hollow",
+      "qualifiers": {
+        "since": "manga-chapter:455"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:ghost-rap",
+      "qualifiers": {
+        "since": "manga-chapter:465"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:mini-hollow",
+      "qualifiers": {
+        "since": "manga-chapter:465"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:kamikaze-rap",
+      "qualifiers": {
+        "since": "manga-chapter:466"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:negative-hollows",
+      "qualifiers": {
+        "since": "manga-chapter:466"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:toku-hollow",
+      "qualifiers": {
+        "since": "manga-chapter:466"
+      }
     }
   ]
 }

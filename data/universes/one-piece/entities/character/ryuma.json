@@ -50,6 +50,27 @@
         "since": "manga-chapter:455",
         "until": "manga-chapter:483"
       }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:hanauta-sancho-yahazu-giri",
+      "qualifiers": {
+        "since": "manga-chapter:450"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:polka-remise",
+      "qualifiers": {
+        "since": "manga-chapter:467"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:prelude-au-fer",
+      "qualifiers": {
+        "since": "manga-chapter:467"
+      }
     }
   ]
 }

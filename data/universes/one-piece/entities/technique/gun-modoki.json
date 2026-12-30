@@ -1,0 +1,25 @@
+{
+  "id": "technique:gun-modoki",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "gun-modoki",
+  "canonical_name_key": "technique.gun-modoki.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.gun-modoki.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:966"
+      },
+      {
+        "value_key": "technique.gun-modoki.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:966"
+      }
+    ],
+    "technique_type": {
+      "value": "swordsmanship"
+    }
+  },
+  "relations": []
+}

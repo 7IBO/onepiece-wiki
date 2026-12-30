@@ -1,0 +1,20 @@
+{
+  "id": "technique:pistol-high-heel",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "pistol-high-heel",
+  "canonical_name_key": "technique.pistol-high-heel.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.pistol-high-heel.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:747"
+      }
+    ],
+    "technique_type": {
+      "value": "signature"
+    }
+  },
+  "relations": []
+}

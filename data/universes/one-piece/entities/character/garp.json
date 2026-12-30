@@ -124,6 +124,55 @@
       "qualifiers": {
         "since": "manga-chapter:1024"
       }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:genkotsu-meteor",
+      "qualifiers": {
+        "since": "manga-chapter:438"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:genkotsu-ryuseigun",
+      "qualifiers": {
+        "since": "manga-chapter:438"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:galaxy-impact",
+      "qualifiers": {
+        "since": "manga-chapter:1080"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:blue-hole",
+      "qualifiers": {
+        "since": "manga-chapter:1081"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:kaizoku-hinotama",
+      "qualifiers": {
+        "since": "manga-chapter:1087"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:galaxy-divide",
+      "qualifiers": {
+        "since": "manga-chapter:1088"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:infinitum-explosion",
+      "qualifiers": {
+        "since": "manga-chapter:1165"
+      }
     }
   ]
 }

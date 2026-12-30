@@ -108,6 +108,34 @@
       "qualifiers": {
         "since": "manga-chapter:1024"
       }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:gagan",
+      "qualifiers": {
+        "since": "manga-chapter:1017"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:hagan",
+      "qualifiers": {
+        "since": "manga-chapter:1017"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:shigan-madara",
+      "qualifiers": {
+        "since": "manga-chapter:1018"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:tekkai-kibasen",
+      "qualifiers": {
+        "since": "manga-chapter:1018"
+      }
     }
   ]
 }

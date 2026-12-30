@@ -1,0 +1,28 @@
+{
+  "id": "technique:reflection",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "reflection",
+  "canonical_name_key": "technique.reflection.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.reflection.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:835"
+      }
+    ],
+    "technique_type": {
+      "value": "devil_fruit_based"
+    }
+  },
+  "relations": [
+    {
+      "type": "enabled-by-fruit",
+      "target": "devil-fruit:mira-mira-no-mi",
+      "qualifiers": {
+        "since": "manga-chapter:835"
+      }
+    }
+  ]
+}

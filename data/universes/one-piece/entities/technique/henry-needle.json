@@ -1,0 +1,25 @@
+{
+  "id": "technique:henry-needle",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "henry-needle",
+  "canonical_name_key": "technique.henry-needle.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.henry-needle.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:840"
+      },
+      {
+        "value_key": "technique.henry-needle.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:840"
+      }
+    ],
+    "technique_type": {
+      "value": "signature"
+    }
+  },
+  "relations": []
+}

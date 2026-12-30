@@ -51,6 +51,13 @@
       "qualifiers": {
         "role": "primary_portrait"
       }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:ore-no-kobushi-in-gorilla-punch",
+      "qualifiers": {
+        "since": "manga-chapter:993"
+      }
     }
   ]
 }

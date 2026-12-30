@@ -1,0 +1,28 @@
+{
+  "id": "technique:ice-ball",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "ice-ball",
+  "canonical_name_key": "technique.ice-ball.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.ice-ball.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:567"
+      }
+    ],
+    "technique_type": {
+      "value": "devil_fruit_based"
+    }
+  },
+  "relations": [
+    {
+      "type": "enabled-by-fruit",
+      "target": "devil-fruit:hie-hie-no-mi",
+      "qualifiers": {
+        "since": "manga-chapter:567"
+      }
+    }
+  ]
+}

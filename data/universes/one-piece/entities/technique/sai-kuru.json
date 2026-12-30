@@ -1,0 +1,25 @@
+{
+  "id": "technique:sai-kuru",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "sai-kuru",
+  "canonical_name_key": "technique.sai-kuru.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.sai-kuru.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:325"
+      },
+      {
+        "value_key": "technique.sai-kuru.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:325"
+      }
+    ],
+    "technique_type": {
+      "value": "swordsmanship"
+    }
+  },
+  "relations": []
+}

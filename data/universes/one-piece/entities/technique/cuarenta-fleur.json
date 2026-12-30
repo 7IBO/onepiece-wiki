@@ -1,0 +1,33 @@
+{
+  "id": "technique:cuarenta-fleur",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "cuarenta-fleur",
+  "canonical_name_key": "technique.cuarenta-fleur.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.cuarenta-fleur.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:682"
+      },
+      {
+        "value_key": "technique.cuarenta-fleur.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:682"
+      }
+    ],
+    "technique_type": {
+      "value": "devil_fruit_based"
+    }
+  },
+  "relations": [
+    {
+      "type": "enabled-by-fruit",
+      "target": "devil-fruit:hana-hana-no-mi",
+      "qualifiers": {
+        "since": "manga-chapter:682"
+      }
+    }
+  ]
+}

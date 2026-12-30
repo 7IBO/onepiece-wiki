@@ -1,0 +1,28 @@
+{
+  "id": "technique:negative-hollow",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "negative-hollow",
+  "canonical_name_key": "technique.negative-hollow.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.negative-hollow.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:455"
+      }
+    ],
+    "technique_type": {
+      "value": "devil_fruit_based"
+    }
+  },
+  "relations": [
+    {
+      "type": "enabled-by-fruit",
+      "target": "devil-fruit:horo-horo-no-mi",
+      "qualifiers": {
+        "since": "manga-chapter:461"
+      }
+    }
+  ]
+}

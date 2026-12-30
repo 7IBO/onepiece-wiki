@@ -1,0 +1,28 @@
+{
+  "id": "technique:beetle-upper",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "beetle-upper",
+  "canonical_name_key": "technique.beetle-upper.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.beetle-upper.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:774"
+      }
+    ],
+    "technique_type": {
+      "value": "devil_fruit_based"
+    }
+  },
+  "relations": [
+    {
+      "type": "enabled-by-fruit",
+      "target": "devil-fruit:mushi-mushi-no-mi-model-kabutomushi",
+      "qualifiers": {
+        "since": "manga-chapter:774"
+      }
+    }
+  ]
+}

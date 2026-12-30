@@ -1,0 +1,25 @@
+{
+  "id": "technique:kaen-boshi",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "kaen-boshi",
+  "canonical_name_key": "technique.kaen-boshi.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.kaen-boshi.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:83"
+      },
+      {
+        "value_key": "technique.kaen-boshi.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:83"
+      }
+    ],
+    "technique_type": {
+      "value": "ranged"
+    }
+  },
+  "relations": []
+}

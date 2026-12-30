@@ -92,6 +92,34 @@
       "qualifiers": {
         "since": "manga-chapter:1024"
       }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:nekomimi-punch",
+      "qualifiers": {
+        "since": "manga-chapter:755"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:omutsu-bakudan",
+      "qualifiers": {
+        "since": "manga-chapter:755"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:nyannyan-suplex",
+      "qualifiers": {
+        "since": "manga-chapter:775"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:nyannyan-suplex-baby-buster",
+      "qualifiers": {
+        "since": "manga-chapter:775"
+      }
     }
   ]
 }

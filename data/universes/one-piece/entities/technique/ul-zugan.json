@@ -1,0 +1,28 @@
+{
+  "id": "technique:ul-zugan",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "ul-zugan",
+  "canonical_name_key": "technique.ul-zugan.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.ul-zugan.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:983"
+      }
+    ],
+    "technique_type": {
+      "value": "signature"
+    }
+  },
+  "relations": [
+    {
+      "type": "enabled-by-fruit",
+      "target": "devil-fruit:ryu-ryu-no-mi-model-pachycephalosaurus",
+      "qualifiers": {
+        "since": "manga-chapter:983"
+      }
+    }
+  ]
+}

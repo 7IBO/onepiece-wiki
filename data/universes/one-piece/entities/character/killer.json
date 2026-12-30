@@ -89,6 +89,27 @@
       "qualifiers": {
         "role": "primary_portrait"
       }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:zanshu-claw",
+      "qualifiers": {
+        "since": "manga-chapter:1001"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:kamaa-sonic",
+      "qualifiers": {
+        "since": "manga-chapter:1002"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:jin-sonic",
+      "qualifiers": {
+        "since": "manga-chapter:1029"
+      }
     }
   ]
 }

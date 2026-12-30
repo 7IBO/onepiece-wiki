@@ -83,6 +83,62 @@
       "qualifiers": {
         "since": "manga-chapter:1024"
       }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:haru-gin-jo",
+      "qualifiers": {
+        "since": "manga-chapter:403"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:kami-shibari",
+      "qualifiers": {
+        "since": "manga-chapter:403"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:shigan-cue",
+      "qualifiers": {
+        "since": "manga-chapter:406"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:shishi-kebab",
+      "qualifiers": {
+        "since": "manga-chapter:406"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:shishi-shigan",
+      "qualifiers": {
+        "since": "manga-chapter:406"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:shoka-kyushu",
+      "qualifiers": {
+        "since": "manga-chapter:406"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:rankyaku-renge",
+      "qualifiers": {
+        "since": "manga-chapter:407"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:yana-gin-jo",
+      "qualifiers": {
+        "since": "manga-chapter:407"
+      }
     }
   ]
 }

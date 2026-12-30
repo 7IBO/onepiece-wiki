@@ -140,6 +140,27 @@
       "qualifiers": {
         "since": "manga-chapter:960"
       }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:tougen-shirataki",
+      "qualifiers": {
+        "since": "manga-chapter:961"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:gun-modoki",
+      "qualifiers": {
+        "since": "manga-chapter:966"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:togen-totsuka",
+      "qualifiers": {
+        "since": "manga-chapter:970"
+      }
     }
   ]
 }

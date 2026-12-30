@@ -1,0 +1,25 @@
+{
+  "id": "technique:general-omomi",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "general-omomi",
+  "canonical_name_key": "technique.general-omomi.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.general-omomi.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:636"
+      },
+      {
+        "value_key": "technique.general-omomi.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:636"
+      }
+    ],
+    "technique_type": {
+      "value": "weapon_based"
+    }
+  },
+  "relations": []
+}

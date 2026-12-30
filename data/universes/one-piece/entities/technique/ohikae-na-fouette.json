@@ -1,0 +1,25 @@
+{
+  "id": "technique:ohikae-na-fouette",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "ohikae-na-fouette",
+  "canonical_name_key": "technique.ohikae-na-fouette.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.ohikae-na-fouette.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:532"
+      },
+      {
+        "value_key": "technique.ohikae-na-fouette.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:532"
+      }
+    ],
+    "technique_type": {
+      "value": "hand_to_hand"
+    }
+  },
+  "relations": []
+}

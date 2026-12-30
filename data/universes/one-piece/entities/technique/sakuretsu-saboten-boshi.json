@@ -1,0 +1,25 @@
+{
+  "id": "technique:sakuretsu-saboten-boshi",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "sakuretsu-saboten-boshi",
+  "canonical_name_key": "technique.sakuretsu-saboten-boshi.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.sakuretsu-saboten-boshi.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:332"
+      },
+      {
+        "value_key": "technique.sakuretsu-saboten-boshi.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:332"
+      }
+    ],
+    "technique_type": {
+      "value": "ranged"
+    }
+  },
+  "relations": []
+}

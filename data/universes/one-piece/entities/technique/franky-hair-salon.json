@@ -1,0 +1,20 @@
+{
+  "id": "technique:franky-hair-salon",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "franky-hair-salon",
+  "canonical_name_key": "technique.franky-hair-salon.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.franky-hair-salon.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:731"
+      }
+    ],
+    "technique_type": {
+      "value": "weapon_based"
+    }
+  },
+  "relations": []
+}

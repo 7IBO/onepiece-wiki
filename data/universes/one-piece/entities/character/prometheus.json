@@ -57,6 +57,27 @@
       "qualifiers": {
         "since": "manga-chapter:1024"
       }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:maser-ho",
+      "qualifiers": {
+        "since": "manga-chapter:1013"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:stollen-feuer",
+      "qualifiers": {
+        "since": "manga-chapter:1029"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:maser-saber",
+      "qualifiers": {
+        "since": "manga-chapter:1039"
+      }
     }
   ]
 }

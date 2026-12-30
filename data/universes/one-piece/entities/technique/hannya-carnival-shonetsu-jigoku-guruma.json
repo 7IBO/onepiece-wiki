@@ -1,0 +1,25 @@
+{
+  "id": "technique:hannya-carnival-shonetsu-jigoku-guruma",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "hannya-carnival-shonetsu-jigoku-guruma",
+  "canonical_name_key": "technique.hannya-carnival-shonetsu-jigoku-guruma.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.hannya-carnival-shonetsu-jigoku-guruma.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:543"
+      },
+      {
+        "value_key": "technique.hannya-carnival-shonetsu-jigoku-guruma.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:543"
+      }
+    ],
+    "technique_type": {
+      "value": "weapon_based"
+    }
+  },
+  "relations": []
+}

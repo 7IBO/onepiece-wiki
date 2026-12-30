@@ -1,0 +1,25 @@
+{
+  "id": "technique:bien-cuit-grill-shot",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "bien-cuit-grill-shot",
+  "canonical_name_key": "technique.bien-cuit-grill-shot.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.bien-cuit-grill-shot.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:605"
+      },
+      {
+        "value_key": "technique.bien-cuit-grill-shot.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:605"
+      }
+    ],
+    "technique_type": {
+      "value": "hand_to_hand"
+    }
+  },
+  "relations": []
+}

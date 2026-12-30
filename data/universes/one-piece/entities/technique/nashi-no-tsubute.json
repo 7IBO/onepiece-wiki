@@ -1,0 +1,33 @@
+{
+  "id": "technique:nashi-no-tsubute",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "nashi-no-tsubute",
+  "canonical_name_key": "technique.nashi-no-tsubute.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.nashi-no-tsubute.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:998"
+      },
+      {
+        "value_key": "technique.nashi-no-tsubute.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:998"
+      }
+    ],
+    "technique_type": {
+      "value": "devil_fruit_based"
+    }
+  },
+  "relations": [
+    {
+      "type": "enabled-by-fruit",
+      "target": "devil-fruit:tori-tori-no-mi-model-phoenix",
+      "qualifiers": {
+        "since": "manga-chapter:1024"
+      }
+    }
+  ]
+}

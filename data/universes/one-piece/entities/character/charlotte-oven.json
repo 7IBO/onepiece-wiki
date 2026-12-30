@@ -97,6 +97,27 @@
       "qualifiers": {
         "since": "manga-chapter:1024"
       }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:nekkai-jigoku",
+      "qualifiers": {
+        "since": "manga-chapter:887"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:heat-denasshi",
+      "qualifiers": {
+        "since": "manga-chapter:897"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:nekkai-gyorai",
+      "qualifiers": {
+        "since": "manga-chapter:901"
+      }
     }
   ]
 }

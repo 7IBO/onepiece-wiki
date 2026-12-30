@@ -1,0 +1,20 @@
+{
+  "id": "technique:rope-action-timber-hitch-tug",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "rope-action-timber-hitch-tug",
+  "canonical_name_key": "technique.rope-action-timber-hitch-tug.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.rope-action-timber-hitch-tug.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:378"
+      }
+    ],
+    "technique_type": {
+      "value": "weapon_based"
+    }
+  },
+  "relations": []
+}

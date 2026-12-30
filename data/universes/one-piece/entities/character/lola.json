@@ -30,6 +30,13 @@
         "since": "manga-chapter:455",
         "until": "manga-chapter:483"
       }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:chikai-no-kiss",
+      "qualifiers": {
+        "since": "manga-chapter:451"
+      }
     }
   ]
 }

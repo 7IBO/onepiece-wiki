@@ -1,0 +1,25 @@
+{
+  "id": "technique:paleron",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "paleron",
+  "canonical_name_key": "technique.paleron.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.paleron.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:1034"
+      },
+      {
+        "value_key": "technique.paleron.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:1034"
+      }
+    ],
+    "technique_type": {
+      "value": "hand_to_hand"
+    }
+  },
+  "relations": []
+}

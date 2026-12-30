@@ -44,6 +44,13 @@
       "qualifiers": {
         "since": "manga-chapter:939"
       }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:armadi-guard",
+      "qualifiers": {
+        "since": "manga-chapter:939"
+      }
     }
   ]
 }

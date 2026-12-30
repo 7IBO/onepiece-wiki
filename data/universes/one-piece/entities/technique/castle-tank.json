@@ -1,0 +1,28 @@
+{
+  "id": "technique:castle-tank",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "castle-tank",
+  "canonical_name_key": "technique.castle-tank.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.castle-tank.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:813"
+      }
+    ],
+    "technique_type": {
+      "value": "devil_fruit_based"
+    }
+  },
+  "relations": [
+    {
+      "type": "enabled-by-fruit",
+      "target": "devil-fruit:shiro-shiro-no-mi",
+      "qualifiers": {
+        "since": "manga-chapter:813"
+      }
+    }
+  ]
+}

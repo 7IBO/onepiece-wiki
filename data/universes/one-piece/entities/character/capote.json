@@ -8,7 +8,8 @@
     "name": [
       {
         "value_key": "character.capote.name.common",
-        "name_type": "common"
+        "name_type": "common",
+        "since": "manga-chapter:306"
       }
     ],
     "status": [
@@ -36,6 +37,20 @@
       "target": "image:portrait-capote",
       "qualifiers": {
         "role": "primary_portrait"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:kaimen-wari",
+      "qualifiers": {
+        "since": "manga-chapter:307"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:two-fish-engine",
+      "qualifiers": {
+        "since": "manga-chapter:308"
       }
     }
   ]

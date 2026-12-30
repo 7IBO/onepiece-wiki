@@ -38,6 +38,13 @@
         "until": "manga-chapter:1155",
         "loyalty_status": "former_member"
       }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:skysnake-red-cannon",
+      "qualifiers": {
+        "since": "manga-chapter:1163"
+      }
     }
   ]
 }

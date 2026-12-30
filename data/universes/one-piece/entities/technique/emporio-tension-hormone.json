@@ -1,0 +1,28 @@
+{
+  "id": "technique:emporio-tension-hormone",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "emporio-tension-hormone",
+  "canonical_name_key": "technique.emporio-tension-hormone.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.emporio-tension-hormone.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:539"
+      }
+    ],
+    "technique_type": {
+      "value": "devil_fruit_based"
+    }
+  },
+  "relations": [
+    {
+      "type": "enabled-by-fruit",
+      "target": "devil-fruit:horu-horu-no-mi",
+      "qualifiers": {
+        "since": "manga-chapter:539"
+      }
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "id": "technique:pouring-rain-tempo",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "pouring-rain-tempo",
+  "canonical_name_key": "technique.pouring-rain-tempo.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.pouring-rain-tempo.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:1176"
+      }
+    ],
+    "technique_type": {
+      "value": "signature"
+    }
+  },
+  "relations": []
+}

@@ -75,6 +75,41 @@
       "qualifiers": {
         "since": "manga-chapter:1024"
       }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:nose-fancy-cannon",
+      "qualifiers": {
+        "since": "manga-chapter:110"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:kicky-bomb",
+      "qualifiers": {
+        "since": "manga-chapter:120"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:breeze-breath-bomb",
+      "qualifiers": {
+        "since": "manga-chapter:124"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:nose-fancy-double-cannon",
+      "qualifiers": {
+        "since": "manga-chapter:124"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:zenshin-kibaku",
+      "qualifiers": {
+        "since": "manga-chapter:126"
+      }
     }
   ]
 }

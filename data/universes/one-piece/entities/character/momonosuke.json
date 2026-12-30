@@ -122,6 +122,13 @@
       "qualifiers": {
         "since": "manga-chapter:1155"
       }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:bolo-breath",
+      "qualifiers": {
+        "since": "manga-chapter:1054"
+      }
     }
   ]
 }

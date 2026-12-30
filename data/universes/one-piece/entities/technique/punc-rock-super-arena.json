@@ -1,0 +1,28 @@
+{
+  "id": "technique:punc-rock-super-arena",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "punc-rock-super-arena",
+  "canonical_name_key": "technique.punc-rock-super-arena.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.punc-rock-super-arena.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:773"
+      }
+    ],
+    "technique_type": {
+      "value": "devil_fruit_based"
+    }
+  },
+  "relations": [
+    {
+      "type": "enabled-by-fruit",
+      "target": "devil-fruit:pamu-pamu-no-mi",
+      "qualifiers": {
+        "since": "manga-chapter:773"
+      }
+    }
+  ]
+}

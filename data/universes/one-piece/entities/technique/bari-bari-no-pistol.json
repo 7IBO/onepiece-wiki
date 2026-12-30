@@ -1,0 +1,33 @@
+{
+  "id": "technique:bari-bari-no-pistol",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "bari-bari-no-pistol",
+  "canonical_name_key": "technique.bari-bari-no-pistol.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.bari-bari-no-pistol.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:773"
+      },
+      {
+        "value_key": "technique.bari-bari-no-pistol.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:773"
+      }
+    ],
+    "technique_type": {
+      "value": "devil_fruit_based"
+    }
+  },
+  "relations": [
+    {
+      "type": "enabled-by-fruit",
+      "target": "devil-fruit:bari-bari-no-mi",
+      "qualifiers": {
+        "since": "manga-chapter:773"
+      }
+    }
+  ]
+}

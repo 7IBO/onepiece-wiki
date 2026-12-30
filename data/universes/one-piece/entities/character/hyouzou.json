@@ -94,6 +94,20 @@
       "qualifiers": {
         "since": "manga-chapter:610"
       }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:chidoriashi-hash",
+      "qualifiers": {
+        "since": "manga-chapter:639"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:modoku-no-ken",
+      "qualifiers": {
+        "since": "manga-chapter:646"
+      }
     }
   ]
 }

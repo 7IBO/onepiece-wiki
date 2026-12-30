@@ -89,6 +89,41 @@
       "qualifiers": {
         "since": "manga-chapter:1024"
       }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:jugon",
+      "qualifiers": {
+        "since": "manga-chapter:404"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:jugon-ogi-fukuro-dataki",
+      "qualifiers": {
+        "since": "manga-chapter:404"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:kami-e-slime",
+      "qualifiers": {
+        "since": "manga-chapter:405"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:soru-tekkai-dama",
+      "qualifiers": {
+        "since": "manga-chapter:405"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:cho-sokuten-tekkai-dama",
+      "qualifiers": {
+        "since": "manga-chapter:406"
+      }
     }
   ]
 }

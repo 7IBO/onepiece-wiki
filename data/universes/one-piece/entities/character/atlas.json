@@ -57,6 +57,20 @@
       "qualifiers": {
         "since": "manga-chapter:1062"
       }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:digestion-punch",
+      "qualifiers": {
+        "since": "manga-chapter:1065"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:ultra-mighty-punch",
+      "qualifiers": {
+        "since": "manga-chapter:1068"
+      }
     }
   ]
 }

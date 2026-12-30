@@ -1,0 +1,25 @@
+{
+  "id": "technique:okama-dash",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "okama-dash",
+  "canonical_name_key": "technique.okama-dash.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.okama-dash.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:182"
+      },
+      {
+        "value_key": "technique.okama-dash.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:182"
+      }
+    ],
+    "technique_type": {
+      "value": "hand_to_hand"
+    }
+  },
+  "relations": []
+}

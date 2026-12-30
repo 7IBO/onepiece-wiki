@@ -1,0 +1,20 @@
+{
+  "id": "technique:ultimate-hammer",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "ultimate-hammer",
+  "canonical_name_key": "technique.ultimate-hammer.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.ultimate-hammer.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:373"
+      }
+    ],
+    "technique_type": {
+      "value": "weapon_based"
+    }
+  },
+  "relations": []
+}

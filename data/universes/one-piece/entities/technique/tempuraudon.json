@@ -1,0 +1,28 @@
+{
+  "id": "technique:tempuraudon",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "tempuraudon",
+  "canonical_name_key": "technique.tempuraudon.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.tempuraudon.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:1032"
+      }
+    ],
+    "technique_type": {
+      "value": "devil_fruit_based"
+    }
+  },
+  "relations": [
+    {
+      "type": "enabled-by-fruit",
+      "target": "devil-fruit:ryu-ryu-no-mi-model-pteranodon",
+      "qualifiers": {
+        "since": "manga-chapter:1032"
+      }
+    }
+  ]
+}

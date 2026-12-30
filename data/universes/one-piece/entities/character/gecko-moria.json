@@ -113,6 +113,62 @@
       "qualifiers": {
         "since": "manga-chapter:1024"
       }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:brick-bat",
+      "qualifiers": {
+        "since": "manga-chapter:463"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:doppelman",
+      "qualifiers": {
+        "since": "manga-chapter:463"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:kage-kakumei",
+      "qualifiers": {
+        "since": "manga-chapter:475"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:kagemusha",
+      "qualifiers": {
+        "since": "manga-chapter:477"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:oars-ball",
+      "qualifiers": {
+        "since": "manga-chapter:477"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:shadows-asgard",
+      "qualifiers": {
+        "since": "manga-chapter:481"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:black-box",
+      "qualifiers": {
+        "since": "manga-chapter:482"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:tsuno-tokage",
+      "qualifiers": {
+        "since": "manga-chapter:555"
+      }
     }
   ]
 }

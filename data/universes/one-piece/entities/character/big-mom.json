@@ -803,6 +803,125 @@
       "qualifiers": {
         "since": "manga-chapter:1024"
       }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:heavenly-feuer",
+      "qualifiers": {
+        "since": "manga-chapter:855"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:soul-pocus",
+      "qualifiers": {
+        "since": "manga-chapter:863"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:raitei",
+      "qualifiers": {
+        "since": "manga-chapter:871"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:ikoku",
+      "qualifiers": {
+        "since": "manga-chapter:874"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:cognac",
+      "qualifiers": {
+        "since": "manga-chapter:890"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:hahaba",
+      "qualifiers": {
+        "since": "manga-chapter:890"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:heavenly-bonbon",
+      "qualifiers": {
+        "since": "manga-chapter:1001"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:indra",
+      "qualifiers": {
+        "since": "manga-chapter:1002"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:tenman-daijizai-tenjin",
+      "qualifiers": {
+        "since": "manga-chapter:1002"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:haha-no-hi",
+      "qualifiers": {
+        "since": "manga-chapter:1003"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:hakai",
+      "qualifiers": {
+        "since": "manga-chapter:1009"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:fulgora",
+      "qualifiers": {
+        "since": "manga-chapter:1011"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:maser-ho",
+      "qualifiers": {
+        "since": "manga-chapter:1013"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:marma-raid",
+      "qualifiers": {
+        "since": "manga-chapter:1029"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:bahoho-misery",
+      "qualifiers": {
+        "since": "manga-chapter:1039"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:maser-saber",
+      "qualifiers": {
+        "since": "manga-chapter:1039"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:heavenly-feuer-blitz",
+      "qualifiers": {
+        "since": "manga-chapter:1161"
+      }
     }
   ]
 }

@@ -1,0 +1,25 @@
+{
+  "id": "technique:kuyashimagire-ipponzeoi",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "kuyashimagire-ipponzeoi",
+  "canonical_name_key": "technique.kuyashimagire-ipponzeoi.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.kuyashimagire-ipponzeoi.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:318"
+      },
+      {
+        "value_key": "technique.kuyashimagire-ipponzeoi.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:318"
+      }
+    ],
+    "technique_type": {
+      "value": "signature"
+    }
+  },
+  "relations": []
+}

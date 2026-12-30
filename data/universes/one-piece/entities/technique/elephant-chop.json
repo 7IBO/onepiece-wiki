@@ -1,0 +1,28 @@
+{
+  "id": "technique:elephant-chop",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "elephant-chop",
+  "canonical_name_key": "technique.elephant-chop.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.elephant-chop.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:423"
+      }
+    ],
+    "technique_type": {
+      "value": "devil_fruit_based"
+    }
+  },
+  "relations": [
+    {
+      "type": "enabled-by-fruit",
+      "target": "devil-fruit:zou-zou-no-mi",
+      "qualifiers": {
+        "since": "manga-chapter:423"
+      }
+    }
+  ]
+}

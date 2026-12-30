@@ -1,0 +1,20 @@
+{
+  "id": "technique:drop-mountain",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "drop-mountain",
+  "canonical_name_key": "technique.drop-mountain.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.drop-mountain.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:265"
+      }
+    ],
+    "technique_type": {
+      "value": "signature"
+    }
+  },
+  "relations": []
+}

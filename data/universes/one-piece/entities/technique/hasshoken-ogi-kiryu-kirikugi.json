@@ -1,0 +1,25 @@
+{
+  "id": "technique:hasshoken-ogi-kiryu-kirikugi",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "hasshoken-ogi-kiryu-kirikugi",
+  "canonical_name_key": "technique.hasshoken-ogi-kiryu-kirikugi.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.hasshoken-ogi-kiryu-kirikugi.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:719"
+      },
+      {
+        "value_key": "technique.hasshoken-ogi-kiryu-kirikugi.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:719"
+      }
+    ],
+    "technique_type": {
+      "value": "hand_to_hand"
+    }
+  },
+  "relations": []
+}

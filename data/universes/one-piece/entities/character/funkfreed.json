@@ -44,6 +44,20 @@
       "qualifiers": {
         "role": "primary_portrait"
       }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:ivory-dart",
+      "qualifiers": {
+        "since": "manga-chapter:413"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:elephant-chop",
+      "qualifiers": {
+        "since": "manga-chapter:423"
+      }
     }
   ]
 }

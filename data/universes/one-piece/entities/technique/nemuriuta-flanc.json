@@ -1,0 +1,25 @@
+{
+  "id": "technique:nemuriuta-flanc",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "nemuriuta-flanc",
+  "canonical_name_key": "technique.nemuriuta-flanc.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.nemuriuta-flanc.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:493"
+      },
+      {
+        "value_key": "technique.nemuriuta-flanc.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:493"
+      }
+    ],
+    "technique_type": {
+      "value": "weapon_based"
+    }
+  },
+  "relations": []
+}

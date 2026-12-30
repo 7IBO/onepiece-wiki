@@ -36,6 +36,13 @@
       "qualifiers": {
         "since": "manga-chapter:738"
       }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:tontatta-swing",
+      "qualifiers": {
+        "since": "manga-chapter:755"
+      }
     }
   ]
 }

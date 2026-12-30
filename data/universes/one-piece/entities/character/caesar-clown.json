@@ -97,6 +97,62 @@
       "qualifiers": {
         "since": "manga-chapter:1024"
       }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:gas-robe",
+      "qualifiers": {
+        "since": "manga-chapter:671"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:gastanet",
+      "qualifiers": {
+        "since": "manga-chapter:671"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:blue-sword",
+      "qualifiers": {
+        "since": "manga-chapter:681"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:karakuni",
+      "qualifiers": {
+        "since": "manga-chapter:681"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:nenshokei-miok-gas",
+      "qualifiers": {
+        "since": "manga-chapter:681"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:gastille",
+      "qualifiers": {
+        "since": "manga-chapter:690"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:shinokuni",
+      "qualifiers": {
+        "since": "manga-chapter:691"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:roko",
+      "qualifiers": {
+        "since": "manga-chapter:811"
+      }
     }
   ]
 }

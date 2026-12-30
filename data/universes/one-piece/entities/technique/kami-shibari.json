@@ -1,0 +1,25 @@
+{
+  "id": "technique:kami-shibari",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "kami-shibari",
+  "canonical_name_key": "technique.kami-shibari.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.kami-shibari.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:403"
+      },
+      {
+        "value_key": "technique.kami-shibari.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:403"
+      }
+    ],
+    "technique_type": {
+      "value": "signature"
+    }
+  },
+  "relations": []
+}

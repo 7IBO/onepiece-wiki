@@ -1,0 +1,25 @@
+{
+  "id": "technique:rock-n-roll-blaster",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "rock-n-roll-blaster",
+  "canonical_name_key": "technique.rock-n-roll-blaster.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.rock-n-roll-blaster.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:1117"
+      },
+      {
+        "value_key": "technique.rock-n-roll-blaster.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:1117"
+      }
+    ],
+    "technique_type": {
+      "value": "signature"
+    }
+  },
+  "relations": []
+}

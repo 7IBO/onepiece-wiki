@@ -1,0 +1,25 @@
+{
+  "id": "technique:ryu-no-kagizume",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "ryu-no-kagizume",
+  "canonical_name_key": "technique.ryu-no-kagizume.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.ryu-no-kagizume.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:737"
+      },
+      {
+        "value_key": "technique.ryu-no-kagizume.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:737"
+      }
+    ],
+    "technique_type": {
+      "value": "hand_to_hand"
+    }
+  },
+  "relations": []
+}

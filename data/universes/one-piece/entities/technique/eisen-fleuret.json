@@ -1,0 +1,20 @@
+{
+  "id": "technique:eisen-fleuret",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "eisen-fleuret",
+  "canonical_name_key": "technique.eisen-fleuret.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.eisen-fleuret.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:271"
+      }
+    ],
+    "technique_type": {
+      "value": "swordsmanship"
+    }
+  },
+  "relations": []
+}

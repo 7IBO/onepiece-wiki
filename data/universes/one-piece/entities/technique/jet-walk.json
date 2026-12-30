@@ -1,0 +1,20 @@
+{
+  "id": "technique:jet-walk",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "jet-walk",
+  "canonical_name_key": "technique.jet-walk.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.jet-walk.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:739"
+      }
+    ],
+    "technique_type": {
+      "value": "signature"
+    }
+  },
+  "relations": []
+}

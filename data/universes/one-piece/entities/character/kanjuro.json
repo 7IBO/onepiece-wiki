@@ -130,6 +130,69 @@
       "qualifiers": {
         "since": "manga-chapter:1024"
       }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:nuke-suzume",
+      "qualifiers": {
+        "since": "manga-chapter:754"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:ideyo",
+      "qualifiers": {
+        "since": "manga-chapter:758"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:nobori-ryu",
+      "qualifiers": {
+        "since": "manga-chapter:803"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:ryunosuke",
+      "qualifiers": {
+        "since": "manga-chapter:804"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:nekozaemon",
+      "qualifiers": {
+        "since": "manga-chapter:806"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:torasaburo",
+      "qualifiers": {
+        "since": "manga-chapter:815"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:sumigumo",
+      "qualifiers": {
+        "since": "manga-chapter:976"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:ukiyo-yudachi-ezu",
+      "qualifiers": {
+        "since": "manga-chapter:976"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:kazenbo",
+      "qualifiers": {
+        "since": "manga-chapter:1030"
+      }
     }
   ]
 }

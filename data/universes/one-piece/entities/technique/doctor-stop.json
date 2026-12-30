@@ -1,0 +1,20 @@
+{
+  "id": "technique:doctor-stop",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "doctor-stop",
+  "canonical_name_key": "technique.doctor-stop.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.doctor-stop.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:148"
+      }
+    ],
+    "technique_type": {
+      "value": "signature"
+    }
+  },
+  "relations": []
+}

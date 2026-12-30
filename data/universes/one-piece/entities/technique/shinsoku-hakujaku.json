@@ -1,0 +1,25 @@
+{
+  "id": "technique:shinsoku-hakujaku",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "shinsoku-hakujaku",
+  "canonical_name_key": "technique.shinsoku-hakujaku.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.shinsoku-hakujaku.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:1025"
+      },
+      {
+        "value_key": "technique.shinsoku-hakujaku.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:1025"
+      }
+    ],
+    "technique_type": {
+      "value": "weapon_based"
+    }
+  },
+  "relations": []
+}

@@ -1,0 +1,25 @@
+{
+  "id": "technique:sanbyakurokuju-pound-ho",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "sanbyakurokuju-pound-ho",
+  "canonical_name_key": "technique.sanbyakurokuju-pound-ho.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.sanbyakurokuju-pound-ho.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:654"
+      },
+      {
+        "value_key": "technique.sanbyakurokuju-pound-ho.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:654"
+      }
+    ],
+    "technique_type": {
+      "value": "swordsmanship"
+    }
+  },
+  "relations": []
+}

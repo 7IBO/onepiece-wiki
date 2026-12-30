@@ -1,0 +1,25 @@
+{
+  "id": "technique:amae-jogo",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "amae-jogo",
+  "canonical_name_key": "technique.amae-jogo.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.amae-jogo.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:1042"
+      },
+      {
+        "value_key": "technique.amae-jogo.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:1042"
+      }
+    ],
+    "technique_type": {
+      "value": "weapon_based"
+    }
+  },
+  "relations": []
+}

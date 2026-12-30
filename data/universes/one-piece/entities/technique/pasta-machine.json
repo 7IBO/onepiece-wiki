@@ -1,0 +1,28 @@
+{
+  "id": "technique:pasta-machine",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "pasta-machine",
+  "canonical_name_key": "technique.pasta-machine.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.pasta-machine.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:417"
+      }
+    ],
+    "technique_type": {
+      "value": "devil_fruit_based"
+    }
+  },
+  "relations": [
+    {
+      "type": "enabled-by-fruit",
+      "target": "devil-fruit:ushi-ushi-no-mi-model-giraffe",
+      "qualifiers": {
+        "since": "manga-chapter:417"
+      }
+    }
+  ]
+}

@@ -78,6 +78,20 @@
       "qualifiers": {
         "since": "manga-chapter:1024"
       }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:keep-out",
+      "qualifiers": {
+        "since": "manga-chapter:545"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:o-kanabashi",
+      "qualifiers": {
+        "since": "manga-chapter:545"
+      }
     }
   ]
 }

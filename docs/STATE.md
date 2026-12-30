@@ -15,7 +15,16 @@ this file is the current status + the open threads.
 > consciemment, pas à les interdire. Casser + migrer le corpus d'un
 > coup est le mode normal.
 
-**Last updated**: 2026-12-30 (personnages secondaires)
+**Last updated**: 2026-12-30 (techniques)
+
+## 2026-12-30 : techniques
+
+- 1 313 techniques ont leur page, reliées à 259 personnages par 1 384 liens,
+  chacun au chapitre où ce personnage l'emploie (ADR-157). Le nom attend le
+  chapitre qui le dit quand l'attaque est d'abord montrée sans nom.
+- Le lien vers le fruit attend le chapitre qui nomme le fruit et son mangeur.
+- Laissées de côté : 440 sans chapitre dans la source, 34 nommées seulement
+  par l'anime ou un jeu, et 9 dont l'utilisateur n'est pas une personne claire.
 
 ## 2026-12-30 : personnages vus dans un à quatre chapitres
 

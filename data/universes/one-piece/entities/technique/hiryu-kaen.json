@@ -1,0 +1,25 @@
+{
+  "id": "technique:hiryu-kaen",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "hiryu-kaen",
+  "canonical_name_key": "technique.hiryu-kaen.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.hiryu-kaen.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:467"
+      },
+      {
+        "value_key": "technique.hiryu-kaen.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:467"
+      }
+    ],
+    "technique_type": {
+      "value": "swordsmanship"
+    }
+  },
+  "relations": []
+}

@@ -1,0 +1,33 @@
+{
+  "id": "technique:emporio-ganmen-seicho-hormone",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "emporio-ganmen-seicho-hormone",
+  "canonical_name_key": "technique.emporio-ganmen-seicho-hormone.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.emporio-ganmen-seicho-hormone.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:541"
+      },
+      {
+        "value_key": "technique.emporio-ganmen-seicho-hormone.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:541"
+      }
+    ],
+    "technique_type": {
+      "value": "devil_fruit_based"
+    }
+  },
+  "relations": [
+    {
+      "type": "enabled-by-fruit",
+      "target": "devil-fruit:horu-horu-no-mi",
+      "qualifiers": {
+        "since": "manga-chapter:541"
+      }
+    }
+  ]
+}

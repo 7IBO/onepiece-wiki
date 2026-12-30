@@ -1,0 +1,33 @@
+{
+  "id": "technique:mannen-yuki",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "mannen-yuki",
+  "canonical_name_key": "technique.mannen-yuki.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.mannen-yuki.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:686"
+      },
+      {
+        "value_key": "technique.mannen-yuki.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:686"
+      }
+    ],
+    "technique_type": {
+      "value": "devil_fruit_based"
+    }
+  },
+  "relations": [
+    {
+      "type": "enabled-by-fruit",
+      "target": "devil-fruit:yuki-yuki-no-mi",
+      "qualifiers": {
+        "since": "manga-chapter:686"
+      }
+    }
+  ]
+}

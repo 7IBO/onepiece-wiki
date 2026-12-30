@@ -1,0 +1,25 @@
+{
+  "id": "technique:togyu-no-aka",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "togyu-no-aka",
+  "canonical_name_key": "technique.togyu-no-aka.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.togyu-no-aka.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:124"
+      },
+      {
+        "value_key": "technique.togyu-no-aka.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:124"
+      }
+    ],
+    "technique_type": {
+      "value": "support"
+    }
+  },
+  "relations": []
+}

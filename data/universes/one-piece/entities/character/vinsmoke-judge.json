@@ -148,6 +148,27 @@
       "qualifiers": {
         "since": "manga-chapter:1024"
       }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:blaster",
+      "qualifiers": {
+        "since": "manga-chapter:833"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:denji-crack",
+      "qualifiers": {
+        "since": "manga-chapter:833"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:denji-shaft",
+      "qualifiers": {
+        "since": "manga-chapter:833"
+      }
     }
   ]
 }

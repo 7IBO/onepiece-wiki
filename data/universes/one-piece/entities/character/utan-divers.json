@@ -30,5 +30,13 @@
       "value": "male"
     }
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "uses-technique",
+      "target": "technique:search-sonar",
+      "qualifiers": {
+        "since": "manga-chapter:440"
+      }
+    }
+  ]
 }

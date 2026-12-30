@@ -1,0 +1,33 @@
+{
+  "id": "technique:atama-buso-gomu-gomu-no-kane",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "atama-buso-gomu-gomu-no-kane",
+  "canonical_name_key": "technique.atama-buso-gomu-gomu-no-kane.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.atama-buso-gomu-gomu-no-kane.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:637"
+      },
+      {
+        "value_key": "technique.atama-buso-gomu-gomu-no-kane.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:637"
+      }
+    ],
+    "technique_type": {
+      "value": "devil_fruit_based"
+    }
+  },
+  "relations": [
+    {
+      "type": "enabled-by-fruit",
+      "target": "devil-fruit:gomu-gomu-no-mi",
+      "qualifiers": {
+        "since": "manga-chapter:637"
+      }
+    }
+  ]
+}

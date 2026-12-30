@@ -1,0 +1,25 @@
+{
+  "id": "technique:honesty-impact",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "honesty-impact",
+  "canonical_name_key": "technique.honesty-impact.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.honesty-impact.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:1088"
+      },
+      {
+        "value_key": "technique.honesty-impact.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:1088"
+      }
+    ],
+    "technique_type": {
+      "value": "signature"
+    }
+  },
+  "relations": []
+}

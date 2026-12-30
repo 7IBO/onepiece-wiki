@@ -1,0 +1,25 @@
+{
+  "id": "technique:ashigara-dokkoi",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "ashigara-dokkoi",
+  "canonical_name_key": "technique.ashigara-dokkoi.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.ashigara-dokkoi.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:511"
+      },
+      {
+        "value_key": "technique.ashigara-dokkoi.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:511"
+      }
+    ],
+    "technique_type": {
+      "value": "signature"
+    }
+  },
+  "relations": []
+}

@@ -1,0 +1,25 @@
+{
+  "id": "technique:koin-ryusui-so",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "koin-ryusui-so",
+  "canonical_name_key": "technique.koin-ryusui-so.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.koin-ryusui-so.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:631"
+      },
+      {
+        "value_key": "technique.koin-ryusui-so.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:631"
+      }
+    ],
+    "technique_type": {
+      "value": "weapon_based"
+    }
+  },
+  "relations": []
+}

@@ -1,0 +1,20 @@
+{
+  "id": "technique:teitoku-no-igen-seiretsu",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "teitoku-no-igen-seiretsu",
+  "canonical_name_key": "technique.teitoku-no-igen-seiretsu.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.teitoku-no-igen-seiretsu.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:770"
+      }
+    ],
+    "technique_type": {
+      "value": "signature"
+    }
+  },
+  "relations": []
+}

@@ -1,0 +1,33 @@
+{
+  "id": "technique:otebisha",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "otebisha",
+  "canonical_name_key": "technique.otebisha.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.otebisha.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:1085"
+      },
+      {
+        "value_key": "technique.otebisha.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:1085"
+      }
+    ],
+    "technique_type": {
+      "value": "devil_fruit_based"
+    }
+  },
+  "relations": [
+    {
+      "type": "enabled-by-fruit",
+      "target": "devil-fruit:mera-mera-no-mi",
+      "qualifiers": {
+        "since": "manga-chapter:1085"
+      }
+    }
+  ]
+}

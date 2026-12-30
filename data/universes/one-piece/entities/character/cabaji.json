@@ -110,6 +110,48 @@
       "qualifiers": {
         "since": "manga-chapter:1024"
       }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:kyokugi-kaji-oyaji",
+      "qualifiers": {
+        "since": "manga-chapter:16"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:kyokugi-yukemuri-satsujin-jiken",
+      "qualifiers": {
+        "since": "manga-chapter:16"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:ichirin-zashi",
+      "qualifiers": {
+        "since": "manga-chapter:17"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:kyokugi-kamikaze-hyakkoma-gekijo",
+      "qualifiers": {
+        "since": "manga-chapter:17"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:kyokugi-noryo-uchiage-hanabi",
+      "qualifiers": {
+        "since": "manga-chapter:17"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:kyokugi-yama-noboro",
+      "qualifiers": {
+        "since": "manga-chapter:17"
+      }
     }
   ]
 }

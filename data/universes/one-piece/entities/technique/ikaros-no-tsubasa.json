@@ -1,0 +1,25 @@
+{
+  "id": "technique:ikaros-no-tsubasa",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "ikaros-no-tsubasa",
+  "canonical_name_key": "technique.ikaros-no-tsubasa.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.ikaros-no-tsubasa.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:642"
+      },
+      {
+        "value_key": "technique.ikaros-no-tsubasa.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:642"
+      }
+    ],
+    "technique_type": {
+      "value": "signature"
+    }
+  },
+  "relations": []
+}

@@ -114,6 +114,13 @@
       "qualifiers": {
         "since": "manga-chapter:894"
       }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:hon-no-sekai",
+      "qualifiers": {
+        "since": "manga-chapter:846"
+      }
     }
   ]
 }

@@ -99,6 +99,27 @@
       "qualifiers": {
         "since": "manga-chapter:1024"
       }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:heliceratops",
+      "qualifiers": {
+        "since": "manga-chapter:1019"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:magnumceratops",
+      "qualifiers": {
+        "since": "manga-chapter:1019"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:tamaceratops",
+      "qualifiers": {
+        "since": "manga-chapter:1019"
+      }
     }
   ]
 }

@@ -1,0 +1,25 @@
+{
+  "id": "technique:ramen-beam",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "ramen-beam",
+  "canonical_name_key": "technique.ramen-beam.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.ramen-beam.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:369"
+      },
+      {
+        "value_key": "technique.ramen-beam.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:369"
+      }
+    ],
+    "technique_type": {
+      "value": "hand_to_hand"
+    }
+  },
+  "relations": []
+}

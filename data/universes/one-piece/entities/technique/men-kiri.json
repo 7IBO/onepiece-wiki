@@ -1,0 +1,25 @@
+{
+  "id": "technique:men-kiri",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "men-kiri",
+  "canonical_name_key": "technique.men-kiri.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.men-kiri.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:369"
+      },
+      {
+        "value_key": "technique.men-kiri.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:369"
+      }
+    ],
+    "technique_type": {
+      "value": "hand_to_hand"
+    }
+  },
+  "relations": []
+}

@@ -1,0 +1,25 @@
+{
+  "id": "technique:general-daijobu",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "general-daijobu",
+  "canonical_name_key": "technique.general-daijobu.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.general-daijobu.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:693"
+      },
+      {
+        "value_key": "technique.general-daijobu.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:693"
+      }
+    ],
+    "technique_type": {
+      "value": "weapon_based"
+    }
+  },
+  "relations": []
+}

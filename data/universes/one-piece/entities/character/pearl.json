@@ -73,6 +73,55 @@
       "qualifiers": {
         "since": "manga-chapter:1024"
       }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:pearl-present",
+      "qualifiers": {
+        "since": "manga-chapter:54"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:fire-pearl-daitokuten",
+      "qualifiers": {
+        "since": "manga-chapter:55"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:fire-pearl-present",
+      "qualifiers": {
+        "since": "manga-chapter:55"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:cho-tennen-pearl-present",
+      "qualifiers": {
+        "since": "manga-chapter:56"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:pearl-close",
+      "qualifiers": {
+        "since": "manga-chapter:56"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:service-pearl-ibushigin-present",
+      "qualifiers": {
+        "since": "manga-chapter:56"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:dameoshi-pearl-present",
+      "qualifiers": {
+        "since": "manga-chapter:59"
+      }
     }
   ]
 }

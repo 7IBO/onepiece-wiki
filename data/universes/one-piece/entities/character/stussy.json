@@ -84,6 +84,20 @@
       "qualifiers": {
         "since": "manga-chapter:1072"
       }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:tobu-shigan",
+      "qualifiers": {
+        "since": "manga-chapter:871"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:kami-e-zanshin",
+      "qualifiers": {
+        "since": "manga-chapter:1073"
+      }
     }
   ]
 }

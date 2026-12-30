@@ -1,0 +1,33 @@
+{
+  "id": "technique:jirai-punc",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "jirai-punc",
+  "canonical_name_key": "technique.jirai-punc.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.jirai-punc.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:753"
+      },
+      {
+        "value_key": "technique.jirai-punc.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:753"
+      }
+    ],
+    "technique_type": {
+      "value": "devil_fruit_based"
+    }
+  },
+  "relations": [
+    {
+      "type": "enabled-by-fruit",
+      "target": "devil-fruit:pamu-pamu-no-mi",
+      "qualifiers": {
+        "since": "manga-chapter:753"
+      }
+    }
+  ]
+}

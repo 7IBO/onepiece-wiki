@@ -94,6 +94,20 @@
       "qualifiers": {
         "since": "manga-chapter:1024"
       }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:igarappa",
+      "qualifiers": {
+        "since": "manga-chapter:110"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:igarappappa",
+      "qualifiers": {
+        "since": "manga-chapter:110"
+      }
     }
   ]
 }

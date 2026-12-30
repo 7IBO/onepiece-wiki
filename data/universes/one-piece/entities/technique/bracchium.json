@@ -1,0 +1,28 @@
+{
+  "id": "technique:bracchium",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "bracchium",
+  "canonical_name_key": "technique.bracchium.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.bracchium.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:740"
+      }
+    ],
+    "technique_type": {
+      "value": "devil_fruit_based"
+    }
+  },
+  "relations": [
+    {
+      "type": "enabled-by-fruit",
+      "target": "devil-fruit:pamu-pamu-no-mi",
+      "qualifiers": {
+        "since": "manga-chapter:740"
+      }
+    }
+  ]
+}

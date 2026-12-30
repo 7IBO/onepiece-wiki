@@ -105,6 +105,34 @@
       "qualifiers": {
         "since": "manga-chapter:963"
       }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:menamu-gawa",
+      "qualifiers": {
+        "since": "manga-chapter:948"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:yagura-ryuo",
+      "qualifiers": {
+        "since": "manga-chapter:948"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:yorikiri",
+      "qualifiers": {
+        "since": "manga-chapter:949"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:amano-gawa",
+      "qualifiers": {
+        "since": "manga-chapter:992"
+      }
     }
   ]
 }

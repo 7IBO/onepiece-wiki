@@ -1,0 +1,25 @@
+{
+  "id": "technique:extra-hachis",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "extra-hachis",
+  "canonical_name_key": "technique.extra-hachis.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.extra-hachis.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:464"
+      },
+      {
+        "value_key": "technique.extra-hachis.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:464"
+      }
+    ],
+    "technique_type": {
+      "value": "hand_to_hand"
+    }
+  },
+  "relations": []
+}

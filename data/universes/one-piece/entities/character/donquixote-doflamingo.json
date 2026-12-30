@@ -149,6 +149,132 @@
       "qualifiers": {
         "since": "manga-chapter:1024"
       }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:sora-no-michi",
+      "qualifiers": {
+        "since": "manga-chapter:694"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:goshikito",
+      "qualifiers": {
+        "since": "manga-chapter:698"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:overheat",
+      "qualifiers": {
+        "since": "manga-chapter:724"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:parasite",
+      "qualifiers": {
+        "since": "manga-chapter:727"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:tamaito",
+      "qualifiers": {
+        "since": "manga-chapter:729"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:black-knight",
+      "qualifiers": {
+        "since": "manga-chapter:743"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:torikago",
+      "qualifiers": {
+        "since": "manga-chapter:745"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:fulbright",
+      "qualifiers": {
+        "since": "manga-chapter:760"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:flap-thread",
+      "qualifiers": {
+        "since": "manga-chapter:763"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:god-thread",
+      "qualifiers": {
+        "since": "manga-chapter:763"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:itonoko",
+      "qualifiers": {
+        "since": "manga-chapter:769"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:kumo-no-sugaki",
+      "qualifiers": {
+        "since": "manga-chapter:769"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:break-white",
+      "qualifiers": {
+        "since": "manga-chapter:780"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:shufuku-sagyo",
+      "qualifiers": {
+        "since": "manga-chapter:781"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:athlete",
+      "qualifiers": {
+        "since": "manga-chapter:782"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:billow-white",
+      "qualifiers": {
+        "since": "manga-chapter:785"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:off-white",
+      "qualifiers": {
+        "since": "manga-chapter:785"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:ever-white",
+      "qualifiers": {
+        "since": "manga-chapter:790"
+      }
     }
   ]
 }

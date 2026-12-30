@@ -1,0 +1,20 @@
+{
+  "id": "technique:tooth-gum",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "tooth-gum",
+  "canonical_name_key": "technique.tooth-gum.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.tooth-gum.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:90"
+      }
+    ],
+    "technique_type": {
+      "value": "signature"
+    }
+  },
+  "relations": []
+}

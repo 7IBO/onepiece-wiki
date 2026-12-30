@@ -1,0 +1,20 @@
+{
+  "id": "technique:simsim-whip",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "simsim-whip",
+  "canonical_name_key": "technique.simsim-whip.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.simsim-whip.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:880"
+      }
+    ],
+    "technique_type": {
+      "value": "signature"
+    }
+  },
+  "relations": []
+}

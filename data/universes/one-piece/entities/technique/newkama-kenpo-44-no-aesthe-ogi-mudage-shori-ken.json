@@ -1,0 +1,25 @@
+{
+  "id": "technique:newkama-kenpo-44-no-aesthe-ogi-mudage-shori-ken",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "newkama-kenpo-44-no-aesthe-ogi-mudage-shori-ken",
+  "canonical_name_key": "technique.newkama-kenpo-44-no-aesthe-ogi-mudage-shori-ken.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.newkama-kenpo-44-no-aesthe-ogi-mudage-shori-ken.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:545"
+      },
+      {
+        "value_key": "technique.newkama-kenpo-44-no-aesthe-ogi-mudage-shori-ken.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:545"
+      }
+    ],
+    "technique_type": {
+      "value": "hand_to_hand"
+    }
+  },
+  "relations": []
+}

@@ -78,6 +78,27 @@
       "qualifiers": {
         "since": "manga-chapter:1024"
       }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:keiyaku",
+      "qualifiers": {
+        "since": "manga-chapter:737"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:little-black-bears",
+      "qualifiers": {
+        "since": "manga-chapter:738"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:atamawari-ningyo",
+      "qualifiers": {
+        "since": "manga-chapter:754"
+      }
     }
   ]
 }

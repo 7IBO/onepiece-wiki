@@ -1,0 +1,28 @@
+{
+  "id": "technique:deathpiea",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "deathpiea",
+  "canonical_name_key": "technique.deathpiea.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.deathpiea.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:281"
+      }
+    ],
+    "technique_type": {
+      "value": "devil_fruit_based"
+    }
+  },
+  "relations": [
+    {
+      "type": "enabled-by-fruit",
+      "target": "devil-fruit:goro-goro-no-mi",
+      "qualifiers": {
+        "since": "manga-chapter:281"
+      }
+    }
+  ]
+}

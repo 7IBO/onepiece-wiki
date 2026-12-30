@@ -1,0 +1,33 @@
+{
+  "id": "technique:brick-bat",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "brick-bat",
+  "canonical_name_key": "technique.brick-bat.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.brick-bat.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:463"
+      },
+      {
+        "value_key": "technique.brick-bat.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:463"
+      }
+    ],
+    "technique_type": {
+      "value": "devil_fruit_based"
+    }
+  },
+  "relations": [
+    {
+      "type": "enabled-by-fruit",
+      "target": "devil-fruit:kage-kage-no-mi",
+      "qualifiers": {
+        "since": "manga-chapter:463"
+      }
+    }
+  ]
+}

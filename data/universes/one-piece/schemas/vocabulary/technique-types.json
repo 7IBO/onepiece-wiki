@@ -9,6 +9,7 @@
     },
     "swordsmanship": { "labels": { "en": "Swordsmanship", "fr": "Maniement du sabre" } },
     "hand_to_hand": { "labels": { "en": "Hand-to-hand", "fr": "Combat à mains nues" } },
+    "weapon_based": { "labels": { "en": "Weapon-based", "fr": "Basé sur une arme" } },
     "ranged": { "labels": { "en": "Ranged", "fr": "À distance" } },
     "support": { "labels": { "en": "Support", "fr": "Soutien" } },
     "defensive": { "labels": { "en": "Defensive", "fr": "Défensive" } },

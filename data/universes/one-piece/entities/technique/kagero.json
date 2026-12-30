@@ -1,0 +1,33 @@
+{
+  "id": "technique:kagero",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "kagero",
+  "canonical_name_key": "technique.kagero.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.kagero.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:158"
+      },
+      {
+        "value_key": "technique.kagero.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:158"
+      }
+    ],
+    "technique_type": {
+      "value": "devil_fruit_based"
+    }
+  },
+  "relations": [
+    {
+      "type": "enabled-by-fruit",
+      "target": "devil-fruit:mera-mera-no-mi",
+      "qualifiers": {
+        "since": "manga-chapter:159"
+      }
+    }
+  ]
+}

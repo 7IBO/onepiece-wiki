@@ -1,0 +1,33 @@
+{
+  "id": "technique:kagemusha",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "kagemusha",
+  "canonical_name_key": "technique.kagemusha.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.kagemusha.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:477"
+      },
+      {
+        "value_key": "technique.kagemusha.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:477"
+      }
+    ],
+    "technique_type": {
+      "value": "devil_fruit_based"
+    }
+  },
+  "relations": [
+    {
+      "type": "enabled-by-fruit",
+      "target": "devil-fruit:kage-kage-no-mi",
+      "qualifiers": {
+        "since": "manga-chapter:477"
+      }
+    }
+  ]
+}

@@ -82,6 +82,41 @@
       "qualifiers": {
         "since": "manga-chapter:1024"
       }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:atatamaria",
+      "qualifiers": {
+        "since": "manga-chapter:1021"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:ikidomaria",
+      "qualifiers": {
+        "since": "manga-chapter:1021"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:marianette",
+      "qualifiers": {
+        "since": "manga-chapter:1021"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:oiran-knuckle",
+      "qualifiers": {
+        "since": "manga-chapter:1021"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:oshizumaria",
+      "qualifiers": {
+        "since": "manga-chapter:1021"
+      }
     }
   ]
 }

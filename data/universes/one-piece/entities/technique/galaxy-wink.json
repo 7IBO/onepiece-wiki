@@ -1,0 +1,20 @@
+{
+  "id": "technique:galaxy-wink",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "galaxy-wink",
+  "canonical_name_key": "technique.galaxy-wink.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.galaxy-wink.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:560"
+      }
+    ],
+    "technique_type": {
+      "value": "hand_to_hand"
+    }
+  },
+  "relations": []
+}

@@ -1,0 +1,28 @@
+{
+  "id": "technique:tankyudon",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "tankyudon",
+  "canonical_name_key": "technique.tankyudon.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.tankyudon.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:1027"
+      }
+    ],
+    "technique_type": {
+      "value": "devil_fruit_based"
+    }
+  },
+  "relations": [
+    {
+      "type": "enabled-by-fruit",
+      "target": "devil-fruit:ryu-ryu-no-mi-model-pteranodon",
+      "qualifiers": {
+        "since": "manga-chapter:1027"
+      }
+    }
+  ]
+}

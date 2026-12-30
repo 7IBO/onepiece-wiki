@@ -1,0 +1,33 @@
+{
+  "id": "technique:doku-gumo",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "doku-gumo",
+  "canonical_name_key": "technique.doku-gumo.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.doku-gumo.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:535"
+      },
+      {
+        "value_key": "technique.doku-gumo.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:535"
+      }
+    ],
+    "technique_type": {
+      "value": "devil_fruit_based"
+    }
+  },
+  "relations": [
+    {
+      "type": "enabled-by-fruit",
+      "target": "devil-fruit:doku-doku-no-mi",
+      "qualifiers": {
+        "since": "manga-chapter:535"
+      }
+    }
+  ]
+}

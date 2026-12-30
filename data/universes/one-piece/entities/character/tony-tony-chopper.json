@@ -103,6 +103,104 @@
       "qualifiers": {
         "since": "manga-chapter:134"
       }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:kokutei-roseo",
+      "qualifiers": {
+        "since": "manga-chapter:149"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:scope",
+      "qualifiers": {
+        "since": "manga-chapter:149"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:hissatsu-uso-cho-hammer-suisei",
+      "qualifiers": {
+        "since": "manga-chapter:186"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:kokutei-cross",
+      "qualifiers": {
+        "since": "manga-chapter:262"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:heavy-gong",
+      "qualifiers": {
+        "since": "manga-chapter:406"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:kokutei-roseo-metel",
+      "qualifiers": {
+        "since": "manga-chapter:407"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:robi-cho-suplex",
+      "qualifiers": {
+        "since": "manga-chapter:469"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:super-frapper-gong",
+      "qualifiers": {
+        "since": "manga-chapter:472"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:armee-de-lair-kokutei-roseo-shoot",
+      "qualifiers": {
+        "since": "manga-chapter:477"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:kokutei-diamond",
+      "qualifiers": {
+        "since": "manga-chapter:494"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:kakuho-elf",
+      "qualifiers": {
+        "since": "manga-chapter:640"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:kokutei-palme",
+      "qualifiers": {
+        "since": "manga-chapter:646"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:gomu-gomu-no-heavy-stamp",
+      "qualifiers": {
+        "since": "manga-chapter:949"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:chopperphage-nebulizer",
+      "qualifiers": {
+        "since": "manga-chapter:1007"
+      }
     }
   ]
 }

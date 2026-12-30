@@ -1,0 +1,25 @@
+{
+  "id": "technique:santen-decoupage",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "santen-decoupage",
+  "canonical_name_key": "technique.santen-decoupage.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.santen-decoupage.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:372"
+      },
+      {
+        "value_key": "technique.santen-decoupage.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:372"
+      }
+    ],
+    "technique_type": {
+      "value": "hand_to_hand"
+    }
+  },
+  "relations": []
+}

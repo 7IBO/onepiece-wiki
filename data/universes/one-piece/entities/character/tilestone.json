@@ -74,6 +74,13 @@
       "qualifiers": {
         "since": "manga-chapter:1024"
       }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:demi-cannon",
+      "qualifiers": {
+        "since": "manga-chapter:327"
+      }
     }
   ]
 }

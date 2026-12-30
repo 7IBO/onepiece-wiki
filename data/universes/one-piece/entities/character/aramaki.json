@@ -95,6 +95,20 @@
       "qualifiers": {
         "role": "primary_portrait"
       }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:kinniku-mori-mori",
+      "qualifiers": {
+        "since": "manga-chapter:1054"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:bokarin",
+      "qualifiers": {
+        "since": "manga-chapter:1055"
+      }
     }
   ]
 }

@@ -1,0 +1,20 @@
+{
+  "id": "technique:lady-smash",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "lady-smash",
+  "canonical_name_key": "technique.lady-smash.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.lady-smash.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:207"
+      }
+    ],
+    "technique_type": {
+      "value": "combo"
+    }
+  },
+  "relations": []
+}

@@ -1,0 +1,25 @@
+{
+  "id": "technique:oden-ittoryu-neko-niko-ban",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "oden-ittoryu-neko-niko-ban",
+  "canonical_name_key": "technique.oden-ittoryu-neko-niko-ban.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.oden-ittoryu-neko-niko-ban.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:1026"
+      },
+      {
+        "value_key": "technique.oden-ittoryu-neko-niko-ban.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:1026"
+      }
+    ],
+    "technique_type": {
+      "value": "hand_to_hand"
+    }
+  },
+  "relations": []
+}

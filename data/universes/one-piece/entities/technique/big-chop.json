@@ -1,0 +1,25 @@
+{
+  "id": "technique:big-chop",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "big-chop",
+  "canonical_name_key": "technique.big-chop.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.big-chop.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:231"
+      },
+      {
+        "value_key": "technique.big-chop.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:231"
+      }
+    ],
+    "technique_type": {
+      "value": "signature"
+    }
+  },
+  "relations": []
+}

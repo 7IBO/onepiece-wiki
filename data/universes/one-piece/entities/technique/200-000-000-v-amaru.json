@@ -1,0 +1,33 @@
+{
+  "id": "technique:200-000-000-v-amaru",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "200-000-000-v-amaru",
+  "canonical_name_key": "technique.200-000-000-v-amaru.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.200-000-000-v-amaru.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:298"
+      },
+      {
+        "value_key": "technique.200-000-000-v-amaru.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:298"
+      }
+    ],
+    "technique_type": {
+      "value": "devil_fruit_based"
+    }
+  },
+  "relations": [
+    {
+      "type": "enabled-by-fruit",
+      "target": "devil-fruit:goro-goro-no-mi",
+      "qualifiers": {
+        "since": "manga-chapter:298"
+      }
+    }
+  ]
+}

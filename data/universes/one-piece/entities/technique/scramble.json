@@ -1,0 +1,20 @@
+{
+  "id": "technique:scramble",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "scramble",
+  "canonical_name_key": "technique.scramble.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.scramble.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:1138"
+      }
+    ],
+    "technique_type": {
+      "value": "signature"
+    }
+  },
+  "relations": []
+}

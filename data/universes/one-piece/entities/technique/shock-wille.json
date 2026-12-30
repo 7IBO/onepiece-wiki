@@ -1,0 +1,33 @@
+{
+  "id": "technique:shock-wille",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "shock-wille",
+  "canonical_name_key": "technique.shock-wille.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.shock-wille.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:1030"
+      },
+      {
+        "value_key": "technique.shock-wille.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:1030"
+      }
+    ],
+    "technique_type": {
+      "value": "devil_fruit_based"
+    }
+  },
+  "relations": [
+    {
+      "type": "enabled-by-fruit",
+      "target": "devil-fruit:ope-ope-no-mi",
+      "qualifiers": {
+        "since": "manga-chapter:1030"
+      }
+    }
+  ]
+}

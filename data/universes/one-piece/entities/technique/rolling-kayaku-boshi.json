@@ -1,0 +1,25 @@
+{
+  "id": "technique:rolling-kayaku-boshi",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "rolling-kayaku-boshi",
+  "canonical_name_key": "technique.rolling-kayaku-boshi.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.rolling-kayaku-boshi.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:296"
+      },
+      {
+        "value_key": "technique.rolling-kayaku-boshi.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:296"
+      }
+    ],
+    "technique_type": {
+      "value": "ranged"
+    }
+  },
+  "relations": []
+}

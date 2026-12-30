@@ -69,6 +69,20 @@
       "qualifiers": {
         "since": "manga-chapter:1024"
       }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:toppu-matasaburo",
+      "qualifiers": {
+        "since": "manga-chapter:692"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:guru-guru-toshaho",
+      "qualifiers": {
+        "since": "manga-chapter:693"
+      }
     }
   ]
 }

@@ -1,0 +1,20 @@
+{
+  "id": "technique:franky-skywalk",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "franky-skywalk",
+  "canonical_name_key": "technique.franky-skywalk.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.franky-skywalk.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:472"
+      }
+    ],
+    "technique_type": {
+      "value": "weapon_based"
+    }
+  },
+  "relations": []
+}

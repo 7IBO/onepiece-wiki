@@ -1,0 +1,25 @@
+{
+  "id": "technique:hirameki",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "hirameki",
+  "canonical_name_key": "technique.hirameki.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.hirameki.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:416"
+      },
+      {
+        "value_key": "technique.hirameki.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:416"
+      }
+    ],
+    "technique_type": {
+      "value": "swordsmanship"
+    }
+  },
+  "relations": []
+}

@@ -1,0 +1,25 @@
+{
+  "id": "technique:takohachi-number-nine",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "takohachi-number-nine",
+  "canonical_name_key": "technique.takohachi-number-nine.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.takohachi-number-nine.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:84"
+      },
+      {
+        "value_key": "technique.takohachi-number-nine.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:84"
+      }
+    ],
+    "technique_type": {
+      "value": "signature"
+    }
+  },
+  "relations": []
+}

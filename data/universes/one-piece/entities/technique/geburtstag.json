@@ -1,0 +1,33 @@
+{
+  "id": "technique:geburtstag",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "geburtstag",
+  "canonical_name_key": "technique.geburtstag.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.geburtstag.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:867"
+      },
+      {
+        "value_key": "technique.geburtstag.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:867"
+      }
+    ],
+    "technique_type": {
+      "value": "devil_fruit_based"
+    }
+  },
+  "relations": [
+    {
+      "type": "enabled-by-fruit",
+      "target": "devil-fruit:soru-soru-no-mi",
+      "qualifiers": {
+        "since": "manga-chapter:867"
+      }
+    }
+  ]
+}

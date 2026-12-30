@@ -1,0 +1,20 @@
+{
+  "id": "technique:cream-punch",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "cream-punch",
+  "canonical_name_key": "technique.cream-punch.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.cream-punch.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:846"
+      }
+    ],
+    "technique_type": {
+      "value": "combo"
+    }
+  },
+  "relations": []
+}

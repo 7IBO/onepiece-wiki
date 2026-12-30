@@ -1,0 +1,20 @@
+{
+  "id": "technique:too-bad-dance",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "too-bad-dance",
+  "canonical_name_key": "technique.too-bad-dance.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.too-bad-dance.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:311"
+      }
+    ],
+    "technique_type": {
+      "value": "signature"
+    }
+  },
+  "relations": []
+}

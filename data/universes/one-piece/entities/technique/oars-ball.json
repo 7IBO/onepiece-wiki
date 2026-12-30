@@ -1,0 +1,28 @@
+{
+  "id": "technique:oars-ball",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "oars-ball",
+  "canonical_name_key": "technique.oars-ball.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.oars-ball.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:477"
+      }
+    ],
+    "technique_type": {
+      "value": "devil_fruit_based"
+    }
+  },
+  "relations": [
+    {
+      "type": "enabled-by-fruit",
+      "target": "devil-fruit:kage-kage-no-mi",
+      "qualifiers": {
+        "since": "manga-chapter:477"
+      }
+    }
+  ]
+}

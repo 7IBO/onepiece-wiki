@@ -1,0 +1,25 @@
+{
+  "id": "technique:okori-jogo",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "okori-jogo",
+  "canonical_name_key": "technique.okori-jogo.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.okori-jogo.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:1037"
+      },
+      {
+        "value_key": "technique.okori-jogo.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:1037"
+      }
+    ],
+    "technique_type": {
+      "value": "weapon_based"
+    }
+  },
+  "relations": []
+}

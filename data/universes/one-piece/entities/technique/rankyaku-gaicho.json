@@ -1,0 +1,33 @@
+{
+  "id": "technique:rankyaku-gaicho",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "rankyaku-gaicho",
+  "canonical_name_key": "technique.rankyaku-gaicho.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.rankyaku-gaicho.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:422"
+      },
+      {
+        "value_key": "technique.rankyaku-gaicho.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:422"
+      }
+    ],
+    "technique_type": {
+      "value": "devil_fruit_based"
+    }
+  },
+  "relations": [
+    {
+      "type": "enabled-by-fruit",
+      "target": "devil-fruit:neko-neko-no-mi-model-leopard",
+      "qualifiers": {
+        "since": "manga-chapter:422"
+      }
+    }
+  ]
+}

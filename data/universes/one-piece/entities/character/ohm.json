@@ -81,6 +81,41 @@
       "qualifiers": {
         "since": "manga-chapter:1024"
       }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:eisen-back",
+      "qualifiers": {
+        "since": "manga-chapter:271"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:eisen-fan",
+      "qualifiers": {
+        "since": "manga-chapter:271"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:eisen-fleuret",
+      "qualifiers": {
+        "since": "manga-chapter:271"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:eisen-fork",
+      "qualifiers": {
+        "since": "manga-chapter:271"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:eisen-whip",
+      "qualifiers": {
+        "since": "manga-chapter:271"
+      }
     }
   ]
 }

@@ -76,6 +76,13 @@
       "qualifiers": {
         "since": "manga-chapter:616"
       }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:t-shot",
+      "qualifiers": {
+        "since": "manga-chapter:642"
+      }
     }
   ]
 }

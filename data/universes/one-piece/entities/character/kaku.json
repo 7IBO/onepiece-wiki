@@ -112,6 +112,139 @@
       "qualifiers": {
         "since": "manga-chapter:1024"
       }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:rankyaku-sen",
+      "qualifiers": {
+        "since": "manga-chapter:372"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:rankyaku-hakurai",
+      "qualifiers": {
+        "since": "manga-chapter:401"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:rankyaku-ran",
+      "qualifiers": {
+        "since": "manga-chapter:401"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:henkei-jinjugata",
+      "qualifiers": {
+        "since": "manga-chapter:402"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:rankyaku-amane-dachi",
+      "qualifiers": {
+        "since": "manga-chapter:402"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:bigan",
+      "qualifiers": {
+        "since": "manga-chapter:413"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:kama-kirin",
+      "qualifiers": {
+        "since": "manga-chapter:416"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:rankyaku-kiri-shigure",
+      "qualifiers": {
+        "since": "manga-chapter:416"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:rankyaku-rodan",
+      "qualifiers": {
+        "since": "manga-chapter:416"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:tekkai-mushikaku",
+      "qualifiers": {
+        "since": "manga-chapter:416"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:gekirin",
+      "qualifiers": {
+        "since": "manga-chapter:417"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:henchikirin",
+      "qualifiers": {
+        "since": "manga-chapter:417"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:kirin-hodai",
+      "qualifiers": {
+        "since": "manga-chapter:417"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:kyoku-bigan-kirimanjaro",
+      "qualifiers": {
+        "since": "manga-chapter:417"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:mochikirin",
+      "qualifiers": {
+        "since": "manga-chapter:417"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:pasta-machine",
+      "qualifiers": {
+        "since": "manga-chapter:417"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:rankyaku-neji-hakujin",
+      "qualifiers": {
+        "since": "manga-chapter:417"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:rankyaku-shuriken",
+      "qualifiers": {
+        "since": "manga-chapter:417"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:kiriman-gyro",
+      "qualifiers": {
+        "since": "manga-chapter:1072"
+      }
     }
   ]
 }

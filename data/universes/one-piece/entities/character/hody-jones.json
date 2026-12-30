@@ -85,6 +85,41 @@
       "qualifiers": {
         "since": "manga-chapter:611"
       }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:soshark",
+      "qualifiers": {
+        "since": "manga-chapter:617"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:yabusame",
+      "qualifiers": {
+        "since": "manga-chapter:617"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:uchimizu",
+      "qualifiers": {
+        "since": "manga-chapter:631"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:umidaiko",
+      "qualifiers": {
+        "since": "manga-chapter:641"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:murasame",
+      "qualifiers": {
+        "since": "manga-chapter:645"
+      }
     }
   ]
 }

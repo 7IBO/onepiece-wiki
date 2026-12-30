@@ -51,6 +51,13 @@
       "qualifiers": {
         "since": "manga-chapter:1108"
       }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:tosa-gami",
+      "qualifiers": {
+        "since": "manga-chapter:1108"
+      }
     }
   ]
 }

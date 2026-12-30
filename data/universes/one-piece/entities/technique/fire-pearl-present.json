@@ -1,0 +1,20 @@
+{
+  "id": "technique:fire-pearl-present",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "fire-pearl-present",
+  "canonical_name_key": "technique.fire-pearl-present.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.fire-pearl-present.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:55"
+      }
+    ],
+    "technique_type": {
+      "value": "signature"
+    }
+  },
+  "relations": []
+}

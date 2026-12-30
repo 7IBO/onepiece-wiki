@@ -87,6 +87,13 @@
       "qualifiers": {
         "since": "manga-chapter:1024"
       }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:shugo-roppu",
+      "qualifiers": {
+        "since": "manga-chapter:1087"
+      }
     }
   ]
 }

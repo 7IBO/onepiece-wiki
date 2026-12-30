@@ -94,6 +94,104 @@
       "qualifiers": {
         "since": "manga-chapter:1024"
       }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:mashiroshiro-daisakusen",
+      "qualifiers": {
+        "since": "manga-chapter:308"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:noro-noro-beam",
+      "qualifiers": {
+        "since": "manga-chapter:308"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:uso-goal-daisakusen",
+      "qualifiers": {
+        "since": "manga-chapter:308"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:uso-shiji-daisakusen",
+      "qualifiers": {
+        "since": "manga-chapter:308"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:kyubi-rush",
+      "qualifiers": {
+        "since": "manga-chapter:314"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:noro-noro-foxy-face-bombs",
+      "qualifiers": {
+        "since": "manga-chapter:314"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:counter-fox-blow",
+      "qualifiers": {
+        "since": "manga-chapter:315"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:foxy-shichihenge",
+      "qualifiers": {
+        "since": "manga-chapter:315"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:gorilla-punch-golden-hits",
+      "qualifiers": {
+        "since": "manga-chapter:316"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:megaton-kyubi-rush",
+      "qualifiers": {
+        "since": "manga-chapter:316"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:mirror-racket",
+      "qualifiers": {
+        "since": "manga-chapter:316"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:noro-marble-oni-coach",
+      "qualifiers": {
+        "since": "manga-chapter:316"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:noro-noro-beam-sword",
+      "qualifiers": {
+        "since": "manga-chapter:316"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:kuyashimagire-ipponzeoi",
+      "qualifiers": {
+        "since": "manga-chapter:318"
+      }
     }
   ]
 }

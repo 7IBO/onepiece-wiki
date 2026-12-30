@@ -1,0 +1,28 @@
+{
+  "id": "technique:rakko-hammer",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "rakko-hammer",
+  "canonical_name_key": "technique.rakko-hammer.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.rakko-hammer.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:1108"
+      }
+    ],
+    "technique_type": {
+      "value": "devil_fruit_based"
+    }
+  },
+  "relations": [
+    {
+      "type": "enabled-by-fruit",
+      "target": "devil-fruit:rako-rako-no-mi",
+      "qualifiers": {
+        "since": "manga-chapter:1108"
+      }
+    }
+  ]
+}

@@ -8,7 +8,9 @@
   },
   "valid_from_types": ["technique"],
   "valid_to_types": ["devil-fruit"],
-  "qualifiers": [],
+  "qualifiers": [
+    { "id": "since", "value_type": "source_ref", "required": false }
+  ],
   "allow_multiple_concurrent": false,
   "inverse_inferred": true
 }

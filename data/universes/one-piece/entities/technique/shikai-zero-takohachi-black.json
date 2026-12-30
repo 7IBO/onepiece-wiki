@@ -1,0 +1,25 @@
+{
+  "id": "technique:shikai-zero-takohachi-black",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "shikai-zero-takohachi-black",
+  "canonical_name_key": "technique.shikai-zero-takohachi-black.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.shikai-zero-takohachi-black.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:83"
+      },
+      {
+        "value_key": "technique.shikai-zero-takohachi-black.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:83"
+      }
+    ],
+    "technique_type": {
+      "value": "signature"
+    }
+  },
+  "relations": []
+}

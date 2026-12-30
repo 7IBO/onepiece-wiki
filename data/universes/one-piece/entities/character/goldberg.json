@@ -83,6 +83,13 @@
       "qualifiers": {
         "since": "manga-chapter:866"
       }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:san-sho-gokoku",
+      "qualifiers": {
+        "since": "manga-chapter:1173"
+      }
     }
   ]
 }

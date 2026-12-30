@@ -1,0 +1,25 @@
+{
+  "id": "technique:ichirin-zashi",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "ichirin-zashi",
+  "canonical_name_key": "technique.ichirin-zashi.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.ichirin-zashi.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:17"
+      },
+      {
+        "value_key": "technique.ichirin-zashi.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:17"
+      }
+    ],
+    "technique_type": {
+      "value": "signature"
+    }
+  },
+  "relations": []
+}

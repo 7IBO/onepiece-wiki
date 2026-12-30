@@ -1,0 +1,25 @@
+{
+  "id": "technique:tendron",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "tendron",
+  "canonical_name_key": "technique.tendron.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.tendron.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:189"
+      },
+      {
+        "value_key": "technique.tendron.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:189"
+      }
+    ],
+    "technique_type": {
+      "value": "hand_to_hand"
+    }
+  },
+  "relations": []
+}

@@ -123,6 +123,13 @@
       "qualifiers": {
         "since": "manga-chapter:610"
       }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:ryugu-romon",
+      "qualifiers": {
+        "since": "manga-chapter:631"
+      }
     }
   ]
 }

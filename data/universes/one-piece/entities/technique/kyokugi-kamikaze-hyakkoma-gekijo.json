@@ -1,0 +1,25 @@
+{
+  "id": "technique:kyokugi-kamikaze-hyakkoma-gekijo",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "kyokugi-kamikaze-hyakkoma-gekijo",
+  "canonical_name_key": "technique.kyokugi-kamikaze-hyakkoma-gekijo.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.kyokugi-kamikaze-hyakkoma-gekijo.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:17"
+      },
+      {
+        "value_key": "technique.kyokugi-kamikaze-hyakkoma-gekijo.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:17"
+      }
+    ],
+    "technique_type": {
+      "value": "signature"
+    }
+  },
+  "relations": []
+}

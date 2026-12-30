@@ -1,0 +1,25 @@
+{
+  "id": "technique:ninpo-daisuki-no-jutsu",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "ninpo-daisuki-no-jutsu",
+  "canonical_name_key": "technique.ninpo-daisuki-no-jutsu.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.ninpo-daisuki-no-jutsu.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:820"
+      },
+      {
+        "value_key": "technique.ninpo-daisuki-no-jutsu.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:820"
+      }
+    ],
+    "technique_type": {
+      "value": "signature"
+    }
+  },
+  "relations": []
+}

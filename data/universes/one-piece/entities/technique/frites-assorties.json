@@ -1,0 +1,25 @@
+{
+  "id": "technique:frites-assorties",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "frites-assorties",
+  "canonical_name_key": "technique.frites-assorties.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.frites-assorties.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:368"
+      },
+      {
+        "value_key": "technique.frites-assorties.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:368"
+      }
+    ],
+    "technique_type": {
+      "value": "hand_to_hand"
+    }
+  },
+  "relations": []
+}

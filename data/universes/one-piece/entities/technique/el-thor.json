@@ -1,0 +1,33 @@
+{
+  "id": "technique:el-thor",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "el-thor",
+  "canonical_name_key": "technique.el-thor.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.el-thor.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:273"
+      },
+      {
+        "value_key": "technique.el-thor.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:273"
+      }
+    ],
+    "technique_type": {
+      "value": "devil_fruit_based"
+    }
+  },
+  "relations": [
+    {
+      "type": "enabled-by-fruit",
+      "target": "devil-fruit:goro-goro-no-mi",
+      "qualifiers": {
+        "since": "manga-chapter:273"
+      }
+    }
+  ]
+}

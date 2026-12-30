@@ -37,6 +37,41 @@
       "qualifiers": {
         "role": "primary_portrait"
       }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:dobikkuri-marimo-quatro-axe",
+      "qualifiers": {
+        "since": "manga-chapter:149"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:dobikkuri-marimo-quatro-hammer",
+      "qualifiers": {
+        "since": "manga-chapter:149"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:happo-yukidaore",
+      "qualifiers": {
+        "since": "manga-chapter:149"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:yukidoke-no-ya-marimo",
+      "qualifiers": {
+        "since": "manga-chapter:149"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:yukiwariso",
+      "qualifiers": {
+        "since": "manga-chapter:149"
+      }
     }
   ]
 }

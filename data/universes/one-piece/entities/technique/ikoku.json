@@ -1,0 +1,33 @@
+{
+  "id": "technique:ikoku",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "ikoku",
+  "canonical_name_key": "technique.ikoku.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.ikoku.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:874"
+      },
+      {
+        "value_key": "technique.ikoku.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:874"
+      }
+    ],
+    "technique_type": {
+      "value": "signature"
+    }
+  },
+  "relations": [
+    {
+      "type": "enabled-by-fruit",
+      "target": "devil-fruit:soru-soru-no-mi",
+      "qualifiers": {
+        "since": "manga-chapter:874"
+      }
+    }
+  ]
+}

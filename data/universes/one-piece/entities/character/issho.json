@@ -102,6 +102,20 @@
       "qualifiers": {
         "since": "manga-chapter:1024"
       }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:gravito",
+      "qualifiers": {
+        "since": "manga-chapter:757"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:moko",
+      "qualifiers": {
+        "since": "manga-chapter:757"
+      }
     }
   ]
 }

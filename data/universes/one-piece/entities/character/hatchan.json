@@ -79,6 +79,69 @@
       "qualifiers": {
         "since": "manga-chapter:75"
       }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:shikai-zero-takohachi-black",
+      "qualifiers": {
+        "since": "manga-chapter:83"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:takohachi-black-on-the-rock",
+      "qualifiers": {
+        "since": "manga-chapter:83"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:tako-san-ren-shin-ken-shira-ha-dori",
+      "qualifiers": {
+        "since": "manga-chapter:84"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:takohachi-number-nine",
+      "qualifiers": {
+        "since": "manga-chapter:84"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:takoyaki-punch",
+      "qualifiers": {
+        "since": "manga-chapter:84"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:rokutoryu-ogi-rokuto-no-waltz",
+      "qualifiers": {
+        "since": "manga-chapter:85"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:shin-shun-tako-age-taikai",
+      "qualifiers": {
+        "since": "manga-chapter:85"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:takoashi-kiken",
+      "qualifiers": {
+        "since": "manga-chapter:85"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:takotsubo-no-kamae",
+      "qualifiers": {
+        "since": "manga-chapter:85"
+      }
     }
   ]
 }

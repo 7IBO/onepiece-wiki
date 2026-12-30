@@ -1,0 +1,25 @@
+{
+  "id": "technique:nigiri",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "nigiri",
+  "canonical_name_key": "technique.nigiri.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.nigiri.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:416"
+      },
+      {
+        "value_key": "technique.nigiri.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:416"
+      }
+    ],
+    "technique_type": {
+      "value": "swordsmanship"
+    }
+  },
+  "relations": []
+}

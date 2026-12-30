@@ -77,6 +77,13 @@
       "qualifiers": {
         "since": "manga-chapter:931"
       }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:ninpo-mimitabu-cracker",
+      "qualifiers": {
+        "since": "manga-chapter:1022"
+      }
     }
   ]
 }

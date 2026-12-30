@@ -1,0 +1,33 @@
+{
+  "id": "technique:spring-death-knock",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "spring-death-knock",
+  "canonical_name_key": "technique.spring-death-knock.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.spring-death-knock.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:707"
+      },
+      {
+        "value_key": "technique.spring-death-knock.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:707"
+      }
+    ],
+    "technique_type": {
+      "value": "devil_fruit_based"
+    }
+  },
+  "relations": [
+    {
+      "type": "enabled-by-fruit",
+      "target": "devil-fruit:bane-bane-no-mi",
+      "qualifiers": {
+        "since": "manga-chapter:707"
+      }
+    }
+  ]
+}

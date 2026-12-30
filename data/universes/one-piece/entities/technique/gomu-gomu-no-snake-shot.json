@@ -1,0 +1,33 @@
+{
+  "id": "technique:gomu-gomu-no-snake-shot",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "gomu-gomu-no-snake-shot",
+  "canonical_name_key": "technique.gomu-gomu-no-snake-shot.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.gomu-gomu-no-snake-shot.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:639"
+      },
+      {
+        "value_key": "technique.gomu-gomu-no-snake-shot.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:639"
+      }
+    ],
+    "technique_type": {
+      "value": "devil_fruit_based"
+    }
+  },
+  "relations": [
+    {
+      "type": "enabled-by-fruit",
+      "target": "devil-fruit:gomu-gomu-no-mi",
+      "qualifiers": {
+        "since": "manga-chapter:639"
+      }
+    }
+  ]
+}

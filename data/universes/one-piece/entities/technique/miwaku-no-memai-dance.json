@@ -1,0 +1,25 @@
+{
+  "id": "technique:miwaku-no-memai-dance",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "miwaku-no-memai-dance",
+  "canonical_name_key": "technique.miwaku-no-memai-dance.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.miwaku-no-memai-dance.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:110"
+      },
+      {
+        "value_key": "technique.miwaku-no-memai-dance.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:110"
+      }
+    ],
+    "technique_type": {
+      "value": "weapon_based"
+    }
+  },
+  "relations": []
+}

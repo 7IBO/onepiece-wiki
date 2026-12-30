@@ -90,6 +90,13 @@
       "qualifiers": {
         "since": "manga-chapter:772"
       }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:hakai-ho",
+      "qualifiers": {
+        "since": "manga-chapter:715"
+      }
     }
   ]
 }

@@ -97,6 +97,13 @@
       "qualifiers": {
         "since": "manga-chapter:1024"
       }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:numa-numa-no-gatling-gun",
+      "qualifiers": {
+        "since": "manga-chapter:652"
+      }
     }
   ]
 }

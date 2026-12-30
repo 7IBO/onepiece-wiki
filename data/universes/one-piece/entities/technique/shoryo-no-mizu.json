@@ -1,0 +1,25 @@
+{
+  "id": "technique:shoryo-no-mizu",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "shoryo-no-mizu",
+  "canonical_name_key": "technique.shoryo-no-mizu.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.shoryo-no-mizu.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:88"
+      },
+      {
+        "value_key": "technique.shoryo-no-mizu.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:88"
+      }
+    ],
+    "technique_type": {
+      "value": "signature"
+    }
+  },
+  "relations": []
+}

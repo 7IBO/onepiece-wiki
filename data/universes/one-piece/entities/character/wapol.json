@@ -97,6 +97,55 @@
       "qualifiers": {
         "since": "manga-chapter:1024"
       }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:yukigesho",
+      "qualifiers": {
+        "since": "manga-chapter:138"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:baku-baku-factory",
+      "qualifiers": {
+        "since": "manga-chapter:147"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:baku-baku-shock",
+      "qualifiers": {
+        "since": "manga-chapter:147"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:wapol-house",
+      "qualifiers": {
+        "since": "manga-chapter:147"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:ningen-heiki",
+      "qualifiers": {
+        "since": "manga-chapter:150"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:slim-up-wapol",
+      "qualifiers": {
+        "since": "manga-chapter:150"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:bero-cannon",
+      "qualifiers": {
+        "since": "manga-chapter:151"
+      }
     }
   ]
 }

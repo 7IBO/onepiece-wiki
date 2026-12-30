@@ -1,0 +1,25 @@
+{
+  "id": "technique:umidaiko",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "umidaiko",
+  "canonical_name_key": "technique.umidaiko.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.umidaiko.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:641"
+      },
+      {
+        "value_key": "technique.umidaiko.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:641"
+      }
+    ],
+    "technique_type": {
+      "value": "hand_to_hand"
+    }
+  },
+  "relations": []
+}

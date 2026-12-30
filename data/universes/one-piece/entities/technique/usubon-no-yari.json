@@ -1,0 +1,25 @@
+{
+  "id": "technique:usubon-no-yari",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "usubon-no-yari",
+  "canonical_name_key": "technique.usubon-no-yari.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.usubon-no-yari.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:646"
+      },
+      {
+        "value_key": "technique.usubon-no-yari.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:646"
+      }
+    ],
+    "technique_type": {
+      "value": "signature"
+    }
+  },
+  "relations": []
+}

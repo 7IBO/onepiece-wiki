@@ -1,0 +1,33 @@
+{
+  "id": "technique:mizu-mizu-no-pistol",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "mizu-mizu-no-pistol",
+  "canonical_name_key": "technique.mizu-mizu-no-pistol.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.mizu-mizu-no-pistol.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:201"
+      },
+      {
+        "value_key": "technique.mizu-mizu-no-pistol.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:201"
+      }
+    ],
+    "technique_type": {
+      "value": "devil_fruit_based"
+    }
+  },
+  "relations": [
+    {
+      "type": "enabled-by-fruit",
+      "target": "devil-fruit:gomu-gomu-no-mi",
+      "qualifiers": {
+        "since": "manga-chapter:201"
+      }
+    }
+  ]
+}

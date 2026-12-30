@@ -7,7 +7,7 @@ const DB_PATH = resolve(import.meta.dirname, '..', '..', '..', '..', 'dist', 'on
 
 // A page whose name is not reached shows its address, which gives it away (ADR-151).
 test.skipIf(!existsSync(DB_PATH))(
-  'no fact of a character, a fruit, a ship or a weapon is dated before the chapter that names it',
+  'no fact of a character, a fruit, a ship, a weapon or a technique is dated before the chapter that names it',
   async () => {
     const db = await import('../db.ts');
     const { entryOf } = await import('../entry.ts');
@@ -15,7 +15,7 @@ test.skipIf(!existsSync(DB_PATH))(
       source?.startsWith('manga-chapter:') === true ? Number(source.split(':')[1]) : null;
     const early: string[] = [];
     for (const row of db.listGateKeys()) {
-      if (!/^(character|devil-fruit|ship|weapon):/.test(row.id)) continue;
+      if (!/^(character|devil-fruit|ship|weapon|technique):/.test(row.id)) continue;
       // Where the page really opens: a chapter that draws it counts too.
       const opens = chapterOf(entryOf(row.id));
       const named = db.listProperties(row.id)
@@ -28,17 +28,17 @@ test.skipIf(!existsSync(DB_PATH))(
   },
 );
 
-// Without a chapter, an origin or a race would show to every reader (ADR-155, ADR-156).
-test('every origin and race of a character says its chapter', async () => {
-  const root = resolve(
-    import.meta.dirname,
-    '../../../../data/universes/one-piece/entities/character',
-  );
+// Without a chapter, these links would show to every reader (ADR-155, ADR-156, ADR-157).
+test.each([
+  ['character', ['originates-from', 'belongs-to-race', 'uses-technique']],
+  ['technique', ['enabled-by-fruit']],
+])('every dated link of a %s says its chapter', async (type, dated) => {
+  const root = resolve(import.meta.dirname, '../../../../data/universes/one-piece/entities', type);
   const undated: string[] = [];
   for await (const file of new Bun.Glob('*.json').scan(root)) {
     const { relations } = await Bun.file(resolve(root, file)).json();
     for (const link of relations ?? []) {
-      if (!['originates-from', 'belongs-to-race'].includes(link.type)) continue;
+      if (!dated.includes(link.type)) continue;
       if (!link.qualifiers?.since) undated.push(file);
     }
   }

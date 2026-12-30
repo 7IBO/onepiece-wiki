@@ -78,6 +78,69 @@
       "qualifiers": {
         "since": "manga-chapter:75"
       }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:hyakumaigawara-seiken",
+      "qualifiers": {
+        "since": "manga-chapter:84"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:appakushi-chokka-koro",
+      "qualifiers": {
+        "since": "manga-chapter:86"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:itomaki-kumite",
+      "qualifiers": {
+        "since": "manga-chapter:86"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:jodan-bakusho",
+      "qualifiers": {
+        "since": "manga-chapter:86"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:ka-ka-kakato-otoshi",
+      "qualifiers": {
+        "since": "manga-chapter:86"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:kachiage-haisoku",
+      "qualifiers": {
+        "since": "manga-chapter:86"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:kaisoku-harakudashigeri",
+      "qualifiers": {
+        "since": "manga-chapter:86"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:senmaigawara-seiken",
+      "qualifiers": {
+        "since": "manga-chapter:86"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:wanto-giri",
+      "qualifiers": {
+        "since": "manga-chapter:86"
+      }
     }
   ]
 }

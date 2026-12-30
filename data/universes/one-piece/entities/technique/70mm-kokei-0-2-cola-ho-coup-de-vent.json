@@ -1,0 +1,25 @@
+{
+  "id": "technique:70mm-kokei-0-2-cola-ho-coup-de-vent",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "70mm-kokei-0-2-cola-ho-coup-de-vent",
+  "canonical_name_key": "technique.70mm-kokei-0-2-cola-ho-coup-de-vent.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.70mm-kokei-0-2-cola-ho-coup-de-vent.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:406"
+      },
+      {
+        "value_key": "technique.70mm-kokei-0-2-cola-ho-coup-de-vent.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:406"
+      }
+    ],
+    "technique_type": {
+      "value": "weapon_based"
+    }
+  },
+  "relations": []
+}

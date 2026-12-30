@@ -69,6 +69,20 @@
       "qualifiers": {
         "since": "manga-chapter:1024"
       }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:rarara-rambo",
+      "qualifiers": {
+        "since": "manga-chapter:715"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:jake-jake-ninin-baori",
+      "qualifiers": {
+        "since": "manga-chapter:716"
+      }
     }
   ]
 }

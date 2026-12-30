@@ -1,0 +1,33 @@
+{
+  "id": "technique:gagan",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "gagan",
+  "canonical_name_key": "technique.gagan.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.gagan.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:1017"
+      },
+      {
+        "value_key": "technique.gagan.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:1017"
+      }
+    ],
+    "technique_type": {
+      "value": "hand_to_hand"
+    }
+  },
+  "relations": [
+    {
+      "type": "enabled-by-fruit",
+      "target": "devil-fruit:neko-neko-no-mi-model-saber-tiger",
+      "qualifiers": {
+        "since": "manga-chapter:1017"
+      }
+    }
+  ]
+}

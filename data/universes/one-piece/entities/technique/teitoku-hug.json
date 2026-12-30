@@ -1,0 +1,20 @@
+{
+  "id": "technique:teitoku-hug",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "teitoku-hug",
+  "canonical_name_key": "technique.teitoku-hug.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.teitoku-hug.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:749"
+      }
+    ],
+    "technique_type": {
+      "value": "signature"
+    }
+  },
+  "relations": []
+}

@@ -1,0 +1,25 @@
+{
+  "id": "technique:kosoku-no-ken-henry-blazer",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "kosoku-no-ken-henry-blazer",
+  "canonical_name_key": "technique.kosoku-no-ken-henry-blazer.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.kosoku-no-ken-henry-blazer.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:898"
+      },
+      {
+        "value_key": "technique.kosoku-no-ken-henry-blazer.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:898"
+      }
+    ],
+    "technique_type": {
+      "value": "signature"
+    }
+  },
+  "relations": []
+}

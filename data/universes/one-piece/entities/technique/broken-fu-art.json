@@ -1,0 +1,28 @@
+{
+  "id": "technique:broken-fu-art",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "broken-fu-art",
+  "canonical_name_key": "technique.broken-fu-art.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.broken-fu-art.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:718"
+      }
+    ],
+    "technique_type": {
+      "value": "devil_fruit_based"
+    }
+  },
+  "relations": [
+    {
+      "type": "enabled-by-fruit",
+      "target": "devil-fruit:ato-ato-no-mi",
+      "qualifiers": {
+        "since": "manga-chapter:718"
+      }
+    }
+  ]
+}

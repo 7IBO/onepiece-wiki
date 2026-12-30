@@ -1,0 +1,25 @@
+{
+  "id": "technique:cuisseau-shoot",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "cuisseau-shoot",
+  "canonical_name_key": "technique.cuisseau-shoot.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.cuisseau-shoot.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:415"
+      },
+      {
+        "value_key": "technique.cuisseau-shoot.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:415"
+      }
+    ],
+    "technique_type": {
+      "value": "hand_to_hand"
+    }
+  },
+  "relations": []
+}

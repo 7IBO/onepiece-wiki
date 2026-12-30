@@ -1,0 +1,25 @@
+{
+  "id": "technique:soshark",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "soshark",
+  "canonical_name_key": "technique.soshark.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.soshark.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:617"
+      },
+      {
+        "value_key": "technique.soshark.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:617"
+      }
+    ],
+    "technique_type": {
+      "value": "hand_to_hand"
+    }
+  },
+  "relations": []
+}

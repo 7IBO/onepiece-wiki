@@ -75,6 +75,13 @@
       "qualifiers": {
         "since": "manga-chapter:666"
       }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:tsurara-kenzan",
+      "qualifiers": {
+        "since": "manga-chapter:667"
+      }
     }
   ]
 }

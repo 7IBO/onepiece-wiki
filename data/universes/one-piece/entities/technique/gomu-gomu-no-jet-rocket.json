@@ -1,0 +1,33 @@
+{
+  "id": "technique:gomu-gomu-no-jet-rocket",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "gomu-gomu-no-jet-rocket",
+  "canonical_name_key": "technique.gomu-gomu-no-jet-rocket.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.gomu-gomu-no-jet-rocket.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:482"
+      },
+      {
+        "value_key": "technique.gomu-gomu-no-jet-rocket.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:482"
+      }
+    ],
+    "technique_type": {
+      "value": "devil_fruit_based"
+    }
+  },
+  "relations": [
+    {
+      "type": "enabled-by-fruit",
+      "target": "devil-fruit:gomu-gomu-no-mi",
+      "qualifiers": {
+        "since": "manga-chapter:482"
+      }
+    }
+  ]
+}

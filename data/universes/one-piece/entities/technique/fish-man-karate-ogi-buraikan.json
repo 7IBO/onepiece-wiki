@@ -1,0 +1,25 @@
+{
+  "id": "technique:fish-man-karate-ogi-buraikan",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "fish-man-karate-ogi-buraikan",
+  "canonical_name_key": "technique.fish-man-karate-ogi-buraikan.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.fish-man-karate-ogi-buraikan.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:646"
+      },
+      {
+        "value_key": "technique.fish-man-karate-ogi-buraikan.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:646"
+      }
+    ],
+    "technique_type": {
+      "value": "hand_to_hand"
+    }
+  },
+  "relations": []
+}

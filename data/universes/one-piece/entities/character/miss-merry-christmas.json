@@ -73,6 +73,41 @@
       "qualifiers": {
         "since": "manga-chapter:1024"
       }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:mogu-mogu-impact",
+      "qualifiers": {
+        "since": "manga-chapter:185"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:mogura-banana",
+      "qualifiers": {
+        "since": "manga-chapter:185"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:mogura-tonpo-mogugyo",
+      "qualifiers": {
+        "since": "manga-chapter:185"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:mogurazuka-highway",
+      "qualifiers": {
+        "since": "manga-chapter:185"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:mogurazuka-yonban-kousaten",
+      "qualifiers": {
+        "since": "manga-chapter:186"
+      }
     }
   ]
 }

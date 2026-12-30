@@ -1,0 +1,33 @@
+{
+  "id": "technique:mamaragan",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "mamaragan",
+  "canonical_name_key": "technique.mamaragan.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.mamaragan.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:285"
+      },
+      {
+        "value_key": "technique.mamaragan.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:285"
+      }
+    ],
+    "technique_type": {
+      "value": "devil_fruit_based"
+    }
+  },
+  "relations": [
+    {
+      "type": "enabled-by-fruit",
+      "target": "devil-fruit:goro-goro-no-mi",
+      "qualifiers": {
+        "since": "manga-chapter:285"
+      }
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "id": "technique:o-kanabashi",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "o-kanabashi",
+  "canonical_name_key": "technique.o-kanabashi.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.o-kanabashi.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:545"
+      },
+      {
+        "value_key": "technique.o-kanabashi.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:545"
+      }
+    ],
+    "technique_type": {
+      "value": "devil_fruit_based"
+    }
+  },
+  "relations": [
+    {
+      "type": "enabled-by-fruit",
+      "target": "devil-fruit:choki-choki-no-mi",
+      "qualifiers": {
+        "since": "manga-chapter:545"
+      }
+    }
+  ]
+}

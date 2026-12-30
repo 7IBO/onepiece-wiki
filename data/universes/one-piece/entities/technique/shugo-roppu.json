@@ -1,0 +1,28 @@
+{
+  "id": "technique:shugo-roppu",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "shugo-roppu",
+  "canonical_name_key": "technique.shugo-roppu.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.shugo-roppu.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:1087"
+      }
+    ],
+    "technique_type": {
+      "value": "devil_fruit_based"
+    }
+  },
+  "relations": [
+    {
+      "type": "enabled-by-fruit",
+      "target": "devil-fruit:gabu-gabu-no-mi",
+      "qualifiers": {
+        "since": "manga-chapter:1087"
+      }
+    }
+  ]
+}

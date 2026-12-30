@@ -1,0 +1,25 @@
+{
+  "id": "technique:blue-hole",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "blue-hole",
+  "canonical_name_key": "technique.blue-hole.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.blue-hole.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:1081"
+      },
+      {
+        "value_key": "technique.blue-hole.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:1081"
+      }
+    ],
+    "technique_type": {
+      "value": "signature"
+    }
+  },
+  "relations": []
+}

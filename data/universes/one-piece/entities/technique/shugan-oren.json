@@ -1,0 +1,20 @@
+{
+  "id": "technique:shugan-oren",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "shugan-oren",
+  "canonical_name_key": "technique.shugan-oren.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.shugan-oren.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:1077"
+      }
+    ],
+    "technique_type": {
+      "value": "hand_to_hand"
+    }
+  },
+  "relations": []
+}

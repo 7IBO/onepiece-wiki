@@ -1,0 +1,20 @@
+{
+  "id": "technique:shark-on-tooth",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "shark-on-tooth",
+  "canonical_name_key": "technique.shark-on-tooth.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.shark-on-tooth.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:93"
+      }
+    ],
+    "technique_type": {
+      "value": "signature"
+    }
+  },
+  "relations": []
+}

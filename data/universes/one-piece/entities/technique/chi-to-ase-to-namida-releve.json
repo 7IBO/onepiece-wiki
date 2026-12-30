@@ -1,0 +1,25 @@
+{
+  "id": "technique:chi-to-ase-to-namida-releve",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "chi-to-ase-to-namida-releve",
+  "canonical_name_key": "technique.chi-to-ase-to-namida-releve.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.chi-to-ase-to-namida-releve.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:183"
+      },
+      {
+        "value_key": "technique.chi-to-ase-to-namida-releve.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:183"
+      }
+    ],
+    "technique_type": {
+      "value": "hand_to_hand"
+    }
+  },
+  "relations": []
+}

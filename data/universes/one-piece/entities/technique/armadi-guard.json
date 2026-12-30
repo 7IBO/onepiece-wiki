@@ -1,0 +1,20 @@
+{
+  "id": "technique:armadi-guard",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "armadi-guard",
+  "canonical_name_key": "technique.armadi-guard.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.armadi-guard.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:939"
+      }
+    ],
+    "technique_type": {
+      "value": "signature"
+    }
+  },
+  "relations": []
+}

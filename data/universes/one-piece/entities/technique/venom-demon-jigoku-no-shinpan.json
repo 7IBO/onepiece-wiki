@@ -1,0 +1,33 @@
+{
+  "id": "technique:venom-demon-jigoku-no-shinpan",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "venom-demon-jigoku-no-shinpan",
+  "canonical_name_key": "technique.venom-demon-jigoku-no-shinpan.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.venom-demon-jigoku-no-shinpan.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:547"
+      },
+      {
+        "value_key": "technique.venom-demon-jigoku-no-shinpan.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:547"
+      }
+    ],
+    "technique_type": {
+      "value": "devil_fruit_based"
+    }
+  },
+  "relations": [
+    {
+      "type": "enabled-by-fruit",
+      "target": "devil-fruit:doku-doku-no-mi",
+      "qualifiers": {
+        "since": "manga-chapter:547"
+      }
+    }
+  ]
+}

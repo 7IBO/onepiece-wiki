@@ -78,6 +78,13 @@
       "qualifiers": {
         "role": "primary_portrait"
       }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:higanbana",
+      "qualifiers": {
+        "since": "manga-chapter:1161"
+      }
     }
   ]
 }

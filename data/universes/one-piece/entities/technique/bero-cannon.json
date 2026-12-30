@@ -1,0 +1,33 @@
+{
+  "id": "technique:bero-cannon",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "bero-cannon",
+  "canonical_name_key": "technique.bero-cannon.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.bero-cannon.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:151"
+      },
+      {
+        "value_key": "technique.bero-cannon.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:151"
+      }
+    ],
+    "technique_type": {
+      "value": "devil_fruit_based"
+    }
+  },
+  "relations": [
+    {
+      "type": "enabled-by-fruit",
+      "target": "devil-fruit:baku-baku-no-mi",
+      "qualifiers": {
+        "since": "manga-chapter:151"
+      }
+    }
+  ]
+}

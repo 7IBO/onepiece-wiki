@@ -154,6 +154,13 @@
       "qualifiers": {
         "since": "manga-chapter:1158"
       }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:kamusari",
+      "qualifiers": {
+        "since": "manga-chapter:1079"
+      }
     }
   ]
 }

@@ -79,6 +79,20 @@
       "qualifiers": {
         "since": "manga-chapter:1024"
       }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:cat-the-funjatta",
+      "qualifiers": {
+        "since": "manga-chapter:32"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:neko-yanagi-daikoshin",
+      "qualifiers": {
+        "since": "manga-chapter:32"
+      }
     }
   ]
 }

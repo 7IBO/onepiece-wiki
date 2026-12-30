@@ -1,0 +1,28 @@
+{
+  "id": "technique:door-door",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "door-door",
+  "canonical_name_key": "technique.door-door.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.door-door.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:343"
+      }
+    ],
+    "technique_type": {
+      "value": "devil_fruit_based"
+    }
+  },
+  "relations": [
+    {
+      "type": "enabled-by-fruit",
+      "target": "devil-fruit:doa-doa-no-mi",
+      "qualifiers": {
+        "since": "manga-chapter:345"
+      }
+    }
+  ]
+}

@@ -105,6 +105,27 @@
       "qualifiers": {
         "since": "manga-chapter:1024"
       }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:hierro-lagrima-mekujira",
+      "qualifiers": {
+        "since": "manga-chapter:712"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:peeping-mind",
+      "qualifiers": {
+        "since": "manga-chapter:712"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:senrigan",
+      "qualifiers": {
+        "since": "manga-chapter:723"
+      }
     }
   ]
 }

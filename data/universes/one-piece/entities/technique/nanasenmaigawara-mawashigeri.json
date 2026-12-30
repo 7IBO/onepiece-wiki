@@ -1,0 +1,25 @@
+{
+  "id": "technique:nanasenmaigawara-mawashigeri",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "nanasenmaigawara-mawashigeri",
+  "canonical_name_key": "technique.nanasenmaigawara-mawashigeri.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.nanasenmaigawara-mawashigeri.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:639"
+      },
+      {
+        "value_key": "technique.nanasenmaigawara-mawashigeri.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:639"
+      }
+    ],
+    "technique_type": {
+      "value": "hand_to_hand"
+    }
+  },
+  "relations": []
+}

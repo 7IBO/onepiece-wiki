@@ -76,6 +76,27 @@
       "qualifiers": {
         "since": "manga-chapter:1061"
       }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:golems",
+      "qualifiers": {
+        "since": "manga-chapter:1061"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:nyudo-gunyo",
+      "qualifiers": {
+        "since": "manga-chapter:1081"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:gunyo-no-su",
+      "qualifiers": {
+        "since": "manga-chapter:1088"
+      }
     }
   ]
 }

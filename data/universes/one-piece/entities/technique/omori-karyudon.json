@@ -1,0 +1,25 @@
+{
+  "id": "technique:omori-karyudon",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "omori-karyudon",
+  "canonical_name_key": "technique.omori-karyudon.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.omori-karyudon.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:1035"
+      },
+      {
+        "value_key": "technique.omori-karyudon.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:1035"
+      }
+    ],
+    "technique_type": {
+      "value": "signature"
+    }
+  },
+  "relations": []
+}

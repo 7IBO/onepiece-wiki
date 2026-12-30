@@ -1,0 +1,33 @@
+{
+  "id": "technique:moeru-ryusoken-kaen-ryuo",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "moeru-ryusoken-kaen-ryuo",
+  "canonical_name_key": "technique.moeru-ryusoken-kaen-ryuo.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.moeru-ryusoken-kaen-ryuo.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:787"
+      },
+      {
+        "value_key": "technique.moeru-ryusoken-kaen-ryuo.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:787"
+      }
+    ],
+    "technique_type": {
+      "value": "devil_fruit_based"
+    }
+  },
+  "relations": [
+    {
+      "type": "enabled-by-fruit",
+      "target": "devil-fruit:mera-mera-no-mi",
+      "qualifiers": {
+        "since": "manga-chapter:787"
+      }
+    }
+  ]
+}

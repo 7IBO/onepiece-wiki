@@ -1,0 +1,28 @@
+{
+  "id": "technique:10-000-kilo-press",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "10-000-kilo-press",
+  "canonical_name_key": "technique.10-000-kilo-press.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.10-000-kilo-press.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:112"
+      }
+    ],
+    "technique_type": {
+      "value": "devil_fruit_based"
+    }
+  },
+  "relations": [
+    {
+      "type": "enabled-by-fruit",
+      "target": "devil-fruit:kiro-kiro-no-mi",
+      "qualifiers": {
+        "since": "manga-chapter:112"
+      }
+    }
+  ]
+}

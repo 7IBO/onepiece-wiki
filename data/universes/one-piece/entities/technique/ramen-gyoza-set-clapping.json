@@ -1,0 +1,25 @@
+{
+  "id": "technique:ramen-gyoza-set-clapping",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "ramen-gyoza-set-clapping",
+  "canonical_name_key": "technique.ramen-gyoza-set-clapping.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.ramen-gyoza-set-clapping.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:370"
+      },
+      {
+        "value_key": "technique.ramen-gyoza-set-clapping.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:370"
+      }
+    ],
+    "technique_type": {
+      "value": "hand_to_hand"
+    }
+  },
+  "relations": []
+}

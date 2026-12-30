@@ -1,0 +1,33 @@
+{
+  "id": "technique:ongle",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "ongle",
+  "canonical_name_key": "technique.ongle.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.ongle.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:1006"
+      },
+      {
+        "value_key": "technique.ongle.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:1006"
+      }
+    ],
+    "technique_type": {
+      "value": "devil_fruit_based"
+    }
+  },
+  "relations": [
+    {
+      "type": "enabled-by-fruit",
+      "target": "devil-fruit:tori-tori-no-mi-model-phoenix",
+      "qualifiers": {
+        "since": "manga-chapter:1024"
+      }
+    }
+  ]
+}

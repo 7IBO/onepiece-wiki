@@ -83,6 +83,13 @@
       "qualifiers": {
         "since": "manga-chapter:708"
       }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:yonsenmaigawara-seiken",
+      "qualifiers": {
+        "since": "manga-chapter:708"
+      }
     }
   ]
 }

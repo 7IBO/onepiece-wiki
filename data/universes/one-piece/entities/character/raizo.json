@@ -104,6 +104,55 @@
       "qualifiers": {
         "since": "manga-chapter:817"
       }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:hana-shuriken",
+      "qualifiers": {
+        "since": "manga-chapter:817"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:ninpo-bunshin-no-jutsu",
+      "qualifiers": {
+        "since": "manga-chapter:817"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:ninpo-daisuki-no-jutsu",
+      "qualifiers": {
+        "since": "manga-chapter:820"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:kaminari-shuriken",
+      "qualifiers": {
+        "since": "manga-chapter:949"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:hokan",
+      "qualifiers": {
+        "since": "manga-chapter:992"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:ninpo-maki-maki-no-jutsu",
+      "qualifiers": {
+        "since": "manga-chapter:992"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:katon",
+      "qualifiers": {
+        "since": "manga-chapter:1055"
+      }
     }
   ]
 }

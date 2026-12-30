@@ -1,0 +1,20 @@
+{
+  "id": "technique:franky-cannon",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "franky-cannon",
+  "canonical_name_key": "technique.franky-cannon.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.franky-cannon.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:636"
+      }
+    ],
+    "technique_type": {
+      "value": "weapon_based"
+    }
+  },
+  "relations": []
+}

@@ -120,6 +120,76 @@
       "qualifiers": {
         "since": "manga-chapter:1024"
       }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:brachio-bomber",
+      "qualifiers": {
+        "since": "manga-chapter:947"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:black-coffee",
+      "qualifiers": {
+        "since": "manga-chapter:1014"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:bridal-grapper",
+      "qualifiers": {
+        "since": "manga-chapter:1023"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:brachio-launcher",
+      "qualifiers": {
+        "since": "manga-chapter:1028"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:brachiojaurus",
+      "qualifiers": {
+        "since": "manga-chapter:1028"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:brachiotoguros",
+      "qualifiers": {
+        "since": "manga-chapter:1028"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:bry-pan",
+      "qualifiers": {
+        "since": "manga-chapter:1028"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:henry-queen",
+      "qualifiers": {
+        "since": "manga-chapter:1034"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:sparking-queen",
+      "qualifiers": {
+        "since": "manga-chapter:1034"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:winch-queen",
+      "qualifiers": {
+        "since": "manga-chapter:1034"
+      }
     }
   ]
 }

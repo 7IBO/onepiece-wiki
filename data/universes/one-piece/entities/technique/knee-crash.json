@@ -1,0 +1,20 @@
+{
+  "id": "technique:knee-crash",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "knee-crash",
+  "canonical_name_key": "technique.knee-crash.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.knee-crash.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:473"
+      }
+    ],
+    "technique_type": {
+      "value": "combo"
+    }
+  },
+  "relations": []
+}

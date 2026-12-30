@@ -74,6 +74,13 @@
       "qualifiers": {
         "since": "manga-chapter:1024"
       }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:hannya-carnival-shonetsu-jigoku-guruma",
+      "qualifiers": {
+        "since": "manga-chapter:543"
+      }
     }
   ]
 }

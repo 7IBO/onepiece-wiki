@@ -1,0 +1,25 @@
+{
+  "id": "technique:body-de-sword-crush",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "body-de-sword-crush",
+  "canonical_name_key": "technique.body-de-sword-crush.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.body-de-sword-crush.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:643"
+      },
+      {
+        "value_key": "technique.body-de-sword-crush.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:643"
+      }
+    ],
+    "technique_type": {
+      "value": "signature"
+    }
+  },
+  "relations": []
+}

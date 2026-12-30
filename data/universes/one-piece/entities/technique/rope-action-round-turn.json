@@ -1,0 +1,20 @@
+{
+  "id": "technique:rope-action-round-turn",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "rope-action-round-turn",
+  "canonical_name_key": "technique.rope-action-round-turn.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.rope-action-round-turn.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:326"
+      }
+    ],
+    "technique_type": {
+      "value": "weapon_based"
+    }
+  },
+  "relations": []
+}

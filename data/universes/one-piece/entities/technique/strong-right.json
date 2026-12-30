@@ -1,0 +1,20 @@
+{
+  "id": "technique:strong-right",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "strong-right",
+  "canonical_name_key": "technique.strong-right.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.strong-right.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:336"
+      }
+    ],
+    "technique_type": {
+      "value": "weapon_based"
+    }
+  },
+  "relations": []
+}

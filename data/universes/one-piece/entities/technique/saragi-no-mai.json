@@ -1,0 +1,33 @@
+{
+  "id": "technique:saragi-no-mai",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "saragi-no-mai",
+  "canonical_name_key": "technique.saragi-no-mai.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.saragi-no-mai.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:518"
+      },
+      {
+        "value_key": "technique.saragi-no-mai.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:518"
+      }
+    ],
+    "technique_type": {
+      "value": "devil_fruit_based"
+    }
+  },
+  "relations": [
+    {
+      "type": "enabled-by-fruit",
+      "target": "devil-fruit:hebi-hebi-no-mi-model-anaconda",
+      "qualifiers": {
+        "since": "manga-chapter:519"
+      }
+    }
+  ]
+}

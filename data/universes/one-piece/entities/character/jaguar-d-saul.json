@@ -99,6 +99,13 @@
       "qualifiers": {
         "since": "manga-chapter:392"
       }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:kimatsu-shiken",
+      "qualifiers": {
+        "since": "manga-chapter:1142"
+      }
     }
   ]
 }

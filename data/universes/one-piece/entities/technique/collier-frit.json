@@ -1,0 +1,25 @@
+{
+  "id": "technique:collier-frit",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "collier-frit",
+  "canonical_name_key": "technique.collier-frit.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.collier-frit.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:365"
+      },
+      {
+        "value_key": "technique.collier-frit.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:365"
+      }
+    ],
+    "technique_type": {
+      "value": "hand_to_hand"
+    }
+  },
+  "relations": []
+}

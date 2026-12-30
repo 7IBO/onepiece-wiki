@@ -1,0 +1,33 @@
+{
+  "id": "technique:yasakani-no-magatama",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "yasakani-no-magatama",
+  "canonical_name_key": "technique.yasakani-no-magatama.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.yasakani-no-magatama.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:553"
+      },
+      {
+        "value_key": "technique.yasakani-no-magatama.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:553"
+      }
+    ],
+    "technique_type": {
+      "value": "devil_fruit_based"
+    }
+  },
+  "relations": [
+    {
+      "type": "enabled-by-fruit",
+      "target": "devil-fruit:pika-pika-no-mi",
+      "qualifiers": {
+        "since": "manga-chapter:553"
+      }
+    }
+  ]
+}

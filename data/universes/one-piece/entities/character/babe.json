@@ -80,6 +80,20 @@
       "qualifiers": {
         "since": "manga-chapter:1024"
       }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:yonhyappon-punk-knock",
+      "qualifiers": {
+        "since": "manga-chapter:185"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:mogurazuka-yonban-kousaten",
+      "qualifiers": {
+        "since": "manga-chapter:186"
+      }
     }
   ]
 }

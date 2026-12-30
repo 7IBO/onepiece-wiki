@@ -86,6 +86,20 @@
       "qualifiers": {
         "since": "manga-chapter:1024"
       }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:ul-meteor",
+      "qualifiers": {
+        "since": "manga-chapter:983"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:ul-zugan",
+      "qualifiers": {
+        "since": "manga-chapter:983"
+      }
     }
   ]
 }

@@ -1,0 +1,25 @@
+{
+  "id": "technique:dai-gekken",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "dai-gekken",
+  "canonical_name_key": "technique.dai-gekken.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.dai-gekken.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:472"
+      },
+      {
+        "value_key": "technique.dai-gekken.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:472"
+      }
+    ],
+    "technique_type": {
+      "value": "swordsmanship"
+    }
+  },
+  "relations": []
+}

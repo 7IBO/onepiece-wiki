@@ -1,0 +1,28 @@
+{
+  "id": "technique:cream-monster",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "cream-monster",
+  "canonical_name_key": "technique.cream-monster.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.cream-monster.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:846"
+      }
+    ],
+    "technique_type": {
+      "value": "devil_fruit_based"
+    }
+  },
+  "relations": [
+    {
+      "type": "enabled-by-fruit",
+      "target": "devil-fruit:kuri-kuri-no-mi",
+      "qualifiers": {
+        "since": "manga-chapter:910"
+      }
+    }
+  ]
+}

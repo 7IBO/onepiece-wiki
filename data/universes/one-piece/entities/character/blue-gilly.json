@@ -82,6 +82,13 @@
       "qualifiers": {
         "since": "manga-chapter:707"
       }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:shooting-moon",
+      "qualifiers": {
+        "since": "manga-chapter:709"
+      }
     }
   ]
 }

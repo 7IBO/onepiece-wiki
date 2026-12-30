@@ -1,0 +1,33 @@
+{
+  "id": "technique:tekkai-kenpo-roba-no-kamae",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "tekkai-kenpo-roba-no-kamae",
+  "canonical_name_key": "technique.tekkai-kenpo-roba-no-kamae.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.tekkai-kenpo-roba-no-kamae.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:415"
+      },
+      {
+        "value_key": "technique.tekkai-kenpo-roba-no-kamae.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:415"
+      }
+    ],
+    "technique_type": {
+      "value": "devil_fruit_based"
+    }
+  },
+  "relations": [
+    {
+      "type": "enabled-by-fruit",
+      "target": "devil-fruit:inu-inu-no-mi-model-wolf",
+      "qualifiers": {
+        "since": "manga-chapter:415"
+      }
+    }
+  ]
+}

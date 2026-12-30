@@ -70,6 +70,41 @@
       "qualifiers": {
         "since": "manga-chapter:1139"
       }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:yasotakeru",
+      "qualifiers": {
+        "since": "manga-chapter:1140"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:futenraku",
+      "qualifiers": {
+        "since": "manga-chapter:1149"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:kamakiri-buppo-torobai",
+      "qualifiers": {
+        "since": "manga-chapter:1190"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:kamudo",
+      "qualifiers": {
+        "since": "manga-chapter:1190"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:yachitakeru",
+      "qualifiers": {
+        "since": "manga-chapter:1190"
+      }
     }
   ]
 }

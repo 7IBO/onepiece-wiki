@@ -91,6 +91,20 @@
       "qualifiers": {
         "since": "manga-chapter:1024"
       }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:hado-elbow",
+      "qualifiers": {
+        "since": "manga-chapter:737"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:galleon-lariat",
+      "qualifiers": {
+        "since": "manga-chapter:787"
+      }
     }
   ]
 }

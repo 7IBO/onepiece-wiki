@@ -1,0 +1,20 @@
+{
+  "id": "technique:bikkuri-dial-illusion",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "bikkuri-dial-illusion",
+  "canonical_name_key": "technique.bikkuri-dial-illusion.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.bikkuri-dial-illusion.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:263"
+      }
+    ],
+    "technique_type": {
+      "value": "signature"
+    }
+  },
+  "relations": []
+}

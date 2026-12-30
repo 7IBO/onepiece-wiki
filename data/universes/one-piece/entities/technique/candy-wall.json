@@ -1,0 +1,28 @@
+{
+  "id": "technique:candy-wall",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "candy-wall",
+  "canonical_name_key": "technique.candy-wall.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.candy-wall.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:869"
+      }
+    ],
+    "technique_type": {
+      "value": "devil_fruit_based"
+    }
+  },
+  "relations": [
+    {
+      "type": "enabled-by-fruit",
+      "target": "devil-fruit:pero-pero-no-mi",
+      "qualifiers": {
+        "since": "manga-chapter:869"
+      }
+    }
+  ]
+}

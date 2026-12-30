@@ -1,0 +1,25 @@
+{
+  "id": "technique:danto-high-heel",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "danto-high-heel",
+  "canonical_name_key": "technique.danto-high-heel.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.danto-high-heel.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:754"
+      },
+      {
+        "value_key": "technique.danto-high-heel.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:754"
+      }
+    ],
+    "technique_type": {
+      "value": "signature"
+    }
+  },
+  "relations": []
+}

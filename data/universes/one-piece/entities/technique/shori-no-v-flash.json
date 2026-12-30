@@ -1,0 +1,20 @@
+{
+  "id": "technique:shori-no-v-flash",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "shori-no-v-flash",
+  "canonical_name_key": "technique.shori-no-v-flash.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.shori-no-v-flash.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:1004"
+      }
+    ],
+    "technique_type": {
+      "value": "swordsmanship"
+    }
+  },
+  "relations": []
+}

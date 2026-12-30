@@ -1,0 +1,28 @@
+{
+  "id": "technique:cold-soul",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "cold-soul",
+  "canonical_name_key": "technique.cold-soul.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.cold-soul.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:1020"
+      }
+    ],
+    "technique_type": {
+      "value": "devil_fruit_based"
+    }
+  },
+  "relations": [
+    {
+      "type": "enabled-by-fruit",
+      "target": "devil-fruit:yomi-yomi-no-mi",
+      "qualifiers": {
+        "since": "manga-chapter:1020"
+      }
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "id": "technique:mini-hollow",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "mini-hollow",
+  "canonical_name_key": "technique.mini-hollow.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.mini-hollow.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:465"
+      }
+    ],
+    "technique_type": {
+      "value": "devil_fruit_based"
+    }
+  },
+  "relations": [
+    {
+      "type": "enabled-by-fruit",
+      "target": "devil-fruit:horo-horo-no-mi",
+      "qualifiers": {
+        "since": "manga-chapter:465"
+      }
+    }
+  ]
+}

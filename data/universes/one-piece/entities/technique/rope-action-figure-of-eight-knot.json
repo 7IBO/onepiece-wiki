@@ -1,0 +1,20 @@
+{
+  "id": "technique:rope-action-figure-of-eight-knot",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "rope-action-figure-of-eight-knot",
+  "canonical_name_key": "technique.rope-action-figure-of-eight-knot.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.rope-action-figure-of-eight-knot.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:377"
+      }
+    ],
+    "technique_type": {
+      "value": "weapon_based"
+    }
+  },
+  "relations": []
+}

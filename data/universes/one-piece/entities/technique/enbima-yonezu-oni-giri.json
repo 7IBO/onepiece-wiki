@@ -1,0 +1,25 @@
+{
+  "id": "technique:enbima-yonezu-oni-giri",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "enbima-yonezu-oni-giri",
+  "canonical_name_key": "technique.enbima-yonezu-oni-giri.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.enbima-yonezu-oni-giri.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:387"
+      },
+      {
+        "value_key": "technique.enbima-yonezu-oni-giri.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:387"
+      }
+    ],
+    "technique_type": {
+      "value": "swordsmanship"
+    }
+  },
+  "relations": []
+}

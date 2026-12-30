@@ -1,0 +1,20 @@
+{
+  "id": "technique:franky-nipple-light",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "franky-nipple-light",
+  "canonical_name_key": "technique.franky-nipple-light.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.franky-nipple-light.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:605"
+      }
+    ],
+    "technique_type": {
+      "value": "weapon_based"
+    }
+  },
+  "relations": []
+}

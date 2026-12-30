@@ -1,0 +1,25 @@
+{
+  "id": "technique:hagan",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "hagan",
+  "canonical_name_key": "technique.hagan.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.hagan.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:1017"
+      },
+      {
+        "value_key": "technique.hagan.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:1017"
+      }
+    ],
+    "technique_type": {
+      "value": "hand_to_hand"
+    }
+  },
+  "relations": []
+}

@@ -87,6 +87,13 @@
       "qualifiers": {
         "role": "primary_portrait"
       }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:inga-zarashi",
+      "qualifiers": {
+        "since": "manga-chapter:509"
+      }
     }
   ]
 }

@@ -78,6 +78,13 @@
       "qualifiers": {
         "since": "manga-chapter:620"
       }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:umidaiko",
+      "qualifiers": {
+        "since": "manga-chapter:901"
+      }
     }
   ]
 }

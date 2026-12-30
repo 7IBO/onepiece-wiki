@@ -1,0 +1,20 @@
+{
+  "id": "technique:jerry-aurora-flicker-jab",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "jerry-aurora-flicker-jab",
+  "canonical_name_key": "technique.jerry-aurora-flicker-jab.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.jerry-aurora-flicker-jab.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:362"
+      }
+    ],
+    "technique_type": {
+      "value": "signature"
+    }
+  },
+  "relations": []
+}

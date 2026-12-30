@@ -1,0 +1,33 @@
+{
+  "id": "technique:break-white",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "break-white",
+  "canonical_name_key": "technique.break-white.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.break-white.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:780"
+      },
+      {
+        "value_key": "technique.break-white.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:780"
+      }
+    ],
+    "technique_type": {
+      "value": "devil_fruit_based"
+    }
+  },
+  "relations": [
+    {
+      "type": "enabled-by-fruit",
+      "target": "devil-fruit:ito-ito-no-mi",
+      "qualifiers": {
+        "since": "manga-chapter:780"
+      }
+    }
+  ]
+}

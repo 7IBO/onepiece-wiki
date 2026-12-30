@@ -68,6 +68,62 @@
       "qualifiers": {
         "since": "manga-chapter:1024"
       }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:double-stinger",
+      "qualifiers": {
+        "since": "manga-chapter:191"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:sewing-stinger",
+      "qualifiers": {
+        "since": "manga-chapter:191"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:stinger-finger",
+      "qualifiers": {
+        "since": "manga-chapter:191"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:stinger-hedgehog",
+      "qualifiers": {
+        "since": "manga-chapter:191"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:stinger-step",
+      "qualifiers": {
+        "since": "manga-chapter:191"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:sea-urchin-stinger",
+      "qualifiers": {
+        "since": "manga-chapter:192"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:stinger-flail",
+      "qualifiers": {
+        "since": "manga-chapter:192"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:toge-toge-doping",
+      "qualifiers": {
+        "since": "manga-chapter:192"
+      }
     }
   ]
 }

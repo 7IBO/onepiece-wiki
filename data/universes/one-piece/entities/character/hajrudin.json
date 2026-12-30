@@ -110,6 +110,13 @@
       "qualifiers": {
         "since": "manga-chapter:714"
       }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:gungnir",
+      "qualifiers": {
+        "since": "manga-chapter:770"
+      }
     }
   ]
 }

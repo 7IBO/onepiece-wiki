@@ -1,0 +1,33 @@
+{
+  "id": "technique:beta-betton-launcher",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "beta-betton-launcher",
+  "canonical_name_key": "technique.beta-betton-launcher.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.beta-betton-launcher.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:782"
+      },
+      {
+        "value_key": "technique.beta-betton-launcher.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:782"
+      }
+    ],
+    "technique_type": {
+      "value": "devil_fruit_based"
+    }
+  },
+  "relations": [
+    {
+      "type": "enabled-by-fruit",
+      "target": "devil-fruit:beta-beta-no-mi",
+      "qualifiers": {
+        "since": "manga-chapter:782"
+      }
+    }
+  ]
+}

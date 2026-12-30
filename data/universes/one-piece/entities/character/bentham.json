@@ -89,6 +89,118 @@
       "qualifiers": {
         "since": "manga-chapter:1024"
       }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:hakucho-arabesque",
+      "qualifiers": {
+        "since": "manga-chapter:160"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:okama-dash",
+      "qualifiers": {
+        "since": "manga-chapter:182"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:chi-to-ase-to-namida-releve",
+      "qualifiers": {
+        "since": "manga-chapter:183"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:dozo-okamai-knuckle",
+      "qualifiers": {
+        "since": "manga-chapter:187"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:sekai-ichi-henna-kao",
+      "qualifiers": {
+        "since": "manga-chapter:187"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:urabure-swan-butokai",
+      "qualifiers": {
+        "since": "manga-chapter:187"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:ano-fuyu-no-sora-no-memoir",
+      "qualifiers": {
+        "since": "manga-chapter:188"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:bombardier",
+      "qualifiers": {
+        "since": "manga-chapter:188"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:grand-fouette-ano-natsu-no-hi-no-memoir",
+      "qualifiers": {
+        "since": "manga-chapter:188"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:keri-pointe",
+      "qualifiers": {
+        "since": "manga-chapter:188"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:mascara-boomerang",
+      "qualifiers": {
+        "since": "manga-chapter:188"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:okama-chop",
+      "qualifiers": {
+        "since": "manga-chapter:188"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:prima",
+      "qualifiers": {
+        "since": "manga-chapter:188"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:bombardier-arabesque",
+      "qualifiers": {
+        "since": "manga-chapter:189"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:mane-mane-memory",
+      "qualifiers": {
+        "since": "manga-chapter:531"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:ohikae-na-fouette",
+      "qualifiers": {
+        "since": "manga-chapter:532"
+      }
     }
   ]
 }

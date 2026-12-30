@@ -1,0 +1,20 @@
+{
+  "id": "technique:eleclaw",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "eleclaw",
+  "canonical_name_key": "technique.eleclaw.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.eleclaw.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:835"
+      }
+    ],
+    "technique_type": {
+      "value": "hand_to_hand"
+    }
+  },
+  "relations": []
+}

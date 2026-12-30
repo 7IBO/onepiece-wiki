@@ -1,0 +1,20 @@
+{
+  "id": "technique:chokkaku-hicho-bone-odori",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "chokkaku-hicho-bone-odori",
+  "canonical_name_key": "technique.chokkaku-hicho-bone-odori.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.chokkaku-hicho-bone-odori.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:371"
+      }
+    ],
+    "technique_type": {
+      "value": "swordsmanship"
+    }
+  },
+  "relations": []
+}

@@ -1,0 +1,20 @@
+{
+  "id": "technique:kaitai-buttagiri",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "kaitai-buttagiri",
+  "canonical_name_key": "technique.kaitai-buttagiri.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.kaitai-buttagiri.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:399"
+      }
+    ],
+    "technique_type": {
+      "value": "signature"
+    }
+  },
+  "relations": []
+}

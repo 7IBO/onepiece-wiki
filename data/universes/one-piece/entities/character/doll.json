@@ -52,6 +52,13 @@
       "qualifiers": {
         "since": "manga-chapter:1061"
       }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:rock-n-roll-blaster",
+      "qualifiers": {
+        "since": "manga-chapter:1117"
+      }
     }
   ]
 }

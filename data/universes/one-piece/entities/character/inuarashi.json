@@ -98,6 +98,20 @@
       "qualifiers": {
         "since": "manga-chapter:808"
       }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:inu-odoshi",
+      "qualifiers": {
+        "since": "manga-chapter:992"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:oden-ittoryu-inu-spire",
+      "qualifiers": {
+        "since": "manga-chapter:1026"
+      }
     }
   ]
 }

@@ -103,6 +103,13 @@
       "qualifiers": {
         "since": "manga-chapter:1024"
       }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:kiri-shigure",
+      "qualifiers": {
+        "since": "manga-chapter:687"
+      }
     }
   ]
 }

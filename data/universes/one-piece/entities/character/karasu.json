@@ -77,6 +77,20 @@
       "qualifiers": {
         "since": "manga-chapter:1024"
       }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:karasusu",
+      "qualifiers": {
+        "since": "manga-chapter:1083"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:obelisusu",
+      "qualifiers": {
+        "since": "manga-chapter:1083"
+      }
     }
   ]
 }

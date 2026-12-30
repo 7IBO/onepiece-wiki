@@ -1,0 +1,25 @@
+{
+  "id": "technique:osoji-tackle",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "osoji-tackle",
+  "canonical_name_key": "technique.osoji-tackle.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.osoji-tackle.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:310"
+      },
+      {
+        "value_key": "technique.osoji-tackle.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:310"
+      }
+    ],
+    "technique_type": {
+      "value": "signature"
+    }
+  },
+  "relations": []
+}

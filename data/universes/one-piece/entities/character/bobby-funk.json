@@ -68,6 +68,13 @@
       "qualifiers": {
         "since": "manga-chapter:1024"
       }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:rarara-rambo",
+      "qualifiers": {
+        "since": "manga-chapter:715"
+      }
     }
   ]
 }

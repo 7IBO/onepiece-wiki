@@ -120,6 +120,69 @@
       "qualifiers": {
         "since": "manga-chapter:1103"
       }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:distortion-future",
+      "qualifiers": {
+        "since": "manga-chapter:1064"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:oil-shock",
+      "qualifiers": {
+        "since": "manga-chapter:1072"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:toshi-tsuki",
+      "qualifiers": {
+        "since": "manga-chapter:1072"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:nde",
+      "qualifiers": {
+        "since": "manga-chapter:1094"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:distortion-future-nika-mitaina-mirai",
+      "qualifiers": {
+        "since": "manga-chapter:1101"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:distortion-future-kyojin-mitaina-mirai",
+      "qualifiers": {
+        "since": "manga-chapter:1113"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:distortion-future-atashi-ga-ichiban-jiyuna-mirai",
+      "qualifiers": {
+        "since": "manga-chapter:1118"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:tokudai-nika-no-punch",
+      "qualifiers": {
+        "since": "manga-chapter:1119"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:kaiho-no-nika-punch",
+      "qualifiers": {
+        "since": "manga-chapter:1121"
+      }
     }
   ]
 }

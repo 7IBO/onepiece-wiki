@@ -84,6 +84,34 @@
       "qualifiers": {
         "since": "manga-chapter:1024"
       }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:pulpostone",
+      "qualifiers": {
+        "since": "manga-chapter:754"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:charlestone",
+      "qualifiers": {
+        "since": "manga-chapter:770"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:bitestone",
+      "qualifiers": {
+        "since": "manga-chapter:777"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:ishiusu",
+      "qualifiers": {
+        "since": "manga-chapter:777"
+      }
     }
   ]
 }

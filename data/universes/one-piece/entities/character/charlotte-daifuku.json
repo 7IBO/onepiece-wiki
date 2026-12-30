@@ -97,6 +97,20 @@
       "qualifiers": {
         "since": "manga-chapter:1024"
       }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:maji-giren",
+      "qualifiers": {
+        "since": "manga-chapter:864"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:majin-saidan",
+      "qualifiers": {
+        "since": "manga-chapter:889"
+      }
     }
   ]
 }

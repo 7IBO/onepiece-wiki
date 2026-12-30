@@ -1,0 +1,20 @@
+{
+  "id": "technique:sanjuroku-pound-ho",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "sanjuroku-pound-ho",
+  "canonical_name_key": "technique.sanjuroku-pound-ho.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.sanjuroku-pound-ho.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:259"
+      }
+    ],
+    "technique_type": {
+      "value": "swordsmanship"
+    }
+  },
+  "relations": []
+}

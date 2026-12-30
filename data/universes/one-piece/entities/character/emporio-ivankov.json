@@ -103,6 +103,69 @@
       "qualifiers": {
         "since": "manga-chapter:1024"
       }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:death-wink",
+      "qualifiers": {
+        "since": "manga-chapter:537"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:emporio-onna-hormone",
+      "qualifiers": {
+        "since": "manga-chapter:537"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:emporio-chiyu-hormone",
+      "qualifiers": {
+        "since": "manga-chapter:538"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:emporio-tension-hormone",
+      "qualifiers": {
+        "since": "manga-chapter:539"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:emporio-ganmen-seicho-hormone",
+      "qualifiers": {
+        "since": "manga-chapter:541"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:newkama-kenpo-44-no-aesthe-ogi-mudage-shori-ken",
+      "qualifiers": {
+        "since": "manga-chapter:545"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:rolling-aesthe",
+      "qualifiers": {
+        "since": "manga-chapter:558"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:galaxy-wink",
+      "qualifiers": {
+        "since": "manga-chapter:560"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:ganmen-spectrum",
+      "qualifiers": {
+        "since": "manga-chapter:560"
+      }
     }
   ]
 }

@@ -1,0 +1,25 @@
+{
+  "id": "technique:wanto-giri",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "wanto-giri",
+  "canonical_name_key": "technique.wanto-giri.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.wanto-giri.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:86"
+      },
+      {
+        "value_key": "technique.wanto-giri.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:86"
+      }
+    ],
+    "technique_type": {
+      "value": "hand_to_hand"
+    }
+  },
+  "relations": []
+}

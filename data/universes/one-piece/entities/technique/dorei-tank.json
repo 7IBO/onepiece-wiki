@@ -1,0 +1,25 @@
+{
+  "id": "technique:dorei-tank",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "dorei-tank",
+  "canonical_name_key": "technique.dorei-tank.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.dorei-tank.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:642"
+      },
+      {
+        "value_key": "technique.dorei-tank.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:642"
+      }
+    ],
+    "technique_type": {
+      "value": "signature"
+    }
+  },
+  "relations": []
+}

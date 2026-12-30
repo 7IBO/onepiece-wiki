@@ -1,0 +1,25 @@
+{
+  "id": "technique:hanauta-sancho-yahazu-giri",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "hanauta-sancho-yahazu-giri",
+  "canonical_name_key": "technique.hanauta-sancho-yahazu-giri.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.hanauta-sancho-yahazu-giri.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:450"
+      },
+      {
+        "value_key": "technique.hanauta-sancho-yahazu-giri.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:450"
+      }
+    ],
+    "technique_type": {
+      "value": "weapon_based"
+    }
+  },
+  "relations": []
+}

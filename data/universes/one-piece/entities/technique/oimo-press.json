@@ -1,0 +1,20 @@
+{
+  "id": "technique:oimo-press",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "oimo-press",
+  "canonical_name_key": "technique.oimo-press.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.oimo-press.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:391"
+      }
+    ],
+    "technique_type": {
+      "value": "signature"
+    }
+  },
+  "relations": []
+}

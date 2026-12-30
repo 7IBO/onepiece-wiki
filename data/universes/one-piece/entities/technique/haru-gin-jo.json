@@ -1,0 +1,25 @@
+{
+  "id": "technique:haru-gin-jo",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "haru-gin-jo",
+  "canonical_name_key": "technique.haru-gin-jo.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.haru-gin-jo.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:403"
+      },
+      {
+        "value_key": "technique.haru-gin-jo.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:403"
+      }
+    ],
+    "technique_type": {
+      "value": "signature"
+    }
+  },
+  "relations": []
+}

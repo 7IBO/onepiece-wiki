@@ -141,6 +141,41 @@
       "qualifiers": {
         "since": "manga-chapter:1024"
       }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:mero-mero-mellow",
+      "qualifiers": {
+        "since": "manga-chapter:516"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:pistol-kiss",
+      "qualifiers": {
+        "since": "manga-chapter:518"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:mezameyo",
+      "qualifiers": {
+        "since": "manga-chapter:523"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:perfume-femur",
+      "qualifiers": {
+        "since": "manga-chapter:555"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:slave-arrow",
+      "qualifiers": {
+        "since": "manga-chapter:555"
+      }
     }
   ]
 }

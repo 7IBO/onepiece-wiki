@@ -1,0 +1,25 @@
+{
+  "id": "technique:tora-gari",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "tora-gari",
+  "canonical_name_key": "technique.tora-gari.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.tora-gari.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:33"
+      },
+      {
+        "value_key": "technique.tora-gari.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:33"
+      }
+    ],
+    "technique_type": {
+      "value": "swordsmanship"
+    }
+  },
+  "relations": []
+}

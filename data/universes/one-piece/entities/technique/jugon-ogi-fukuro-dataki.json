@@ -1,0 +1,25 @@
+{
+  "id": "technique:jugon-ogi-fukuro-dataki",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "jugon-ogi-fukuro-dataki",
+  "canonical_name_key": "technique.jugon-ogi-fukuro-dataki.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.jugon-ogi-fukuro-dataki.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:404"
+      },
+      {
+        "value_key": "technique.jugon-ogi-fukuro-dataki.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:404"
+      }
+    ],
+    "technique_type": {
+      "value": "hand_to_hand"
+    }
+  },
+  "relations": []
+}

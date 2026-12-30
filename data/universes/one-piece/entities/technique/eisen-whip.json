@@ -1,0 +1,20 @@
+{
+  "id": "technique:eisen-whip",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "eisen-whip",
+  "canonical_name_key": "technique.eisen-whip.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.eisen-whip.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:271"
+      }
+    ],
+    "technique_type": {
+      "value": "swordsmanship"
+    }
+  },
+  "relations": []
+}

@@ -1,0 +1,20 @@
+{
+  "id": "technique:rope-action-half-knot-air-drive",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "rope-action-half-knot-air-drive",
+  "canonical_name_key": "technique.rope-action-half-knot-air-drive.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.rope-action-half-knot-air-drive.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:337"
+      }
+    ],
+    "technique_type": {
+      "value": "weapon_based"
+    }
+  },
+  "relations": []
+}

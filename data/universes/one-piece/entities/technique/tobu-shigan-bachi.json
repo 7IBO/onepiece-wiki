@@ -1,0 +1,33 @@
+{
+  "id": "technique:tobu-shigan-bachi",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "tobu-shigan-bachi",
+  "canonical_name_key": "technique.tobu-shigan-bachi.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.tobu-shigan-bachi.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:421"
+      },
+      {
+        "value_key": "technique.tobu-shigan-bachi.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:421"
+      }
+    ],
+    "technique_type": {
+      "value": "devil_fruit_based"
+    }
+  },
+  "relations": [
+    {
+      "type": "enabled-by-fruit",
+      "target": "devil-fruit:neko-neko-no-mi-model-leopard",
+      "qualifiers": {
+        "since": "manga-chapter:421"
+      }
+    }
+  ]
+}

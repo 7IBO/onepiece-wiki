@@ -74,6 +74,20 @@
         "descent": "mixed",
         "since": "manga-chapter:768"
       }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:pistol-high-heel",
+      "qualifiers": {
+        "since": "manga-chapter:747"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:danto-high-heel",
+      "qualifiers": {
+        "since": "manga-chapter:754"
+      }
     }
   ]
 }

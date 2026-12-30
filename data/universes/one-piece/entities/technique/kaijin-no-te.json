@@ -1,0 +1,33 @@
+{
+  "id": "technique:kaijin-no-te",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "kaijin-no-te",
+  "canonical_name_key": "technique.kaijin-no-te.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.kaijin-no-te.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:464"
+      },
+      {
+        "value_key": "technique.kaijin-no-te.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:464"
+      }
+    ],
+    "technique_type": {
+      "value": "devil_fruit_based"
+    }
+  },
+  "relations": [
+    {
+      "type": "enabled-by-fruit",
+      "target": "devil-fruit:suke-suke-no-mi",
+      "qualifiers": {
+        "since": "manga-chapter:464"
+      }
+    }
+  ]
+}

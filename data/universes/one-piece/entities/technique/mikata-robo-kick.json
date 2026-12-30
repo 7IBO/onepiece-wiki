@@ -1,0 +1,33 @@
+{
+  "id": "technique:mikata-robo-kick",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "mikata-robo-kick",
+  "canonical_name_key": "technique.mikata-robo-kick.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.mikata-robo-kick.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:377"
+      },
+      {
+        "value_key": "technique.mikata-robo-kick.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:377"
+      }
+    ],
+    "technique_type": {
+      "value": "devil_fruit_based"
+    }
+  },
+  "relations": [
+    {
+      "type": "enabled-by-fruit",
+      "target": "devil-fruit:gomu-gomu-no-mi",
+      "qualifiers": {
+        "since": "manga-chapter:377"
+      }
+    }
+  ]
+}

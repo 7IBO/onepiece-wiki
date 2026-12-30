@@ -1,0 +1,33 @@
+{
+  "id": "technique:nyudo-gunyo",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "nyudo-gunyo",
+  "canonical_name_key": "technique.nyudo-gunyo.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.nyudo-gunyo.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:1081"
+      },
+      {
+        "value_key": "technique.nyudo-gunyo.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:1081"
+      }
+    ],
+    "technique_type": {
+      "value": "devil_fruit_based"
+    }
+  },
+  "relations": [
+    {
+      "type": "enabled-by-fruit",
+      "target": "devil-fruit:gunyo-gunyo-no-mi",
+      "qualifiers": {
+        "since": "manga-chapter:1081"
+      }
+    }
+  ]
+}

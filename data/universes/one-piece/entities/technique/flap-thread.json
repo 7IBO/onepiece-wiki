@@ -1,0 +1,33 @@
+{
+  "id": "technique:flap-thread",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "flap-thread",
+  "canonical_name_key": "technique.flap-thread.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.flap-thread.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:763"
+      },
+      {
+        "value_key": "technique.flap-thread.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:763"
+      }
+    ],
+    "technique_type": {
+      "value": "devil_fruit_based"
+    }
+  },
+  "relations": [
+    {
+      "type": "enabled-by-fruit",
+      "target": "devil-fruit:ito-ito-no-mi",
+      "qualifiers": {
+        "since": "manga-chapter:763"
+      }
+    }
+  ]
+}

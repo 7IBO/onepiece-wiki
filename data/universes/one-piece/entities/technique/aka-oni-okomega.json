@@ -1,0 +1,25 @@
+{
+  "id": "technique:aka-oni-okomega",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "aka-oni-okomega",
+  "canonical_name_key": "technique.aka-oni-okomega.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.aka-oni-okomega.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:1177"
+      },
+      {
+        "value_key": "technique.aka-oni-okomega.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:1177"
+      }
+    ],
+    "technique_type": {
+      "value": "swordsmanship"
+    }
+  },
+  "relations": []
+}

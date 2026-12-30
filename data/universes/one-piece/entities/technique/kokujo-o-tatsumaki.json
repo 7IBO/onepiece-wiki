@@ -1,0 +1,20 @@
+{
+  "id": "technique:kokujo-o-tatsumaki",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "kokujo-o-tatsumaki",
+  "canonical_name_key": "technique.kokujo-o-tatsumaki.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.kokujo-o-tatsumaki.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:417"
+      }
+    ],
+    "technique_type": {
+      "value": "swordsmanship"
+    }
+  },
+  "relations": []
+}

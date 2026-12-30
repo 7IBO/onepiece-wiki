@@ -44,6 +44,13 @@
       "qualifiers": {
         "since": "manga-chapter:935"
       }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:scorpion-death-needle",
+      "qualifiers": {
+        "since": "manga-chapter:1018"
+      }
     }
   ]
 }

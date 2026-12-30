@@ -1,0 +1,33 @@
+{
+  "id": "technique:demonio-fleur",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "demonio-fleur",
+  "canonical_name_key": "technique.demonio-fleur.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.demonio-fleur.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:1021"
+      },
+      {
+        "value_key": "technique.demonio-fleur.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:1021"
+      }
+    ],
+    "technique_type": {
+      "value": "devil_fruit_based"
+    }
+  },
+  "relations": [
+    {
+      "type": "enabled-by-fruit",
+      "target": "devil-fruit:hana-hana-no-mi",
+      "qualifiers": {
+        "since": "manga-chapter:1021"
+      }
+    }
+  ]
+}

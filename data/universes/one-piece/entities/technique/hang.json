@@ -1,0 +1,28 @@
+{
+  "id": "technique:hang",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "hang",
+  "canonical_name_key": "technique.hang.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.hang.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:265"
+      }
+    ],
+    "technique_type": {
+      "value": "devil_fruit_based"
+    }
+  },
+  "relations": [
+    {
+      "type": "enabled-by-fruit",
+      "target": "devil-fruit:hana-hana-no-mi",
+      "qualifiers": {
+        "since": "manga-chapter:265"
+      }
+    }
+  ]
+}

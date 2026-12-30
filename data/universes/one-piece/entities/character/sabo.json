@@ -144,6 +144,41 @@
       "qualifiers": {
         "since": "manga-chapter:1024"
       }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:ryu-no-kagizume",
+      "qualifiers": {
+        "since": "manga-chapter:737"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:ryu-no-ibuki",
+      "qualifiers": {
+        "since": "manga-chapter:743"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:hiken",
+      "qualifiers": {
+        "since": "manga-chapter:744"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:moeru-ryusoken-kaen-ryuo",
+      "qualifiers": {
+        "since": "manga-chapter:787"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:otebisha",
+      "qualifiers": {
+        "since": "manga-chapter:1085"
+      }
     }
   ]
 }

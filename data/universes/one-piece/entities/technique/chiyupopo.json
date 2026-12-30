@@ -1,0 +1,28 @@
+{
+  "id": "technique:chiyupopo",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "chiyupopo",
+  "canonical_name_key": "technique.chiyupopo.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.chiyupopo.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:787"
+      }
+    ],
+    "technique_type": {
+      "value": "devil_fruit_based"
+    }
+  },
+  "relations": [
+    {
+      "type": "enabled-by-fruit",
+      "target": "devil-fruit:chiyu-chiyu-no-mi",
+      "qualifiers": {
+        "since": "manga-chapter:787"
+      }
+    }
+  ]
+}

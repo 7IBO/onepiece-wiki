@@ -82,6 +82,34 @@
       "qualifiers": {
         "since": "manga-chapter:611"
       }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:super-sole-head-butt",
+      "qualifiers": {
+        "since": "manga-chapter:640"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:body-de-sword-crush",
+      "qualifiers": {
+        "since": "manga-chapter:643"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:camouflage-carpet",
+      "qualifiers": {
+        "since": "manga-chapter:643"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:kamigakure-flail-66-kubi",
+      "qualifiers": {
+        "since": "manga-chapter:643"
+      }
     }
   ]
 }

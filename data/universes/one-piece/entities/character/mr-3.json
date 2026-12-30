@@ -117,6 +117,132 @@
       "qualifiers": {
         "since": "manga-chapter:1024"
       }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:candle-jacket",
+      "qualifiers": {
+        "since": "manga-chapter:121"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:candle-lock",
+      "qualifiers": {
+        "since": "manga-chapter:121"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:tokudai-candle-service-set",
+      "qualifiers": {
+        "since": "manga-chapter:121"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:doru-doru-arts-ken",
+      "qualifiers": {
+        "since": "manga-chapter:122"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:candle-wall",
+      "qualifiers": {
+        "since": "manga-chapter:123"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:doru-doru-arts-mori",
+      "qualifiers": {
+        "since": "manga-chapter:123"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:gomu-gomu-no-tonkachi",
+      "qualifiers": {
+        "since": "manga-chapter:123"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:candle-champion",
+      "qualifiers": {
+        "since": "manga-chapter:125"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:champ-fight-oraga-hatake",
+      "qualifiers": {
+        "since": "manga-chapter:125"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:doru-doru-no-yakata",
+      "qualifiers": {
+        "since": "manga-chapter:126"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:doru-doru-ball",
+      "qualifiers": {
+        "since": "manga-chapter:176"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:gomu-gomu-no-tonkachi-rifle",
+      "qualifiers": {
+        "since": "manga-chapter:532"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:candle-house",
+      "qualifiers": {
+        "since": "manga-chapter:541"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:doru-doru-candle-armor",
+      "qualifiers": {
+        "since": "manga-chapter:546"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:gomu-gomu-no-champion-rifle",
+      "qualifiers": {
+        "since": "manga-chapter:546"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:doru-doru-kaijo",
+      "qualifiers": {
+        "since": "manga-chapter:547"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:gomu-gomu-no-champion-stamp",
+      "qualifiers": {
+        "since": "manga-chapter:547"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:tokudai-service-candle-wall",
+      "qualifiers": {
+        "since": "manga-chapter:547"
+      }
     }
   ]
 }

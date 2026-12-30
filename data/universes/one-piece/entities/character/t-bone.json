@@ -84,6 +84,20 @@
       "qualifiers": {
         "since": "manga-chapter:1024"
       }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:chokkaku-senko-bone-soir",
+      "qualifiers": {
+        "since": "manga-chapter:368"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:chokkaku-hicho-bone-odori",
+      "qualifiers": {
+        "since": "manga-chapter:371"
+      }
     }
   ]
 }

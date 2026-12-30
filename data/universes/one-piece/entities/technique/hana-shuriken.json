@@ -1,0 +1,25 @@
+{
+  "id": "technique:hana-shuriken",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "hana-shuriken",
+  "canonical_name_key": "technique.hana-shuriken.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.hana-shuriken.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:817"
+      },
+      {
+        "value_key": "technique.hana-shuriken.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:817"
+      }
+    ],
+    "technique_type": {
+      "value": "signature"
+    }
+  },
+  "relations": []
+}

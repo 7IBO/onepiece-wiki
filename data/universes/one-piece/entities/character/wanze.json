@@ -67,6 +67,90 @@
       "qualifiers": {
         "since": "manga-chapter:1024"
       }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:fire-skate",
+      "qualifiers": {
+        "since": "manga-chapter:369"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:men-kiri",
+      "qualifiers": {
+        "since": "manga-chapter:369"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:ramen-beam",
+      "qualifiers": {
+        "since": "manga-chapter:369"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:ramen-kenpo-ogi-mens-formal-suit",
+      "qualifiers": {
+        "since": "manga-chapter:369"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:fukumen-spank",
+      "qualifiers": {
+        "since": "manga-chapter:370"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:men-soul-press",
+      "qualifiers": {
+        "since": "manga-chapter:370"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:ramen-gyoza-set-clapping",
+      "qualifiers": {
+        "since": "manga-chapter:370"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:senmen-muchi",
+      "qualifiers": {
+        "since": "manga-chapter:370"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:tonkotsu-spank",
+      "qualifiers": {
+        "since": "manga-chapter:370"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:hocho-nage",
+      "qualifiers": {
+        "since": "manga-chapter:372"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:menkui-knocker",
+      "qualifiers": {
+        "since": "manga-chapter:372"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:ramen-kenpo-ura-hiden-men-kiri-doku-bocho",
+      "qualifiers": {
+        "since": "manga-chapter:372"
+      }
     }
   ]
 }

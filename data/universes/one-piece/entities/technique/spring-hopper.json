@@ -1,0 +1,33 @@
+{
+  "id": "technique:spring-hopper",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "spring-hopper",
+  "canonical_name_key": "technique.spring-hopper.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.spring-hopper.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:232"
+      },
+      {
+        "value_key": "technique.spring-hopper.name.literal-meaning",
+        "name_type": "literal_meaning",
+        "since": "manga-chapter:232"
+      }
+    ],
+    "technique_type": {
+      "value": "devil_fruit_based"
+    }
+  },
+  "relations": [
+    {
+      "type": "enabled-by-fruit",
+      "target": "devil-fruit:bane-bane-no-mi",
+      "qualifiers": {
+        "since": "manga-chapter:232"
+      }
+    }
+  ]
+}
