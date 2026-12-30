@@ -19,7 +19,7 @@ this file is the current status + the open threads.
 
 ## 2026-12-30 : métiers et surnoms
 
-- 462 personnages de plus ont leur métier, daté du chapitre qui le montre ou
+- 454 personnages de plus ont leur métier, daté du chapitre qui le montre ou
   de leur entrée dans l'équipage ou la Marine. Un métier ancien, caché ou sans
   chapitre n'est pas écrit.
 - 29 surnoms de plus, et trois noms de code (Fujitora, Violet, Chaton). Un

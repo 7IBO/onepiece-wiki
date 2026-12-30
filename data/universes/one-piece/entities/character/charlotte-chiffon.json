@@ -40,10 +40,16 @@
     "occupation": [
       {
         "value": [
+          "pirate"
+        ],
+        "since": "manga-chapter:834"
+      },
+      {
+        "value": [
           "pirate",
           "cook"
         ],
-        "since": "manga-chapter:834"
+        "since": "manga-chapter:873"
       }
     ],
     "gender": {
