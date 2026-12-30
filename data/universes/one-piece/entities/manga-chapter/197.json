@@ -93,6 +93,10 @@
     {
       "type": "features",
       "target": "character:crocodile"
+    },
+    {
+      "type": "features",
+      "target": "character:kebi"
     }
   ],
   "slug_history": [

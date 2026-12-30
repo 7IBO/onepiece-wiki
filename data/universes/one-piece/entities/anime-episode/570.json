@@ -141,6 +141,10 @@
     {
       "type": "features",
       "target": "character:minister-of-the-left"
+    },
+    {
+      "type": "features",
+      "target": "character:mero"
     }
   ],
   "slug_history": [

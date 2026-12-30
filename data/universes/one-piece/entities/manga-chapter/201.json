@@ -85,6 +85,10 @@
     {
       "type": "features",
       "target": "character:crocodile"
+    },
+    {
+      "type": "features",
+      "target": "character:mashikaku"
     }
   ],
   "slug_history": [

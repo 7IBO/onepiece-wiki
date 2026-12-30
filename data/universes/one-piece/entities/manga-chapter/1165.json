@@ -126,6 +126,26 @@
       "qualifiers": {
         "appearance_type": "cover_story"
       }
+    },
+    {
+      "type": "features",
+      "target": "character:gill-bastar"
+    },
+    {
+      "type": "features",
+      "target": "character:max-marx"
+    },
+    {
+      "type": "features",
+      "target": "character:taro"
+    },
+    {
+      "type": "features",
+      "target": "character:doringo"
+    },
+    {
+      "type": "features",
+      "target": "character:mr-momora"
     }
   ],
   "slug_history": [

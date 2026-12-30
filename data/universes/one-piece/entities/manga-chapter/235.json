@@ -107,6 +107,17 @@
       "qualifiers": {
         "appearance_type": "flashback"
       }
+    },
+    {
+      "type": "features",
+      "target": "character:utan-divers"
+    },
+    {
+      "type": "features",
+      "target": "character:ross",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
     }
   ],
   "slug_history": [

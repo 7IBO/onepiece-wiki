@@ -1,0 +1,26 @@
+{
+  "id": "character:zadie",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "zadie",
+  "canonical_name_key": "character.zadie.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.zadie.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:594"
+      }
+    ],
+    "status": [
+      {
+        "value": "dead",
+        "since": "manga-chapter:594"
+      }
+    ],
+    "gender": {
+      "value": "male"
+    }
+  },
+  "relations": []
+}

@@ -117,6 +117,10 @@
       "qualifiers": {
         "appearance_type": "flashback"
       }
+    },
+    {
+      "type": "features",
+      "target": "character:shanba"
     }
   ],
   "slug_history": [

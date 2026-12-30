@@ -106,6 +106,10 @@
     {
       "type": "features",
       "target": "character:su"
+    },
+    {
+      "type": "features",
+      "target": "character:holy"
     }
   ],
   "slug_history": [

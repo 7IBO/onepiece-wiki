@@ -115,6 +115,14 @@
     {
       "type": "features",
       "target": "character:vista"
+    },
+    {
+      "type": "features",
+      "target": "character:fossa"
+    },
+    {
+      "type": "features",
+      "target": "character:haruta"
     }
   ],
   "slug_history": [

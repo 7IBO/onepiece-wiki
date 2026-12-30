@@ -154,6 +154,14 @@
     {
       "type": "features",
       "target": "character:dellinger"
+    },
+    {
+      "type": "features",
+      "target": "character:pellini"
+    },
+    {
+      "type": "features",
+      "target": "character:nubon"
     }
   ],
   "slug_history": [

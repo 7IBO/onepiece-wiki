@@ -120,6 +120,10 @@
     {
       "type": "features",
       "target": "character:tashigi"
+    },
+    {
+      "type": "features",
+      "target": "character:dragon-number-twenty-one"
     }
   ],
   "slug_history": [

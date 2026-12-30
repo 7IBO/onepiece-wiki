@@ -117,6 +117,14 @@
     {
       "type": "features",
       "target": "character:noland"
+    },
+    {
+      "type": "features",
+      "target": "character:nubon"
+    },
+    {
+      "type": "features",
+      "target": "character:pellini"
     }
   ],
   "slug_history": [

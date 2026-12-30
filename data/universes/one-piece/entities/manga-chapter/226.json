@@ -70,6 +70,10 @@
     {
       "type": "features",
       "target": "character:sarquiss"
+    },
+    {
+      "type": "features",
+      "target": "character:utan-divers"
     }
   ],
   "slug_history": [

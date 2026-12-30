@@ -1,0 +1,35 @@
+{
+  "id": "character:pandaman",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "pandaman",
+  "canonical_name_key": "character.pandaman.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.pandaman.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:53"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:53"
+      }
+    ],
+    "height": [
+      {
+        "value": 200,
+        "source": "sbs:volume-7"
+      }
+    ],
+    "birthday": {
+      "value": "02-29"
+    },
+    "gender": {
+      "value": "male"
+    }
+  },
+  "relations": []
+}

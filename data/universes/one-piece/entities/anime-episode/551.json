@@ -111,6 +111,14 @@
     {
       "type": "features",
       "target": "character:fisher-tiger"
+    },
+    {
+      "type": "features",
+      "target": "character:mero"
+    },
+    {
+      "type": "features",
+      "target": "character:seira"
     }
   ],
   "slug_history": [

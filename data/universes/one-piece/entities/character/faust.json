@@ -1,0 +1,34 @@
+{
+  "id": "character:faust",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "faust",
+  "canonical_name_key": "character.faust.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.faust.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:869"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:869"
+      }
+    ],
+    "birthday": {
+      "value": "12-13"
+    }
+  },
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "crew:hawkins-pirates",
+      "qualifiers": {
+        "since": "manga-chapter:869"
+      }
+    }
+  ]
+}

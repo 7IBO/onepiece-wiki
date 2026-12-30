@@ -101,6 +101,10 @@
     {
       "type": "features",
       "target": "character:fuza"
+    },
+    {
+      "type": "features",
+      "target": "character:holy"
     }
   ],
   "slug_history": [

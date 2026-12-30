@@ -178,6 +178,18 @@
     {
       "type": "features",
       "target": "character:tilestone"
+    },
+    {
+      "type": "features",
+      "target": "character:schollzo"
+    },
+    {
+      "type": "features",
+      "target": "character:ottoland"
+    },
+    {
+      "type": "features",
+      "target": "character:footbianco"
     }
   ],
   "slug_history": [

@@ -126,6 +126,10 @@
     {
       "type": "features",
       "target": "character:pappag"
+    },
+    {
+      "type": "features",
+      "target": "character:pandaman"
     }
   ],
   "slug_history": [

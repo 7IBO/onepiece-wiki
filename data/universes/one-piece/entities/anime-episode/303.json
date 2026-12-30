@@ -102,6 +102,10 @@
     {
       "type": "features",
       "target": "character:koushirou"
+    },
+    {
+      "type": "features",
+      "target": "character:pandaman"
     }
   ],
   "slug_history": [

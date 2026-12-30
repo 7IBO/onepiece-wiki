@@ -160,6 +160,10 @@
       "qualifiers": {
         "appearance_type": "cover_story"
       }
+    },
+    {
+      "type": "features",
+      "target": "character:mato"
     }
   ],
   "slug_history": [

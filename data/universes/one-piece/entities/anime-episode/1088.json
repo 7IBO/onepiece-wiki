@@ -269,6 +269,20 @@
     {
       "type": "features",
       "target": "character:eustass-kid"
+    },
+    {
+      "type": "features",
+      "target": "character:ran",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:rindo",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
     }
   ],
   "slug_history": [

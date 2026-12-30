@@ -127,6 +127,30 @@
     {
       "type": "features",
       "target": "character:blackbeard"
+    },
+    {
+      "type": "features",
+      "target": "character:moon-isaac-jr"
+    },
+    {
+      "type": "features",
+      "target": "character:spencer"
+    },
+    {
+      "type": "features",
+      "target": "character:taro"
+    },
+    {
+      "type": "features",
+      "target": "character:doringo"
+    },
+    {
+      "type": "features",
+      "target": "character:ganryu"
+    },
+    {
+      "type": "features",
+      "target": "character:mr-momora"
     }
   ],
   "slug_history": [

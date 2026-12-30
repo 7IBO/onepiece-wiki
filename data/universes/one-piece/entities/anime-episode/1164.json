@@ -160,6 +160,18 @@
     {
       "type": "features",
       "target": "character:gunko"
+    },
+    {
+      "type": "features",
+      "target": "character:skaldi"
+    },
+    {
+      "type": "features",
+      "target": "character:mag"
+    },
+    {
+      "type": "features",
+      "target": "character:karin"
     }
   ],
   "slug_history": [

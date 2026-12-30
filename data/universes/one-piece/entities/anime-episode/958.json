@@ -455,6 +455,27 @@
       "qualifiers": {
         "appearance_type": "imagined"
       }
+    },
+    {
+      "type": "features",
+      "target": "character:monster",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:limejuice",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:gab",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
     }
   ],
   "slug_history": [

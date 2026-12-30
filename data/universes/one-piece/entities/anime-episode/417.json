@@ -210,6 +210,18 @@
       "qualifiers": {
         "appearance_type": "imagined"
       }
+    },
+    {
+      "type": "features",
+      "target": "character:nerine"
+    },
+    {
+      "type": "features",
+      "target": "character:rindo"
+    },
+    {
+      "type": "features",
+      "target": "character:ran"
     }
   ],
   "slug_history": [

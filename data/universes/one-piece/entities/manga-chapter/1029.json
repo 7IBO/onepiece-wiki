@@ -121,6 +121,10 @@
     {
       "type": "features",
       "target": "character:tristan"
+    },
+    {
+      "type": "features",
+      "target": "character:pomp"
     }
   ],
   "slug_history": [

@@ -99,6 +99,14 @@
     {
       "type": "features",
       "target": "character:bartholomew-kuma"
+    },
+    {
+      "type": "features",
+      "target": "character:heat"
+    },
+    {
+      "type": "features",
+      "target": "character:wire"
     }
   ],
   "slug_history": [

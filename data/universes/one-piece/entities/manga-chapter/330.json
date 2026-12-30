@@ -91,6 +91,18 @@
       "qualifiers": {
         "appearance_type": "cover_story"
       }
+    },
+    {
+      "type": "features",
+      "target": "character:schollzo"
+    },
+    {
+      "type": "features",
+      "target": "character:kop"
+    },
+    {
+      "type": "features",
+      "target": "character:footbianco"
     }
   ],
   "slug_history": [

@@ -112,6 +112,10 @@
       "qualifiers": {
         "appearance_type": "cover_story"
       }
+    },
+    {
+      "type": "features",
+      "target": "character:holy"
     }
   ],
   "slug_history": [

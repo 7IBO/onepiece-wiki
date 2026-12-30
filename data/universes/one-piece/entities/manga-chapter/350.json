@@ -97,6 +97,14 @@
     {
       "type": "features",
       "target": "character:gonbe"
+    },
+    {
+      "type": "features",
+      "target": "character:schollzo"
+    },
+    {
+      "type": "features",
+      "target": "character:kop"
     }
   ],
   "slug_history": [

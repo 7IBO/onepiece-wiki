@@ -258,6 +258,13 @@
     {
       "type": "features",
       "target": "character:charlotte-high-fat"
+    },
+    {
+      "type": "features",
+      "target": "character:pandaman",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
     }
   ],
   "slug_history": [

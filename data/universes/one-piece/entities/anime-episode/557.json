@@ -113,6 +113,10 @@
     {
       "type": "features",
       "target": "character:neptune"
+    },
+    {
+      "type": "features",
+      "target": "character:pandaman"
     }
   ],
   "slug_history": [

@@ -88,6 +88,13 @@
     {
       "type": "features",
       "target": "character:crocodile"
+    },
+    {
+      "type": "features",
+      "target": "character:kebi",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
     }
   ],
   "slug_history": [

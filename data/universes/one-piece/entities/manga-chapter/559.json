@@ -151,6 +151,14 @@
     {
       "type": "features",
       "target": "character:emporio-ivankov"
+    },
+    {
+      "type": "features",
+      "target": "character:epoida"
+    },
+    {
+      "type": "features",
+      "target": "character:ramba"
     }
   ],
   "slug_history": [

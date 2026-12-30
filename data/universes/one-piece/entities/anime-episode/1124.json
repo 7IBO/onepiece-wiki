@@ -182,6 +182,10 @@
     {
       "type": "features",
       "target": "character:sentomaru"
+    },
+    {
+      "type": "features",
+      "target": "character:urban"
     }
   ],
   "slug_history": [

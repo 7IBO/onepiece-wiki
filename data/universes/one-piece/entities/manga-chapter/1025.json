@@ -120,6 +120,18 @@
     {
       "type": "features",
       "target": "character:hyougoro"
+    },
+    {
+      "type": "features",
+      "target": "character:uni"
+    },
+    {
+      "type": "features",
+      "target": "character:clione"
+    },
+    {
+      "type": "features",
+      "target": "character:ikkaku"
     }
   ],
   "slug_history": [

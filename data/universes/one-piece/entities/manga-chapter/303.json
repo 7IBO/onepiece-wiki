@@ -128,6 +128,30 @@
       "qualifiers": {
         "appearance_type": "cover_story"
       }
+    },
+    {
+      "type": "features",
+      "target": "character:utan-divers"
+    },
+    {
+      "type": "features",
+      "target": "character:rivers"
+    },
+    {
+      "type": "features",
+      "target": "character:ross"
+    },
+    {
+      "type": "features",
+      "target": "character:muret"
+    },
+    {
+      "type": "features",
+      "target": "character:eddy"
+    },
+    {
+      "type": "features",
+      "target": "character:hewitt"
     }
   ],
   "slug_history": [

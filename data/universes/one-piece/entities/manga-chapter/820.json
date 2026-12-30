@@ -147,6 +147,17 @@
     {
       "type": "features",
       "target": "character:yomo"
+    },
+    {
+      "type": "features",
+      "target": "character:milky"
+    },
+    {
+      "type": "features",
+      "target": "character:shanba",
+      "qualifiers": {
+        "appearance_type": "cover_story"
+      }
     }
   ],
   "slug_history": [

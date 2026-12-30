@@ -93,6 +93,18 @@
     {
       "type": "features",
       "target": "character:mr-3"
+    },
+    {
+      "type": "features",
+      "target": "character:minokoala"
+    },
+    {
+      "type": "features",
+      "target": "character:minorhinoceros"
+    },
+    {
+      "type": "features",
+      "target": "character:minozebra"
     }
   ],
   "slug_history": [

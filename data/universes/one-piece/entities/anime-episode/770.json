@@ -189,6 +189,13 @@
     {
       "type": "features",
       "target": "character:momonosuke"
+    },
+    {
+      "type": "features",
+      "target": "character:roche",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
     }
   ],
   "slug_history": [

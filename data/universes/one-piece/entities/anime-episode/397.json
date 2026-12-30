@@ -115,6 +115,14 @@
     {
       "type": "features",
       "target": "character:penguin"
+    },
+    {
+      "type": "features",
+      "target": "character:heat"
+    },
+    {
+      "type": "features",
+      "target": "character:wire"
     }
   ],
   "slug_history": [

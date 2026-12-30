@@ -231,6 +231,26 @@
       "qualifiers": {
         "appearance_type": "cover_story"
       }
+    },
+    {
+      "type": "features",
+      "target": "character:jigoku-benten"
+    },
+    {
+      "type": "features",
+      "target": "character:kazekage"
+    },
+    {
+      "type": "features",
+      "target": "character:sarutobi"
+    },
+    {
+      "type": "features",
+      "target": "character:kojuro"
+    },
+    {
+      "type": "features",
+      "target": "character:hidayu"
     }
   ],
   "slug_history": [

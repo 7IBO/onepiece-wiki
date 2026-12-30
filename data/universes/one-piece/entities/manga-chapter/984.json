@@ -185,6 +185,22 @@
       "qualifiers": {
         "appearance_type": "cover_story"
       }
+    },
+    {
+      "type": "features",
+      "target": "character:clione"
+    },
+    {
+      "type": "features",
+      "target": "character:ikkaku"
+    },
+    {
+      "type": "features",
+      "target": "character:kakunoshin"
+    },
+    {
+      "type": "features",
+      "target": "character:tabuhachiro"
     }
   ],
   "slug_history": [

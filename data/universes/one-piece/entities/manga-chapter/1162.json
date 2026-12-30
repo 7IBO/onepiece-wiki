@@ -162,6 +162,38 @@
       "qualifiers": {
         "appearance_type": "cover_story"
       }
+    },
+    {
+      "type": "features",
+      "target": "character:millet-pine"
+    },
+    {
+      "type": "features",
+      "target": "character:rowing"
+    },
+    {
+      "type": "features",
+      "target": "character:spencer"
+    },
+    {
+      "type": "features",
+      "target": "character:petermoo"
+    },
+    {
+      "type": "features",
+      "target": "character:nozdon"
+    },
+    {
+      "type": "features",
+      "target": "character:taro"
+    },
+    {
+      "type": "features",
+      "target": "character:ganryu"
+    },
+    {
+      "type": "features",
+      "target": "character:mugren"
     }
   ],
   "slug_history": [

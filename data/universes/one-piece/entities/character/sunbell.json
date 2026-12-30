@@ -1,0 +1,33 @@
+{
+  "id": "character:sunbell",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "sunbell",
+  "canonical_name_key": "character.sunbell.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.sunbell.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:974"
+      }
+    ],
+    "status": [
+      {
+        "value": "unknown"
+      }
+    ],
+    "gender": {
+      "value": "male"
+    }
+  },
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "crew:roger-pirates",
+      "qualifiers": {
+        "since": "manga-chapter:974"
+      }
+    }
+  ]
+}

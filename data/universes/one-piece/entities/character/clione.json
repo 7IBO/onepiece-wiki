@@ -1,0 +1,36 @@
+{
+  "id": "character:clione",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "clione",
+  "canonical_name_key": "character.clione.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.clione.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:838"
+      }
+    ],
+    "status": [
+      {
+        "value": "unknown"
+      }
+    ],
+    "birthday": {
+      "value": "02-17"
+    },
+    "gender": {
+      "value": "male"
+    }
+  },
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "crew:heart-pirates",
+      "qualifiers": {
+        "since": "manga-chapter:838"
+      }
+    }
+  ]
+}

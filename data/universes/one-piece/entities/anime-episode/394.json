@@ -149,6 +149,14 @@
     {
       "type": "features",
       "target": "character:silvers-rayleigh"
+    },
+    {
+      "type": "features",
+      "target": "character:heat"
+    },
+    {
+      "type": "features",
+      "target": "character:wire"
     }
   ],
   "slug_history": [

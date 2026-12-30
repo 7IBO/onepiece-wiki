@@ -111,6 +111,14 @@
     {
       "type": "features",
       "target": "character:kiev"
+    },
+    {
+      "type": "features",
+      "target": "character:ottoland"
+    },
+    {
+      "type": "features",
+      "target": "character:footbianco"
     }
   ],
   "slug_history": [

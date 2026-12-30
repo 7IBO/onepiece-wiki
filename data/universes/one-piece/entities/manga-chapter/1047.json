@@ -182,6 +182,26 @@
       "qualifiers": {
         "appearance_type": "flashback"
       }
+    },
+    {
+      "type": "features",
+      "target": "character:tabuhachiro"
+    },
+    {
+      "type": "features",
+      "target": "character:monjiro"
+    },
+    {
+      "type": "features",
+      "target": "character:jujiro"
+    },
+    {
+      "type": "features",
+      "target": "character:kakunoshin"
+    },
+    {
+      "type": "features",
+      "target": "character:tsugaru-umi"
     }
   ],
   "slug_history": [

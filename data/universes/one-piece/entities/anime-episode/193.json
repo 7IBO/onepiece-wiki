@@ -133,6 +133,10 @@
     {
       "type": "features",
       "target": "character:pagaya"
+    },
+    {
+      "type": "features",
+      "target": "character:shandia-chief"
     }
   ],
   "slug_history": [

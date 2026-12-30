@@ -115,6 +115,18 @@
     {
       "type": "features",
       "target": "character:stronger"
+    },
+    {
+      "type": "features",
+      "target": "character:ikkaku"
+    },
+    {
+      "type": "features",
+      "target": "character:uni"
+    },
+    {
+      "type": "features",
+      "target": "character:clione"
     }
   ],
   "slug_history": [

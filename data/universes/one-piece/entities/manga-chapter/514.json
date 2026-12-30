@@ -157,6 +157,10 @@
     {
       "type": "features",
       "target": "character:shakky"
+    },
+    {
+      "type": "features",
+      "target": "character:nerine"
     }
   ],
   "slug_history": [

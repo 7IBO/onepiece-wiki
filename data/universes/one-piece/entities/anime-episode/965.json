@@ -113,6 +113,22 @@
     {
       "type": "features",
       "target": "character:scopper-gaban"
+    },
+    {
+      "type": "features",
+      "target": "character:rakuyo"
+    },
+    {
+      "type": "features",
+      "target": "character:fossa"
+    },
+    {
+      "type": "features",
+      "target": "character:kingdew"
+    },
+    {
+      "type": "features",
+      "target": "character:sunbell"
     }
   ],
   "slug_history": [

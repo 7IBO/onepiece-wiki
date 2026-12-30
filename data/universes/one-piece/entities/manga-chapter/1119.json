@@ -157,6 +157,10 @@
     {
       "type": "features",
       "target": "character:morgans"
+    },
+    {
+      "type": "features",
+      "target": "character:usagihebi"
     }
   ],
   "slug_history": [

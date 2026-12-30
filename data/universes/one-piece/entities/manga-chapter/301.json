@@ -82,6 +82,10 @@
     {
       "type": "features",
       "target": "character:nola"
+    },
+    {
+      "type": "features",
+      "target": "character:shandia-chief"
     }
   ],
   "slug_history": [

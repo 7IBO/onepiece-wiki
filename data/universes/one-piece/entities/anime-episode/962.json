@@ -150,6 +150,18 @@
     {
       "type": "features",
       "target": "character:marco"
+    },
+    {
+      "type": "features",
+      "target": "character:kingdew"
+    },
+    {
+      "type": "features",
+      "target": "character:epoida"
+    },
+    {
+      "type": "features",
+      "target": "character:rakuyo"
     }
   ],
   "slug_history": [

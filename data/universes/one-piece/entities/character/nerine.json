@@ -1,0 +1,29 @@
+{
+  "id": "character:nerine",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "nerine",
+  "canonical_name_key": "character.nerine.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.nerine.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:532"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:532"
+      }
+    ],
+    "birthday": {
+      "value": "12-15"
+    },
+    "gender": {
+      "value": "female"
+    }
+  },
+  "relations": []
+}

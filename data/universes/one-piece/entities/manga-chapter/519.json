@@ -70,6 +70,18 @@
     {
       "type": "features",
       "target": "character:kikyo"
+    },
+    {
+      "type": "features",
+      "target": "character:ran"
+    },
+    {
+      "type": "features",
+      "target": "character:rindo"
+    },
+    {
+      "type": "features",
+      "target": "character:nerine"
     }
   ],
   "slug_history": [

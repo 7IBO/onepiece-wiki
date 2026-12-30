@@ -59,6 +59,10 @@
     {
       "type": "features",
       "target": "character:yosaku"
+    },
+    {
+      "type": "features",
+      "target": "character:pandaman"
     }
   ],
   "slug_history": [

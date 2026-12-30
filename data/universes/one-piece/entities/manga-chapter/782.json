@@ -118,6 +118,10 @@
     {
       "type": "features",
       "target": "character:inhel"
+    },
+    {
+      "type": "features",
+      "target": "character:pellini"
     }
   ],
   "slug_history": [

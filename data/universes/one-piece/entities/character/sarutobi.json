@@ -1,0 +1,61 @@
+{
+  "id": "character:sarutobi",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "sarutobi",
+  "canonical_name_key": "character.sarutobi.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.sarutobi.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:984"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:984"
+      }
+    ],
+    "age": [
+      {
+        "value": 45,
+        "source": "databook-card:1356"
+      }
+    ],
+    "height": [
+      {
+        "value": 378,
+        "source": "sbs:volume-97"
+      }
+    ],
+    "birthday": {
+      "value": "03-12"
+    },
+    "blood_type": {
+      "value": "F"
+    },
+    "gender": {
+      "value": "male"
+    }
+  },
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "crew:beasts-pirates",
+      "qualifiers": {
+        "since": "manga-chapter:986"
+      }
+    },
+    {
+      "type": "member-of",
+      "target": "organization:orochi-oniwabanshu",
+      "qualifiers": {
+        "since": "manga-chapter:984",
+        "until": "manga-chapter:986",
+        "loyalty_status": "former_member"
+      }
+    }
+  ]
+}

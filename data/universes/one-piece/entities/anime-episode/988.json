@@ -311,6 +311,46 @@
     {
       "type": "features",
       "target": "character:page-one"
+    },
+    {
+      "type": "features",
+      "target": "character:tabuhachiro"
+    },
+    {
+      "type": "features",
+      "target": "character:fossa",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:haruta",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:kingdew",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:rakuyo",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:ikkaku"
+    },
+    {
+      "type": "features",
+      "target": "character:uni"
     }
   ],
   "slug_history": [

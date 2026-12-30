@@ -141,6 +141,10 @@
     {
       "type": "features",
       "target": "character:gunko"
+    },
+    {
+      "type": "features",
+      "target": "character:mag"
     }
   ],
   "slug_history": [

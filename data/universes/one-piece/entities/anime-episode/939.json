@@ -115,6 +115,14 @@
     {
       "type": "features",
       "target": "character:x-drake"
+    },
+    {
+      "type": "features",
+      "target": "character:gama-pyonnosuke"
+    },
+    {
+      "type": "features",
+      "target": "character:kojuro"
     }
   ],
   "slug_history": [

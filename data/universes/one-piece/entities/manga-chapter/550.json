@@ -163,6 +163,10 @@
     {
       "type": "features",
       "target": "character:mr-3"
+    },
+    {
+      "type": "features",
+      "target": "character:mashikaku"
     }
   ],
   "slug_history": [

@@ -151,6 +151,20 @@
     {
       "type": "features",
       "target": "character:konbu"
+    },
+    {
+      "type": "features",
+      "target": "character:seira",
+      "qualifiers": {
+        "appearance_type": "cover_story"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:mero",
+      "qualifiers": {
+        "appearance_type": "cover_story"
+      }
     }
   ],
   "slug_history": [

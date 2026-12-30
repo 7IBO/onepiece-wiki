@@ -117,6 +117,14 @@
     {
       "type": "features",
       "target": "character:salome"
+    },
+    {
+      "type": "features",
+      "target": "character:ran"
+    },
+    {
+      "type": "features",
+      "target": "character:rindo"
     }
   ],
   "slug_history": [

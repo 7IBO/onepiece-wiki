@@ -267,6 +267,22 @@
     {
       "type": "features",
       "target": "character:ginrummy"
+    },
+    {
+      "type": "features",
+      "target": "character:milky"
+    },
+    {
+      "type": "features",
+      "target": "character:ikkaku"
+    },
+    {
+      "type": "features",
+      "target": "character:clione"
+    },
+    {
+      "type": "features",
+      "target": "character:uni"
     }
   ],
   "slug_history": [

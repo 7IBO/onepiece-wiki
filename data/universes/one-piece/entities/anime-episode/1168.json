@@ -145,6 +145,14 @@
     {
       "type": "features",
       "target": "character:jarul"
+    },
+    {
+      "type": "features",
+      "target": "character:skaldi"
+    },
+    {
+      "type": "features",
+      "target": "character:mag"
     }
   ],
   "slug_history": [

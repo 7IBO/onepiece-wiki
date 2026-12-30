@@ -125,6 +125,14 @@
     {
       "type": "features",
       "target": "character:onigumo"
+    },
+    {
+      "type": "features",
+      "target": "character:usakkov"
+    },
+    {
+      "type": "features",
+      "target": "character:pandaman"
     }
   ],
   "slug_history": [

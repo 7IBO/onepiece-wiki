@@ -331,6 +331,10 @@
     {
       "type": "features",
       "target": "character:sabo"
+    },
+    {
+      "type": "features",
+      "target": "character:gill-bastar"
     }
   ],
   "slug_history": [

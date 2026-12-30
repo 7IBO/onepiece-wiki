@@ -158,6 +158,14 @@
     {
       "type": "features",
       "target": "character:karma"
+    },
+    {
+      "type": "features",
+      "target": "character:usakkov"
+    },
+    {
+      "type": "features",
+      "target": "character:epoida"
     }
   ],
   "slug_history": [

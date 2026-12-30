@@ -189,6 +189,10 @@
     {
       "type": "features",
       "target": "character:hihimaru"
+    },
+    {
+      "type": "features",
+      "target": "character:gama-pyonnosuke"
     }
   ],
   "slug_history": [

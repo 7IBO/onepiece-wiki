@@ -111,6 +111,10 @@
     {
       "type": "features",
       "target": "character:solitaire"
+    },
+    {
+      "type": "features",
+      "target": "character:gama-pyonnosuke"
     }
   ],
   "slug_history": [

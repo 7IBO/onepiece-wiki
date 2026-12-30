@@ -158,6 +158,26 @@
     {
       "type": "features",
       "target": "character:kanjuro"
+    },
+    {
+      "type": "features",
+      "target": "character:milky"
+    },
+    {
+      "type": "features",
+      "target": "character:clione"
+    },
+    {
+      "type": "features",
+      "target": "character:ikkaku"
+    },
+    {
+      "type": "features",
+      "target": "character:uni"
+    },
+    {
+      "type": "features",
+      "target": "character:pandaman"
     }
   ],
   "slug_history": [

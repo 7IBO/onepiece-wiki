@@ -156,6 +156,18 @@
     {
       "type": "features",
       "target": "character:thormann"
+    },
+    {
+      "type": "features",
+      "target": "character:skaldi"
+    },
+    {
+      "type": "features",
+      "target": "character:karin"
+    },
+    {
+      "type": "features",
+      "target": "character:mag"
     }
   ],
   "slug_history": [

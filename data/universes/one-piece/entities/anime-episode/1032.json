@@ -206,6 +206,27 @@
     {
       "type": "features",
       "target": "character:tama"
+    },
+    {
+      "type": "features",
+      "target": "character:fossa",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:rakuyo",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:epoida",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
     }
   ],
   "slug_history": [

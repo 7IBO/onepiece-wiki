@@ -47,6 +47,10 @@
     {
       "type": "features",
       "target": "character:nola"
+    },
+    {
+      "type": "features",
+      "target": "character:honner"
     }
   ],
   "slug_history": [

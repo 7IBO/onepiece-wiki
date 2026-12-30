@@ -103,6 +103,10 @@
     {
       "type": "features",
       "target": "character:browndros-beardriguez"
+    },
+    {
+      "type": "features",
+      "target": "character:dragon-number-twenty-one"
     }
   ],
   "slug_history": [

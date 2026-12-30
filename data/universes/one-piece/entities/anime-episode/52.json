@@ -78,6 +78,10 @@
     {
       "type": "features",
       "target": "character:dragon"
+    },
+    {
+      "type": "features",
+      "target": "character:pandaman"
     }
   ],
   "slug_history": [

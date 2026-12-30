@@ -1,0 +1,50 @@
+{
+  "id": "character:gill-bastar",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "gill-bastar",
+  "canonical_name_key": "character.gill-bastar.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.gill-bastar.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:1144"
+      }
+    ],
+    "status": [
+      {
+        "value": "dead",
+        "since": "manga-chapter:1144"
+      }
+    ],
+    "gender": {
+      "value": "male"
+    }
+  },
+  "relations": [
+    {
+      "type": "ate-fruit",
+      "target": "devil-fruit:horo-horo-no-mi",
+      "qualifiers": {
+        "since": "manga-chapter:1165"
+      }
+    },
+    {
+      "type": "member-of",
+      "target": "crew:rocks-pirates",
+      "qualifiers": {
+        "since": "manga-chapter:1144",
+        "until": "manga-chapter:1144",
+        "loyalty_status": "former_member"
+      }
+    },
+    {
+      "type": "member-of",
+      "target": "crew:thriller-bark-pirates",
+      "qualifiers": {
+        "since": "manga-chapter:1144"
+      }
+    }
+  ]
+}

@@ -137,6 +137,14 @@
     {
       "type": "features",
       "target": "character:sentomaru"
+    },
+    {
+      "type": "features",
+      "target": "character:rakuyo"
+    },
+    {
+      "type": "features",
+      "target": "character:palms"
     }
   ],
   "slug_history": [

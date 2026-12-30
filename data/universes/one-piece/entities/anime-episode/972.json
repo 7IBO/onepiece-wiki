@@ -142,6 +142,20 @@
     {
       "type": "features",
       "target": "character:yamato"
+    },
+    {
+      "type": "features",
+      "target": "character:sarutobi",
+      "qualifiers": {
+        "appearance_type": "imagined"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:pandaman",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
     }
   ],
   "slug_history": [

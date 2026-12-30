@@ -157,6 +157,18 @@
     {
       "type": "features",
       "target": "character:mr-3"
+    },
+    {
+      "type": "features",
+      "target": "character:fossa"
+    },
+    {
+      "type": "features",
+      "target": "character:epoida"
+    },
+    {
+      "type": "features",
+      "target": "character:ramba"
     }
   ],
   "slug_history": [

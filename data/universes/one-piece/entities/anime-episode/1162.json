@@ -140,6 +140,10 @@
     {
       "type": "features",
       "target": "character:thormann"
+    },
+    {
+      "type": "features",
+      "target": "character:mato"
     }
   ],
   "slug_history": [

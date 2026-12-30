@@ -1,0 +1,26 @@
+{
+  "id": "character:rint",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "rint",
+  "canonical_name_key": "character.rint.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.rint.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:594"
+      }
+    ],
+    "status": [
+      {
+        "value": "dead",
+        "since": "manga-chapter:594"
+      }
+    ],
+    "gender": {
+      "value": "female"
+    }
+  },
+  "relations": []
+}

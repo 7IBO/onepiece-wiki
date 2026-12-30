@@ -223,6 +223,10 @@
     {
       "type": "features",
       "target": "character:emet"
+    },
+    {
+      "type": "features",
+      "target": "character:hound"
     }
   ],
   "slug_history": [

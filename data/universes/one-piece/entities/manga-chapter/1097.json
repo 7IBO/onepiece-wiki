@@ -65,6 +65,10 @@
     {
       "type": "features",
       "target": "character:emporio-ivankov"
+    },
+    {
+      "type": "features",
+      "target": "character:totts"
     }
   ],
   "slug_history": [

@@ -82,6 +82,10 @@
     {
       "type": "features",
       "target": "character:nezumi"
+    },
+    {
+      "type": "features",
+      "target": "character:pisaro"
     }
   ],
   "slug_history": [

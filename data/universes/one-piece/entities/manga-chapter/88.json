@@ -111,6 +111,13 @@
     {
       "type": "features",
       "target": "character:johnny"
+    },
+    {
+      "type": "features",
+      "target": "character:ripper",
+      "qualifiers": {
+        "appearance_type": "cover_story"
+      }
     }
   ],
   "slug_history": [

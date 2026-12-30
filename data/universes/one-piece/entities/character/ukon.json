@@ -1,0 +1,41 @@
+{
+  "id": "character:ukon",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "ukon",
+  "canonical_name_key": "character.ukon.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.ukon.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:1024"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:1024"
+      }
+    ],
+    "gender": {
+      "value": "male"
+    }
+  },
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "organization:kouzuki-family",
+      "qualifiers": {
+        "since": "manga-chapter:1024"
+      }
+    },
+    {
+      "type": "member-of",
+      "target": "organization:ninja-pirate-mink-samurai-alliance",
+      "qualifiers": {
+        "since": "manga-chapter:1024"
+      }
+    }
+  ]
+}

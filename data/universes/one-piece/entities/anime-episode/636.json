@@ -79,6 +79,10 @@
     {
       "type": "features",
       "target": "character:riku-doldo-iii"
+    },
+    {
+      "type": "features",
+      "target": "character:pandaman"
     }
   ],
   "slug_history": [

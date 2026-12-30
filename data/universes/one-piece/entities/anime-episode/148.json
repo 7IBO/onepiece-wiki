@@ -83,6 +83,10 @@
     {
       "type": "features",
       "target": "character:dracule-mihawk"
+    },
+    {
+      "type": "features",
+      "target": "character:ross"
     }
   ],
   "slug_history": [

@@ -129,6 +129,18 @@
     {
       "type": "features",
       "target": "character:emporio-ivankov"
+    },
+    {
+      "type": "features",
+      "target": "character:kingdew"
+    },
+    {
+      "type": "features",
+      "target": "character:haruta"
+    },
+    {
+      "type": "features",
+      "target": "character:fossa"
     }
   ],
   "slug_history": [

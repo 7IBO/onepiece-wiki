@@ -87,6 +87,10 @@
     {
       "type": "features",
       "target": "character:gan-fall"
+    },
+    {
+      "type": "features",
+      "target": "character:holy"
     }
   ],
   "slug_history": [

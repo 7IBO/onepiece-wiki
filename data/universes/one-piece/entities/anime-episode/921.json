@@ -154,6 +154,17 @@
     {
       "type": "features",
       "target": "character:kurozumi-orochi"
+    },
+    {
+      "type": "features",
+      "target": "character:fillonce",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:gama-pyonnosuke"
     }
   ],
   "slug_history": [

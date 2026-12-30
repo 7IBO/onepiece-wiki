@@ -135,6 +135,10 @@
     {
       "type": "features",
       "target": "character:aisa"
+    },
+    {
+      "type": "features",
+      "target": "character:pandaman"
     }
   ],
   "slug_history": [

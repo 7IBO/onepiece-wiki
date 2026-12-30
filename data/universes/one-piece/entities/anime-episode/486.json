@@ -205,6 +205,31 @@
     {
       "type": "features",
       "target": "character:karma"
+    },
+    {
+      "type": "features",
+      "target": "character:haruta",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:fossa",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:kingdew",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:rakuyo"
     }
   ],
   "slug_history": [

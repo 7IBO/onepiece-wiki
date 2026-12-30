@@ -63,6 +63,13 @@
     {
       "type": "features",
       "target": "character:cindry"
+    },
+    {
+      "type": "features",
+      "target": "character:mocdonald",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
     }
   ],
   "slug_history": [

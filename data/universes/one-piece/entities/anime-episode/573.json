@@ -166,6 +166,22 @@
       "qualifiers": {
         "appearance_type": "flashback"
       }
+    },
+    {
+      "type": "features",
+      "target": "character:lulis"
+    },
+    {
+      "type": "features",
+      "target": "character:seira"
+    },
+    {
+      "type": "features",
+      "target": "character:fillonce"
+    },
+    {
+      "type": "features",
+      "target": "character:mero"
     }
   ],
   "slug_history": [

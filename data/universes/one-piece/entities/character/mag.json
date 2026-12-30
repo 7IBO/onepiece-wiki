@@ -1,0 +1,40 @@
+{
+  "id": "character:mag",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "mag",
+  "canonical_name_key": "character.mag.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.mag.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:1147"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:1147"
+      }
+    ],
+    "age": [
+      {
+        "value": 30,
+        "source": "sbs:volume-115"
+      }
+    ],
+    "gender": {
+      "value": "male"
+    }
+  },
+  "relations": [
+    {
+      "type": "resides-in",
+      "target": "location:elbaph",
+      "qualifiers": {
+        "since": "manga-chapter:1147"
+      }
+    }
+  ]
+}

@@ -103,6 +103,13 @@
     {
       "type": "features",
       "target": "character:laboon"
+    },
+    {
+      "type": "features",
+      "target": "character:galaxy",
+      "qualifiers": {
+        "appearance_type": "cover_story"
+      }
     }
   ],
   "slug_history": [

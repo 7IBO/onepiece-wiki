@@ -120,6 +120,18 @@
       "qualifiers": {
         "appearance_type": "cover_story"
       }
+    },
+    {
+      "type": "features",
+      "target": "character:ran"
+    },
+    {
+      "type": "features",
+      "target": "character:rindo"
+    },
+    {
+      "type": "features",
+      "target": "character:nerine"
     }
   ],
   "slug_history": [

@@ -106,6 +106,13 @@
     {
       "type": "features",
       "target": "character:miss-valentine"
+    },
+    {
+      "type": "features",
+      "target": "character:ripper",
+      "qualifiers": {
+        "appearance_type": "cover_story"
+      }
     }
   ],
   "slug_history": [

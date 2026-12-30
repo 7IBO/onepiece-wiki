@@ -63,6 +63,10 @@
     {
       "type": "features",
       "target": "character:crocodile"
+    },
+    {
+      "type": "features",
+      "target": "character:usakkov"
     }
   ],
   "slug_history": [

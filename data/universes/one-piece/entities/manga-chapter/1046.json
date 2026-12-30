@@ -183,6 +183,18 @@
     {
       "type": "features",
       "target": "character:zunesha"
+    },
+    {
+      "type": "features",
+      "target": "character:pomp"
+    },
+    {
+      "type": "features",
+      "target": "character:nokokuwa-police"
+    },
+    {
+      "type": "features",
+      "target": "character:scorpionlady"
     }
   ],
   "slug_history": [

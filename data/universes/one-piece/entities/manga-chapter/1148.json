@@ -167,6 +167,10 @@
     {
       "type": "features",
       "target": "character:shepherd-sommers"
+    },
+    {
+      "type": "features",
+      "target": "character:mag"
     }
   ],
   "slug_history": [

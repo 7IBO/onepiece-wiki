@@ -148,6 +148,26 @@
       "qualifiers": {
         "appearance_type": "flashback"
       }
+    },
+    {
+      "type": "features",
+      "target": "character:kojuro"
+    },
+    {
+      "type": "features",
+      "target": "character:jigoku-benten"
+    },
+    {
+      "type": "features",
+      "target": "character:scorpionlady"
+    },
+    {
+      "type": "features",
+      "target": "character:saitank"
+    },
+    {
+      "type": "features",
+      "target": "character:nokokuwa-police"
     }
   ],
   "slug_history": [

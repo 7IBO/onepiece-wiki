@@ -35,17 +35,17 @@
   },
   "relations": [
     {
-      "type": "member-of",
-      "target": "crew:tontatta-pirates",
-      "qualifiers": {
-        "since": "manga-chapter:711"
-      }
-    },
-    {
       "type": "depicted-by",
       "target": "image:portrait-bomba",
       "qualifiers": {
         "role": "primary_portrait"
+      }
+    },
+    {
+      "type": "member-of",
+      "target": "crew:tontatta-pirates",
+      "qualifiers": {
+        "since": "manga-chapter:799"
       }
     }
   ]

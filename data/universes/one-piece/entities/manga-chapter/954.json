@@ -172,6 +172,10 @@
     {
       "type": "features",
       "target": "character:inuarashi"
+    },
+    {
+      "type": "features",
+      "target": "character:jujiro"
     }
   ],
   "slug_history": [

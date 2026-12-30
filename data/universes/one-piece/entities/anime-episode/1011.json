@@ -192,6 +192,14 @@
     {
       "type": "features",
       "target": "character:izou"
+    },
+    {
+      "type": "features",
+      "target": "character:gorishiro"
+    },
+    {
+      "type": "features",
+      "target": "character:clione"
     }
   ],
   "slug_history": [

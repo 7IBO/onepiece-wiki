@@ -249,6 +249,30 @@
     {
       "type": "features",
       "target": "character:strawberry"
+    },
+    {
+      "type": "features",
+      "target": "character:fossa"
+    },
+    {
+      "type": "features",
+      "target": "character:haruta"
+    },
+    {
+      "type": "features",
+      "target": "character:kingdew"
+    },
+    {
+      "type": "features",
+      "target": "character:rakuyo"
+    },
+    {
+      "type": "features",
+      "target": "character:usakkov"
+    },
+    {
+      "type": "features",
+      "target": "character:ramba"
     }
   ],
   "slug_history": [

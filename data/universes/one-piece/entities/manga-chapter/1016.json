@@ -136,6 +136,10 @@
     {
       "type": "features",
       "target": "character:joseph"
+    },
+    {
+      "type": "features",
+      "target": "character:tsugaru-umi"
     }
   ],
   "slug_history": [

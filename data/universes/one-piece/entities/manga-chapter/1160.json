@@ -149,6 +149,34 @@
       "qualifiers": {
         "appearance_type": "cover_story"
       }
+    },
+    {
+      "type": "features",
+      "target": "character:donquino"
+    },
+    {
+      "type": "features",
+      "target": "character:petermoo"
+    },
+    {
+      "type": "features",
+      "target": "character:max-marx"
+    },
+    {
+      "type": "features",
+      "target": "character:taro"
+    },
+    {
+      "type": "features",
+      "target": "character:mr-momora"
+    },
+    {
+      "type": "features",
+      "target": "character:rangram"
+    },
+    {
+      "type": "features",
+      "target": "character:mugren"
     }
   ],
   "slug_history": [

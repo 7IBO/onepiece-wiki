@@ -79,6 +79,10 @@
     {
       "type": "features",
       "target": "character:smoker"
+    },
+    {
+      "type": "features",
+      "target": "character:pandaman"
     }
   ],
   "slug_history": [

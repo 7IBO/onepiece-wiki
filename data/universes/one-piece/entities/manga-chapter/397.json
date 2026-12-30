@@ -86,6 +86,36 @@
     {
       "type": "features",
       "target": "character:jaguar-d-saul"
+    },
+    {
+      "type": "features",
+      "target": "character:tsumonsieur-kamaya"
+    },
+    {
+      "type": "features",
+      "target": "character:rint"
+    },
+    {
+      "type": "features",
+      "target": "character:roche"
+    },
+    {
+      "type": "features",
+      "target": "character:hocha"
+    },
+    {
+      "type": "features",
+      "target": "character:gram",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:zadie",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
     }
   ],
   "slug_history": [

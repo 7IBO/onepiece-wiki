@@ -65,6 +65,10 @@
     {
       "type": "features",
       "target": "character:yokozuna"
+    },
+    {
+      "type": "features",
+      "target": "character:jorge"
     }
   ],
   "slug_history": [

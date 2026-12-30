@@ -94,6 +94,10 @@
     {
       "type": "features",
       "target": "character:sentomaru"
+    },
+    {
+      "type": "features",
+      "target": "character:shanba"
     }
   ],
   "slug_history": [

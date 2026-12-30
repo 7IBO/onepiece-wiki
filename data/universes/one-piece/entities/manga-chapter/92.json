@@ -113,6 +113,13 @@
     {
       "type": "features",
       "target": "character:lord-of-the-coast"
+    },
+    {
+      "type": "features",
+      "target": "character:ripper",
+      "qualifiers": {
+        "appearance_type": "cover_story"
+      }
     }
   ],
   "slug_history": [

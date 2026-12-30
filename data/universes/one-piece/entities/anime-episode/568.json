@@ -259,6 +259,10 @@
     {
       "type": "features",
       "target": "character:shyarly"
+    },
+    {
+      "type": "features",
+      "target": "character:fillonce"
     }
   ],
   "slug_history": [

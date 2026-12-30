@@ -1,0 +1,37 @@
+{
+  "id": "character:pisaro",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "pisaro",
+  "canonical_name_key": "character.pisaro.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.pisaro.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:226"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:226"
+      }
+    ],
+    "birthday": {
+      "value": "08-14"
+    },
+    "gender": {
+      "value": "male"
+    }
+  },
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "crew:arlong-pirates",
+      "qualifiers": {
+        "since": "manga-chapter:226"
+      }
+    }
+  ]
+}

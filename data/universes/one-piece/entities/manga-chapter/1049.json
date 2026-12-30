@@ -241,6 +241,10 @@
     {
       "type": "features",
       "target": "character:joseph"
+    },
+    {
+      "type": "features",
+      "target": "character:clione"
     }
   ],
   "slug_history": [

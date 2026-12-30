@@ -198,6 +198,18 @@
       "qualifiers": {
         "appearance_type": "cover_story"
       }
+    },
+    {
+      "type": "features",
+      "target": "character:ukon"
+    },
+    {
+      "type": "features",
+      "target": "character:hidayu"
+    },
+    {
+      "type": "features",
+      "target": "character:kojuro"
     }
   ],
   "slug_history": [

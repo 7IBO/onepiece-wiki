@@ -254,6 +254,17 @@
     {
       "type": "features",
       "target": "character:zunesha"
+    },
+    {
+      "type": "features",
+      "target": "character:clione"
+    },
+    {
+      "type": "features",
+      "target": "character:gama-pyonnosuke",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
     }
   ],
   "slug_history": [

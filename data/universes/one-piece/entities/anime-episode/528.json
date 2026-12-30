@@ -137,6 +137,29 @@
     {
       "type": "features",
       "target": "character:manboshi"
+    },
+    {
+      "type": "features",
+      "target": "character:seira"
+    },
+    {
+      "type": "features",
+      "target": "character:mero"
+    },
+    {
+      "type": "features",
+      "target": "character:fillonce"
+    },
+    {
+      "type": "features",
+      "target": "character:lulis"
+    },
+    {
+      "type": "features",
+      "target": "character:ran",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
     }
   ],
   "slug_history": [

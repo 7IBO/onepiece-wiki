@@ -99,6 +99,14 @@
     {
       "type": "features",
       "target": "character:vander-decken"
+    },
+    {
+      "type": "features",
+      "target": "character:mero"
+    },
+    {
+      "type": "features",
+      "target": "character:seira"
     }
   ],
   "slug_history": [

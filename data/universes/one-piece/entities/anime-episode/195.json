@@ -119,6 +119,14 @@
     {
       "type": "features",
       "target": "character:noland"
+    },
+    {
+      "type": "features",
+      "target": "character:shandia-chief"
+    },
+    {
+      "type": "features",
+      "target": "character:pandaman"
     }
   ],
   "slug_history": [

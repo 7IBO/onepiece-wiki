@@ -242,6 +242,26 @@
     {
       "type": "features",
       "target": "character:killer"
+    },
+    {
+      "type": "features",
+      "target": "character:gig"
+    },
+    {
+      "type": "features",
+      "target": "character:pomp"
+    },
+    {
+      "type": "features",
+      "target": "character:ikkaku"
+    },
+    {
+      "type": "features",
+      "target": "character:clione"
+    },
+    {
+      "type": "features",
+      "target": "character:uni"
     }
   ],
   "slug_history": [

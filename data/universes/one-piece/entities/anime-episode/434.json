@@ -120,6 +120,18 @@
     {
       "type": "features",
       "target": "character:sadi"
+    },
+    {
+      "type": "features",
+      "target": "character:minozebra"
+    },
+    {
+      "type": "features",
+      "target": "character:minokoala"
+    },
+    {
+      "type": "features",
+      "target": "character:minorhinoceros"
     }
   ],
   "slug_history": [

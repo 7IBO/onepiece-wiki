@@ -235,6 +235,14 @@
     {
       "type": "features",
       "target": "character:gancho"
+    },
+    {
+      "type": "features",
+      "target": "character:pellini"
+    },
+    {
+      "type": "features",
+      "target": "character:nubon"
     }
   ],
   "slug_history": [

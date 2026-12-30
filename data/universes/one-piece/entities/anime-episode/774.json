@@ -155,6 +155,14 @@
     {
       "type": "features",
       "target": "character:scratchmen-apoo"
+    },
+    {
+      "type": "features",
+      "target": "character:clione"
+    },
+    {
+      "type": "features",
+      "target": "character:milky"
     }
   ],
   "slug_history": [

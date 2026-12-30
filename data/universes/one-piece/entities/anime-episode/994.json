@@ -164,6 +164,14 @@
     {
       "type": "features",
       "target": "character:hotei"
+    },
+    {
+      "type": "features",
+      "target": "character:himuro"
+    },
+    {
+      "type": "features",
+      "target": "character:gangaru"
     }
   ],
   "slug_history": [

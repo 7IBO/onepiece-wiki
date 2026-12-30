@@ -94,6 +94,18 @@
     {
       "type": "features",
       "target": "character:coribou"
+    },
+    {
+      "type": "features",
+      "target": "character:manjaro"
+    },
+    {
+      "type": "features",
+      "target": "character:turco"
+    },
+    {
+      "type": "features",
+      "target": "character:mounblutain"
     }
   ],
   "slug_history": [

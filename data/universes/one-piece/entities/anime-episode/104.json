@@ -122,6 +122,17 @@
       "qualifiers": {
         "appearance_type": "flashback"
       }
+    },
+    {
+      "type": "features",
+      "target": "character:pandaman"
+    },
+    {
+      "type": "features",
+      "target": "character:kebi",
+      "qualifiers": {
+        "appearance_type": "imagined"
+      }
     }
   ],
   "slug_history": [

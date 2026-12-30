@@ -147,6 +147,18 @@
     {
       "type": "features",
       "target": "character:nash"
+    },
+    {
+      "type": "features",
+      "target": "character:karin"
+    },
+    {
+      "type": "features",
+      "target": "character:mag"
+    },
+    {
+      "type": "features",
+      "target": "character:skaldi"
     }
   ],
   "slug_history": [

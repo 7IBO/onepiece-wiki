@@ -1,0 +1,37 @@
+{
+  "id": "character:ran",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "ran",
+  "canonical_name_key": "character.ran.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.ran.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:532"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:532"
+      }
+    ],
+    "birthday": {
+      "value": "11-24"
+    },
+    "gender": {
+      "value": "female"
+    }
+  },
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "crew:kuja-pirates",
+      "qualifiers": {
+        "since": "manga-chapter:532"
+      }
+    }
+  ]
+}

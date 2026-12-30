@@ -136,6 +136,22 @@
     {
       "type": "features",
       "target": "character:daikoku"
+    },
+    {
+      "type": "features",
+      "target": "character:kojuro"
+    },
+    {
+      "type": "features",
+      "target": "character:tabuhachiro"
+    },
+    {
+      "type": "features",
+      "target": "character:kurosawa"
+    },
+    {
+      "type": "features",
+      "target": "character:hidayu"
     }
   ],
   "slug_history": [

@@ -198,6 +198,18 @@
       "qualifiers": {
         "appearance_type": "imagined"
       }
+    },
+    {
+      "type": "features",
+      "target": "character:kojuro"
+    },
+    {
+      "type": "features",
+      "target": "character:gorishiro"
+    },
+    {
+      "type": "features",
+      "target": "character:nokokuwa-police"
     }
   ],
   "slug_history": [

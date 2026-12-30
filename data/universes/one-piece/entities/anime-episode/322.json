@@ -118,6 +118,22 @@
     {
       "type": "features",
       "target": "character:gomorrah"
+    },
+    {
+      "type": "features",
+      "target": "character:kop"
+    },
+    {
+      "type": "features",
+      "target": "character:schollzo"
+    },
+    {
+      "type": "features",
+      "target": "character:footbianco"
+    },
+    {
+      "type": "features",
+      "target": "character:ottoland"
     }
   ],
   "slug_history": [

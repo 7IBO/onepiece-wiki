@@ -129,6 +129,14 @@
       "qualifiers": {
         "appearance_type": "imagined"
       }
+    },
+    {
+      "type": "features",
+      "target": "character:kazekage"
+    },
+    {
+      "type": "features",
+      "target": "character:tsugaru-umi"
     }
   ],
   "slug_history": [

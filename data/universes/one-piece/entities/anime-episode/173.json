@@ -95,6 +95,10 @@
     {
       "type": "features",
       "target": "character:wyper"
+    },
+    {
+      "type": "features",
+      "target": "character:holy"
     }
   ],
   "slug_history": [

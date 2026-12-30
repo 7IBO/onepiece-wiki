@@ -244,6 +244,28 @@
       "qualifiers": {
         "appearance_type": "flashback"
       }
+    },
+    {
+      "type": "features",
+      "target": "character:limejuice"
+    },
+    {
+      "type": "features",
+      "target": "character:monster"
+    },
+    {
+      "type": "features",
+      "target": "character:ran",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:rindo",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
     }
   ],
   "slug_history": [

@@ -138,6 +138,10 @@
     {
       "type": "features",
       "target": "character:gyaro"
+    },
+    {
+      "type": "features",
+      "target": "character:pisaro"
     }
   ],
   "slug_history": [

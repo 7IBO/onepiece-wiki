@@ -205,6 +205,14 @@
     {
       "type": "features",
       "target": "character:wanda"
+    },
+    {
+      "type": "features",
+      "target": "character:heat"
+    },
+    {
+      "type": "features",
+      "target": "character:wire"
     }
   ],
   "slug_history": [

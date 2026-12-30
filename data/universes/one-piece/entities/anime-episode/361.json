@@ -79,6 +79,10 @@
     {
       "type": "features",
       "target": "character:ryuma"
+    },
+    {
+      "type": "features",
+      "target": "character:mocdonald"
     }
   ],
   "slug_history": [

@@ -227,6 +227,14 @@
     {
       "type": "features",
       "target": "character:dragon"
+    },
+    {
+      "type": "features",
+      "target": "character:schollzo"
+    },
+    {
+      "type": "features",
+      "target": "character:footbianco"
     }
   ],
   "slug_history": [

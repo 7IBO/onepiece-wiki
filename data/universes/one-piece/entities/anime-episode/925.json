@@ -148,6 +148,22 @@
     {
       "type": "features",
       "target": "character:fukurokuju"
+    },
+    {
+      "type": "features",
+      "target": "character:gama-pyonnosuke"
+    },
+    {
+      "type": "features",
+      "target": "character:sarutobi"
+    },
+    {
+      "type": "features",
+      "target": "character:kazekage"
+    },
+    {
+      "type": "features",
+      "target": "character:jigoku-benten"
     }
   ],
   "slug_history": [

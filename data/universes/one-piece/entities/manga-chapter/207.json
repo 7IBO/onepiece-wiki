@@ -135,6 +135,13 @@
     {
       "type": "features",
       "target": "character:miss-father-s-day"
+    },
+    {
+      "type": "features",
+      "target": "character:kebi",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
     }
   ],
   "slug_history": [

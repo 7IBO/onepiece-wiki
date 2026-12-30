@@ -115,6 +115,14 @@
     {
       "type": "features",
       "target": "character:motobaro"
+    },
+    {
+      "type": "features",
+      "target": "character:wire"
+    },
+    {
+      "type": "features",
+      "target": "character:heat"
     }
   ],
   "slug_history": [

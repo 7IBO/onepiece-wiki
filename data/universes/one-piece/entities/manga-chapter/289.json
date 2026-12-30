@@ -68,6 +68,10 @@
     {
       "type": "features",
       "target": "character:noland"
+    },
+    {
+      "type": "features",
+      "target": "character:honner"
     }
   ],
   "slug_history": [

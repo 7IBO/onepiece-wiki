@@ -73,6 +73,10 @@
     {
       "type": "features",
       "target": "character:brontosaurus"
+    },
+    {
+      "type": "features",
+      "target": "character:pandaman"
     }
   ],
   "slug_history": [

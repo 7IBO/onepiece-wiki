@@ -104,6 +104,10 @@
     {
       "type": "features",
       "target": "character:noland"
+    },
+    {
+      "type": "features",
+      "target": "character:shandia-chief"
     }
   ],
   "slug_history": [

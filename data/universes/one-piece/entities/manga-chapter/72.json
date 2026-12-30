@@ -94,6 +94,10 @@
     {
       "type": "features",
       "target": "character:genzo"
+    },
+    {
+      "type": "features",
+      "target": "character:pisaro"
     }
   ],
   "slug_history": [

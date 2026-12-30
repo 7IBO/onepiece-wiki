@@ -117,6 +117,26 @@
       "qualifiers": {
         "appearance_type": "flashback"
       }
+    },
+    {
+      "type": "features",
+      "target": "character:kebi"
+    },
+    {
+      "type": "features",
+      "target": "character:stomp"
+    },
+    {
+      "type": "features",
+      "target": "character:ivan-x"
+    },
+    {
+      "type": "features",
+      "target": "character:kentauros"
+    },
+    {
+      "type": "features",
+      "target": "character:hikoichi"
     }
   ],
   "slug_history": [

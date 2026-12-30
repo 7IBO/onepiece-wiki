@@ -189,6 +189,10 @@
     {
       "type": "features",
       "target": "character:stussy"
+    },
+    {
+      "type": "features",
+      "target": "character:urban"
     }
   ],
   "slug_history": [

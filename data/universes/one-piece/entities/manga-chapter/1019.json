@@ -125,6 +125,30 @@
     {
       "type": "features",
       "target": "character:tristan"
+    },
+    {
+      "type": "features",
+      "target": "character:ikkaku"
+    },
+    {
+      "type": "features",
+      "target": "character:uni"
+    },
+    {
+      "type": "features",
+      "target": "character:clione"
+    },
+    {
+      "type": "features",
+      "target": "character:nokokuwa-police"
+    },
+    {
+      "type": "features",
+      "target": "character:scorpionlady"
+    },
+    {
+      "type": "features",
+      "target": "character:saitank"
     }
   ],
   "slug_history": [

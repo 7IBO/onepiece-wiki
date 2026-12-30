@@ -71,6 +71,10 @@
     {
       "type": "features",
       "target": "character:tashigi"
+    },
+    {
+      "type": "features",
+      "target": "character:pandaman"
     }
   ],
   "slug_history": [

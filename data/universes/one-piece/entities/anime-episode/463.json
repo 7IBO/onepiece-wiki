@@ -138,6 +138,22 @@
     {
       "type": "features",
       "target": "character:gecko-moria"
+    },
+    {
+      "type": "features",
+      "target": "character:pandaman"
+    },
+    {
+      "type": "features",
+      "target": "character:haruta"
+    },
+    {
+      "type": "features",
+      "target": "character:kingdew"
+    },
+    {
+      "type": "features",
+      "target": "character:fossa"
     }
   ],
   "slug_history": [

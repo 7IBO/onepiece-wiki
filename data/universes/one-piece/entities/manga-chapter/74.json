@@ -117,6 +117,10 @@
     {
       "type": "features",
       "target": "character:johnny"
+    },
+    {
+      "type": "features",
+      "target": "character:pisaro"
     }
   ],
   "slug_history": [

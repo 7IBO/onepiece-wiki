@@ -193,6 +193,30 @@
     {
       "type": "features",
       "target": "character:queen"
+    },
+    {
+      "type": "features",
+      "target": "character:ukon"
+    },
+    {
+      "type": "features",
+      "target": "character:jujiro"
+    },
+    {
+      "type": "features",
+      "target": "character:hidayu"
+    },
+    {
+      "type": "features",
+      "target": "character:monjiro"
+    },
+    {
+      "type": "features",
+      "target": "character:kakunoshin"
+    },
+    {
+      "type": "features",
+      "target": "character:kojuro"
     }
   ],
   "slug_history": [

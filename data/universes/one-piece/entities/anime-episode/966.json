@@ -119,6 +119,70 @@
     {
       "type": "features",
       "target": "character:kouzuki-toki"
+    },
+    {
+      "type": "features",
+      "target": "character:fossa"
+    },
+    {
+      "type": "features",
+      "target": "character:rakuyo"
+    },
+    {
+      "type": "features",
+      "target": "character:nozdon"
+    },
+    {
+      "type": "features",
+      "target": "character:sunbell"
+    },
+    {
+      "type": "features",
+      "target": "character:epoida"
+    },
+    {
+      "type": "features",
+      "target": "character:kingdew"
+    },
+    {
+      "type": "features",
+      "target": "character:taro"
+    },
+    {
+      "type": "features",
+      "target": "character:millet-pine"
+    },
+    {
+      "type": "features",
+      "target": "character:doringo"
+    },
+    {
+      "type": "features",
+      "target": "character:spencer"
+    },
+    {
+      "type": "features",
+      "target": "character:petermoo"
+    },
+    {
+      "type": "features",
+      "target": "character:donquino"
+    },
+    {
+      "type": "features",
+      "target": "character:erio"
+    },
+    {
+      "type": "features",
+      "target": "character:mr-momora"
+    },
+    {
+      "type": "features",
+      "target": "character:mugren"
+    },
+    {
+      "type": "features",
+      "target": "character:pandaman"
     }
   ],
   "slug_history": [

@@ -154,6 +154,14 @@
     {
       "type": "features",
       "target": "character:eustass-kid"
+    },
+    {
+      "type": "features",
+      "target": "character:tsugaru-umi"
+    },
+    {
+      "type": "features",
+      "target": "character:gama-pyonnosuke"
     }
   ],
   "slug_history": [

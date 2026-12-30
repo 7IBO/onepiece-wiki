@@ -78,6 +78,30 @@
     {
       "type": "features",
       "target": "character:sarquiss"
+    },
+    {
+      "type": "features",
+      "target": "character:utan-divers"
+    },
+    {
+      "type": "features",
+      "target": "character:ross"
+    },
+    {
+      "type": "features",
+      "target": "character:eddy"
+    },
+    {
+      "type": "features",
+      "target": "character:hewitt"
+    },
+    {
+      "type": "features",
+      "target": "character:rivers"
+    },
+    {
+      "type": "features",
+      "target": "character:muret"
     }
   ],
   "slug_history": [

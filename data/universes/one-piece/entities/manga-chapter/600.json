@@ -113,6 +113,18 @@
     {
       "type": "features",
       "target": "character:sancrin"
+    },
+    {
+      "type": "features",
+      "target": "character:manjaro"
+    },
+    {
+      "type": "features",
+      "target": "character:mounblutain"
+    },
+    {
+      "type": "features",
+      "target": "character:turco"
     }
   ],
   "slug_history": [

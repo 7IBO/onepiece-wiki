@@ -216,6 +216,54 @@
     {
       "type": "features",
       "target": "character:jibuemon"
+    },
+    {
+      "type": "features",
+      "target": "character:heat"
+    },
+    {
+      "type": "features",
+      "target": "character:wire"
+    },
+    {
+      "type": "features",
+      "target": "character:gorishiro"
+    },
+    {
+      "type": "features",
+      "target": "character:nokokuwa-police"
+    },
+    {
+      "type": "features",
+      "target": "character:jigoku-benten"
+    },
+    {
+      "type": "features",
+      "target": "character:hidayu"
+    },
+    {
+      "type": "features",
+      "target": "character:monjiro"
+    },
+    {
+      "type": "features",
+      "target": "character:jujiro"
+    },
+    {
+      "type": "features",
+      "target": "character:tabuhachiro"
+    },
+    {
+      "type": "features",
+      "target": "character:ukon"
+    },
+    {
+      "type": "features",
+      "target": "character:kakunoshin"
+    },
+    {
+      "type": "features",
+      "target": "character:kojuro"
     }
   ],
   "slug_history": [

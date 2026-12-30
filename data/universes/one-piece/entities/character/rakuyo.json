@@ -1,0 +1,37 @@
+{
+  "id": "character:rakuyo",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "rakuyo",
+  "canonical_name_key": "character.rakuyo.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.rakuyo.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:573"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:573"
+      }
+    ],
+    "birthday": {
+      "value": "09-08"
+    },
+    "gender": {
+      "value": "male"
+    }
+  },
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "crew:whitebeard-pirates",
+      "qualifiers": {
+        "since": "manga-chapter:573"
+      }
+    }
+  ]
+}

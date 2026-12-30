@@ -195,6 +195,10 @@
     {
       "type": "features",
       "target": "character:kabu"
+    },
+    {
+      "type": "features",
+      "target": "character:pellini"
     }
   ],
   "slug_history": [

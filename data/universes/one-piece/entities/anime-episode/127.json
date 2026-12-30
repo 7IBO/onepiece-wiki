@@ -139,6 +139,30 @@
     {
       "type": "features",
       "target": "character:toto"
+    },
+    {
+      "type": "features",
+      "target": "character:kebi"
+    },
+    {
+      "type": "features",
+      "target": "character:stomp"
+    },
+    {
+      "type": "features",
+      "target": "character:ivan-x"
+    },
+    {
+      "type": "features",
+      "target": "character:kentauros"
+    },
+    {
+      "type": "features",
+      "target": "character:hikoichi"
+    },
+    {
+      "type": "features",
+      "target": "character:mashikaku"
     }
   ],
   "slug_history": [

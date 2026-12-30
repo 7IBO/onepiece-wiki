@@ -157,6 +157,10 @@
     {
       "type": "features",
       "target": "character:inhel"
+    },
+    {
+      "type": "features",
+      "target": "character:nubon"
     }
   ],
   "slug_history": [

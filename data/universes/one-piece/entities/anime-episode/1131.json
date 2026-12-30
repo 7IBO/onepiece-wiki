@@ -58,6 +58,10 @@
     {
       "type": "features",
       "target": "character:gold-roger"
+    },
+    {
+      "type": "features",
+      "target": "character:totts"
     }
   ],
   "slug_history": [

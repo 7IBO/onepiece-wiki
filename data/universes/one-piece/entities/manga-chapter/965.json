@@ -155,6 +155,26 @@
     {
       "type": "features",
       "target": "character:kouzuki-hiyori"
+    },
+    {
+      "type": "features",
+      "target": "character:rakuyo"
+    },
+    {
+      "type": "features",
+      "target": "character:fossa"
+    },
+    {
+      "type": "features",
+      "target": "character:epoida"
+    },
+    {
+      "type": "features",
+      "target": "character:sunbell"
+    },
+    {
+      "type": "features",
+      "target": "character:doringo"
     }
   ],
   "slug_history": [

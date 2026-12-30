@@ -241,6 +241,42 @@
     {
       "type": "features",
       "target": "character:crocodile"
+    },
+    {
+      "type": "features",
+      "target": "character:rakuyo"
+    },
+    {
+      "type": "features",
+      "target": "character:haruta"
+    },
+    {
+      "type": "features",
+      "target": "character:fossa"
+    },
+    {
+      "type": "features",
+      "target": "character:epoida"
+    },
+    {
+      "type": "features",
+      "target": "character:palms"
+    },
+    {
+      "type": "features",
+      "target": "character:limejuice"
+    },
+    {
+      "type": "features",
+      "target": "character:gab"
+    },
+    {
+      "type": "features",
+      "target": "character:monster"
+    },
+    {
+      "type": "features",
+      "target": "character:mashikaku"
     }
   ],
   "slug_history": [

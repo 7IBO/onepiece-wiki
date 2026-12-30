@@ -193,6 +193,10 @@
     {
       "type": "features",
       "target": "character:vinsmoke-reiju"
+    },
+    {
+      "type": "features",
+      "target": "character:pandaman"
     }
   ],
   "slug_history": [

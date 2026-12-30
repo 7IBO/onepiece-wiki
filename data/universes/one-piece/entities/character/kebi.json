@@ -1,0 +1,34 @@
+{
+  "id": "character:kebi",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "kebi",
+  "canonical_name_key": "character.kebi.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.kebi.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:226"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:226"
+      }
+    ],
+    "gender": {
+      "value": "male"
+    }
+  },
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "organization:sand-sand-clan",
+      "qualifiers": {
+        "since": "manga-chapter:226"
+      }
+    }
+  ]
+}

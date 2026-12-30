@@ -142,6 +142,22 @@
     {
       "type": "features",
       "target": "character:kazenbo"
+    },
+    {
+      "type": "features",
+      "target": "character:clione"
+    },
+    {
+      "type": "features",
+      "target": "character:ikkaku"
+    },
+    {
+      "type": "features",
+      "target": "character:uni"
+    },
+    {
+      "type": "features",
+      "target": "character:mosh"
     }
   ],
   "slug_history": [

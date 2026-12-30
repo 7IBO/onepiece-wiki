@@ -1,0 +1,26 @@
+{
+  "id": "character:galaxy",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "galaxy",
+  "canonical_name_key": "character.galaxy.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.galaxy.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:646"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:646"
+      }
+    ],
+    "gender": {
+      "value": "male"
+    }
+  },
+  "relations": []
+}

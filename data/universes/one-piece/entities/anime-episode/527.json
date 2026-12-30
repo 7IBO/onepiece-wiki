@@ -94,6 +94,22 @@
     {
       "type": "features",
       "target": "character:hiramera"
+    },
+    {
+      "type": "features",
+      "target": "character:lulis"
+    },
+    {
+      "type": "features",
+      "target": "character:fillonce"
+    },
+    {
+      "type": "features",
+      "target": "character:mero"
+    },
+    {
+      "type": "features",
+      "target": "character:seira"
     }
   ],
   "slug_history": [

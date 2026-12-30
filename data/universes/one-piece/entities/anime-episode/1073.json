@@ -196,6 +196,18 @@
     {
       "type": "features",
       "target": "character:momonosuke"
+    },
+    {
+      "type": "features",
+      "target": "character:nokokuwa-police"
+    },
+    {
+      "type": "features",
+      "target": "character:scorpionlady"
+    },
+    {
+      "type": "features",
+      "target": "character:pomp"
     }
   ],
   "slug_history": [

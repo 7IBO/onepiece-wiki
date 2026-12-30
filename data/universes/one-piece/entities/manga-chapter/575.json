@@ -134,6 +134,14 @@
     {
       "type": "features",
       "target": "character:emporio-ivankov"
+    },
+    {
+      "type": "features",
+      "target": "character:fossa"
+    },
+    {
+      "type": "features",
+      "target": "character:haruta"
     }
   ],
   "slug_history": [

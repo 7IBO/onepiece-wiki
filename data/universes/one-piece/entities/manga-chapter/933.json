@@ -125,6 +125,10 @@
       "qualifiers": {
         "appearance_type": "cover_story"
       }
+    },
+    {
+      "type": "features",
+      "target": "character:kazekage"
     }
   ],
   "slug_history": [

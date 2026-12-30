@@ -1,0 +1,38 @@
+{
+  "id": "character:nozdon",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "nozdon",
+  "canonical_name_key": "character.nozdon.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.nozdon.name.nozdon",
+        "name_type": "alias",
+        "since": "manga-chapter:974"
+      },
+      {
+        "value_key": "character.nozdon.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:984"
+      }
+    ],
+    "status": [
+      {
+        "value": "unknown"
+      }
+    ],
+    "gender": {
+      "value": "male"
+    }
+  },
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "crew:roger-pirates",
+      "qualifiers": {
+        "since": "manga-chapter:974"
+      }
+    }
+  ]
+}

@@ -154,6 +154,10 @@
     {
       "type": "features",
       "target": "character:yokozuna"
+    },
+    {
+      "type": "features",
+      "target": "character:schollzo"
     }
   ],
   "slug_history": [

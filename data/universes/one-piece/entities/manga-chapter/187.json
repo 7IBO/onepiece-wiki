@@ -65,6 +65,10 @@
     {
       "type": "features",
       "target": "character:koza"
+    },
+    {
+      "type": "features",
+      "target": "character:kebi"
     }
   ],
   "slug_history": [

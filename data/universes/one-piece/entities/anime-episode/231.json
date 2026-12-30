@@ -71,6 +71,14 @@
     {
       "type": "features",
       "target": "character:tyrannosaurus"
+    },
+    {
+      "type": "features",
+      "target": "character:schollzo"
+    },
+    {
+      "type": "features",
+      "target": "character:kop"
     }
   ],
   "slug_history": [

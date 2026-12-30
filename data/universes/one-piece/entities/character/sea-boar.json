@@ -1,0 +1,23 @@
+{
+  "id": "character:sea-boar",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "sea-boar",
+  "canonical_name_key": "character.sea-boar.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.sea-boar.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:191"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:191"
+      }
+    ]
+  },
+  "relations": []
+}

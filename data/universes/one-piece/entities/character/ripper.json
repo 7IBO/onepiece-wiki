@@ -1,0 +1,37 @@
+{
+  "id": "character:ripper",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "ripper",
+  "canonical_name_key": "character.ripper.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.ripper.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:1024"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:1024"
+      }
+    ],
+    "birthday": {
+      "value": "06-13"
+    },
+    "gender": {
+      "value": "male"
+    }
+  },
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "organization:marines",
+      "qualifiers": {
+        "since": "manga-chapter:1024"
+      }
+    }
+  ]
+}

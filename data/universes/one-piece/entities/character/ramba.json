@@ -1,0 +1,29 @@
+{
+  "id": "character:ramba",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "ramba",
+  "canonical_name_key": "character.ramba.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.ramba.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:594"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:594"
+      }
+    ],
+    "birthday": {
+      "value": "07-10"
+    },
+    "gender": {
+      "value": "male"
+    }
+  },
+  "relations": []
+}

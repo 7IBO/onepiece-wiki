@@ -157,6 +157,10 @@
     {
       "type": "features",
       "target": "character:denjiro"
+    },
+    {
+      "type": "features",
+      "target": "character:tsugaru-umi"
     }
   ],
   "slug_history": [

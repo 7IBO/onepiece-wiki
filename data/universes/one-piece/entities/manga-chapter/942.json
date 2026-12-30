@@ -120,6 +120,26 @@
     {
       "type": "features",
       "target": "character:inuarashi"
+    },
+    {
+      "type": "features",
+      "target": "character:monjiro"
+    },
+    {
+      "type": "features",
+      "target": "character:hidayu"
+    },
+    {
+      "type": "features",
+      "target": "character:tabuhachiro"
+    },
+    {
+      "type": "features",
+      "target": "character:jujiro"
+    },
+    {
+      "type": "features",
+      "target": "character:kojuro"
     }
   ],
   "slug_history": [

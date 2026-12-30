@@ -167,6 +167,10 @@
     {
       "type": "features",
       "target": "character:elder-nyon"
+    },
+    {
+      "type": "features",
+      "target": "character:nerine"
     }
   ],
   "slug_history": [

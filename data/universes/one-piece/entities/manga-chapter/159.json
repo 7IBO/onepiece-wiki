@@ -111,6 +111,10 @@
     {
       "type": "features",
       "target": "character:mr-mellow"
+    },
+    {
+      "type": "features",
+      "target": "character:mashikaku"
     }
   ],
   "slug_history": [

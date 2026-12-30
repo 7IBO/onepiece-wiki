@@ -251,6 +251,10 @@
     {
       "type": "features",
       "target": "character:charlotte-tablet"
+    },
+    {
+      "type": "features",
+      "target": "character:pandaman"
     }
   ],
   "slug_history": [

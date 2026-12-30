@@ -86,6 +86,10 @@
     {
       "type": "features",
       "target": "character:nako"
+    },
+    {
+      "type": "features",
+      "target": "character:pisaro"
     }
   ],
   "slug_history": [

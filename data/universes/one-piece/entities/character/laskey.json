@@ -1,0 +1,35 @@
+{
+  "id": "character:laskey",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "laskey",
+  "canonical_name_key": "character.laskey.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.laskey.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:646"
+      }
+    ],
+    "status": [
+      {
+        "value": "unknown"
+      }
+    ],
+    "gender": {
+      "value": "male"
+    }
+  },
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "organization:cp9",
+      "qualifiers": {
+        "since": "manga-chapter:646",
+        "until": "manga-chapter:646",
+        "loyalty_status": "former_member"
+      }
+    }
+  ]
+}

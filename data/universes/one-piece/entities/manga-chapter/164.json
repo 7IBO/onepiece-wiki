@@ -113,6 +113,13 @@
     {
       "type": "features",
       "target": "character:matsuge"
+    },
+    {
+      "type": "features",
+      "target": "character:kebi",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
     }
   ],
   "slug_history": [

@@ -100,6 +100,14 @@
       "qualifiers": {
         "appearance_type": "flashback"
       }
+    },
+    {
+      "type": "features",
+      "target": "character:mashikaku"
+    },
+    {
+      "type": "features",
+      "target": "character:kebi"
     }
   ],
   "slug_history": [

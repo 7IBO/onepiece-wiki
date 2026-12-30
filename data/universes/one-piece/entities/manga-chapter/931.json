@@ -135,6 +135,18 @@
     {
       "type": "features",
       "target": "character:raijin"
+    },
+    {
+      "type": "features",
+      "target": "character:jigoku-benten"
+    },
+    {
+      "type": "features",
+      "target": "character:kazekage"
+    },
+    {
+      "type": "features",
+      "target": "character:sarutobi"
     }
   ],
   "slug_history": [

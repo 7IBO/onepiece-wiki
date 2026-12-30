@@ -178,6 +178,14 @@
     {
       "type": "features",
       "target": "character:shinobu"
+    },
+    {
+      "type": "features",
+      "target": "character:clione"
+    },
+    {
+      "type": "features",
+      "target": "character:uni"
     }
   ],
   "slug_history": [

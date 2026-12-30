@@ -130,6 +130,10 @@
     {
       "type": "features",
       "target": "character:disco"
+    },
+    {
+      "type": "features",
+      "target": "character:wire"
     }
   ],
   "slug_history": [

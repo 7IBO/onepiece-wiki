@@ -147,6 +147,13 @@
     {
       "type": "features",
       "target": "character:gonbe"
+    },
+    {
+      "type": "features",
+      "target": "character:jorge",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
     }
   ],
   "slug_history": [

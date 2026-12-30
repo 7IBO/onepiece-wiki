@@ -191,6 +191,14 @@
       "qualifiers": {
         "appearance_type": "flashback"
       }
+    },
+    {
+      "type": "features",
+      "target": "character:hound"
+    },
+    {
+      "type": "features",
+      "target": "character:urban"
     }
   ],
   "slug_history": [

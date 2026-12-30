@@ -150,6 +150,26 @@
     {
       "type": "features",
       "target": "character:domino"
+    },
+    {
+      "type": "features",
+      "target": "character:usakkov"
+    },
+    {
+      "type": "features",
+      "target": "character:minorhinoceros"
+    },
+    {
+      "type": "features",
+      "target": "character:minokoala"
+    },
+    {
+      "type": "features",
+      "target": "character:minozebra"
+    },
+    {
+      "type": "features",
+      "target": "character:pandaman"
     }
   ],
   "slug_history": [

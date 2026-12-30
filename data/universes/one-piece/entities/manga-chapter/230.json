@@ -78,6 +78,10 @@
     {
       "type": "features",
       "target": "character:sarquiss"
+    },
+    {
+      "type": "features",
+      "target": "character:rivers"
     }
   ],
   "slug_history": [

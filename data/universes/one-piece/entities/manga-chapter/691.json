@@ -302,6 +302,14 @@
     {
       "type": "features",
       "target": "character:corazon"
+    },
+    {
+      "type": "features",
+      "target": "character:ripper"
+    },
+    {
+      "type": "features",
+      "target": "character:mashikaku"
     }
   ],
   "slug_history": [

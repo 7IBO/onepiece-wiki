@@ -201,6 +201,14 @@
     {
       "type": "features",
       "target": "character:pappag"
+    },
+    {
+      "type": "features",
+      "target": "character:heat"
+    },
+    {
+      "type": "features",
+      "target": "character:wire"
     }
   ],
   "slug_history": [

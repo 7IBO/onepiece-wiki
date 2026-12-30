@@ -81,6 +81,22 @@
     {
       "type": "features",
       "target": "character:shoujou"
+    },
+    {
+      "type": "features",
+      "target": "character:rivers"
+    },
+    {
+      "type": "features",
+      "target": "character:ross"
+    },
+    {
+      "type": "features",
+      "target": "character:mani"
+    },
+    {
+      "type": "features",
+      "target": "character:muret"
     }
   ],
   "slug_history": [

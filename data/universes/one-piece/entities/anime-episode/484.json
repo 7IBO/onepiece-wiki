@@ -133,6 +133,14 @@
     {
       "type": "features",
       "target": "character:van-augur"
+    },
+    {
+      "type": "features",
+      "target": "character:fossa"
+    },
+    {
+      "type": "features",
+      "target": "character:haruta"
     }
   ],
   "slug_history": [
