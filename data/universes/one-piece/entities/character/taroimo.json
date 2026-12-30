@@ -1,0 +1,26 @@
+{
+  "id": "character:taroimo",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "taroimo",
+  "canonical_name_key": "character.taroimo.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.taroimo.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:819"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:819"
+      }
+    ],
+    "birthday": {
+      "value": "10-16"
+    }
+  },
+  "relations": []
+}

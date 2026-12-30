@@ -1,0 +1,33 @@
+{
+  "id": "character:mizuta-mawaritosuki",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "mizuta-mawaritosuki",
+  "canonical_name_key": "character.mizuta-mawaritosuki.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.mizuta-mawaritosuki.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:522"
+      }
+    ],
+    "status": [
+      {
+        "value": "dead",
+        "since": "manga-chapter:522"
+      }
+    ]
+  },
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "crew:rumbar-pirates",
+      "qualifiers": {
+        "since": "manga-chapter:522",
+        "until": "manga-chapter:522",
+        "loyalty_status": "former_member"
+      }
+    }
+  ]
+}

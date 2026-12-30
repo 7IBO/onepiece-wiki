@@ -1,0 +1,26 @@
+{
+  "id": "character:soro",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "soro",
+  "canonical_name_key": "character.soro.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.soro.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:3"
+      }
+    ],
+    "status": [
+      {
+        "value": "dead",
+        "since": "manga-chapter:3"
+      }
+    ],
+    "birthday": {
+      "value": "11-11"
+    }
+  },
+  "relations": []
+}

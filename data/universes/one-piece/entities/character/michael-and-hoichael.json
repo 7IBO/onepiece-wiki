@@ -1,0 +1,26 @@
+{
+  "id": "character:michael-and-hoichael",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "michael-and-hoichael",
+  "canonical_name_key": "character.michael-and-hoichael.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.michael-and-hoichael.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:432"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:432"
+      }
+    ],
+    "birthday": {
+      "value": "07-18"
+    }
+  },
+  "relations": []
+}

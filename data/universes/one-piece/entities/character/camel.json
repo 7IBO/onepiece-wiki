@@ -1,0 +1,33 @@
+{
+  "id": "character:camel",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "camel",
+  "canonical_name_key": "character.camel.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.camel.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:836"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:836"
+      }
+    ]
+  },
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "crew:blackbeard-pirates",
+      "qualifiers": {
+        "since": "manga-chapter:836",
+        "until": "manga-chapter:836",
+        "loyalty_status": "former_member"
+      }
+    }
+  ]
+}

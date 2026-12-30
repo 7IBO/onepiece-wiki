@@ -1,0 +1,31 @@
+{
+  "id": "character:jibuemon",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "jibuemon",
+  "canonical_name_key": "character.jibuemon.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.jibuemon.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:959"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:959"
+      }
+    ]
+  },
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "organization:kouzuki-family",
+      "qualifiers": {
+        "since": "manga-chapter:959"
+      }
+    }
+  ]
+}

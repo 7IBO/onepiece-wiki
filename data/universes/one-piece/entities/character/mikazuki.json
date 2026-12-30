@@ -1,0 +1,40 @@
+{
+  "id": "character:mikazuki",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "mikazuki",
+  "canonical_name_key": "character.mikazuki.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.mikazuki.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:323"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:323"
+      }
+    ],
+    "bounty": [
+      {
+        "value": 36000000,
+        "since": "manga-chapter:323"
+      }
+    ],
+    "birthday": {
+      "value": "02-10"
+    }
+  },
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "crew:big-helmet-pirates",
+      "qualifiers": {
+        "since": "manga-chapter:323"
+      }
+    }
+  ]
+}

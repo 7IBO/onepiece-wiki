@@ -1,0 +1,35 @@
+{
+  "id": "character:miss-monday",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "miss-monday",
+  "canonical_name_key": "character.miss-monday.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.miss-monday.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:107"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:107"
+      }
+    ],
+    "birthday": {
+      "value": "01-24"
+    }
+  },
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "organization:baroque-works",
+      "qualifiers": {
+        "since": "manga-chapter:107",
+        "until": "manga-chapter:217"
+      }
+    }
+  ]
+}

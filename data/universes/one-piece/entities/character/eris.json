@@ -1,0 +1,32 @@
+{
+  "id": "character:eris",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "eris",
+  "canonical_name_key": "character.eris.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.eris.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:1161"
+      }
+    ],
+    "status": [
+      {
+        "value": "dead"
+      }
+    ]
+  },
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "organization:davy-family",
+      "qualifiers": {
+        "since": "manga-chapter:1162",
+        "until": "manga-chapter:1162",
+        "loyalty_status": "former_member"
+      }
+    }
+  ]
+}

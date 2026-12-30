@@ -1,0 +1,25 @@
+{
+  "id": "character:thalassa-lucas",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "thalassa-lucas",
+  "canonical_name_key": "character.thalassa-lucas.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.thalassa-lucas.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:142"
+      }
+    ],
+    "status": [
+      {
+        "value": "unknown"
+      }
+    ],
+    "birthday": {
+      "value": "07-27"
+    }
+  },
+  "relations": []
+}

@@ -15,7 +15,15 @@ this file is the current status + the open threads.
 > consciemment, pas à les interdire. Casser + migrer le corpus d'un
 > coup est le mode normal.
 
-**Last updated**: 2026-12-30 (encore 146 personnages)
+**Last updated**: 2026-12-30 (les 54 derniers personnages nommés)
+
+## 2026-12-30 : les 54 derniers personnages nommés
+
+- John Giant, Miss Monday, Tokikake, Zepo, les Mizuta, les trois chefs de
+  flotte de Shanks : même méthode. Le wiki compte 1 091 personnages.
+- C'est la fin du tri sur les résumés de chapitres : les pages qui restent dans
+  la copie n'y sont nommées dans aucun, ou le sont sans date sûre, ou ont une
+  adresse déjà prise (Kaku et Bjorn, par exemple).
 
 ## 2026-12-30 : encore 146 personnages
 

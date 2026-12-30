@@ -1,0 +1,38 @@
+{
+  "id": "character:mouseman",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "mouseman",
+  "canonical_name_key": "character.mouseman.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.mouseman.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:915"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:915"
+      }
+    ]
+  },
+  "relations": [
+    {
+      "type": "ate-fruit",
+      "target": "devil-fruit:smile",
+      "qualifiers": {
+        "since": "manga-chapter:915"
+      }
+    },
+    {
+      "type": "member-of",
+      "target": "crew:beasts-pirates",
+      "qualifiers": {
+        "since": "manga-chapter:915"
+      }
+    }
+  ]
+}

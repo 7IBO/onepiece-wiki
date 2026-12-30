@@ -1,0 +1,26 @@
+{
+  "id": "character:island-eater",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "island-eater",
+  "canonical_name_key": "character.island-eater.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.island-eater.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:129"
+      }
+    ],
+    "status": [
+      {
+        "value": "dead",
+        "since": "manga-chapter:129"
+      }
+    ],
+    "birthday": {
+      "value": "04-21"
+    }
+  },
+  "relations": []
+}

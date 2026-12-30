@@ -1,0 +1,29 @@
+{
+  "id": "character:splash-and-splatter",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "splash-and-splatter",
+  "canonical_name_key": "character.splash-and-splatter.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.splash-and-splatter.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:610"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:610"
+      }
+    ],
+    "birthday": {
+      "value": "01-18"
+    },
+    "blood_type": {
+      "value": "S"
+    }
+  },
+  "relations": []
+}

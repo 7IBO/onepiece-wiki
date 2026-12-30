@@ -1,0 +1,22 @@
+{
+  "id": "character:mash",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "mash",
+  "canonical_name_key": "character.mash.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.mash.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:204"
+      }
+    ],
+    "status": [
+      {
+        "value": "unknown"
+      }
+    ]
+  },
+  "relations": []
+}

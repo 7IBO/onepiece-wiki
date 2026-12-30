@@ -1,0 +1,32 @@
+{
+  "id": "character:robson",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "robson",
+  "canonical_name_key": "character.robson.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.robson.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:140"
+      }
+    ],
+    "status": [
+      {
+        "value": "unknown"
+      }
+    ]
+  },
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "crew:bliking-pirates",
+      "qualifiers": {
+        "since": "manga-chapter:140",
+        "until": "manga-chapter:140",
+        "loyalty_status": "former_member"
+      }
+    }
+  ]
+}

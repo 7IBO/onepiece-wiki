@@ -1,0 +1,31 @@
+{
+  "id": "character:tokikake",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "tokikake",
+  "canonical_name_key": "character.tokikake.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.tokikake.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:907"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:907"
+      }
+    ]
+  },
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "organization:marines",
+      "qualifiers": {
+        "since": "manga-chapter:907"
+      }
+    }
+  ]
+}
