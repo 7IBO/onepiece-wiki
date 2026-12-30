@@ -1,0 +1,44 @@
+{
+  "id": "image:portrait-beak-remark",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-beak-remark",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-beak-remark-ca5c9d81be8c.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/03151449-7337-4db1-9cde-c4906a4ad0a5"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 574
+    },
+    "image_height": {
+      "value": 882
+    },
+    "image_hue": {
+      "value": 168
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:599"
+    }
+  },
+  "relations": []
+}

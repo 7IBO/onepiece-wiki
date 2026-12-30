@@ -1,0 +1,44 @@
+{
+  "id": "image:portrait-gan-fall",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-gan-fall",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-gan-fall-e465503003e1.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/7c47c319-0b5d-46f1-822c-c6c4324d6ebe"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 640
+    },
+    "image_height": {
+      "value": 899
+    },
+    "image_hue": {
+      "value": 195
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:255"
+    }
+  },
+  "relations": []
+}

@@ -1,0 +1,44 @@
+{
+  "id": "image:portrait-byron",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-byron",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-byron-4dd1a46bb397.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/c7d42b9a-3f1c-4fd0-bac3-aa39dbe98d63"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 230
+    },
+    "image_height": {
+      "value": 346
+    },
+    "image_hue": {
+      "value": 106
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:501"
+    }
+  },
+  "relations": []
+}

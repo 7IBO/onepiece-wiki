@@ -26,6 +26,13 @@
     {
       "type": "resides-in",
       "target": "location:island-of-rare-animals"
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-buckox",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

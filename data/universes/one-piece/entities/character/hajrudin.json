@@ -46,6 +46,13 @@
         "until": "manga-chapter:803",
         "departure_reason": "resigned"
       }
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-hajrudin",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

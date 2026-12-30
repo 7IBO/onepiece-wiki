@@ -41,6 +41,13 @@
       "qualifiers": {
         "since": "manga-chapter:854"
       }
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-charlotte-nusstorte",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

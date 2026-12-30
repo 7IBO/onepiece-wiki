@@ -1,0 +1,41 @@
+{
+  "id": "image:portrait-charlotte-noisette",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-charlotte-noisette",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-charlotte-noisette-149245b3474e.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/763adc76-d7d1-42b2-8d1b-41ee392ce6f8"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 576
+    },
+    "image_height": {
+      "value": 611
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:862"
+    }
+  },
+  "relations": []
+}

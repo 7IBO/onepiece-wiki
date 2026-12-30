@@ -47,6 +47,13 @@
       "qualifiers": {
         "since": "manga-chapter:1140"
       }
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-shepherd-sommers",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

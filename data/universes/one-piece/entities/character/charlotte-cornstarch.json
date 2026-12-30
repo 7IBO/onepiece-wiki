@@ -26,6 +26,13 @@
       "qualifiers": {
         "since": "manga-chapter:865"
       }
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-charlotte-cornstarch",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

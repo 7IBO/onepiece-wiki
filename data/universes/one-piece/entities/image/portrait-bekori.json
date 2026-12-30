@@ -1,0 +1,44 @@
+{
+  "id": "image:portrait-bekori",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-bekori",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-bekori-1309aa08b029.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/bdcd7195-274b-46dc-a0c5-ce4d4fabf2ef"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 640
+    },
+    "image_height": {
+      "value": 412
+    },
+    "image_hue": {
+      "value": 49
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:1097"
+    }
+  },
+  "relations": []
+}

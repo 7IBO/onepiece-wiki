@@ -1,0 +1,44 @@
+{
+  "id": "image:portrait-orlumbus",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-orlumbus",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-orlumbus-62005c7aa42b.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/3a60f8cd-8551-4888-91ef-c74a6eae7c7f"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 580
+    },
+    "image_height": {
+      "value": 1200
+    },
+    "image_hue": {
+      "value": 245
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:704"
+    }
+  },
+  "relations": []
+}

@@ -1,0 +1,41 @@
+{
+  "id": "image:portrait-chessmarimo",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-chessmarimo",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-chessmarimo-62e3cc1f121c.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/d8ab164e-7ef9-4a17-9204-ededb55e8f2e"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 532
+    },
+    "image_height": {
+      "value": 505
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:147"
+    }
+  },
+  "relations": []
+}

@@ -1,0 +1,41 @@
+{
+  "id": "image:portrait-dumas-regal-ix",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-dumas-regal-ix",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-dumas-regal-ix-ba5c608e46b3.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/34f19ef1-e735-481d-8441-6ad1f7e08f95"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 372
+    },
+    "image_height": {
+      "value": 357
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:587"
+    }
+  },
+  "relations": []
+}

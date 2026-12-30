@@ -54,6 +54,13 @@
     {
       "type": "ate-fruit",
       "target": "devil-fruit:gocha-gocha-no-mi"
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-charlotte-newshi",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

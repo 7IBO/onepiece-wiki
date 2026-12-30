@@ -1,0 +1,44 @@
+{
+  "id": "image:portrait-pythagoras",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-pythagoras",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-pythagoras-980f5ef9c1ad.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/c4f026d9-b536-4aec-a1b9-6e5efde5dd25"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 635
+    },
+    "image_height": {
+      "value": 1044
+    },
+    "image_hue": {
+      "value": 292
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:1065"
+    }
+  },
+  "relations": []
+}

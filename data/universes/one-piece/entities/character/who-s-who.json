@@ -62,6 +62,13 @@
         "until": "manga-chapter:1017",
         "loyalty_status": "former_member"
       }
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-who-s-who",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

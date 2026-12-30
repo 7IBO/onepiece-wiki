@@ -50,6 +50,13 @@
       "qualifiers": {
         "since": "manga-chapter:1138"
       }
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-figarland-shamrock",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

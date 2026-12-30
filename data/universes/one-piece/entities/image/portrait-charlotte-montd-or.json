@@ -1,0 +1,44 @@
+{
+  "id": "image:portrait-charlotte-montd-or",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-charlotte-montd-or",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-charlotte-montd-or-df8f4836e38a.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/a496d998-fa7b-47d4-a9ad-92c6e2b31701"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 517
+    },
+    "image_height": {
+      "value": 1200
+    },
+    "image_hue": {
+      "value": 287
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:829"
+    }
+  },
+  "relations": []
+}

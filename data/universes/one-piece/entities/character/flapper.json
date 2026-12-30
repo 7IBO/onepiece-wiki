@@ -22,5 +22,13 @@
       "value": "07-28"
     }
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-flapper",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
+    }
+  ]
 }

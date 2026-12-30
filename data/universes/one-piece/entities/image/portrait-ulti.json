@@ -1,0 +1,44 @@
+{
+  "id": "image:portrait-ulti",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-ulti",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-ulti-bab393976cb8.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/558f6c02-240d-4ab6-8ede-6c0e72307315"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 432
+    },
+    "image_height": {
+      "value": 896
+    },
+    "image_hue": {
+      "value": 45
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:978"
+    }
+  },
+  "relations": []
+}

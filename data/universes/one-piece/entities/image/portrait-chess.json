@@ -1,0 +1,44 @@
+{
+  "id": "image:portrait-chess",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-chess",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-chess-25d1657c7b21.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/04e12e84-b364-4433-997c-d9e952b241a6"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 591
+    },
+    "image_height": {
+      "value": 1200
+    },
+    "image_hue": {
+      "value": 268
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:131"
+    }
+  },
+  "relations": []
+}

@@ -1,0 +1,41 @@
+{
+  "id": "image:portrait-hyouzou",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-hyouzou",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-hyouzou-996a1617f323.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/cff2126d-8a51-4e4c-985b-ae1276184aff"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 497
+    },
+    "image_height": {
+      "value": 1200
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:610"
+    }
+  },
+  "relations": []
+}

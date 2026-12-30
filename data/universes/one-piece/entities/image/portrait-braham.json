@@ -1,0 +1,44 @@
+{
+  "id": "image:portrait-braham",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-braham",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-braham-1181ded8e9e3.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/e91ae0b5-f0bb-46f9-b0f7-37dffe6f79a2"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 499
+    },
+    "image_height": {
+      "value": 482
+    },
+    "image_hue": {
+      "value": 147
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:249"
+    }
+  },
+  "relations": []
+}

@@ -23,6 +23,13 @@
     {
       "type": "resides-in",
       "target": "location:zou"
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-bariete",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

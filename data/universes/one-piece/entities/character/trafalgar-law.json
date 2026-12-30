@@ -83,6 +83,13 @@
         "until": "manga-chapter:801",
         "departure_reason": "revoked"
       }
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-trafalgar-law",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

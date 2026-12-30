@@ -1,0 +1,44 @@
+{
+  "id": "image:portrait-albion",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-albion",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-albion-8d99f354ebaa.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/46deeab7-fbeb-4869-82c2-a77eea6ebcd0"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 230
+    },
+    "image_height": {
+      "value": 344
+    },
+    "image_hue": {
+      "value": 124
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:600"
+    }
+  },
+  "relations": []
+}

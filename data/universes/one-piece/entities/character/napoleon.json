@@ -40,6 +40,13 @@
       "qualifiers": {
         "since": "manga-chapter:853"
       }
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-napoleon",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

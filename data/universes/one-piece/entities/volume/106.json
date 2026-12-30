@@ -11,7 +11,15 @@
       "value_key": "volume.106.title"
     }
   },
-  "relations": [],
+  "relations": [
+    {
+      "type": "depicted-by",
+      "target": "image:cover-volume-106",
+      "qualifiers": {
+        "role": "cover"
+      }
+    }
+  ],
   "slug_history": [
     "volume-106"
   ]

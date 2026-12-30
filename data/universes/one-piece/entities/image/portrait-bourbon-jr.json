@@ -1,0 +1,41 @@
+{
+  "id": "image:portrait-bourbon-jr",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-bourbon-jr",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-bourbon-jr-d4da7a4718ac.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/0da9c3ef-be9e-4ef0-9d3c-5499e33931ec"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 591
+    },
+    "image_height": {
+      "value": 783
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:180"
+    }
+  },
+  "relations": []
+}

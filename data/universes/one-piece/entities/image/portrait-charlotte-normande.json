@@ -1,0 +1,44 @@
+{
+  "id": "image:portrait-charlotte-normande",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-charlotte-normande",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-charlotte-normande-fa340f0766c5.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/86391d75-1fc1-4c06-96d2-b73028dc03bb"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 167
+    },
+    "image_height": {
+      "value": 193
+    },
+    "image_hue": {
+      "value": 11
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:845"
+    }
+  },
+  "relations": []
+}

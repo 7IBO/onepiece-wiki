@@ -1,0 +1,44 @@
+{
+  "id": "image:portrait-clou-d-clover",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-clou-d-clover",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-clou-d-clover-a1bc5d67b32e.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/1f13575c-1448-48e4-b47b-81fd7c5f3f59"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 640
+    },
+    "image_height": {
+      "value": 546
+    },
+    "image_hue": {
+      "value": 146
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:391"
+    }
+  },
+  "relations": []
+}

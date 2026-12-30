@@ -1,0 +1,44 @@
+{
+  "id": "image:portrait-sugar",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-sugar",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-sugar-4d09b041417b.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/38b3545c-7564-42d8-bc2d-9a447de0cd5f"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 404
+    },
+    "image_height": {
+      "value": 674
+    },
+    "image_hue": {
+      "value": 314
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:718"
+    }
+  },
+  "relations": []
+}

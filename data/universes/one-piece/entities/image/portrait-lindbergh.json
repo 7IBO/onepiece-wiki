@@ -1,0 +1,44 @@
+{
+  "id": "image:portrait-lindbergh",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-lindbergh",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-lindbergh-53b587e0c917.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/1d215fc9-f8dc-43d6-be25-5c8c8b1a441d"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 640
+    },
+    "image_height": {
+      "value": 650
+    },
+    "image_hue": {
+      "value": 246
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:904"
+    }
+  },
+  "relations": []
+}

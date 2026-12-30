@@ -61,6 +61,13 @@
     {
       "type": "ate-fruit",
       "target": "devil-fruit:hoya-hoya-no-mi"
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-charlotte-daifuku",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

@@ -1,0 +1,44 @@
+{
+  "id": "image:portrait-bushon",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-bushon",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-bushon-228c85f7c148.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/4eac7d51-8ec4-47eb-9a68-6ad1c1723230"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 640
+    },
+    "image_height": {
+      "value": 655
+    },
+    "image_hue": {
+      "value": 260
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:361"
+    }
+  },
+  "relations": []
+}

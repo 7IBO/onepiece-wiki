@@ -61,6 +61,13 @@
         "since": "manga-chapter:450",
         "until": "manga-chapter:581"
       }
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-gecko-moria",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

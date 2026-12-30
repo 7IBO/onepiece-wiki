@@ -1,0 +1,44 @@
+{
+  "id": "image:portrait-belo-betty",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-belo-betty",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-belo-betty-2bb0587dabb3.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/0e137862-314a-4765-a003-566134053136"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 460
+    },
+    "image_height": {
+      "value": 918
+    },
+    "image_hue": {
+      "value": 319
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:904"
+    }
+  },
+  "relations": []
+}

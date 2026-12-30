@@ -58,6 +58,13 @@
         "until": "manga-chapter:77",
         "loyalty_status": "former_member"
       }
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-belle-mere",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

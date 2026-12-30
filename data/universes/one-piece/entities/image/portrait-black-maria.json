@@ -1,0 +1,44 @@
+{
+  "id": "image:portrait-black-maria",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-black-maria",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-black-maria-337ff6f91dfb.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/6715b3df-c414-4a00-b627-283f206d6246"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 640
+    },
+    "image_height": {
+      "value": 718
+    },
+    "image_hue": {
+      "value": 28
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:977"
+    }
+  },
+  "relations": []
+}

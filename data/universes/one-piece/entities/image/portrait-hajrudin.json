@@ -1,0 +1,41 @@
+{
+  "id": "image:portrait-hajrudin",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-hajrudin",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-hajrudin-7cac00e74c12.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/0c66464d-1e19-40f1-92e3-a643e9f0ccc4"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 640
+    },
+    "image_height": {
+      "value": 974
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:714"
+    }
+  },
+  "relations": []
+}

@@ -35,6 +35,13 @@
       "qualifiers": {
         "since": "manga-chapter:197"
       }
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-gyaro",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

@@ -1,0 +1,44 @@
+{
+  "id": "image:portrait-riku-doldo-iii",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-riku-doldo-iii",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-riku-doldo-iii-609dec79e7d3.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/f46a6834-2884-477d-8989-b8617fd120ff"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 630
+    },
+    "image_height": {
+      "value": 1200
+    },
+    "image_hue": {
+      "value": 291
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:795"
+    }
+  },
+  "relations": []
+}

@@ -1,0 +1,44 @@
+{
+  "id": "image:portrait-emporio-ivankov",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-emporio-ivankov",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-emporio-ivankov-8049e57412a5.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/89b605f7-77f6-40e9-8633-38583f70576a"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 427
+    },
+    "image_height": {
+      "value": 653
+    },
+    "image_hue": {
+      "value": 221
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:537"
+    }
+  },
+  "relations": []
+}

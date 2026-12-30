@@ -32,6 +32,13 @@
       "qualifiers": {
         "since": "manga-chapter:1134"
       }
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-bent",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

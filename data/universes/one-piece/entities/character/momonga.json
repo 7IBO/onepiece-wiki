@@ -38,6 +38,13 @@
       "qualifiers": {
         "since": "manga-chapter:427"
       }
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-momonga",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

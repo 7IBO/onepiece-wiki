@@ -37,5 +37,13 @@
       "value": "F"
     }
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-hody-jones",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
+    }
+  ]
 }

@@ -33,6 +33,13 @@
       "qualifiers": {
         "since": "manga-chapter:928"
       }
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-bingoh",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

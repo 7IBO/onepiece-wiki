@@ -1,6 +1,8 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import type { ReactElement } from 'react';
+import { getCatalogue } from '../../server/catalogue';
+import { homeImage } from '../../server/images';
 import { buildHomeView, type ProgressPickerView } from '../../server/views';
 import { Hero } from '../components/wiki/Hero';
 import { HomeActions } from '../components/wiki/HomeActions';
@@ -118,6 +120,12 @@ export default async function HomePage(): Promise<ReactElement> {
     buildNav(reader),
     progressPicker(locale),
   ]);
+  const cover = homeImage(
+    await getCatalogue(),
+    reader.gate,
+    locale,
+    (n) => tf(locale, 'volumeTitle', { n }),
+  );
   const axis = leadingAxis(reader.cursor);
   const at = axis === null ? null : reader.cursor[axis];
   const arc = axis === null || at === null ? null : arcAt(picker, axis, at);
@@ -127,6 +135,7 @@ export default async function HomePage(): Promise<ReactElement> {
       <Hero
         hue={232}
         large='冒険'
+        image={cover}
         title={axis === null || at === null
           ? t(locale, 'homeTitle')
           : arc === null

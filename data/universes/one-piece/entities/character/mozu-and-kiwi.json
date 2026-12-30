@@ -43,6 +43,13 @@
       "qualifiers": {
         "since": "manga-chapter:335"
       }
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-mozu-and-kiwi",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

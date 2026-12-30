@@ -28,6 +28,13 @@
         "until": "manga-chapter:353",
         "loyalty_status": "former_member"
       }
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-yokozuna",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

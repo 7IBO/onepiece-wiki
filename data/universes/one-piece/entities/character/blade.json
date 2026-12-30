@@ -26,6 +26,13 @@
       "qualifiers": {
         "since": "manga-chapter:1142"
       }
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-blade",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

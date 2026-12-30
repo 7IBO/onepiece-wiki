@@ -26,6 +26,13 @@
       "qualifiers": {
         "since": "manga-chapter:888"
       }
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-jeet",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

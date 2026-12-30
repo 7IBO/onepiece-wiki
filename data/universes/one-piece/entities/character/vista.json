@@ -38,6 +38,13 @@
       "qualifiers": {
         "since": "manga-chapter:561"
       }
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-vista",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

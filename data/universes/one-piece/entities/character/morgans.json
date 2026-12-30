@@ -51,6 +51,13 @@
         "since": "manga-chapter:860",
         "role": "leader"
       }
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-morgans",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

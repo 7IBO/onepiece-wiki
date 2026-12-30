@@ -1,0 +1,44 @@
+{
+  "id": "image:portrait-kato",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-kato",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-kato-5f33f72978a7.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/3c0b8644-2863-41bf-8110-0668e4047fac"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 336
+    },
+    "image_height": {
+      "value": 738
+    },
+    "image_hue": {
+      "value": 75
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:854"
+    }
+  },
+  "relations": []
+}

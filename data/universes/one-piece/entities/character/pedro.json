@@ -54,6 +54,13 @@
       "qualifiers": {
         "since": "manga-chapter:809"
       }
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-pedro",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

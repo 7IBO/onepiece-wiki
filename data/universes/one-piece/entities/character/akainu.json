@@ -55,6 +55,13 @@
       "qualifiers": {
         "since": "manga-chapter:397"
       }
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-akainu",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

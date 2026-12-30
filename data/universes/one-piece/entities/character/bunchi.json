@@ -32,6 +32,13 @@
         "since": "manga-chapter:161",
         "until": "manga-chapter:211"
       }
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-bunchi",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

@@ -1,0 +1,44 @@
+{
+  "id": "image:portrait-bubblegum",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-bubblegum",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-bubblegum-8eace314041f.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/89ca3009-3713-4fd7-89ff-7da93c21a674"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 640
+    },
+    "image_height": {
+      "value": 971
+    },
+    "image_hue": {
+      "value": 248
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:1029"
+    }
+  },
+  "relations": []
+}

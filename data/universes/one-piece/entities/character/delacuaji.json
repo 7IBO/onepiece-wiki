@@ -37,6 +37,13 @@
       "qualifiers": {
         "since": "manga-chapter:551"
       }
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-delacuaji",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

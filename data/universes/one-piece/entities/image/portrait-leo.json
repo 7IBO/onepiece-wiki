@@ -1,0 +1,44 @@
+{
+  "id": "image:portrait-leo",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-leo",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-leo-d6e0356396d7.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/5ec2113f-2622-4f80-b288-8dd15cfbc614"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 275
+    },
+    "image_height": {
+      "value": 391
+    },
+    "image_hue": {
+      "value": 66
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:710"
+    }
+  },
+  "relations": []
+}

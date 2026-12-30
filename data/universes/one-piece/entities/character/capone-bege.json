@@ -55,6 +55,13 @@
     {
       "type": "ate-fruit",
       "target": "devil-fruit:shiro-shiro-no-mi"
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-capone-bege",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

@@ -1,0 +1,41 @@
+{
+  "id": "image:portrait-kouzuki-hiyori",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-kouzuki-hiyori",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-kouzuki-hiyori-9aae690fe4cd.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/c0e22c3a-901c-4f70-aa8a-a833afbe13d2"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 640
+    },
+    "image_height": {
+      "value": 817
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:938"
+    }
+  },
+  "relations": []
+}

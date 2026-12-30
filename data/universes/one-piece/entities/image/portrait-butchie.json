@@ -1,0 +1,41 @@
+{
+  "id": "image:portrait-butchie",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-butchie",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-butchie-f06b9995aa80.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/c43186c7-9d5f-45b5-98de-750ea29984d0"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 382
+    },
+    "image_height": {
+      "value": 520
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:31"
+    }
+  },
+  "relations": []
+}

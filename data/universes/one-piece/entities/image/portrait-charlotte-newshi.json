@@ -1,0 +1,44 @@
+{
+  "id": "image:portrait-charlotte-newshi",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-charlotte-newshi",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-charlotte-newshi-ff1f2ee47cec.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/a763467d-e4f6-463c-b70c-d6872af51022"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 640
+    },
+    "image_height": {
+      "value": 833
+    },
+    "image_hue": {
+      "value": 271
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:854"
+    }
+  },
+  "relations": []
+}

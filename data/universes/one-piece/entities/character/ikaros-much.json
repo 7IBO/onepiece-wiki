@@ -52,6 +52,13 @@
       "qualifiers": {
         "since": "manga-chapter:611"
       }
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-ikaros-much",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

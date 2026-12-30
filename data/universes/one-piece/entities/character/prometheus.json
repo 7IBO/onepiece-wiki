@@ -34,6 +34,13 @@
       "qualifiers": {
         "since": "manga-chapter:853"
       }
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-prometheus",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

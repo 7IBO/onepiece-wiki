@@ -27,5 +27,13 @@
       "value": "12-17"
     }
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-bankina",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
+    }
+  ]
 }

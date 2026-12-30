@@ -1,0 +1,44 @@
+{
+  "id": "image:portrait-yosaku",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-yosaku",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-yosaku-9d73efbff058.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/d697dc9d-0a80-4d77-8fc1-d6dfb70f1cef"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 225
+    },
+    "image_height": {
+      "value": 350
+    },
+    "image_hue": {
+      "value": 222
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:42"
+    }
+  },
+  "relations": []
+}

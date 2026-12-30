@@ -1,0 +1,44 @@
+{
+  "id": "image:portrait-charlotte-oven",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-charlotte-oven",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-charlotte-oven-159340675053.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/987eafae-f9c3-48bf-a7db-90836240b48f"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 402
+    },
+    "image_height": {
+      "value": 769
+    },
+    "image_hue": {
+      "value": 32
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:861"
+    }
+  },
+  "relations": []
+}

@@ -1,0 +1,41 @@
+{
+  "id": "image:portrait-brew",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-brew",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-brew-f3c51b972ff0.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/02978882-4bfa-4b9a-98c2-28c00f063a17"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 320
+    },
+    "image_height": {
+      "value": 410
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:561"
+    }
+  },
+  "relations": []
+}

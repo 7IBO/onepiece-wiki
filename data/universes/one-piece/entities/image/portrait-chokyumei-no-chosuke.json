@@ -1,0 +1,41 @@
+{
+  "id": "image:portrait-chokyumei-no-chosuke",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-chokyumei-no-chosuke",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-chokyumei-no-chosuke-7d5231d11017.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/2e6fa7f3-4b90-476a-b7b6-a95af8b4c2ee"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 471
+    },
+    "image_height": {
+      "value": 866
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:954"
+    }
+  },
+  "relations": []
+}

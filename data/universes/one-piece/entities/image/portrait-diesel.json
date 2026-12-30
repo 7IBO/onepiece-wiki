@@ -1,0 +1,44 @@
+{
+  "id": "image:portrait-diesel",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-diesel",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-diesel-b17614460f99.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/e33a834b-2c68-41cf-bc06-a222e8aef1b8"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 366
+    },
+    "image_height": {
+      "value": 400
+    },
+    "image_hue": {
+      "value": 303
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:849"
+    }
+  },
+  "relations": []
+}

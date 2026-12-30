@@ -23,6 +23,13 @@
     {
       "type": "resides-in",
       "target": "location:cocoyasi-village"
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-dadeedee",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

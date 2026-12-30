@@ -38,6 +38,13 @@
       "qualifiers": {
         "since": "manga-chapter:1040"
       }
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-comp",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

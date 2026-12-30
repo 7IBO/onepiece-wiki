@@ -67,6 +67,13 @@
         "since": "manga-chapter:345",
         "until": "manga-chapter:345"
       }
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-kaku",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

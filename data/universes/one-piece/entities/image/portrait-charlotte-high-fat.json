@@ -1,0 +1,41 @@
+{
+  "id": "image:portrait-charlotte-high-fat",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-charlotte-high-fat",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-charlotte-high-fat-8c2b4f62f0fc.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/0fa78309-16a6-4876-8d26-7b16470336fa"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 640
+    },
+    "image_height": {
+      "value": 550
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:862"
+    }
+  },
+  "relations": []
+}

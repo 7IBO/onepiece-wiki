@@ -40,5 +40,13 @@
       "value": "S"
     }
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-shaka",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
+    }
+  ]
 }

@@ -47,6 +47,13 @@
       "qualifiers": {
         "since": "manga-chapter:894"
       }
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-charlotte-snack",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

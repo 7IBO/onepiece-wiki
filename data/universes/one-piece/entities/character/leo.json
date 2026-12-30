@@ -43,5 +43,13 @@
       "value": "S"
     }
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-leo",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
+    }
+  ]
 }

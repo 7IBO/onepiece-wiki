@@ -58,6 +58,13 @@
         "since": "manga-chapter:110",
         "until": "manga-chapter:110"
       }
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-igaram",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

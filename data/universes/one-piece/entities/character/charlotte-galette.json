@@ -45,6 +45,13 @@
     {
       "type": "ate-fruit",
       "target": "devil-fruit:bata-bata-no-mi"
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-charlotte-galette",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

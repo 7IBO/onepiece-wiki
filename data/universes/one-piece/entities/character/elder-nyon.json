@@ -27,5 +27,13 @@
       "value": "02-04"
     }
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-elder-nyon",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
+    }
+  ]
 }

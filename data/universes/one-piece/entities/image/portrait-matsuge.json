@@ -1,0 +1,41 @@
+{
+  "id": "image:portrait-matsuge",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-matsuge",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-matsuge-6a2920f68c70.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-manga"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/c08a74cd-b345-47ff-848b-883913d73aa7"
+    },
+    "source_origin": {
+      "value": "manga_panel"
+    },
+    "image_width": {
+      "value": 373
+    },
+    "image_height": {
+      "value": 833
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:162"
+    }
+  },
+  "relations": []
+}

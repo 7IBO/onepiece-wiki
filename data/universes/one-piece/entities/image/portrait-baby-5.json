@@ -1,0 +1,44 @@
+{
+  "id": "image:portrait-baby-5",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-baby-5",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-baby-5-67ce8e1558aa.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/69d72539-c1c5-4eed-8fc2-04207f4f468a"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 520
+    },
+    "image_height": {
+      "value": 1200
+    },
+    "image_hue": {
+      "value": 234
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:682"
+    }
+  },
+  "relations": []
+}

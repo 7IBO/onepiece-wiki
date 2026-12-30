@@ -1,0 +1,44 @@
+{
+  "id": "image:portrait-cezar",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-cezar",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-cezar-4cd7c34a738f.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/40e2124d-4a53-4760-a0dd-021d8861602f"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 640
+    },
+    "image_height": {
+      "value": 625
+    },
+    "image_hue": {
+      "value": 206
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:823"
+    }
+  },
+  "relations": []
+}

@@ -1,0 +1,41 @@
+{
+  "id": "image:portrait-demoni-aiyo",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-demoni-aiyo",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-demoni-aiyo-abf70bfdfbf4.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-manga"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/6a0894f6-7d44-4091-8465-32b8ac225a9e"
+    },
+    "source_origin": {
+      "value": "manga_panel"
+    },
+    "image_width": {
+      "value": 504
+    },
+    "image_height": {
+      "value": 1200
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:966"
+    }
+  },
+  "relations": []
+}

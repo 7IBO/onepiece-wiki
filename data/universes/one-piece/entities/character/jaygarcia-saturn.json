@@ -48,6 +48,13 @@
         "until": "manga-chapter:1125",
         "departure_reason": "deceased"
       }
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-jaygarcia-saturn",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

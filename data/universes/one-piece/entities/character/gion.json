@@ -29,5 +29,13 @@
       }
     ]
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-gion",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
+    }
+  ]
 }

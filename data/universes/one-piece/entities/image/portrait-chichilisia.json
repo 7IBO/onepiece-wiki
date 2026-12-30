@@ -1,0 +1,44 @@
+{
+  "id": "image:portrait-chichilisia",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-chichilisia",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-chichilisia-0c872c1ebd75.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/8a647ed1-f54a-436b-9431-021637cac4f0"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 627
+    },
+    "image_height": {
+      "value": 389
+    },
+    "image_hue": {
+      "value": 263
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:879"
+    }
+  },
+  "relations": []
+}

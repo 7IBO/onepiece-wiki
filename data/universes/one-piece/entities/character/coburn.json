@@ -18,5 +18,13 @@
       }
     ]
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-coburn",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
+    }
+  ]
 }

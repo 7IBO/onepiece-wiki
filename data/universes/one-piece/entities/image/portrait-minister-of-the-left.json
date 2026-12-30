@@ -1,0 +1,44 @@
+{
+  "id": "image:portrait-minister-of-the-left",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-minister-of-the-left",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-minister-of-the-left-4d4edad6c26f.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/fd2baf5b-433d-484a-a98d-e9a2ef772923"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 230
+    },
+    "image_height": {
+      "value": 344
+    },
+    "image_hue": {
+      "value": 201
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:612"
+    }
+  },
+  "relations": []
+}

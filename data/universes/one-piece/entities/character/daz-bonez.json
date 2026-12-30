@@ -67,6 +67,13 @@
       "qualifiers": {
         "since": "manga-chapter:1058"
       }
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-daz-bonez",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

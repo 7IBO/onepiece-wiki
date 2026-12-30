@@ -1,0 +1,41 @@
+{
+  "id": "image:portrait-megalo",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-megalo",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-megalo-2021d6d1fb28.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/be3a3070-d0c9-418d-9188-03d086ac4b92"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 625
+    },
+    "image_height": {
+      "value": 320
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:612"
+    }
+  },
+  "relations": []
+}

@@ -1,0 +1,44 @@
+{
+  "id": "image:portrait-charlotte-bassquarte",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-charlotte-bassquarte",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-charlotte-bassquarte-f8ee7f984fc9.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/0ef8f6df-3c6b-413e-98f6-c9a2e998d425"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 640
+    },
+    "image_height": {
+      "value": 654
+    },
+    "image_hue": {
+      "value": 23
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:860"
+    }
+  },
+  "relations": []
+}

@@ -1,0 +1,44 @@
+{
+  "id": "image:portrait-cornelia",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-cornelia",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-cornelia-7ab393df1f1e.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/205d47df-1a6e-4153-8e59-afd89f982c4d"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 640
+    },
+    "image_height": {
+      "value": 641
+    },
+    "image_hue": {
+      "value": 65
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:552"
+    }
+  },
+  "relations": []
+}

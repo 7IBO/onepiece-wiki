@@ -1,0 +1,41 @@
+{
+  "id": "image:portrait-chabo",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-chabo",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-chabo-85af8ba9d00e.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/81879295-e2af-4677-ad59-41a429ff56fa"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 320
+    },
+    "image_height": {
+      "value": 308
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:69"
+    }
+  },
+  "relations": []
+}

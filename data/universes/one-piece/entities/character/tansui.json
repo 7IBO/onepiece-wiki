@@ -35,6 +35,13 @@
         "until": "manga-chapter:621",
         "loyalty_status": "former_member"
       }
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-tansui",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

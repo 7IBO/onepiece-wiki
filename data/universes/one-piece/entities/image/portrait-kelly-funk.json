@@ -1,0 +1,41 @@
+{
+  "id": "image:portrait-kelly-funk",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-kelly-funk",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-kelly-funk-ee523d1bd488.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/70d67819-7cbe-459d-bd79-4c97174a1aed"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 536
+    },
+    "image_height": {
+      "value": 677
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:706"
+    }
+  },
+  "relations": []
+}

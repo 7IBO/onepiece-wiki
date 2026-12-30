@@ -44,6 +44,13 @@
       "qualifiers": {
         "since": "manga-chapter:266"
       }
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-enel",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

@@ -1,0 +1,44 @@
+{
+  "id": "image:portrait-jaygarcia-saturn",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-jaygarcia-saturn",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-jaygarcia-saturn-670ef29165c4.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/08519872-909b-49a2-91bf-5c73c6305955"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 640
+    },
+    "image_height": {
+      "value": 779
+    },
+    "image_hue": {
+      "value": 264
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:1073"
+    }
+  },
+  "relations": []
+}

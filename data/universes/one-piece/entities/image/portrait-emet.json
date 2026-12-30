@@ -1,0 +1,44 @@
+{
+  "id": "image:portrait-emet",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-emet",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-emet-653d83e5ca36.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/08fe768c-3ea3-4012-9e3a-c102f1a72a13"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 640
+    },
+    "image_height": {
+      "value": 573
+    },
+    "image_hue": {
+      "value": 33
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:1119"
+    }
+  },
+  "relations": []
+}

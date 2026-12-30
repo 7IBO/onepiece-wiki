@@ -1,0 +1,44 @@
+{
+  "id": "image:portrait-charlotte-harumeg",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-charlotte-harumeg",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-charlotte-harumeg-7f9450490d50.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/b8d4921d-e088-4d22-a22e-51622deb2650"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 416
+    },
+    "image_height": {
+      "value": 521
+    },
+    "image_hue": {
+      "value": 296
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:894"
+    }
+  },
+  "relations": []
+}

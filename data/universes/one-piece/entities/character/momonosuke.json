@@ -43,6 +43,13 @@
       "qualifiers": {
         "since": "manga-chapter:817"
       }
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-momonosuke",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

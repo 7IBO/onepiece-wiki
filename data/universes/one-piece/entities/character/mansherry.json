@@ -43,6 +43,13 @@
       "qualifiers": {
         "since": "manga-chapter:774"
       }
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-mansherry",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

@@ -41,6 +41,13 @@
       "qualifiers": {
         "since": "manga-chapter:894"
       }
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-charlotte-raisin",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

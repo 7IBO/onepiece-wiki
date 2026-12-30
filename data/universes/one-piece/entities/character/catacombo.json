@@ -28,6 +28,13 @@
     {
       "type": "resides-in",
       "target": "location:sabaody-archipelago"
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-catacombo",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

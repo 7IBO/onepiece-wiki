@@ -31,6 +31,13 @@
       "qualifiers": {
         "since": "manga-chapter:96"
       }
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-cancer",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

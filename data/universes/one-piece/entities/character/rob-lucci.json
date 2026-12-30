@@ -61,6 +61,13 @@
         "since": "manga-chapter:327",
         "until": "manga-chapter:345"
       }
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-rob-lucci",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

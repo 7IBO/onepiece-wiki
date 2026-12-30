@@ -40,6 +40,13 @@
       "qualifiers": {
         "since": "manga-chapter:379"
       }
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-baskerville",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

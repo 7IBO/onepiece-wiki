@@ -61,6 +61,13 @@
     {
       "type": "ate-fruit",
       "target": "devil-fruit:shibo-shibo-no-mi"
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-charlotte-smoothie",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

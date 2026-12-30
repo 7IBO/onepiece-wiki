@@ -1,0 +1,44 @@
+{
+  "id": "image:portrait-charlotte-fuyumeg",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-charlotte-fuyumeg",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-charlotte-fuyumeg-16c01b12ba26.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/7f1b53d9-4e4e-4de3-b105-bf9bfa70db67"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 232
+    },
+    "image_height": {
+      "value": 431
+    },
+    "image_hue": {
+      "value": 272
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:894"
+    }
+  },
+  "relations": []
+}

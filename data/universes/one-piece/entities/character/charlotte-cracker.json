@@ -67,6 +67,13 @@
     {
       "type": "ate-fruit",
       "target": "devil-fruit:bisu-bisu-no-mi"
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-charlotte-cracker",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

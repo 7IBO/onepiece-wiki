@@ -26,6 +26,13 @@
       "qualifiers": {
         "since": "manga-chapter:849"
       }
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-diesel",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

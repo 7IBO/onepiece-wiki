@@ -41,6 +41,13 @@
       "qualifiers": {
         "since": "manga-chapter:896"
       }
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-charlotte-prim",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

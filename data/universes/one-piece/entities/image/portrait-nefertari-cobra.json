@@ -1,0 +1,41 @@
+{
+  "id": "image:portrait-nefertari-cobra",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-nefertari-cobra",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-nefertari-cobra-fc275fd00fed.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/b5c780e1-2e9a-4b2a-b421-2252ac209249"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 640
+    },
+    "image_height": {
+      "value": 754
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:903"
+    }
+  },
+  "relations": []
+}

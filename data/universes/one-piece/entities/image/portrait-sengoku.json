@@ -1,0 +1,44 @@
+{
+  "id": "image:portrait-sengoku",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-sengoku",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-sengoku-e396c3789aed.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/477921d6-2152-4439-9789-b2417bbeafcd"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 640
+    },
+    "image_height": {
+      "value": 884
+    },
+    "image_hue": {
+      "value": 31
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:793"
+    }
+  },
+  "relations": []
+}

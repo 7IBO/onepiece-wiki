@@ -85,6 +85,13 @@
         "until": "manga-chapter:354",
         "loyalty_status": "former_member"
       }
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-franky",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

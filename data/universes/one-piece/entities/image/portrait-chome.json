@@ -1,0 +1,44 @@
+{
+  "id": "image:portrait-chome",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-chome",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-chome-18fe508dc09b.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/8f3b2b54-7fbf-45fa-82d7-818ccbe491c6"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 526
+    },
+    "image_height": {
+      "value": 733
+    },
+    "image_hue": {
+      "value": 329
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:931"
+    }
+  },
+  "relations": []
+}

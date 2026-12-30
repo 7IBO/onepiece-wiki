@@ -12,6 +12,9 @@ import { hueStyle } from '../../lib/hue';
 import { letterCount } from '../../lib/native-name';
 import { WorkImage } from './WorkImage';
 
+/** Under this width a portrait stretched over the band is a blur: it is framed instead. */
+const BAND_MIN = 300;
+
 type Props = {
   readonly hue: number;
   readonly title: string;
@@ -26,7 +29,8 @@ type Props = {
 export function Hero(
   { hue, title, large = null, image = null, crumb = null, low = false, children }: Props,
 ): ReactElement {
-  const whole = image?.role === 'cover';
+  const small = image?.role !== 'cover' && (image?.width ?? BAND_MIN) < BAND_MIN;
+  const whole = small || image?.role === 'cover';
   const classes = ['hero', 'hue', low ? 'low' : '', image === null ? '' : whole ? 'cover' : 'face']
     .filter((name) => name !== '').join(' ');
   return (
@@ -38,7 +42,7 @@ export function Hero(
       </div>
       {image === null ? null : (
         <WorkImage
-          className='pic'
+          className={small ? 'pic small' : 'pic'}
           src={image.url}
           alt={image.alt}
           width={image.width ?? undefined}

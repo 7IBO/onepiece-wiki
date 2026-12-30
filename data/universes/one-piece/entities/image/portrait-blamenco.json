@@ -1,0 +1,44 @@
+{
+  "id": "image:portrait-blamenco",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-blamenco",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-blamenco-bb5e7546843d.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/3172af50-07e5-456f-9196-84f4dfaf4422"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 342
+    },
+    "image_height": {
+      "value": 464
+    },
+    "image_hue": {
+      "value": 67
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:553"
+    }
+  },
+  "relations": []
+}

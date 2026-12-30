@@ -1,0 +1,41 @@
+{
+  "id": "image:portrait-cosmos",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-cosmos",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-cosmos-cfa88df9d903.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/f096593c-6bc9-439d-bca7-e9a450619dce"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 218
+    },
+    "image_height": {
+      "value": 355
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:516"
+    }
+  },
+  "relations": []
+}

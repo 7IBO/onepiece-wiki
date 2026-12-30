@@ -45,6 +45,13 @@
       "qualifiers": {
         "since": "manga-chapter:1061"
       }
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-helmeppo",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

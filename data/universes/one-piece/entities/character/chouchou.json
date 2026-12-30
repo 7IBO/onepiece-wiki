@@ -42,6 +42,13 @@
     {
       "type": "resides-in",
       "target": "location:orange-town"
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-chouchou",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

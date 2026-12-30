@@ -1,0 +1,44 @@
+{
+  "id": "image:portrait-momonosuke",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-momonosuke",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-momonosuke-cf6d3b6fbb07.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/f6d11316-7ed3-4050-9f86-58a9d5e324b2"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 640
+    },
+    "image_height": {
+      "value": 835
+    },
+    "image_hue": {
+      "value": 40
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:1057"
+    }
+  },
+  "relations": []
+}

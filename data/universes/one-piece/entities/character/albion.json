@@ -42,5 +42,13 @@
       }
     ]
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-albion",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
+    }
+  ]
 }

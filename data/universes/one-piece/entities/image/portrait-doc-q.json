@@ -1,0 +1,44 @@
+{
+  "id": "image:portrait-doc-q",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-doc-q",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-doc-q-d1d36616c659.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/5294eb73-77ce-4876-b982-808e764007ac"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 358
+    },
+    "image_height": {
+      "value": 467
+    },
+    "image_hue": {
+      "value": 277
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:234"
+    }
+  },
+  "relations": []
+}

@@ -50,6 +50,13 @@
       "qualifiers": {
         "since": "manga-chapter:894"
       }
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-charlotte-allmeg",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

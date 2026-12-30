@@ -1,0 +1,44 @@
+{
+  "id": "image:portrait-charlotte-opera",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-charlotte-opera",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-charlotte-opera-b244b93b51ec.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/0c03b37c-71c9-4e4b-ae18-c4aa1a050315"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 640
+    },
+    "image_height": {
+      "value": 585
+    },
+    "image_hue": {
+      "value": 274
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:829"
+    }
+  },
+  "relations": []
+}

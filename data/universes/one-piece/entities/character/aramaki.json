@@ -59,6 +59,13 @@
       "qualifiers": {
         "since": "manga-chapter:905"
       }
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-aramaki",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

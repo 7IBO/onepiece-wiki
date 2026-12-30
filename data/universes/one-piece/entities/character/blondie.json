@@ -37,6 +37,13 @@
       "qualifiers": {
         "since": "manga-chapter:558"
       }
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-blondie",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

@@ -45,6 +45,13 @@
         "since": "manga-chapter:3",
         "until": "manga-chapter:7"
       }
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-morgan",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

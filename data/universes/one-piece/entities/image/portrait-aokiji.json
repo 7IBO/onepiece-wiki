@@ -1,0 +1,44 @@
+{
+  "id": "image:portrait-aokiji",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-aokiji",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-aokiji-e0b2ac709a3d.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/fae1e22f-ca82-4c31-94eb-a2f5a598972d"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 640
+    },
+    "image_height": {
+      "value": 785
+    },
+    "image_hue": {
+      "value": 58
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:699"
+    }
+  },
+  "relations": []
+}

@@ -47,6 +47,13 @@
       "qualifiers": {
         "since": "manga-chapter:898"
       }
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-charlotte-bassquarte",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

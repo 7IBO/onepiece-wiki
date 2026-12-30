@@ -1,0 +1,44 @@
+{
+  "id": "image:portrait-trafalgar-law",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-trafalgar-law",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-trafalgar-law-242a99d0d5a2.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/d97d1d19-0873-4c48-8014-2a4578344895"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 533
+    },
+    "image_height": {
+      "value": 1200
+    },
+    "image_hue": {
+      "value": 237
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:659"
+    }
+  },
+  "relations": []
+}

@@ -1,0 +1,44 @@
+{
+  "id": "image:portrait-krieg",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-krieg",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-krieg-a45d06699e9b.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/f83e8690-183d-4f4d-bc09-53ffd37acfb8"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 640
+    },
+    "image_height": {
+      "value": 803
+    },
+    "image_hue": {
+      "value": 256
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:45"
+    }
+  },
+  "relations": []
+}

@@ -1,0 +1,44 @@
+{
+  "id": "image:portrait-jozu",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-jozu",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-jozu-951f567f19b6.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/4ccaa175-f056-4909-8093-b5be4d3576a6"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 640
+    },
+    "image_height": {
+      "value": 560
+    },
+    "image_hue": {
+      "value": 234
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:434"
+    }
+  },
+  "relations": []
+}

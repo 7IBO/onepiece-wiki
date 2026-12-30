@@ -44,6 +44,13 @@
       "qualifiers": {
         "since": "manga-chapter:702"
       }
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-machvise",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

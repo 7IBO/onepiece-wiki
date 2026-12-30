@@ -57,6 +57,13 @@
     {
       "type": "ate-fruit",
       "target": "devil-fruit:soru-soru-no-mi"
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-carmel",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

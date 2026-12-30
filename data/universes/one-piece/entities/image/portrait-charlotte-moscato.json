@@ -1,0 +1,44 @@
+{
+  "id": "image:portrait-charlotte-moscato",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-charlotte-moscato",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-charlotte-moscato-3142a350e4c7.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/eda196bb-46b1-4bc6-8e17-3eeeba6693c7"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 640
+    },
+    "image_height": {
+      "value": 390
+    },
+    "image_hue": {
+      "value": 334
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:829"
+    }
+  },
+  "relations": []
+}

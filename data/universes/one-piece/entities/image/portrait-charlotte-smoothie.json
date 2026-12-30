@@ -1,0 +1,44 @@
+{
+  "id": "image:portrait-charlotte-smoothie",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-charlotte-smoothie",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-charlotte-smoothie-dcb84b40a4bd.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/33cbf20e-f5b1-4680-a817-97edab1a4580"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 513
+    },
+    "image_height": {
+      "value": 1200
+    },
+    "image_hue": {
+      "value": 245
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:846"
+    }
+  },
+  "relations": []
+}

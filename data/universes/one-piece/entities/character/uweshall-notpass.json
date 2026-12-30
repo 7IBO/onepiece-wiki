@@ -24,5 +24,13 @@
       }
     ]
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-uweshall-notpass",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
+    }
+  ]
 }

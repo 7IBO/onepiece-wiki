@@ -51,6 +51,13 @@
       "qualifiers": {
         "since": "manga-chapter:1"
       }
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-benn-beckman",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

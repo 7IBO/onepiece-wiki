@@ -1,0 +1,44 @@
+{
+  "id": "image:portrait-speed",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-speed",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-speed-004199239fd9.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/8adf38c7-19f6-4ada-bd23-9db00b0b6d96"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 640
+    },
+    "image_height": {
+      "value": 835
+    },
+    "image_hue": {
+      "value": 96
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:917"
+    }
+  },
+  "relations": []
+}

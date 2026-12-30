@@ -1,0 +1,44 @@
+{
+  "id": "image:portrait-helmeppo",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-helmeppo",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-helmeppo-63613de86983.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/bb6e31cf-283e-4e57-a2c6-718ff55beda7"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 637
+    },
+    "image_height": {
+      "value": 1200
+    },
+    "image_hue": {
+      "value": 278
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:903"
+    }
+  },
+  "relations": []
+}

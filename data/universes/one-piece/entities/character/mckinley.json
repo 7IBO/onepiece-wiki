@@ -26,6 +26,13 @@
       "qualifiers": {
         "since": "manga-chapter:241"
       }
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-mckinley",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

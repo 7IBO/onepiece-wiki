@@ -1,0 +1,41 @@
+{
+  "id": "image:portrait-hamlet",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-hamlet",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-hamlet-b9bd32e8e724.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/ecb7d8b8-6827-4921-ba31-9d3925a40a8d"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 517
+    },
+    "image_height": {
+      "value": 738
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:994"
+    }
+  },
+  "relations": []
+}

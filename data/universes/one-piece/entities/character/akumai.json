@@ -30,6 +30,13 @@
         "since": "manga-chapter:129",
         "until": "manga-chapter:211"
       }
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-akumai",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

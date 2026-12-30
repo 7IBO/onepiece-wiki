@@ -1,0 +1,44 @@
+{
+  "id": "image:portrait-charlotte-allmeg",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-charlotte-allmeg",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-charlotte-allmeg-9b23aacf53f4.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/d816b76a-a476-4c05-ad9d-4b425bc939aa"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 540
+    },
+    "image_height": {
+      "value": 880
+    },
+    "image_hue": {
+      "value": 268
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:894"
+    }
+  },
+  "relations": []
+}

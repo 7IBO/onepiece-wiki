@@ -26,6 +26,13 @@
     {
       "type": "resides-in",
       "target": "location:amazon-lily"
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-aphelandra",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

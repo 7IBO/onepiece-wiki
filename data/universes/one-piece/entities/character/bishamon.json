@@ -58,6 +58,13 @@
         "since": "manga-chapter:931",
         "until": "manga-chapter:986"
       }
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-bishamon",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

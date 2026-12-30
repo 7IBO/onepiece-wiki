@@ -49,6 +49,13 @@
       "qualifiers": {
         "since": "manga-chapter:854"
       }
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-kato",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

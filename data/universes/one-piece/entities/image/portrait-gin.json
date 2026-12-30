@@ -1,0 +1,44 @@
+{
+  "id": "image:portrait-gin",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-gin",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-gin-16a8c5005d68.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/1bc1dd70-d64d-45ea-a88e-8549f13cc40e"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 640
+    },
+    "image_height": {
+      "value": 738
+    },
+    "image_hue": {
+      "value": 224
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:44"
+    }
+  },
+  "relations": []
+}

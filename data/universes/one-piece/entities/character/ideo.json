@@ -50,6 +50,13 @@
       "qualifiers": {
         "since": "manga-chapter:799"
       }
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-ideo",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

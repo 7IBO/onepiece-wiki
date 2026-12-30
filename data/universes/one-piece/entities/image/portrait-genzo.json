@@ -1,0 +1,44 @@
+{
+  "id": "image:portrait-genzo",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-genzo",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-genzo-6a27ad38bade.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/ee79ff8c-87cb-44b7-b33f-c14d78a38d8a"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 483
+    },
+    "image_height": {
+      "value": 674
+    },
+    "image_hue": {
+      "value": 290
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:1058"
+    }
+  },
+  "relations": []
+}

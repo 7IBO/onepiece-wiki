@@ -56,6 +56,13 @@
       "qualifiers": {
         "since": "manga-chapter:98"
       }
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-smoker",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

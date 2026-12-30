@@ -26,6 +26,13 @@
     {
       "type": "resides-in",
       "target": "location:foosha-village"
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-mrs-chicken",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

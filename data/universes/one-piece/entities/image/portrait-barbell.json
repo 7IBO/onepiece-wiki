@@ -1,0 +1,41 @@
+{
+  "id": "image:portrait-barbell",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-barbell",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-barbell-6f7484413a96.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-manga"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/96e3d461-2cf9-4a0b-a84a-5e14848b7d9b"
+    },
+    "source_origin": {
+      "value": "manga_panel"
+    },
+    "image_width": {
+      "value": 640
+    },
+    "image_height": {
+      "value": 439
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:1096"
+    }
+  },
+  "relations": []
+}

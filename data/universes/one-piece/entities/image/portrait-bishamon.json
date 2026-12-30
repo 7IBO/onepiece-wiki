@@ -1,0 +1,41 @@
+{
+  "id": "image:portrait-bishamon",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-bishamon",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-bishamon-c30ce47c9776.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/4f10fdfd-a038-4eb7-81e7-1479f944313d"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 500
+    },
+    "image_height": {
+      "value": 865
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:931"
+    }
+  },
+  "relations": []
+}

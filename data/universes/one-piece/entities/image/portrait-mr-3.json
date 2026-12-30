@@ -1,0 +1,41 @@
+{
+  "id": "image:portrait-mr-3",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-mr-3",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-mr-3-a05cfd659947.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/b769c8cb-d96b-4d7a-9174-eed8f487a059"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 370
+    },
+    "image_height": {
+      "value": 478
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:118"
+    }
+  },
+  "relations": []
+}

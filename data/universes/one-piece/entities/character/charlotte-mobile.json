@@ -41,6 +41,13 @@
       "qualifiers": {
         "since": "manga-chapter:869"
       }
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-charlotte-mobile",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

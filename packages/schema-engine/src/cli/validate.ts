@@ -6,8 +6,11 @@
  * no entity JSON on `main` may contain a `staging://` URL. Those
  * are placeholders that an admin's approval in the dashboard queue
  * rewrites to public URLs. One left means the PR is not approved yet.
+ * And the rule of ADR-107 on images: each names who can ask for its
+ * removal and where it was taken, under a licence settled for good.
  */
 import { loadEntities } from '../entity-loader.ts';
+import { imageFaults } from '../image-rights.ts';
 import { loadSchemas } from '../loader.ts';
 import { validateCatalogue } from '../meta-validator.ts';
 
@@ -52,6 +55,16 @@ if (stagingOffenders.length > 0) {
     for (const m of o.matches) process.stderr.write(`    ${m}\n`);
   }
   process.stderr.write(`\n${stagingOffenders.length} offending entity(ies).\n`);
+  process.exit(1);
+}
+
+const uncredited = [...loaded.entities.values()].flatMap((entity) =>
+  entity.type === 'image' ? imageFaults(entity.id, entity.data) : []
+);
+if (uncredited.length > 0) {
+  process.stderr.write(
+    `\n${uncredited.join('\n')}\n\n${uncredited.length} image fault(s). See docs/IMAGES.md.\n`,
+  );
   process.exit(1);
 }
 

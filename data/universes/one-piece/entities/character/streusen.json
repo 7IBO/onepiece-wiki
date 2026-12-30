@@ -66,6 +66,13 @@
         "until": "manga-chapter:1096",
         "loyalty_status": "former_member"
       }
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-streusen",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

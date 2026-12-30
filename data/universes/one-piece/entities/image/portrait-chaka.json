@@ -1,0 +1,44 @@
+{
+  "id": "image:portrait-chaka",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-chaka",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-chaka-b887934d03d8.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/ce5f7508-e694-4848-a49c-5ae77085d25c"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 640
+    },
+    "image_height": {
+      "value": 646
+    },
+    "image_hue": {
+      "value": 28
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:155"
+    }
+  },
+  "relations": []
+}

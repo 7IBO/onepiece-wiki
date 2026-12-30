@@ -1,0 +1,44 @@
+{
+  "id": "image:portrait-a-o",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-a-o",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-a-o-a9a3951115b5.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/a9a8f075-8ad7-4e6d-895e-1195031a3c07"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 640
+    },
+    "image_height": {
+      "value": 587
+    },
+    "image_hue": {
+      "value": 248
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:551"
+    }
+  },
+  "relations": []
+}
