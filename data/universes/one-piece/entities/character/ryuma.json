@@ -23,7 +23,10 @@
         "value": 179,
         "source": "databook-card:0475"
       }
-    ]
+    ],
+    "gender": {
+      "value": "male"
+    }
   },
   "relations": [
     {

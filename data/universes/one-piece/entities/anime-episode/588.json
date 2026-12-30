@@ -9,6 +9,10 @@
     },
     "title_key": {
       "value_key": "anime-episode.588.title"
+    },
+    "released_at": {
+      "value": "2013-03-24",
+      "territory": "jp"
     }
   },
   "relations": [

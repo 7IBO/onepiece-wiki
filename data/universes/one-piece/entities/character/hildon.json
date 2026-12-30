@@ -21,7 +21,10 @@
         "value": "dead",
         "since": "manga-chapter:448"
       }
-    ]
+    ],
+    "gender": {
+      "value": "male"
+    }
   },
   "relations": [
     {

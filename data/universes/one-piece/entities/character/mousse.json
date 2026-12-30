@@ -20,6 +20,9 @@
     ],
     "birthday": {
       "value": "06-03"
+    },
+    "gender": {
+      "value": "female"
     }
   },
   "relations": []

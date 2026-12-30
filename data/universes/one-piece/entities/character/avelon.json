@@ -24,7 +24,10 @@
         ],
         "since": "anime-episode:747"
       }
-    ]
+    ],
+    "gender": {
+      "value": "male"
+    }
   },
   "relations": [
     {

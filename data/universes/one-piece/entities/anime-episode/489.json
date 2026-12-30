@@ -9,6 +9,10 @@
     },
     "title_key": {
       "value_key": "anime-episode.489.title"
+    },
+    "released_at": {
+      "value": "2011-03-06",
+      "territory": "jp"
     }
   },
   "relations": [

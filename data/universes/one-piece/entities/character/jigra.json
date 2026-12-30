@@ -17,7 +17,10 @@
         "value": "dead",
         "since": "manga-chapter:860"
       }
-    ]
+    ],
+    "gender": {
+      "value": "male"
+    }
   },
   "relations": []
 }

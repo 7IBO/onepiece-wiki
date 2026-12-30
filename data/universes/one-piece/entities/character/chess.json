@@ -37,7 +37,10 @@
         ],
         "since": "manga-chapter:135"
       }
-    ]
+    ],
+    "gender": {
+      "value": "male"
+    }
   },
   "relations": [
     {

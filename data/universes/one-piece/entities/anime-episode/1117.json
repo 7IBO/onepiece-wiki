@@ -9,6 +9,10 @@
     },
     "title_key": {
       "value_key": "anime-episode.1117.title"
+    },
+    "released_at": {
+      "value": "2024-09-01",
+      "territory": "jp"
     }
   },
   "relations": [

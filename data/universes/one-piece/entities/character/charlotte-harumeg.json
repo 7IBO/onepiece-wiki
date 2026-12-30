@@ -34,7 +34,10 @@
         ],
         "since": "manga-chapter:894"
       }
-    ]
+    ],
+    "gender": {
+      "value": "female"
+    }
   },
   "relations": [
     {

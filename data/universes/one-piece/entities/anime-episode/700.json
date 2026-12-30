@@ -9,6 +9,10 @@
     },
     "title_key": {
       "value_key": "anime-episode.700.title"
+    },
+    "released_at": {
+      "value": "2015-07-05",
+      "territory": "jp"
     }
   },
   "relations": [

@@ -22,7 +22,10 @@
       {
         "value": 39
       }
-    ]
+    ],
+    "gender": {
+      "value": "male"
+    }
   },
   "relations": [
     {

@@ -24,7 +24,10 @@
         "source": "manga-chapter:1139",
         "since": "manga-chapter:1139"
       }
-    ]
+    ],
+    "gender": {
+      "value": "male"
+    }
   },
   "relations": [
     {

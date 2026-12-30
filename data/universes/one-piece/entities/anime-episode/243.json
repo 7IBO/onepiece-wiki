@@ -9,6 +9,10 @@
     },
     "title_key": {
       "value_key": "anime-episode.243.title"
+    },
+    "released_at": {
+      "value": "2005-09-04",
+      "territory": "jp"
     }
   },
   "relations": [

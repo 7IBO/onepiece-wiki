@@ -9,6 +9,10 @@
     },
     "title_key": {
       "value_key": "anime-episode.600.title"
+    },
+    "released_at": {
+      "value": "2013-06-16",
+      "territory": "jp"
     }
   },
   "relations": [

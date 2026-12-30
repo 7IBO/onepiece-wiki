@@ -33,7 +33,10 @@
           "gladiator"
         ]
       }
-    ]
+    ],
+    "gender": {
+      "value": "male"
+    }
   },
   "relations": [
     {

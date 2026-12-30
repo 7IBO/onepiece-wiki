@@ -28,7 +28,10 @@
         ],
         "since": "manga-chapter:573"
       }
-    ]
+    ],
+    "gender": {
+      "value": "male"
+    }
   },
   "relations": [
     {

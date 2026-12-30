@@ -42,7 +42,10 @@
         ],
         "since": "manga-chapter:646"
       }
-    ]
+    ],
+    "gender": {
+      "value": "female"
+    }
   },
   "relations": [
     {

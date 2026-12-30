@@ -22,7 +22,10 @@
         "value": "dead",
         "since": "manga-chapter:1084"
       }
-    ]
+    ],
+    "gender": {
+      "value": "female"
+    }
   },
   "relations": [
     {

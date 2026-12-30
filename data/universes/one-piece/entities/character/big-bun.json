@@ -39,7 +39,10 @@
         ],
         "since": "manga-chapter:309"
       }
-    ]
+    ],
+    "gender": {
+      "value": "male"
+    }
   },
   "relations": [
     {

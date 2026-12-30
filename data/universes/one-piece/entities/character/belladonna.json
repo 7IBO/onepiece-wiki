@@ -28,7 +28,10 @@
         ],
         "since": "manga-chapter:514"
       }
-    ]
+    ],
+    "gender": {
+      "value": "female"
+    }
   },
   "relations": [
     {

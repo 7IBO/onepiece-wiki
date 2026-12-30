@@ -9,6 +9,10 @@
     },
     "title_key": {
       "value_key": "anime-episode.822.title"
+    },
+    "released_at": {
+      "value": "2018-01-21",
+      "territory": "jp"
     }
   },
   "relations": [

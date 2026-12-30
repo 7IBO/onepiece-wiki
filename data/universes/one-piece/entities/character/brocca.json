@@ -25,7 +25,10 @@
         ],
         "since": "manga-chapter:594"
       }
-    ]
+    ],
+    "gender": {
+      "value": "female"
+    }
   },
   "relations": [
     {

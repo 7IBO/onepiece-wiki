@@ -16,7 +16,10 @@
       {
         "value": "unknown"
       }
-    ]
+    ],
+    "gender": {
+      "value": "male"
+    }
   },
   "relations": []
 }

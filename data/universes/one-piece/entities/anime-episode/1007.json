@@ -9,6 +9,10 @@
     },
     "title_key": {
       "value_key": "anime-episode.1007.title"
+    },
+    "released_at": {
+      "value": "2022-01-23",
+      "territory": "jp"
     }
   },
   "relations": [

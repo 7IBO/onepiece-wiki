@@ -28,7 +28,10 @@
         ],
         "since": "manga-chapter:594"
       }
-    ]
+    ],
+    "gender": {
+      "value": "male"
+    }
   },
   "relations": [
     {

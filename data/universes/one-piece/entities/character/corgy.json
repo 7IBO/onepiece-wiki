@@ -28,7 +28,10 @@
         ],
         "since": "manga-chapter:328"
       }
-    ]
+    ],
+    "gender": {
+      "value": "male"
+    }
   },
   "relations": [
     {

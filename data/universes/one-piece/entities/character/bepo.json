@@ -47,7 +47,10 @@
         ],
         "since": "manga-chapter:805"
       }
-    ]
+    ],
+    "gender": {
+      "value": "male"
+    }
   },
   "relations": [
     {

@@ -44,7 +44,10 @@
         ],
         "since": "manga-chapter:931"
       }
-    ]
+    ],
+    "gender": {
+      "value": "male"
+    }
   },
   "relations": [
     {

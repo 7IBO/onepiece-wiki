@@ -22,7 +22,10 @@
           "cook"
         ]
       }
-    ]
+    ],
+    "gender": {
+      "value": "female"
+    }
   },
   "relations": []
 }

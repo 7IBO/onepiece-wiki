@@ -9,6 +9,10 @@
     },
     "title_key": {
       "value_key": "anime-episode.418.title"
+    },
+    "released_at": {
+      "value": "2009-09-20",
+      "territory": "jp"
     }
   },
   "relations": [

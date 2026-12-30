@@ -9,6 +9,10 @@
     },
     "title_key": {
       "value_key": "anime-episode.274.title"
+    },
+    "released_at": {
+      "value": "2006-08-06",
+      "territory": "jp"
     }
   },
   "relations": [

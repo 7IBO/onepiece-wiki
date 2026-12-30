@@ -29,7 +29,10 @@
         ],
         "since": "manga-chapter:1040"
       }
-    ]
+    ],
+    "gender": {
+      "value": "male"
+    }
   },
   "relations": [
     {

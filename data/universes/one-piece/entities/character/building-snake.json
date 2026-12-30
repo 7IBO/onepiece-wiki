@@ -26,7 +26,10 @@
         ],
         "since": "manga-chapter:1025"
       }
-    ]
+    ],
+    "gender": {
+      "value": "male"
+    }
   },
   "relations": [
     {

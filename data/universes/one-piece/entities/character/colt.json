@@ -25,7 +25,10 @@
         ],
         "since": "anime-episode:426"
       }
-    ]
+    ],
+    "gender": {
+      "value": "male"
+    }
   },
   "relations": []
 }

@@ -40,7 +40,10 @@
         ],
         "since": "manga-chapter:600"
       }
-    ]
+    ],
+    "gender": {
+      "value": "male"
+    }
   },
   "relations": [
     {

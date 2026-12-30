@@ -23,7 +23,10 @@
         "value": 28,
         "source": "sbs:volume-115"
       }
-    ]
+    ],
+    "gender": {
+      "value": "female"
+    }
   },
   "relations": [
     {

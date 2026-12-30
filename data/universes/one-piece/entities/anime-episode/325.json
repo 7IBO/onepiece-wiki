@@ -9,6 +9,10 @@
     },
     "title_key": {
       "value_key": "anime-episode.325.title"
+    },
+    "released_at": {
+      "value": "2007-09-23",
+      "territory": "jp"
     }
   },
   "relations": [

@@ -9,6 +9,10 @@
     },
     "title_key": {
       "value_key": "anime-episode.861.title"
+    },
+    "released_at": {
+      "value": "2018-11-11",
+      "territory": "jp"
     }
   },
   "relations": [

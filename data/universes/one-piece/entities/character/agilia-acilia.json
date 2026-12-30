@@ -30,7 +30,10 @@
         ],
         "since": "manga-chapter:706"
       }
-    ]
+    ],
+    "gender": {
+      "value": "female"
+    }
   },
   "relations": [
     {

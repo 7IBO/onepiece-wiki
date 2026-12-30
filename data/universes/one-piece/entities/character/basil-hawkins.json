@@ -52,7 +52,10 @@
         ],
         "since": "manga-chapter:498"
       }
-    ]
+    ],
+    "gender": {
+      "value": "male"
+    }
   },
   "relations": [
     {

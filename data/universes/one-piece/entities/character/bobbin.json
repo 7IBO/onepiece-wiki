@@ -28,7 +28,10 @@
         "value": 105500000,
         "since": "manga-chapter:855"
       }
-    ]
+    ],
+    "gender": {
+      "value": "male"
+    }
   },
   "relations": [
     {

@@ -9,6 +9,10 @@
     },
     "title_key": {
       "value_key": "anime-episode.903.title"
+    },
+    "released_at": {
+      "value": "2019-09-22",
+      "territory": "jp"
     }
   },
   "relations": [

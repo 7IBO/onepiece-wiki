@@ -24,7 +24,10 @@
         ],
         "since": "manga-chapter:1035"
       }
-    ]
+    ],
+    "gender": {
+      "value": "male"
+    }
   },
   "relations": [
     {

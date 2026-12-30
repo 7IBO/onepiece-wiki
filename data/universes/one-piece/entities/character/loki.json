@@ -45,7 +45,10 @@
         "source": "manga-chapter:866",
         "since": "manga-chapter:866"
       }
-    ]
+    ],
+    "gender": {
+      "value": "male"
+    }
   },
   "relations": [
     {

@@ -25,7 +25,10 @@
         ],
         "since": "anime-episode:625"
       }
-    ]
+    ],
+    "gender": {
+      "value": "male"
+    }
   },
   "relations": [
     {

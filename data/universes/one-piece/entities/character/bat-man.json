@@ -22,7 +22,10 @@
         "value": "alive",
         "since": "manga-chapter:914"
       }
-    ]
+    ],
+    "gender": {
+      "value": "male"
+    }
   },
   "relations": [
     {

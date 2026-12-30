@@ -17,7 +17,10 @@
         "value": "alive",
         "since": "manga-chapter:954"
       }
-    ]
+    ],
+    "gender": {
+      "value": "male"
+    }
   },
   "relations": [
     {

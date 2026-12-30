@@ -16,7 +16,10 @@
       {
         "value": "dead"
       }
-    ]
+    ],
+    "gender": {
+      "value": "male"
+    }
   },
   "relations": [
     {

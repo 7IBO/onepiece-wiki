@@ -17,7 +17,10 @@
         "value": "alive",
         "since": "manga-chapter:956"
       }
-    ]
+    ],
+    "gender": {
+      "value": "male"
+    }
   },
   "relations": []
 }

@@ -24,6 +24,9 @@
     ],
     "birthday": {
       "value": "04-21"
+    },
+    "gender": {
+      "value": "male"
     }
   },
   "relations": []

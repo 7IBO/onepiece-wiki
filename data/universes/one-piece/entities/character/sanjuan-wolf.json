@@ -29,7 +29,10 @@
         "value_key": "character.sanjuan-wolf.epithet.colossal-battleship",
         "since": "manga-chapter:538"
       }
-    ]
+    ],
+    "gender": {
+      "value": "male"
+    }
   },
   "relations": [
     {

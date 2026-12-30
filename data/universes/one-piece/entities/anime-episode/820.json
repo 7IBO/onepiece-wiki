@@ -9,6 +9,10 @@
     },
     "title_key": {
       "value_key": "anime-episode.820.title"
+    },
+    "released_at": {
+      "value": "2018-01-07",
+      "territory": "jp"
     }
   },
   "relations": [

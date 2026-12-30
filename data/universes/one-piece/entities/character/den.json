@@ -43,7 +43,10 @@
         ],
         "since": "manga-chapter:616"
       }
-    ]
+    ],
+    "gender": {
+      "value": "male"
+    }
   },
   "relations": [
     {

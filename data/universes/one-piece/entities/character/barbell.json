@@ -24,7 +24,10 @@
         ],
         "since": "manga-chapter:1156"
       }
-    ]
+    ],
+    "gender": {
+      "value": "male"
+    }
   },
   "relations": [
     {

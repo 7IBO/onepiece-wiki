@@ -28,7 +28,10 @@
         "value": 34,
         "source": "sbs:volume-90"
       }
-    ]
+    ],
+    "gender": {
+      "value": "male"
+    }
   },
   "relations": [
     {

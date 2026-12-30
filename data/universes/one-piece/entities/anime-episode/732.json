@@ -9,6 +9,10 @@
     },
     "title_key": {
       "value_key": "anime-episode.732.title"
+    },
+    "released_at": {
+      "value": "2016-03-06",
+      "territory": "jp"
     }
   },
   "relations": [

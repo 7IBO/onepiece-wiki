@@ -42,7 +42,10 @@
         ],
         "since": "manga-chapter:584"
       }
-    ]
+    ],
+    "gender": {
+      "value": "male"
+    }
   },
   "relations": [
     {

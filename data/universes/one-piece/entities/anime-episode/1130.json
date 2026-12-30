@@ -9,6 +9,10 @@
     },
     "title_key": {
       "value_key": "anime-episode.1130.title"
+    },
+    "released_at": {
+      "value": "2025-05-25",
+      "territory": "jp"
     }
   },
   "relations": [

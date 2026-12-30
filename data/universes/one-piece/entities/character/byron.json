@@ -36,7 +36,10 @@
         ],
         "since": "manga-chapter:501"
       }
-    ]
+    ],
+    "gender": {
+      "value": "male"
+    }
   },
   "relations": [
     {

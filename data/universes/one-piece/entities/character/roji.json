@@ -21,7 +21,10 @@
         "value": "dead",
         "since": "manga-chapter:397"
       }
-    ]
+    ],
+    "gender": {
+      "value": "female"
+    }
   },
   "relations": []
 }

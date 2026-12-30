@@ -49,7 +49,10 @@
         ],
         "since": "manga-chapter:704"
       }
-    ]
+    ],
+    "gender": {
+      "value": "male"
+    }
   },
   "relations": [
     {

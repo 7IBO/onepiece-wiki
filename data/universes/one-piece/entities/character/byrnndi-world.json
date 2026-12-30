@@ -28,7 +28,10 @@
       {
         "value": 500000000
       }
-    ]
+    ],
+    "gender": {
+      "value": "male"
+    }
   },
   "relations": [
     {
