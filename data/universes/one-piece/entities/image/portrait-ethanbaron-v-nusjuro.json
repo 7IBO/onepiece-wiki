@@ -1,0 +1,44 @@
+{
+  "id": "image:portrait-ethanbaron-v-nusjuro",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-ethanbaron-v-nusjuro",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-ethanbaron-v-nusjuro-3587a7ab4430.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/e15a7bbc-1148-4157-b678-772b6f158cd5"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 640
+    },
+    "image_height": {
+      "value": 911
+    },
+    "image_hue": {
+      "value": 263
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:1086"
+    }
+  },
+  "relations": []
+}

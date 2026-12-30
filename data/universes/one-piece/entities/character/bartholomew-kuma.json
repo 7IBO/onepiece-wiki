@@ -77,6 +77,13 @@
         "until": "manga-chapter:1097",
         "loyalty_status": "former_member"
       }
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-bartholomew-kuma",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

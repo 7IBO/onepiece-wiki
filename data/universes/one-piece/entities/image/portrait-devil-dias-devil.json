@@ -1,0 +1,41 @@
+{
+  "id": "image:portrait-devil-dias-devil",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-devil-dias-devil",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-devil-dias-devil-283178e3652a.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/b37ae877-66fd-4c45-81c6-a4343b542f1c"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 230
+    },
+    "image_height": {
+      "value": 345
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:497"
+    }
+  },
+  "relations": []
+}

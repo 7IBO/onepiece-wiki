@@ -44,6 +44,13 @@
       "qualifiers": {
         "since": "manga-chapter:1058"
       }
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-richie",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

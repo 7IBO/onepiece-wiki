@@ -36,5 +36,13 @@
       "value": "XF"
     }
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-silvers-rayleigh",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
+    }
+  ]
 }

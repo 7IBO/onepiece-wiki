@@ -53,6 +53,13 @@
         "until": "manga-chapter:583",
         "loyalty_status": "former_member"
       }
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-sabo",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

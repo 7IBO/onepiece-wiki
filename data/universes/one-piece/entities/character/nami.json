@@ -58,6 +58,13 @@
         "role": "navigator",
         "since": "manga-chapter:95"
       }
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-nami",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

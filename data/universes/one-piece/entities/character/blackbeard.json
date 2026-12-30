@@ -93,6 +93,13 @@
       "qualifiers": {
         "since": "manga-chapter:1159"
       }
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-blackbeard",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

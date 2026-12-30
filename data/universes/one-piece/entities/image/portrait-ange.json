@@ -1,0 +1,41 @@
+{
+  "id": "image:portrait-ange",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-ange",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-ange-042e7b29f8d2.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/87f6f0bc-a9cf-4022-b053-af603ec7d39b"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 230
+    },
+    "image_height": {
+      "value": 345
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:1131"
+    }
+  },
+  "relations": []
+}

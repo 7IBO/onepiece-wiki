@@ -1,0 +1,41 @@
+{
+  "id": "image:portrait-noland",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-noland",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-noland-82c1903481dc.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/f397bdae-96d6-4d4d-9025-0475bc882f2c"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 622
+    },
+    "image_height": {
+      "value": 514
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:286"
+    }
+  },
+  "relations": []
+}

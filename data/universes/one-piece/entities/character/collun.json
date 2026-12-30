@@ -33,6 +33,13 @@
       "qualifiers": {
         "since": "manga-chapter:1076"
       }
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-collun",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

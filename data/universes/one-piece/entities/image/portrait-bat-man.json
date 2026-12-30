@@ -1,0 +1,41 @@
+{
+  "id": "image:portrait-bat-man",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-bat-man",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-bat-man-7adaa5e71235.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/bf9c3824-0934-4ee6-bd73-a3cd91c6ae7b"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 230
+    },
+    "image_height": {
+      "value": 345
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:914"
+    }
+  },
+  "relations": []
+}

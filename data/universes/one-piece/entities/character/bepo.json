@@ -49,5 +49,13 @@
       }
     ]
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-bepo",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
+    }
+  ]
 }

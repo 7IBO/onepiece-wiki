@@ -65,6 +65,13 @@
         "since": "manga-chapter:973",
         "role": "leader"
       }
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-denjiro",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

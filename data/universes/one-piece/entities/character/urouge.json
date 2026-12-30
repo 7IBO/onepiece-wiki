@@ -57,6 +57,13 @@
       "qualifiers": {
         "since": "manga-chapter:793"
       }
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-urouge",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

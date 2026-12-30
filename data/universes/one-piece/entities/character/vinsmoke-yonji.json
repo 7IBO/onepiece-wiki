@@ -58,6 +58,13 @@
       "qualifiers": {
         "since": "manga-chapter:826"
       }
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-vinsmoke-yonji",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

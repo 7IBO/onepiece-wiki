@@ -31,5 +31,13 @@
       "value": "X"
     }
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-ninjin",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
+    }
+  ]
 }

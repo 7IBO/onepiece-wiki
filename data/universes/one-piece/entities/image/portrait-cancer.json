@@ -1,0 +1,41 @@
+{
+  "id": "image:portrait-cancer",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-cancer",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-cancer-14db89a6d503.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/9359c4be-b8f5-4f46-8dc6-816f68ca94d3"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 509
+    },
+    "image_height": {
+      "value": 859
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:96"
+    }
+  },
+  "relations": []
+}

@@ -35,5 +35,13 @@
       "value": "X"
     }
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-clou-d-clover",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
+    }
+  ]
 }

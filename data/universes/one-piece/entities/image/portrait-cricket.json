@@ -1,0 +1,44 @@
+{
+  "id": "image:portrait-cricket",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-cricket",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-cricket-c85cc37dda8f.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/6d21a40d-ff05-4cf4-ab47-8971e6a9ea22"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 582
+    },
+    "image_height": {
+      "value": 632
+    },
+    "image_hue": {
+      "value": 242
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:227"
+    }
+  },
+  "relations": []
+}

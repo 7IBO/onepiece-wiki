@@ -61,6 +61,13 @@
         "until": "manga-chapter:764",
         "loyalty_status": "former_member"
       }
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-corazon",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

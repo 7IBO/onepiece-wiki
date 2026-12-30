@@ -30,6 +30,13 @@
     {
       "type": "resides-in",
       "target": "location:little-garden"
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-brontosaurus",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

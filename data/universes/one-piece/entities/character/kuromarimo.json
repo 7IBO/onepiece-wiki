@@ -39,6 +39,13 @@
         "since": "manga-chapter:136",
         "until": "manga-chapter:153"
       }
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-kuromarimo",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

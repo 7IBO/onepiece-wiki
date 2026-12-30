@@ -1,0 +1,44 @@
+{
+  "id": "image:portrait-cerberus",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-cerberus",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-cerberus-47f2c5c5a68b.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/9094ba64-f095-4286-9da1-100b6b13d23b"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 640
+    },
+    "image_height": {
+      "value": 445
+    },
+    "image_hue": {
+      "value": 253
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:1137"
+    }
+  },
+  "relations": []
+}

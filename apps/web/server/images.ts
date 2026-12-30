@@ -241,6 +241,41 @@ function siteOf(url: string | null): string | null {
   return url !== null && URL.canParse(url) ? new URL(url).hostname.replace(/^www\./, '') : null;
 }
 
+/** The chapters of the first volume: what anyone who opens the series sees first. */
+const FIRST_VOLUME: ProgressCursor = { manga: 8, anime: null };
+
+/**
+ * The home's image: the cover of the last volume the reader has read
+ * through, the first one's before that or without a position.
+ */
+export function homeImage(
+  cat: ValidatedCatalogue,
+  cursor: ProgressCursor,
+  locale: Locale,
+  nameOf: (n: number) => string,
+): ImageView | null {
+  if (!workImagesShown()) return null;
+  return lastCover(cat, cursorActive(cursor) ? cursor : FIRST_VOLUME, locale, nameOf)
+    ?? lastCover(cat, FIRST_VOLUME, locale, nameOf);
+}
+
+function lastCover(
+  cat: ValidatedCatalogue,
+  at: ProgressCursor,
+  locale: Locale,
+  nameOf: (n: number) => string,
+): ImageView | null {
+  let best: { readonly n: number; readonly view: ImageView; } | null = null;
+  for (const row of db.listEntitiesByType('volume')) {
+    const n = Number(row.slug);
+    if (Number.isNaN(n) || (best !== null && best.n > n)) continue;
+    const edges = db.listRelationsFrom(row.id);
+    const view = resolveEntityImage(row.id, edges, cat, at, null, locale, nameOf(n));
+    if (view !== null) best = { n, view };
+  }
+  return best?.view ?? null;
+}
+
 /** Read over the whole base, and never counted: a number would tell how much is still to come. */
 export function buildImageCredits(): readonly ImageCreditView[] {
   if (!workImagesShown()) return [];

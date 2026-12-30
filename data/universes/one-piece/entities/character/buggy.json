@@ -84,6 +84,13 @@
       "qualifiers": {
         "since": "manga-chapter:1056"
       }
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-buggy",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

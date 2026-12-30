@@ -1,0 +1,41 @@
+{
+  "id": "image:portrait-vegapunk",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-vegapunk",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-vegapunk-109840e625e8.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/31028c2a-99c5-4514-91a4-4e8c27f8885a"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 451
+    },
+    "image_height": {
+      "value": 1019
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:1066"
+    }
+  },
+  "relations": []
+}

@@ -17,5 +17,13 @@
       }
     ]
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-bushon",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
+    }
+  ]
 }

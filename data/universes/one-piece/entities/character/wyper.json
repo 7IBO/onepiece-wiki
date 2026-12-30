@@ -44,6 +44,13 @@
       "qualifiers": {
         "since": "manga-chapter:648"
       }
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-wyper",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

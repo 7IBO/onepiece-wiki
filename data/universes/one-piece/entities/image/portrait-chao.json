@@ -1,0 +1,44 @@
+{
+  "id": "image:portrait-chao",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-chao",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-chao-3324b776eaf7.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/b8c6cf75-eb1e-441c-a197-93b5d24da395"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 554
+    },
+    "image_height": {
+      "value": 694
+    },
+    "image_hue": {
+      "value": 215
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:738"
+    }
+  },
+  "relations": []
+}

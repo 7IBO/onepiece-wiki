@@ -38,6 +38,13 @@
       "qualifiers": {
         "since": "manga-chapter:897"
       }
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-charlotte-panna",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

@@ -1,0 +1,44 @@
+{
+  "id": "image:portrait-nefertari-vivi",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-nefertari-vivi",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-nefertari-vivi-4167bd6c631b.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/d1055a39-3785-4658-aa07-4c7837089f9c"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 438
+    },
+    "image_height": {
+      "value": 1200
+    },
+    "image_hue": {
+      "value": 84
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:823"
+    }
+  },
+  "relations": []
+}

@@ -1,0 +1,44 @@
+{
+  "id": "image:portrait-catacombo",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-catacombo",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-catacombo-fd36ace8af7e.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/8914faea-71f0-4ba3-9d63-da827e7295bf"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 640
+    },
+    "image_height": {
+      "value": 717
+    },
+    "image_hue": {
+      "value": 189
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:602"
+    }
+  },
+  "relations": []
+}

@@ -1,0 +1,41 @@
+{
+  "id": "image:portrait-charlotte-dosmarche",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-charlotte-dosmarche",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-charlotte-dosmarche-bbdbc73572e2.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/e89df7e9-e692-4973-a6d1-6c50909adc48"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 640
+    },
+    "image_height": {
+      "value": 472
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:861"
+    }
+  },
+  "relations": []
+}

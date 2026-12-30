@@ -30,6 +30,13 @@
     {
       "type": "resides-in",
       "target": "location:hachinosu"
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-barbell",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

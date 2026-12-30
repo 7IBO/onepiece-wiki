@@ -1,0 +1,41 @@
+{
+  "id": "image:portrait-bazeko",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-bazeko",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-bazeko-4735d5679e0a.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/4683c5ef-43bf-46d9-8c16-9516329fdd95"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 294
+    },
+    "image_height": {
+      "value": 360
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:668"
+    }
+  },
+  "relations": []
+}

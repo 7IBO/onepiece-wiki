@@ -1,0 +1,41 @@
+{
+  "id": "image:portrait-scopper-gaban",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-scopper-gaban",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-scopper-gaban-4983728907ed.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/a37bd26b-3946-44b5-8e8a-31100ab1f06e"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 640
+    },
+    "image_height": {
+      "value": 543
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:1139"
+    }
+  },
+  "relations": []
+}

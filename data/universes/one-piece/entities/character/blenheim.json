@@ -37,6 +37,13 @@
       "qualifiers": {
         "since": "manga-chapter:573"
       }
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-blenheim",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

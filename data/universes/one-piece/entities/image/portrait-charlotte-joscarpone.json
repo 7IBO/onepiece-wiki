@@ -1,0 +1,41 @@
+{
+  "id": "image:portrait-charlotte-joscarpone",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-charlotte-joscarpone",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-charlotte-joscarpone-0259e5a9581d.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/91595dc9-88ab-4a6a-b3d8-b7190beebe5a"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 402
+    },
+    "image_height": {
+      "value": 768
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:845"
+    }
+  },
+  "relations": []
+}

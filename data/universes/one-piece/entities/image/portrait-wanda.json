@@ -1,0 +1,44 @@
+{
+  "id": "image:portrait-wanda",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-wanda",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-wanda-ff1203ad08d1.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/93931709-fa03-4650-9971-e3e5117ba042"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 373
+    },
+    "image_height": {
+      "value": 720
+    },
+    "image_hue": {
+      "value": 79
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:806"
+    }
+  },
+  "relations": []
+}

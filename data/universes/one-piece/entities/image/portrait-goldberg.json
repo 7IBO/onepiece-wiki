@@ -1,0 +1,41 @@
+{
+  "id": "image:portrait-goldberg",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-goldberg",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-goldberg-8b6cc76dda41.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/b0bd9575-bc06-4f4f-a6ac-5a1fb79a0dbb"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 640
+    },
+    "image_height": {
+      "value": 821
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:899"
+    }
+  },
+  "relations": []
+}

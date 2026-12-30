@@ -83,6 +83,13 @@
       "qualifiers": {
         "since": "manga-chapter:974"
       }
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-kanjuro",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

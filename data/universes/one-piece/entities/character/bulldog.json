@@ -23,6 +23,13 @@
     {
       "type": "resides-in",
       "target": "location:sorbet-kingdom"
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-bulldog",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

@@ -1,0 +1,44 @@
+{
+  "id": "image:portrait-vinsmoke-reiju",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-vinsmoke-reiju",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-vinsmoke-reiju-5ef7b96bffb1.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/76c7ee43-c1fa-45bc-81ef-2c74a25d627f"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 503
+    },
+    "image_height": {
+      "value": 1200
+    },
+    "image_hue": {
+      "value": 284
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:826"
+    }
+  },
+  "relations": []
+}

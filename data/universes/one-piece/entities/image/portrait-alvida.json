@@ -1,0 +1,44 @@
+{
+  "id": "image:portrait-alvida",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-alvida",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-alvida-5b14fba8b719.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/81fdf107-6ed9-49e3-99f7-17c42a375496"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 640
+    },
+    "image_height": {
+      "value": 1110
+    },
+    "image_hue": {
+      "value": 171
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:98"
+    }
+  },
+  "relations": []
+}

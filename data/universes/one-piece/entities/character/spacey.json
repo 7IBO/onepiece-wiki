@@ -22,5 +22,13 @@
       "value": "03-21"
     }
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-spacey",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
+    }
+  ]
 }

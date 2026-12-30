@@ -1,0 +1,44 @@
+{
+  "id": "image:portrait-pica",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-pica",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-pica-b6c448f5579c.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/87169f2c-bcb5-486d-8ea8-602515c8f8d3"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 640
+    },
+    "image_height": {
+      "value": 689
+    },
+    "image_hue": {
+      "value": 260
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:722"
+    }
+  },
+  "relations": []
+}

@@ -1,0 +1,44 @@
+{
+  "id": "image:portrait-charlotte-daifuku",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-charlotte-daifuku",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-charlotte-daifuku-8333d80aa01a.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/32e94b89-e473-4117-8f91-41f3716cdde8"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 640
+    },
+    "image_height": {
+      "value": 804
+    },
+    "image_hue": {
+      "value": 260
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:861"
+    }
+  },
+  "relations": []
+}

@@ -63,6 +63,13 @@
         "role": "sniper",
         "since": "manga-chapter:41"
       }
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-usopp",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

@@ -38,6 +38,13 @@
       "qualifiers": {
         "since": "manga-chapter:70"
       }
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-nojiko",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

@@ -41,6 +41,13 @@
       "qualifiers": {
         "since": "sbs:volume-86"
       }
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-charlotte-mascarpone",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

@@ -1,0 +1,41 @@
+{
+  "id": "image:portrait-charlotte-nusstorte",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-charlotte-nusstorte",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-charlotte-nusstorte-84199fe932a1.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/d92f09fe-102e-4c7c-9892-c807976b7eb5"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 628
+    },
+    "image_height": {
+      "value": 1077
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:854"
+    }
+  },
+  "relations": []
+}

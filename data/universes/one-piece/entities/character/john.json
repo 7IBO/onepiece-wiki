@@ -43,6 +43,13 @@
         "since": "manga-chapter:455",
         "until": "manga-chapter:483"
       }
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-john",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

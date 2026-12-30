@@ -1,0 +1,44 @@
+{
+  "id": "image:portrait-gatz",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-gatz",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-gatz-b16f6fa5b316.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/32847efc-c777-4326-bebc-97bd2ce69857"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 640
+    },
+    "image_height": {
+      "value": 494
+    },
+    "image_hue": {
+      "value": 81
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:709"
+    }
+  },
+  "relations": []
+}

@@ -39,6 +39,13 @@
         "since": "manga-chapter:377",
         "until": "manga-chapter:384"
       }
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-kashii",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

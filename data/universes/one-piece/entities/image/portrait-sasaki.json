@@ -1,0 +1,41 @@
+{
+  "id": "image:portrait-sasaki",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-sasaki",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-sasaki-a4973c8fc661.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/7e7b0234-81f2-4cc4-9b0c-988d75b4c9b6"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 565
+    },
+    "image_height": {
+      "value": 740
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:978"
+    }
+  },
+  "relations": []
+}

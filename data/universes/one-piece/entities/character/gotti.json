@@ -44,6 +44,13 @@
       "qualifiers": {
         "since": "manga-chapter:825"
       }
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-gotti",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

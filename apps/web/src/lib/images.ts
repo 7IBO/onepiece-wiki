@@ -5,7 +5,7 @@
  * over the default: `off` in Vercel and a redeploy take them all down
  * without a line of code.
  */
-const DEFAULT = 'off';
+const DEFAULT = 'on';
 
 export function workImagesShown(): boolean {
   return (process.env['WORK_IMAGES'] ?? DEFAULT) === 'on';

@@ -1,0 +1,41 @@
+{
+  "id": "image:portrait-mrs-chicken",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-mrs-chicken",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-mrs-chicken-a50f0c3a6bed.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/c45c2f10-6266-4f51-9657-434f36f70dd8"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 435
+    },
+    "image_height": {
+      "value": 543
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:1"
+    }
+  },
+  "relations": []
+}

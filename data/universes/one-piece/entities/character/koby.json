@@ -57,6 +57,13 @@
       "qualifiers": {
         "since": "manga-chapter:956"
       }
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-koby",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

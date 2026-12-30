@@ -1,0 +1,41 @@
+{
+  "id": "image:portrait-spacey",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-spacey",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-spacey-9869d761f0b9.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-manga"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/f24439e0-40cb-429d-86b9-aef5f691e045"
+    },
+    "source_origin": {
+      "value": "manga_panel"
+    },
+    "image_width": {
+      "value": 240
+    },
+    "image_height": {
+      "value": 377
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:436"
+    }
+  },
+  "relations": []
+}

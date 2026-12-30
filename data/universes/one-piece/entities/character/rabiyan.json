@@ -26,6 +26,13 @@
       "qualifiers": {
         "since": "manga-chapter:851"
       }
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-rabiyan",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

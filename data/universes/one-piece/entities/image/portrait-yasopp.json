@@ -1,0 +1,44 @@
+{
+  "id": "image:portrait-yasopp",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-yasopp",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-yasopp-5112aea44118.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/e01d7393-487a-44a1-be7c-568ab72ed34c"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 640
+    },
+    "image_height": {
+      "value": 892
+    },
+    "image_hue": {
+      "value": 72
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:1054"
+    }
+  },
+  "relations": []
+}

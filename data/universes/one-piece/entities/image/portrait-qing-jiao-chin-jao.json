@@ -1,0 +1,44 @@
+{
+  "id": "image:portrait-qing-jiao-chin-jao",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-qing-jiao-chin-jao",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-qing-jiao-chin-jao-27852695eb65.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/71e0beaa-8e2c-4424-82e0-24eca02226df"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 640
+    },
+    "image_height": {
+      "value": 516
+    },
+    "image_hue": {
+      "value": 239
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:704"
+    }
+  },
+  "relations": []
+}

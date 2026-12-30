@@ -74,6 +74,13 @@
         "since": "manga-chapter:456",
         "until": "manga-chapter:1053"
       }
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-kaidou",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

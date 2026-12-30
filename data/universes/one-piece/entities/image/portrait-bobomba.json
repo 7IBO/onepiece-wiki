@@ -1,0 +1,44 @@
+{
+  "id": "image:portrait-bobomba",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-bobomba",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-bobomba-21a1fb14abc4.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/9199318b-c0c9-443f-a1ff-08f87317e2f9"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 150
+    },
+    "image_height": {
+      "value": 323
+    },
+    "image_hue": {
+      "value": 99
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:711"
+    }
+  },
+  "relations": []
+}

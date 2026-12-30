@@ -27,6 +27,13 @@
         "since": "manga-chapter:994",
         "until": "manga-chapter:1017"
       }
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-hamlet",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

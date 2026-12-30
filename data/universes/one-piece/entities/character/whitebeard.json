@@ -69,6 +69,13 @@
         "until": "manga-chapter:576",
         "departure_reason": "deceased"
       }
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-whitebeard",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

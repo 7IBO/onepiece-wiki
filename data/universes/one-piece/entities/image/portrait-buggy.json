@@ -1,0 +1,44 @@
+{
+  "id": "image:portrait-buggy",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-buggy",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-buggy-f365a18a2819.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/b27faad0-1f98-4493-b420-45ff98a151a5"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 640
+    },
+    "image_height": {
+      "value": 360
+    },
+    "image_hue": {
+      "value": 17
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:1058"
+    }
+  },
+  "relations": []
+}

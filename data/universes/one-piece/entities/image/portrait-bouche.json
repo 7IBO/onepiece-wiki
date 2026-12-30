@@ -1,0 +1,44 @@
+{
+  "id": "image:portrait-bouche",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-bouche",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-bouche-60f513d8d781.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/8984e324-109e-4a83-9dce-05406efe4aaf"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 640
+    },
+    "image_height": {
+      "value": 640
+    },
+    "image_hue": {
+      "value": 317
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:880"
+    }
+  },
+  "relations": []
+}

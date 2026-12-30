@@ -60,6 +60,13 @@
       "qualifiers": {
         "since": "manga-chapter:867"
       }
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-carmel",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

@@ -30,6 +30,13 @@
     {
       "type": "ate-fruit",
       "target": "devil-fruit:smile"
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-chochin-man",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

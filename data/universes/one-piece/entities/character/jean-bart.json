@@ -21,5 +21,13 @@
       "value": "04-06"
     }
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-jean-bart",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
+    }
+  ]
 }

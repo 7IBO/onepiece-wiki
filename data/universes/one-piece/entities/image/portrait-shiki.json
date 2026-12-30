@@ -1,0 +1,44 @@
+{
+  "id": "image:portrait-shiki",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-shiki",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-shiki-8d91bce0d89f.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/f2282bdf-c445-4cb0-a633-92e2ad898d4b"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 225
+    },
+    "image_height": {
+      "value": 350
+    },
+    "image_hue": {
+      "value": 82
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:957"
+    }
+  },
+  "relations": []
+}

@@ -1,0 +1,44 @@
+{
+  "id": "image:portrait-gyaro",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-gyaro",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-gyaro-d7fe2b5cb126.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/8d2c4fa6-873f-43cc-8c92-8d501f75d8c5"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 230
+    },
+    "image_height": {
+      "value": 360
+    },
+    "image_hue": {
+      "value": 249
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:197"
+    }
+  },
+  "relations": []
+}

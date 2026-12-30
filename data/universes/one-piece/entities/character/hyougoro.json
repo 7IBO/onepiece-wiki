@@ -50,6 +50,13 @@
       "qualifiers": {
         "since": "manga-chapter:1117"
       }
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-hyougoro",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

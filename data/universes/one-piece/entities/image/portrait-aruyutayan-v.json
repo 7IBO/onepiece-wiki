@@ -1,0 +1,44 @@
+{
+  "id": "image:portrait-aruyutayan-v",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-aruyutayan-v",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-aruyutayan-v-83b174fb9428.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/64fd5c16-5fe6-484b-9072-8ef69f84069e"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 580
+    },
+    "image_height": {
+      "value": 575
+    },
+    "image_hue": {
+      "value": 68
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:292"
+    }
+  },
+  "relations": []
+}

@@ -1,0 +1,44 @@
+{
+  "id": "image:portrait-charlotte-mash",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-charlotte-mash",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-charlotte-mash-9afb7f0df274.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/2785a19a-d31d-4a1a-93c0-b69f9937b70d"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 319
+    },
+    "image_height": {
+      "value": 531
+    },
+    "image_hue": {
+      "value": 56
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:865"
+    }
+  },
+  "relations": []
+}

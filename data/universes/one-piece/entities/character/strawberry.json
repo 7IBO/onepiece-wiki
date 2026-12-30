@@ -29,6 +29,13 @@
       "qualifiers": {
         "since": "manga-chapter:440"
       }
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-strawberry",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

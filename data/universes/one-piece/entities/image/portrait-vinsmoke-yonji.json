@@ -1,0 +1,41 @@
+{
+  "id": "image:portrait-vinsmoke-yonji",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-vinsmoke-yonji",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-vinsmoke-yonji-703f07503442.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/2136a8b2-26b9-4ebf-946c-a21e8b0a717e"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 637
+    },
+    "image_height": {
+      "value": 1200
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:826"
+    }
+  },
+  "relations": []
+}

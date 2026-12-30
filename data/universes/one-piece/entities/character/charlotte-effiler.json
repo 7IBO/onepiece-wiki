@@ -46,6 +46,13 @@
       "qualifiers": {
         "since": "manga-chapter:864"
       }
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-charlotte-effiler",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

@@ -25,5 +25,13 @@
       }
     ]
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-yatappe",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
+    }
+  ]
 }

@@ -67,6 +67,13 @@
       "qualifiers": {
         "since": "manga-chapter:935"
       }
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-kurozumi-orochi",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

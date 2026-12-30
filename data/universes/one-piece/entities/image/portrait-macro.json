@@ -1,0 +1,44 @@
+{
+  "id": "image:portrait-macro",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-macro",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-macro-ff2c1a64415c.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/79693c60-f86e-4b2f-832c-676e1c0e7463"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 230
+    },
+    "image_height": {
+      "value": 360
+    },
+    "image_hue": {
+      "value": 245
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:197"
+    }
+  },
+  "relations": []
+}

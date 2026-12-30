@@ -48,6 +48,13 @@
       "qualifiers": {
         "since": "manga-chapter:921"
       }
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-charlotte-galette",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

@@ -18,5 +18,13 @@
       }
     ]
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-aruyutayan-v",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
+    }
+  ]
 }

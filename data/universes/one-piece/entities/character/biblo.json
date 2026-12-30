@@ -30,6 +30,13 @@
       "qualifiers": {
         "since": "manga-chapter:1135"
       }
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-biblo",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

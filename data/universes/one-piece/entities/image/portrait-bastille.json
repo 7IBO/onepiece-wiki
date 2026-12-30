@@ -1,0 +1,41 @@
+{
+  "id": "image:portrait-bastille",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-bastille",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-bastille-d595c9e64873.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/84e88c32-9ffc-4afa-be90-bca4b95b304b"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 495
+    },
+    "image_height": {
+      "value": 811
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:553"
+    }
+  },
+  "relations": []
+}

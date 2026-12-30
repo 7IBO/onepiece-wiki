@@ -51,6 +51,13 @@
       "qualifiers": {
         "since": "manga-chapter:718"
       }
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-giolla",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

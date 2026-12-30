@@ -38,6 +38,13 @@
       "qualifiers": {
         "since": "manga-chapter:930"
       }
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-charlotte-compo",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

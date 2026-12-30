@@ -42,6 +42,13 @@
       "qualifiers": {
         "since": "manga-chapter:685"
       }
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-monet",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

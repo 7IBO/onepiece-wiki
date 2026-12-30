@@ -22,5 +22,13 @@
       "value": "08-26"
     }
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-gatz",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
+    }
+  ]
 }

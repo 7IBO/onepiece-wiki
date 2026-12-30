@@ -1,0 +1,44 @@
+{
+  "id": "image:portrait-absalom",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-absalom",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-absalom-672f8753df2d.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/ada421a0-d9ed-4882-8ab3-86d273dc8980"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 640
+    },
+    "image_height": {
+      "value": 750
+    },
+    "image_hue": {
+      "value": 323
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:470"
+    }
+  },
+  "relations": []
+}

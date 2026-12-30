@@ -22,5 +22,13 @@
       "value": "02-08"
     }
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-gonbe",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
+    }
+  ]
 }

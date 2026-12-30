@@ -29,6 +29,13 @@
       "qualifiers": {
         "since": "manga-chapter:606"
       }
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-ankoro",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

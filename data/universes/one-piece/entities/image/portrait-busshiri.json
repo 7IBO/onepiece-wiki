@@ -1,0 +1,41 @@
+{
+  "id": "image:portrait-busshiri",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-busshiri",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-busshiri-19e78a3793a5.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/26b71d13-45c2-48eb-b636-cf5abdc90dca"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 303
+    },
+    "image_height": {
+      "value": 285
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:391"
+    }
+  },
+  "relations": []
+}

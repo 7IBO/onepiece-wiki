@@ -1,0 +1,44 @@
+{
+  "id": "image:portrait-igaram",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-igaram",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-igaram-f92ecdbfbe7d.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/07594491-d3e8-495f-9cbf-c19811c07e4e"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 640
+    },
+    "image_height": {
+      "value": 670
+    },
+    "image_hue": {
+      "value": 147
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:110"
+    }
+  },
+  "relations": []
+}

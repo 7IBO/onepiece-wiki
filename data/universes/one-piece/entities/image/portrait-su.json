@@ -1,0 +1,41 @@
+{
+  "id": "image:portrait-su",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-su",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-su-491e88711456.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/11fbd2f8-c63d-4910-af58-f4d88deab77f"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 404
+    },
+    "image_height": {
+      "value": 480
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:239"
+    }
+  },
+  "relations": []
+}

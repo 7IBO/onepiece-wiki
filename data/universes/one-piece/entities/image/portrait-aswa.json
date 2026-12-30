@@ -1,0 +1,44 @@
+{
+  "id": "image:portrait-aswa",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-aswa",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-aswa-064be083a32c.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/c623593d-2f60-4051-bb09-bfc5367112c1"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 207
+    },
+    "image_height": {
+      "value": 310
+    },
+    "image_hue": {
+      "value": 82
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:163"
+    }
+  },
+  "relations": []
+}

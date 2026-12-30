@@ -38,6 +38,13 @@
       "qualifiers": {
         "since": "manga-chapter:212"
       }
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-jango",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

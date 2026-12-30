@@ -72,6 +72,13 @@
       "qualifiers": {
         "since": "manga-chapter:1078"
       }
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-caesar-clown",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

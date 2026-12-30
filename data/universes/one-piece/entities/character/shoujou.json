@@ -51,6 +51,13 @@
       "qualifiers": {
         "since": "manga-chapter:227"
       }
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-shoujou",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

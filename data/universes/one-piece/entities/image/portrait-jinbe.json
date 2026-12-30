@@ -1,0 +1,44 @@
+{
+  "id": "image:portrait-jinbe",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-jinbe",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-jinbe-3b9fe5eab907.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/569599c1-91f6-4512-9521-7680efaa6c1c"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 640
+    },
+    "image_height": {
+      "value": 816
+    },
+    "image_hue": {
+      "value": 37
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:830"
+    }
+  },
+  "relations": []
+}

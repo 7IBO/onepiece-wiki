@@ -1,0 +1,41 @@
+{
+  "id": "image:portrait-donquixote-doflamingo",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-donquixote-doflamingo",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-donquixote-doflamingo-8505a9a83139.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/76328c3f-7cb8-4ecf-9682-6b16e9c43535"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 640
+    },
+    "image_height": {
+      "value": 743
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:303"
+    }
+  },
+  "relations": []
+}

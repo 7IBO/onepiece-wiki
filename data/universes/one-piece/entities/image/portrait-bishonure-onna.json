@@ -1,0 +1,44 @@
+{
+  "id": "image:portrait-bishonure-onna",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-bishonure-onna",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-bishonure-onna-d7ed08242875.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/52716892-bed8-473f-b9b4-1e72dcaab5a8"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 502
+    },
+    "image_height": {
+      "value": 933
+    },
+    "image_hue": {
+      "value": 8
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:998"
+    }
+  },
+  "relations": []
+}

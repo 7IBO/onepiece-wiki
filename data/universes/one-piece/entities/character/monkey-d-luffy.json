@@ -83,20 +83,6 @@
       }
     },
     {
-      "type": "depicted-by",
-      "target": "image:luffy-primary-portrait",
-      "qualifiers": {
-        "role": "primary_portrait"
-      }
-    },
-    {
-      "type": "depicted-by",
-      "target": "image:straw-hats-group",
-      "qualifiers": {
-        "role": "group_photo"
-      }
-    },
-    {
       "type": "member-of",
       "target": "organization:four-emperors",
       "qualifiers": {
@@ -110,6 +96,13 @@
         "since": "manga-chapter:582",
         "until": "manga-chapter:582",
         "loyalty_status": "former_member"
+      }
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-monkey-d-luffy",
+      "qualifiers": {
+        "role": "primary_portrait"
       }
     }
   ]

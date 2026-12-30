@@ -1,0 +1,44 @@
+{
+  "id": "image:portrait-charlotte-nougat",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-charlotte-nougat",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-charlotte-nougat-ec887fd0b127.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/2e0e5469-2a1f-4d59-9544-91797040b746"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 640
+    },
+    "image_height": {
+      "value": 551
+    },
+    "image_hue": {
+      "value": 278
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:894"
+    }
+  },
+  "relations": []
+}

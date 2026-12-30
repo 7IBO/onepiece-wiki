@@ -1,0 +1,44 @@
+{
+  "id": "image:portrait-laffitte",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-laffitte",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-laffitte-fff8a807f3de.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/f0d4dce9-8abc-4152-82b4-e1a90ec4782c"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 541
+    },
+    "image_height": {
+      "value": 1200
+    },
+    "image_hue": {
+      "value": 243
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:234"
+    }
+  },
+  "relations": []
+}

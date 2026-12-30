@@ -1,0 +1,44 @@
+{
+  "id": "image:portrait-buckingham-stussy",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-buckingham-stussy",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-buckingham-stussy-69a238ae84e2.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/d4723be7-0e50-4238-8b47-33592eed1765"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 640
+    },
+    "image_height": {
+      "value": 686
+    },
+    "image_hue": {
+      "value": 229
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:802"
+    }
+  },
+  "relations": []
+}

@@ -1,0 +1,44 @@
+{
+  "id": "image:portrait-raizo",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-raizo",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-raizo-b7a23d4754fe.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/10775d58-2f99-4f05-be95-c67156c9f1c8"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 640
+    },
+    "image_height": {
+      "value": 780
+    },
+    "image_hue": {
+      "value": 261
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:817"
+    }
+  },
+  "relations": []
+}

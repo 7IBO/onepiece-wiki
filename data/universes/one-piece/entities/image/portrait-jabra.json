@@ -1,0 +1,41 @@
+{
+  "id": "image:portrait-jabra",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-jabra",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-jabra-56bbe38e3ab2.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/1e6f1688-4c5a-46b5-bc31-781659a8c96b"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 584
+    },
+    "image_height": {
+      "value": 742
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:1100"
+    }
+  },
+  "relations": []
+}

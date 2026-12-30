@@ -1,0 +1,44 @@
+{
+  "id": "image:portrait-eustass-kid",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-eustass-kid",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-eustass-kid-97083ec3dafc.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/38e2ed23-1c1d-4e49-a0ed-04ffa9cb57c2"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 640
+    },
+    "image_height": {
+      "value": 761
+    },
+    "image_hue": {
+      "value": 19
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:812"
+    }
+  },
+  "relations": []
+}

@@ -1,0 +1,44 @@
+{
+  "id": "image:portrait-marguerite",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-marguerite",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-marguerite-dff6433b1eb9.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/484a7c13-b96d-4875-9cdd-cb7a8d0e6af0"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 578
+    },
+    "image_height": {
+      "value": 924
+    },
+    "image_hue": {
+      "value": 154
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:514"
+    }
+  },
+  "relations": []
+}

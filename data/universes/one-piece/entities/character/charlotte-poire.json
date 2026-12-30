@@ -41,6 +41,13 @@
       "qualifiers": {
         "since": "manga-chapter:860"
       }
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-charlotte-poire",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

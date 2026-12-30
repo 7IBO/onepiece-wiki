@@ -1,0 +1,44 @@
+{
+  "id": "image:portrait-kureha",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-kureha",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-kureha-1d5f85a50e5c.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/0a208575-8d32-4556-a1d6-467d13f7febb"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 597
+    },
+    "image_height": {
+      "value": 1200
+    },
+    "image_hue": {
+      "value": 281
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:134"
+    }
+  },
+  "relations": []
+}

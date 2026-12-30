@@ -38,6 +38,13 @@
     {
       "type": "ate-fruit",
       "target": "devil-fruit:mushi-mushi-no-mi-model-suzumebachi"
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-bian",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

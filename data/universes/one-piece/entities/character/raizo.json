@@ -58,6 +58,13 @@
       "qualifiers": {
         "since": "manga-chapter:939"
       }
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-raizo",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

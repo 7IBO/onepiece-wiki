@@ -41,6 +41,13 @@
       "qualifiers": {
         "since": "manga-chapter:865"
       }
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-charlotte-mash",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

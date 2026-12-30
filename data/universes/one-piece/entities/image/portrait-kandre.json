@@ -1,0 +1,41 @@
+{
+  "id": "image:portrait-kandre",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-kandre",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-kandre-8f68e3e3a91e.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-manga"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/e1ac83dd-21b9-4f6e-8f4c-b6c8be8f88a8"
+    },
+    "source_origin": {
+      "value": "manga_panel"
+    },
+    "image_width": {
+      "value": 322
+    },
+    "image_height": {
+      "value": 480
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:557"
+    }
+  },
+  "relations": []
+}

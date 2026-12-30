@@ -49,6 +49,13 @@
     {
       "type": "ate-fruit",
       "target": "devil-fruit:guru-guru-no-mi"
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-buffalo",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

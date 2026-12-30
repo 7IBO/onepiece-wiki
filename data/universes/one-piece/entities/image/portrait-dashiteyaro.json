@@ -1,0 +1,44 @@
+{
+  "id": "image:portrait-dashiteyaro",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-dashiteyaro",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-dashiteyaro-cc7fd3ffc952.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/aa2a5223-26bb-4f9d-be16-075d2682f954"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 640
+    },
+    "image_height": {
+      "value": 787
+    },
+    "image_hue": {
+      "value": 248
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:951"
+    }
+  },
+  "relations": []
+}

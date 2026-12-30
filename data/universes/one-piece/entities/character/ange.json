@@ -26,6 +26,13 @@
       "qualifiers": {
         "since": "manga-chapter:1131"
       }
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-ange",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

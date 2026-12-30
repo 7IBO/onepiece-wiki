@@ -1,0 +1,44 @@
+{
+  "id": "image:portrait-figarland-shamrock",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-figarland-shamrock",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-figarland-shamrock-4db43f5e4dd3.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/c5cd29c1-fad0-4fd7-a32f-1dfddf86f23a"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 640
+    },
+    "image_height": {
+      "value": 839
+    },
+    "image_hue": {
+      "value": 238
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:1137"
+    }
+  },
+  "relations": []
+}

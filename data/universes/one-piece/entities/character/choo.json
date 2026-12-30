@@ -50,5 +50,13 @@
       }
     ]
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-choo",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
+    }
+  ]
 }

@@ -1,0 +1,41 @@
+{
+  "id": "image:portrait-aggie-68",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-aggie-68",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-aggie-68-465071278622.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/718693b4-9242-4ff4-a8ae-7bef95b67125"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 628
+    },
+    "image_height": {
+      "value": 748
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:552"
+    }
+  },
+  "relations": []
+}

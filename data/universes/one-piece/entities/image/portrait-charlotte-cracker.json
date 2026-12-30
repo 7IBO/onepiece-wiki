@@ -1,0 +1,41 @@
+{
+  "id": "image:portrait-charlotte-cracker",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-charlotte-cracker",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-charlotte-cracker-fa03f9ea582d.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/86e1c42f-cf96-45d3-82fe-f1b0231adeee"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 640
+    },
+    "image_height": {
+      "value": 1073
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:842"
+    }
+  },
+  "relations": []
+}

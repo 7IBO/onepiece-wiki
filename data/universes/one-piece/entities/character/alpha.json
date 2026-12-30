@@ -26,6 +26,13 @@
       "qualifiers": {
         "since": "manga-chapter:1100"
       }
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-alpha",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

@@ -39,5 +39,13 @@
       }
     ]
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-chess",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
+    }
+  ]
 }

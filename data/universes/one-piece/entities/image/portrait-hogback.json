@@ -1,0 +1,44 @@
+{
+  "id": "image:portrait-hogback",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-hogback",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-hogback-e7f8a4774a8f.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/2dfba383-0b37-4748-b3df-d7c6b1488c59"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 640
+    },
+    "image_height": {
+      "value": 614
+    },
+    "image_hue": {
+      "value": 273
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:446"
+    }
+  },
+  "relations": []
+}

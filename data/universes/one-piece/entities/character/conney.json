@@ -41,6 +41,13 @@
     {
       "type": "resides-in",
       "target": "location:sorbet-kingdom"
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-conney",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

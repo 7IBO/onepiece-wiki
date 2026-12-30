@@ -41,6 +41,13 @@
       "qualifiers": {
         "since": "manga-chapter:836"
       }
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-kingbaum",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

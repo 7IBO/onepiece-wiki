@@ -43,6 +43,13 @@
       "qualifiers": {
         "since": "manga-chapter:568"
       }
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-dadan",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

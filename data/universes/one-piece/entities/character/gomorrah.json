@@ -29,6 +29,13 @@
       "qualifiers": {
         "since": "manga-chapter:383"
       }
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-gomorrah",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

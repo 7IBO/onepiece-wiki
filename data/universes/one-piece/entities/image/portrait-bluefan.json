@@ -1,0 +1,44 @@
+{
+  "id": "image:portrait-bluefan",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-bluefan",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-bluefan-abdb252156b7.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/4f53dcb0-7bde-4a10-8e96-b4d155997b8e"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 280
+    },
+    "image_height": {
+      "value": 405
+    },
+    "image_hue": {
+      "value": 31
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:516"
+    }
+  },
+  "relations": []
+}

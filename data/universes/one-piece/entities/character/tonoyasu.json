@@ -67,6 +67,13 @@
         "until": "manga-chapter:965",
         "loyalty_status": "former_member"
       }
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-tonoyasu",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

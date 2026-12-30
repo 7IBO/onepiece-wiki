@@ -22,5 +22,13 @@
       "value": "04-08"
     }
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-megalo",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
+    }
+  ]
 }

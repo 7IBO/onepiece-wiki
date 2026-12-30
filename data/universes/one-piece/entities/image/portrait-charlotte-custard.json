@@ -1,0 +1,44 @@
+{
+  "id": "image:portrait-charlotte-custard",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-charlotte-custard",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-charlotte-custard-cfad13042e24.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/ae8d7547-fa03-4860-acc2-6a50c171ca3b"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 640
+    },
+    "image_height": {
+      "value": 674
+    },
+    "image_hue": {
+      "value": 87
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:862"
+    }
+  },
+  "relations": []
+}

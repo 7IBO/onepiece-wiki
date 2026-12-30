@@ -1,0 +1,41 @@
+{
+  "id": "image:portrait-kuro",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-kuro",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-kuro-6ae5c63121b2.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/71d677bc-fc1c-423d-9da7-2409f9f2a99b"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 333
+    },
+    "image_height": {
+      "value": 528
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:26"
+    }
+  },
+  "relations": []
+}

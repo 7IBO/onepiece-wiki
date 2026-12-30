@@ -29,6 +29,13 @@
       "qualifiers": {
         "since": "manga-chapter:94"
       }
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-nako",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

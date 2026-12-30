@@ -1,0 +1,44 @@
+{
+  "id": "image:portrait-charlotte-perospero-charlotte-perosperaw",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-charlotte-perospero-charlotte-perosperaw",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-charlotte-perospero-charlotte-perosperaw-11d99b00e495.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/128e75bd-9be4-47bd-b8b7-47fe1ed52e50"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 640
+    },
+    "image_height": {
+      "value": 829
+    },
+    "image_hue": {
+      "value": 176
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:834"
+    }
+  },
+  "relations": []
+}

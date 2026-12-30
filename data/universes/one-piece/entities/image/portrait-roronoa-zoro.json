@@ -1,0 +1,44 @@
+{
+  "id": "image:portrait-roronoa-zoro",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-roronoa-zoro",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-roronoa-zoro-c98bcf0bcac2.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/faf3b05c-f6e6-402f-85bc-f1a707be8e8d"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 451
+    },
+    "image_height": {
+      "value": 1200
+    },
+    "image_hue": {
+      "value": 15
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:598"
+    }
+  },
+  "relations": []
+}

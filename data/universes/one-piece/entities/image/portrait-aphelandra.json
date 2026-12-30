@@ -1,0 +1,44 @@
+{
+  "id": "image:portrait-aphelandra",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-aphelandra",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-aphelandra-899fd4e70f48.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/fa8ed31e-dc3c-4b43-8016-01b55acee619"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 640
+    },
+    "image_height": {
+      "value": 986
+    },
+    "image_hue": {
+      "value": 134
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:514"
+    }
+  },
+  "relations": []
+}

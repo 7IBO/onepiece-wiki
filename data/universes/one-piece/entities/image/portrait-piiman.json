@@ -1,0 +1,44 @@
+{
+  "id": "image:portrait-piiman",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-piiman",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-piiman-a04d049f4304.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/0e35ca0c-b2e1-44e1-a6df-035a4fcbb645"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 225
+    },
+    "image_height": {
+      "value": 350
+    },
+    "image_hue": {
+      "value": 177
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:23"
+    }
+  },
+  "relations": []
+}

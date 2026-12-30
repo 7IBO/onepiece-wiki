@@ -58,6 +58,13 @@
       "qualifiers": {
         "since": "manga-chapter:812"
       }
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-capone-bege",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

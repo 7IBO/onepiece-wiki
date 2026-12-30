@@ -1,0 +1,41 @@
+{
+  "id": "image:portrait-charlotte-laurin",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-charlotte-laurin",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-charlotte-laurin-915ab02c8717.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/812ff2ae-247c-4a7b-9f37-f7511cd4bb71"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 466
+    },
+    "image_height": {
+      "value": 769
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:864"
+    }
+  },
+  "relations": []
+}

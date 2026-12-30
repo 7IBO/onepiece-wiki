@@ -42,6 +42,13 @@
       "qualifiers": {
         "since": "manga-chapter:900"
       }
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-charlotte-noisette",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

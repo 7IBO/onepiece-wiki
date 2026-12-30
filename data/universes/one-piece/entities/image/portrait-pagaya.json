@@ -1,0 +1,41 @@
+{
+  "id": "image:portrait-pagaya",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-pagaya",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-pagaya-776d15bdd39f.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/86f97b9b-c13d-4cba-aaf8-f82ca9e47d3d"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 445
+    },
+    "image_height": {
+      "value": 335
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:239"
+    }
+  },
+  "relations": []
+}

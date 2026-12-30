@@ -1,0 +1,44 @@
+{
+  "id": "image:portrait-dorry",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-dorry",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-dorry-b3275733d921.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/7d1c08fe-1250-4de2-b7ff-015003c91a13"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 640
+    },
+    "image_height": {
+      "value": 804
+    },
+    "image_hue": {
+      "value": 271
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:1106"
+    }
+  },
+  "relations": []
+}

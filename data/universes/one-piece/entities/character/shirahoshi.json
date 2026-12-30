@@ -51,6 +51,13 @@
       "qualifiers": {
         "since": "manga-chapter:613"
       }
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-shirahoshi",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

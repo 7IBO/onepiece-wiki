@@ -54,6 +54,13 @@
       "qualifiers": {
         "since": "manga-chapter:904"
       }
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-belo-betty",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

@@ -41,6 +41,13 @@
       "qualifiers": {
         "since": "manga-chapter:845"
       }
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-charlotte-cadenza",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

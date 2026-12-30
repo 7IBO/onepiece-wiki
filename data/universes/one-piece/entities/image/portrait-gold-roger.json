@@ -1,0 +1,44 @@
+{
+  "id": "image:portrait-gold-roger",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-gold-roger",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-gold-roger-45f0b78d08ce.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/6a965392-c9f6-4ff7-bede-2fdb7ee38e65"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 640
+    },
+    "image_height": {
+      "value": 582
+    },
+    "image_hue": {
+      "value": 236
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:1"
+    }
+  },
+  "relations": []
+}

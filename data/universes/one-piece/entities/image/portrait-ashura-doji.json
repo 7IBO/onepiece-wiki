@@ -1,0 +1,44 @@
+{
+  "id": "image:portrait-ashura-doji",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-ashura-doji",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-ashura-doji-2cd4cc30bf98.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/6332e44e-65b0-4a27-9e52-05f0dc0f19ba"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 640
+    },
+    "image_height": {
+      "value": 538
+    },
+    "image_hue": {
+      "value": 254
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:920"
+    }
+  },
+  "relations": []
+}

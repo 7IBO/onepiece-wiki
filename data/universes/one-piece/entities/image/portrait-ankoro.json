@@ -1,0 +1,44 @@
+{
+  "id": "image:portrait-ankoro",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-ankoro",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-ankoro-8019f6f7c76f.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/d9e3d7ec-40d6-4369-a645-2e41d6cbf5b1"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 602
+    },
+    "image_height": {
+      "value": 359
+    },
+    "image_hue": {
+      "value": 251
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:606"
+    }
+  },
+  "relations": []
+}

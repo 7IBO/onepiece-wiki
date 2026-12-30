@@ -41,6 +41,13 @@
         "loyalty_status": "former_member",
         "role": "leader"
       }
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-koza",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

@@ -1,0 +1,41 @@
+{
+  "id": "image:portrait-choo",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-choo",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-choo-b0c935f99c68.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/cba3bf34-0aad-43cb-945b-8cf5e9b21e46"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 476
+    },
+    "image_height": {
+      "value": 1002
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:69"
+    }
+  },
+  "relations": []
+}

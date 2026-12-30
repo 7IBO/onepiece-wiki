@@ -34,6 +34,13 @@
     {
       "type": "resides-in",
       "target": "location:amazon-lily"
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-bluefan",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

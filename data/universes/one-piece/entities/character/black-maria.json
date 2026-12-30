@@ -57,6 +57,13 @@
       "qualifiers": {
         "since": "manga-chapter:998"
       }
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-black-maria",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

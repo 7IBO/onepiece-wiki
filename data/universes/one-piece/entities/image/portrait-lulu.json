@@ -1,0 +1,44 @@
+{
+  "id": "image:portrait-lulu",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-lulu",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-lulu-d9e5545997cf.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/985618e1-3073-4c1a-8e3d-8050afda2462"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 640
+    },
+    "image_height": {
+      "value": 622
+    },
+    "image_hue": {
+      "value": 259
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:324"
+    }
+  },
+  "relations": []
+}

@@ -1,0 +1,44 @@
+{
+  "id": "image:portrait-hatchan",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-hatchan",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-hatchan-f2a3f0603eba.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/61e3078a-3a22-41f1-b911-452de3b0f1d4"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 640
+    },
+    "image_height": {
+      "value": 1057
+    },
+    "image_hue": {
+      "value": 241
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:75"
+    }
+  },
+  "relations": []
+}

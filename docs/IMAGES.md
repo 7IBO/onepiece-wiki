@@ -134,6 +134,16 @@ removal asked by a rights holder ends there.
 **Removing one image.** Delete its entity and the `depicted-by` that
 point at it in a pull request, then the file from the bucket.
 
+**The list of the files.** `data/import/images.json` names each imported
+file, the address it was taken from and its size. Removing one image for
+good means removing its entity, its `depicted-by` link, its line in this
+list and its file on R2. `bun run validate` refuses an image without a
+rights holder or a source (`packages/schema-engine/src/image-rights.ts`).
+
+**The home page** shows the cover of the last volume the reader has read
+through. Before the end of volume 1, or without a position, it is volume 1's, the only
+cover shown without one.
+
 ## Upload workflow
 
 Phase 4 dashboard (Phase 1 has no UI; images entered by hand).
@@ -229,6 +239,10 @@ Two filters apply when deciding whether to render an image:
    `depicted-by` relation; before chapter 1053, the depiction is
    filtered even though the image itself might have a later
    `spoiler_since`.
+
+A portrait or a cover is dated by `spoiler_since` alone: a `since` on
+its link would be read as the page's own first appearance by the build
+(`packages/db-builder/src/extract.ts`), and date a volume by its cover.
 
 Read-path pseudocode:
 

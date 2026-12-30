@@ -43,6 +43,13 @@
       "qualifiers": {
         "since": "manga-chapter:136"
       }
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-dalton",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

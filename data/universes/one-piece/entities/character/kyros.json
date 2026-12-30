@@ -45,6 +45,13 @@
       "qualifiers": {
         "since": "manga-chapter:742"
       }
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-kyros",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

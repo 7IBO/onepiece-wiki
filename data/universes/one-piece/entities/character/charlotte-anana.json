@@ -42,6 +42,13 @@
       "qualifiers": {
         "since": "manga-chapter:845"
       }
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-charlotte-anana",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

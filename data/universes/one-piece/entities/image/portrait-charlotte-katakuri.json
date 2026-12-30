@@ -1,0 +1,44 @@
+{
+  "id": "image:portrait-charlotte-katakuri",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-charlotte-katakuri",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-charlotte-katakuri-ba891844c716.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/e7461381-f3bc-4d85-9585-990a82b927bc"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 640
+    },
+    "image_height": {
+      "value": 960
+    },
+    "image_hue": {
+      "value": 308
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:860"
+    }
+  },
+  "relations": []
+}

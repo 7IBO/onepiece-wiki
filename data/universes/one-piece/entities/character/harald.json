@@ -28,6 +28,13 @@
         "until": "manga-chapter:1167",
         "loyalty_status": "former_member"
       }
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-harald",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

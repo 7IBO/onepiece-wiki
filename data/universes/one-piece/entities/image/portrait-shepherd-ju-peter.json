@@ -1,0 +1,44 @@
+{
+  "id": "image:portrait-shepherd-ju-peter",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-shepherd-ju-peter",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-shepherd-ju-peter-7d6952f80573.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/eb68e164-193c-4a1a-8ec7-6b93c3cf4b8f"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 414
+    },
+    "image_height": {
+      "value": 793
+    },
+    "image_hue": {
+      "value": 281
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:1086"
+    }
+  },
+  "relations": []
+}

@@ -26,6 +26,13 @@
       "qualifiers": {
         "since": "manga-chapter:942"
       }
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-ahiru",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

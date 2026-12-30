@@ -1,0 +1,44 @@
+{
+  "id": "image:portrait-ageha-woman",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-ageha-woman",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-ageha-woman-c035c8815d21.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/7856c7cb-8d5a-421a-a390-8f9d580e6965"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 640
+    },
+    "image_height": {
+      "value": 751
+    },
+    "image_hue": {
+      "value": 227
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:959"
+    }
+  },
+  "relations": []
+}

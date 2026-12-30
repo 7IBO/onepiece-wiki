@@ -1,0 +1,44 @@
+{
+  "id": "image:portrait-charlotte-dolce-and-dragee",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-charlotte-dolce-and-dragee",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-charlotte-dolce-and-dragee-5f7eac74032d.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/a3e4d356-ff0e-46b7-8d76-626445e5ccf2"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 640
+    },
+    "image_height": {
+      "value": 364
+    },
+    "image_hue": {
+      "value": 2
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:845"
+    }
+  },
+  "relations": []
+}

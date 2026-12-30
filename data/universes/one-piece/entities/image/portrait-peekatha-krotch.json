@@ -1,0 +1,44 @@
+{
+  "id": "image:portrait-peekatha-krotch",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-peekatha-krotch",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-peekatha-krotch-b06f23a847c2.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/b89ebc51-b7bd-4c1f-a34e-330be4c436d6"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 217
+    },
+    "image_height": {
+      "value": 448
+    },
+    "image_hue": {
+      "value": 63
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:707"
+    }
+  },
+  "relations": []
+}

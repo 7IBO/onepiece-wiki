@@ -33,6 +33,13 @@
       "qualifiers": {
         "since": "manga-chapter:967"
       }
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-bancro",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

@@ -564,7 +564,8 @@ One switch, `src/lib/images.ts`, shows or hides every image of the work;
 what may be shown and how to take it down are in `docs/IMAGES.md`. The
 rules of choice are in `server/images.ts`: the top of the page, the cards
 and the rows take the best image the reader may see, and the page takes
-that image's hue. The band at the foot of a page (`PageImages`) lists its
+that image's hue. The home takes the cover of the last volume read
+through (`homeImage`), volume 1's without a position. The band at the foot of a page (`PageImages`) lists its
 images and opens a window with their credit. There is no gallery tab: an
 old address with `tab=gallery` opens the page's first tab.
 

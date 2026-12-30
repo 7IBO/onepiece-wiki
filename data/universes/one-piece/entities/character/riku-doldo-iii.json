@@ -50,6 +50,13 @@
       "qualifiers": {
         "since": "manga-chapter:726"
       }
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-riku-doldo-iii",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }
