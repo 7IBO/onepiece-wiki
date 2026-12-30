@@ -29,7 +29,10 @@
     },
     {
       "type": "has-cover-story",
-      "target": "arc:buggy-s-crew-adventure-chronicles"
+      "target": "arc:buggy-s-crew-adventure-chronicles",
+      "qualifiers": {
+        "installment_number": 28
+      }
     },
     {
       "type": "adapted-by",

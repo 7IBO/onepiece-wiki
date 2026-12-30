@@ -20,7 +20,7 @@ this file is the current status + the open threads.
 ## 2026-12-30 : mini-aventures de couverture et films
 
 - Les 20 mini-aventures des couvertures ont leur page, un arc de sous-type
-  `cover_story` daté de son premier chapitre, et 664 chapitres disent laquelle
+  `cover_story` daté de son premier chapitre, et 665 chapitres disent laquelle
   ils portent et son numéro. Un épisode à part (l'équipage de Richie, un
   « hors-numéro ») n'a pas de numéro.
 - Les 15 films sortis ont leur page : titre, date, durée, numéro, canon. Les deux

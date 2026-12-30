@@ -29,7 +29,10 @@
     },
     {
       "type": "has-cover-story",
-      "target": "arc:miss-goldenweek-s-operation-meet-baroque-works"
+      "target": "arc:miss-goldenweek-s-operation-meet-baroque-works",
+      "qualifiers": {
+        "installment_number": 42
+      }
     },
     {
       "type": "adapted-by",

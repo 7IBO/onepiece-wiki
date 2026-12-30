@@ -9340,6 +9340,29 @@ made by several people. The name is the romanised Japanese one, in every
 language; the literal meaning is given in English. Two combined attacks have
 a name longer than an address may be: theirs keeps its first part.
 
+## ADR-158: A film Oda supervised is not canon for that
+
+**Date**: 2026-12-30
+
+**Context**: the first films enter the data. `CANON_MODEL.md` called
+`film_canon` the films Oda supervised, while its own example gave Stampede
+`film_non_canon`. A reader sees the label « Canon film ».
+
+**Options**:
+
+- A: `film_canon` for the five films Oda supervised (10, 12, 13, 14, 15).
+- B: `film_non_canon` for all, and `oda_supervised` says his part.
+
+**Choice**: B.
+
+**Rationale**: Oda said he holds Strong World, which he wrote, apart from the
+manga like the other films. Gold, Stampede and Red contradict its timeline.
+Supervision and canon are two facts, and each has its property.
+
+**Consequences**: no film is `film_canon` today; the value stays for one whose
+story the manga would take in. A character the manga also names keeps the scope
+`manga`, whatever the film tells of them.
+
 ## Template for new entries
 
 ```
