@@ -21,7 +21,8 @@
       "type": "held-by",
       "target": "character:enel",
       "qualifiers": {
-        "since": "manga-chapter:277"
+        "since": "manga-chapter:277",
+        "until": "manga-chapter:443"
       }
     }
   ]

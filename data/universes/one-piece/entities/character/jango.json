@@ -79,7 +79,9 @@
       "target": "crew:black-cat-pirates",
       "qualifiers": {
         "role": "captain",
-        "since": "manga-chapter:28"
+        "since": "manga-chapter:28",
+        "until": "manga-chapter:212",
+        "loyalty_status": "former_member"
       }
     }
   ]

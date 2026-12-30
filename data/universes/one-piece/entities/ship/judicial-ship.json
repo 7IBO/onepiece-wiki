@@ -21,7 +21,8 @@
       "type": "held-by",
       "target": "organization:world-government",
       "qualifiers": {
-        "since": "manga-chapter:353"
+        "since": "manga-chapter:353",
+        "until": "manga-chapter:355"
       }
     }
   ]

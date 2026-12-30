@@ -19,8 +19,8 @@ this file is the current status + the open threads.
 
 ## 2026-12-30 : navires, armes, fruits et capitaines
 
-- 35 navires ont leur équipage ou leur propriétaire (`held-by`, ADR-154),
-  37 armes leur porteur, 23 fruits leur mangeur, 5 équipages leur capitaine,
+- 31 navires ont leur équipage ou leur propriétaire (`held-by`, ADR-154),
+  31 armes leur porteur, 23 fruits leur mangeur, 5 équipages leur capitaine,
   15 chefs leur rôle. Un nom donné par un livre attend le dernier chapitre
   que ce livre couvre.
 - 89 liens vers un fruit ou un lieu, visibles sans date, en ont une. Ceux des

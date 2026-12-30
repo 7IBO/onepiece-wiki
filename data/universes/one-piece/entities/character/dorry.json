@@ -91,7 +91,8 @@
       "type": "wields-weapon",
       "target": "weapon:terry-sword",
       "qualifiers": {
-        "since": "manga-chapter:440"
+        "since": "manga-chapter:440",
+        "until": "manga-chapter:440"
       }
     }
   ]

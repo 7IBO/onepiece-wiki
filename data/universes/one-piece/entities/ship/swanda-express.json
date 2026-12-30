@@ -21,7 +21,8 @@
       "type": "held-by",
       "target": "organization:baroque-works",
       "qualifiers": {
-        "since": "manga-chapter:129"
+        "since": "manga-chapter:129",
+        "until": "manga-chapter:215"
       }
     }
   ]

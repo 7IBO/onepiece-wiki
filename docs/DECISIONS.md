@@ -9244,9 +9244,12 @@ to a character, an organization or a crew. A would call Enel a crew, and
 C would add a second relation with the same meaning.
 
 **Consequences**: a ship of a crew keeps `crewed-by`; `held-by` is for
-the others, never for both at once. A person's page lists the ship under
-« Détient ». ADR-099 still holds for a ship with a crew: its captain is
-found through the crew, not linked to the ship.
+the others, never for both at once. ADR-099 still holds for a ship with a
+crew: its captain is found through the crew, not linked to the ship. Two
+people can own one boat (Yosaku and Johnny), so the relation now allows
+several holders; a fruit still has one. In French it reads « Appartient à »
+and « Possède », since « Détenu par » said custody. A lost ship ends with
+`until`.
 
 ## Template for new entries
 

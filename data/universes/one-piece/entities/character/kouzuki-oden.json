@@ -122,14 +122,16 @@
       "type": "wields-weapon",
       "target": "weapon:ame-no-habakiri",
       "qualifiers": {
-        "since": "manga-chapter:954"
+        "since": "manga-chapter:954",
+        "until": "manga-chapter:954"
       }
     },
     {
       "type": "wields-weapon",
       "target": "weapon:enma",
       "qualifiers": {
-        "since": "manga-chapter:954"
+        "since": "manga-chapter:954",
+        "until": "manga-chapter:954"
       }
     }
   ]

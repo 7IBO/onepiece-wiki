@@ -55,7 +55,8 @@
       "type": "wields-weapon",
       "target": "weapon:wado-ichimonji",
       "qualifiers": {
-        "since": "manga-chapter:97"
+        "since": "manga-chapter:97",
+        "until": "manga-chapter:97"
       }
     }
   ]

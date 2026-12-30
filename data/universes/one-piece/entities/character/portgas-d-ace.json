@@ -138,7 +138,8 @@
       "type": "ate-fruit",
       "target": "devil-fruit:mera-mera-no-mi",
       "qualifiers": {
-        "since": "manga-chapter:159"
+        "since": "manga-chapter:159",
+        "until": "manga-chapter:574"
       }
     }
   ]

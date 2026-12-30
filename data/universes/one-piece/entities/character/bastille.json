@@ -75,7 +75,8 @@
       "type": "wields-weapon",
       "target": "weapon:same-kiri-bocho",
       "qualifiers": {
-        "since": "manga-chapter:751"
+        "since": "manga-chapter:751",
+        "until": "manga-chapter:751"
       }
     }
   ]

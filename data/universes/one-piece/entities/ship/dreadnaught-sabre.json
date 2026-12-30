@@ -21,7 +21,8 @@
       "type": "crewed-by",
       "target": "crew:krieg-pirates",
       "qualifiers": {
-        "since": "manga-chapter:440"
+        "since": "manga-chapter:440",
+        "until": "manga-chapter:440"
       }
     }
   ]

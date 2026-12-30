@@ -21,7 +21,8 @@
       "type": "held-by",
       "target": "character:cricket",
       "qualifiers": {
-        "since": "manga-chapter:1024"
+        "since": "manga-chapter:1024",
+        "until": "manga-chapter:1024"
       }
     }
   ]
