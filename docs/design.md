@@ -18,22 +18,25 @@ This file covers `apps/web` only; the dashboard has no reference yet.
 The reference canvas has five pages: Accueil et navigation, Listes,
 Fiches, Histoire (arcs, chapters, episodes), Recherche et erreurs. Each
 frame is one view at 390 and 1280 px side by side, with its address, its
-state and the commit it shows. Screenshots are uploaded to the canvas's
-image store, never into its files (511 files per version).
+state and the commit it shows. Its screenshots are files of the canvas,
+`project/img/<view>-<width>.webp`, which each frame links by that name: a
+recapture replaces the files, and no address is copied by hand. A version
+holds 512 files at most, and this one has 194: 128 images, 65 frames and
+the index (settled on 30/12, Thibault can reopen it).
 
 ## Last recapture
 
-Last recapture: `4913b07` (29/12/2026)
+Last recapture: `4183093` (30/12/2026)
 Interface folders: `apps/web/src/`, `apps/web/server/`
 
 The script `reference.mjs` of the skill reads these two lines: keep their
 words.
 
-`4913b07` is the head of `main` after #214, the end of the redesign's
-second step, which Vercel deployed to production. The previous capture was
-`89b4354` (11/12/2026), the site before the redesign. The cloud container
-cannot reach the live site, so the capture runs a production build of the
-same code, with the SQLite artifact built from the same `/data`.
+`4183093` is the head of `main` after #250, the cards and lists of the
+light design, which Vercel deployed to production. The previous capture
+was `4913b07` (29/12/2026), the dark site; the canvas's history keeps it.
+The capture runs a production build of the same code, with the SQLite
+artifact built from the same `/data`.
 
 ## How to recapture
 
@@ -46,6 +49,8 @@ bun run -F @onepiece-wiki/web reference:capture http://localhost:4200 dist/refer
 
 A third argument, view ids separated by commas, captures those alone:
 start a few side by side to go faster, each with its own output folder.
+The official images come from `assets.one-piece.wiki`: where the network
+refuses that host, the run says how many images are missing and fails.
 
 `apps/web/scripts/capture-reference.ts` holds the list of views. It
 captures in French (the home and the legal notice also in English). Long pages are cut at 7000 px tall at 390 px and 5000 px at 1280 px; `meta.json` keeps each
@@ -53,10 +58,10 @@ full height, and the canvas frame says where a page was cut. Without a
 position a page stops at its entity's first appearance, so the pages of one
 entity are captured for a reader who is up to date (`upToDate`).
 
-A recapture uploads the new images, points each frame to its new
-address, then updates the commit above. The old images stay: the
-canvas's earlier versions still show them, and they are the « before »
-of the redesign (settled on 11/12, Thibault can reopen it).
+A recapture converts the PNG files to WebP, replaces the images, updates the commit each frame
+names, then the commit above. The canvas's earlier versions keep the old
+ones: they are the « before » of the redesign (settled on 11/12, Thibault
+can reopen it).
 
 ## This app's own rule
 
@@ -85,7 +90,8 @@ cookies (`web_locale`, `web_progress`).
   Nothing dates either, so with a position both are closed until the
   last chapter and episode (ADR-142): capture them up to date.
 - Declared position: manga chapter 50 (`web_progress={"manga":50}`),
-  before Sabo's real first appearance.
+  before Sabo's real first appearance; chapter 700, where the lists
+  hold many images.
 
 ## Pages to look at
 
@@ -96,30 +102,30 @@ and the exceptions with their reason.
 
 « yes » is on the canvas; « no » is a state the page can have that is
 not captured; « n/a » cannot happen, with the reason below. The site has
-one light theme. The canvas still shows the dark site of `4913b07`,
-before ADR-149.
+one light theme.
 
-| Page                                                            | Canvas page | Empty             | Few          | Many        | Incomplete | Loading | Error           | Position set                   | 390 | 1280 |
-| --------------------------------------------------------------- | ----------- | ----------------- | ------------ | ----------- | ---------- | ------- | --------------- | ------------------------------ | --- | ---- |
-| Home                                                            | Accueil     | n/a               | n/a          | yes         | n/a        | n/a     | n/a             | yes                            | yes | yes  |
-| Menu (every width)                                              | Accueil     | n/a               | n/a          | yes         | n/a        | n/a     | n/a             | n/a                            | yes | yes  |
-| `/design`                                                       | Accueil     | n/a               | n/a          | n/a         | n/a        | n/a     | n/a             | n/a                            | yes | yes  |
-| Position dialog                                                 | Accueil     | yes               | n/a          | n/a         | n/a        | n/a     | n/a             | no                             | yes | yes  |
-| Search palette                                                  | Accueil     | no                | yes          | no          | n/a        | no      | no              | no                             | yes | yes  |
-| Legal notice (French, English)                                  | Accueil     | n/a               | n/a          | n/a         | n/a        | n/a     | n/a             | n/a                            | yes | yes  |
-| Type list (10 types)                                            | Listes      | no                | yes (sagas)  | yes         | n/a        | n/a     | n/a             | yes (characters)               | yes | yes  |
-| Character sheet                                                 | Fiches      | n/a               | yes (Bit)    | yes (Luffy) | yes        | n/a     | n/a             | yes (none, ch. 50, up to date) | yes | yes  |
-| Character sub-pages (relations, appearances)                    | Fiches      | no                | yes          | yes         | n/a        | n/a     | n/a             | no                             | yes | yes  |
-| Devil fruit sheet                                               | Fiches      | n/a               | yes          | yes         | yes        | n/a     | n/a             | no                             | yes | yes  |
-| Crew sheet                                                      | Fiches      | n/a               | n/a          | yes         | n/a        | n/a     | n/a             | no                             | yes | yes  |
-| Location, organisation, ship, weapon, event, document, platform | Fiches      | n/a               | yes          | n/a         | yes        | n/a     | n/a             | no                             | yes | yes  |
-| Arc, saga, volume                                               | Histoire    | n/a               | yes          | n/a         | n/a        | n/a     | n/a             | no                             | yes | yes  |
-| Chapter, episode                                                | Histoire    | n/a               | yes          | n/a         | n/a        | n/a     | n/a             | no                             | yes | yes  |
-| SBS, databook card                                              | Histoire    | n/a               | yes          | n/a         | n/a        | n/a     | n/a             | no                             | yes | yes  |
-| Chronology (manga, anime)                                       | Histoire    | n/a               | yes (ch. 50) | yes         | n/a        | n/a     | n/a             | yes                            | yes | yes  |
-| Closed page: past the position, or not placed in the story yet  | Fiches      | n/a               | n/a          | n/a         | n/a        | n/a     | n/a             | yes                            | yes | yes  |
-| Search results                                                  | Recherche   | yes (empty query) | no           | yes         | n/a        | n/a     | yes (no result) | no                             | yes | yes  |
-| Not found (type, entity)                                        | Recherche   | n/a               | n/a          | n/a         | n/a        | n/a     | yes             | n/a                            | yes | yes  |
+| Page                                                            | Canvas page | Empty             | Few          | Many        | Incomplete | Loading | Error           | Position set                    | 390 | 1280 |
+| --------------------------------------------------------------- | ----------- | ----------------- | ------------ | ----------- | ---------- | ------- | --------------- | ------------------------------- | --- | ---- |
+| Home                                                            | Accueil     | n/a               | n/a          | yes         | n/a        | n/a     | n/a             | yes                             | yes | yes  |
+| Menu (every width)                                              | Accueil     | n/a               | n/a          | yes         | n/a        | n/a     | n/a             | n/a                             | yes | yes  |
+| `/design`                                                       | Accueil     | n/a               | n/a          | n/a         | n/a        | n/a     | n/a             | n/a                             | yes | yes  |
+| Position dialog                                                 | Accueil     | yes               | n/a          | n/a         | n/a        | n/a     | n/a             | no                              | yes | yes  |
+| Search palette                                                  | Accueil     | no                | yes          | no          | n/a        | no      | no              | no                              | yes | yes  |
+| Legal notice (French, English)                                  | Accueil     | n/a               | n/a          | n/a         | n/a        | n/a     | n/a             | n/a                             | yes | yes  |
+| Image credits, image takedown                                   | Accueil     | n/a               | n/a          | n/a         | n/a        | n/a     | n/a             | n/a                             | yes | yes  |
+| Type list (12 types)                                            | Listes      | no                | yes (sagas)  | yes         | n/a        | n/a     | n/a             | yes (five lists)                | yes | yes  |
+| Character sheet                                                 | Fiches      | n/a               | yes (Bit)    | yes (Luffy) | yes        | n/a     | n/a             | yes (none, 50, 700, up to date) | yes | yes  |
+| Character sub-pages (relations, appearances)                    | Fiches      | no                | yes          | yes         | n/a        | n/a     | n/a             | no                              | yes | yes  |
+| Devil fruit sheet                                               | Fiches      | n/a               | yes          | yes         | yes        | n/a     | n/a             | no                              | yes | yes  |
+| Crew sheet                                                      | Fiches      | n/a               | n/a          | yes         | n/a        | n/a     | n/a             | no                              | yes | yes  |
+| Location, organisation, ship, weapon, event, document, platform | Fiches      | n/a               | yes          | n/a         | yes        | n/a     | n/a             | no                              | yes | yes  |
+| Arc, saga, volume                                               | Histoire    | n/a               | yes          | n/a         | n/a        | n/a     | n/a             | no                              | yes | yes  |
+| Chapter, episode                                                | Histoire    | n/a               | yes          | n/a         | n/a        | n/a     | n/a             | no                              | yes | yes  |
+| SBS, databook card                                              | Histoire    | n/a               | yes          | n/a         | n/a        | n/a     | n/a             | no                              | yes | yes  |
+| Chronology (manga, anime)                                       | Histoire    | n/a               | yes (ch. 50) | yes         | n/a        | n/a     | n/a             | yes                             | yes | yes  |
+| Closed page: past the position, or not placed in the story yet  | Fiches      | n/a               | n/a          | n/a         | n/a        | n/a     | n/a             | yes                             | yes | yes  |
+| Search results                                                  | Recherche   | yes (empty query) | no           | yes         | n/a        | n/a     | yes (no result) | no                              | yes | yes  |
+| Not found (type, entity)                                        | Recherche   | n/a               | n/a          | n/a         | n/a        | n/a     | yes             | n/a                             | yes | yes  |
 
 Why « n/a »:
 
