@@ -7,20 +7,21 @@
   "properties": {
     "name": [
       {
-        "value_key": "character.babe.name.common",
-        "name_type": "common",
-        "since": "manga-chapter:160"
-      },
-      {
         "value_key": "character.babe.name.mr-4",
         "name_type": "alias",
         "since": "manga-chapter:160"
+      },
+      {
+        "value_key": "character.babe.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:1024"
       }
     ],
     "epithet": [
       {
         "value_key": "character.babe.epithet.catcher-killing-babe",
-        "since": "databook-card:0180"
+        "since": "manga-chapter:1024",
+        "source": "databook-card:0180"
       }
     ],
     "status": [

@@ -7,14 +7,14 @@
   "properties": {
     "name": [
       {
-        "value_key": "character.buckingham-stussy.name.common",
-        "name_type": "common",
-        "since": "manga-chapter:802"
-      },
-      {
         "value_key": "character.buckingham-stussy.name.miss-buckin",
         "name_type": "alias",
         "since": "manga-chapter:802"
+      },
+      {
+        "value_key": "character.buckingham-stussy.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:1072"
       }
     ],
     "status": [

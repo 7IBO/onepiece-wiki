@@ -25,3 +25,23 @@ test.skipIf(!existsSync(DB_PATH))(
     expect(early).toEqual([]);
   },
 );
+
+// Known by an alias first: neither the title nor an epithet may say the name before its chapter.
+test.skipIf(!existsSync(DB_PATH)).each([
+  ['daz-bonez', 217, 'Mr. 1', 'Daz'],
+  ['bentham', 532, 'Mr. 2 Bon Kurei', 'Bentham'],
+  ['babe', 1024, 'Mr. 4', 'Babe'],
+  ['buckingham-stussy', 1072, 'Miss Buckin', 'Stussy'],
+  ['browndros-beardriguez', 1024, 'Brownbeard', 'Browndros'],
+])('%s keeps the true name for chapter %i', async (slug, chapter, alias, hidden) => {
+  const { buildEntityView } = await import('../views.ts');
+  const at = async (manga: number) => {
+    const view = await buildEntityView('character', slug, 'en', { manga, anime: null }, null);
+    if (view === null || view.kind !== 'entity') throw new Error(`expected a page for ${slug}`);
+    return { name: view.name, said: JSON.stringify([view.name, view.infobox, view.properties]) };
+  };
+  const before = await at(chapter - 1);
+  expect(before.name).toBe(alias);
+  expect(before.said).not.toContain(hidden);
+  expect((await at(chapter)).name).toContain(hidden);
+});
