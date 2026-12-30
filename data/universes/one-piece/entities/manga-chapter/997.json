@@ -70,6 +70,98 @@
     {
       "type": "features",
       "target": "character:jinbe"
+    },
+    {
+      "type": "features",
+      "target": "character:jean-bart"
+    },
+    {
+      "type": "features",
+      "target": "character:eustass-kid"
+    },
+    {
+      "type": "features",
+      "target": "character:marco"
+    },
+    {
+      "type": "features",
+      "target": "character:kaidou"
+    },
+    {
+      "type": "features",
+      "target": "character:king"
+    },
+    {
+      "type": "features",
+      "target": "character:queen"
+    },
+    {
+      "type": "features",
+      "target": "character:mizerka"
+    },
+    {
+      "type": "features",
+      "target": "character:poker"
+    },
+    {
+      "type": "features",
+      "target": "character:sarahebi"
+    },
+    {
+      "type": "features",
+      "target": "character:tenjo-sagari"
+    },
+    {
+      "type": "features",
+      "target": "character:scratchmen-apoo"
+    },
+    {
+      "type": "features",
+      "target": "character:big-mom"
+    },
+    {
+      "type": "features",
+      "target": "character:napoleon"
+    },
+    {
+      "type": "features",
+      "target": "character:zeus"
+    },
+    {
+      "type": "features",
+      "target": "character:prometheus"
+    },
+    {
+      "type": "features",
+      "target": "character:yamato"
+    },
+    {
+      "type": "features",
+      "target": "character:x-drake"
+    },
+    {
+      "type": "features",
+      "target": "character:momonosuke"
+    },
+    {
+      "type": "features",
+      "target": "character:shinobu"
+    },
+    {
+      "type": "features",
+      "target": "character:hyougoro"
+    },
+    {
+      "type": "features",
+      "target": "character:omasa"
+    },
+    {
+      "type": "features",
+      "target": "character:tama"
+    },
+    {
+      "type": "features",
+      "target": "character:komachiyo"
     }
   ],
   "slug_history": [

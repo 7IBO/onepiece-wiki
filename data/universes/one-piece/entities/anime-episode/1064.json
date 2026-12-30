@@ -19,6 +19,57 @@
     {
       "type": "features",
       "target": "character:monkey-d-luffy"
+    },
+    {
+      "type": "features",
+      "target": "character:kaidou"
+    },
+    {
+      "type": "features",
+      "target": "character:momonosuke"
+    },
+    {
+      "type": "features",
+      "target": "character:kumagoro"
+    },
+    {
+      "type": "features",
+      "target": "character:toko"
+    },
+    {
+      "type": "features",
+      "target": "character:tenguyama-hitetsu"
+    },
+    {
+      "type": "features",
+      "target": "character:tonoyasu",
+      "qualifiers": {
+        "appearance_type": "imagined"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:jaygarcia-saturn"
+    },
+    {
+      "type": "features",
+      "target": "character:shepherd-ju-peter"
+    },
+    {
+      "type": "features",
+      "target": "character:topman-warcury"
+    },
+    {
+      "type": "features",
+      "target": "character:ethanbaron-v-nusjuro"
+    },
+    {
+      "type": "features",
+      "target": "character:marcus-mars"
+    },
+    {
+      "type": "features",
+      "target": "character:zunesha"
     }
   ],
   "slug_history": [

@@ -51,6 +51,41 @@
     {
       "type": "features",
       "target": "character:tony-tony-chopper"
+    },
+    {
+      "type": "features",
+      "target": "character:iceburg"
+    },
+    {
+      "type": "features",
+      "target": "character:kalifa"
+    },
+    {
+      "type": "features",
+      "target": "character:tyrannosaurus"
+    },
+    {
+      "type": "features",
+      "target": "character:chimney"
+    },
+    {
+      "type": "features",
+      "target": "character:gonbe"
+    },
+    {
+      "type": "features",
+      "target": "character:kokoro"
+    },
+    {
+      "type": "features",
+      "target": "character:mozu-and-kiwi"
+    },
+    {
+      "type": "features",
+      "target": "character:aokiji",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
     }
   ],
   "slug_history": [

@@ -115,6 +115,57 @@
     {
       "type": "features",
       "target": "character:sanji"
+    },
+    {
+      "type": "features",
+      "target": "character:big-mom"
+    },
+    {
+      "type": "features",
+      "target": "character:napoleon"
+    },
+    {
+      "type": "features",
+      "target": "character:pedro"
+    },
+    {
+      "type": "features",
+      "target": "character:vinsmoke-ichiji"
+    },
+    {
+      "type": "features",
+      "target": "character:vinsmoke-niji"
+    },
+    {
+      "type": "features",
+      "target": "character:vinsmoke-judge"
+    },
+    {
+      "type": "features",
+      "target": "character:vinsmoke-yonji"
+    },
+    {
+      "type": "features",
+      "target": "character:vinsmoke-reiju"
+    },
+    {
+      "type": "features",
+      "target": "character:vito"
+    },
+    {
+      "type": "features",
+      "target": "character:caesar-clown"
+    },
+    {
+      "type": "features",
+      "target": "character:gotti"
+    },
+    {
+      "type": "features",
+      "target": "character:zeff",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
     }
   ],
   "slug_history": [

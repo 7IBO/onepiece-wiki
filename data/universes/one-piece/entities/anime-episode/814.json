@@ -55,6 +55,30 @@
     {
       "type": "features",
       "target": "character:nami"
+    },
+    {
+      "type": "features",
+      "target": "character:pedro"
+    },
+    {
+      "type": "features",
+      "target": "character:tamago"
+    },
+    {
+      "type": "features",
+      "target": "character:eggplant-soldier"
+    },
+    {
+      "type": "features",
+      "target": "character:diesel"
+    },
+    {
+      "type": "features",
+      "target": "character:noble-croc"
+    },
+    {
+      "type": "features",
+      "target": "character:randolph"
     }
   ],
   "slug_history": [

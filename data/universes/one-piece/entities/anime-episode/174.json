@@ -43,6 +43,37 @@
     {
       "type": "features",
       "target": "character:sanji"
+    },
+    {
+      "type": "features",
+      "target": "character:pagaya"
+    },
+    {
+      "type": "features",
+      "target": "character:conis"
+    },
+    {
+      "type": "features",
+      "target": "character:su"
+    },
+    {
+      "type": "features",
+      "target": "character:enel"
+    },
+    {
+      "type": "features",
+      "target": "character:yama"
+    },
+    {
+      "type": "features",
+      "target": "character:nefertari-cobra",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:wyper"
     }
   ],
   "slug_history": [

@@ -50,6 +50,47 @@
     {
       "type": "features",
       "target": "character:nami"
+    },
+    {
+      "type": "features",
+      "target": "character:ohm"
+    },
+    {
+      "type": "features",
+      "target": "character:wyper"
+    },
+    {
+      "type": "features",
+      "target": "character:gan-fall"
+    },
+    {
+      "type": "features",
+      "target": "character:pierre"
+    },
+    {
+      "type": "features",
+      "target": "character:nola"
+    },
+    {
+      "type": "features",
+      "target": "character:nefertari-vivi",
+      "qualifiers": {
+        "appearance_type": "cover_story"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:karoo",
+      "qualifiers": {
+        "appearance_type": "cover_story"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:matsuge",
+      "qualifiers": {
+        "appearance_type": "cover_story"
+      }
     }
   ],
   "slug_history": [

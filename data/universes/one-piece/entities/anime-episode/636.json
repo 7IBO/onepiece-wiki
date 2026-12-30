@@ -47,6 +47,34 @@
     {
       "type": "features",
       "target": "character:qing-jiao-chin-jao"
+    },
+    {
+      "type": "features",
+      "target": "character:gatz"
+    },
+    {
+      "type": "features",
+      "target": "character:dagama"
+    },
+    {
+      "type": "features",
+      "target": "character:elizabello-ii"
+    },
+    {
+      "type": "features",
+      "target": "character:tank-lepanto"
+    },
+    {
+      "type": "features",
+      "target": "character:jeet"
+    },
+    {
+      "type": "features",
+      "target": "character:hack"
+    },
+    {
+      "type": "features",
+      "target": "character:riku-doldo-iii"
     }
   ],
   "slug_history": [

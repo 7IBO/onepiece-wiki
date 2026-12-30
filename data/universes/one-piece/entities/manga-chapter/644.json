@@ -100,6 +100,94 @@
     {
       "type": "features",
       "target": "character:jinbe"
+    },
+    {
+      "type": "features",
+      "target": "character:hody-jones"
+    },
+    {
+      "type": "features",
+      "target": "character:dosun",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:zeo",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:daruma",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:wadatsumi"
+    },
+    {
+      "type": "features",
+      "target": "character:kuroobi",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:mjosgard",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:neptune"
+    },
+    {
+      "type": "features",
+      "target": "character:otohime",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:fukaboshi"
+    },
+    {
+      "type": "features",
+      "target": "character:shirahoshi"
+    },
+    {
+      "type": "features",
+      "target": "character:minister-of-the-right"
+    },
+    {
+      "type": "features",
+      "target": "character:hatchan"
+    },
+    {
+      "type": "features",
+      "target": "character:medaka-mermaid-quintuplets"
+    },
+    {
+      "type": "features",
+      "target": "character:shyarly",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:daidalos",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
     }
   ],
   "slug_history": [

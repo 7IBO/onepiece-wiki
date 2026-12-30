@@ -27,6 +27,53 @@
     {
       "type": "features",
       "target": "character:nico-robin"
+    },
+    {
+      "type": "features",
+      "target": "character:gladius"
+    },
+    {
+      "type": "features",
+      "target": "character:dellinger"
+    },
+    {
+      "type": "features",
+      "target": "character:ideo"
+    },
+    {
+      "type": "features",
+      "target": "character:rebecca",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:mummy",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:damask",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:suleiman",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:orlumbus",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
     }
   ],
   "slug_history": [

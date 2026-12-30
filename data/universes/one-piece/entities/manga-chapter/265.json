@@ -50,6 +50,26 @@
     {
       "type": "features",
       "target": "character:nico-robin"
+    },
+    {
+      "type": "features",
+      "target": "character:enel"
+    },
+    {
+      "type": "features",
+      "target": "character:yama"
+    },
+    {
+      "type": "features",
+      "target": "character:conis"
+    },
+    {
+      "type": "features",
+      "target": "character:pagaya"
+    },
+    {
+      "type": "features",
+      "target": "character:su"
     }
   ],
   "slug_history": [

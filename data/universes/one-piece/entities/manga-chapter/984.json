@@ -86,6 +86,105 @@
     {
       "type": "features",
       "target": "character:jinbe"
+    },
+    {
+      "type": "features",
+      "target": "character:trafalgar-law"
+    },
+    {
+      "type": "features",
+      "target": "character:shachi"
+    },
+    {
+      "type": "features",
+      "target": "character:penguin"
+    },
+    {
+      "type": "features",
+      "target": "character:jean-bart"
+    },
+    {
+      "type": "features",
+      "target": "character:hakugan"
+    },
+    {
+      "type": "features",
+      "target": "character:marco"
+    },
+    {
+      "type": "features",
+      "target": "character:izou"
+    },
+    {
+      "type": "features",
+      "target": "character:kaidou"
+    },
+    {
+      "type": "features",
+      "target": "character:king"
+    },
+    {
+      "type": "features",
+      "target": "character:queen"
+    },
+    {
+      "type": "features",
+      "target": "character:jack"
+    },
+    {
+      "type": "features",
+      "target": "character:ulti"
+    },
+    {
+      "type": "features",
+      "target": "character:page-one"
+    },
+    {
+      "type": "features",
+      "target": "character:yamato"
+    },
+    {
+      "type": "features",
+      "target": "character:kurozumi-orochi"
+    },
+    {
+      "type": "features",
+      "target": "character:fukurokuju"
+    },
+    {
+      "type": "features",
+      "target": "character:momonosuke"
+    },
+    {
+      "type": "features",
+      "target": "character:raizo"
+    },
+    {
+      "type": "features",
+      "target": "character:kikunojo"
+    },
+    {
+      "type": "features",
+      "target": "character:kawamatsu"
+    },
+    {
+      "type": "features",
+      "target": "character:hyougoro"
+    },
+    {
+      "type": "features",
+      "target": "character:inuarashi"
+    },
+    {
+      "type": "features",
+      "target": "character:nekomamushi"
+    },
+    {
+      "type": "features",
+      "target": "character:pound",
+      "qualifiers": {
+        "appearance_type": "cover_story"
+      }
     }
   ],
   "slug_history": [

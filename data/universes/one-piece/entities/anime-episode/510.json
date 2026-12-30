@@ -78,6 +78,41 @@
       "qualifiers": {
         "appearance_type": "wanted_poster"
       }
+    },
+    {
+      "type": "features",
+      "target": "character:silvers-rayleigh"
+    },
+    {
+      "type": "features",
+      "target": "character:karasu"
+    },
+    {
+      "type": "features",
+      "target": "character:emporio-ivankov"
+    },
+    {
+      "type": "features",
+      "target": "character:inazuma"
+    },
+    {
+      "type": "features",
+      "target": "character:blackbeard"
+    },
+    {
+      "type": "features",
+      "target": "character:sengoku"
+    },
+    {
+      "type": "features",
+      "target": "character:dragon"
+    },
+    {
+      "type": "features",
+      "target": "character:bartholomew-kuma",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
     }
   ],
   "slug_history": [

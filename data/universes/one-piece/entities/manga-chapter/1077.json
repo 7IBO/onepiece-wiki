@@ -83,6 +83,114 @@
     {
       "type": "features",
       "target": "character:brook"
+    },
+    {
+      "type": "features",
+      "target": "character:zeus"
+    },
+    {
+      "type": "features",
+      "target": "character:king",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:rob-lucci"
+    },
+    {
+      "type": "features",
+      "target": "character:kaku"
+    },
+    {
+      "type": "features",
+      "target": "character:sentomaru"
+    },
+    {
+      "type": "features",
+      "target": "character:aokiji",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:jaguar-d-saul",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:vegapunk"
+    },
+    {
+      "type": "features",
+      "target": "character:shaka"
+    },
+    {
+      "type": "features",
+      "target": "character:lilith"
+    },
+    {
+      "type": "features",
+      "target": "character:edison"
+    },
+    {
+      "type": "features",
+      "target": "character:pythagoras"
+    },
+    {
+      "type": "features",
+      "target": "character:s-snake"
+    },
+    {
+      "type": "features",
+      "target": "character:s-hawk"
+    },
+    {
+      "type": "features",
+      "target": "character:s-shark"
+    },
+    {
+      "type": "features",
+      "target": "character:s-bear"
+    },
+    {
+      "type": "features",
+      "target": "character:nico-olvia",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:vinsmoke-judge",
+      "qualifiers": {
+        "appearance_type": "cover_story"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:vinsmoke-reiju",
+      "qualifiers": {
+        "appearance_type": "cover_story"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:vinsmoke-ichiji",
+      "qualifiers": {
+        "appearance_type": "cover_story"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:caesar-clown",
+      "qualifiers": {
+        "appearance_type": "cover_story"
+      }
     }
   ],
   "slug_history": [

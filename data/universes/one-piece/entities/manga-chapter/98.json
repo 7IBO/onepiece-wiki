@@ -77,6 +77,28 @@
     {
       "type": "features",
       "target": "character:buggy"
+    },
+    {
+      "type": "features",
+      "target": "character:smoker"
+    },
+    {
+      "type": "features",
+      "target": "character:tashigi"
+    },
+    {
+      "type": "features",
+      "target": "character:koby",
+      "qualifiers": {
+        "appearance_type": "cover_story"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:helmeppo",
+      "qualifiers": {
+        "appearance_type": "cover_story"
+      }
     }
   ],
   "slug_history": [

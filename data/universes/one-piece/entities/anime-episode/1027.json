@@ -23,6 +23,56 @@
     {
       "type": "features",
       "target": "character:roronoa-zoro"
+    },
+    {
+      "type": "features",
+      "target": "character:big-mom"
+    },
+    {
+      "type": "features",
+      "target": "character:zeus"
+    },
+    {
+      "type": "features",
+      "target": "character:eustass-kid"
+    },
+    {
+      "type": "features",
+      "target": "character:trafalgar-law"
+    },
+    {
+      "type": "features",
+      "target": "character:prometheus"
+    },
+    {
+      "type": "features",
+      "target": "character:kaidou"
+    },
+    {
+      "type": "features",
+      "target": "character:napoleon"
+    },
+    {
+      "type": "features",
+      "target": "character:killer"
+    },
+    {
+      "type": "features",
+      "target": "character:hera",
+      "qualifiers": {
+        "appearance_type": "imagined"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:jean-bart"
+    },
+    {
+      "type": "features",
+      "target": "character:kouzuki-oden",
+      "qualifiers": {
+        "appearance_type": "imagined"
+      }
     }
   ],
   "slug_history": [

@@ -50,6 +50,36 @@
     {
       "type": "features",
       "target": "character:franky"
+    },
+    {
+      "type": "features",
+      "target": "character:john"
+    },
+    {
+      "type": "features",
+      "target": "character:ganzui"
+    },
+    {
+      "type": "features",
+      "target": "character:jigoro"
+    },
+    {
+      "type": "features",
+      "target": "character:tararan"
+    },
+    {
+      "type": "features",
+      "target": "character:tsukimi",
+      "qualifiers": {
+        "appearance_type": "cover_story"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:spacey",
+      "qualifiers": {
+        "appearance_type": "cover_story"
+      }
     }
   ],
   "slug_history": [

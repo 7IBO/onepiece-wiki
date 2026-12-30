@@ -71,6 +71,158 @@
     {
       "type": "features",
       "target": "character:nico-robin"
+    },
+    {
+      "type": "features",
+      "target": "character:garp"
+    },
+    {
+      "type": "features",
+      "target": "character:koby"
+    },
+    {
+      "type": "features",
+      "target": "character:helmeppo"
+    },
+    {
+      "type": "features",
+      "target": "character:aokiji"
+    },
+    {
+      "type": "features",
+      "target": "character:zambai"
+    },
+    {
+      "type": "features",
+      "target": "character:kiev"
+    },
+    {
+      "type": "features",
+      "target": "character:paulie"
+    },
+    {
+      "type": "features",
+      "target": "character:tilestone"
+    },
+    {
+      "type": "features",
+      "target": "character:lulu"
+    },
+    {
+      "type": "features",
+      "target": "character:iceburg"
+    },
+    {
+      "type": "features",
+      "target": "character:chimney"
+    },
+    {
+      "type": "features",
+      "target": "character:gonbe"
+    },
+    {
+      "type": "features",
+      "target": "character:kokoro"
+    },
+    {
+      "type": "features",
+      "target": "character:yokozuna"
+    },
+    {
+      "type": "features",
+      "target": "character:kashii"
+    },
+    {
+      "type": "features",
+      "target": "character:oimo"
+    },
+    {
+      "type": "features",
+      "target": "character:mozu-and-kiwi"
+    },
+    {
+      "type": "features",
+      "target": "character:sodom"
+    },
+    {
+      "type": "features",
+      "target": "character:gomorrah"
+    },
+    {
+      "type": "features",
+      "target": "character:smoker"
+    },
+    {
+      "type": "features",
+      "target": "character:tashigi"
+    },
+    {
+      "type": "features",
+      "target": "character:zeff"
+    },
+    {
+      "type": "features",
+      "target": "character:woop-slap"
+    },
+    {
+      "type": "features",
+      "target": "character:makino"
+    },
+    {
+      "type": "features",
+      "target": "character:kaya"
+    },
+    {
+      "type": "features",
+      "target": "character:piiman"
+    },
+    {
+      "type": "features",
+      "target": "character:tamanegi"
+    },
+    {
+      "type": "features",
+      "target": "character:ninjin"
+    },
+    {
+      "type": "features",
+      "target": "character:koushirou"
+    },
+    {
+      "type": "features",
+      "target": "character:nojiko"
+    },
+    {
+      "type": "features",
+      "target": "character:genzo"
+    },
+    {
+      "type": "features",
+      "target": "character:kureha"
+    },
+    {
+      "type": "features",
+      "target": "character:igaram"
+    },
+    {
+      "type": "features",
+      "target": "character:nefertari-cobra"
+    },
+    {
+      "type": "features",
+      "target": "character:pell"
+    },
+    {
+      "type": "features",
+      "target": "character:nefertari-vivi"
+    },
+    {
+      "type": "features",
+      "target": "character:karoo"
+    },
+    {
+      "type": "features",
+      "target": "character:dragon"
     }
   ],
   "slug_history": [

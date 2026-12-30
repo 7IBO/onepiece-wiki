@@ -54,6 +54,87 @@
     {
       "type": "features",
       "target": "character:sanji"
+    },
+    {
+      "type": "features",
+      "target": "character:trafalgar-law",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:izou"
+    },
+    {
+      "type": "features",
+      "target": "character:yamato"
+    },
+    {
+      "type": "features",
+      "target": "character:page-one"
+    },
+    {
+      "type": "features",
+      "target": "character:ulti"
+    },
+    {
+      "type": "features",
+      "target": "character:big-mom"
+    },
+    {
+      "type": "features",
+      "target": "character:napoleon"
+    },
+    {
+      "type": "features",
+      "target": "character:zeus",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:eustass-kid",
+      "qualifiers": {
+        "appearance_type": "cover_story"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:momonosuke"
+    },
+    {
+      "type": "features",
+      "target": "character:kin-emon"
+    },
+    {
+      "type": "features",
+      "target": "character:kikunojo"
+    },
+    {
+      "type": "features",
+      "target": "character:kawamatsu"
+    },
+    {
+      "type": "features",
+      "target": "character:shinobu"
+    },
+    {
+      "type": "features",
+      "target": "character:tama"
+    },
+    {
+      "type": "features",
+      "target": "character:komachiyo"
+    },
+    {
+      "type": "features",
+      "target": "character:nekomamushi"
+    },
+    {
+      "type": "features",
+      "target": "character:shishilian"
     }
   ],
   "slug_history": [

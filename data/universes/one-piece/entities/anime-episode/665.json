@@ -67,6 +67,62 @@
     {
       "type": "features",
       "target": "character:sabo"
+    },
+    {
+      "type": "features",
+      "target": "character:suleiman"
+    },
+    {
+      "type": "features",
+      "target": "character:rebecca"
+    },
+    {
+      "type": "features",
+      "target": "character:gatz"
+    },
+    {
+      "type": "features",
+      "target": "character:orlumbus"
+    },
+    {
+      "type": "features",
+      "target": "character:damask"
+    },
+    {
+      "type": "features",
+      "target": "character:mummy"
+    },
+    {
+      "type": "features",
+      "target": "character:wicca"
+    },
+    {
+      "type": "features",
+      "target": "character:leo"
+    },
+    {
+      "type": "features",
+      "target": "character:flapper"
+    },
+    {
+      "type": "features",
+      "target": "character:inhel"
+    },
+    {
+      "type": "features",
+      "target": "character:sugar"
+    },
+    {
+      "type": "features",
+      "target": "character:kyros"
+    },
+    {
+      "type": "features",
+      "target": "character:kabu"
+    },
+    {
+      "type": "features",
+      "target": "character:rampo"
     }
   ],
   "slug_history": [

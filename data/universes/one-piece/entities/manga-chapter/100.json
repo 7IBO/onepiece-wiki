@@ -66,6 +66,33 @@
     {
       "type": "features",
       "target": "character:buggy"
+    },
+    {
+      "type": "features",
+      "target": "character:mohji"
+    },
+    {
+      "type": "features",
+      "target": "character:richie"
+    },
+    {
+      "type": "features",
+      "target": "character:smoker"
+    },
+    {
+      "type": "features",
+      "target": "character:tashigi"
+    },
+    {
+      "type": "features",
+      "target": "character:dragon"
+    },
+    {
+      "type": "features",
+      "target": "character:kuina",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
     }
   ],
   "slug_history": [

@@ -74,6 +74,37 @@
     {
       "type": "features",
       "target": "character:brook"
+    },
+    {
+      "type": "features",
+      "target": "character:inuppe"
+    },
+    {
+      "type": "features",
+      "target": "character:lola"
+    },
+    {
+      "type": "features",
+      "target": "character:tararan"
+    },
+    {
+      "type": "features",
+      "target": "character:jigoro"
+    },
+    {
+      "type": "features",
+      "target": "character:john"
+    },
+    {
+      "type": "features",
+      "target": "character:ganzui"
+    },
+    {
+      "type": "features",
+      "target": "character:spacey",
+      "qualifiers": {
+        "appearance_type": "cover_story"
+      }
     }
   ],
   "slug_history": [

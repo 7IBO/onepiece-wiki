@@ -56,6 +56,27 @@
     {
       "type": "features",
       "target": "character:kuro"
+    },
+    {
+      "type": "features",
+      "target": "character:jango",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:sham",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:morgan",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
     }
   ],
   "slug_history": [

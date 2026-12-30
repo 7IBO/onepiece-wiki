@@ -43,6 +43,29 @@
     {
       "type": "features",
       "target": "character:tony-tony-chopper"
+    },
+    {
+      "type": "features",
+      "target": "character:pedro"
+    },
+    {
+      "type": "features",
+      "target": "character:wanda",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:pekoms"
+    },
+    {
+      "type": "features",
+      "target": "character:garp"
+    },
+    {
+      "type": "features",
+      "target": "character:koby"
     }
   ],
   "slug_history": [

@@ -42,6 +42,60 @@
     {
       "type": "features",
       "target": "character:jinbe"
+    },
+    {
+      "type": "features",
+      "target": "character:fisher-tiger",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:vander-decken"
+    },
+    {
+      "type": "features",
+      "target": "character:mjosgard"
+    },
+    {
+      "type": "features",
+      "target": "character:neptune"
+    },
+    {
+      "type": "features",
+      "target": "character:otohime"
+    },
+    {
+      "type": "features",
+      "target": "character:fukaboshi"
+    },
+    {
+      "type": "features",
+      "target": "character:ryuboshi"
+    },
+    {
+      "type": "features",
+      "target": "character:manboshi"
+    },
+    {
+      "type": "features",
+      "target": "character:shirahoshi"
+    },
+    {
+      "type": "features",
+      "target": "character:hoe"
+    },
+    {
+      "type": "features",
+      "target": "character:hody-jones"
+    },
+    {
+      "type": "features",
+      "target": "character:zeff",
+      "qualifiers": {
+        "appearance_type": "cover_story"
+      }
     }
   ],
   "slug_history": [

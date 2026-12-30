@@ -47,6 +47,89 @@
     {
       "type": "features",
       "target": "character:shanks"
+    },
+    {
+      "type": "features",
+      "target": "character:york",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:s-bear",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:s-snake"
+    },
+    {
+      "type": "features",
+      "target": "character:s-hawk",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:s-shark",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:vegapunk",
+      "qualifiers": {
+        "appearance_type": "imagined"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:sentomaru"
+    },
+    {
+      "type": "features",
+      "target": "character:eustass-kid"
+    },
+    {
+      "type": "features",
+      "target": "character:killer"
+    },
+    {
+      "type": "features",
+      "target": "character:gerotini"
+    },
+    {
+      "type": "features",
+      "target": "character:fugar"
+    },
+    {
+      "type": "features",
+      "target": "character:pururu"
+    },
+    {
+      "type": "features",
+      "target": "character:dorry"
+    },
+    {
+      "type": "features",
+      "target": "character:lucky-roux"
+    },
+    {
+      "type": "features",
+      "target": "character:yasopp"
+    },
+    {
+      "type": "features",
+      "target": "character:hongo"
+    },
+    {
+      "type": "features",
+      "target": "character:rockstar"
     }
   ],
   "slug_history": [

@@ -74,6 +74,96 @@
     {
       "type": "features",
       "target": "character:buggy"
+    },
+    {
+      "type": "features",
+      "target": "character:dorry"
+    },
+    {
+      "type": "features",
+      "target": "character:crocodile"
+    },
+    {
+      "type": "features",
+      "target": "character:dracule-mihawk"
+    },
+    {
+      "type": "features",
+      "target": "character:blackbeard"
+    },
+    {
+      "type": "features",
+      "target": "character:van-augur"
+    },
+    {
+      "type": "features",
+      "target": "character:imu"
+    },
+    {
+      "type": "features",
+      "target": "character:jaygarcia-saturn"
+    },
+    {
+      "type": "features",
+      "target": "character:marcus-mars"
+    },
+    {
+      "type": "features",
+      "target": "character:topman-warcury"
+    },
+    {
+      "type": "features",
+      "target": "character:ethanbaron-v-nusjuro"
+    },
+    {
+      "type": "features",
+      "target": "character:shepherd-ju-peter"
+    },
+    {
+      "type": "features",
+      "target": "character:stainless"
+    },
+    {
+      "type": "features",
+      "target": "character:smoker",
+      "qualifiers": {
+        "appearance_type": "cover_story"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:doll"
+    },
+    {
+      "type": "features",
+      "target": "character:pomsky"
+    },
+    {
+      "type": "features",
+      "target": "character:prince-grus"
+    },
+    {
+      "type": "features",
+      "target": "character:koby"
+    },
+    {
+      "type": "features",
+      "target": "character:hibari"
+    },
+    {
+      "type": "features",
+      "target": "character:vegapunk"
+    },
+    {
+      "type": "features",
+      "target": "character:emet"
+    },
+    {
+      "type": "features",
+      "target": "character:joy-boy",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
     }
   ],
   "slug_history": [

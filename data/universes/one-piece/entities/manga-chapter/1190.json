@@ -46,6 +46,85 @@
     {
       "type": "features",
       "target": "character:shanks"
+    },
+    {
+      "type": "features",
+      "target": "character:gerd"
+    },
+    {
+      "type": "features",
+      "target": "character:whitebeard",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:gold-roger",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:scopper-gaban"
+    },
+    {
+      "type": "features",
+      "target": "character:loki"
+    },
+    {
+      "type": "features",
+      "target": "character:silvers-rayleigh",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:kouzuki-oden",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:imu"
+    },
+    {
+      "type": "features",
+      "target": "character:jaygarcia-saturn",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:marcus-mars",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:topman-warcury",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:ethanbaron-v-nusjuro",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:shepherd-ju-peter",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
     }
   ],
   "slug_history": [

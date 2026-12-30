@@ -68,6 +68,65 @@
     {
       "type": "features",
       "target": "character:jinbe"
+    },
+    {
+      "type": "features",
+      "target": "character:blackbeard"
+    },
+    {
+      "type": "features",
+      "target": "character:jesus-burgess"
+    },
+    {
+      "type": "features",
+      "target": "character:van-augur"
+    },
+    {
+      "type": "features",
+      "target": "character:doc-q"
+    },
+    {
+      "type": "features",
+      "target": "character:laffitte"
+    },
+    {
+      "type": "features",
+      "target": "character:stronger"
+    },
+    {
+      "type": "features",
+      "target": "character:magellan"
+    },
+    {
+      "type": "features",
+      "target": "character:shiryu"
+    },
+    {
+      "type": "features",
+      "target": "character:hannyabal"
+    },
+    {
+      "type": "features",
+      "target": "character:sadi"
+    },
+    {
+      "type": "features",
+      "target": "character:crocodile"
+    },
+    {
+      "type": "features",
+      "target": "character:emporio-ivankov"
+    },
+    {
+      "type": "features",
+      "target": "character:inazuma"
+    },
+    {
+      "type": "features",
+      "target": "character:elder-nyon",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
     }
   ],
   "slug_history": [

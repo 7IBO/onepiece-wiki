@@ -65,6 +65,57 @@
       "qualifiers": {
         "appearance_type": "flashback"
       }
+    },
+    {
+      "type": "features",
+      "target": "character:whitebeard"
+    },
+    {
+      "type": "features",
+      "target": "character:marco"
+    },
+    {
+      "type": "features",
+      "target": "character:mr-3"
+    },
+    {
+      "type": "features",
+      "target": "character:sengoku"
+    },
+    {
+      "type": "features",
+      "target": "character:garp"
+    },
+    {
+      "type": "features",
+      "target": "character:jozu"
+    },
+    {
+      "type": "features",
+      "target": "character:emporio-ivankov"
+    },
+    {
+      "type": "features",
+      "target": "character:akainu"
+    },
+    {
+      "type": "features",
+      "target": "character:vista"
+    },
+    {
+      "type": "features",
+      "target": "character:squard"
+    },
+    {
+      "type": "features",
+      "target": "character:izou"
+    },
+    {
+      "type": "features",
+      "target": "character:charlotte-lola",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
     }
   ],
   "slug_history": [

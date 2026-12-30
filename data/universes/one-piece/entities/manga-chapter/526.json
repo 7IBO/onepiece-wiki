@@ -56,6 +56,26 @@
     {
       "type": "features",
       "target": "character:buggy"
+    },
+    {
+      "type": "features",
+      "target": "character:boa-hancock"
+    },
+    {
+      "type": "features",
+      "target": "character:salome"
+    },
+    {
+      "type": "features",
+      "target": "character:hannyabal"
+    },
+    {
+      "type": "features",
+      "target": "character:domino"
+    },
+    {
+      "type": "features",
+      "target": "character:momonga"
     }
   ],
   "slug_history": [

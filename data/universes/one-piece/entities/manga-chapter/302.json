@@ -66,6 +66,57 @@
     {
       "type": "features",
       "target": "character:nico-robin"
+    },
+    {
+      "type": "features",
+      "target": "character:gan-fall"
+    },
+    {
+      "type": "features",
+      "target": "character:pierre"
+    },
+    {
+      "type": "features",
+      "target": "character:conis"
+    },
+    {
+      "type": "features",
+      "target": "character:pagaya"
+    },
+    {
+      "type": "features",
+      "target": "character:su"
+    },
+    {
+      "type": "features",
+      "target": "character:mckinley"
+    },
+    {
+      "type": "features",
+      "target": "character:wyper"
+    },
+    {
+      "type": "features",
+      "target": "character:kamakiri"
+    },
+    {
+      "type": "features",
+      "target": "character:genbo"
+    },
+    {
+      "type": "features",
+      "target": "character:raki"
+    },
+    {
+      "type": "features",
+      "target": "character:nola"
+    },
+    {
+      "type": "features",
+      "target": "character:moda",
+      "qualifiers": {
+        "appearance_type": "cover_story"
+      }
     }
   ],
   "slug_history": [

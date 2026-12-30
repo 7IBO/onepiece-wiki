@@ -31,6 +31,59 @@
     {
       "type": "features",
       "target": "character:roronoa-zoro"
+    },
+    {
+      "type": "features",
+      "target": "character:hyougoro"
+    },
+    {
+      "type": "features",
+      "target": "character:queen"
+    },
+    {
+      "type": "features",
+      "target": "character:madilloman"
+    },
+    {
+      "type": "features",
+      "target": "character:fukurokuju"
+    },
+    {
+      "type": "features",
+      "target": "character:kurozumi-orochi",
+      "qualifiers": {
+        "appearance_type": "imagined"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:penguin"
+    },
+    {
+      "type": "features",
+      "target": "character:shachi"
+    },
+    {
+      "type": "features",
+      "target": "character:kaidou",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:kouzuki-hiyori"
+    },
+    {
+      "type": "features",
+      "target": "character:toko"
+    },
+    {
+      "type": "features",
+      "target": "character:gyukimaru",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
     }
   ],
   "slug_history": [

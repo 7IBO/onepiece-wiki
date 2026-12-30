@@ -47,6 +47,38 @@
     {
       "type": "features",
       "target": "character:sanji"
+    },
+    {
+      "type": "features",
+      "target": "character:roshio"
+    },
+    {
+      "type": "features",
+      "target": "character:sarquiss"
+    },
+    {
+      "type": "features",
+      "target": "character:van-augur"
+    },
+    {
+      "type": "features",
+      "target": "character:jesus-burgess"
+    },
+    {
+      "type": "features",
+      "target": "character:doc-q"
+    },
+    {
+      "type": "features",
+      "target": "character:stronger"
+    },
+    {
+      "type": "features",
+      "target": "character:lily"
+    },
+    {
+      "type": "features",
+      "target": "character:blackbeard"
     }
   ],
   "slug_history": [

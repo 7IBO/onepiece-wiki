@@ -57,6 +57,10 @@
       "qualifiers": {
         "appearance_type": "flashback"
       }
+    },
+    {
+      "type": "features",
+      "target": "character:poro"
     }
   ],
   "slug_history": [

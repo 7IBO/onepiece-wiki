@@ -44,6 +44,15 @@
       "qualifiers": {
         "since": "manga-chapter:150"
       }
+    },
+    {
+      "type": "member-of",
+      "target": "crew:bliking-pirates",
+      "qualifiers": {
+        "role": "captain",
+        "since": "manga-chapter:131",
+        "until": "manga-chapter:153"
+      }
     }
   ]
 }

@@ -74,6 +74,77 @@
     {
       "type": "features",
       "target": "character:brook"
+    },
+    {
+      "type": "features",
+      "target": "character:sai"
+    },
+    {
+      "type": "features",
+      "target": "character:caesar-clown"
+    },
+    {
+      "type": "features",
+      "target": "character:eustass-kid"
+    },
+    {
+      "type": "features",
+      "target": "character:killer"
+    },
+    {
+      "type": "features",
+      "target": "character:scratchmen-apoo"
+    },
+    {
+      "type": "features",
+      "target": "character:urouge",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:kaidou"
+    },
+    {
+      "type": "features",
+      "target": "character:sheepshead"
+    },
+    {
+      "type": "features",
+      "target": "character:ginrummy"
+    },
+    {
+      "type": "features",
+      "target": "character:issho"
+    },
+    {
+      "type": "features",
+      "target": "character:maynard"
+    },
+    {
+      "type": "features",
+      "target": "character:momonosuke"
+    },
+    {
+      "type": "features",
+      "target": "character:riku-doldo-iii"
+    },
+    {
+      "type": "features",
+      "target": "character:rebecca"
+    },
+    {
+      "type": "features",
+      "target": "character:tristan"
+    },
+    {
+      "type": "features",
+      "target": "character:hajrudin"
+    },
+    {
+      "type": "features",
+      "target": "character:ideo"
     }
   ],
   "slug_history": [

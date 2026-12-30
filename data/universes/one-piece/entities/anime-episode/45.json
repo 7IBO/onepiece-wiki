@@ -91,6 +91,75 @@
     {
       "type": "features",
       "target": "character:shanks"
+    },
+    {
+      "type": "features",
+      "target": "character:john-giant"
+    },
+    {
+      "type": "features",
+      "target": "character:krieg",
+      "qualifiers": {
+        "appearance_type": "wanted_poster"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:merry"
+    },
+    {
+      "type": "features",
+      "target": "character:kaya"
+    },
+    {
+      "type": "features",
+      "target": "character:koby"
+    },
+    {
+      "type": "features",
+      "target": "character:helmeppo"
+    },
+    {
+      "type": "features",
+      "target": "character:morgan"
+    },
+    {
+      "type": "features",
+      "target": "character:rika",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:ririka",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:zeff"
+    },
+    {
+      "type": "features",
+      "target": "character:dracule-mihawk"
+    },
+    {
+      "type": "features",
+      "target": "character:yasopp"
+    },
+    {
+      "type": "features",
+      "target": "character:lucky-roux"
+    },
+    {
+      "type": "features",
+      "target": "character:woop-slap"
+    },
+    {
+      "type": "features",
+      "target": "character:makino"
     }
   ],
   "slug_history": [

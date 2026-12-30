@@ -61,6 +61,38 @@
       "qualifiers": {
         "appearance_type": "cover_story"
       }
+    },
+    {
+      "type": "features",
+      "target": "character:trafalgar-law"
+    },
+    {
+      "type": "features",
+      "target": "character:donquixote-doflamingo"
+    },
+    {
+      "type": "features",
+      "target": "character:trebol"
+    },
+    {
+      "type": "features",
+      "target": "character:vergo"
+    },
+    {
+      "type": "features",
+      "target": "character:sugar"
+    },
+    {
+      "type": "features",
+      "target": "character:gladius"
+    },
+    {
+      "type": "features",
+      "target": "character:monet"
+    },
+    {
+      "type": "features",
+      "target": "character:caesar-clown"
     }
   ],
   "slug_history": [

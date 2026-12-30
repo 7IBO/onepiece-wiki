@@ -86,6 +86,76 @@
     {
       "type": "features",
       "target": "character:brook"
+    },
+    {
+      "type": "features",
+      "target": "character:jaguar-d-saul"
+    },
+    {
+      "type": "features",
+      "target": "character:gerd"
+    },
+    {
+      "type": "features",
+      "target": "character:lilith"
+    },
+    {
+      "type": "features",
+      "target": "character:jewelry-bonney"
+    },
+    {
+      "type": "features",
+      "target": "character:vegapunk"
+    },
+    {
+      "type": "features",
+      "target": "character:ylva"
+    },
+    {
+      "type": "features",
+      "target": "character:ronja"
+    },
+    {
+      "type": "features",
+      "target": "character:ripley"
+    },
+    {
+      "type": "features",
+      "target": "character:olav"
+    },
+    {
+      "type": "features",
+      "target": "character:johanna"
+    },
+    {
+      "type": "features",
+      "target": "character:hajrudin",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:goldberg",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:loki"
+    },
+    {
+      "type": "features",
+      "target": "character:mosa"
+    },
+    {
+      "type": "features",
+      "target": "character:figarland-shamrock"
+    },
+    {
+      "type": "features",
+      "target": "character:gunko"
     }
   ],
   "slug_history": [

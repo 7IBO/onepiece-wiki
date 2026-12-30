@@ -46,6 +46,62 @@
     {
       "type": "features",
       "target": "character:brook"
+    },
+    {
+      "type": "features",
+      "target": "character:marco"
+    },
+    {
+      "type": "features",
+      "target": "character:izou"
+    },
+    {
+      "type": "features",
+      "target": "character:yamato"
+    },
+    {
+      "type": "features",
+      "target": "character:king"
+    },
+    {
+      "type": "features",
+      "target": "character:fuga"
+    },
+    {
+      "type": "features",
+      "target": "character:big-mom"
+    },
+    {
+      "type": "features",
+      "target": "character:scratchmen-apoo"
+    },
+    {
+      "type": "features",
+      "target": "character:x-drake"
+    },
+    {
+      "type": "features",
+      "target": "character:maha"
+    },
+    {
+      "type": "features",
+      "target": "character:guernika"
+    },
+    {
+      "type": "features",
+      "target": "character:momonosuke"
+    },
+    {
+      "type": "features",
+      "target": "character:kouzuki-hiyori"
+    },
+    {
+      "type": "features",
+      "target": "character:kurozumi-orochi"
+    },
+    {
+      "type": "features",
+      "target": "character:kazenbo"
     }
   ],
   "slug_history": [

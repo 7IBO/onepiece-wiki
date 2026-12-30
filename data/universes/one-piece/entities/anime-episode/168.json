@@ -54,6 +54,87 @@
     {
       "type": "features",
       "target": "character:sanji"
+    },
+    {
+      "type": "features",
+      "target": "character:nola"
+    },
+    {
+      "type": "features",
+      "target": "character:pierre"
+    },
+    {
+      "type": "features",
+      "target": "character:gan-fall"
+    },
+    {
+      "type": "features",
+      "target": "character:enel"
+    },
+    {
+      "type": "features",
+      "target": "character:ohm",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:gedatsu",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:shura",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:satori",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:yama",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:conis",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:wyper"
+    },
+    {
+      "type": "features",
+      "target": "character:kamakiri"
+    },
+    {
+      "type": "features",
+      "target": "character:genbo"
+    },
+    {
+      "type": "features",
+      "target": "character:raki"
+    },
+    {
+      "type": "features",
+      "target": "character:isa",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
     }
   ],
   "slug_history": [

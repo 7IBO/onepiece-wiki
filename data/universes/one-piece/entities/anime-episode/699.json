@@ -52,6 +52,71 @@
       "qualifiers": {
         "appearance_type": "flashback"
       }
+    },
+    {
+      "type": "features",
+      "target": "character:donquixote-doflamingo"
+    },
+    {
+      "type": "features",
+      "target": "character:trebol"
+    },
+    {
+      "type": "features",
+      "target": "character:trafalgar-law"
+    },
+    {
+      "type": "features",
+      "target": "character:issho"
+    },
+    {
+      "type": "features",
+      "target": "character:koala"
+    },
+    {
+      "type": "features",
+      "target": "character:viola"
+    },
+    {
+      "type": "features",
+      "target": "character:hack"
+    },
+    {
+      "type": "features",
+      "target": "character:kin-emon"
+    },
+    {
+      "type": "features",
+      "target": "character:kanjuro"
+    },
+    {
+      "type": "features",
+      "target": "character:tank-lepanto"
+    },
+    {
+      "type": "features",
+      "target": "character:riku-doldo-iii"
+    },
+    {
+      "type": "features",
+      "target": "character:diamante",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:pica",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:kyros",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
     }
   ],
   "slug_history": [

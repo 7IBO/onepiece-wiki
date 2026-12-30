@@ -55,6 +55,61 @@
     {
       "type": "features",
       "target": "character:usopp"
+    },
+    {
+      "type": "features",
+      "target": "character:jewelry-bonney"
+    },
+    {
+      "type": "features",
+      "target": "character:bartholomew-kuma"
+    },
+    {
+      "type": "features",
+      "target": "character:pythagoras"
+    },
+    {
+      "type": "features",
+      "target": "character:s-snake"
+    },
+    {
+      "type": "features",
+      "target": "character:shaka"
+    },
+    {
+      "type": "features",
+      "target": "character:edison"
+    },
+    {
+      "type": "features",
+      "target": "character:rob-lucci"
+    },
+    {
+      "type": "features",
+      "target": "character:kaku"
+    },
+    {
+      "type": "features",
+      "target": "character:atlas"
+    },
+    {
+      "type": "features",
+      "target": "character:stussy"
+    },
+    {
+      "type": "features",
+      "target": "character:lu-feld",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:york"
+    },
+    {
+      "type": "features",
+      "target": "character:lilith"
     }
   ],
   "slug_history": [

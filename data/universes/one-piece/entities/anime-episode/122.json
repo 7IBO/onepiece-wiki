@@ -43,6 +43,26 @@
     {
       "type": "features",
       "target": "character:roronoa-zoro"
+    },
+    {
+      "type": "features",
+      "target": "character:crocodile"
+    },
+    {
+      "type": "features",
+      "target": "character:nefertari-cobra"
+    },
+    {
+      "type": "features",
+      "target": "character:nefertari-vivi"
+    },
+    {
+      "type": "features",
+      "target": "character:pell"
+    },
+    {
+      "type": "features",
+      "target": "character:tashigi"
     }
   ],
   "slug_history": [

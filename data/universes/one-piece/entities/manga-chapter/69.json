@@ -62,6 +62,30 @@
     {
       "type": "features",
       "target": "character:nami"
+    },
+    {
+      "type": "features",
+      "target": "character:dracule-mihawk"
+    },
+    {
+      "type": "features",
+      "target": "character:hatchan"
+    },
+    {
+      "type": "features",
+      "target": "character:kuroobi"
+    },
+    {
+      "type": "features",
+      "target": "character:nezumi"
+    },
+    {
+      "type": "features",
+      "target": "character:yosaku"
+    },
+    {
+      "type": "features",
+      "target": "character:johnny"
     }
   ],
   "slug_history": [

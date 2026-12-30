@@ -46,6 +46,121 @@
     {
       "type": "features",
       "target": "character:tony-tony-chopper"
+    },
+    {
+      "type": "features",
+      "target": "character:queen"
+    },
+    {
+      "type": "features",
+      "target": "character:hotei"
+    },
+    {
+      "type": "features",
+      "target": "character:daikoku"
+    },
+    {
+      "type": "features",
+      "target": "character:scratchmen-apoo"
+    },
+    {
+      "type": "features",
+      "target": "character:marco"
+    },
+    {
+      "type": "features",
+      "target": "character:izou"
+    },
+    {
+      "type": "features",
+      "target": "character:yamato"
+    },
+    {
+      "type": "features",
+      "target": "character:x-drake"
+    },
+    {
+      "type": "features",
+      "target": "character:guernika"
+    },
+    {
+      "type": "features",
+      "target": "character:maha"
+    },
+    {
+      "type": "features",
+      "target": "character:joseph"
+    },
+    {
+      "type": "features",
+      "target": "character:kouzuki-oden"
+    },
+    {
+      "type": "features",
+      "target": "character:momonosuke"
+    },
+    {
+      "type": "features",
+      "target": "character:kin-emon"
+    },
+    {
+      "type": "features",
+      "target": "character:denjiro"
+    },
+    {
+      "type": "features",
+      "target": "character:kikunojo"
+    },
+    {
+      "type": "features",
+      "target": "character:raizo"
+    },
+    {
+      "type": "features",
+      "target": "character:kawamatsu"
+    },
+    {
+      "type": "features",
+      "target": "character:shinobu"
+    },
+    {
+      "type": "features",
+      "target": "character:hyougoro"
+    },
+    {
+      "type": "features",
+      "target": "character:omasa"
+    },
+    {
+      "type": "features",
+      "target": "character:tsunagoro"
+    },
+    {
+      "type": "features",
+      "target": "character:yatappe"
+    },
+    {
+      "type": "features",
+      "target": "character:inuarashi"
+    },
+    {
+      "type": "features",
+      "target": "character:nekomamushi"
+    },
+    {
+      "type": "features",
+      "target": "character:miyagi"
+    },
+    {
+      "type": "features",
+      "target": "character:tristan"
+    },
+    {
+      "type": "features",
+      "target": "character:caesar-clown",
+      "qualifiers": {
+        "appearance_type": "cover_story"
+      }
     }
   ],
   "slug_history": [

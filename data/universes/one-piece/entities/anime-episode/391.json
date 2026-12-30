@@ -63,6 +63,26 @@
     {
       "type": "features",
       "target": "character:nico-robin"
+    },
+    {
+      "type": "features",
+      "target": "character:hatchan"
+    },
+    {
+      "type": "features",
+      "target": "character:pappag"
+    },
+    {
+      "type": "features",
+      "target": "character:shalria"
+    },
+    {
+      "type": "features",
+      "target": "character:rosward"
+    },
+    {
+      "type": "features",
+      "target": "character:jean-bart"
     }
   ],
   "slug_history": [

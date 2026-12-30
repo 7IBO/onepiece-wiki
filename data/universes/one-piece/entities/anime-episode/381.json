@@ -70,6 +70,48 @@
       "qualifiers": {
         "appearance_type": "flashback"
       }
+    },
+    {
+      "type": "features",
+      "target": "character:charlotte-lola"
+    },
+    {
+      "type": "features",
+      "target": "character:spoil"
+    },
+    {
+      "type": "features",
+      "target": "character:laboon"
+    },
+    {
+      "type": "features",
+      "target": "character:iceburg"
+    },
+    {
+      "type": "features",
+      "target": "character:tyrannosaurus"
+    },
+    {
+      "type": "features",
+      "target": "character:lulu"
+    },
+    {
+      "type": "features",
+      "target": "character:moda"
+    },
+    {
+      "type": "features",
+      "target": "character:yorki",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:bartholomew-kuma",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
     }
   ],
   "slug_history": [

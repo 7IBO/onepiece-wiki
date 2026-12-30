@@ -129,6 +129,41 @@
       "qualifiers": {
         "appearance_type": "mentioned"
       }
+    },
+    {
+      "type": "features",
+      "target": "character:garp",
+      "qualifiers": {
+        "appearance_type": "mentioned"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:elizabello-ii"
+    },
+    {
+      "type": "features",
+      "target": "character:dagama"
+    },
+    {
+      "type": "features",
+      "target": "character:gatz"
+    },
+    {
+      "type": "features",
+      "target": "character:tank-lepanto"
+    },
+    {
+      "type": "features",
+      "target": "character:riku-doldo-iii"
+    },
+    {
+      "type": "features",
+      "target": "character:hack"
+    },
+    {
+      "type": "features",
+      "target": "character:jeet"
     }
   ],
   "slug_history": [

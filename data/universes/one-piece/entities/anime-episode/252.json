@@ -59,6 +59,48 @@
     {
       "type": "features",
       "target": "character:roronoa-zoro"
+    },
+    {
+      "type": "features",
+      "target": "character:kaku"
+    },
+    {
+      "type": "features",
+      "target": "character:rob-lucci"
+    },
+    {
+      "type": "features",
+      "target": "character:kalifa"
+    },
+    {
+      "type": "features",
+      "target": "character:iceburg"
+    },
+    {
+      "type": "features",
+      "target": "character:tyrannosaurus"
+    },
+    {
+      "type": "features",
+      "target": "character:paulie"
+    },
+    {
+      "type": "features",
+      "target": "character:hattori"
+    },
+    {
+      "type": "features",
+      "target": "character:nefertari-cobra",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:aokiji",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
     }
   ],
   "slug_history": [

@@ -42,6 +42,80 @@
     {
       "type": "features",
       "target": "character:banzaburo"
+    },
+    {
+      "type": "features",
+      "target": "character:kouzuki-oden"
+    },
+    {
+      "type": "features",
+      "target": "character:kin-emon"
+    },
+    {
+      "type": "features",
+      "target": "character:denjiro"
+    },
+    {
+      "type": "features",
+      "target": "character:izou"
+    },
+    {
+      "type": "features",
+      "target": "character:kikunojo"
+    },
+    {
+      "type": "features",
+      "target": "character:kanjuro"
+    },
+    {
+      "type": "features",
+      "target": "character:raizo"
+    },
+    {
+      "type": "features",
+      "target": "character:kawamatsu"
+    },
+    {
+      "type": "features",
+      "target": "character:tonoyasu"
+    },
+    {
+      "type": "features",
+      "target": "character:shimotsuki-ushimaru"
+    },
+    {
+      "type": "features",
+      "target": "character:kurozumi-orochi"
+    },
+    {
+      "type": "features",
+      "target": "character:tsurujo"
+    },
+    {
+      "type": "features",
+      "target": "character:gyukimaru"
+    },
+    {
+      "type": "features",
+      "target": "character:inuarashi"
+    },
+    {
+      "type": "features",
+      "target": "character:nekomamushi"
+    },
+    {
+      "type": "features",
+      "target": "character:kyuin",
+      "qualifiers": {
+        "appearance_type": "cover_story"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:vito",
+      "qualifiers": {
+        "appearance_type": "cover_story"
+      }
     }
   ],
   "slug_history": [

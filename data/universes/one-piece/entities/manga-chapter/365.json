@@ -78,6 +78,98 @@
     {
       "type": "features",
       "target": "character:franky"
+    },
+    {
+      "type": "features",
+      "target": "character:t-bone"
+    },
+    {
+      "type": "features",
+      "target": "character:spandam"
+    },
+    {
+      "type": "features",
+      "target": "character:rob-lucci"
+    },
+    {
+      "type": "features",
+      "target": "character:hattori"
+    },
+    {
+      "type": "features",
+      "target": "character:kaku"
+    },
+    {
+      "type": "features",
+      "target": "character:kalifa"
+    },
+    {
+      "type": "features",
+      "target": "character:jerry"
+    },
+    {
+      "type": "features",
+      "target": "character:mozu-and-kiwi"
+    },
+    {
+      "type": "features",
+      "target": "character:zambai"
+    },
+    {
+      "type": "features",
+      "target": "character:kiev"
+    },
+    {
+      "type": "features",
+      "target": "character:tamagon"
+    },
+    {
+      "type": "features",
+      "target": "character:miss-goldenweek",
+      "qualifiers": {
+        "appearance_type": "cover_story"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:mr-5",
+      "qualifiers": {
+        "appearance_type": "cover_story"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:miss-valentine",
+      "qualifiers": {
+        "appearance_type": "cover_story"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:iceburg"
+    },
+    {
+      "type": "features",
+      "target": "character:paulie"
+    },
+    {
+      "type": "features",
+      "target": "character:kokoro"
+    },
+    {
+      "type": "features",
+      "target": "character:chimney"
+    },
+    {
+      "type": "features",
+      "target": "character:gonbe"
+    },
+    {
+      "type": "features",
+      "target": "character:dorry",
+      "qualifiers": {
+        "appearance_type": "cover_story"
+      }
     }
   ],
   "slug_history": [

@@ -54,6 +54,41 @@
     {
       "type": "features",
       "target": "character:franky"
+    },
+    {
+      "type": "features",
+      "target": "character:trafalgar-law"
+    },
+    {
+      "type": "features",
+      "target": "character:caesar-clown"
+    },
+    {
+      "type": "features",
+      "target": "character:yeti-cool-brothers"
+    },
+    {
+      "type": "features",
+      "target": "character:browndros-beardriguez"
+    },
+    {
+      "type": "features",
+      "target": "character:emporio-ivankov",
+      "qualifiers": {
+        "appearance_type": "cover_story"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:sind"
+    },
+    {
+      "type": "features",
+      "target": "character:doran"
+    },
+    {
+      "type": "features",
+      "target": "character:konbu"
     }
   ],
   "slug_history": [

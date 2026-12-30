@@ -50,6 +50,61 @@
     {
       "type": "features",
       "target": "character:abdullah"
+    },
+    {
+      "type": "features",
+      "target": "character:bartholomew-kuma"
+    },
+    {
+      "type": "features",
+      "target": "character:jewelry-bonney"
+    },
+    {
+      "type": "features",
+      "target": "character:gyogyo"
+    },
+    {
+      "type": "features",
+      "target": "character:vegapunk"
+    },
+    {
+      "type": "features",
+      "target": "character:sentomaru"
+    },
+    {
+      "type": "features",
+      "target": "character:haredas"
+    },
+    {
+      "type": "features",
+      "target": "character:heracles"
+    },
+    {
+      "type": "features",
+      "target": "character:kouzuki-oden",
+      "qualifiers": {
+        "appearance_type": "cover_story"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:dragon"
+    },
+    {
+      "type": "features",
+      "target": "character:morley"
+    },
+    {
+      "type": "features",
+      "target": "character:gambo"
+    },
+    {
+      "type": "features",
+      "target": "character:jaygarcia-saturn"
+    },
+    {
+      "type": "features",
+      "target": "character:jeet"
     }
   ],
   "slug_history": [

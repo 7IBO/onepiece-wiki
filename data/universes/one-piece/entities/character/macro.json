@@ -36,7 +36,8 @@
       "type": "member-of",
       "target": "crew:macro-pirates",
       "qualifiers": {
-        "since": "manga-chapter:197"
+        "since": "manga-chapter:197",
+        "role": "captain"
       }
     },
     {

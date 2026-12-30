@@ -23,6 +23,42 @@
     {
       "type": "features",
       "target": "character:monkey-d-luffy"
+    },
+    {
+      "type": "features",
+      "target": "character:donquixote-doflamingo"
+    },
+    {
+      "type": "features",
+      "target": "character:trafalgar-law"
+    },
+    {
+      "type": "features",
+      "target": "character:corazon"
+    },
+    {
+      "type": "features",
+      "target": "character:diamante"
+    },
+    {
+      "type": "features",
+      "target": "character:pica"
+    },
+    {
+      "type": "features",
+      "target": "character:trebol"
+    },
+    {
+      "type": "features",
+      "target": "character:garp"
+    },
+    {
+      "type": "features",
+      "target": "character:sengoku"
+    },
+    {
+      "type": "features",
+      "target": "character:diez-barrels"
     }
   ],
   "slug_history": [

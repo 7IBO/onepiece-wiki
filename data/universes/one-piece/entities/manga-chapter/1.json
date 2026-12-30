@@ -80,6 +80,41 @@
       "qualifiers": {
         "appearance_type": "cover_story"
       }
+    },
+    {
+      "type": "features",
+      "target": "character:lucky-roux"
+    },
+    {
+      "type": "features",
+      "target": "character:yasopp"
+    },
+    {
+      "type": "features",
+      "target": "character:hongo"
+    },
+    {
+      "type": "features",
+      "target": "character:gold-roger",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:makino"
+    },
+    {
+      "type": "features",
+      "target": "character:woop-slap"
+    },
+    {
+      "type": "features",
+      "target": "character:lord-of-the-coast"
+    },
+    {
+      "type": "features",
+      "target": "character:higuma"
     }
   ],
   "slug_history": [

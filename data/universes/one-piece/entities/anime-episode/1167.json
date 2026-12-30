@@ -35,6 +35,56 @@
     {
       "type": "features",
       "target": "character:usopp"
+    },
+    {
+      "type": "features",
+      "target": "character:figarland-shamrock"
+    },
+    {
+      "type": "features",
+      "target": "character:loki"
+    },
+    {
+      "type": "features",
+      "target": "character:road"
+    },
+    {
+      "type": "features",
+      "target": "character:oars",
+      "qualifiers": {
+        "appearance_type": "imagined"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:harald",
+      "qualifiers": {
+        "appearance_type": "portrait"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:hajrudin"
+    },
+    {
+      "type": "features",
+      "target": "character:stansen"
+    },
+    {
+      "type": "features",
+      "target": "character:goldberg"
+    },
+    {
+      "type": "features",
+      "target": "character:nash"
+    },
+    {
+      "type": "features",
+      "target": "character:gerd"
+    },
+    {
+      "type": "features",
+      "target": "character:gunko"
     }
   ],
   "slug_history": [

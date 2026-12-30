@@ -30,6 +30,21 @@
     {
       "type": "features",
       "target": "character:brook"
+    },
+    {
+      "type": "features",
+      "target": "character:reuven"
+    },
+    {
+      "type": "features",
+      "target": "character:manmayer-gurou"
+    },
+    {
+      "type": "features",
+      "target": "character:boa-hancock",
+      "qualifiers": {
+        "appearance_type": "cover_story"
+      }
     }
   ],
   "slug_history": [

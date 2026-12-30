@@ -55,6 +55,85 @@
     {
       "type": "features",
       "target": "character:jinbe"
+    },
+    {
+      "type": "features",
+      "target": "character:kaidou"
+    },
+    {
+      "type": "features",
+      "target": "character:kin-emon"
+    },
+    {
+      "type": "features",
+      "target": "character:denjiro"
+    },
+    {
+      "type": "features",
+      "target": "character:inuarashi"
+    },
+    {
+      "type": "features",
+      "target": "character:kawamatsu"
+    },
+    {
+      "type": "features",
+      "target": "character:izou"
+    },
+    {
+      "type": "features",
+      "target": "character:raizo"
+    },
+    {
+      "type": "features",
+      "target": "character:nekomamushi"
+    },
+    {
+      "type": "features",
+      "target": "character:kikunojo"
+    },
+    {
+      "type": "features",
+      "target": "character:x-drake"
+    },
+    {
+      "type": "features",
+      "target": "character:queen"
+    },
+    {
+      "type": "features",
+      "target": "character:daifugo",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:kouzuki-oden"
+    },
+    {
+      "type": "features",
+      "target": "character:minatomo"
+    },
+    {
+      "type": "features",
+      "target": "character:rakuda"
+    },
+    {
+      "type": "features",
+      "target": "character:kumagoro"
+    },
+    {
+      "type": "features",
+      "target": "character:kisegawa"
+    },
+    {
+      "type": "features",
+      "target": "character:tokijiro"
+    },
+    {
+      "type": "features",
+      "target": "character:kobe"
     }
   ],
   "slug_history": [

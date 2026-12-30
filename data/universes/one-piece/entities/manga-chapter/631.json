@@ -45,6 +45,84 @@
     {
       "type": "features",
       "target": "character:jinbe"
+    },
+    {
+      "type": "features",
+      "target": "character:hody-jones"
+    },
+    {
+      "type": "features",
+      "target": "character:dosun"
+    },
+    {
+      "type": "features",
+      "target": "character:zeo"
+    },
+    {
+      "type": "features",
+      "target": "character:daruma"
+    },
+    {
+      "type": "features",
+      "target": "character:hyouzou"
+    },
+    {
+      "type": "features",
+      "target": "character:surume"
+    },
+    {
+      "type": "features",
+      "target": "character:vander-decken"
+    },
+    {
+      "type": "features",
+      "target": "character:wadatsumi"
+    },
+    {
+      "type": "features",
+      "target": "character:neptune"
+    },
+    {
+      "type": "features",
+      "target": "character:fukaboshi"
+    },
+    {
+      "type": "features",
+      "target": "character:ryuboshi"
+    },
+    {
+      "type": "features",
+      "target": "character:manboshi"
+    },
+    {
+      "type": "features",
+      "target": "character:shirahoshi"
+    },
+    {
+      "type": "features",
+      "target": "character:minister-of-the-right"
+    },
+    {
+      "type": "features",
+      "target": "character:minister-of-the-left"
+    },
+    {
+      "type": "features",
+      "target": "character:megalo"
+    },
+    {
+      "type": "features",
+      "target": "character:laboon",
+      "qualifiers": {
+        "appearance_type": "cover_story"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:scopper-gaban",
+      "qualifiers": {
+        "appearance_type": "cover_story"
+      }
     }
   ],
   "slug_history": [

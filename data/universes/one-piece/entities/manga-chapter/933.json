@@ -58,6 +58,73 @@
     {
       "type": "features",
       "target": "character:brook"
+    },
+    {
+      "type": "features",
+      "target": "character:zeus"
+    },
+    {
+      "type": "features",
+      "target": "character:big-mom"
+    },
+    {
+      "type": "features",
+      "target": "character:napoleon"
+    },
+    {
+      "type": "features",
+      "target": "character:momonosuke"
+    },
+    {
+      "type": "features",
+      "target": "character:kikunojo"
+    },
+    {
+      "type": "features",
+      "target": "character:shinobu"
+    },
+    {
+      "type": "features",
+      "target": "character:kurozumi-orochi"
+    },
+    {
+      "type": "features",
+      "target": "character:denjiro"
+    },
+    {
+      "type": "features",
+      "target": "character:daikoku"
+    },
+    {
+      "type": "features",
+      "target": "character:hanzo"
+    },
+    {
+      "type": "features",
+      "target": "character:fujin"
+    },
+    {
+      "type": "features",
+      "target": "character:raijin"
+    },
+    {
+      "type": "features",
+      "target": "character:toko"
+    },
+    {
+      "type": "features",
+      "target": "character:tama"
+    },
+    {
+      "type": "features",
+      "target": "character:tsurujo"
+    },
+    {
+      "type": "features",
+      "target": "character:enel",
+      "qualifiers": {
+        "appearance_type": "cover_story"
+      }
     }
   ],
   "slug_history": [

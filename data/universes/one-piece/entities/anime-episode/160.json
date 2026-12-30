@@ -43,6 +43,22 @@
     {
       "type": "features",
       "target": "character:tony-tony-chopper"
+    },
+    {
+      "type": "features",
+      "target": "character:gedatsu"
+    },
+    {
+      "type": "features",
+      "target": "character:shura"
+    },
+    {
+      "type": "features",
+      "target": "character:satori"
+    },
+    {
+      "type": "features",
+      "target": "character:ohm"
     }
   ],
   "slug_history": [

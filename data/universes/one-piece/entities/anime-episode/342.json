@@ -51,6 +51,14 @@
     {
       "type": "features",
       "target": "character:roronoa-zoro"
+    },
+    {
+      "type": "features",
+      "target": "character:hogback"
+    },
+    {
+      "type": "features",
+      "target": "character:cindry"
     }
   ],
   "slug_history": [

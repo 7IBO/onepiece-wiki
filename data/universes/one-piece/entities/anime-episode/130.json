@@ -59,6 +59,61 @@
     {
       "type": "features",
       "target": "character:nico-robin"
+    },
+    {
+      "type": "features",
+      "target": "character:hina"
+    },
+    {
+      "type": "features",
+      "target": "character:jango"
+    },
+    {
+      "type": "features",
+      "target": "character:nefertari-cobra"
+    },
+    {
+      "type": "features",
+      "target": "character:nefertari-vivi"
+    },
+    {
+      "type": "features",
+      "target": "character:karoo"
+    },
+    {
+      "type": "features",
+      "target": "character:toto"
+    },
+    {
+      "type": "features",
+      "target": "character:koza"
+    },
+    {
+      "type": "features",
+      "target": "character:hasami"
+    },
+    {
+      "type": "features",
+      "target": "character:matsuge"
+    },
+    {
+      "type": "features",
+      "target": "character:pell"
+    },
+    {
+      "type": "features",
+      "target": "character:smoker"
+    },
+    {
+      "type": "features",
+      "target": "character:tashigi"
+    },
+    {
+      "type": "features",
+      "target": "character:crocodile",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
     }
   ],
   "slug_history": [

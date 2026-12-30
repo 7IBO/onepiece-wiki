@@ -88,6 +88,54 @@
     {
       "type": "features",
       "target": "character:franky"
+    },
+    {
+      "type": "features",
+      "target": "character:rob-lucci"
+    },
+    {
+      "type": "features",
+      "target": "character:hattori"
+    },
+    {
+      "type": "features",
+      "target": "character:kaku"
+    },
+    {
+      "type": "features",
+      "target": "character:kalifa"
+    },
+    {
+      "type": "features",
+      "target": "character:mozu-and-kiwi"
+    },
+    {
+      "type": "features",
+      "target": "character:tom",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:iceburg",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:kokoro",
+      "qualifiers": {
+        "appearance_type": "photograph"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:yokozuna",
+      "qualifiers": {
+        "appearance_type": "photograph"
+      }
     }
   ],
   "slug_history": [

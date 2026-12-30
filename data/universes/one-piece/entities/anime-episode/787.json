@@ -50,6 +50,30 @@
     {
       "type": "features",
       "target": "character:sanji"
+    },
+    {
+      "type": "features",
+      "target": "character:pedro"
+    },
+    {
+      "type": "features",
+      "target": "character:rabiyan"
+    },
+    {
+      "type": "features",
+      "target": "character:nitro"
+    },
+    {
+      "type": "features",
+      "target": "character:vito"
+    },
+    {
+      "type": "features",
+      "target": "character:vinsmoke-ichiji"
+    },
+    {
+      "type": "features",
+      "target": "character:vinsmoke-niji"
     }
   ],
   "slug_history": [

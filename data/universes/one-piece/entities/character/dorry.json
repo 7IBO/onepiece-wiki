@@ -54,7 +54,8 @@
       "type": "member-of",
       "target": "crew:giant-warrior-pirates",
       "qualifiers": {
-        "since": "manga-chapter:117"
+        "since": "manga-chapter:117",
+        "role": "captain"
       }
     },
     {

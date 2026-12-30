@@ -62,6 +62,25 @@
     {
       "type": "features",
       "target": "character:nico-robin"
+    },
+    {
+      "type": "features",
+      "target": "character:wapol",
+      "qualifiers": {
+        "appearance_type": "cover_story"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:conis"
+    },
+    {
+      "type": "features",
+      "target": "character:pagaya"
+    },
+    {
+      "type": "features",
+      "target": "character:su"
     }
   ],
   "slug_history": [

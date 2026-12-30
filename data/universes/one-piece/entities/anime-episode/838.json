@@ -143,6 +143,117 @@
     {
       "type": "features",
       "target": "character:brook"
+    },
+    {
+      "type": "features",
+      "target": "character:big-mom"
+    },
+    {
+      "type": "features",
+      "target": "character:napoleon"
+    },
+    {
+      "type": "features",
+      "target": "character:gotti"
+    },
+    {
+      "type": "features",
+      "target": "character:vito"
+    },
+    {
+      "type": "features",
+      "target": "character:vinsmoke-ichiji"
+    },
+    {
+      "type": "features",
+      "target": "character:vinsmoke-judge"
+    },
+    {
+      "type": "features",
+      "target": "character:vinsmoke-reiju"
+    },
+    {
+      "type": "features",
+      "target": "character:vinsmoke-niji"
+    },
+    {
+      "type": "features",
+      "target": "character:pedro"
+    },
+    {
+      "type": "features",
+      "target": "character:morgans"
+    },
+    {
+      "type": "features",
+      "target": "character:stussy"
+    },
+    {
+      "type": "features",
+      "target": "character:lu-feld"
+    },
+    {
+      "type": "features",
+      "target": "character:drug-peclo"
+    },
+    {
+      "type": "features",
+      "target": "character:giberson"
+    },
+    {
+      "type": "features",
+      "target": "character:caesar-clown"
+    },
+    {
+      "type": "features",
+      "target": "character:raideen",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:hajrudin",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:jarul",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:streusen"
+    },
+    {
+      "type": "features",
+      "target": "character:prometheus",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:zeus",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:charlotte-mobile"
+    },
+    {
+      "type": "features",
+      "target": "character:charlotte-zuccotto"
+    },
+    {
+      "type": "features",
+      "target": "character:charlotte-high-fat"
     }
   ],
   "slug_history": [

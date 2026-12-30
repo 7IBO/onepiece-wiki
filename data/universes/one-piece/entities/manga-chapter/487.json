@@ -53,6 +53,39 @@
     {
       "type": "features",
       "target": "character:brook"
+    },
+    {
+      "type": "features",
+      "target": "character:yorki"
+    },
+    {
+      "type": "features",
+      "target": "character:mizuta-madaisuki"
+    },
+    {
+      "type": "features",
+      "target": "character:laboon"
+    },
+    {
+      "type": "features",
+      "target": "character:iceburg",
+      "qualifiers": {
+        "appearance_type": "cover_story"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:tyrannosaurus",
+      "qualifiers": {
+        "appearance_type": "cover_story"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:lulu",
+      "qualifiers": {
+        "appearance_type": "cover_story"
+      }
     }
   ],
   "slug_history": [

@@ -54,6 +54,21 @@
     {
       "type": "features",
       "target": "character:usopp"
+    },
+    {
+      "type": "features",
+      "target": "character:mohji"
+    },
+    {
+      "type": "features",
+      "target": "character:silvers-rayleigh",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:poro"
     }
   ],
   "slug_history": [

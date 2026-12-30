@@ -62,6 +62,26 @@
     {
       "type": "features",
       "target": "character:tony-tony-chopper"
+    },
+    {
+      "type": "features",
+      "target": "character:spandam"
+    },
+    {
+      "type": "features",
+      "target": "character:zambai"
+    },
+    {
+      "type": "features",
+      "target": "character:kiev"
+    },
+    {
+      "type": "features",
+      "target": "character:tamagon"
+    },
+    {
+      "type": "features",
+      "target": "character:yokozuna"
     }
   ],
   "slug_history": [

@@ -35,6 +35,66 @@
     {
       "type": "features",
       "target": "character:portgas-d-ace"
+    },
+    {
+      "type": "features",
+      "target": "character:holed-em"
+    },
+    {
+      "type": "features",
+      "target": "character:kikunojo"
+    },
+    {
+      "type": "features",
+      "target": "character:kamijiro"
+    },
+    {
+      "type": "features",
+      "target": "character:tama"
+    },
+    {
+      "type": "features",
+      "target": "character:komachiyo"
+    },
+    {
+      "type": "features",
+      "target": "character:hihimaru",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:urashima"
+    },
+    {
+      "type": "features",
+      "target": "character:kaidou",
+      "qualifiers": {
+        "appearance_type": "imagined"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:jack",
+      "qualifiers": {
+        "appearance_type": "imagined"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:zunesha",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:speed"
+    },
+    {
+      "type": "features",
+      "target": "character:trafalgar-law"
     }
   ],
   "slug_history": [

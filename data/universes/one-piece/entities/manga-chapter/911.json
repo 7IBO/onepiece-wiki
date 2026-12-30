@@ -109,6 +109,22 @@
       "qualifiers": {
         "appearance_type": "cover_story"
       }
+    },
+    {
+      "type": "features",
+      "target": "character:hihimaru"
+    },
+    {
+      "type": "features",
+      "target": "character:tama"
+    },
+    {
+      "type": "features",
+      "target": "character:tenguyama-hitetsu"
+    },
+    {
+      "type": "features",
+      "target": "character:komachiyo"
     }
   ],
   "slug_history": [

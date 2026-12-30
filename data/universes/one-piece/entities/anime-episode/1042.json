@@ -45,6 +45,49 @@
     {
       "type": "features",
       "target": "character:nico-robin"
+    },
+    {
+      "type": "features",
+      "target": "character:yamato"
+    },
+    {
+      "type": "features",
+      "target": "character:kaidou"
+    },
+    {
+      "type": "features",
+      "target": "character:sasaki"
+    },
+    {
+      "type": "features",
+      "target": "character:nico-olvia"
+    },
+    {
+      "type": "features",
+      "target": "character:clou-d-clover"
+    },
+    {
+      "type": "features",
+      "target": "character:jaguar-d-saul"
+    },
+    {
+      "type": "features",
+      "target": "character:spandine",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:nure-onna"
+    },
+    {
+      "type": "features",
+      "target": "character:kunyun"
+    },
+    {
+      "type": "features",
+      "target": "character:tenjo-sagari"
     }
   ],
   "slug_history": [

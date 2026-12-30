@@ -49,6 +49,48 @@
       "qualifiers": {
         "appearance_type": "flashback"
       }
+    },
+    {
+      "type": "features",
+      "target": "character:nefertari-vivi"
+    },
+    {
+      "type": "features",
+      "target": "character:karoo"
+    },
+    {
+      "type": "features",
+      "target": "character:krieg",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:morgan",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:koby"
+    },
+    {
+      "type": "features",
+      "target": "character:helmeppo"
+    },
+    {
+      "type": "features",
+      "target": "character:rika"
+    },
+    {
+      "type": "features",
+      "target": "character:ririka"
+    },
+    {
+      "type": "features",
+      "target": "character:garp"
     }
   ],
   "slug_history": [

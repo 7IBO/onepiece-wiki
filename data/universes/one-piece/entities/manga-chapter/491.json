@@ -70,6 +70,30 @@
     {
       "type": "features",
       "target": "character:brook"
+    },
+    {
+      "type": "features",
+      "target": "character:macro"
+    },
+    {
+      "type": "features",
+      "target": "character:gyaro"
+    },
+    {
+      "type": "features",
+      "target": "character:tansui"
+    },
+    {
+      "type": "features",
+      "target": "character:duval"
+    },
+    {
+      "type": "features",
+      "target": "character:pappag"
+    },
+    {
+      "type": "features",
+      "target": "character:kokoro"
     }
   ],
   "slug_history": [

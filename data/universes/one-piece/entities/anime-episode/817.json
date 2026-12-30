@@ -35,6 +35,50 @@
     {
       "type": "features",
       "target": "character:sanji"
+    },
+    {
+      "type": "features",
+      "target": "character:eggplant-soldier"
+    },
+    {
+      "type": "features",
+      "target": "character:nitro"
+    },
+    {
+      "type": "features",
+      "target": "character:vinsmoke-reiju"
+    },
+    {
+      "type": "features",
+      "target": "character:rabiyan"
+    },
+    {
+      "type": "features",
+      "target": "character:vinsmoke-judge",
+      "qualifiers": {
+        "appearance_type": "imagined"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:vinsmoke-ichiji",
+      "qualifiers": {
+        "appearance_type": "imagined"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:vinsmoke-yonji",
+      "qualifiers": {
+        "appearance_type": "imagined"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:vinsmoke-niji",
+      "qualifiers": {
+        "appearance_type": "imagined"
+      }
     }
   ],
   "slug_history": [

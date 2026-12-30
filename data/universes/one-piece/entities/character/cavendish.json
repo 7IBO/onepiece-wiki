@@ -63,7 +63,8 @@
       "type": "member-of",
       "target": "crew:beautiful-pirates",
       "qualifiers": {
-        "since": "manga-chapter:704"
+        "since": "manga-chapter:704",
+        "role": "captain"
       }
     },
     {

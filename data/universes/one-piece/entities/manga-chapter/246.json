@@ -56,6 +56,22 @@
       "qualifiers": {
         "appearance_type": "cover_story"
       }
+    },
+    {
+      "type": "features",
+      "target": "character:ohm"
+    },
+    {
+      "type": "features",
+      "target": "character:shura"
+    },
+    {
+      "type": "features",
+      "target": "character:gedatsu"
+    },
+    {
+      "type": "features",
+      "target": "character:satori"
     }
   ],
   "slug_history": [

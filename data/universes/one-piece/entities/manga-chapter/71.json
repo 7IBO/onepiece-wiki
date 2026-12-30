@@ -65,6 +65,25 @@
     {
       "type": "features",
       "target": "character:nami"
+    },
+    {
+      "type": "features",
+      "target": "character:richie",
+      "qualifiers": {
+        "appearance_type": "cover_story"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:kuroobi"
+    },
+    {
+      "type": "features",
+      "target": "character:nojiko"
+    },
+    {
+      "type": "features",
+      "target": "character:genzo"
     }
   ],
   "slug_history": [

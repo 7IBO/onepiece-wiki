@@ -134,6 +134,89 @@
     {
       "type": "features",
       "target": "character:nico-robin"
+    },
+    {
+      "type": "features",
+      "target": "character:jango",
+      "qualifiers": {
+        "appearance_type": "cover_story"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:nefertari-cobra"
+    },
+    {
+      "type": "features",
+      "target": "character:nefertari-vivi"
+    },
+    {
+      "type": "features",
+      "target": "character:pell"
+    },
+    {
+      "type": "features",
+      "target": "character:karoo"
+    },
+    {
+      "type": "features",
+      "target": "character:crocodile"
+    },
+    {
+      "type": "features",
+      "target": "character:mr-3",
+      "qualifiers": {
+        "appearance_type": "portrait"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:miss-goldenweek",
+      "qualifiers": {
+        "appearance_type": "portrait"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:mr-5",
+      "qualifiers": {
+        "appearance_type": "portrait"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:miss-valentine",
+      "qualifiers": {
+        "appearance_type": "portrait"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:miss-father-s-day",
+      "qualifiers": {
+        "appearance_type": "mentioned"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:igaram",
+      "qualifiers": {
+        "appearance_type": "portrait"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:miss-monday",
+      "qualifiers": {
+        "appearance_type": "portrait"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:miss-friday",
+      "qualifiers": {
+        "appearance_type": "portrait"
+      }
     }
   ],
   "slug_history": [

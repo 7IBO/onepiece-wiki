@@ -81,6 +81,14 @@
       "qualifiers": {
         "appearance_type": "cover_story"
       }
+    },
+    {
+      "type": "features",
+      "target": "character:perona"
+    },
+    {
+      "type": "features",
+      "target": "character:kumashi"
     }
   ],
   "slug_history": [

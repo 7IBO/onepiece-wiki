@@ -27,6 +27,10 @@
     {
       "type": "features",
       "target": "character:sabo"
+    },
+    {
+      "type": "features",
+      "target": "character:magra"
     }
   ],
   "slug_history": [

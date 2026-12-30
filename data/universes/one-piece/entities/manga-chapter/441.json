@@ -34,6 +34,44 @@
     {
       "type": "features",
       "target": "character:portgas-d-ace"
+    },
+    {
+      "type": "features",
+      "target": "character:blackbeard"
+    },
+    {
+      "type": "features",
+      "target": "character:van-augur"
+    },
+    {
+      "type": "features",
+      "target": "character:jesus-burgess"
+    },
+    {
+      "type": "features",
+      "target": "character:doc-q"
+    },
+    {
+      "type": "features",
+      "target": "character:stronger"
+    },
+    {
+      "type": "features",
+      "target": "character:laffitte"
+    },
+    {
+      "type": "features",
+      "target": "character:enel",
+      "qualifiers": {
+        "appearance_type": "cover_story"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:spacey",
+      "qualifiers": {
+        "appearance_type": "cover_story"
+      }
     }
   ],
   "slug_history": [

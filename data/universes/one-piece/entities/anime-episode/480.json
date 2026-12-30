@@ -50,6 +50,66 @@
     {
       "type": "features",
       "target": "character:buggy"
+    },
+    {
+      "type": "features",
+      "target": "character:garp"
+    },
+    {
+      "type": "features",
+      "target": "character:sengoku"
+    },
+    {
+      "type": "features",
+      "target": "character:little-oars-jr"
+    },
+    {
+      "type": "features",
+      "target": "character:koby"
+    },
+    {
+      "type": "features",
+      "target": "character:helmeppo"
+    },
+    {
+      "type": "features",
+      "target": "character:boa-hancock"
+    },
+    {
+      "type": "features",
+      "target": "character:salome"
+    },
+    {
+      "type": "features",
+      "target": "character:inazuma"
+    },
+    {
+      "type": "features",
+      "target": "character:emporio-ivankov"
+    },
+    {
+      "type": "features",
+      "target": "character:whitebeard"
+    },
+    {
+      "type": "features",
+      "target": "character:momonga"
+    },
+    {
+      "type": "features",
+      "target": "character:yamakaji"
+    },
+    {
+      "type": "features",
+      "target": "character:onigumo"
+    },
+    {
+      "type": "features",
+      "target": "character:strawberry"
+    },
+    {
+      "type": "features",
+      "target": "character:mr-3"
     }
   ],
   "slug_history": [

@@ -63,6 +63,38 @@
     {
       "type": "features",
       "target": "character:kuro"
+    },
+    {
+      "type": "features",
+      "target": "character:hiriluk"
+    },
+    {
+      "type": "features",
+      "target": "character:kaya"
+    },
+    {
+      "type": "features",
+      "target": "character:kuina"
+    },
+    {
+      "type": "features",
+      "target": "character:zeff"
+    },
+    {
+      "type": "features",
+      "target": "character:wapol"
+    },
+    {
+      "type": "features",
+      "target": "character:krieg"
+    },
+    {
+      "type": "features",
+      "target": "character:crocodile"
+    },
+    {
+      "type": "features",
+      "target": "character:enel"
     }
   ],
   "slug_history": [

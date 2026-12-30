@@ -47,6 +47,60 @@
     {
       "type": "features",
       "target": "character:nami"
+    },
+    {
+      "type": "features",
+      "target": "character:koala"
+    },
+    {
+      "type": "features",
+      "target": "character:hatchan"
+    },
+    {
+      "type": "features",
+      "target": "character:fisher-tiger"
+    },
+    {
+      "type": "features",
+      "target": "character:otohime",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:gyaro"
+    },
+    {
+      "type": "features",
+      "target": "character:macro"
+    },
+    {
+      "type": "features",
+      "target": "character:tansui"
+    },
+    {
+      "type": "features",
+      "target": "character:kuroobi"
+    },
+    {
+      "type": "features",
+      "target": "character:megalo"
+    },
+    {
+      "type": "features",
+      "target": "character:shirahoshi"
+    },
+    {
+      "type": "features",
+      "target": "character:strawberry"
+    },
+    {
+      "type": "features",
+      "target": "character:neptune",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
     }
   ],
   "slug_history": [

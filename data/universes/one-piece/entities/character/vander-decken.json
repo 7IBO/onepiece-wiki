@@ -54,7 +54,8 @@
       "type": "member-of",
       "target": "crew:flying-pirates",
       "qualifiers": {
-        "since": "manga-chapter:606"
+        "since": "manga-chapter:606",
+        "role": "captain"
       }
     }
   ]

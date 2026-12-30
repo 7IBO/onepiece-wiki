@@ -42,6 +42,30 @@
     {
       "type": "features",
       "target": "character:nami"
+    },
+    {
+      "type": "features",
+      "target": "character:jango"
+    },
+    {
+      "type": "features",
+      "target": "character:kaya"
+    },
+    {
+      "type": "features",
+      "target": "character:piiman"
+    },
+    {
+      "type": "features",
+      "target": "character:tamanegi"
+    },
+    {
+      "type": "features",
+      "target": "character:ninjin"
+    },
+    {
+      "type": "features",
+      "target": "character:merry"
     }
   ],
   "slug_history": [

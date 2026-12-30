@@ -50,7 +50,8 @@
       "qualifiers": {
         "since": "manga-chapter:620",
         "until": "manga-chapter:620",
-        "loyalty_status": "former_member"
+        "loyalty_status": "former_member",
+        "role": "captain"
       }
     }
   ]

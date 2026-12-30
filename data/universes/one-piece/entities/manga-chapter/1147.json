@@ -74,6 +74,95 @@
     {
       "type": "features",
       "target": "character:jinbe"
+    },
+    {
+      "type": "features",
+      "target": "character:dorry"
+    },
+    {
+      "type": "features",
+      "target": "character:oimo"
+    },
+    {
+      "type": "features",
+      "target": "character:kashii"
+    },
+    {
+      "type": "features",
+      "target": "character:jewelry-bonney"
+    },
+    {
+      "type": "features",
+      "target": "character:jarul"
+    },
+    {
+      "type": "features",
+      "target": "character:kiba"
+    },
+    {
+      "type": "features",
+      "target": "character:jaguar-d-saul"
+    },
+    {
+      "type": "features",
+      "target": "character:ripley"
+    },
+    {
+      "type": "features",
+      "target": "character:scopper-gaban"
+    },
+    {
+      "type": "features",
+      "target": "character:ylva"
+    },
+    {
+      "type": "features",
+      "target": "character:ronja"
+    },
+    {
+      "type": "features",
+      "target": "character:olav"
+    },
+    {
+      "type": "features",
+      "target": "character:johanna"
+    },
+    {
+      "type": "features",
+      "target": "character:lilith"
+    },
+    {
+      "type": "features",
+      "target": "character:yamato",
+      "qualifiers": {
+        "appearance_type": "cover_story"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:raizo",
+      "qualifiers": {
+        "appearance_type": "cover_story"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:tama",
+      "qualifiers": {
+        "appearance_type": "cover_story"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:gunko"
+    },
+    {
+      "type": "features",
+      "target": "character:shepherd-sommers"
+    },
+    {
+      "type": "features",
+      "target": "character:rimoshifu-killingham"
     }
   ],
   "slug_history": [

@@ -42,6 +42,22 @@
     {
       "type": "features",
       "target": "character:roronoa-zoro"
+    },
+    {
+      "type": "features",
+      "target": "character:heppoko"
+    },
+    {
+      "type": "features",
+      "target": "character:peppoko"
+    },
+    {
+      "type": "features",
+      "target": "character:poppoko"
+    },
+    {
+      "type": "features",
+      "target": "character:koby"
     }
   ],
   "slug_history": [

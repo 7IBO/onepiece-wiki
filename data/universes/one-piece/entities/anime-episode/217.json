@@ -51,6 +51,22 @@
     {
       "type": "features",
       "target": "character:nico-robin"
+    },
+    {
+      "type": "features",
+      "target": "character:foxy"
+    },
+    {
+      "type": "features",
+      "target": "character:porche"
+    },
+    {
+      "type": "features",
+      "target": "character:pickles"
+    },
+    {
+      "type": "features",
+      "target": "character:itomimizu"
     }
   ],
   "slug_history": [

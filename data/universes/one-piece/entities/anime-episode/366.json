@@ -55,6 +55,22 @@
     {
       "type": "features",
       "target": "character:nami"
+    },
+    {
+      "type": "features",
+      "target": "character:oars"
+    },
+    {
+      "type": "features",
+      "target": "character:perona"
+    },
+    {
+      "type": "features",
+      "target": "character:lola"
+    },
+    {
+      "type": "features",
+      "target": "character:gecko-moria"
     }
   ],
   "slug_history": [

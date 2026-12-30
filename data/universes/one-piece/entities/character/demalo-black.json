@@ -59,7 +59,8 @@
       "type": "member-of",
       "target": "crew:fake-straw-hat-crew",
       "qualifiers": {
-        "since": "manga-chapter:598"
+        "since": "manga-chapter:598",
+        "role": "captain"
       }
     },
     {

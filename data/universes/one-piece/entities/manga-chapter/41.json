@@ -81,6 +81,40 @@
       "qualifiers": {
         "appearance_type": "cover_story"
       }
+    },
+    {
+      "type": "features",
+      "target": "character:yasopp",
+      "qualifiers": {
+        "appearance_type": "cover_story"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:lucky-roux",
+      "qualifiers": {
+        "appearance_type": "cover_story"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:kaya"
+    },
+    {
+      "type": "features",
+      "target": "character:merry"
+    },
+    {
+      "type": "features",
+      "target": "character:piiman"
+    },
+    {
+      "type": "features",
+      "target": "character:ninjin"
+    },
+    {
+      "type": "features",
+      "target": "character:tamanegi"
     }
   ],
   "slug_history": [

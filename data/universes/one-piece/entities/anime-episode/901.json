@@ -35,6 +35,75 @@
     {
       "type": "features",
       "target": "character:roronoa-zoro"
+    },
+    {
+      "type": "features",
+      "target": "character:gazelleman"
+    },
+    {
+      "type": "features",
+      "target": "character:tsurujo"
+    },
+    {
+      "type": "features",
+      "target": "character:kikunojo"
+    },
+    {
+      "type": "features",
+      "target": "character:komachiyo"
+    },
+    {
+      "type": "features",
+      "target": "character:tama"
+    },
+    {
+      "type": "features",
+      "target": "character:kamijiro"
+    },
+    {
+      "type": "features",
+      "target": "character:speed",
+      "qualifiers": {
+        "appearance_type": "imagined"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:urashima"
+    },
+    {
+      "type": "features",
+      "target": "character:mouseman"
+    },
+    {
+      "type": "features",
+      "target": "character:holed-em"
+    },
+    {
+      "type": "features",
+      "target": "character:hihimaru",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:tenguyama-hitetsu",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:shachi"
+    },
+    {
+      "type": "features",
+      "target": "character:penguin"
+    },
+    {
+      "type": "features",
+      "target": "character:trafalgar-law"
     }
   ],
   "slug_history": [

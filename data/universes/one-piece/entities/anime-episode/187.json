@@ -35,6 +35,38 @@
     {
       "type": "features",
       "target": "character:sanji"
+    },
+    {
+      "type": "features",
+      "target": "character:enel"
+    },
+    {
+      "type": "features",
+      "target": "character:wyper"
+    },
+    {
+      "type": "features",
+      "target": "character:kalgara"
+    },
+    {
+      "type": "features",
+      "target": "character:noland"
+    },
+    {
+      "type": "features",
+      "target": "character:mousse"
+    },
+    {
+      "type": "features",
+      "target": "character:herb"
+    },
+    {
+      "type": "features",
+      "target": "character:seto"
+    },
+    {
+      "type": "features",
+      "target": "character:kashigami"
     }
   ],
   "slug_history": [

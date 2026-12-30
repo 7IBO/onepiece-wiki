@@ -58,6 +58,22 @@
     {
       "type": "features",
       "target": "character:usopp"
+    },
+    {
+      "type": "features",
+      "target": "character:jango"
+    },
+    {
+      "type": "features",
+      "target": "character:sham"
+    },
+    {
+      "type": "features",
+      "target": "character:merry"
+    },
+    {
+      "type": "features",
+      "target": "character:tamanegi"
     }
   ],
   "slug_history": [

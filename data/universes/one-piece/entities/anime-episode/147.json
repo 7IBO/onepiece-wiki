@@ -61,6 +61,22 @@
     {
       "type": "features",
       "target": "character:nico-robin"
+    },
+    {
+      "type": "features",
+      "target": "character:sarquiss"
+    },
+    {
+      "type": "features",
+      "target": "character:lily"
+    },
+    {
+      "type": "features",
+      "target": "character:blackbeard"
+    },
+    {
+      "type": "features",
+      "target": "character:shoujou"
     }
   ],
   "slug_history": [

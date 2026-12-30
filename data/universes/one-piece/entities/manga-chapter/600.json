@@ -93,6 +93,26 @@
     {
       "type": "features",
       "target": "character:brook"
+    },
+    {
+      "type": "features",
+      "target": "character:drip"
+    },
+    {
+      "type": "features",
+      "target": "character:coribou"
+    },
+    {
+      "type": "features",
+      "target": "character:silvers-rayleigh"
+    },
+    {
+      "type": "features",
+      "target": "character:shakky"
+    },
+    {
+      "type": "features",
+      "target": "character:sancrin"
     }
   ],
   "slug_history": [

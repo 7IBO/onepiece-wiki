@@ -68,6 +68,23 @@
       "qualifiers": {
         "role": "primary_portrait"
       }
+    },
+    {
+      "type": "member-of",
+      "target": "crew:gecko-pirates",
+      "qualifiers": {
+        "role": "captain",
+        "since": "manga-chapter:969",
+        "until": "manga-chapter:969"
+      }
+    },
+    {
+      "type": "member-of",
+      "target": "crew:thriller-bark-pirates",
+      "qualifiers": {
+        "role": "captain",
+        "since": "manga-chapter:450"
+      }
     }
   ]
 }

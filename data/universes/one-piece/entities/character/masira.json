@@ -36,7 +36,8 @@
       "type": "member-of",
       "target": "crew:masira-pirates",
       "qualifiers": {
-        "since": "manga-chapter:219"
+        "since": "manga-chapter:219",
+        "role": "captain"
       }
     },
     {

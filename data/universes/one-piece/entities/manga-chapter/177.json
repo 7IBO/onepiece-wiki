@@ -58,6 +58,22 @@
     {
       "type": "features",
       "target": "character:nico-robin"
+    },
+    {
+      "type": "features",
+      "target": "character:nefertari-vivi"
+    },
+    {
+      "type": "features",
+      "target": "character:crocodile"
+    },
+    {
+      "type": "features",
+      "target": "character:matsuge"
+    },
+    {
+      "type": "features",
+      "target": "character:hasami"
     }
   ],
   "slug_history": [

@@ -19,6 +19,30 @@
     {
       "type": "features",
       "target": "character:coburn"
+    },
+    {
+      "type": "features",
+      "target": "character:seto"
+    },
+    {
+      "type": "features",
+      "target": "character:kalgara"
+    },
+    {
+      "type": "features",
+      "target": "character:noland"
+    },
+    {
+      "type": "features",
+      "target": "character:mousse"
+    },
+    {
+      "type": "features",
+      "target": "character:herb"
+    },
+    {
+      "type": "features",
+      "target": "character:nola"
     }
   ],
   "slug_history": [

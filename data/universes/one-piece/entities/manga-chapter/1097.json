@@ -38,6 +38,33 @@
     {
       "type": "features",
       "target": "character:belo-betty"
+    },
+    {
+      "type": "features",
+      "target": "character:bartholomew-kuma"
+    },
+    {
+      "type": "features",
+      "target": "character:ginny"
+    },
+    {
+      "type": "features",
+      "target": "character:gyogyo"
+    },
+    {
+      "type": "features",
+      "target": "character:clapp",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:dragon"
+    },
+    {
+      "type": "features",
+      "target": "character:emporio-ivankov"
     }
   ],
   "slug_history": [

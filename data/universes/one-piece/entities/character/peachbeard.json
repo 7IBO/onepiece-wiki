@@ -40,7 +40,8 @@
       "type": "member-of",
       "target": "crew:peachbeard-pirates",
       "qualifiers": {
-        "since": "manga-chapter:904"
+        "since": "manga-chapter:904",
+        "role": "captain"
       }
     }
   ]

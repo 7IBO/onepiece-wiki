@@ -51,7 +51,8 @@
       "type": "member-of",
       "target": "crew:whitebeard-pirates",
       "qualifiers": {
-        "since": "manga-chapter:234"
+        "since": "manga-chapter:234",
+        "role": "captain"
       }
     },
     {

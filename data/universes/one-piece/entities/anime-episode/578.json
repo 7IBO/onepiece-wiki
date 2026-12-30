@@ -59,6 +59,10 @@
     {
       "type": "features",
       "target": "character:nico-robin"
+    },
+    {
+      "type": "features",
+      "target": "character:momonga"
     }
   ],
   "slug_history": [

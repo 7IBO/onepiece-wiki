@@ -47,6 +47,26 @@
     {
       "type": "features",
       "target": "character:roronoa-zoro"
+    },
+    {
+      "type": "features",
+      "target": "character:smoker"
+    },
+    {
+      "type": "features",
+      "target": "character:nefertari-vivi"
+    },
+    {
+      "type": "features",
+      "target": "character:karoo"
+    },
+    {
+      "type": "features",
+      "target": "character:mr-mellow"
+    },
+    {
+      "type": "features",
+      "target": "character:tashigi"
     }
   ],
   "slug_history": [

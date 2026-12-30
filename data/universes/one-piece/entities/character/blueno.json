@@ -9,13 +9,13 @@
       {
         "value_key": "character.blueno.name.common",
         "name_type": "common",
-        "since": "manga-chapter:325"
+        "since": "manga-chapter:339"
       }
     ],
     "status": [
       {
         "value": "alive",
-        "since": "manga-chapter:325"
+        "since": "manga-chapter:339"
       }
     ],
     "height": [
@@ -36,7 +36,7 @@
       "type": "ate-fruit",
       "target": "devil-fruit:doa-doa-no-mi",
       "qualifiers": {
-        "since": "manga-chapter:343"
+        "since": "manga-chapter:345"
       }
     },
     {

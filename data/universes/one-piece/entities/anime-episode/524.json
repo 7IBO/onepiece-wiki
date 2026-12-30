@@ -55,6 +55,21 @@
     {
       "type": "features",
       "target": "character:nico-robin"
+    },
+    {
+      "type": "features",
+      "target": "character:coribou"
+    },
+    {
+      "type": "features",
+      "target": "character:momoo"
+    },
+    {
+      "type": "features",
+      "target": "character:kokoro",
+      "qualifiers": {
+        "appearance_type": "photograph"
+      }
     }
   ],
   "slug_history": [

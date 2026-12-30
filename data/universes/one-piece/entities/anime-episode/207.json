@@ -51,6 +51,30 @@
     {
       "type": "features",
       "target": "character:tony-tony-chopper"
+    },
+    {
+      "type": "features",
+      "target": "character:sarquiss"
+    },
+    {
+      "type": "features",
+      "target": "character:lily"
+    },
+    {
+      "type": "features",
+      "target": "character:donquixote-doflamingo"
+    },
+    {
+      "type": "features",
+      "target": "character:shelly"
+    },
+    {
+      "type": "features",
+      "target": "character:tonjit"
+    },
+    {
+      "type": "features",
+      "target": "character:foxy"
     }
   ],
   "slug_history": [

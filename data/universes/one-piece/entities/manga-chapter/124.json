@@ -61,6 +61,30 @@
       "qualifiers": {
         "appearance_type": "cover_story"
       }
+    },
+    {
+      "type": "features",
+      "target": "character:dorry"
+    },
+    {
+      "type": "features",
+      "target": "character:nefertari-vivi"
+    },
+    {
+      "type": "features",
+      "target": "character:karoo"
+    },
+    {
+      "type": "features",
+      "target": "character:miss-goldenweek"
+    },
+    {
+      "type": "features",
+      "target": "character:mr-5"
+    },
+    {
+      "type": "features",
+      "target": "character:miss-valentine"
     }
   ],
   "slug_history": [

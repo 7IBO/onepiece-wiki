@@ -50,6 +50,46 @@
     {
       "type": "features",
       "target": "character:nami"
+    },
+    {
+      "type": "features",
+      "target": "character:conis"
+    },
+    {
+      "type": "features",
+      "target": "character:pagaya"
+    },
+    {
+      "type": "features",
+      "target": "character:ohm"
+    },
+    {
+      "type": "features",
+      "target": "character:fuza"
+    },
+    {
+      "type": "features",
+      "target": "character:shura"
+    },
+    {
+      "type": "features",
+      "target": "character:satori"
+    },
+    {
+      "type": "features",
+      "target": "character:wyper"
+    },
+    {
+      "type": "features",
+      "target": "character:gedatsu"
+    },
+    {
+      "type": "features",
+      "target": "character:mckinley"
+    },
+    {
+      "type": "features",
+      "target": "character:su"
     }
   ],
   "slug_history": [

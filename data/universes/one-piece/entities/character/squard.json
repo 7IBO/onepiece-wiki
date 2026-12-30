@@ -42,7 +42,8 @@
       "type": "member-of",
       "target": "crew:maelstrom-spider-pirates",
       "qualifiers": {
-        "since": "manga-chapter:551"
+        "since": "manga-chapter:551",
+        "role": "captain"
       }
     },
     {

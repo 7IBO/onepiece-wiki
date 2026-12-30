@@ -43,6 +43,22 @@
     {
       "type": "features",
       "target": "character:roronoa-zoro"
+    },
+    {
+      "type": "features",
+      "target": "character:nefertari-vivi"
+    },
+    {
+      "type": "features",
+      "target": "character:igaram"
+    },
+    {
+      "type": "features",
+      "target": "character:miss-friday"
+    },
+    {
+      "type": "features",
+      "target": "character:miss-monday"
     }
   ],
   "slug_history": [

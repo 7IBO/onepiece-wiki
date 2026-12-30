@@ -55,6 +55,58 @@
     {
       "type": "features",
       "target": "character:nami"
+    },
+    {
+      "type": "features",
+      "target": "character:nola"
+    },
+    {
+      "type": "features",
+      "target": "character:noland"
+    },
+    {
+      "type": "features",
+      "target": "character:mousse"
+    },
+    {
+      "type": "features",
+      "target": "character:kalgara"
+    },
+    {
+      "type": "features",
+      "target": "character:seto"
+    },
+    {
+      "type": "features",
+      "target": "character:herb"
+    },
+    {
+      "type": "features",
+      "target": "character:wyper"
+    },
+    {
+      "type": "features",
+      "target": "character:enel"
+    },
+    {
+      "type": "features",
+      "target": "character:mckinley"
+    },
+    {
+      "type": "features",
+      "target": "character:conis"
+    },
+    {
+      "type": "features",
+      "target": "character:su"
+    },
+    {
+      "type": "features",
+      "target": "character:gan-fall"
+    },
+    {
+      "type": "features",
+      "target": "character:pierre"
     }
   ],
   "slug_history": [

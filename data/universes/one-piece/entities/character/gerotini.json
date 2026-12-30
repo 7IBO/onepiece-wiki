@@ -30,7 +30,8 @@
       "type": "member-of",
       "target": "crew:puddle-pirates",
       "qualifiers": {
-        "since": "manga-chapter:1079"
+        "since": "manga-chapter:1079",
+        "role": "captain"
       }
     },
     {

@@ -51,6 +51,14 @@
     {
       "type": "features",
       "target": "character:sanji"
+    },
+    {
+      "type": "features",
+      "target": "character:bartholomew-kuma"
+    },
+    {
+      "type": "features",
+      "target": "character:charlotte-lola"
     }
   ],
   "slug_history": [

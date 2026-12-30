@@ -61,6 +61,14 @@
       "qualifiers": {
         "role": "primary_portrait"
       }
+    },
+    {
+      "type": "member-of",
+      "target": "crew:on-air-pirates",
+      "qualifiers": {
+        "role": "captain",
+        "since": "manga-chapter:498"
+      }
     }
   ]
 }

@@ -42,7 +42,8 @@
       "type": "member-of",
       "target": "crew:krieg-pirates",
       "qualifiers": {
-        "since": "manga-chapter:45"
+        "since": "manga-chapter:45",
+        "role": "captain"
       }
     },
     {

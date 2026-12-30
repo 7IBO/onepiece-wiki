@@ -74,6 +74,14 @@
     {
       "type": "features",
       "target": "character:brook"
+    },
+    {
+      "type": "features",
+      "target": "character:coribou"
+    },
+    {
+      "type": "features",
+      "target": "character:momoo"
     }
   ],
   "slug_history": [

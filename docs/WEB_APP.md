@@ -66,8 +66,8 @@ says up to where and invites the reader to say where they are
 at both debuts (`debutBesides`, `server/entry.ts`: the earliest chapter
 or episode among its own appearance links, kept only when the
 adaptation puts it within twenty chapters of the other debut, since the
-anime's links often start late (Clover: ch. 391, first linked to ep.
-1119); never for a chapter or an episode, whose other medium is its
+anime's links can start late (Anjo: ch. 1, first linked to ep.
+400); never for a chapter or an episode, whose other medium is its
 adaptation), and the bar names both, as the page is drawn: the chapter
 raised to what the episode already reaches when the page first shows in
 the anime (Alice: ep. 381, ch. 489, not her ch. 487),

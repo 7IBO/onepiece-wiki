@@ -58,7 +58,8 @@
       "type": "member-of",
       "target": "crew:brownbeard-pirates",
       "qualifiers": {
-        "since": "manga-chapter:674"
+        "since": "manga-chapter:674",
+        "role": "captain"
       }
     },
     {

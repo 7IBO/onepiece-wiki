@@ -48,7 +48,8 @@
       "type": "member-of",
       "target": "crew:saruyama-alliance",
       "qualifiers": {
-        "since": "manga-chapter:227"
+        "since": "manga-chapter:227",
+        "role": "captain"
       }
     },
     {

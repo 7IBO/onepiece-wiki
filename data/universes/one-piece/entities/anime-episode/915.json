@@ -27,6 +27,18 @@
     {
       "type": "features",
       "target": "character:ashura-doji"
+    },
+    {
+      "type": "features",
+      "target": "character:kaidou"
+    },
+    {
+      "type": "features",
+      "target": "character:trafalgar-law"
+    },
+    {
+      "type": "features",
+      "target": "character:jack"
     }
   ],
   "slug_history": [

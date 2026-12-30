@@ -24,7 +24,8 @@
       "type": "member-of",
       "target": "crew:tulip-pirates",
       "qualifiers": {
-        "since": "manga-chapter:151"
+        "since": "manga-chapter:151",
+        "role": "captain"
       }
     }
   ]

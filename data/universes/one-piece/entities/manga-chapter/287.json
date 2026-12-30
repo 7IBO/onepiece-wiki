@@ -83,6 +83,30 @@
       "qualifiers": {
         "appearance_type": "cover_story"
       }
+    },
+    {
+      "type": "features",
+      "target": "character:kalgara"
+    },
+    {
+      "type": "features",
+      "target": "character:seto"
+    },
+    {
+      "type": "features",
+      "target": "character:mousse"
+    },
+    {
+      "type": "features",
+      "target": "character:herb"
+    },
+    {
+      "type": "features",
+      "target": "character:kashigami"
+    },
+    {
+      "type": "features",
+      "target": "character:noland"
     }
   ],
   "slug_history": [

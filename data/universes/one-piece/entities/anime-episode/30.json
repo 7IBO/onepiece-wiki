@@ -35,6 +35,14 @@
     {
       "type": "features",
       "target": "character:nami"
+    },
+    {
+      "type": "features",
+      "target": "character:zeff"
+    },
+    {
+      "type": "features",
+      "target": "character:yosaku"
     }
   ],
   "slug_history": [
