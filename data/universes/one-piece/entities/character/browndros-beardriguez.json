@@ -7,14 +7,19 @@
   "properties": {
     "name": [
       {
+        "value_key": "character.browndros-beardriguez.name.brownbeard",
+        "name_type": "alias",
+        "since": "manga-chapter:581"
+      },
+      {
         "value_key": "character.browndros-beardriguez.name.common",
         "name_type": "common",
-        "since": "manga-chapter:581"
+        "since": "manga-chapter:1024"
       },
       {
         "value_key": "character.browndros-beardriguez.name.chadros-higelyges",
         "name_type": "alias",
-        "since": "manga-chapter:581"
+        "since": "manga-chapter:1024"
       }
     ],
     "epithet": [

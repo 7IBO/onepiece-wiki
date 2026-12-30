@@ -15,7 +15,14 @@ this file is the current status + the open threads.
 > consciemment, pas à les interdire. Casser + migrer le corpus d'un
 > coup est le mode normal.
 
-**Last updated**: 2026-12-30 (navires et armes reliés)
+**Last updated**: 2026-12-30 (vrais noms cachés jusqu'à leur révélation)
+
+## 2026-12-30 : des vrais noms affichés trop tôt
+
+- Mr. 1 devient Daz Bonez au chapitre 217, Mr. 2 devient Bentham au 532,
+  Miss Buckin devient Buckingham Stussy au 1072. Mr. 4 et Barbe Brune
+  attendent la fin des fiches Vivre Card (1024), seules à donner leur nom.
+- Leurs adresses disent encore le vrai nom : les changer est une migration.
 
 ## 2026-12-30 : les navires et les armes reliés
 

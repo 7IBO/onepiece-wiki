@@ -7,20 +7,21 @@
   "properties": {
     "name": [
       {
-        "value_key": "character.bentham.name.common",
-        "name_type": "common",
+        "value_key": "character.bentham.name.mr-2-bon-kurei",
+        "name_type": "alias",
         "since": "manga-chapter:129"
       },
       {
-        "value_key": "character.bentham.name.mr-2-bon-kurei",
-        "name_type": "alias",
-        "since": "manga-chapter:154"
+        "value_key": "character.bentham.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:532"
       }
     ],
     "epithet": [
       {
         "value_key": "character.bentham.epithet.bentham-of-the-wild",
-        "since": "databook-card:0172"
+        "since": "manga-chapter:1024",
+        "source": "databook-card:0172"
       }
     ],
     "status": [
