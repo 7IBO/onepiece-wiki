@@ -40,6 +40,10 @@
     },
     {
       "type": "features",
+      "target": "character:maynard"
+    },
+    {
+      "type": "features",
       "target": "character:issho",
       "qualifiers": {
         "appearance_type": "flashback"

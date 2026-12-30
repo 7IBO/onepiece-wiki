@@ -58,6 +58,10 @@
     },
     {
       "type": "features",
+      "target": "character:kumashi"
+    },
+    {
+      "type": "features",
       "target": "character:mozu-and-kiwi"
     },
     {

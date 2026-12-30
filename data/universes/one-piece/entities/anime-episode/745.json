@@ -116,6 +116,10 @@
     },
     {
       "type": "features",
+      "target": "character:orlumbus"
+    },
+    {
+      "type": "features",
       "target": "character:hajrudin"
     },
     {

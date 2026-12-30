@@ -37,6 +37,10 @@
     },
     {
       "type": "features",
+      "target": "character:megalo"
+    },
+    {
+      "type": "features",
       "target": "character:shirahoshi"
     },
     {

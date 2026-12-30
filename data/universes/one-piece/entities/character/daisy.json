@@ -8,8 +8,7 @@
     "name": [
       {
         "value_key": "character.daisy.name.common",
-        "name_type": "common",
-        "since": "manga-chapter:532"
+        "name_type": "common"
       }
     ],
     "status": [

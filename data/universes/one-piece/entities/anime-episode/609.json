@@ -61,6 +61,10 @@
     },
     {
       "type": "features",
+      "target": "character:vergo"
+    },
+    {
+      "type": "features",
       "target": "character:trafalgar-law"
     },
     {

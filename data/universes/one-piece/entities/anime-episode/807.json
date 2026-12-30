@@ -84,6 +84,13 @@
     },
     {
       "type": "features",
+      "target": "character:gin",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
       "target": "character:krieg",
       "qualifiers": {
         "appearance_type": "flashback"

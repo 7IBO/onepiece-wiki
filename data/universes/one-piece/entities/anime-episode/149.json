@@ -50,6 +50,10 @@
     },
     {
       "type": "features",
+      "target": "character:cricket"
+    },
+    {
+      "type": "features",
       "target": "character:shoujou"
     },
     {

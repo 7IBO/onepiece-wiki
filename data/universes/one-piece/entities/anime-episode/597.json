@@ -46,6 +46,10 @@
     },
     {
       "type": "features",
+      "target": "character:smiley"
+    },
+    {
+      "type": "features",
       "target": "character:kin-emon"
     },
     {

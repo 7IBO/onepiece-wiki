@@ -60,6 +60,10 @@
     },
     {
       "type": "features",
+      "target": "character:paulie"
+    },
+    {
+      "type": "features",
       "target": "character:oimo"
     },
     {

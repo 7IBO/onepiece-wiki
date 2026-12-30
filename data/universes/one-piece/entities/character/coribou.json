@@ -54,7 +54,8 @@
       "type": "member-of",
       "target": "crew:caribou-pirates",
       "qualifiers": {
-        "since": "manga-chapter:600"
+        "since": "manga-chapter:600",
+        "role": "captain"
       }
     },
     {

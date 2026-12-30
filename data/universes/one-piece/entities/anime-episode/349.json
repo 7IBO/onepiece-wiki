@@ -64,6 +64,10 @@
     },
     {
       "type": "features",
+      "target": "character:tararan"
+    },
+    {
+      "type": "features",
       "target": "character:gecko-moria"
     },
     {

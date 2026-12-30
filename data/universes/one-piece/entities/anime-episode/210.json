@@ -58,6 +58,10 @@
     },
     {
       "type": "features",
+      "target": "character:itomimizu"
+    },
+    {
+      "type": "features",
       "target": "character:porche"
     },
     {

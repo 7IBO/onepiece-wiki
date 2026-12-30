@@ -41,6 +41,10 @@
     },
     {
       "type": "features",
+      "target": "character:issho"
+    },
+    {
+      "type": "features",
       "target": "character:kin-emon"
     },
     {

@@ -62,6 +62,10 @@
     },
     {
       "type": "features",
+      "target": "character:vander-decken"
+    },
+    {
+      "type": "features",
       "target": "character:hody-jones"
     },
     {

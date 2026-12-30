@@ -53,6 +53,10 @@
     },
     {
       "type": "features",
+      "target": "character:pound"
+    },
+    {
+      "type": "features",
       "target": "character:randolph",
       "qualifiers": {
         "appearance_type": "flashback"

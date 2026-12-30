@@ -45,6 +45,13 @@
     },
     {
       "type": "features",
+      "target": "character:jorul",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
       "target": "character:big-mom"
     },
     {

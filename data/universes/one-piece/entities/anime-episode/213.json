@@ -50,6 +50,10 @@
     },
     {
       "type": "features",
+      "target": "character:tonjit"
+    },
+    {
+      "type": "features",
       "target": "character:shelly"
     },
     {

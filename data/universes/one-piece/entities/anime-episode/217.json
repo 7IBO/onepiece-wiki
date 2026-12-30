@@ -54,6 +54,10 @@
     },
     {
       "type": "features",
+      "target": "character:foxy"
+    },
+    {
+      "type": "features",
       "target": "character:porche"
     },
     {

@@ -50,6 +50,10 @@
     },
     {
       "type": "features",
+      "target": "character:kamakiri"
+    },
+    {
+      "type": "features",
       "target": "character:enel"
     },
     {

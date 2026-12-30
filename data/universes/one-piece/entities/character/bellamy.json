@@ -64,7 +64,8 @@
       "target": "crew:bellamy-pirates",
       "qualifiers": {
         "role": "captain",
-        "since": "manga-chapter:222"
+        "since": "manga-chapter:222",
+        "until": "manga-chapter:706"
       }
     }
   ]

@@ -161,13 +161,6 @@
     },
     {
       "type": "features",
-      "target": "character:daisy",
-      "qualifiers": {
-        "appearance_type": "imagined"
-      }
-    },
-    {
-      "type": "features",
       "target": "character:emporio-ivankov"
     },
     {

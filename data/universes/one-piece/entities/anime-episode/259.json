@@ -58,6 +58,10 @@
     },
     {
       "type": "features",
+      "target": "character:kalifa"
+    },
+    {
+      "type": "features",
       "target": "character:kaku"
     },
     {

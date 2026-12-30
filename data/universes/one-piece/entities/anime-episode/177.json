@@ -48,6 +48,10 @@
     },
     {
       "type": "features",
+      "target": "character:ohm"
+    },
+    {
+      "type": "features",
       "target": "character:nola"
     },
     {

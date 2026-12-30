@@ -73,6 +73,10 @@
     },
     {
       "type": "features",
+      "target": "character:pica"
+    },
+    {
+      "type": "features",
       "target": "character:dracule-mihawk",
       "qualifiers": {
         "appearance_type": "flashback"

@@ -83,6 +83,10 @@
     },
     {
       "type": "features",
+      "target": "character:gatz"
+    },
+    {
+      "type": "features",
       "target": "character:dellinger"
     },
     {

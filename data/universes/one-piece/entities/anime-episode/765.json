@@ -72,6 +72,10 @@
     },
     {
       "type": "features",
+      "target": "character:wany"
+    },
+    {
+      "type": "features",
       "target": "character:wanda"
     },
     {

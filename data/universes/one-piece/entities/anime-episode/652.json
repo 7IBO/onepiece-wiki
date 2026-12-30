@@ -74,6 +74,10 @@
     },
     {
       "type": "features",
+      "target": "character:rebecca"
+    },
+    {
+      "type": "features",
       "target": "character:garp",
       "qualifiers": {
         "appearance_type": "imagined"

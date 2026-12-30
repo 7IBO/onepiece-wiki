@@ -88,6 +88,10 @@
     },
     {
       "type": "features",
+      "target": "character:shyarly"
+    },
+    {
+      "type": "features",
       "target": "character:ishilly"
     },
     {

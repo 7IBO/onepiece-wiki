@@ -22,13 +22,6 @@
     },
     {
       "type": "features",
-      "target": "character:blueno",
-      "qualifiers": {
-        "appearance_type": "flashback"
-      }
-    },
-    {
-      "type": "features",
       "target": "character:franky"
     },
     {
@@ -57,6 +50,10 @@
     {
       "type": "features",
       "target": "character:nico-robin"
+    },
+    {
+      "type": "features",
+      "target": "character:kaku"
     },
     {
       "type": "features",

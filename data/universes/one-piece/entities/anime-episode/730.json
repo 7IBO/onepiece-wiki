@@ -78,6 +78,10 @@
     },
     {
       "type": "features",
+      "target": "character:riku-doldo-iii"
+    },
+    {
+      "type": "features",
       "target": "character:tank-lepanto"
     },
     {

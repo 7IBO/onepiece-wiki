@@ -62,6 +62,10 @@
     },
     {
       "type": "features",
+      "target": "character:wadatsumi"
+    },
+    {
+      "type": "features",
       "target": "character:surume"
     }
   ],

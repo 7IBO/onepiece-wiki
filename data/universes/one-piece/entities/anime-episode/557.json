@@ -58,6 +58,10 @@
     },
     {
       "type": "features",
+      "target": "character:daruma"
+    },
+    {
+      "type": "features",
       "target": "character:surume"
     },
     {

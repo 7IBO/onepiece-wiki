@@ -146,6 +146,10 @@
     },
     {
       "type": "features",
+      "target": "character:big-mom"
+    },
+    {
+      "type": "features",
       "target": "character:napoleon"
     },
     {

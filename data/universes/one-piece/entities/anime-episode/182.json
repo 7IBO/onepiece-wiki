@@ -42,6 +42,10 @@
     },
     {
       "type": "features",
+      "target": "character:conis"
+    },
+    {
+      "type": "features",
       "target": "character:mckinley"
     },
     {

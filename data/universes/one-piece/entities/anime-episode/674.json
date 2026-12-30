@@ -50,6 +50,10 @@
     },
     {
       "type": "features",
+      "target": "character:trebol"
+    },
+    {
+      "type": "features",
       "target": "character:sugar"
     },
     {

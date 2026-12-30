@@ -58,6 +58,10 @@
     },
     {
       "type": "features",
+      "target": "character:gecko-moria"
+    },
+    {
+      "type": "features",
       "target": "character:kumashi"
     },
     {

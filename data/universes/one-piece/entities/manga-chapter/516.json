@@ -164,10 +164,6 @@
     },
     {
       "type": "features",
-      "target": "character:daisy"
-    },
-    {
-      "type": "features",
       "target": "character:salome"
     },
     {

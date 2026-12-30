@@ -22,13 +22,6 @@
     },
     {
       "type": "features",
-      "target": "character:blueno",
-      "qualifiers": {
-        "appearance_type": "flashback"
-      }
-    },
-    {
-      "type": "features",
       "target": "character:franky"
     },
     {

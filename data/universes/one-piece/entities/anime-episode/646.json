@@ -71,6 +71,10 @@
     },
     {
       "type": "features",
+      "target": "character:kelly-funk"
+    },
+    {
+      "type": "features",
       "target": "character:sai"
     },
     {

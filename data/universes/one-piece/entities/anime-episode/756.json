@@ -79,6 +79,10 @@
     },
     {
       "type": "features",
+      "target": "character:zunesha"
+    },
+    {
+      "type": "features",
       "target": "character:kanjuro"
     },
     {

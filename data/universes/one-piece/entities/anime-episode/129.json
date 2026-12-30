@@ -58,6 +58,10 @@
     },
     {
       "type": "features",
+      "target": "character:igaram"
+    },
+    {
+      "type": "features",
       "target": "character:maidy"
     },
     {

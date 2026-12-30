@@ -152,6 +152,10 @@
     },
     {
       "type": "features",
+      "target": "character:imu"
+    },
+    {
+      "type": "features",
       "target": "character:bartholomew-kuma"
     },
     {
@@ -226,13 +230,6 @@
     {
       "type": "features",
       "target": "character:sweet-pea",
-      "qualifiers": {
-        "appearance_type": "flashback"
-      }
-    },
-    {
-      "type": "features",
-      "target": "character:daisy",
       "qualifiers": {
         "appearance_type": "flashback"
       }

@@ -38,6 +38,10 @@
     },
     {
       "type": "features",
+      "target": "character:holed-em"
+    },
+    {
+      "type": "features",
       "target": "character:kikunojo"
     },
     {

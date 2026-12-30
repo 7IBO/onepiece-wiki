@@ -50,6 +50,13 @@
     },
     {
       "type": "features",
+      "target": "character:hiriluk",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
       "target": "character:wapol"
     },
     {

@@ -70,6 +70,10 @@
     },
     {
       "type": "features",
+      "target": "character:kaidou"
+    },
+    {
+      "type": "features",
       "target": "character:zeus"
     },
     {

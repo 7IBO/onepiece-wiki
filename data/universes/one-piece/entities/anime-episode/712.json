@@ -30,6 +30,10 @@
     },
     {
       "type": "features",
+      "target": "character:gladius"
+    },
+    {
+      "type": "features",
       "target": "character:dellinger"
     },
     {

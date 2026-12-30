@@ -66,6 +66,10 @@
     },
     {
       "type": "features",
+      "target": "character:aokiji"
+    },
+    {
+      "type": "features",
       "target": "character:donquixote-doflamingo"
     },
     {

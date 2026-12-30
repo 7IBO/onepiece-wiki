@@ -62,6 +62,10 @@
     },
     {
       "type": "features",
+      "target": "character:hina"
+    },
+    {
+      "type": "features",
       "target": "character:jango"
     },
     {

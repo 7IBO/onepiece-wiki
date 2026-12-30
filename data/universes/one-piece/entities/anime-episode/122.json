@@ -46,6 +46,10 @@
     },
     {
       "type": "features",
+      "target": "character:crocodile"
+    },
+    {
+      "type": "features",
       "target": "character:nefertari-cobra"
     },
     {

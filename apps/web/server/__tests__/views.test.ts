@@ -903,7 +903,7 @@ describe.skipIf(!hasArtifact)('where a page is drawn for a reader with no positi
 
   test('an episode is no debut when the adaptation puts it far past the first chapter', async () => {
     const { firstSightOf } = await import('../views.ts');
-    // Anjo is drawn in chapter 1 and first linked to episode 400; the ninja
+    // Anjo is drawn in chapter 1 and first linked to episode 400; the cook
     // Asashichi is drawn in episode 924 and named by a book closed at 1024.
     for (const [slug, n] of [['anjo', 1], ['asashichi', 1024]] as const) {
       expect(await firstSightOf('characters', slug)).toEqual({ axis: 'manga', n, besides: null });

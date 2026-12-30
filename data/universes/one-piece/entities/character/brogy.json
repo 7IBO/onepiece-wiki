@@ -52,6 +52,14 @@
     {
       "type": "resides-in",
       "target": "location:elbaph"
+    },
+    {
+      "type": "member-of",
+      "target": "crew:giant-warrior-pirates",
+      "qualifiers": {
+        "role": "captain",
+        "since": "manga-chapter:118"
+      }
     }
   ]
 }

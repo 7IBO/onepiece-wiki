@@ -238,13 +238,6 @@
     },
     {
       "type": "features",
-      "target": "character:kagero",
-      "qualifiers": {
-        "appearance_type": "flashback"
-      }
-    },
-    {
-      "type": "features",
       "target": "character:omasa",
       "qualifiers": {
         "appearance_type": "flashback"

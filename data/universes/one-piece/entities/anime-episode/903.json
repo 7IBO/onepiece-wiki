@@ -30,6 +30,10 @@
     },
     {
       "type": "features",
+      "target": "character:kikunojo"
+    },
+    {
+      "type": "features",
       "target": "character:urashima"
     },
     {

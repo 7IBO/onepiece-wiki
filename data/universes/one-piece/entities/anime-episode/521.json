@@ -66,6 +66,10 @@
     },
     {
       "type": "features",
+      "target": "character:silvers-rayleigh"
+    },
+    {
+      "type": "features",
       "target": "character:coribou"
     },
     {

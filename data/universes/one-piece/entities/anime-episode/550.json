@@ -46,6 +46,10 @@
     },
     {
       "type": "features",
+      "target": "character:hody-jones"
+    },
+    {
+      "type": "features",
       "target": "character:neptune"
     },
     {

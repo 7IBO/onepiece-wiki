@@ -46,6 +46,10 @@
     },
     {
       "type": "features",
+      "target": "character:rob-lucci"
+    },
+    {
+      "type": "features",
       "target": "character:hattori"
     },
     {

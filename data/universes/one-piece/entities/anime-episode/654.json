@@ -50,6 +50,10 @@
     },
     {
       "type": "features",
+      "target": "character:giolla"
+    },
+    {
+      "type": "features",
       "target": "character:momonosuke"
     },
     {

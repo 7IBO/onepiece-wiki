@@ -117,13 +117,6 @@
     },
     {
       "type": "features",
-      "target": "character:kagero",
-      "qualifiers": {
-        "appearance_type": "flashback"
-      }
-    },
-    {
-      "type": "features",
       "target": "character:nekomamushi",
       "qualifiers": {
         "appearance_type": "imagined"

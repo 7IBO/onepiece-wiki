@@ -67,6 +67,10 @@
     },
     {
       "type": "features",
+      "target": "character:matsuge"
+    },
+    {
+      "type": "features",
       "target": "character:nefertari-vivi"
     },
     {

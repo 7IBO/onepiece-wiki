@@ -72,6 +72,13 @@
     },
     {
       "type": "features",
+      "target": "character:bartholomew-kuma",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
       "target": "character:boa-hancock"
     },
     {

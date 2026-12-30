@@ -74,6 +74,10 @@
     },
     {
       "type": "features",
+      "target": "character:marguerite"
+    },
+    {
+      "type": "features",
       "target": "character:boa-hancock"
     },
     {

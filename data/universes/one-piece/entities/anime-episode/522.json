@@ -66,6 +66,10 @@
     },
     {
       "type": "features",
+      "target": "character:boa-hancock"
+    },
+    {
+      "type": "features",
       "target": "character:silvers-rayleigh"
     },
     {

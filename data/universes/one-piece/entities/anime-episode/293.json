@@ -49,6 +49,10 @@
     },
     {
       "type": "features",
+      "target": "character:kumadori"
+    },
+    {
+      "type": "features",
       "target": "character:fukurou"
     },
     {

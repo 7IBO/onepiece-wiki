@@ -70,6 +70,13 @@
     },
     {
       "type": "features",
+      "target": "character:otohime",
+      "qualifiers": {
+        "appearance_type": "photograph"
+      }
+    },
+    {
+      "type": "features",
       "target": "character:daruma"
     },
     {

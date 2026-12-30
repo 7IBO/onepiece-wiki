@@ -97,6 +97,10 @@
     },
     {
       "type": "features",
+      "target": "character:boa-hancock"
+    },
+    {
+      "type": "features",
       "target": "character:elder-nyon"
     },
     {
@@ -114,10 +118,6 @@
     {
       "type": "features",
       "target": "character:kikyo"
-    },
-    {
-      "type": "features",
-      "target": "character:daisy"
     },
     {
       "type": "features",

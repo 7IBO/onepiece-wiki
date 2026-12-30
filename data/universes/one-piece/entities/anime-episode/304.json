@@ -54,6 +54,10 @@
     },
     {
       "type": "features",
+      "target": "character:spandam"
+    },
+    {
+      "type": "features",
       "target": "character:jaguar-d-saul",
       "qualifiers": {
         "appearance_type": "flashback"

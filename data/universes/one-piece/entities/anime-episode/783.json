@@ -77,6 +77,10 @@
     },
     {
       "type": "features",
+      "target": "character:pekoms"
+    },
+    {
+      "type": "features",
       "target": "character:pedro"
     },
     {

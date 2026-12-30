@@ -113,6 +113,10 @@
     },
     {
       "type": "features",
+      "target": "character:momonga"
+    },
+    {
+      "type": "features",
       "target": "character:salome"
     },
     {
@@ -138,10 +142,6 @@
     {
       "type": "features",
       "target": "character:kikyo"
-    },
-    {
-      "type": "features",
-      "target": "character:daisy"
     },
     {
       "type": "features",

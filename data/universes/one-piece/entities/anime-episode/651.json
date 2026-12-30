@@ -29,6 +29,10 @@
     },
     {
       "type": "features",
+      "target": "character:rebecca"
+    },
+    {
+      "type": "features",
       "target": "character:kyros",
       "qualifiers": {
         "appearance_type": "flashback"

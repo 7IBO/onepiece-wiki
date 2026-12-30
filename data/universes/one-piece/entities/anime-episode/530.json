@@ -54,6 +54,10 @@
     },
     {
       "type": "features",
+      "target": "character:gyro"
+    },
+    {
+      "type": "features",
       "target": "character:hammond",
       "qualifiers": {
         "appearance_type": "flashback"

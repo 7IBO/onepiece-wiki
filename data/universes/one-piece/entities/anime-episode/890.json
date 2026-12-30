@@ -85,6 +85,13 @@
     },
     {
       "type": "features",
+      "target": "character:whitebeard",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
       "target": "character:roddy"
     },
     {

@@ -34,6 +34,10 @@
     },
     {
       "type": "features",
+      "target": "character:tama"
+    },
+    {
+      "type": "features",
       "target": "character:holed-em"
     },
     {

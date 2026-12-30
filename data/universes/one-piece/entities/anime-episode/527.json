@@ -62,6 +62,10 @@
     },
     {
       "type": "features",
+      "target": "character:surume"
+    },
+    {
+      "type": "features",
       "target": "character:hammond"
     },
     {

@@ -50,6 +50,10 @@
     },
     {
       "type": "features",
+      "target": "character:senor-pink"
+    },
+    {
+      "type": "features",
       "target": "character:russian",
       "qualifiers": {
         "appearance_type": "flashback"

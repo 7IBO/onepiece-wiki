@@ -66,6 +66,10 @@
     },
     {
       "type": "features",
+      "target": "character:mansherry"
+    },
+    {
+      "type": "features",
       "target": "character:flapper"
     },
     {

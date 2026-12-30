@@ -93,6 +93,10 @@
     },
     {
       "type": "features",
+      "target": "character:kingbaum"
+    },
+    {
+      "type": "features",
       "target": "character:pedro"
     },
     {

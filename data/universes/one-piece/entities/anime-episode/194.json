@@ -50,6 +50,10 @@
     },
     {
       "type": "features",
+      "target": "character:nola"
+    },
+    {
+      "type": "features",
       "target": "character:genbo"
     },
     {

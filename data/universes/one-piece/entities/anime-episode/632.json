@@ -62,6 +62,10 @@
     },
     {
       "type": "features",
+      "target": "character:gatz"
+    },
+    {
+      "type": "features",
       "target": "character:senor-pink"
     },
     {

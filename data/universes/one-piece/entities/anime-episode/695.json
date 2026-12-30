@@ -62,6 +62,10 @@
     },
     {
       "type": "features",
+      "target": "character:kabu"
+    },
+    {
+      "type": "features",
       "target": "character:rebecca"
     },
     {

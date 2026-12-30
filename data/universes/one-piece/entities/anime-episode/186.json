@@ -54,6 +54,10 @@
     },
     {
       "type": "features",
+      "target": "character:enel"
+    },
+    {
+      "type": "features",
       "target": "character:pierre"
     },
     {

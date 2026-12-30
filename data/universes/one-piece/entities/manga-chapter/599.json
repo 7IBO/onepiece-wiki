@@ -124,13 +124,6 @@
     },
     {
       "type": "features",
-      "target": "character:daisy",
-      "qualifiers": {
-        "appearance_type": "flashback"
-      }
-    },
-    {
-      "type": "features",
       "target": "character:marguerite",
       "qualifiers": {
         "appearance_type": "flashback"

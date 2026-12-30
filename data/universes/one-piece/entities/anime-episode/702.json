@@ -26,6 +26,10 @@
     },
     {
       "type": "features",
+      "target": "character:donquixote-doflamingo"
+    },
+    {
+      "type": "features",
       "target": "character:donquixote-homing",
       "qualifiers": {
         "appearance_type": "flashback"

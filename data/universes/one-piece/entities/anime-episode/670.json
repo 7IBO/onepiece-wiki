@@ -77,6 +77,10 @@
     },
     {
       "type": "features",
+      "target": "character:sugar"
+    },
+    {
+      "type": "features",
       "target": "character:trebol"
     },
     {

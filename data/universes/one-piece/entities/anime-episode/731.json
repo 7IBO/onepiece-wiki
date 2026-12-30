@@ -74,6 +74,10 @@
     },
     {
       "type": "features",
+      "target": "character:hack"
+    },
+    {
+      "type": "features",
       "target": "character:trafalgar-law"
     },
     {

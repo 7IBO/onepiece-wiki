@@ -251,13 +251,6 @@
     },
     {
       "type": "features",
-      "target": "character:kagero",
-      "qualifiers": {
-        "appearance_type": "flashback"
-      }
-    },
-    {
-      "type": "features",
       "target": "character:tonoyasu",
       "qualifiers": {
         "appearance_type": "flashback"

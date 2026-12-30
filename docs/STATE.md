@@ -20,18 +20,19 @@ this file is the current status + the open threads.
 ## 2026-12-30 : qui apparaît dans chaque chapitre
 
 - Les apparitions n'étaient comptées que pour 381 personnages. Elles le sont
-  pour près de 1 000, sur les chapitres et les épisodes de la copie officielle :
+  pour plus de 1 000, sur les chapitres et les épisodes de la copie officielle :
   Law 207 chapitres, Vivi 143, Crocodile 93, Garp 77.
 - N'est pas compté un personnage listé masqué, en silhouette, ou sous une
   identité que le chapitre cache encore : Kamazo, Sukiyaki avant le 1053,
-  Komurasaki avant le 938, la silhouette du 1138. Blueno masqué ne reste
-  compté qu'au 325, comme avant.
-- Deux homonymes de la copie sont écartés : le chien Cerberus de Thriller
-  Bark (la fiche est l'épée) et les frères Risky pirates (la fiche est les
-  écureuils zombies).
-- Les chapitres 1193 à 1202 n'ont pas de liste dans la copie : ils gardent
-  ce qu'ils avaient.
-- 69 capitaines portent leur rôle, dont 24 liens d'équipage qui manquaient.
+  Komurasaki avant le 938, la silhouette du 1138, « Dory » avant le 768,
+  Blueno masqué. Sa fiche s'ouvre au 339, où on le voit sans masque.
+- Quatre homonymes de la copie sont écartés, car nos fiches sont l'autre
+  personnage : l'épée Cerberus, les écureuils zombies Risky, la Daisy du
+  film 6 et le robot Kagero d'un jeu.
+- Les chapitres 1193 à 1202 et les épisodes 1177 à 1180 n'ont pas de liste
+  dans la copie : ils gardent ce qu'ils avaient.
+- 71 liens de capitaine portent leur rôle, dont 25 liens d'équipage qui
+  manquaient. L'équipage de Hajrudin attend le 799, où il en parle.
 
 ## 2026-12-30 : des vrais noms affichés trop tôt
 

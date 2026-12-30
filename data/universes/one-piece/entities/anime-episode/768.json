@@ -62,6 +62,10 @@
     },
     {
       "type": "features",
+      "target": "character:jack"
+    },
+    {
+      "type": "features",
       "target": "character:zunesha"
     },
     {

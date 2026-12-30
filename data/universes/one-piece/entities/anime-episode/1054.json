@@ -26,6 +26,10 @@
     },
     {
       "type": "features",
+      "target": "character:killer"
+    },
+    {
+      "type": "features",
       "target": "character:eustass-kid"
     },
     {

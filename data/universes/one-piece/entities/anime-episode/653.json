@@ -50,6 +50,10 @@
     },
     {
       "type": "features",
+      "target": "character:donquixote-doflamingo"
+    },
+    {
+      "type": "features",
       "target": "character:issho"
     },
     {

@@ -38,6 +38,10 @@
     },
     {
       "type": "features",
+      "target": "character:dagama"
+    },
+    {
+      "type": "features",
       "target": "character:elizabello-ii"
     },
     {

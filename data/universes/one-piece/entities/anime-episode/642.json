@@ -50,6 +50,10 @@
     },
     {
       "type": "features",
+      "target": "character:caesar-clown"
+    },
+    {
+      "type": "features",
       "target": "character:trafalgar-law"
     },
     {

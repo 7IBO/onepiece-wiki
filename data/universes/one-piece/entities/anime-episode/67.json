@@ -50,6 +50,10 @@
     },
     {
       "type": "features",
+      "target": "character:mr-5"
+    },
+    {
+      "type": "features",
       "target": "character:miss-valentine"
     },
     {

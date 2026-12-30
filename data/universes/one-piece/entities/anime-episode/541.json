@@ -70,6 +70,10 @@
     },
     {
       "type": "features",
+      "target": "character:hatchan"
+    },
+    {
+      "type": "features",
       "target": "character:shirahoshi"
     },
     {

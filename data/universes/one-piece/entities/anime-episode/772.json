@@ -79,6 +79,10 @@
     },
     {
       "type": "features",
+      "target": "character:wanda"
+    },
+    {
+      "type": "features",
       "target": "character:inuarashi"
     },
     {

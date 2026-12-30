@@ -46,6 +46,10 @@
     },
     {
       "type": "features",
+      "target": "character:vinsmoke-reiju"
+    },
+    {
+      "type": "features",
       "target": "character:pekoms"
     },
     {

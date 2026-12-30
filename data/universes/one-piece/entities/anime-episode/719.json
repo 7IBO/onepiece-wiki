@@ -49,6 +49,10 @@
     },
     {
       "type": "features",
+      "target": "character:pica"
+    },
+    {
+      "type": "features",
       "target": "character:kanjuro"
     },
     {

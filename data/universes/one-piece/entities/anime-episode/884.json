@@ -98,6 +98,10 @@
     },
     {
       "type": "features",
+      "target": "character:manboshi"
+    },
+    {
+      "type": "features",
       "target": "character:fukaboshi"
     },
     {

@@ -54,6 +54,10 @@
     },
     {
       "type": "features",
+      "target": "character:minister-of-the-right"
+    },
+    {
+      "type": "features",
       "target": "character:neptune"
     },
     {

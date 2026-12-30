@@ -46,6 +46,10 @@
     },
     {
       "type": "features",
+      "target": "character:perona"
+    },
+    {
+      "type": "features",
       "target": "character:gecko-moria"
     },
     {

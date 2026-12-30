@@ -58,6 +58,10 @@
     },
     {
       "type": "features",
+      "target": "character:mocha"
+    },
+    {
+      "type": "features",
       "target": "character:doran"
     },
     {

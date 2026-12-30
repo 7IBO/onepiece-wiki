@@ -45,6 +45,10 @@
     },
     {
       "type": "features",
+      "target": "character:vinsmoke-reiju"
+    },
+    {
+      "type": "features",
       "target": "character:kingbaum",
       "qualifiers": {
         "appearance_type": "flashback"

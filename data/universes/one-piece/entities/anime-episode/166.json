@@ -46,6 +46,10 @@
     },
     {
       "type": "features",
+      "target": "character:fuza"
+    },
+    {
+      "type": "features",
       "target": "character:shura"
     },
     {

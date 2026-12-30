@@ -50,6 +50,10 @@
     },
     {
       "type": "features",
+      "target": "character:vinsmoke-judge"
+    },
+    {
+      "type": "features",
       "target": "character:vinsmoke-reiju"
     },
     {

@@ -48,6 +48,10 @@
     },
     {
       "type": "features",
+      "target": "character:trafalgar-law"
+    },
+    {
+      "type": "features",
       "target": "character:donquixote-doflamingo"
     },
     {

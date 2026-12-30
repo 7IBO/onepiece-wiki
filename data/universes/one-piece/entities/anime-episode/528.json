@@ -83,6 +83,10 @@
     },
     {
       "type": "features",
+      "target": "character:hammond"
+    },
+    {
+      "type": "features",
       "target": "character:hyouzou"
     },
     {

@@ -54,6 +54,10 @@
     },
     {
       "type": "features",
+      "target": "character:bartholomew-kuma"
+    },
+    {
+      "type": "features",
       "target": "character:charlotte-lola"
     }
   ],

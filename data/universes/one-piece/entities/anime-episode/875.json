@@ -118,6 +118,10 @@
     },
     {
       "type": "features",
+      "target": "character:prometheus"
+    },
+    {
+      "type": "features",
       "target": "character:big-mom"
     },
     {

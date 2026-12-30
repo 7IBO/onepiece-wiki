@@ -97,6 +97,10 @@
     },
     {
       "type": "features",
+      "target": "character:duval"
+    },
+    {
+      "type": "features",
       "target": "character:motobaro"
     },
     {

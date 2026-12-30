@@ -50,6 +50,10 @@
     },
     {
       "type": "features",
+      "target": "character:oars"
+    },
+    {
+      "type": "features",
       "target": "character:gecko-moria"
     }
   ],

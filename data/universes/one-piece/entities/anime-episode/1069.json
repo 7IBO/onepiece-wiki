@@ -34,6 +34,10 @@
     },
     {
       "type": "features",
+      "target": "character:raizo"
+    },
+    {
+      "type": "features",
       "target": "character:fukurokuju"
     },
     {

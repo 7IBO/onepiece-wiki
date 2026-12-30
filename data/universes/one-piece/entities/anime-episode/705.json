@@ -38,10 +38,6 @@
     },
     {
       "type": "features",
-      "target": "character:x-drake"
-    },
-    {
-      "type": "features",
       "target": "character:diez-barrels"
     },
     {

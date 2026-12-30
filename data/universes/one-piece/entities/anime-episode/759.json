@@ -71,6 +71,13 @@
     },
     {
       "type": "features",
+      "target": "character:ginrummy",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
       "target": "character:sheepshead",
       "qualifiers": {
         "appearance_type": "flashback"

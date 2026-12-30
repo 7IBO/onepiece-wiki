@@ -73,6 +73,10 @@
     },
     {
       "type": "features",
+      "target": "character:monet"
+    },
+    {
+      "type": "features",
       "target": "character:vergo"
     },
     {
