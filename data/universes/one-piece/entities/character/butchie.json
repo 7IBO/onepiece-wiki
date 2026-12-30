@@ -9,12 +9,12 @@
       {
         "value_key": "character.butchie.name.common",
         "name_type": "common",
-        "since": "manga-chapter:31"
+        "since": "manga-chapter:30"
       },
       {
         "value_key": "character.butchie.name.buchi",
         "name_type": "alias",
-        "since": "manga-chapter:31"
+        "since": "manga-chapter:30"
       }
     ],
     "epithet": [

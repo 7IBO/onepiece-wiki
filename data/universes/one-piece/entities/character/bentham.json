@@ -9,7 +9,7 @@
       {
         "value_key": "character.bentham.name.mr-2-bon-kurei",
         "name_type": "alias",
-        "since": "manga-chapter:154"
+        "since": "manga-chapter:129"
       },
       {
         "value_key": "character.bentham.name.common",
@@ -27,7 +27,7 @@
     "status": [
       {
         "value": "alive",
-        "since": "manga-chapter:154"
+        "since": "manga-chapter:129"
       }
     ],
     "bounty": [

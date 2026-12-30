@@ -10,12 +10,14 @@ test.skipIf(!existsSync(DB_PATH))(
   'no fact of a character, a fruit, a ship or a weapon is dated before the chapter that names it',
   async () => {
     const db = await import('../db.ts');
+    const { entryOf } = await import('../entry.ts');
     const chapterOf = (source: string | null): number | null =>
       source?.startsWith('manga-chapter:') === true ? Number(source.split(':')[1]) : null;
     const early: string[] = [];
     for (const row of db.listGateKeys()) {
       if (!/^(character|devil-fruit|ship|weapon):/.test(row.id)) continue;
-      const opens = chapterOf(row.first_appearance_source);
+      // Where the page really opens: a chapter that draws it counts too.
+      const opens = chapterOf(entryOf(row.id));
       const named = db.listProperties(row.id)
         .filter((property) => property.property_id === 'name')
         .map((property) => chapterOf(property.since_source))
@@ -35,13 +37,17 @@ test.skipIf(!existsSync(DB_PATH)).each([
   ['browndros-beardriguez', 1024, 'Brownbeard', 'Browndros'],
 ])('%s keeps the true name for chapter %i', async (slug, chapter, alias, hidden) => {
   const { buildEntityView } = await import('../views.ts');
+  const { entryOf } = await import('../entry.ts');
+  const opens = Number(entryOf(`character:${slug}`)?.split(':')[1]);
   const at = async (manga: number) => {
     const view = await buildEntityView('character', slug, 'en', { manga, anime: null }, null);
     if (view === null || view.kind !== 'entity') throw new Error(`expected a page for ${slug}`);
     return { name: view.name, said: JSON.stringify([view.name, view.infobox, view.properties]) };
   };
-  const before = await at(chapter - 1);
-  expect(before.name).toBe(alias);
-  expect(before.said).not.toContain(hidden);
+  for (const early of [opens, chapter - 1]) {
+    const before = await at(early);
+    expect(before.name).toBe(alias);
+    expect(before.said).not.toContain(hidden);
+  }
   expect((await at(chapter)).name).toContain(hidden);
 });
