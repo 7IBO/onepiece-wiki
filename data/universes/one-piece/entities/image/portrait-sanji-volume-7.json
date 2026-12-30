@@ -1,0 +1,41 @@
+{
+  "id": "image:portrait-sanji-volume-7",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-sanji-volume-7",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-sanji-volume-7-b53047eeaada.webp"
+      }
+    ],
+    "license": {
+      "value": "official-shueisha"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha"
+    },
+    "source_url": {
+      "value": "https://mangadex.org/title/a1c7c817-4e59-43b7-9365-09675a149a6f"
+    },
+    "source_origin": {
+      "value": "manga_cover"
+    },
+    "image_width": {
+      "value": 630
+    },
+    "image_height": {
+      "value": 841
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:43"
+    }
+  },
+  "relations": []
+}

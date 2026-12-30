@@ -6,8 +6,11 @@ import type { ProgressCursor } from '../progress.ts';
 import type { EntityView } from '../views.ts';
 
 const DB_PATH = resolve(import.meta.dir, '../../../../dist/onepiece.db');
-// Drawn after the timeskip, so from ch. 598; Crocodile as he debuts, ch. 126.
+// Cut from a cover, as he is from ch. 1; then as drawn after the timeskip,
+// so from ch. 598. Crocodile as he debuts, ch. 126.
+const EARLY = 'portrait-monkey-d-luffy-volume-27';
 const LUFFY = 'portrait-monkey-d-luffy';
+const LATE = /portrait-monkey-d-luffy-(?!volume)/;
 const CROCODILE = 'portrait-crocodile';
 const cursor = (manga: number): ProgressCursor => ({ manga, anime: null });
 
@@ -30,10 +33,10 @@ describe.skipIf(!existsSync(DB_PATH))('images (real artifact)', () => {
 
   test('an image is sent from its chapter on, never before, on the page and in its band', async () => {
     const early = await page('character', 'monkey-d-luffy', cursor(597));
-    expect(early.image).toBeNull();
-    expect(JSON.stringify(early)).not.toContain(LUFFY);
+    expect(early.image?.url).toContain(EARLY);
+    expect(JSON.stringify(early)).not.toMatch(LATE);
     const late = await page('character', 'monkey-d-luffy', cursor(598));
-    expect(late.image?.url).toContain(LUFFY);
+    expect(late.image?.url).toMatch(LATE);
     expect(late.images[0]?.shows.slug).toBe('monkey-d-luffy');
     expect(late.images[0]?.since?.slug).toBe('598');
   });
@@ -56,9 +59,10 @@ describe.skipIf(!existsSync(DB_PATH))('images (real artifact)', () => {
     );
     expect(await of('devil-fruits', 'gomu-gomu-no-mi', cursor(700))).toContain(LUFFY);
     // Nobody is shown before the chapter that opens their image.
-    expect(await of('crews', 'straw-hat-pirates', cursor(1))).toBe('[]');
-    // One member alone would pass for the captain: the crew keeps its name.
-    expect(await of('crews', 'straw-hat-pirates', cursor(580))).toBe('[]');
+    const first = await of('crews', 'straw-hat-pirates', cursor(1));
+    expect(first).toContain(EARLY);
+    expect(first).not.toContain('zoro');
+    expect(await of('crews', 'straw-hat-pirates', cursor(580))).not.toMatch(LATE);
   });
 
   test('with no position, a fruit is what it was thought to be when it was first seen', async () => {
@@ -96,11 +100,10 @@ describe.skipIf(!existsSync(DB_PATH))('images (real artifact)', () => {
   test('a reader without a position gets no image later than the first sight of a page', async () => {
     const { buildTypeListView } = await import('../views.ts');
     const list = JSON.stringify(await buildTypeListView('characters', 'en'));
-    expect(list).not.toContain(LUFFY);
+    expect(list).toContain(EARLY);
+    expect(list).not.toMatch(LATE);
     expect(list).toContain('portrait-boa-hancock');
-    expect(JSON.stringify(await buildTypeListView('characters', 'en', cursor(598)))).toContain(
-      LUFFY,
-    );
+    expect(JSON.stringify(await buildTypeListView('characters', 'en', cursor(598)))).toMatch(LATE);
   });
 
   test('dated by a volume, an image waits for its last chapter; undated, it is never sent', async () => {

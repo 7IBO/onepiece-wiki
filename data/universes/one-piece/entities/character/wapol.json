@@ -44,6 +44,13 @@
       "qualifiers": {
         "since": "manga-chapter:150"
       }
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-wapol-volume-17",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

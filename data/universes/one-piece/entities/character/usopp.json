@@ -101,6 +101,13 @@
       "qualifiers": {
         "role": "primary_portrait"
       }
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-usopp-volume-5",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

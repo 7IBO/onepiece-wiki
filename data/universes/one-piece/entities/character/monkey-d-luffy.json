@@ -104,6 +104,13 @@
       "qualifiers": {
         "role": "primary_portrait"
       }
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-monkey-d-luffy-volume-27",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

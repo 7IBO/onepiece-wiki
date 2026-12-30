@@ -67,6 +67,13 @@
       "qualifiers": {
         "role": "primary_portrait"
       }
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-nefertari-vivi-volume-23",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

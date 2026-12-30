@@ -95,6 +95,13 @@
         "since": "manga-chapter:97",
         "until": "manga-chapter:426"
       }
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-roronoa-zoro-volume-6",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }
