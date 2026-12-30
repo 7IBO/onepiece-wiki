@@ -9,13 +9,13 @@
       {
         "value_key": "character.mosa.name.common",
         "name_type": "common",
-        "since": "manga-chapter:1151"
+        "since": "manga-chapter:1134"
       }
     ],
     "status": [
       {
         "value": "alive",
-        "since": "manga-chapter:1151"
+        "since": "manga-chapter:1134"
       }
     ]
   },

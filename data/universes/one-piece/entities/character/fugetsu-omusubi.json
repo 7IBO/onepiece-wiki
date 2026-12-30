@@ -9,13 +9,13 @@
       {
         "value_key": "character.fugetsu-omusubi.name.common",
         "name_type": "common",
-        "since": "manga-chapter:1048"
+        "since": "manga-chapter:1025"
       }
     ],
     "status": [
       {
         "value": "dead",
-        "since": "manga-chapter:1048"
+        "since": "manga-chapter:1025"
       }
     ],
     "height": [
@@ -36,7 +36,7 @@
       "type": "member-of",
       "target": "organization:fugetsu-family",
       "qualifiers": {
-        "since": "manga-chapter:1048"
+        "since": "manga-chapter:1025"
       }
     }
   ]

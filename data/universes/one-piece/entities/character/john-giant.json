@@ -9,13 +9,13 @@
       {
         "value_key": "character.john-giant.name.common",
         "name_type": "common",
-        "since": "manga-chapter:409"
+        "since": "manga-chapter:226"
       }
     ],
     "status": [
       {
         "value": "alive",
-        "since": "manga-chapter:409"
+        "since": "manga-chapter:226"
       }
     ],
     "birthday": {
@@ -27,14 +27,7 @@
       "type": "member-of",
       "target": "organization:marines",
       "qualifiers": {
-        "since": "manga-chapter:409"
-      }
-    },
-    {
-      "type": "member-of",
-      "target": "organization:giant-squad",
-      "qualifiers": {
-        "since": "manga-chapter:555"
+        "since": "manga-chapter:226"
       }
     }
   ]

@@ -9,13 +9,13 @@
       {
         "value_key": "character.erik.name.common",
         "name_type": "common",
-        "since": "manga-chapter:638"
+        "since": "manga-chapter:226"
       }
     ],
     "status": [
       {
         "value": "alive",
-        "since": "manga-chapter:638"
+        "since": "manga-chapter:226"
       }
     ]
   },

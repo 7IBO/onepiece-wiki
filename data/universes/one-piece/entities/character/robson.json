@@ -24,8 +24,7 @@
       "target": "crew:bliking-pirates",
       "qualifiers": {
         "since": "manga-chapter:140",
-        "until": "manga-chapter:140",
-        "loyalty_status": "former_member"
+        "until": "manga-chapter:153"
       }
     }
   ]

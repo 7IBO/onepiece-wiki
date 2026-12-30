@@ -9,13 +9,13 @@
       {
         "value_key": "character.sarahebi.name.common",
         "name_type": "common",
-        "since": "manga-chapter:1052"
+        "since": "manga-chapter:964"
       }
     ],
     "status": [
       {
         "value": "alive",
-        "since": "manga-chapter:1052"
+        "since": "manga-chapter:964"
       }
     ]
   },
@@ -24,14 +24,14 @@
       "type": "ate-fruit",
       "target": "devil-fruit:smile",
       "qualifiers": {
-        "since": "manga-chapter:1052"
+        "since": "manga-chapter:964"
       }
     },
     {
       "type": "member-of",
       "target": "crew:beasts-pirates",
       "qualifiers": {
-        "since": "manga-chapter:1052"
+        "since": "manga-chapter:964"
       }
     }
   ]

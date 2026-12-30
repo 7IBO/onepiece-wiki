@@ -9,13 +9,13 @@
       {
         "value_key": "character.mr-mellow.name.common",
         "name_type": "common",
-        "since": "manga-chapter:161"
+        "since": "manga-chapter:226"
       }
     ],
     "status": [
       {
         "value": "alive",
-        "since": "manga-chapter:161"
+        "since": "manga-chapter:226"
       }
     ]
   },
@@ -24,8 +24,9 @@
       "type": "member-of",
       "target": "organization:baroque-works",
       "qualifiers": {
-        "since": "manga-chapter:161",
-        "until": "manga-chapter:217"
+        "since": "manga-chapter:226",
+        "until": "manga-chapter:226",
+        "loyalty_status": "former_member"
       }
     }
   ]

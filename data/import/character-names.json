@@ -6289,8 +6289,8 @@
       "names": [
         {
           "text": "John Giant",
-          "since": "manga-chapter:409",
-          "why": "He gives the orders of the Buster Call."
+          "since": "manga-chapter:226",
+          "why": "The databook Blue names the character, dated at the last chapter it covers."
         }
       ],
       "without": [
@@ -6313,7 +6313,7 @@
         {
           "text": "Robson",
           "since": "manga-chapter:140",
-          "why": "He is named in the past of Chopper."
+          "why": "He climbs the mountain with Wapol."
         }
       ]
     },
@@ -6342,11 +6342,11 @@
       "names": [
         {
           "text": "Soro",
-          "since": "manga-chapter:3",
-          "why": "The wolf of Helmeppo is named."
+          "since": "manga-chapter:226",
+          "why": "The databook Blue names the character, dated at the last chapter it covers."
         }
       ],
-      "death": "manga-chapter:3"
+      "death": "manga-chapter:226"
     },
     {
       "page": "Ukkari",
@@ -6366,8 +6366,8 @@
       "names": [
         {
           "text": "Island Eater",
-          "since": "manga-chapter:129",
-          "why": "The ship escapes from it."
+          "since": "manga-chapter:128",
+          "why": "Dorry names the giant fish."
         }
       ],
       "death": "manga-chapter:129"
@@ -6377,8 +6377,8 @@
       "names": [
         {
           "text": "Thalassa Lucas",
-          "since": "manga-chapter:142",
-          "why": "The king presides over the Levely."
+          "since": "manga-chapter:226",
+          "why": "The databook Blue names the character, dated at the last chapter it covers."
         }
       ]
     },
@@ -6387,8 +6387,8 @@
       "names": [
         {
           "text": "Mr. Mellow",
-          "since": "manga-chapter:161",
-          "why": "He moved the powder."
+          "since": "manga-chapter:226",
+          "why": "The databook Blue names the character, dated at the last chapter it covers."
         }
       ]
     },
@@ -6537,22 +6537,12 @@
       ]
     },
     {
-      "page": "Kitton",
-      "names": [
-        {
-          "text": "Kitton",
-          "since": "manga-chapter:819",
-          "why": "The cover shows the child reading the news."
-        }
-      ]
-    },
-    {
       "page": "Camel",
       "names": [
         {
           "text": "Camel",
-          "since": "manga-chapter:836",
-          "why": "He cooks for Kuzan."
+          "since": "manga-chapter:700",
+          "why": "The SBS of volume 70 names the character, dated at the last chapter of the volume."
         }
       ]
     },
@@ -6804,8 +6794,8 @@
       "names": [
         {
           "text": "Mosa",
-          "since": "manga-chapter:1151",
-          "why": "Contacts Loki."
+          "since": "manga-chapter:1134",
+          "why": "He talks with Loki."
         }
       ]
     },
@@ -6886,8 +6876,8 @@
       "names": [
         {
           "text": "Erik",
-          "since": "manga-chapter:638",
-          "why": "He is seen again in Alabasta."
+          "since": "manga-chapter:226",
+          "why": "The databook Blue names the character, dated at the last chapter it covers."
         }
       ]
     },
@@ -6896,8 +6886,8 @@
       "names": [
         {
           "text": "Maidy",
-          "since": "manga-chapter:639",
-          "why": "She is seen again in Alabasta."
+          "since": "manga-chapter:226",
+          "why": "The databook Blue names the character, dated at the last chapter it covers."
         }
       ]
     },
@@ -6916,8 +6906,8 @@
       "names": [
         {
           "text": "Marumieta",
-          "since": "manga-chapter:657",
-          "why": "He is seen again with the Franky Family."
+          "since": "manga-chapter:459",
+          "why": "The SBS of volume 47 names the character, dated at the last chapter of the volume."
         }
       ]
     },
@@ -6926,8 +6916,8 @@
       "names": [
         {
           "text": "Yamenahare",
-          "since": "manga-chapter:657",
-          "why": "He is seen again with the Franky Family."
+          "since": "manga-chapter:459",
+          "why": "The SBS of volume 47 names the character, dated at the last chapter of the volume."
         }
       ]
     },
@@ -6949,7 +6939,8 @@
           "since": "manga-chapter:1030",
           "why": "The drawn specter sets the fortress ablaze."
         }
-      ]
+      ],
+      "death": "manga-chapter:1044"
     },
     {
       "page": "Some",
@@ -6966,33 +6957,33 @@
       "names": [
         {
           "text": "Fugetsu Omusubi",
-          "since": "manga-chapter:1048",
-          "why": "The four lords attack Kaidou."
+          "since": "manga-chapter:1025",
+          "why": "The SBS of volume 101 names the character, dated at the last chapter of the volume."
         }
       ],
-      "death": "manga-chapter:1048"
+      "death": "manga-chapter:1025"
     },
     {
       "page": "Uzuki Tempura",
       "names": [
         {
           "text": "Uzuki Tempura",
-          "since": "manga-chapter:1048",
-          "why": "The four lords attack Kaidou."
+          "since": "manga-chapter:1025",
+          "why": "The SBS of volume 101 names the character, dated at the last chapter of the volume."
         }
       ],
-      "death": "manga-chapter:1048"
+      "death": "manga-chapter:1025"
     },
     {
       "page": "Sarahebi",
       "names": [
         {
           "text": "Sarahebi",
-          "since": "manga-chapter:1052",
-          "why": "A new teacher replaces her."
+          "since": "manga-chapter:964",
+          "why": "The SBS of volume 95 names the character, dated at the last chapter of the volume."
         }
       ],
-      "fruit": "manga-chapter:1052"
+      "fruit": "manga-chapter:964"
     },
     {
       "page": "Nash",

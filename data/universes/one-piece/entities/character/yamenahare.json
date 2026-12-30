@@ -9,13 +9,13 @@
       {
         "value_key": "character.yamenahare.name.common",
         "name_type": "common",
-        "since": "manga-chapter:657"
+        "since": "manga-chapter:459"
       }
     ],
     "status": [
       {
         "value": "alive",
-        "since": "manga-chapter:657"
+        "since": "manga-chapter:459"
       }
     ]
   },

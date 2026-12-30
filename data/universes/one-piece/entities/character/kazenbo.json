@@ -14,9 +14,22 @@
     ],
     "status": [
       {
-        "value": "dead"
+        "value": "alive",
+        "since": "manga-chapter:1030"
+      },
+      {
+        "value": "dead",
+        "since": "manga-chapter:1044"
       }
     ]
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "organization:kurozumi-family",
+      "qualifiers": {
+        "since": "manga-chapter:1030"
+      }
+    }
+  ]
 }

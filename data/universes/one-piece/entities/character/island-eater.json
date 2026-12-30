@@ -9,10 +9,14 @@
       {
         "value_key": "character.island-eater.name.common",
         "name_type": "common",
-        "since": "manga-chapter:129"
+        "since": "manga-chapter:128"
       }
     ],
     "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:128"
+      },
       {
         "value": "dead",
         "since": "manga-chapter:129"
