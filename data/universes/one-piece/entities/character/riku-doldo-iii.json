@@ -94,7 +94,7 @@
       }
     },
     {
-      "type": "born-in",
+      "type": "originates-from",
       "target": "location:dressrosa",
       "qualifiers": {
         "since": "manga-chapter:1024"

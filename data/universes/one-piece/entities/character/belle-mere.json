@@ -89,7 +89,7 @@
       }
     },
     {
-      "type": "born-in",
+      "type": "originates-from",
       "target": "location:conomi-islands",
       "qualifiers": {
         "since": "manga-chapter:1024"

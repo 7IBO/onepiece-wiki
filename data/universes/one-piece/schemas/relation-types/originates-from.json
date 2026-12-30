@@ -3,12 +3,29 @@
   "id": "originates-from",
   "schema_version": 1,
   "labels": {
-    "en": { "active": "Originates from", "inverse": "Origin of race" },
-    "fr": { "active": "Originaire de", "inverse": "Origine de la race" }
+    "en": {
+      "active": "Originates from",
+      "inverse": "Place of origin of"
+    },
+    "fr": {
+      "active": "Originaire de",
+      "inverse": "Lieu d'origine de"
+    }
   },
-  "valid_from_types": ["race"],
-  "valid_to_types": ["location"],
-  "qualifiers": [],
+  "valid_from_types": [
+    "race",
+    "character"
+  ],
+  "valid_to_types": [
+    "location"
+  ],
+  "qualifiers": [
+    {
+      "id": "since",
+      "value_type": "source_ref",
+      "required": false
+    }
+  ],
   "allow_multiple_concurrent": false,
   "inverse_inferred": true
 }

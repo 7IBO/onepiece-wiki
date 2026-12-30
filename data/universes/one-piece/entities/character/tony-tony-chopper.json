@@ -98,7 +98,7 @@
       }
     },
     {
-      "type": "born-in",
+      "type": "originates-from",
       "target": "location:drum-island",
       "qualifiers": {
         "since": "manga-chapter:134"

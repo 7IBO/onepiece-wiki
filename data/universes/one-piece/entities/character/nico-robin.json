@@ -135,8 +135,8 @@
       }
     },
     {
-      "type": "born-in",
-      "target": "location:west-blue",
+      "type": "originates-from",
+      "target": "location:ohara",
       "qualifiers": {
         "since": "manga-chapter:391"
       }

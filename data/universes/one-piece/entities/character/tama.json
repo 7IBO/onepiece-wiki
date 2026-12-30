@@ -62,7 +62,7 @@
     },
     {
       "type": "resides-in",
-      "target": "location:wano-country",
+      "target": "location:kuri",
       "qualifiers": {
         "since": "manga-chapter:911"
       }

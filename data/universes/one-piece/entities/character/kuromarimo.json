@@ -57,8 +57,8 @@
       }
     },
     {
-      "type": "born-in",
-      "target": "location:grand-line",
+      "type": "originates-from",
+      "target": "location:drum-island",
       "qualifiers": {
         "since": "manga-chapter:1024"
       }

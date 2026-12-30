@@ -132,7 +132,7 @@
       }
     },
     {
-      "type": "born-in",
+      "type": "originates-from",
       "target": "location:totto-land",
       "qualifiers": {
         "since": "manga-chapter:1024"

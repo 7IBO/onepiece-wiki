@@ -15,14 +15,14 @@ this file is the current status + the open threads.
 > consciemment, pas à les interdire. Casser + migrer le corpus d'un
 > coup est le mode normal.
 
-**Last updated**: 2026-12-30 (lieux de naissance et de résidence)
+**Last updated**: 2026-12-30 (lieux d'origine et de résidence)
 
-## 2026-12-30 : lieux de naissance et de résidence
+## 2026-12-30 : lieux d'origine et de résidence
 
-- 440 personnages ont leur lieu de naissance et 49 de plus leur lieu de
+- 440 personnages ont leur lieu d'origine et 45 de plus leur lieu de
   résidence, chacun avec le chapitre qui le dit (ADR-155). Les quatre Blues et
   Grand Line ont leur page.
-- Un lieu sans chapitre n'est pas écrit (73 naissances), ni un lieu dont la
+- Un lieu sans chapitre n'est pas écrit (73 origines), ni un lieu dont la
   page n'a pas encore de date (13).
 
 ## 2026-12-30 : métiers et surnoms
@@ -729,9 +729,8 @@ déjà écrites, n'avaient jamais été menées au bout.
 Deux sortes de liens lus sur Fandom sont laissées en avertissement,
 parce que le schéma les refuse (`check:coherence`) :
 
-- l'**origine** d'un personnage (51 liens) : `originates-from` part
-  d'une race, et `born-in` dit un lieu de naissance, ce qu'une origine
-  n'est pas toujours. Il faut décider quelle relation la porte ;
+- l'**origine** d'un personnage (51 liens) : `originates-from` la porte
+  depuis le 30/12 (ADR-155), avec son chapitre, écrite à part ;
 - une **appartenance sans source citée** (30) : `member-of` exige
   `since`.
 

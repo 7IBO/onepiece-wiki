@@ -98,8 +98,8 @@
       }
     },
     {
-      "type": "born-in",
-      "target": "location:grand-line",
+      "type": "originates-from",
+      "target": "location:momoiro-island",
       "qualifiers": {
         "since": "manga-chapter:1024"
       }

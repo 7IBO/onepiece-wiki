@@ -62,7 +62,7 @@
       }
     },
     {
-      "type": "born-in",
+      "type": "originates-from",
       "target": "location:birka",
       "qualifiers": {
         "since": "manga-chapter:1024"

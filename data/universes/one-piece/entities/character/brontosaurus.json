@@ -45,7 +45,7 @@
       }
     },
     {
-      "type": "born-in",
+      "type": "originates-from",
       "target": "location:little-garden",
       "qualifiers": {
         "since": "manga-chapter:1024"

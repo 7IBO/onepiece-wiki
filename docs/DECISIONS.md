@@ -9251,29 +9251,30 @@ several holders; a fruit still has one. In French it reads « Appartient à »
 and « Possède », since « Détenu par » said custody. A lost ship ends with
 `until`.
 
-## ADR-155: A birthplace carries the chapter that tells it
+## ADR-155: A character originates from a place, dated by chapter
 
 **Date**: 2026-12-30
 
-**Context**: `born-in` had no qualifier, so a birthplace would have shown to
-every reader at once. Shanks's (chapter 1158) or Brook's (1183) is a late
-reveal. The relation had never been used.
+**Context**: the copy gives the origin of most characters, and no relation
+could hold it: `originates-from` started from a race only, and `born-in`
+says a birthplace, which an origin is not always. Nami's box says the East
+Blue, and nobody knows where she was born. Many origins are also late
+reveals: Shanks's comes at chapter 1158, Bonney's at 1103.
 
 **Options**:
 
-- A: Give `born-in` a `since`, as `resides-in` has.
-- B: Write only the birthplaces known from the first sight.
+- A: Open `originates-from` to characters, with a `since`.
+- B: Write origins as `born-in`, with a `since`.
 
 **Choice**: A.
 
-**Rationale**: B leaves most of them out: the majority come from a Vivre
-Card, hence from chapter 1024.
+**Rationale**: B would state births that no source tells.
 
-**Consequences**: a birthplace is written with its chapter, never without.
-One place per character, the most precise one the source gives. The four
-Blues and the Grand Line become locations of kind `sea`, since for half of
-the characters the sea is all that is known. In French the label reads
-« Lieu de naissance », which fits any gender.
+**Consequences**: an origin is always written with its chapter; a test
+keeps it so. One place per character, the most precise one the source
+gives, or the sea when that is all it gives: the four Blues and the Grand
+Line become locations of kind `sea`. `born-in` stays for a birth a chapter
+tells, and nothing uses it yet.
 
 ## Template for new entries
 

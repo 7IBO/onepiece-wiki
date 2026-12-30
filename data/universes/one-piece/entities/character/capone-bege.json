@@ -120,7 +120,7 @@
       }
     },
     {
-      "type": "born-in",
+      "type": "originates-from",
       "target": "location:west-blue",
       "qualifiers": {
         "since": "manga-chapter:857"

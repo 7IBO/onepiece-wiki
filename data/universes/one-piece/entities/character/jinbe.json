@@ -126,7 +126,7 @@
       }
     },
     {
-      "type": "born-in",
+      "type": "originates-from",
       "target": "location:ryugu-kingdom",
       "qualifiers": {
         "since": "manga-chapter:646"

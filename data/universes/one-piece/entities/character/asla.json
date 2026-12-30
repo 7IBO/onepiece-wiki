@@ -25,13 +25,5 @@
       }
     ]
   },
-  "relations": [
-    {
-      "type": "resides-in",
-      "target": "location:aurust-castle",
-      "qualifiers": {
-        "since": "manga-chapter:1153"
-      }
-    }
-  ]
+  "relations": []
 }

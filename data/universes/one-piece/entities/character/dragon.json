@@ -115,7 +115,7 @@
       }
     },
     {
-      "type": "born-in",
+      "type": "originates-from",
       "target": "location:goa-kingdom",
       "qualifiers": {
         "since": "manga-chapter:1024"

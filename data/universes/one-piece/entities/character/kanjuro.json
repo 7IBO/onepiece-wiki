@@ -125,7 +125,7 @@
       }
     },
     {
-      "type": "born-in",
+      "type": "originates-from",
       "target": "location:wano-country",
       "qualifiers": {
         "since": "manga-chapter:1024"

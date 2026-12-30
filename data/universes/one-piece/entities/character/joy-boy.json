@@ -40,7 +40,7 @@
   },
   "relations": [
     {
-      "type": "born-in",
+      "type": "originates-from",
       "target": "location:great-kingdom",
       "qualifiers": {
         "since": "manga-chapter:1114"

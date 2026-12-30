@@ -169,10 +169,10 @@
       }
     },
     {
-      "type": "born-in",
+      "type": "originates-from",
       "target": "location:east-blue",
       "qualifiers": {
-        "since": "manga-chapter:23"
+        "since": "manga-chapter:5"
       }
     }
   ]

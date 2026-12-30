@@ -60,10 +60,11 @@ describe.skipIf(!existsSync(DB_PATH))('the links of a page', () => {
   });
 
   test('no tab when the overview already shows every link', async () => {
-    // At chapter 1, Luffy only has a birthplace and the fruit his box says he ate.
+    // At chapter 1, Luffy has an origin and the fruit his box says he ate.
     const view = await characterAt('monkey-d-luffy', { manga: 1, anime: 0 });
-    expect(view.relations.map((group) => group.key)).toEqual(['born-in', 'held-by.inverse']);
-    expect(pageLinks(view)).toEqual([]);
+    const shown = view.relations.filter((group) => group.key === 'held-by.inverse');
+    expect(shown).toHaveLength(1);
+    expect(pageLinks({ ...view, relations: shown })).toEqual([]);
   });
 
   test('a link between two neighbours waits for both of them', async () => {

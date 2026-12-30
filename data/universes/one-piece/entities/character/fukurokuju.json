@@ -65,7 +65,7 @@
       }
     },
     {
-      "type": "born-in",
+      "type": "originates-from",
       "target": "location:wano-country",
       "qualifiers": {
         "since": "manga-chapter:1024"
@@ -73,7 +73,7 @@
     },
     {
       "type": "resides-in",
-      "target": "location:wano-country",
+      "target": "location:flower-capital",
       "qualifiers": {
         "since": "manga-chapter:931"
       }

@@ -32,7 +32,7 @@
   },
   "relations": [
     {
-      "type": "born-in",
+      "type": "originates-from",
       "target": "location:lvneel-kingdom",
       "qualifiers": {
         "since": "manga-chapter:1024"

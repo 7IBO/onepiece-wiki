@@ -48,8 +48,8 @@
   },
   "relations": [
     {
-      "type": "born-in",
-      "target": "location:sakura-kingdom",
+      "type": "originates-from",
+      "target": "location:drum-island",
       "qualifiers": {
         "since": "manga-chapter:1024"
       }

@@ -68,7 +68,7 @@
       }
     },
     {
-      "type": "born-in",
+      "type": "originates-from",
       "target": "location:shimotsuki-village",
       "qualifiers": {
         "since": "manga-chapter:1024"

@@ -52,15 +52,8 @@
       }
     },
     {
-      "type": "born-in",
+      "type": "originates-from",
       "target": "location:wano-country",
-      "qualifiers": {
-        "since": "manga-chapter:1025"
-      }
-    },
-    {
-      "type": "resides-in",
-      "target": "location:udon",
       "qualifiers": {
         "since": "manga-chapter:1025"
       }

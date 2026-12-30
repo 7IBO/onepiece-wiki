@@ -143,7 +143,7 @@
       }
     },
     {
-      "type": "born-in",
+      "type": "originates-from",
       "target": "location:germa-kingdom",
       "qualifiers": {
         "since": "manga-chapter:1024"

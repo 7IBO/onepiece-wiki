@@ -28,6 +28,22 @@ test.skipIf(!existsSync(DB_PATH))(
   },
 );
 
+// Without a chapter, an origin would show to every reader (ADR-155).
+test('every origin of a character says its chapter', async () => {
+  const root = resolve(
+    import.meta.dirname,
+    '../../../../data/universes/one-piece/entities/character',
+  );
+  const undated: string[] = [];
+  for await (const file of new Bun.Glob('*.json').scan(root)) {
+    const { relations } = await Bun.file(resolve(root, file)).json();
+    for (const link of relations ?? []) {
+      if (link.type === 'originates-from' && !link.qualifiers?.since) undated.push(file);
+    }
+  }
+  expect(undated).toEqual([]);
+});
+
 // Known by an alias first: neither the title nor an epithet may say the name before its chapter.
 test.skipIf(!existsSync(DB_PATH)).each([
   ['daz-bonez', 217, 'Mr. 1', 'Daz'],

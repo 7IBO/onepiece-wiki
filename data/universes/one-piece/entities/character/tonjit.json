@@ -47,7 +47,7 @@
   },
   "relations": [
     {
-      "type": "born-in",
+      "type": "originates-from",
       "target": "location:long-ring-long-land",
       "qualifiers": {
         "since": "manga-chapter:1024"

@@ -52,14 +52,7 @@
       }
     },
     {
-      "type": "born-in",
-      "target": "location:wano-country",
-      "qualifiers": {
-        "since": "manga-chapter:1025"
-      }
-    },
-    {
-      "type": "resides-in",
+      "type": "originates-from",
       "target": "location:wano-country",
       "qualifiers": {
         "since": "manga-chapter:1025"

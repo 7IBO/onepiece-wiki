@@ -43,7 +43,7 @@
       }
     },
     {
-      "type": "born-in",
+      "type": "originates-from",
       "target": "location:egghead",
       "qualifiers": {
         "since": "manga-chapter:1062"

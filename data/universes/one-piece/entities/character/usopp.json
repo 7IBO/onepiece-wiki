@@ -167,7 +167,7 @@
       }
     },
     {
-      "type": "born-in",
+      "type": "originates-from",
       "target": "location:gecko-islands",
       "qualifiers": {
         "since": "manga-chapter:41"

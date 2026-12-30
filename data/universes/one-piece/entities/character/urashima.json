@@ -33,7 +33,7 @@
   "relations": [
     {
       "type": "resides-in",
-      "target": "location:wano-country",
+      "target": "location:flower-capital",
       "qualifiers": {
         "since": "manga-chapter:913"
       }

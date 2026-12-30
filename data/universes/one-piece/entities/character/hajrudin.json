@@ -98,7 +98,7 @@
       }
     },
     {
-      "type": "born-in",
+      "type": "originates-from",
       "target": "location:elbaph",
       "qualifiers": {
         "since": "manga-chapter:1024"

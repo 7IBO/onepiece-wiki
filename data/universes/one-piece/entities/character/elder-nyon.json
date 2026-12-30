@@ -39,7 +39,7 @@
       }
     },
     {
-      "type": "born-in",
+      "type": "originates-from",
       "target": "location:amazon-lily",
       "qualifiers": {
         "since": "manga-chapter:1024"

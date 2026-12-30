@@ -523,12 +523,11 @@ export function mapCharacter(
     ['crew', 'organization'],
     true,
   );
-  // `origin` has no relation yet: `originates-from` starts from a
-  // race, and `born-in` is a birthplace, which an origin is not
-  // always. Kept as a warning until the schema says what it is.
+  // An origin needs the chapter that tells it, which the mapper does not
+  // read: kept as a warning, to be written by hand as `originates-from`.
   const origin = get('origin');
   if (origin !== undefined) {
-    warnings.push(`origin: "${cleanValue(origin)}": no character relation for an origin yet`);
+    warnings.push(`origin: "${cleanValue(origin)}": write it as originates-from, with its chapter`);
   }
   resolveRelationParam(get('residence'), 'residence', 'resides-in', ['location']);
   resolveRelationParam(get('dfname', 'dfename'), 'devil fruit', 'ate-fruit', ['devil-fruit']);

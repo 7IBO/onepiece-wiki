@@ -32,7 +32,7 @@
       }
     },
     {
-      "type": "born-in",
+      "type": "originates-from",
       "target": "location:onigashima",
       "qualifiers": {
         "since": "manga-chapter:1030"

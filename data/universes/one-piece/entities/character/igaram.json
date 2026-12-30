@@ -89,7 +89,7 @@
       }
     },
     {
-      "type": "born-in",
+      "type": "originates-from",
       "target": "location:arabasta-kingdom",
       "qualifiers": {
         "since": "manga-chapter:1024"

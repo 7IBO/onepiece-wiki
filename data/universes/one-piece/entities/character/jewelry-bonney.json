@@ -115,10 +115,10 @@
       }
     },
     {
-      "type": "born-in",
+      "type": "originates-from",
       "target": "location:mary-geoise",
       "qualifiers": {
-        "since": "manga-chapter:1024"
+        "since": "manga-chapter:1103"
       }
     }
   ]

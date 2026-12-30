@@ -34,7 +34,7 @@
       }
     },
     {
-      "type": "born-in",
+      "type": "originates-from",
       "target": "location:syrup-village",
       "qualifiers": {
         "since": "manga-chapter:1024"

@@ -117,7 +117,7 @@
       }
     },
     {
-      "type": "born-in",
+      "type": "originates-from",
       "target": "location:kano-country",
       "qualifiers": {
         "since": "manga-chapter:1024"

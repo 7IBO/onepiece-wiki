@@ -92,7 +92,7 @@
       }
     },
     {
-      "type": "born-in",
+      "type": "originates-from",
       "target": "location:karakuri-island",
       "qualifiers": {
         "since": "manga-chapter:523"

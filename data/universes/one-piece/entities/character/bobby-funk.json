@@ -63,7 +63,7 @@
       }
     },
     {
-      "type": "born-in",
+      "type": "originates-from",
       "target": "location:mogaro-kingdom",
       "qualifiers": {
         "since": "manga-chapter:1024"

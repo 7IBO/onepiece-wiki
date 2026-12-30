@@ -745,13 +745,13 @@ vocabulary, § 5.53.)
 
 ### 4.4 Race & origin
 
-| Type              | From        | To         | Inverse           | Qualifiers   |
-| ----------------- | ----------- | ---------- | ----------------- | ------------ |
-| `belongs-to-race` | `character` | `race`     | `has-member-race` | -            |
-| `hybrid-of`       | `race`      | `race`     | `has-hybrid`      | -            |
-| `born-in`         | `character` | `location` | `birthplace-of`   | since        |
-| `resides-in`      | `character` | `location` | `home-of`         | since, until |
-| `originates-from` | `race`      | `location` | `origin-of-race`  | -            |
+| Type              | From                | To         | Inverse           | Qualifiers   |
+| ----------------- | ------------------- | ---------- | ----------------- | ------------ |
+| `belongs-to-race` | `character`         | `race`     | `has-member-race` | -            |
+| `hybrid-of`       | `race`              | `race`     | `has-hybrid`      | -            |
+| `born-in`         | `character`         | `location` | `birthplace-of`   | -            |
+| `resides-in`      | `character`         | `location` | `home-of`         | since, until |
+| `originates-from` | `race`, `character` | `location` | `origin-of`       | since        |
 
 ### 4.5 Geographic
 

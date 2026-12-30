@@ -84,7 +84,7 @@
       }
     },
     {
-      "type": "born-in",
+      "type": "originates-from",
       "target": "location:mokomo-dukedom",
       "qualifiers": {
         "since": "manga-chapter:1024"

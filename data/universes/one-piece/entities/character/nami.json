@@ -154,8 +154,8 @@
       }
     },
     {
-      "type": "born-in",
-      "target": "location:conomi-islands",
+      "type": "originates-from",
+      "target": "location:east-blue",
       "qualifiers": {
         "since": "manga-chapter:77"
       }
