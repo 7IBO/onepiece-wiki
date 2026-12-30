@@ -48,6 +48,13 @@
           "martial_artist"
         ],
         "since": "manga-chapter:715"
+      },
+      {
+        "value": [
+          "pirate",
+          "martial_artist"
+        ],
+        "since": "manga-chapter:800"
       }
     ],
     "gender": {

@@ -67,7 +67,8 @@
     "age": [
       {
         "value": 88,
-        "source": "sbs:volume-51"
+        "source": "sbs:volume-51",
+        "since": "manga-chapter:487"
       },
       {
         "value": 90,

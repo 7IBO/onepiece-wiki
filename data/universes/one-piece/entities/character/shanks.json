@@ -32,11 +32,16 @@
     ],
     "age": [
       {
-        "value": 37
+        "value": 27,
+        "source": "sbs:volume-4"
+      },
+      {
+        "value": 37,
+        "since": "manga-chapter:96"
       },
       {
         "value": 39,
-        "since": "manga-chapter:653"
+        "since": "manga-chapter:693"
       }
     ],
     "birthday": {

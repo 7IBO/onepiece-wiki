@@ -42,7 +42,8 @@
       },
       {
         "value": 18,
-        "since": "manga-chapter:610"
+        "since": "manga-chapter:640",
+        "source": "manga-chapter:640"
       }
     ],
     "occupation": [

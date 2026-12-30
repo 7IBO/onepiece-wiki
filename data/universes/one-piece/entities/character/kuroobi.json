@@ -34,11 +34,6 @@
       {
         "value": 36,
         "source": "databook-card:0103"
-      },
-      {
-        "value": 38,
-        "since": "manga-chapter:620",
-        "source": "databook-card:0103"
       }
     ],
     "gender": {

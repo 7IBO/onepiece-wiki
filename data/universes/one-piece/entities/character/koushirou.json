@@ -32,7 +32,13 @@
     },
     "age": [
       {
-        "value": 49
+        "value": 40,
+        "source": "databook-card:0041"
+      },
+      {
+        "value": 49,
+        "since": "manga-chapter:440",
+        "source": "databook-card:0041"
       },
       {
         "value": 51,

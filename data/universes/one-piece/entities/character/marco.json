@@ -43,7 +43,7 @@
       },
       {
         "value": 45,
-        "since": "manga-chapter:645",
+        "since": "manga-chapter:909",
         "source": "databook-card:0446"
       }
     ],
@@ -60,6 +60,12 @@
           "doctor"
         ],
         "since": "manga-chapter:909"
+      },
+      {
+        "value": [
+          "doctor"
+        ],
+        "since": "manga-chapter:1059"
       }
     ],
     "gender": {

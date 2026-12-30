@@ -29,12 +29,8 @@
     },
     "age": [
       {
-        "value": 79,
-        "source": "sbs:volume-112"
-      },
-      {
         "value": 81,
-        "since": "manga-chapter:1131",
+        "since": "manga-chapter:897",
         "source": "sbs:volume-112"
       }
     ],

@@ -25,10 +25,6 @@
     },
     "age": [
       {
-        "value": 26,
-        "source": "sbs:volume-84"
-      },
-      {
         "value": 28,
         "since": "manga-chapter:945",
         "source": "sbs:volume-84"

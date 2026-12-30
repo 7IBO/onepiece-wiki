@@ -54,7 +54,7 @@
       },
       {
         "value": 31,
-        "since": "manga-chapter:906",
+        "since": "manga-chapter:1058",
         "source": "databook-card:0182"
       }
     ],
@@ -64,6 +64,13 @@
           "assassin"
         ],
         "since": "manga-chapter:160"
+      },
+      {
+        "value": [
+          "pirate",
+          "assassin"
+        ],
+        "since": "manga-chapter:1058"
       }
     ],
     "gender": {

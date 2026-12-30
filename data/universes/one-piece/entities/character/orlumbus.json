@@ -54,6 +54,12 @@
           "explorer"
         ],
         "since": "manga-chapter:706"
+      },
+      {
+        "value": [
+          "pirate"
+        ],
+        "since": "manga-chapter:904"
       }
     ],
     "gender": {
