@@ -1,0 +1,28 @@
+{
+  "id": "film:one-piece-film-strong-world",
+  "type": "film",
+  "schema_version": 1,
+  "slug": "one-piece-film-strong-world",
+  "properties": {
+    "title_key": {
+      "value_key": "film.one-piece-film-strong-world.title"
+    },
+    "film_number": {
+      "value": 10
+    },
+    "released_at": {
+      "value": "2009-12-12",
+      "territory": "jp"
+    },
+    "runtime_minutes": {
+      "value": 115
+    },
+    "canon_scope": {
+      "value": "film_canon"
+    },
+    "oda_supervised": {
+      "value": true
+    }
+  },
+  "relations": []
+}

@@ -28,6 +28,13 @@
       "target": "volume:56"
     },
     {
+      "type": "has-cover-story",
+      "target": "arc:straw-hat-s-separation-serial",
+      "qualifiers": {
+        "installment_number": 4
+      }
+    },
+    {
       "type": "adapted-by",
       "target": "anime-episode:455"
     },

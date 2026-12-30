@@ -1,0 +1,28 @@
+{
+  "id": "film:one-piece-the-movie",
+  "type": "film",
+  "schema_version": 1,
+  "slug": "one-piece-the-movie",
+  "properties": {
+    "title_key": {
+      "value_key": "film.one-piece-the-movie.title"
+    },
+    "film_number": {
+      "value": 1
+    },
+    "released_at": {
+      "value": "2000-03-04",
+      "territory": "jp"
+    },
+    "runtime_minutes": {
+      "value": 50
+    },
+    "canon_scope": {
+      "value": "film_non_canon"
+    },
+    "oda_supervised": {
+      "value": false
+    }
+  },
+  "relations": []
+}

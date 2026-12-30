@@ -1,0 +1,28 @@
+{
+  "id": "film:episode-of-arabasta-the-desert-princess-and-the-pirates",
+  "type": "film",
+  "schema_version": 1,
+  "slug": "episode-of-arabasta-the-desert-princess-and-the-pirates",
+  "properties": {
+    "title_key": {
+      "value_key": "film.episode-of-arabasta-the-desert-princess-and-the-pirates.title"
+    },
+    "film_number": {
+      "value": 8
+    },
+    "released_at": {
+      "value": "2007-03-03",
+      "territory": "jp"
+    },
+    "runtime_minutes": {
+      "value": 90
+    },
+    "canon_scope": {
+      "value": "film_non_canon"
+    },
+    "oda_supervised": {
+      "value": false
+    }
+  },
+  "relations": []
+}

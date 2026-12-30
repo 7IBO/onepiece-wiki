@@ -28,6 +28,13 @@
       "target": "volume:30"
     },
     {
+      "type": "has-cover-story",
+      "target": "arc:ace-s-great-blackbeard-search",
+      "qualifiers": {
+        "installment_number": 11
+      }
+    },
+    {
       "type": "adapted-by",
       "target": "anime-episode:184"
     },

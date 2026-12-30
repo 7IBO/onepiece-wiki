@@ -28,6 +28,13 @@
       "target": "volume:112"
     },
     {
+      "type": "has-cover-story",
+      "target": "arc:oni-child-yamato-s-golden-harvest-surrogate-pilgrimage",
+      "qualifiers": {
+        "installment_number": 21
+      }
+    },
+    {
       "type": "adapted-by",
       "target": "anime-episode:1165"
     },

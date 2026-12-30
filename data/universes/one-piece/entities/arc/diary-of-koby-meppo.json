@@ -1,0 +1,20 @@
+{
+  "id": "arc:diary-of-koby-meppo",
+  "type": "arc",
+  "schema_version": 1,
+  "slug": "diary-of-koby-meppo",
+  "canonical_name_key": "arc.diary-of-koby-meppo.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "arc.diary-of-koby-meppo.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:83"
+      }
+    ],
+    "arc_subtype": {
+      "value": "cover_story"
+    }
+  },
+  "relations": []
+}

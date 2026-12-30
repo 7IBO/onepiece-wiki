@@ -1,0 +1,28 @@
+{
+  "id": "film:dead-end-adventure",
+  "type": "film",
+  "schema_version": 1,
+  "slug": "dead-end-adventure",
+  "properties": {
+    "title_key": {
+      "value_key": "film.dead-end-adventure.title"
+    },
+    "film_number": {
+      "value": 4
+    },
+    "released_at": {
+      "value": "2003-03-01",
+      "territory": "jp"
+    },
+    "runtime_minutes": {
+      "value": 95
+    },
+    "canon_scope": {
+      "value": "film_non_canon"
+    },
+    "oda_supervised": {
+      "value": false
+    }
+  },
+  "relations": []
+}

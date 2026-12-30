@@ -1,0 +1,28 @@
+{
+  "id": "film:the-giant-mechanical-soldier-of-karakuri-castle",
+  "type": "film",
+  "schema_version": 1,
+  "slug": "the-giant-mechanical-soldier-of-karakuri-castle",
+  "properties": {
+    "title_key": {
+      "value_key": "film.the-giant-mechanical-soldier-of-karakuri-castle.title"
+    },
+    "film_number": {
+      "value": 7
+    },
+    "released_at": {
+      "value": "2006-03-04",
+      "territory": "jp"
+    },
+    "runtime_minutes": {
+      "value": 94
+    },
+    "canon_scope": {
+      "value": "film_non_canon"
+    },
+    "oda_supervised": {
+      "value": false
+    }
+  },
+  "relations": []
+}

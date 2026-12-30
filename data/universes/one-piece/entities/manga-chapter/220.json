@@ -28,6 +28,13 @@
       "target": "volume:24"
     },
     {
+      "type": "has-cover-story",
+      "target": "arc:hatchan-s-sea-floor-stroll",
+      "qualifiers": {
+        "installment_number": 34
+      }
+    },
+    {
       "type": "adapted-by",
       "target": "anime-episode:144"
     },

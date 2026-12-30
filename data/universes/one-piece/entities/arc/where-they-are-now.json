@@ -1,0 +1,20 @@
+{
+  "id": "arc:where-they-are-now",
+  "type": "arc",
+  "schema_version": 1,
+  "slug": "where-they-are-now",
+  "canonical_name_key": "arc.where-they-are-now.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "arc.where-they-are-now.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:424"
+      }
+    ],
+    "arc_subtype": {
+      "value": "cover_story"
+    }
+  },
+  "relations": []
+}

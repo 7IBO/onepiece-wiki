@@ -1,0 +1,20 @@
+{
+  "id": "arc:caribou-s-kehihihihi-in-the-new-world",
+  "type": "arc",
+  "schema_version": 1,
+  "slug": "caribou-s-kehihihihi-in-the-new-world",
+  "canonical_name_key": "arc.caribou-s-kehihihihi-in-the-new-world.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "arc.caribou-s-kehihihihi-in-the-new-world.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:674"
+      }
+    ],
+    "arc_subtype": {
+      "value": "cover_story"
+    }
+  },
+  "relations": []
+}

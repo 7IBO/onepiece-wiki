@@ -1,0 +1,28 @@
+{
+  "id": "film:episode-of-chopper-plus-bloom-in-winter-miracle-sakura",
+  "type": "film",
+  "schema_version": 1,
+  "slug": "episode-of-chopper-plus-bloom-in-winter-miracle-sakura",
+  "properties": {
+    "title_key": {
+      "value_key": "film.episode-of-chopper-plus-bloom-in-winter-miracle-sakura.title"
+    },
+    "film_number": {
+      "value": 9
+    },
+    "released_at": {
+      "value": "2008-03-01",
+      "territory": "jp"
+    },
+    "runtime_minutes": {
+      "value": 113
+    },
+    "canon_scope": {
+      "value": "film_non_canon"
+    },
+    "oda_supervised": {
+      "value": false
+    }
+  },
+  "relations": []
+}

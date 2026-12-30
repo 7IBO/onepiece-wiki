@@ -28,6 +28,13 @@
       "target": "volume:44"
     },
     {
+      "type": "has-cover-story",
+      "target": "arc:where-they-are-now",
+      "qualifiers": {
+        "installment_number": 2
+      }
+    },
+    {
       "type": "adapted-by",
       "target": "anime-episode:307"
     },

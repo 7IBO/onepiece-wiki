@@ -1,0 +1,20 @@
+{
+  "id": "arc:stories-of-the-self-proclaimed-straw-hat-grand-fleet",
+  "type": "arc",
+  "schema_version": 1,
+  "slug": "stories-of-the-self-proclaimed-straw-hat-grand-fleet",
+  "canonical_name_key": "arc.stories-of-the-self-proclaimed-straw-hat-grand-fleet.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "arc.stories-of-the-self-proclaimed-straw-hat-grand-fleet.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:864"
+      }
+    ],
+    "arc_subtype": {
+      "value": "cover_story"
+    }
+  },
+  "relations": []
+}

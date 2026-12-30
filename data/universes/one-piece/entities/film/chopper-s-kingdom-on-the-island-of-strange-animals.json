@@ -1,0 +1,28 @@
+{
+  "id": "film:chopper-s-kingdom-on-the-island-of-strange-animals",
+  "type": "film",
+  "schema_version": 1,
+  "slug": "chopper-s-kingdom-on-the-island-of-strange-animals",
+  "properties": {
+    "title_key": {
+      "value_key": "film.chopper-s-kingdom-on-the-island-of-strange-animals.title"
+    },
+    "film_number": {
+      "value": 3
+    },
+    "released_at": {
+      "value": "2002-03-02",
+      "territory": "jp"
+    },
+    "runtime_minutes": {
+      "value": 56
+    },
+    "canon_scope": {
+      "value": "film_non_canon"
+    },
+    "oda_supervised": {
+      "value": false
+    }
+  },
+  "relations": []
+}

@@ -28,6 +28,13 @@
       "target": "volume:81"
     },
     {
+      "type": "has-cover-story",
+      "target": "arc:from-the-decks-of-the-world-the-500-000-000-man",
+      "qualifiers": {
+        "installment_number": 3
+      }
+    },
+    {
       "type": "adapted-by",
       "target": "anime-episode:756"
     },

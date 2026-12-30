@@ -1,0 +1,20 @@
+{
+  "id": "arc:straw-hat-s-separation-serial",
+  "type": "arc",
+  "schema_version": 1,
+  "slug": "straw-hat-s-separation-serial",
+  "canonical_name_key": "arc.straw-hat-s-separation-serial.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "arc.straw-hat-s-separation-serial.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:543"
+      }
+    ],
+    "arc_subtype": {
+      "value": "cover_story"
+    }
+  },
+  "relations": []
+}

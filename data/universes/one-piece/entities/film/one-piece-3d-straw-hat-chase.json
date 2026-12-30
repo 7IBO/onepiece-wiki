@@ -1,0 +1,28 @@
+{
+  "id": "film:one-piece-3d-straw-hat-chase",
+  "type": "film",
+  "schema_version": 1,
+  "slug": "one-piece-3d-straw-hat-chase",
+  "properties": {
+    "title_key": {
+      "value_key": "film.one-piece-3d-straw-hat-chase.title"
+    },
+    "film_number": {
+      "value": 11
+    },
+    "released_at": {
+      "value": "2011-03-19",
+      "territory": "jp"
+    },
+    "runtime_minutes": {
+      "value": 30
+    },
+    "canon_scope": {
+      "value": "film_non_canon"
+    },
+    "oda_supervised": {
+      "value": false
+    }
+  },
+  "relations": []
+}

@@ -28,6 +28,10 @@
       "target": "volume:7"
     },
     {
+      "type": "has-cover-story",
+      "target": "arc:buggy-s-crew-adventure-chronicles"
+    },
+    {
       "type": "adapted-by",
       "target": "anime-episode:47"
     },

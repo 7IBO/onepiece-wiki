@@ -1,0 +1,28 @@
+{
+  "id": "film:one-piece-film-gold",
+  "type": "film",
+  "schema_version": 1,
+  "slug": "one-piece-film-gold",
+  "properties": {
+    "title_key": {
+      "value_key": "film.one-piece-film-gold.title"
+    },
+    "film_number": {
+      "value": 13
+    },
+    "released_at": {
+      "value": "2016-07-23",
+      "territory": "jp"
+    },
+    "runtime_minutes": {
+      "value": 119
+    },
+    "canon_scope": {
+      "value": "film_canon"
+    },
+    "oda_supervised": {
+      "value": true
+    }
+  },
+  "relations": []
+}
