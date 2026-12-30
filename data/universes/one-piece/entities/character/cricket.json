@@ -80,6 +80,13 @@
         "relation_kind": "ancestor",
         "since": "manga-chapter:228"
       }
+    },
+    {
+      "type": "born-in",
+      "target": "location:north-blue",
+      "qualifiers": {
+        "since": "manga-chapter:1024"
+      }
     }
   ]
 }

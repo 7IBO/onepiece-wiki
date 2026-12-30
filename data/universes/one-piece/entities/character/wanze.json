@@ -60,5 +60,13 @@
       "value": "male"
     }
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "born-in",
+      "target": "location:west-blue",
+      "qualifiers": {
+        "since": "manga-chapter:1024"
+      }
+    }
+  ]
 }

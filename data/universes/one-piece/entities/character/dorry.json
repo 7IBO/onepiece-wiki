@@ -94,6 +94,13 @@
         "since": "manga-chapter:440",
         "until": "manga-chapter:440"
       }
+    },
+    {
+      "type": "born-in",
+      "target": "location:elbaph",
+      "qualifiers": {
+        "since": "manga-chapter:1024"
+      }
     }
   ]
 }

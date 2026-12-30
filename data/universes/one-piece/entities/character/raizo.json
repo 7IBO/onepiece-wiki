@@ -97,6 +97,13 @@
       "qualifiers": {
         "role": "primary_portrait"
       }
+    },
+    {
+      "type": "born-in",
+      "target": "location:wano-country",
+      "qualifiers": {
+        "since": "manga-chapter:817"
+      }
     }
   ]
 }

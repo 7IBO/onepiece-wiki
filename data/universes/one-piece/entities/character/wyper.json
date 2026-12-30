@@ -80,6 +80,13 @@
         "relation_kind": "ancestor",
         "since": "manga-chapter:292"
       }
+    },
+    {
+      "type": "born-in",
+      "target": "location:skypiea",
+      "qualifiers": {
+        "since": "manga-chapter:1024"
+      }
     }
   ]
 }

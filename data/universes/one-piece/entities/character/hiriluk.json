@@ -46,5 +46,13 @@
       "value": "male"
     }
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "born-in",
+      "target": "location:sakura-kingdom",
+      "qualifiers": {
+        "since": "manga-chapter:1024"
+      }
+    }
+  ]
 }

@@ -90,6 +90,13 @@
         "relation_kind": "brother",
         "since": "manga-chapter:600"
       }
+    },
+    {
+      "type": "born-in",
+      "target": "location:north-blue",
+      "qualifiers": {
+        "since": "manga-chapter:1024"
+      }
     }
   ]
 }

@@ -137,6 +137,13 @@
       "qualifiers": {
         "since": "manga-chapter:744"
       }
+    },
+    {
+      "type": "born-in",
+      "target": "location:goa-kingdom",
+      "qualifiers": {
+        "since": "manga-chapter:1024"
+      }
     }
   ]
 }

@@ -134,6 +134,13 @@
         "relation_kind": "sister",
         "since": "manga-chapter:517"
       }
+    },
+    {
+      "type": "born-in",
+      "target": "location:amazon-lily",
+      "qualifiers": {
+        "since": "manga-chapter:1024"
+      }
     }
   ]
 }

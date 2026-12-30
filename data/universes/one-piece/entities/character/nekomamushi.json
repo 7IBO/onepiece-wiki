@@ -82,6 +82,13 @@
       "qualifiers": {
         "role": "primary_portrait"
       }
+    },
+    {
+      "type": "born-in",
+      "target": "location:mokomo-dukedom",
+      "qualifiers": {
+        "since": "manga-chapter:1024"
+      }
     }
   ]
 }

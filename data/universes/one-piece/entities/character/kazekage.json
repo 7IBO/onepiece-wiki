@@ -71,6 +71,13 @@
         "until": "manga-chapter:986",
         "loyalty_status": "former_member"
       }
+    },
+    {
+      "type": "born-in",
+      "target": "location:wano-country",
+      "qualifiers": {
+        "since": "manga-chapter:1024"
+      }
     }
   ]
 }

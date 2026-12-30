@@ -70,6 +70,13 @@
         "relation_kind": "spouse",
         "since": "manga-chapter:993"
       }
+    },
+    {
+      "type": "born-in",
+      "target": "location:west-blue",
+      "qualifiers": {
+        "since": "manga-chapter:1024"
+      }
     }
   ]
 }

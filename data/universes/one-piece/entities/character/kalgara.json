@@ -64,6 +64,13 @@
         "relation_kind": "descendant",
         "since": "manga-chapter:292"
       }
+    },
+    {
+      "type": "born-in",
+      "target": "location:jaya",
+      "qualifiers": {
+        "since": "manga-chapter:1024"
+      }
     }
   ]
 }

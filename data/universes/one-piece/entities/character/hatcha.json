@@ -61,6 +61,13 @@
       "qualifiers": {
         "since": "manga-chapter:981"
       }
+    },
+    {
+      "type": "born-in",
+      "target": "location:punk-hazard",
+      "qualifiers": {
+        "since": "manga-chapter:1024"
+      }
     }
   ]
 }

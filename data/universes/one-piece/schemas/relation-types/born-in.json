@@ -3,12 +3,29 @@
   "id": "born-in",
   "schema_version": 1,
   "labels": {
-    "en": { "active": "Born in", "inverse": "Birthplace of" },
-    "fr": { "active": "Né à", "inverse": "Lieu de naissance de" }
+    "en": {
+      "active": "Born in",
+      "inverse": "Birthplace of"
+    },
+    "fr": {
+      "active": "Lieu de naissance",
+      "inverse": "Lieu de naissance de"
+    }
   },
-  "valid_from_types": ["character"],
-  "valid_to_types": ["location"],
-  "qualifiers": [],
+  "valid_from_types": [
+    "character"
+  ],
+  "valid_to_types": [
+    "location"
+  ],
+  "qualifiers": [
+    {
+      "id": "since",
+      "value_type": "source_ref",
+      "required": false
+    }
+  ],
   "allow_multiple_concurrent": false,
-  "inverse_inferred": true
+  "inverse_inferred": true,
+  "historical": true
 }

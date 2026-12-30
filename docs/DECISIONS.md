@@ -9251,6 +9251,30 @@ several holders; a fruit still has one. In French it reads « Appartient à »
 and « Possède », since « Détenu par » said custody. A lost ship ends with
 `until`.
 
+## ADR-155: A birthplace carries the chapter that tells it
+
+**Date**: 2026-12-30
+
+**Context**: `born-in` had no qualifier, so a birthplace would have shown to
+every reader at once. Shanks's (chapter 1158) or Brook's (1183) is a late
+reveal. The relation had never been used.
+
+**Options**:
+
+- A: Give `born-in` a `since`, as `resides-in` has.
+- B: Write only the birthplaces known from the first sight.
+
+**Choice**: A.
+
+**Rationale**: B leaves most of them out: the majority come from a Vivre
+Card, hence from chapter 1024.
+
+**Consequences**: a birthplace is written with its chapter, never without.
+One place per character, the most precise one the source gives. The four
+Blues and the Grand Line become locations of kind `sea`, since for half of
+the characters the sea is all that is known. In French the label reads
+« Lieu de naissance », which fits any gender.
+
 ## Template for new entries
 
 ```

@@ -64,6 +64,13 @@
         "relation_kind": "spouse",
         "since": "manga-chapter:830"
       }
+    },
+    {
+      "type": "born-in",
+      "target": "location:ryugu-kingdom",
+      "qualifiers": {
+        "since": "manga-chapter:1024"
+      }
     }
   ]
 }

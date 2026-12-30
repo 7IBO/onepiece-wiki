@@ -25,5 +25,13 @@
       "value": "female"
     }
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "born-in",
+      "target": "location:amazon-lily",
+      "qualifiers": {
+        "since": "manga-chapter:1024"
+      }
+    }
+  ]
 }

@@ -124,6 +124,13 @@
         "since": "manga-chapter:620",
         "until": "manga-chapter:976"
       }
+    },
+    {
+      "type": "born-in",
+      "target": "location:ryugu-kingdom",
+      "qualifiers": {
+        "since": "manga-chapter:646"
+      }
     }
   ]
 }

@@ -68,6 +68,13 @@
         "relation_kind": "sister",
         "since": "manga-chapter:775"
       }
+    },
+    {
+      "type": "born-in",
+      "target": "location:north-blue",
+      "qualifiers": {
+        "since": "manga-chapter:1024"
+      }
     }
   ]
 }

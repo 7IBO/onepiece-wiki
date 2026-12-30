@@ -2466,7 +2466,13 @@
         "location"
       ],
       "inverse_inferred": true,
-      "qualifiers": {}
+      "qualifiers": {
+        "since": {
+          "value_type": "source_ref",
+          "enum_ref": null,
+          "required": false
+        }
+      }
     },
     "card-of": {
       "valid_from_types": [

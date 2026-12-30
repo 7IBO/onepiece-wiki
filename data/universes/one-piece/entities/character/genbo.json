@@ -59,6 +59,13 @@
       "qualifiers": {
         "role": "primary_portrait"
       }
+    },
+    {
+      "type": "born-in",
+      "target": "location:skypiea",
+      "qualifiers": {
+        "since": "manga-chapter:1024"
+      }
     }
   ]
 }

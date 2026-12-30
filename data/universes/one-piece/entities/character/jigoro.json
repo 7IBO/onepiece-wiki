@@ -48,6 +48,13 @@
         "since": "manga-chapter:455",
         "until": "manga-chapter:483"
       }
+    },
+    {
+      "type": "born-in",
+      "target": "location:west-blue",
+      "qualifiers": {
+        "since": "manga-chapter:1024"
+      }
     }
   ]
 }

@@ -87,6 +87,13 @@
         "relation_kind": "adopted_daughter",
         "since": "manga-chapter:77"
       }
+    },
+    {
+      "type": "born-in",
+      "target": "location:conomi-islands",
+      "qualifiers": {
+        "since": "manga-chapter:1024"
+      }
     }
   ]
 }

@@ -113,6 +113,13 @@
         "relation_kind": "father",
         "since": "manga-chapter:432"
       }
+    },
+    {
+      "type": "born-in",
+      "target": "location:goa-kingdom",
+      "qualifiers": {
+        "since": "manga-chapter:1024"
+      }
     }
   ]
 }

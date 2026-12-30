@@ -141,6 +141,13 @@
         "relation_kind": "son",
         "since": "manga-chapter:832"
       }
+    },
+    {
+      "type": "born-in",
+      "target": "location:germa-kingdom",
+      "qualifiers": {
+        "since": "manga-chapter:1024"
+      }
     }
   ]
 }

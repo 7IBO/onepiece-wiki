@@ -92,6 +92,13 @@
         "relation_kind": "granddaughter",
         "since": "manga-chapter:735"
       }
+    },
+    {
+      "type": "born-in",
+      "target": "location:dressrosa",
+      "qualifiers": {
+        "since": "manga-chapter:1024"
+      }
     }
   ]
 }

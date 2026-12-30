@@ -106,6 +106,13 @@
         "role": "captain",
         "since": "manga-chapter:450"
       }
+    },
+    {
+      "type": "born-in",
+      "target": "location:west-blue",
+      "qualifiers": {
+        "since": "manga-chapter:1024"
+      }
     }
   ]
 }

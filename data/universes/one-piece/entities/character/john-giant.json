@@ -40,6 +40,13 @@
       "qualifiers": {
         "since": "manga-chapter:226"
       }
+    },
+    {
+      "type": "born-in",
+      "target": "location:elbaph",
+      "qualifiers": {
+        "since": "manga-chapter:1024"
+      }
     }
   ]
 }

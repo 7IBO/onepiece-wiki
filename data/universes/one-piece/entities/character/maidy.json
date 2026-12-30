@@ -22,5 +22,13 @@
       "value": "female"
     }
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "resides-in",
+      "target": "location:arabasta-kingdom",
+      "qualifiers": {
+        "since": "manga-chapter:226"
+      }
+    }
+  ]
 }

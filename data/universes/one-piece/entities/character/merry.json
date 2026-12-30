@@ -32,6 +32,13 @@
       "qualifiers": {
         "since": "manga-chapter:27"
       }
+    },
+    {
+      "type": "born-in",
+      "target": "location:syrup-village",
+      "qualifiers": {
+        "since": "manga-chapter:1024"
+      }
     }
   ]
 }

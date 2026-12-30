@@ -95,6 +95,20 @@
         "relation_kind": "mother",
         "since": "manga-chapter:834"
       }
+    },
+    {
+      "type": "born-in",
+      "target": "location:grand-line",
+      "qualifiers": {
+        "since": "manga-chapter:1024"
+      }
+    },
+    {
+      "type": "resides-in",
+      "target": "location:candy-island",
+      "qualifiers": {
+        "since": "manga-chapter:834"
+      }
     }
   ]
 }

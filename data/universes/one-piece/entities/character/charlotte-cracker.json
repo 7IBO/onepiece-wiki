@@ -111,6 +111,20 @@
         "relation_kind": "mother",
         "since": "manga-chapter:835"
       }
+    },
+    {
+      "type": "born-in",
+      "target": "location:grand-line",
+      "qualifiers": {
+        "since": "manga-chapter:1024"
+      }
+    },
+    {
+      "type": "resides-in",
+      "target": "location:biscuits-island",
+      "qualifiers": {
+        "since": "manga-chapter:835"
+      }
     }
   ]
 }

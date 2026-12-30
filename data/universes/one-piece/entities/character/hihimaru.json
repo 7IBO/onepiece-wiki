@@ -28,6 +28,13 @@
         "until": "manga-chapter:911",
         "loyalty_status": "former_member"
       }
+    },
+    {
+      "type": "resides-in",
+      "target": "location:wano-country",
+      "qualifiers": {
+        "since": "manga-chapter:911"
+      }
     }
   ]
 }

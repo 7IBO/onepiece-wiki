@@ -39,6 +39,13 @@
       "qualifiers": {
         "role": "primary_portrait"
       }
+    },
+    {
+      "type": "born-in",
+      "target": "location:island-of-rare-animals",
+      "qualifiers": {
+        "since": "manga-chapter:1024"
+      }
     }
   ]
 }

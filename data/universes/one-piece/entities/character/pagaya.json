@@ -69,6 +69,13 @@
         "relation_kind": "daughter",
         "since": "manga-chapter:239"
       }
+    },
+    {
+      "type": "born-in",
+      "target": "location:skypiea",
+      "qualifiers": {
+        "since": "manga-chapter:1024"
+      }
     }
   ]
 }

@@ -37,6 +37,13 @@
       "qualifiers": {
         "since": "manga-chapter:1011"
       }
+    },
+    {
+      "type": "born-in",
+      "target": "location:onigashima",
+      "qualifiers": {
+        "since": "manga-chapter:1011"
+      }
     }
   ]
 }

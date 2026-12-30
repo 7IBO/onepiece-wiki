@@ -40,6 +40,13 @@
       "qualifiers": {
         "since": "manga-chapter:573"
       }
+    },
+    {
+      "type": "born-in",
+      "target": "location:grand-line",
+      "qualifiers": {
+        "since": "manga-chapter:1024"
+      }
     }
   ]
 }

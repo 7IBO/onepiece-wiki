@@ -83,6 +83,13 @@
         "relation_kind": "sister",
         "since": "manga-chapter:500"
       }
+    },
+    {
+      "type": "born-in",
+      "target": "location:mary-geoise",
+      "qualifiers": {
+        "since": "manga-chapter:1024"
+      }
     }
   ]
 }

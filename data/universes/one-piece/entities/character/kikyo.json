@@ -40,6 +40,13 @@
       "qualifiers": {
         "since": "manga-chapter:515"
       }
+    },
+    {
+      "type": "born-in",
+      "target": "location:amazon-lily",
+      "qualifiers": {
+        "since": "manga-chapter:1024"
+      }
     }
   ]
 }

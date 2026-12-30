@@ -749,7 +749,7 @@ vocabulary, § 5.53.)
 | ----------------- | ----------- | ---------- | ----------------- | ------------ |
 | `belongs-to-race` | `character` | `race`     | `has-member-race` | -            |
 | `hybrid-of`       | `race`      | `race`     | `has-hybrid`      | -            |
-| `born-in`         | `character` | `location` | `birthplace-of`   | -            |
+| `born-in`         | `character` | `location` | `birthplace-of`   | since        |
 | `resides-in`      | `character` | `location` | `home-of`         | since, until |
 | `originates-from` | `race`      | `location` | `origin-of-race`  | -            |
 

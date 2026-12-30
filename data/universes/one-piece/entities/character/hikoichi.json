@@ -47,6 +47,13 @@
       "qualifiers": {
         "since": "manga-chapter:186"
       }
+    },
+    {
+      "type": "born-in",
+      "target": "location:arabasta-kingdom",
+      "qualifiers": {
+        "since": "manga-chapter:1024"
+      }
     }
   ]
 }

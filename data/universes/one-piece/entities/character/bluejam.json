@@ -61,6 +61,13 @@
         "since": "manga-chapter:584",
         "role": "captain"
       }
+    },
+    {
+      "type": "born-in",
+      "target": "location:goa-kingdom",
+      "qualifiers": {
+        "since": "manga-chapter:1024"
+      }
     }
   ]
 }

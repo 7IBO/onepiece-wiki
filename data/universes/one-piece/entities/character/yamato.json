@@ -105,6 +105,13 @@
         "relation_kind": "father",
         "since": "manga-chapter:984"
       }
+    },
+    {
+      "type": "resides-in",
+      "target": "location:onigashima",
+      "qualifiers": {
+        "since": "manga-chapter:985"
+      }
     }
   ]
 }

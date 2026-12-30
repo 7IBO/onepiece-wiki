@@ -141,6 +141,13 @@
       "qualifiers": {
         "since": "manga-chapter:942"
       }
+    },
+    {
+      "type": "born-in",
+      "target": "location:sphinx",
+      "qualifiers": {
+        "since": "manga-chapter:1059"
+      }
     }
   ]
 }

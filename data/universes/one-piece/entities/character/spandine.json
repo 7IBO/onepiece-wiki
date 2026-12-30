@@ -57,6 +57,13 @@
         "relation_kind": "son",
         "since": "manga-chapter:419"
       }
+    },
+    {
+      "type": "born-in",
+      "target": "location:grand-line",
+      "qualifiers": {
+        "since": "manga-chapter:1024"
+      }
     }
   ]
 }

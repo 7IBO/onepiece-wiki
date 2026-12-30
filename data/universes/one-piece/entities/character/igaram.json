@@ -87,6 +87,13 @@
         "relation_kind": "spouse",
         "since": "manga-chapter:213"
       }
+    },
+    {
+      "type": "born-in",
+      "target": "location:arabasta-kingdom",
+      "qualifiers": {
+        "since": "manga-chapter:1024"
+      }
     }
   ]
 }

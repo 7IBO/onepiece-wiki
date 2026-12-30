@@ -70,6 +70,13 @@
         "since": "manga-chapter:933",
         "until": "manga-chapter:986"
       }
+    },
+    {
+      "type": "born-in",
+      "target": "location:wano-country",
+      "qualifiers": {
+        "since": "manga-chapter:1024"
+      }
     }
   ]
 }

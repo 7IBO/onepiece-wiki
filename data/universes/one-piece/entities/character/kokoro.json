@@ -69,6 +69,13 @@
         "relation_kind": "granddaughter",
         "since": "manga-chapter:322"
       }
+    },
+    {
+      "type": "born-in",
+      "target": "location:ryugu-kingdom",
+      "qualifiers": {
+        "since": "manga-chapter:1024"
+      }
     }
   ]
 }

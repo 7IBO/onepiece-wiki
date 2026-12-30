@@ -96,6 +96,13 @@
         "relation_kind": "half_brother",
         "since": "manga-chapter:1137"
       }
+    },
+    {
+      "type": "born-in",
+      "target": "location:elbaph",
+      "qualifiers": {
+        "since": "manga-chapter:1024"
+      }
     }
   ]
 }

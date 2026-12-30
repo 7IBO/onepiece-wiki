@@ -38,5 +38,13 @@
       "value": "male"
     }
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "born-in",
+      "target": "location:great-kingdom",
+      "qualifiers": {
+        "since": "manga-chapter:1114"
+      }
+    }
+  ]
 }

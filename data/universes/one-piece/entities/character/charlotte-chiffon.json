@@ -117,6 +117,13 @@
         "relation_kind": "mother",
         "since": "manga-chapter:834"
       }
+    },
+    {
+      "type": "born-in",
+      "target": "location:totto-land",
+      "qualifiers": {
+        "since": "manga-chapter:1024"
+      }
     }
   ]
 }

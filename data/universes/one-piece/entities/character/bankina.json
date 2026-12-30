@@ -53,6 +53,13 @@
         "relation_kind": "spouse",
         "since": "manga-chapter:41"
       }
+    },
+    {
+      "type": "born-in",
+      "target": "location:syrup-village",
+      "qualifiers": {
+        "since": "manga-chapter:1024"
+      }
     }
   ]
 }

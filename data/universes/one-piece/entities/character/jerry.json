@@ -55,6 +55,13 @@
       "qualifiers": {
         "since": "manga-chapter:362"
       }
+    },
+    {
+      "type": "born-in",
+      "target": "location:karate-island",
+      "qualifiers": {
+        "since": "manga-chapter:1024"
+      }
     }
   ]
 }

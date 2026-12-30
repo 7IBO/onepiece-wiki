@@ -1,0 +1,19 @@
+{
+  "id": "location:grand-line",
+  "type": "location",
+  "schema_version": 1,
+  "slug": "grand-line",
+  "canonical_name_key": "location.grand-line.name",
+  "properties": {
+    "name": [
+      {
+        "value_key": "location.grand-line.name",
+        "since": "manga-chapter:2"
+      }
+    ],
+    "location_subtype": {
+      "value": "sea"
+    }
+  },
+  "relations": []
+}

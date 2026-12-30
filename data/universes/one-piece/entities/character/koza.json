@@ -78,6 +78,13 @@
         "relation_kind": "mother",
         "since": "manga-chapter:226"
       }
+    },
+    {
+      "type": "born-in",
+      "target": "location:arabasta-kingdom",
+      "qualifiers": {
+        "since": "manga-chapter:1024"
+      }
     }
   ]
 }

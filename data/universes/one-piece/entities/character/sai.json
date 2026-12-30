@@ -115,6 +115,13 @@
         "relation_kind": "brother",
         "since": "manga-chapter:715"
       }
+    },
+    {
+      "type": "born-in",
+      "target": "location:kano-country",
+      "qualifiers": {
+        "since": "manga-chapter:1024"
+      }
     }
   ]
 }

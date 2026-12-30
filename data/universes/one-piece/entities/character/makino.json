@@ -57,6 +57,13 @@
       "qualifiers": {
         "since": "manga-chapter:1"
       }
+    },
+    {
+      "type": "born-in",
+      "target": "location:foosha-village",
+      "qualifiers": {
+        "since": "manga-chapter:1024"
+      }
     }
   ]
 }

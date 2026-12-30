@@ -61,6 +61,13 @@
         "since": "manga-chapter:554",
         "role": "captain"
       }
+    },
+    {
+      "type": "born-in",
+      "target": "location:grand-line",
+      "qualifiers": {
+        "since": "manga-chapter:1024"
+      }
     }
   ]
 }

@@ -60,6 +60,20 @@
         "relation_kind": "grandmother",
         "since": "manga-chapter:322"
       }
+    },
+    {
+      "type": "born-in",
+      "target": "location:water-7",
+      "qualifiers": {
+        "since": "manga-chapter:1024"
+      }
+    },
+    {
+      "type": "resides-in",
+      "target": "location:shift-station",
+      "qualifiers": {
+        "since": "manga-chapter:322"
+      }
     }
   ]
 }

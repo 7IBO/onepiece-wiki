@@ -56,6 +56,20 @@
       "qualifiers": {
         "role": "primary_portrait"
       }
+    },
+    {
+      "type": "born-in",
+      "target": "location:egghead",
+      "qualifiers": {
+        "since": "manga-chapter:1062"
+      }
+    },
+    {
+      "type": "resides-in",
+      "target": "location:mary-geoise",
+      "qualifiers": {
+        "since": "manga-chapter:1179"
+      }
     }
   ]
 }

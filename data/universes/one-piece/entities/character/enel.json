@@ -80,6 +80,13 @@
       "qualifiers": {
         "role": "primary_portrait"
       }
+    },
+    {
+      "type": "born-in",
+      "target": "location:birka",
+      "qualifiers": {
+        "since": "manga-chapter:1024"
+      }
     }
   ]
 }

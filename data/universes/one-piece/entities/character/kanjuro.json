@@ -123,6 +123,13 @@
       "qualifiers": {
         "since": "manga-chapter:754"
       }
+    },
+    {
+      "type": "born-in",
+      "target": "location:wano-country",
+      "qualifiers": {
+        "since": "manga-chapter:1024"
+      }
     }
   ]
 }

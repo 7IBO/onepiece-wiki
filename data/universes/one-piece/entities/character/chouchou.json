@@ -66,6 +66,13 @@
       "qualifiers": {
         "role": "primary_portrait"
       }
+    },
+    {
+      "type": "born-in",
+      "target": "location:organ-islands",
+      "qualifiers": {
+        "since": "manga-chapter:1024"
+      }
     }
   ]
 }

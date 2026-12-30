@@ -65,6 +65,13 @@
         "relation_kind": "granddaughter",
         "since": "manga-chapter:974"
       }
+    },
+    {
+      "type": "born-in",
+      "target": "location:wano-country",
+      "qualifiers": {
+        "since": "manga-chapter:1024"
+      }
     }
   ]
 }

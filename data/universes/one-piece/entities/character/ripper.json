@@ -40,6 +40,20 @@
       "qualifiers": {
         "since": "manga-chapter:1024"
       }
+    },
+    {
+      "type": "born-in",
+      "target": "location:east-blue",
+      "qualifiers": {
+        "since": "manga-chapter:1024"
+      }
+    },
+    {
+      "type": "resides-in",
+      "target": "location:shells-town",
+      "qualifiers": {
+        "since": "manga-chapter:1024"
+      }
     }
   ]
 }

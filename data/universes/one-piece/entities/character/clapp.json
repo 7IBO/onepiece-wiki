@@ -38,6 +38,13 @@
         "relation_kind": "son",
         "since": "manga-chapter:1095"
       }
+    },
+    {
+      "type": "born-in",
+      "target": "location:sorbet-kingdom",
+      "qualifiers": {
+        "since": "manga-chapter:1095"
+      }
     }
   ]
 }

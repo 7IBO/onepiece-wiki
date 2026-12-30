@@ -119,6 +119,13 @@
       "qualifiers": {
         "role": "primary_portrait"
       }
+    },
+    {
+      "type": "born-in",
+      "target": "location:esperia-kingdom",
+      "qualifiers": {
+        "since": "manga-chapter:1183"
+      }
     }
   ]
 }

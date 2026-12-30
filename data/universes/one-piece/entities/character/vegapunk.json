@@ -90,6 +90,13 @@
       "qualifiers": {
         "role": "primary_portrait"
       }
+    },
+    {
+      "type": "born-in",
+      "target": "location:karakuri-island",
+      "qualifiers": {
+        "since": "manga-chapter:523"
+      }
     }
   ]
 }

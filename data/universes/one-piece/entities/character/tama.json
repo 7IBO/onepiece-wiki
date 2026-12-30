@@ -59,6 +59,13 @@
       "qualifiers": {
         "since": "manga-chapter:911"
       }
+    },
+    {
+      "type": "resides-in",
+      "target": "location:wano-country",
+      "qualifiers": {
+        "since": "manga-chapter:911"
+      }
     }
   ]
 }

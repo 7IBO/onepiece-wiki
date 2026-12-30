@@ -229,6 +229,13 @@
         "relation_kind": "sworn_brother",
         "since": "manga-chapter:585"
       }
+    },
+    {
+      "type": "born-in",
+      "target": "location:foosha-village",
+      "qualifiers": {
+        "since": "manga-chapter:1"
+      }
     }
   ]
 }

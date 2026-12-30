@@ -124,6 +124,13 @@
         "relation_kind": "father",
         "since": "manga-chapter:785"
       }
+    },
+    {
+      "type": "born-in",
+      "target": "location:north-blue",
+      "qualifiers": {
+        "since": "manga-chapter:498"
+      }
     }
   ]
 }

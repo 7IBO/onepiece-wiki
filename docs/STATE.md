@@ -15,7 +15,15 @@ this file is the current status + the open threads.
 > consciemment, pas à les interdire. Casser + migrer le corpus d'un
 > coup est le mode normal.
 
-**Last updated**: 2026-12-30 (métiers et surnoms)
+**Last updated**: 2026-12-30 (lieux de naissance et de résidence)
+
+## 2026-12-30 : lieux de naissance et de résidence
+
+- 440 personnages ont leur lieu de naissance et 49 de plus leur lieu de
+  résidence, chacun avec le chapitre qui le dit (ADR-155). Les quatre Blues et
+  Grand Line ont leur page.
+- Un lieu sans chapitre n'est pas écrit (73 naissances), ni un lieu dont la
+  page n'a pas encore de date (13).
 
 ## 2026-12-30 : métiers et surnoms
 
@@ -24,7 +32,7 @@ this file is the current status + the open threads.
   chapitre n'est pas écrit.
 - 29 surnoms de plus, et trois noms de code (Fujitora, Violet, Chaton). Un
   surnom qui ne vient que d'un livre attend le chapitre 1024.
-- Restent les races (aucune page de race n'existe) et les lieux de résidence.
+- Restent les races : aucune page de race n'existe.
 
 ## 2026-12-30 : 119 personnages absents
 

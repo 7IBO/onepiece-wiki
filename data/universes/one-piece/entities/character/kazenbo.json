@@ -30,6 +30,13 @@
       "qualifiers": {
         "since": "manga-chapter:1030"
       }
+    },
+    {
+      "type": "born-in",
+      "target": "location:onigashima",
+      "qualifiers": {
+        "since": "manga-chapter:1030"
+      }
     }
   ]
 }

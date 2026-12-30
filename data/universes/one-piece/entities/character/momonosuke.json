@@ -108,6 +108,20 @@
         "relation_kind": "sister",
         "since": "manga-chapter:955"
       }
+    },
+    {
+      "type": "born-in",
+      "target": "location:grand-line",
+      "qualifiers": {
+        "since": "manga-chapter:965"
+      }
+    },
+    {
+      "type": "resides-in",
+      "target": "location:flower-capital",
+      "qualifiers": {
+        "since": "manga-chapter:1155"
+      }
     }
   ]
 }

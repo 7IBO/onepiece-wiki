@@ -86,6 +86,13 @@
         "since": "manga-chapter:751",
         "until": "manga-chapter:751"
       }
+    },
+    {
+      "type": "born-in",
+      "target": "location:grand-line",
+      "qualifiers": {
+        "since": "manga-chapter:1024"
+      }
     }
   ]
 }

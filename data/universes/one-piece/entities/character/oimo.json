@@ -76,6 +76,13 @@
         "relation_kind": "grandson",
         "since": "manga-chapter:1147"
       }
+    },
+    {
+      "type": "born-in",
+      "target": "location:elbaph",
+      "qualifiers": {
+        "since": "manga-chapter:1024"
+      }
     }
   ]
 }

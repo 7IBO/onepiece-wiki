@@ -44,6 +44,13 @@
       "qualifiers": {
         "since": "manga-chapter:1024"
       }
+    },
+    {
+      "type": "resides-in",
+      "target": "location:flower-capital",
+      "qualifiers": {
+        "since": "manga-chapter:1024"
+      }
     }
   ]
 }

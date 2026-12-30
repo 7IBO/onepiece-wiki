@@ -40,6 +40,13 @@
         "relation_kind": "daughter",
         "since": "manga-chapter:226"
       }
+    },
+    {
+      "type": "born-in",
+      "target": "location:east-blue",
+      "qualifiers": {
+        "since": "manga-chapter:1024"
+      }
     }
   ]
 }

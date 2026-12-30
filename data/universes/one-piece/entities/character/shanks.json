@@ -147,6 +147,13 @@
         "relation_kind": "brother",
         "since": "manga-chapter:1138"
       }
+    },
+    {
+      "type": "born-in",
+      "target": "location:god-valley",
+      "qualifiers": {
+        "since": "manga-chapter:1158"
+      }
     }
   ]
 }

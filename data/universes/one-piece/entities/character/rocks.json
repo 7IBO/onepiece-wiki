@@ -98,6 +98,13 @@
       "qualifiers": {
         "since": "manga-chapter:1166"
       }
+    },
+    {
+      "type": "born-in",
+      "target": "location:god-valley",
+      "qualifiers": {
+        "since": "manga-chapter:1159"
+      }
     }
   ]
 }

@@ -133,6 +133,13 @@
         "relation_kind": "aunt",
         "since": "manga-chapter:392"
       }
+    },
+    {
+      "type": "born-in",
+      "target": "location:west-blue",
+      "qualifiers": {
+        "since": "manga-chapter:391"
+      }
     }
   ]
 }

@@ -50,6 +50,20 @@
       "qualifiers": {
         "since": "manga-chapter:1025"
       }
+    },
+    {
+      "type": "born-in",
+      "target": "location:wano-country",
+      "qualifiers": {
+        "since": "manga-chapter:1025"
+      }
+    },
+    {
+      "type": "resides-in",
+      "target": "location:wano-country",
+      "qualifiers": {
+        "since": "manga-chapter:1025"
+      }
     }
   ]
 }

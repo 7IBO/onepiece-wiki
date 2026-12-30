@@ -60,6 +60,13 @@
         "until": "manga-chapter:866",
         "loyalty_status": "former_member"
       }
+    },
+    {
+      "type": "born-in",
+      "target": "location:elbaph",
+      "qualifiers": {
+        "since": "manga-chapter:1024"
+      }
     }
   ]
 }

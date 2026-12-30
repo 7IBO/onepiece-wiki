@@ -92,6 +92,13 @@
       "qualifiers": {
         "since": "manga-chapter:440"
       }
+    },
+    {
+      "type": "born-in",
+      "target": "location:east-blue",
+      "qualifiers": {
+        "since": "manga-chapter:1024"
+      }
     }
   ]
 }
