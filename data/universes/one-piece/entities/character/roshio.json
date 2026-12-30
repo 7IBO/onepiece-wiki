@@ -1,0 +1,46 @@
+{
+  "id": "character:roshio",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "roshio",
+  "canonical_name_key": "character.roshio.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.roshio.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:222"
+      }
+    ],
+    "epithet": [
+      {
+        "value_key": "character.roshio.epithet.executioner-roshio",
+        "since": "manga-chapter:222"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:222"
+      }
+    ],
+    "bounty": [
+      {
+        "value": 42000000,
+        "since": "manga-chapter:222"
+      }
+    ],
+    "birthday": {
+      "value": "06-15"
+    }
+  },
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "crew:roshio-pirates",
+      "qualifiers": {
+        "since": "manga-chapter:222"
+      }
+    }
+  ]
+}

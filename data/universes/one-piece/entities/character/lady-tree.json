@@ -1,0 +1,23 @@
+{
+  "id": "character:lady-tree",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "lady-tree",
+  "canonical_name_key": "character.lady-tree.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.lady-tree.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:873"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:873"
+      }
+    ]
+  },
+  "relations": []
+}

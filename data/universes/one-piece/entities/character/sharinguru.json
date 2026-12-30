@@ -1,0 +1,38 @@
+{
+  "id": "character:sharinguru",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "sharinguru",
+  "canonical_name_key": "character.sharinguru.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.sharinguru.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:440"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:440"
+      }
+    ]
+  },
+  "relations": [
+    {
+      "type": "ate-fruit",
+      "target": "devil-fruit:shari-shari-no-mi",
+      "qualifiers": {
+        "since": "manga-chapter:440"
+      }
+    },
+    {
+      "type": "member-of",
+      "target": "organization:marines",
+      "qualifiers": {
+        "since": "manga-chapter:440"
+      }
+    }
+  ]
+}

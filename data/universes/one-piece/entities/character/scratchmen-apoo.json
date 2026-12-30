@@ -49,6 +49,13 @@
   },
   "relations": [
     {
+      "type": "ate-fruit",
+      "target": "devil-fruit:oto-oto-no-mi",
+      "qualifiers": {
+        "since": "manga-chapter:1024"
+      }
+    },
+    {
       "type": "depicted-by",
       "target": "image:portrait-scratchmen-apoo",
       "qualifiers": {

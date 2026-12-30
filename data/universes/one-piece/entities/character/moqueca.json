@@ -9,13 +9,13 @@
       {
         "value_key": "character.moqueca.name.common",
         "name_type": "common",
-        "since": "manga-chapter:906"
+        "since": "manga-chapter:1024"
       }
     ],
     "status": [
       {
         "value": "alive",
-        "since": "manga-chapter:906"
+        "since": "manga-chapter:1024"
       }
     ]
   },

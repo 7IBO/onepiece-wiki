@@ -1,0 +1,31 @@
+{
+  "id": "character:sarfunkel",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "sarfunkel",
+  "canonical_name_key": "character.sarfunkel.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.sarfunkel.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:620"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:620"
+      }
+    ]
+  },
+  "relations": [
+    {
+      "type": "resides-in",
+      "target": "location:island-of-rare-animals",
+      "qualifiers": {
+        "since": "manga-chapter:620"
+      }
+    }
+  ]
+}

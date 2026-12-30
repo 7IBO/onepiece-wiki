@@ -1,0 +1,41 @@
+{
+  "id": "character:jalmack",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "jalmack",
+  "canonical_name_key": "character.jalmack.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.jalmack.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:588"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:588"
+      }
+    ],
+    "birthday": {
+      "value": "11-09"
+    }
+  },
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "organization:world-government",
+      "qualifiers": {
+        "since": "manga-chapter:588"
+      }
+    },
+    {
+      "type": "member-of",
+      "target": "organization:world-nobles",
+      "qualifiers": {
+        "since": "manga-chapter:588"
+      }
+    }
+  ]
+}

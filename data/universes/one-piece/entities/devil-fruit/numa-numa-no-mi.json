@@ -9,18 +9,18 @@
       {
         "value_key": "devil-fruit.numa-numa-no-mi.name.common",
         "name_type": "common",
-        "since": "manga-chapter:603"
+        "since": "manga-chapter:612"
       },
       {
         "value_key": "devil-fruit.numa-numa-no-mi.name.literal-meaning",
         "name_type": "literal_meaning",
-        "since": "manga-chapter:603"
+        "since": "manga-chapter:612"
       }
     ],
     "classification": [
       {
         "value": "logia",
-        "since": "manga-chapter:603"
+        "since": "manga-chapter:612"
       }
     ]
   },
@@ -29,7 +29,7 @@
       "type": "held-by",
       "target": "character:caribou",
       "qualifiers": {
-        "since": "manga-chapter:603"
+        "since": "manga-chapter:612"
       }
     }
   ]

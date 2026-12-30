@@ -1,0 +1,36 @@
+{
+  "id": "character:poppoko",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "poppoko",
+  "canonical_name_key": "character.poppoko.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.poppoko.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:226"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:226"
+      }
+    ],
+    "birthday": {
+      "value": "09-02"
+    }
+  },
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "crew:alvida-pirates",
+      "qualifiers": {
+        "since": "manga-chapter:226",
+        "until": "manga-chapter:226",
+        "loyalty_status": "former_member"
+      }
+    }
+  ]
+}

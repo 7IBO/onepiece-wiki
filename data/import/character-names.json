@@ -2660,8 +2660,8 @@
       "names": [
         {
           "text": "Momonga",
-          "since": "manga-chapter:427",
-          "why": "A vice admiral of the Buster Call."
+          "since": "manga-chapter:440",
+          "why": "The databook Yellow names him, dated at the last chapter it covers."
         }
       ],
       "without": [
@@ -2673,8 +2673,8 @@
       "names": [
         {
           "text": "Doberman",
-          "since": "manga-chapter:422",
-          "why": "A vice admiral of the Buster Call."
+          "since": "manga-chapter:440",
+          "why": "The databook Yellow names him, dated at the last chapter it covers."
         }
       ],
       "without": [
@@ -2686,8 +2686,8 @@
       "names": [
         {
           "text": "Strawberry",
-          "since": "manga-chapter:428",
-          "why": "A vice admiral of the Buster Call."
+          "since": "manga-chapter:440",
+          "why": "The databook Yellow names him, dated at the last chapter it covers."
         }
       ],
       "without": [
@@ -3582,8 +3582,8 @@
       "names": [
         {
           "text": "Lucky Roux",
-          "since": "manga-chapter:1",
-          "why": "A member of the crew of Shanks."
+          "since": "manga-chapter:44",
+          "why": "The SBS of volume 5 names him, dated at the last chapter of the volume."
         }
       ]
     },
@@ -3818,8 +3818,8 @@
       "names": [
         {
           "text": "Onigumo",
-          "since": "manga-chapter:428",
-          "why": "A vice admiral of the Buster Call."
+          "since": "manga-chapter:440",
+          "why": "The databook Yellow names him, dated at the last chapter it covers."
         }
       ],
       "without": [
@@ -4044,8 +4044,8 @@
       "names": [
         {
           "text": "Curiel",
-          "since": "manga-chapter:562",
-          "why": "Fights Moria."
+          "since": "manga-chapter:573",
+          "why": "The SBS of volume 58 names him, dated at the last chapter of the volume."
         }
       ]
     },
@@ -4488,8 +4488,8 @@
       "names": [
         {
           "text": "Guernika",
-          "since": "manga-chapter:1053",
-          "why": "A marine names him."
+          "since": "manga-chapter:1055",
+          "why": "The SBS of volume 104 names him, dated at the last chapter of the volume."
         }
       ],
       "death": "manga-chapter:1053"
@@ -4754,6 +4754,2244 @@
           "text": "Johanna",
           "since": "manga-chapter:1174",
           "why": "Her teacher hugs her."
+        }
+      ]
+    },
+    {
+      "page": "Edward Weevil",
+      "names": [
+        {
+          "text": "Edward Weevil",
+          "since": "manga-chapter:802",
+          "why": "The self-proclaimed son of Whitebeard is named."
+        }
+      ]
+    },
+    {
+      "page": "Shimotsuki Kuina",
+      "names": [
+        {
+          "text": "Kuina",
+          "since": "manga-chapter:5",
+          "why": "Zoro remembers his promise to her."
+        }
+      ],
+      "death": "manga-chapter:5"
+    },
+    {
+      "page": "Portgas D. Rouge",
+      "names": [
+        {
+          "text": "Portgas D. Rouge",
+          "since": "manga-chapter:550",
+          "why": "Told as the mother of Ace."
+        }
+      ],
+      "death": "manga-chapter:550"
+    },
+    {
+      "page": "Higuma",
+      "names": [
+        {
+          "text": "Higuma",
+          "since": "manga-chapter:1",
+          "why": "The mountain bandit is named."
+        }
+      ],
+      "death": "manga-chapter:1"
+    },
+    {
+      "page": "Donquixote Homing",
+      "names": [
+        {
+          "text": "Donquixote Homing",
+          "since": "manga-chapter:763",
+          "why": "Told as the father of Doflamingo."
+        }
+      ],
+      "death": "manga-chapter:763"
+    },
+    {
+      "page": "Thatch",
+      "names": [
+        {
+          "text": "Thatch",
+          "since": "manga-chapter:440",
+          "why": "Teach admits what he did to him."
+        }
+      ],
+      "death": "manga-chapter:440"
+    },
+    {
+      "page": "Joy Boy",
+      "names": [
+        {
+          "text": "Joy Boy",
+          "since": "manga-chapter:628",
+          "why": "Robin reads the name on the Poneglyph."
+        }
+      ],
+      "death": "manga-chapter:1115"
+    },
+    {
+      "page": "Nefertari D. Lili",
+      "names": [
+        {
+          "text": "Lili",
+          "since": "manga-chapter:1084",
+          "why": "Cobra asks about his ancestor."
+        },
+        {
+          "text": "Nefertari D. Lili",
+          "since": "manga-chapter:1085",
+          "why": "Cobra reads her full name."
+        }
+      ],
+      "death": "manga-chapter:1084"
+    },
+    {
+      "page": "Rika",
+      "names": [
+        {
+          "text": "Rika",
+          "since": "manga-chapter:3",
+          "why": "The girl Zoro protected is named."
+        }
+      ]
+    },
+    {
+      "page": "Ririka",
+      "names": [
+        {
+          "text": "Ririka",
+          "since": "manga-chapter:226",
+          "why": "The databook Blue names the character, dated at the last chapter it covers."
+        }
+      ]
+    },
+    {
+      "page": "Rokkaku",
+      "names": [
+        {
+          "text": "Rokkaku",
+          "since": "manga-chapter:226",
+          "why": "The databook Blue names the character, dated at the last chapter it covers."
+        }
+      ],
+      "without": [
+        "bounty"
+      ]
+    },
+    {
+      "page": "Heppoko",
+      "names": [
+        {
+          "text": "Heppoko",
+          "since": "manga-chapter:226",
+          "why": "The databook Blue names the character, dated at the last chapter it covers."
+        }
+      ]
+    },
+    {
+      "page": "Poppoko",
+      "names": [
+        {
+          "text": "Poppoko",
+          "since": "manga-chapter:226",
+          "why": "The databook Blue names the character, dated at the last chapter it covers."
+        }
+      ]
+    },
+    {
+      "page": "Poro",
+      "names": [
+        {
+          "text": "Poro",
+          "since": "manga-chapter:226",
+          "why": "The databook Blue names the character, dated at the last chapter it covers."
+        }
+      ]
+    },
+    {
+      "page": "Sham",
+      "names": [
+        {
+          "text": "Sham",
+          "since": "manga-chapter:31",
+          "why": "The Nyaban Brothers appear."
+        }
+      ]
+    },
+    {
+      "page": "Nezumi",
+      "names": [
+        {
+          "text": "Nezumi",
+          "since": "manga-chapter:69",
+          "why": "The corrupt officer pays a visit to Arlong."
+        }
+      ],
+      "without": [
+        "bounty"
+      ]
+    },
+    {
+      "page": "Pudding Pudding",
+      "names": [
+        {
+          "text": "Pudding Pudding",
+          "since": "manga-chapter:75",
+          "why": "The officer of the sunken ship is named."
+        }
+      ],
+      "death": "manga-chapter:75"
+    },
+    {
+      "page": "Ipponmatsu",
+      "names": [
+        {
+          "text": "Ipponmatsu",
+          "since": "manga-chapter:97",
+          "why": "The owner of the shop is named."
+        }
+      ]
+    },
+    {
+      "page": "Yurikah",
+      "names": [
+        {
+          "text": "Yurikah",
+          "since": "manga-chapter:151",
+          "why": "The cover is titled by the name."
+        }
+      ]
+    },
+    {
+      "page": "Terracotta",
+      "names": [
+        {
+          "text": "Terracotta",
+          "since": "manga-chapter:213",
+          "why": "The wife of Igaram enters."
+        }
+      ]
+    },
+    {
+      "page": "Tsumegeri Guards",
+      "names": [
+        {
+          "text": "Tsumegeri Guards",
+          "since": "manga-chapter:196",
+          "why": "The guards come to save the king."
+        }
+      ],
+      "death": "manga-chapter:196"
+    },
+    {
+      "page": "Kappa",
+      "names": [
+        {
+          "text": "Kappa",
+          "since": "manga-chapter:167",
+          "why": "The young shoe shiner begs Koza."
+        }
+      ]
+    },
+    {
+      "page": "Miss Father's Day",
+      "names": [
+        {
+          "text": "Miss Father's Day",
+          "since": "manga-chapter:205",
+          "why": "The partner of Mr. 7 is revealed."
+        }
+      ]
+    },
+    {
+      "page": "Goldfish Princess",
+      "names": [
+        {
+          "text": "Goldfish Princess",
+          "since": "manga-chapter:189",
+          "why": "The cover is titled by the name."
+        }
+      ]
+    },
+    {
+      "page": "Roshio",
+      "names": [
+        {
+          "text": "Roshio",
+          "since": "manga-chapter:222",
+          "why": "He plays cards with Bellamy."
+        }
+      ]
+    },
+    {
+      "page": "Rockstar",
+      "names": [
+        {
+          "text": "Rockstar",
+          "since": "manga-chapter:234",
+          "why": "He brings a letter to Whitebeard."
+        }
+      ]
+    },
+    {
+      "page": "Isa",
+      "names": [
+        {
+          "text": "Isa",
+          "since": "manga-chapter:646",
+          "why": "The databook Blue Deep names the character, dated at the end of the volume of its time."
+        }
+      ]
+    },
+    {
+      "page": "Hotori and Kotori",
+      "names": [
+        {
+          "text": "Hotori and Kotori",
+          "since": "manga-chapter:261",
+          "why": "They avenge their brother Satori."
+        }
+      ]
+    },
+    {
+      "page": "Mousse",
+      "names": [
+        {
+          "text": "Mousse",
+          "since": "manga-chapter:287",
+          "why": "The villagers try to sacrifice her."
+        }
+      ],
+      "death": "manga-chapter:287"
+    },
+    {
+      "page": "Kashigami",
+      "names": [
+        {
+          "text": "Kashigami",
+          "since": "manga-chapter:287",
+          "why": "The giant snake is slain by Noland."
+        }
+      ],
+      "death": "manga-chapter:287"
+    },
+    {
+      "page": "Herb",
+      "names": [
+        {
+          "text": "Herb",
+          "since": "manga-chapter:646",
+          "why": "The databook Blue Deep names the character, dated at the end of the volume of its time."
+        }
+      ],
+      "death": "manga-chapter:646"
+    },
+    {
+      "page": "Kibagaeru",
+      "names": [
+        {
+          "text": "Kibagaeru",
+          "since": "manga-chapter:646",
+          "why": "The databook Blue Deep names the character, dated at the end of the volume of its time."
+        }
+      ]
+    },
+    {
+      "page": "Monda",
+      "names": [
+        {
+          "text": "Monda",
+          "since": "manga-chapter:306",
+          "why": "Takes part in the first game."
+        }
+      ]
+    },
+    {
+      "page": "Pickles",
+      "names": [
+        {
+          "text": "Pickles",
+          "since": "manga-chapter:310",
+          "why": "The Tackle Demon starts the match."
+        }
+      ]
+    },
+    {
+      "page": "Gina",
+      "names": [
+        {
+          "text": "Gina",
+          "since": "manga-chapter:318",
+          "why": "Sanji wants Luffy to pick her."
+        }
+      ]
+    },
+    {
+      "page": "Forest Boss",
+      "names": [
+        {
+          "text": "Forest Boss",
+          "since": "manga-chapter:333",
+          "why": "The cover is titled by the name."
+        }
+      ]
+    },
+    {
+      "page": "Jerry",
+      "names": [
+        {
+          "text": "Jerry",
+          "since": "manga-chapter:362",
+          "why": "The fighter of the seventh car."
+        }
+      ]
+    },
+    {
+      "page": "Wanze",
+      "names": [
+        {
+          "text": "Wanze",
+          "since": "manga-chapter:362",
+          "why": "The fighter of the fourth car."
+        }
+      ]
+    },
+    {
+      "page": "Nero",
+      "names": [
+        {
+          "text": "Nero",
+          "since": "manga-chapter:362",
+          "why": "The newcomer of CP9."
+        }
+      ]
+    },
+    {
+      "page": "Roji",
+      "names": [
+        {
+          "text": "Roji",
+          "since": "manga-chapter:391",
+          "why": "The aunt of Robin is named."
+        }
+      ],
+      "death": "manga-chapter:397"
+    },
+    {
+      "page": "Very Good",
+      "names": [
+        {
+          "text": "Very Good",
+          "since": "manga-chapter:440",
+          "why": "The databook Yellow names the character, dated at the last chapter it covers."
+        }
+      ],
+      "fruit": "manga-chapter:440",
+      "without": [
+        "bounty"
+      ]
+    },
+    {
+      "page": "Shu",
+      "names": [
+        {
+          "text": "Shu",
+          "since": "manga-chapter:440",
+          "why": "The databook Yellow names the character, dated at the last chapter it covers."
+        }
+      ],
+      "fruit": "manga-chapter:440",
+      "without": [
+        "bounty"
+      ]
+    },
+    {
+      "page": "Sharinguru",
+      "names": [
+        {
+          "text": "Sharinguru",
+          "since": "manga-chapter:440",
+          "why": "The databook Yellow names the character, dated at the last chapter it covers."
+        }
+      ],
+      "fruit": "manga-chapter:440",
+      "without": [
+        "bounty"
+      ]
+    },
+    {
+      "page": "Spoil",
+      "names": [
+        {
+          "text": "Spoil",
+          "since": "manga-chapter:449",
+          "why": "The Straw Hats promise him his shadow."
+        }
+      ]
+    },
+    {
+      "page": "Inuppe",
+      "names": [
+        {
+          "text": "Inuppe",
+          "since": "manga-chapter:470",
+          "why": "The summary of volume 48 names the character, dated at the last chapter of the volume."
+        }
+      ],
+      "death": "manga-chapter:470"
+    },
+    {
+      "page": "Tararan",
+      "names": [
+        {
+          "text": "Tararan",
+          "since": "manga-chapter:452",
+          "why": "Jumps in front of Robin and Franky."
+        }
+      ],
+      "death": "manga-chapter:452"
+    },
+    {
+      "page": "Risky Brothers (Zombies)",
+      "names": [
+        {
+          "text": "Risky Brothers",
+          "since": "manga-chapter:451",
+          "why": "They bring the coffins."
+        }
+      ],
+      "death": "manga-chapter:451"
+    },
+    {
+      "page": "Yorki",
+      "names": [
+        {
+          "text": "Yorki",
+          "since": "manga-chapter:486",
+          "why": "The captain of the Rumbar Pirates is named."
+        }
+      ]
+    },
+    {
+      "page": "Peterman",
+      "names": [
+        {
+          "text": "Peterman",
+          "since": "manga-chapter:499",
+          "why": "The head of the kidnappers is named."
+        }
+      ]
+    },
+    {
+      "page": "Kairiken",
+      "names": [
+        {
+          "text": "Kairiken",
+          "since": "manga-chapter:646",
+          "why": "The databook Blue Deep names the character, dated at the end of the volume of its time."
+        }
+      ]
+    },
+    {
+      "page": "Minoruba",
+      "names": [
+        {
+          "text": "Minoruba",
+          "since": "manga-chapter:646",
+          "why": "The databook Blue Deep names the character, dated at the end of the volume of its time."
+        }
+      ]
+    },
+    {
+      "page": "Pascia",
+      "names": [
+        {
+          "text": "Pascia",
+          "since": "manga-chapter:501",
+          "why": "The dancer is put up for auction."
+        }
+      ]
+    },
+    {
+      "page": "Lacuba",
+      "names": [
+        {
+          "text": "Lacuba",
+          "since": "manga-chapter:502",
+          "why": "The former pirate is put up for auction."
+        }
+      ]
+    },
+    {
+      "page": "Enishida",
+      "names": [
+        {
+          "text": "Enishida",
+          "since": "manga-chapter:517",
+          "why": "Hancock calls her over."
+        }
+      ]
+    },
+    {
+      "page": "Sphinx",
+      "names": [
+        {
+          "text": "Sphinx",
+          "since": "manga-chapter:529",
+          "why": "The boss of Level 2 is named."
+        }
+      ]
+    },
+    {
+      "page": "Saldeath",
+      "names": [
+        {
+          "text": "Saldeath",
+          "since": "manga-chapter:530",
+          "why": "He introduces himself."
+        }
+      ]
+    },
+    {
+      "page": "Doma",
+      "names": [
+        {
+          "text": "Doma",
+          "since": "manga-chapter:551",
+          "why": "The Marines name the captains."
+        }
+      ]
+    },
+    {
+      "page": "McGuy",
+      "names": [
+        {
+          "text": "McGuy",
+          "since": "manga-chapter:551",
+          "why": "The Marines name the captains."
+        }
+      ]
+    },
+    {
+      "page": "Whitey Bay",
+      "names": [
+        {
+          "text": "Whitey Bay",
+          "since": "manga-chapter:556",
+          "why": "Her ship plows through the ice."
+        }
+      ]
+    },
+    {
+      "page": "Sancrin",
+      "names": [
+        {
+          "text": "Sancrin",
+          "since": "manga-chapter:822",
+          "why": "A cover shows the managers of Brook."
+        }
+      ]
+    },
+    {
+      "page": "Porchemy",
+      "names": [
+        {
+          "text": "Porchemy",
+          "since": "manga-chapter:583",
+          "why": "He looks for the stolen money."
+        }
+      ],
+      "death": "manga-chapter:584"
+    },
+    {
+      "page": "Jalmack",
+      "names": [
+        {
+          "text": "Jalmack",
+          "since": "manga-chapter:588",
+          "why": "The World Noble whose ship arrives."
+        }
+      ]
+    },
+    {
+      "page": "Kong",
+      "names": [
+        {
+          "text": "Kong",
+          "since": "manga-chapter:594",
+          "why": "The commander-in-chief receives Sengoku."
+        }
+      ]
+    },
+    {
+      "page": "Drip",
+      "names": [
+        {
+          "text": "Drip",
+          "since": "manga-chapter:603",
+          "why": "The real name of the fake Sanji."
+        }
+      ]
+    },
+    {
+      "page": "Hammond",
+      "names": [
+        {
+          "text": "Hammond",
+          "since": "manga-chapter:607",
+          "why": "He introduces the offer to Luffy."
+        }
+      ]
+    },
+    {
+      "page": "Gyro",
+      "names": [
+        {
+          "text": "Gyro",
+          "since": "manga-chapter:611",
+          "why": "The captain is named."
+        }
+      ]
+    },
+    {
+      "page": "Kadar",
+      "names": [
+        {
+          "text": "Kadar",
+          "since": "manga-chapter:622",
+          "why": "He orders the Sun Pirates to surrender."
+        }
+      ]
+    },
+    {
+      "page": "Daidalos",
+      "names": [
+        {
+          "text": "Daidalos",
+          "since": "manga-chapter:630",
+          "why": "Ikaros tells of his friend."
+        }
+      ],
+      "death": "manga-chapter:630"
+    },
+    {
+      "page": "Sarfunkel",
+      "names": [
+        {
+          "text": "Sarfunkel",
+          "since": "manga-chapter:620",
+          "why": "The cover is titled by the name."
+        }
+      ]
+    },
+    {
+      "page": "Yeti Cool Brothers",
+      "names": [
+        {
+          "text": "Yeti Cool Brothers",
+          "since": "manga-chapter:665",
+          "why": "They are introduced."
+        }
+      ]
+    },
+    {
+      "page": "Yarisugi",
+      "names": [
+        {
+          "text": "Yarisugi",
+          "since": "manga-chapter:673",
+          "why": "He told the parents their children were dead."
+        }
+      ],
+      "without": [
+        "bounty"
+      ]
+    },
+    {
+      "page": "Fen Bock",
+      "names": [
+        {
+          "text": "Fen Bock",
+          "since": "manga-chapter:691",
+          "why": "He is taken in by the Marines."
+        }
+      ]
+    },
+    {
+      "page": "Smooge",
+      "names": [
+        {
+          "text": "Smooge",
+          "since": "manga-chapter:691",
+          "why": "He is taken in by the Marines."
+        }
+      ]
+    },
+    {
+      "page": "Gaburu",
+      "names": [
+        {
+          "text": "Gaburu",
+          "since": "manga-chapter:702",
+          "why": "The cover is titled by the name."
+        }
+      ],
+      "death": "manga-chapter:708"
+    },
+    {
+      "page": "Spartan",
+      "names": [
+        {
+          "text": "Spartan",
+          "since": "manga-chapter:703",
+          "why": "He takes offense in the arena."
+        }
+      ]
+    },
+    {
+      "page": "Damask",
+      "names": [
+        {
+          "text": "Damask",
+          "since": "manga-chapter:706",
+          "why": "The fighters of Block D are named."
+        }
+      ]
+    },
+    {
+      "page": "Jean Ango",
+      "names": [
+        {
+          "text": "Jean Ango",
+          "since": "manga-chapter:706",
+          "why": "The fighters of Block C are named."
+        }
+      ]
+    },
+    {
+      "page": "Meadows",
+      "names": [
+        {
+          "text": "Meadows",
+          "since": "manga-chapter:706",
+          "why": "The fighters of Block D are named."
+        }
+      ]
+    },
+    {
+      "page": "Mummy",
+      "names": [
+        {
+          "text": "Mummy",
+          "since": "manga-chapter:706",
+          "why": "The fighters of Block D are named."
+        }
+      ]
+    },
+    {
+      "page": "Esta",
+      "names": [
+        {
+          "text": "Esta",
+          "since": "manga-chapter:717",
+          "why": "He shouts at a toy."
+        }
+      ]
+    },
+    {
+      "page": "Milo",
+      "names": [
+        {
+          "text": "Milo",
+          "since": "manga-chapter:717",
+          "why": "A toy is told to have been this man."
+        }
+      ]
+    },
+    {
+      "page": "Kyuin",
+      "names": [
+        {
+          "text": "Kyuin",
+          "since": "manga-chapter:755",
+          "why": "The manager of the factory is named."
+        }
+      ]
+    },
+    {
+      "page": "Diez Barrels",
+      "names": [
+        {
+          "text": "Diez Barrels",
+          "since": "manga-chapter:765",
+          "why": "Sengoku tells who has the fruit."
+        }
+      ],
+      "death": "manga-chapter:767"
+    },
+    {
+      "page": "Gimlet",
+      "names": [
+        {
+          "text": "Gimlet",
+          "since": "manga-chapter:775",
+          "why": "Senor Pink remembers his son."
+        }
+      ],
+      "death": "manga-chapter:775"
+    },
+    {
+      "page": "Ginrummy",
+      "names": [
+        {
+          "text": "Ginrummy",
+          "since": "manga-chapter:808",
+          "why": "She is named and introduced."
+        }
+      ]
+    },
+    {
+      "page": "Sheepshead",
+      "names": [
+        {
+          "text": "Sheepshead",
+          "since": "manga-chapter:795",
+          "why": "He asks how they got on the island."
+        }
+      ],
+      "fruit": "manga-chapter:808"
+    },
+    {
+      "page": "Monjii",
+      "names": [
+        {
+          "text": "Monjii",
+          "since": "manga-chapter:808",
+          "why": "He refuses to hand over Raizo."
+        }
+      ]
+    },
+    {
+      "page": "Wany",
+      "names": [
+        {
+          "text": "Wany",
+          "since": "manga-chapter:805",
+          "why": "Carrot climbs on her steed."
+        }
+      ]
+    },
+    {
+      "page": "Ryunosuke",
+      "names": [
+        {
+          "text": "Ryunosuke",
+          "since": "manga-chapter:804",
+          "why": "They name the dragon."
+        }
+      ],
+      "death": "manga-chapter:804"
+    },
+    {
+      "page": "Sarie Nantokanette",
+      "names": [
+        {
+          "text": "Sarie Nantokanette",
+          "since": "manga-chapter:823",
+          "why": "The wife of Sterry is named."
+        }
+      ]
+    },
+    {
+      "page": "Époni",
+      "names": [
+        {
+          "text": "Époni",
+          "since": "manga-chapter:841",
+          "why": "Sanji brings the food to her."
+        }
+      ]
+    },
+    {
+      "page": "Eggplant Soldier",
+      "names": [
+        {
+          "text": "Eggplant Soldier",
+          "since": "manga-chapter:849",
+          "why": "He reports to Sanji."
+        }
+      ]
+    },
+    {
+      "page": "Noble Croc",
+      "names": [
+        {
+          "text": "Noble Croc",
+          "since": "manga-chapter:849",
+          "why": "Chopper takes him down."
+        }
+      ]
+    },
+    {
+      "page": "Drug Peclo",
+      "names": [
+        {
+          "text": "Drug Peclo",
+          "since": "manga-chapter:860",
+          "why": "The guests of the tea party are named."
+        }
+      ]
+    },
+    {
+      "page": "Giberson",
+      "names": [
+        {
+          "text": "Giberson",
+          "since": "manga-chapter:860",
+          "why": "The guests of the tea party are named."
+        }
+      ]
+    },
+    {
+      "page": "Umit",
+      "names": [
+        {
+          "text": "Umit",
+          "since": "manga-chapter:860",
+          "why": "The guests of the tea party are named."
+        }
+      ]
+    },
+    {
+      "page": "Jigra",
+      "names": [
+        {
+          "text": "Jigra",
+          "since": "manga-chapter:860",
+          "why": "A guest refuses the body check."
+        }
+      ],
+      "death": "manga-chapter:860"
+    },
+    {
+      "page": "Jorul",
+      "names": [
+        {
+          "text": "Jorul",
+          "since": "manga-chapter:866",
+          "why": "The old giant tries to stop Linlin."
+        }
+      ],
+      "death": "manga-chapter:867"
+    },
+    {
+      "page": "Raideen",
+      "names": [
+        {
+          "text": "Raideen",
+          "since": "manga-chapter:866",
+          "why": "He enters the village."
+        }
+      ]
+    },
+    {
+      "page": "Lady Tree",
+      "names": [
+        {
+          "text": "Lady Tree",
+          "since": "manga-chapter:873",
+          "why": "She brought Kingbaum back to life."
+        }
+      ]
+    },
+    {
+      "page": "Uholisia",
+      "names": [
+        {
+          "text": "Uholisia",
+          "since": "manga-chapter:877",
+          "why": "The cover is titled by the name."
+        }
+      ]
+    },
+    {
+      "page": "Komane",
+      "names": [
+        {
+          "text": "Komane",
+          "since": "manga-chapter:903",
+          "why": "The kidnapped princess is named."
+        }
+      ]
+    },
+    {
+      "page": "Ham Burger",
+      "names": [
+        {
+          "text": "Ham Burger",
+          "since": "manga-chapter:905",
+          "why": "The kings of the Levely arrive."
+        }
+      ]
+    },
+    {
+      "page": "Mororon",
+      "names": [
+        {
+          "text": "Mororon",
+          "since": "manga-chapter:905",
+          "why": "The queens of the Levely arrive."
+        }
+      ]
+    },
+    {
+      "page": "Tacos",
+      "names": [
+        {
+          "text": "Tacos",
+          "since": "manga-chapter:905",
+          "why": "The kings of the Levely arrive."
+        }
+      ]
+    },
+    {
+      "page": "Matryo Princesses",
+      "names": [
+        {
+          "text": "Matryo Princesses",
+          "since": "manga-chapter:905",
+          "why": "They come with their father."
+        }
+      ]
+    },
+    {
+      "page": "Columbus",
+      "names": [
+        {
+          "text": "Columbus",
+          "since": "manga-chapter:906",
+          "why": "The cover is titled by the name."
+        }
+      ]
+    },
+    {
+      "page": "Urashima",
+      "names": [
+        {
+          "text": "Urashima",
+          "since": "manga-chapter:913",
+          "why": "The wrestler tries to court Kiku."
+        }
+      ]
+    },
+    {
+      "page": "Gorobe",
+      "names": [
+        {
+          "text": "Gorobe",
+          "since": "manga-chapter:924",
+          "why": "Tsuru takes care of him."
+        }
+      ]
+    },
+    {
+      "page": "Dobon",
+      "names": [
+        {
+          "text": "Dobon",
+          "since": "manga-chapter:926",
+          "why": "The gluttonous vice warden is named."
+        }
+      ],
+      "fruit": "manga-chapter:926"
+    },
+    {
+      "page": "Kuni",
+      "names": [
+        {
+          "text": "Kuni",
+          "since": "manga-chapter:927",
+          "why": "The men of Kyoshiro are named."
+        }
+      ]
+    },
+    {
+      "page": "Suke",
+      "names": [
+        {
+          "text": "Suke",
+          "since": "manga-chapter:927",
+          "why": "The men of Kyoshiro are named."
+        }
+      ]
+    },
+    {
+      "page": "Kumagoro",
+      "names": [
+        {
+          "text": "Kumagoro",
+          "since": "manga-chapter:929",
+          "why": "He bought the plans."
+        }
+      ]
+    },
+    {
+      "page": "Kisegawa",
+      "names": [
+        {
+          "text": "Kisegawa",
+          "since": "manga-chapter:929",
+          "why": "She used the plans as a coaster."
+        }
+      ]
+    },
+    {
+      "page": "Tokijiro",
+      "names": [
+        {
+          "text": "Tokijiro",
+          "since": "manga-chapter:929",
+          "why": "He sold the plans."
+        }
+      ]
+    },
+    {
+      "page": "Fujin",
+      "names": [
+        {
+          "text": "Fujin",
+          "since": "manga-chapter:933",
+          "why": "The ninjas run from Brook."
+        }
+      ]
+    },
+    {
+      "page": "Raijin",
+      "names": [
+        {
+          "text": "Raijin",
+          "since": "manga-chapter:933",
+          "why": "The ninjas run from Brook."
+        }
+      ]
+    },
+    {
+      "page": "Solitaire",
+      "names": [
+        {
+          "text": "Solitaire",
+          "since": "manga-chapter:935",
+          "why": "The vice warden is told of the theft."
+        }
+      ],
+      "fruit": "manga-chapter:935"
+    },
+    {
+      "page": "Madilloman",
+      "names": [
+        {
+          "text": "Madilloman",
+          "since": "manga-chapter:939",
+          "why": "He fights Luffy in the ring."
+        }
+      ],
+      "fruit": "manga-chapter:939"
+    },
+    {
+      "page": "Shimotsuki Ushimaru",
+      "names": [
+        {
+          "text": "Shimotsuki Ushimaru",
+          "since": "manga-chapter:953",
+          "why": "Told as the late daimyo of Ringo."
+        }
+      ],
+      "death": "manga-chapter:953"
+    },
+    {
+      "page": "Tomatito",
+      "names": [
+        {
+          "text": "Tomatito",
+          "since": "manga-chapter:956",
+          "why": "The cover shows the musician."
+        }
+      ]
+    },
+    {
+      "page": "Mountain God",
+      "names": [
+        {
+          "text": "Mountain God",
+          "since": "manga-chapter:960",
+          "why": "The giant boar comes to the Capital."
+        }
+      ]
+    },
+    {
+      "page": "Kurozumi Semimaru",
+      "names": [
+        {
+          "text": "Kurozumi Semimaru",
+          "since": "manga-chapter:969",
+          "why": "His barrier protects Orochi."
+        }
+      ],
+      "fruit": "manga-chapter:969"
+    },
+    {
+      "page": "Hatcha",
+      "names": [
+        {
+          "text": "Hatcha",
+          "since": "manga-chapter:981",
+          "why": "Joins in the attack."
+        }
+      ]
+    },
+    {
+      "page": "Nangi",
+      "names": [
+        {
+          "text": "Nangi",
+          "since": "manga-chapter:988",
+          "why": "One of the Numbers is introduced."
+        }
+      ]
+    },
+    {
+      "page": "Jaki",
+      "names": [
+        {
+          "text": "Jaki",
+          "since": "manga-chapter:989",
+          "why": "Holds the tank of Franky."
+        }
+      ]
+    },
+    {
+      "page": "Juki",
+      "names": [
+        {
+          "text": "Juki",
+          "since": "manga-chapter:990",
+          "why": "Attacked from the Live Floor."
+        }
+      ]
+    },
+    {
+      "page": "Goki",
+      "names": [
+        {
+          "text": "Goki",
+          "since": "manga-chapter:991",
+          "why": "Apoo laments the defeats."
+        }
+      ]
+    },
+    {
+      "page": "Fourtricks",
+      "names": [
+        {
+          "text": "Fourtricks",
+          "since": "manga-chapter:994",
+          "why": "A new Shinuchi is named."
+        }
+      ],
+      "fruit": "manga-chapter:994"
+    },
+    {
+      "page": "Mizerka",
+      "names": [
+        {
+          "text": "Mizerka",
+          "since": "manga-chapter:997",
+          "why": "A new Shinuchi is named."
+        }
+      ],
+      "fruit": "manga-chapter:997"
+    },
+    {
+      "page": "Poker",
+      "names": [
+        {
+          "text": "Poker",
+          "since": "manga-chapter:997",
+          "why": "A new Shinuchi is named."
+        }
+      ],
+      "fruit": "manga-chapter:997"
+    },
+    {
+      "page": "Kunyun",
+      "names": [
+        {
+          "text": "Kunyun",
+          "since": "manga-chapter:1020",
+          "why": "The female Number is revealed."
+        }
+      ]
+    },
+    {
+      "page": "Nure-Onna",
+      "names": [
+        {
+          "text": "Nure-Onna",
+          "since": "manga-chapter:1020",
+          "why": "The fake is exposed."
+        }
+      ],
+      "fruit": "manga-chapter:1020"
+    },
+    {
+      "page": "Tenjo-Sagari",
+      "names": [
+        {
+          "text": "Tenjo-Sagari",
+          "since": "manga-chapter:1020",
+          "why": "The fake is exposed."
+        }
+      ],
+      "fruit": "manga-chapter:1020"
+    },
+    {
+      "page": "Fuga",
+      "names": [
+        {
+          "text": "Fuga",
+          "since": "manga-chapter:1030",
+          "why": "Three of the Numbers are eating."
+        }
+      ]
+    },
+    {
+      "page": "Zanki",
+      "names": [
+        {
+          "text": "Zanki",
+          "since": "manga-chapter:1030",
+          "why": "Three of the Numbers are eating."
+        }
+      ]
+    },
+    {
+      "page": "Shimotsuki Kouzaburou",
+      "names": [
+        {
+          "text": "Shimotsuki Kouzaburou",
+          "since": "manga-chapter:955",
+          "why": "Told as the maker of Enma."
+        }
+      ],
+      "death": "manga-chapter:1033"
+    },
+    {
+      "page": "Clapp",
+      "names": [
+        {
+          "text": "Clapp",
+          "since": "manga-chapter:1095",
+          "why": "Told as the father of Kuma."
+        }
+      ],
+      "death": "manga-chapter:1095"
+    },
+    {
+      "page": "Marlon",
+      "names": [
+        {
+          "text": "Marlon",
+          "since": "manga-chapter:1155",
+          "why": "He tells Harald about Hachinosu."
+        }
+      ],
+      "death": "manga-chapter:1159"
+    },
+    {
+      "page": "Estrid",
+      "names": [
+        {
+          "text": "Estrid",
+          "since": "manga-chapter:1153",
+          "why": "She is betrothed to Harald."
+        }
+      ],
+      "death": "manga-chapter:1154"
+    },
+    {
+      "page": "Polo Gram",
+      "names": [
+        {
+          "text": "Polo Gram",
+          "since": "manga-chapter:1165",
+          "why": "He offers to team up with Newgate."
+        }
+      ],
+      "death": "manga-chapter:1179"
+    },
+    {
+      "page": "Reuven",
+      "names": [
+        {
+          "text": "Reuven",
+          "since": "manga-chapter:1183",
+          "why": "The king of Esperia is named."
+        }
+      ],
+      "death": "manga-chapter:1186"
+    },
+    {
+      "page": "Manmayer Gurou",
+      "names": [
+        {
+          "text": "Manmayer Gurou",
+          "since": "manga-chapter:1186",
+          "why": "A Knight of God is revealed."
+        }
+      ]
+    },
+    {
+      "page": "Satchels Maffey",
+      "names": [
+        {
+          "text": "Satchels Maffey",
+          "since": "manga-chapter:1161",
+          "why": "Takes Shamrock from Dragon."
+        }
+      ]
+    },
+    {
+      "page": "Seki",
+      "names": [
+        {
+          "text": "Seki",
+          "since": "manga-chapter:1060",
+          "why": "The king of Lulusia was imprisoned."
+        }
+      ]
+    },
+    {
+      "page": "Jiron",
+      "names": [
+        {
+          "text": "Jiron",
+          "since": "manga-chapter:1082",
+          "why": "He notices a ship in the distance."
+        }
+      ]
+    },
+    {
+      "page": "John Giant",
+      "names": [
+        {
+          "text": "John Giant",
+          "since": "manga-chapter:226",
+          "why": "The databook Blue names the character, dated at the last chapter it covers."
+        }
+      ],
+      "without": [
+        "bounty"
+      ]
+    },
+    {
+      "page": "Miss Monday",
+      "names": [
+        {
+          "text": "Miss Monday",
+          "since": "manga-chapter:107",
+          "why": "The agents of Whisky Peak are named."
+        }
+      ]
+    },
+    {
+      "page": "Robson",
+      "names": [
+        {
+          "text": "Robson",
+          "since": "manga-chapter:140",
+          "why": "He climbs the mountain with Wapol."
+        }
+      ]
+    },
+    {
+      "page": "Lord of the Coast",
+      "names": [
+        {
+          "text": "Lord of the Coast",
+          "since": "manga-chapter:1",
+          "why": "The sea beast comes out behind Higuma."
+        }
+      ]
+    },
+    {
+      "page": "Peppoko",
+      "names": [
+        {
+          "text": "Peppoko",
+          "since": "manga-chapter:226",
+          "why": "The databook Blue names the character, dated at the last chapter it covers."
+        }
+      ]
+    },
+    {
+      "page": "Soro",
+      "names": [
+        {
+          "text": "Soro",
+          "since": "manga-chapter:226",
+          "why": "The databook Blue names the character, dated at the last chapter it covers."
+        }
+      ],
+      "death": "manga-chapter:226"
+    },
+    {
+      "page": "Ukkari",
+      "names": [
+        {
+          "text": "Ukkari",
+          "since": "manga-chapter:226",
+          "why": "The databook Blue names the character, dated at the last chapter it covers."
+        }
+      ],
+      "without": [
+        "bounty"
+      ]
+    },
+    {
+      "page": "Island Eater",
+      "names": [
+        {
+          "text": "Island Eater",
+          "since": "manga-chapter:128",
+          "why": "Dorry names the giant fish."
+        }
+      ],
+      "death": "manga-chapter:129"
+    },
+    {
+      "page": "Thalassa Lucas",
+      "names": [
+        {
+          "text": "Thalassa Lucas",
+          "since": "manga-chapter:226",
+          "why": "The databook Blue names the character, dated at the last chapter it covers."
+        }
+      ]
+    },
+    {
+      "page": "Mr. Mellow",
+      "names": [
+        {
+          "text": "Mr. Mellow",
+          "since": "manga-chapter:226",
+          "why": "The databook Blue names the character, dated at the last chapter it covers."
+        }
+      ]
+    },
+    {
+      "page": "Mash",
+      "names": [
+        {
+          "text": "Mash",
+          "since": "manga-chapter:204",
+          "why": "The cover is titled by the name."
+        }
+      ]
+    },
+    {
+      "page": "Mikazuki",
+      "names": [
+        {
+          "text": "Mikazuki",
+          "since": "manga-chapter:323",
+          "why": "The captain refuses to pay."
+        }
+      ]
+    },
+    {
+      "page": "Michael and Hoichael",
+      "names": [
+        {
+          "text": "Michael and Hoichael",
+          "since": "manga-chapter:432",
+          "why": "They show Luffy the way."
+        }
+      ]
+    },
+    {
+      "page": "Tsukimi",
+      "names": [
+        {
+          "text": "Tsukimi",
+          "since": "manga-chapter:450",
+          "why": "The cover is titled by the name."
+        }
+      ],
+      "death": "manga-chapter:450"
+    },
+    {
+      "page": "Mizuta Madaisuki",
+      "names": [
+        {
+          "text": "Mizuta Madaisuki",
+          "since": "manga-chapter:522",
+          "why": "The SBS of volume 53 names the character, dated at the last chapter of the volume."
+        }
+      ],
+      "death": "manga-chapter:522"
+    },
+    {
+      "page": "Mizuta Mawaritosuki",
+      "names": [
+        {
+          "text": "Mizuta Mawaritosuki",
+          "since": "manga-chapter:522",
+          "why": "The SBS of volume 53 names the character, dated at the last chapter of the volume."
+        }
+      ],
+      "death": "manga-chapter:522"
+    },
+    {
+      "page": "Marie",
+      "names": [
+        {
+          "text": "Marie",
+          "since": "manga-chapter:499",
+          "why": "Charlos wants the nurse as a wife."
+        }
+      ]
+    },
+    {
+      "page": "Medaka Mermaid Quintuplets",
+      "names": [
+        {
+          "text": "Medaka Mermaid Quintuplets",
+          "since": "manga-chapter:608",
+          "why": "Camie introduces them."
+        }
+      ]
+    },
+    {
+      "page": "Splash and Splatter",
+      "names": [
+        {
+          "text": "Splash and Splatter",
+          "since": "manga-chapter:610",
+          "why": "The twins offer their blood."
+        }
+      ]
+    },
+    {
+      "page": "Maria Napole",
+      "names": [
+        {
+          "text": "Maria Napole",
+          "since": "manga-chapter:649",
+          "why": "The singer is introduced."
+        }
+      ]
+    },
+    {
+      "page": "Minochihuahua",
+      "names": [
+        {
+          "text": "Minochihuahua",
+          "since": "manga-chapter:662",
+          "why": "The cover is titled by the name."
+        }
+      ]
+    },
+    {
+      "page": "Run",
+      "names": [
+        {
+          "text": "Run",
+          "since": "manga-chapter:679",
+          "why": "The guard of the building fights Luffy."
+        }
+      ]
+    },
+    {
+      "page": "Russian",
+      "names": [
+        {
+          "text": "Russian",
+          "since": "manga-chapter:775",
+          "why": "Senor Pink remembers his wife."
+        }
+      ],
+      "death": "manga-chapter:775"
+    },
+    {
+      "page": "Taroimo",
+      "names": [
+        {
+          "text": "Taroimo",
+          "since": "manga-chapter:819",
+          "why": "The cover shows him reading the news."
+        }
+      ]
+    },
+    {
+      "page": "Camel",
+      "names": [
+        {
+          "text": "Camel",
+          "since": "manga-chapter:700",
+          "why": "The SBS of volume 70 names the character, dated at the last chapter of the volume."
+        }
+      ]
+    },
+    {
+      "page": "Zepo",
+      "names": [
+        {
+          "text": "Zepo",
+          "since": "manga-chapter:850",
+          "why": "Pedro remembers his comrade."
+        }
+      ],
+      "death": "manga-chapter:850"
+    },
+    {
+      "page": "Peachbeard",
+      "names": [
+        {
+          "text": "Peachbeard",
+          "since": "manga-chapter:904",
+          "why": "The pirates attack Lulusia."
+        }
+      ]
+    },
+    {
+      "page": "Tokikake",
+      "names": [
+        {
+          "text": "Tokikake",
+          "since": "manga-chapter:907",
+          "why": "He speaks of Wano."
+        }
+      ],
+      "without": [
+        "bounty"
+      ]
+    },
+    {
+      "page": "Mouseman",
+      "names": [
+        {
+          "text": "Mouseman",
+          "since": "manga-chapter:915",
+          "why": "He advises Urashima."
+        }
+      ],
+      "fruit": "manga-chapter:915"
+    },
+    {
+      "page": "Kobe",
+      "names": [
+        {
+          "text": "Kobe",
+          "since": "manga-chapter:929",
+          "why": "The landlord took the plans."
+        }
+      ]
+    },
+    {
+      "page": "Rakuda",
+      "names": [
+        {
+          "text": "Rakuda",
+          "since": "manga-chapter:929",
+          "why": "He had the plans."
+        }
+      ]
+    },
+    {
+      "page": "Jibuemon",
+      "names": [
+        {
+          "text": "Jibuemon",
+          "since": "manga-chapter:959",
+          "why": "He calls the allies to the port."
+        }
+      ]
+    },
+    {
+      "page": "Katsuzo",
+      "names": [
+        {
+          "text": "Katsuzo",
+          "since": "manga-chapter:960",
+          "why": "His family is outraged at Oden."
+        }
+      ],
+      "death": "manga-chapter:960"
+    },
+    {
+      "page": "Hitsugisukan",
+      "names": [
+        {
+          "text": "Hitsugisukan",
+          "since": "manga-chapter:967",
+          "why": "The Roger Pirates bring him a letter."
+        }
+      ]
+    },
+    {
+      "page": "Chuji",
+      "names": [
+        {
+          "text": "Chuji",
+          "since": "manga-chapter:1034",
+          "why": "The mouse has been lost."
+        }
+      ]
+    },
+    {
+      "page": "Rokki",
+      "names": [
+        {
+          "text": "Rokki",
+          "since": "manga-chapter:1036",
+          "why": "The guard of the armory fights Fuga."
+        }
+      ]
+    },
+    {
+      "page": "Tensei",
+      "names": [
+        {
+          "text": "Tensei",
+          "since": "manga-chapter:1054",
+          "why": "The head of the unit is named."
+        }
+      ]
+    },
+    {
+      "page": "Ratel",
+      "names": [
+        {
+          "text": "Ratel",
+          "since": "manga-chapter:1073",
+          "why": "The captain leads the attack on Sphinx."
+        }
+      ],
+      "without": [
+        "bounty"
+      ]
+    },
+    {
+      "page": "Gerotini",
+      "names": [
+        {
+          "text": "Gerotini",
+          "since": "manga-chapter:1079",
+          "why": "The fleet of Shanks is named."
+        }
+      ]
+    },
+    {
+      "page": "Fugar",
+      "names": [
+        {
+          "text": "Fugar",
+          "since": "manga-chapter:1079",
+          "why": "The fleet of Shanks is named."
+        }
+      ]
+    },
+    {
+      "page": "Pururu",
+      "names": [
+        {
+          "text": "Pururu",
+          "since": "manga-chapter:1079",
+          "why": "The fleet of Shanks is named."
+        }
+      ]
+    },
+    {
+      "page": "Tosa",
+      "names": [
+        {
+          "text": "Tosa",
+          "since": "manga-chapter:1108",
+          "why": "He reports the pursuit."
+        }
+      ],
+      "without": [
+        "bounty"
+      ]
+    },
+    {
+      "page": "Iscat",
+      "names": [
+        {
+          "text": "Iscat",
+          "since": "manga-chapter:1128",
+          "why": "The ruler of the castle is named."
+        }
+      ]
+    },
+    {
+      "page": "Muginn",
+      "names": [
+        {
+          "text": "Muginn",
+          "since": "manga-chapter:1129",
+          "why": "The raven of Road is named."
+        }
+      ]
+    },
+    {
+      "page": "Glutbunny",
+      "names": [
+        {
+          "text": "Glutbunny",
+          "since": "manga-chapter:1129",
+          "why": "The rabbit is revealed."
+        }
+      ],
+      "death": "manga-chapter:1129"
+    },
+    {
+      "page": "Piper",
+      "names": [
+        {
+          "text": "Piper",
+          "since": "manga-chapter:1130",
+          "why": "The owl of Gerd is named."
+        }
+      ]
+    },
+    {
+      "page": "Kiba",
+      "names": [
+        {
+          "text": "Kiba",
+          "since": "manga-chapter:1142",
+          "why": "The head of the school speaks."
+        }
+      ]
+    },
+    {
+      "page": "Wolf (Elbaph)",
+      "names": [
+        {
+          "text": "Wolf",
+          "since": "manga-chapter:1142",
+          "why": "The teacher is hurt."
+        }
+      ]
+    },
+    {
+      "page": "Mosa",
+      "names": [
+        {
+          "text": "Mosa",
+          "since": "manga-chapter:1134",
+          "why": "He talks with Loki."
+        }
+      ]
+    },
+    {
+      "page": "Sukune",
+      "names": [
+        {
+          "text": "Sukune",
+          "since": "manga-chapter:1151",
+          "why": "The cover shows the brother of Urashima."
+        }
+      ]
+    },
+    {
+      "page": "Asla",
+      "names": [
+        {
+          "text": "Asla",
+          "since": "manga-chapter:1153",
+          "why": "The horse is a gift of Estrid."
+        }
+      ],
+      "death": "manga-chapter:1153"
+    },
+    {
+      "page": "Eris",
+      "names": [
+        {
+          "text": "Eris",
+          "since": "manga-chapter:1161",
+          "why": "Told as the wife of Rocks."
+        }
+      ]
+    },
+    {
+      "page": "Gantonio",
+      "names": [
+        {
+          "text": "Gantonio",
+          "since": "manga-chapter:1177",
+          "why": "Brogy fights him."
+        }
+      ]
+    },
+    {
+      "page": "Gyoro, Nin, and Bao",
+      "names": [
+        {
+          "text": "Gyoro, Nin, and Bao",
+          "since": "manga-chapter:486",
+          "why": "Hogback repeats what the three told him."
+        }
+      ],
+      "death": "manga-chapter:486"
+    },
+    {
+      "page": "Ipponume",
+      "names": [
+        {
+          "text": "Ipponume",
+          "since": "manga-chapter:630",
+          "why": "The chapter shows the wife of the smith again."
+        }
+      ]
+    },
+    {
+      "page": "Hakowan",
+      "names": [
+        {
+          "text": "Hakowan",
+          "since": "manga-chapter:646",
+          "why": "The databook Blue Deep names the character, dated at the end of the volume of its time."
+        }
+      ]
+    },
+    {
+      "page": "Erik",
+      "names": [
+        {
+          "text": "Erik",
+          "since": "manga-chapter:226",
+          "why": "The databook Blue names the character, dated at the last chapter it covers."
+        }
+      ]
+    },
+    {
+      "page": "Maidy",
+      "names": [
+        {
+          "text": "Maidy",
+          "since": "manga-chapter:226",
+          "why": "The databook Blue names the character, dated at the last chapter it covers."
+        }
+      ]
+    },
+    {
+      "page": "Kiev",
+      "names": [
+        {
+          "text": "Kiev",
+          "since": "manga-chapter:657",
+          "why": "He is seen again with the Franky Family."
+        }
+      ]
+    },
+    {
+      "page": "Marumieta",
+      "names": [
+        {
+          "text": "Marumieta",
+          "since": "manga-chapter:459",
+          "why": "The SBS of volume 47 names the character, dated at the last chapter of the volume."
+        }
+      ]
+    },
+    {
+      "page": "Yamenahare",
+      "names": [
+        {
+          "text": "Yamenahare",
+          "since": "manga-chapter:459",
+          "why": "The SBS of volume 47 names the character, dated at the last chapter of the volume."
+        }
+      ]
+    },
+    {
+      "page": "Giovanni",
+      "names": [
+        {
+          "text": "Giovanni",
+          "since": "manga-chapter:959",
+          "why": "He speaks of the full moon."
+        }
+      ]
+    },
+    {
+      "page": "Kazenbo",
+      "names": [
+        {
+          "text": "Kazenbo",
+          "since": "manga-chapter:1030",
+          "why": "The drawn specter sets the fortress ablaze."
+        }
+      ],
+      "death": "manga-chapter:1044"
+    },
+    {
+      "page": "Some",
+      "names": [
+        {
+          "text": "O-Some",
+          "since": "manga-chapter:1034",
+          "why": "She looks for her mouse."
+        }
+      ]
+    },
+    {
+      "page": "Fugetsu Omusubi",
+      "names": [
+        {
+          "text": "Fugetsu Omusubi",
+          "since": "manga-chapter:1025",
+          "why": "The SBS of volume 101 names the character, dated at the last chapter of the volume."
+        }
+      ],
+      "death": "manga-chapter:1025"
+    },
+    {
+      "page": "Uzuki Tempura",
+      "names": [
+        {
+          "text": "Uzuki Tempura",
+          "since": "manga-chapter:1025",
+          "why": "The SBS of volume 101 names the character, dated at the last chapter of the volume."
+        }
+      ],
+      "death": "manga-chapter:1025"
+    },
+    {
+      "page": "Sarahebi",
+      "names": [
+        {
+          "text": "Sarahebi",
+          "since": "manga-chapter:964",
+          "why": "The SBS of volume 95 names the character, dated at the last chapter of the volume."
+        }
+      ],
+      "fruit": "manga-chapter:964"
+    },
+    {
+      "page": "Nash",
+      "names": [
+        {
+          "text": "Nash",
+          "since": "manga-chapter:1145",
+          "why": "The shield blocks the bite."
         }
       ]
     }

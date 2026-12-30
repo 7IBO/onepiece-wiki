@@ -1,0 +1,62 @@
+{
+  "id": "character:edward-weevil",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "edward-weevil",
+  "canonical_name_key": "character.edward-weevil.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.edward-weevil.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:802"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:802"
+      }
+    ],
+    "bounty": [
+      {
+        "value": 480000000,
+        "since": "manga-chapter:802"
+      }
+    ],
+    "age": [
+      {
+        "value": 35,
+        "source": "databook-card:0947"
+      }
+    ],
+    "height": [
+      {
+        "value": 680,
+        "source": "databook-card:0947"
+      }
+    ],
+    "birthday": {
+      "value": "12-10"
+    },
+    "blood_type": {
+      "value": "S"
+    },
+    "epithet": [
+      {
+        "value_key": "character.edward-weevil.epithet.whitebeard-jr",
+        "since": "manga-chapter:802"
+      }
+    ]
+  },
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "organization:seven-warlords-of-the-sea",
+      "qualifiers": {
+        "since": "manga-chapter:802",
+        "until": "manga-chapter:956"
+      }
+    }
+  ]
+}

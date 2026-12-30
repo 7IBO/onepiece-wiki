@@ -1,0 +1,47 @@
+{
+  "id": "character:lili",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "lili",
+  "canonical_name_key": "character.lili.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.lili.name.lili",
+        "name_type": "alias",
+        "since": "manga-chapter:1084"
+      },
+      {
+        "value_key": "character.lili.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:1085"
+      }
+    ],
+    "status": [
+      {
+        "value": "dead",
+        "since": "manga-chapter:1084"
+      }
+    ]
+  },
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "organization:world-government",
+      "qualifiers": {
+        "since": "manga-chapter:1084",
+        "until": "manga-chapter:1084",
+        "loyalty_status": "former_member"
+      }
+    },
+    {
+      "type": "member-of",
+      "target": "organization:first-twenty",
+      "qualifiers": {
+        "since": "manga-chapter:1084",
+        "until": "manga-chapter:1084",
+        "loyalty_status": "former_member"
+      }
+    }
+  ]
+}

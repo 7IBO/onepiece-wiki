@@ -1,0 +1,23 @@
+{
+  "id": "character:erik",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "erik",
+  "canonical_name_key": "character.erik.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.erik.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:226"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:226"
+      }
+    ]
+  },
+  "relations": []
+}

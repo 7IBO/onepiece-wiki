@@ -1,0 +1,38 @@
+{
+  "id": "character:gantonio",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "gantonio",
+  "canonical_name_key": "character.gantonio.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.gantonio.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:1177"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:1177"
+      }
+    ]
+  },
+  "relations": [
+    {
+      "type": "resides-in",
+      "target": "location:elbaph",
+      "qualifiers": {
+        "since": "manga-chapter:1177"
+      }
+    },
+    {
+      "type": "member-of",
+      "target": "crew:giant-warrior-pirates",
+      "qualifiers": {
+        "since": "manga-chapter:1177"
+      }
+    }
+  ]
+}

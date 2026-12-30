@@ -1,0 +1,44 @@
+{
+  "id": "character:fugar",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "fugar",
+  "canonical_name_key": "character.fugar.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.fugar.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:1079"
+      }
+    ],
+    "epithet": [
+      {
+        "value_key": "character.fugar.epithet.memorial-blade-fugar",
+        "since": "manga-chapter:1079"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:1079"
+      }
+    ]
+  },
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "crew:social-club",
+      "qualifiers": {
+        "since": "manga-chapter:1079"
+      }
+    },
+    {
+      "type": "member-of",
+      "target": "crew:red-hair-pirates",
+      "qualifiers": {
+        "since": "manga-chapter:1079"
+      }
+    }
+  ]
+}

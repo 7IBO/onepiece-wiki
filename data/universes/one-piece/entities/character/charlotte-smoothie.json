@@ -60,7 +60,10 @@
     },
     {
       "type": "ate-fruit",
-      "target": "devil-fruit:shibo-shibo-no-mi"
+      "target": "devil-fruit:shibo-shibo-no-mi",
+      "qualifiers": {
+        "since": "manga-chapter:900"
+      }
     },
     {
       "type": "depicted-by",

@@ -9,24 +9,24 @@
       {
         "value_key": "devil-fruit.inu-inu-no-mi-model-wolf.name.common",
         "name_type": "common",
-        "since": "manga-chapter:379"
+        "since": "manga-chapter:401"
       },
       {
         "value_key": "devil-fruit.inu-inu-no-mi-model-wolf.name.literal-meaning",
         "name_type": "literal_meaning",
-        "since": "manga-chapter:379"
+        "since": "manga-chapter:401"
       }
     ],
     "classification": [
       {
         "value": "zoan",
-        "since": "manga-chapter:379"
+        "since": "manga-chapter:401"
       }
     ],
     "zoan_model": [
       {
         "value": "Wolf",
-        "since": "manga-chapter:379"
+        "since": "manga-chapter:401"
       }
     ]
   },

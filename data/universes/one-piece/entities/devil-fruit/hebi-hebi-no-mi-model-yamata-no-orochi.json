@@ -9,24 +9,24 @@
       {
         "value_key": "devil-fruit.hebi-hebi-no-mi-model-yamata-no-orochi.name.common",
         "name_type": "common",
-        "since": "manga-chapter:927"
+        "since": "manga-chapter:933"
       },
       {
         "value_key": "devil-fruit.hebi-hebi-no-mi-model-yamata-no-orochi.name.literal-meaning",
         "name_type": "literal_meaning",
-        "since": "manga-chapter:927"
+        "since": "manga-chapter:933"
       }
     ],
     "classification": [
       {
         "value": "mythical_zoan",
-        "since": "manga-chapter:927"
+        "since": "manga-chapter:933"
       }
     ],
     "zoan_model": [
       {
         "value": "Yamata no Orochi",
-        "since": "manga-chapter:927"
+        "since": "manga-chapter:933"
       }
     ]
   },

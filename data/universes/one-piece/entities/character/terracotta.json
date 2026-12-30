@@ -1,0 +1,26 @@
+{
+  "id": "character:terracotta",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "terracotta",
+  "canonical_name_key": "character.terracotta.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.terracotta.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:213"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:213"
+      }
+    ],
+    "birthday": {
+      "value": "09-25"
+    }
+  },
+  "relations": []
+}

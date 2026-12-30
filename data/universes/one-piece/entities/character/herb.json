@@ -1,0 +1,23 @@
+{
+  "id": "character:herb",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "herb",
+  "canonical_name_key": "character.herb.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.herb.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:646"
+      }
+    ],
+    "status": [
+      {
+        "value": "dead",
+        "since": "manga-chapter:646"
+      }
+    ]
+  },
+  "relations": []
+}

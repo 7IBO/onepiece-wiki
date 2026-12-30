@@ -1,0 +1,35 @@
+{
+  "id": "character:monda",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "monda",
+  "canonical_name_key": "character.monda.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.monda.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:306"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:306"
+      }
+    ],
+    "birthday": {
+      "value": "04-03"
+    }
+  },
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "crew:foxy-pirates",
+      "qualifiers": {
+        "since": "manga-chapter:306",
+        "until": "manga-chapter:1115"
+      }
+    }
+  ]
+}

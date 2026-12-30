@@ -1,0 +1,23 @@
+{
+  "id": "character:o-some",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "o-some",
+  "canonical_name_key": "character.o-some.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.o-some.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:1034"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:1034"
+      }
+    ]
+  },
+  "relations": []
+}

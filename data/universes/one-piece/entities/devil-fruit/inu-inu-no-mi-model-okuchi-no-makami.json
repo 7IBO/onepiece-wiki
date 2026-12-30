@@ -9,24 +9,24 @@
       {
         "value_key": "devil-fruit.inu-inu-no-mi-model-okuchi-no-makami.name.common",
         "name_type": "common",
-        "since": "manga-chapter:996"
+        "since": "manga-chapter:1020"
       },
       {
         "value_key": "devil-fruit.inu-inu-no-mi-model-okuchi-no-makami.name.literal-meaning",
         "name_type": "literal_meaning",
-        "since": "manga-chapter:996"
+        "since": "manga-chapter:1020"
       }
     ],
     "classification": [
       {
         "value": "mythical_zoan",
-        "since": "manga-chapter:996"
+        "since": "manga-chapter:1020"
       }
     ],
     "zoan_model": [
       {
         "value": "Okuchi no Makami",
-        "since": "manga-chapter:996"
+        "since": "manga-chapter:1020"
       }
     ]
   },

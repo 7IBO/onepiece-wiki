@@ -1,0 +1,23 @@
+{
+  "id": "character:jigra",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "jigra",
+  "canonical_name_key": "character.jigra.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.jigra.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:860"
+      }
+    ],
+    "status": [
+      {
+        "value": "dead",
+        "since": "manga-chapter:860"
+      }
+    ]
+  },
+  "relations": []
+}

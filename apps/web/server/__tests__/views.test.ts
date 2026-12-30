@@ -878,11 +878,17 @@ describe.skipIf(!hasArtifact)('where a page is drawn for a reader with no positi
       n: 1,
       besides: { axis: 'anime', n: 1 },
     });
-    // Debuts in episode 460, inside the adaptation of its first chapter (455 to 461).
+    // Debuts in episode 461, inside the adaptation of the chapters around 552.
+    expect(await firstSightOf('characters', 'aggie-68')).toEqual({
+      axis: 'manga',
+      n: 552,
+      besides: { axis: 'anime', n: 461 },
+    });
+    // Drawn in episode 460, named by a book closed at ch. 594: not one moment.
     expect(await firstSightOf('characters', 'a-o')).toEqual({
       axis: 'manga',
-      n: 551,
-      besides: { axis: 'anime', n: 460 },
+      n: 594,
+      besides: null,
     });
     // Seen only in the anime: nothing besides.
     expect(await firstSightOf('characters', 'abi')).toEqual({
@@ -900,10 +906,11 @@ describe.skipIf(!hasArtifact)('where a page is drawn for a reader with no positi
     }
     const clover = await entity('characters', 'clou-d-clover', 'en', cursor(1100, 1150));
     expect(clover.firstBesides).toBeNull();
-    const ao = await entity('characters', 'a-o', 'en', cursor(1100, 1150));
-    expect(ao.firstBesides?.id).toBe('anime-episode:460');
+    const aggie = await entity('characters', 'aggie-68', 'en', cursor(1100, 1150));
+    expect(aggie.firstBesides?.id).toBe('anime-episode:461');
     // Not named before the reader reaches it.
-    expect((await entity('characters', 'a-o', 'en', cursor(1100, null))).firstBesides).toBeNull();
+    expect((await entity('characters', 'aggie-68', 'en', cursor(1100, null))).firstBesides)
+      .toBeNull();
   });
 
   test('a page first seen outside the manga and the anime is still drawn at a chapter or an episode', async () => {

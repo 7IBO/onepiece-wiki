@@ -1,0 +1,40 @@
+{
+  "id": "character:rockstar",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "rockstar",
+  "canonical_name_key": "character.rockstar.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.rockstar.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:234"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:234"
+      }
+    ],
+    "bounty": [
+      {
+        "value": 94000000,
+        "since": "manga-chapter:234"
+      }
+    ],
+    "birthday": {
+      "value": "06-09"
+    }
+  },
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "crew:red-hair-pirates",
+      "qualifiers": {
+        "since": "manga-chapter:234"
+      }
+    }
+  ]
+}

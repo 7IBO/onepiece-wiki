@@ -1,0 +1,23 @@
+{
+  "id": "character:clapp",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "clapp",
+  "canonical_name_key": "character.clapp.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.clapp.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:1095"
+      }
+    ],
+    "status": [
+      {
+        "value": "dead",
+        "since": "manga-chapter:1095"
+      }
+    ]
+  },
+  "relations": []
+}

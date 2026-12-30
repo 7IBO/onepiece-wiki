@@ -15,7 +15,35 @@ this file is the current status + the open threads.
 > consciemment, pas à les interdire. Casser + migrer le corpus d'un
 > coup est le mode normal.
 
-**Last updated**: 2026-12-30 (encore 118 personnages)
+**Last updated**: 2026-12-30 (pages qui s'ouvraient trop tôt)
+
+## 2026-12-30 : des pages qui s'ouvraient trop tôt
+
+- 85 fruits s'ouvraient au premier usage du pouvoir. Ils attendent le chapitre
+  qui dit qui l'a mangé, ou celui qui nomme le fruit : Ito Ito 724 (au lieu de
+  234), Ope Ope 661, Soru Soru 835, Okuchi no Makami 1020.
+- 49 personnages nommés seulement par un livre ou une SBS s'ouvraient à leur
+  premier dessin. Ils attendent la fin du livre : Benn Beckman et Lucky Roux
+  44, Onigumo 440.
+- Quatre fruits retrouvent leur mangeur : Buggy, Raizo, Kid et Apoo.
+
+## 2026-12-30 : encore 68 personnages
+
+- John Giant, Miss Monday, Tokikake, Zepo, les Mizuta, les trois chefs de
+  flotte de Shanks : même méthode. Le wiki compte 1 105 personnages.
+- Presque toutes les pages de personnages qui restent dans la copie ne sont
+  nommées dans aucun résumé de chapitre. Les autres n'ont pas de date sûre, ou
+  leur adresse est déjà prise (Kaku du pays des Wa, Bjorn).
+
+## 2026-12-30 : encore 146 personnages
+
+- Edward Weevil, Kuina, Portgas D. Rouge, Thatch, Homing, Joy Boy, Higuma,
+  Rika, Nezumi, les Numbers : même méthode. Le wiki compte 1 037 personnages.
+- Un nom que seul un databook donne (Shu, Ririka, Inuppe…) attend le dernier
+  chapitre que ce livre couvre.
+- Le fruit de Joy Boy et les primes du Cross Guild sont laissés de côté : la
+  copie ne dit pas quel chapitre les donne.
+- Kaku du pays des Wa attend : son adresse est celle de Kaku du CP9.
 
 ## 2026-12-30 : encore 118 personnages
 

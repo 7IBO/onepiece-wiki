@@ -9,18 +9,18 @@
       {
         "value_key": "devil-fruit.supa-supa-no-mi.name.common",
         "name_type": "common",
-        "since": "manga-chapter:160"
+        "since": "manga-chapter:190"
       },
       {
         "value_key": "devil-fruit.supa-supa-no-mi.name.literal-meaning",
         "name_type": "literal_meaning",
-        "since": "manga-chapter:160"
+        "since": "manga-chapter:190"
       }
     ],
     "classification": [
       {
         "value": "paramecia",
-        "since": "manga-chapter:160"
+        "since": "manga-chapter:190"
       }
     ]
   },
@@ -29,7 +29,7 @@
       "type": "held-by",
       "target": "character:daz-bonez",
       "qualifiers": {
-        "since": "manga-chapter:160"
+        "since": "manga-chapter:190"
       }
     }
   ]

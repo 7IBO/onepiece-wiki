@@ -1,0 +1,46 @@
+{
+  "id": "character:manmayer-gurou",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "manmayer-gurou",
+  "canonical_name_key": "character.manmayer-gurou.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.manmayer-gurou.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:1186"
+      }
+    ],
+    "status": [
+      {
+        "value": "unknown"
+      }
+    ]
+  },
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "organization:world-nobles",
+      "qualifiers": {
+        "since": "manga-chapter:1186"
+      }
+    },
+    {
+      "type": "member-of",
+      "target": "organization:knights-of-god",
+      "qualifiers": {
+        "since": "manga-chapter:1186",
+        "until": "manga-chapter:1186",
+        "loyalty_status": "former_member"
+      }
+    },
+    {
+      "type": "member-of",
+      "target": "organization:manmayer-family",
+      "qualifiers": {
+        "since": "manga-chapter:1186"
+      }
+    }
+  ]
+}

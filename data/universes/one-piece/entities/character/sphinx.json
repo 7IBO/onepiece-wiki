@@ -1,0 +1,31 @@
+{
+  "id": "character:sphinx",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "sphinx",
+  "canonical_name_key": "character.sphinx.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.sphinx.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:529"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:529"
+      }
+    ]
+  },
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "organization:world-government",
+      "qualifiers": {
+        "since": "manga-chapter:529"
+      }
+    }
+  ]
+}

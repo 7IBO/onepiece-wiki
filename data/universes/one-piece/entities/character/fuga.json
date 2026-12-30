@@ -1,0 +1,44 @@
+{
+  "id": "character:fuga",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "fuga",
+  "canonical_name_key": "character.fuga.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.fuga.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:1030"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:1030"
+      }
+    ],
+    "birthday": {
+      "value": "02-05"
+    },
+    "blood_type": {
+      "value": "S"
+    }
+  },
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "crew:beasts-pirates",
+      "qualifiers": {
+        "since": "manga-chapter:1030"
+      }
+    },
+    {
+      "type": "member-of",
+      "target": "organization:numbers",
+      "qualifiers": {
+        "since": "manga-chapter:1030"
+      }
+    }
+  ]
+}

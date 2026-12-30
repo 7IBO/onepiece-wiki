@@ -1,0 +1,43 @@
+{
+  "id": "character:raideen",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "raideen",
+  "canonical_name_key": "character.raideen.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.raideen.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:866"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:866"
+      }
+    ],
+    "birthday": {
+      "value": "11-14"
+    }
+  },
+  "relations": [
+    {
+      "type": "resides-in",
+      "target": "location:elbaph",
+      "qualifiers": {
+        "since": "manga-chapter:866"
+      }
+    },
+    {
+      "type": "member-of",
+      "target": "crew:giant-warrior-pirates",
+      "qualifiers": {
+        "since": "manga-chapter:866",
+        "until": "manga-chapter:866",
+        "loyalty_status": "former_member"
+      }
+    }
+  ]
+}

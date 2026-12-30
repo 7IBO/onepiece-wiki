@@ -1,0 +1,41 @@
+{
+  "id": "character:wanze",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "wanze",
+  "canonical_name_key": "character.wanze.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.wanze.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:362"
+      }
+    ],
+    "epithet": [
+      {
+        "value_key": "character.wanze.epithet.mad-wanze",
+        "since": "manga-chapter:368"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:362"
+      }
+    ],
+    "height": [
+      {
+        "value": 173,
+        "source": "databook-card:0400"
+      }
+    ],
+    "birthday": {
+      "value": "09-04"
+    },
+    "blood_type": {
+      "value": "F"
+    }
+  },
+  "relations": []
+}

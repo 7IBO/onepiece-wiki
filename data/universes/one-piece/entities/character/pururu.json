@@ -1,0 +1,44 @@
+{
+  "id": "character:pururu",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "pururu",
+  "canonical_name_key": "character.pururu.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.pururu.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:1079"
+      }
+    ],
+    "epithet": [
+      {
+        "value_key": "character.pururu.epithet.trembling-pururu",
+        "since": "manga-chapter:1079"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:1079"
+      }
+    ]
+  },
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "crew:bourgeois-pirates",
+      "qualifiers": {
+        "since": "manga-chapter:1079"
+      }
+    },
+    {
+      "type": "member-of",
+      "target": "crew:red-hair-pirates",
+      "qualifiers": {
+        "since": "manga-chapter:1079"
+      }
+    }
+  ]
+}

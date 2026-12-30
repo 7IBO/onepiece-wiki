@@ -9,18 +9,18 @@
       {
         "value_key": "devil-fruit.pamu-pamu-no-mi.name.common",
         "name_type": "common",
-        "since": "manga-chapter:723"
+        "since": "manga-chapter:740"
       },
       {
         "value_key": "devil-fruit.pamu-pamu-no-mi.name.literal-meaning",
         "name_type": "literal_meaning",
-        "since": "manga-chapter:723"
+        "since": "manga-chapter:740"
       }
     ],
     "classification": [
       {
         "value": "paramecia",
-        "since": "manga-chapter:723"
+        "since": "manga-chapter:740"
       }
     ]
   },

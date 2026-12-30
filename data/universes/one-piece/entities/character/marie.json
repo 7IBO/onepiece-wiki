@@ -1,0 +1,26 @@
+{
+  "id": "character:marie",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "marie",
+  "canonical_name_key": "character.marie.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.marie.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:499"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:499"
+      }
+    ],
+    "birthday": {
+      "value": "11-02"
+    }
+  },
+  "relations": []
+}

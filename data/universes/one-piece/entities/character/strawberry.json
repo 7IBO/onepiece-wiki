@@ -9,13 +9,13 @@
       {
         "value_key": "character.strawberry.name.common",
         "name_type": "common",
-        "since": "manga-chapter:428"
+        "since": "manga-chapter:440"
       }
     ],
     "status": [
       {
         "value": "alive",
-        "since": "manga-chapter:428"
+        "since": "manga-chapter:440"
       }
     ],
     "birthday": {
@@ -27,7 +27,7 @@
       "type": "member-of",
       "target": "organization:marines",
       "qualifiers": {
-        "since": "manga-chapter:428"
+        "since": "manga-chapter:440"
       }
     },
     {

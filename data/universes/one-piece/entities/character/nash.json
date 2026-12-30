@@ -1,0 +1,31 @@
+{
+  "id": "character:nash",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "nash",
+  "canonical_name_key": "character.nash.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.nash.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:1145"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:1145"
+      }
+    ]
+  },
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "crew:new-giant-warrior-pirates",
+      "qualifiers": {
+        "since": "manga-chapter:1145"
+      }
+    }
+  ]
+}

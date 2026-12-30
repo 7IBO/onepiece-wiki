@@ -1,0 +1,26 @@
+{
+  "id": "character:tsukimi",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "tsukimi",
+  "canonical_name_key": "character.tsukimi.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.tsukimi.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:450"
+      }
+    ],
+    "status": [
+      {
+        "value": "dead",
+        "since": "manga-chapter:450"
+      }
+    ],
+    "birthday": {
+      "value": "08-15"
+    }
+  },
+  "relations": []
+}

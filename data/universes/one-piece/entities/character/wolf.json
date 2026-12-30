@@ -1,0 +1,31 @@
+{
+  "id": "character:wolf",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "wolf",
+  "canonical_name_key": "character.wolf.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.wolf.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:1142"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:1142"
+      }
+    ]
+  },
+  "relations": [
+    {
+      "type": "resides-in",
+      "target": "location:elbaph",
+      "qualifiers": {
+        "since": "manga-chapter:1142"
+      }
+    }
+  ]
+}

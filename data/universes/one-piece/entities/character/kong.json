@@ -1,0 +1,50 @@
+{
+  "id": "character:kong",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "kong",
+  "canonical_name_key": "character.kong.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.kong.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:594"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:594"
+      }
+    ],
+    "birthday": {
+      "value": "05-09"
+    }
+  },
+  "relations": [
+    {
+      "type": "resides-in",
+      "target": "location:mary-geoise",
+      "qualifiers": {
+        "since": "manga-chapter:594"
+      }
+    },
+    {
+      "type": "member-of",
+      "target": "organization:marines",
+      "qualifiers": {
+        "since": "manga-chapter:594",
+        "until": "manga-chapter:594",
+        "loyalty_status": "former_member"
+      }
+    },
+    {
+      "type": "member-of",
+      "target": "organization:world-government",
+      "qualifiers": {
+        "since": "manga-chapter:594"
+      }
+    }
+  ]
+}

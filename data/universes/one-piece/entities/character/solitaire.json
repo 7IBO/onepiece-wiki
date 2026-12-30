@@ -1,0 +1,38 @@
+{
+  "id": "character:solitaire",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "solitaire",
+  "canonical_name_key": "character.solitaire.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.solitaire.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:935"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:935"
+      }
+    ]
+  },
+  "relations": [
+    {
+      "type": "ate-fruit",
+      "target": "devil-fruit:smile",
+      "qualifiers": {
+        "since": "manga-chapter:935"
+      }
+    },
+    {
+      "type": "member-of",
+      "target": "crew:beasts-pirates",
+      "qualifiers": {
+        "since": "manga-chapter:935"
+      }
+    }
+  ]
+}

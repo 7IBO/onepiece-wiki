@@ -1,0 +1,43 @@
+{
+  "id": "character:shimotsuki-ushimaru",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "shimotsuki-ushimaru",
+  "canonical_name_key": "character.shimotsuki-ushimaru.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.shimotsuki-ushimaru.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:953"
+      }
+    ],
+    "status": [
+      {
+        "value": "dead",
+        "since": "manga-chapter:953"
+      }
+    ],
+    "height": [
+      {
+        "value": 298,
+        "source": "databook-card:1404"
+      }
+    ],
+    "birthday": {
+      "value": "11-02"
+    },
+    "blood_type": {
+      "value": "XF"
+    }
+  },
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "organization:shimotsuki-family",
+      "qualifiers": {
+        "since": "manga-chapter:965"
+      }
+    }
+  ]
+}

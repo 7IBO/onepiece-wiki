@@ -9,24 +9,24 @@
       {
         "value_key": "devil-fruit.zou-zou-no-mi-model-mammoth.name.common",
         "name_type": "common",
-        "since": "manga-chapter:807"
+        "since": "manga-chapter:810"
       },
       {
         "value_key": "devil-fruit.zou-zou-no-mi-model-mammoth.name.literal-meaning",
         "name_type": "literal_meaning",
-        "since": "manga-chapter:807"
+        "since": "manga-chapter:810"
       }
     ],
     "classification": [
       {
         "value": "ancient_zoan",
-        "since": "manga-chapter:807"
+        "since": "manga-chapter:810"
       }
     ],
     "zoan_model": [
       {
         "value": "Mammoth",
-        "since": "manga-chapter:807"
+        "since": "manga-chapter:810"
       }
     ]
   },

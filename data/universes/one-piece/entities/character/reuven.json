@@ -1,0 +1,35 @@
+{
+  "id": "character:reuven",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "reuven",
+  "canonical_name_key": "character.reuven.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.reuven.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:1183"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:1183"
+      },
+      {
+        "value": "dead",
+        "since": "manga-chapter:1186"
+      }
+    ]
+  },
+  "relations": [
+    {
+      "type": "resides-in",
+      "target": "location:esperia-kingdom",
+      "qualifiers": {
+        "since": "manga-chapter:1183"
+      }
+    }
+  ]
+}

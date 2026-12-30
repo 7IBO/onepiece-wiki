@@ -55,7 +55,10 @@
   "relations": [
     {
       "type": "ate-fruit",
-      "target": "devil-fruit:bari-bari-no-mi"
+      "target": "devil-fruit:bari-bari-no-mi",
+      "qualifiers": {
+        "since": "manga-chapter:709"
+      }
     },
     {
       "type": "depicted-by",

@@ -1,0 +1,23 @@
+{
+  "id": "character:chuji",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "chuji",
+  "canonical_name_key": "character.chuji.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.chuji.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:1034"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:1034"
+      }
+    ]
+  },
+  "relations": []
+}

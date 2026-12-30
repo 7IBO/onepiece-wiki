@@ -1,0 +1,40 @@
+{
+  "id": "character:kadar",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "kadar",
+  "canonical_name_key": "character.kadar.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.kadar.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:622"
+      }
+    ],
+    "status": [
+      {
+        "value": "unknown"
+      }
+    ],
+    "birthday": {
+      "value": "07-29"
+    }
+  },
+  "relations": [
+    {
+      "type": "resides-in",
+      "target": "location:g-2",
+      "qualifiers": {
+        "since": "manga-chapter:622"
+      }
+    },
+    {
+      "type": "member-of",
+      "target": "organization:marines",
+      "qualifiers": {
+        "since": "manga-chapter:622"
+      }
+    }
+  ]
+}

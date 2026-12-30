@@ -1,0 +1,23 @@
+{
+  "id": "character:monjii",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "monjii",
+  "canonical_name_key": "character.monjii.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.monjii.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:808"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:808"
+      }
+    ]
+  },
+  "relations": []
+}

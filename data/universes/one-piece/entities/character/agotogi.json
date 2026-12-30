@@ -9,13 +9,13 @@
       {
         "value_key": "character.agotogi.name.common",
         "name_type": "common",
-        "since": "manga-chapter:163"
+        "since": "manga-chapter:226"
       }
     ],
     "status": [
       {
         "value": "alive",
-        "since": "manga-chapter:163"
+        "since": "manga-chapter:226"
       }
     ]
   },

@@ -1,0 +1,23 @@
+{
+  "id": "character:urashima",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "urashima",
+  "canonical_name_key": "character.urashima.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.urashima.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:913"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:913"
+      }
+    ]
+  },
+  "relations": []
+}

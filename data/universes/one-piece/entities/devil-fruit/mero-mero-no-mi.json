@@ -9,18 +9,18 @@
       {
         "value_key": "devil-fruit.mero-mero-no-mi.name.common",
         "name_type": "common",
-        "since": "manga-chapter:516"
+        "since": "manga-chapter:521"
       },
       {
         "value_key": "devil-fruit.mero-mero-no-mi.name.literal-meaning",
         "name_type": "literal_meaning",
-        "since": "manga-chapter:516"
+        "since": "manga-chapter:521"
       }
     ],
     "classification": [
       {
         "value": "paramecia",
-        "since": "manga-chapter:516"
+        "since": "manga-chapter:521"
       }
     ]
   },

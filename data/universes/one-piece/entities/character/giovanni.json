@@ -1,0 +1,49 @@
+{
+  "id": "character:giovanni",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "giovanni",
+  "canonical_name_key": "character.giovanni.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.giovanni.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:959"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:959"
+      }
+    ],
+    "age": [
+      {
+        "value": 30,
+        "source": "databook-card:0969"
+      }
+    ],
+    "height": [
+      {
+        "value": 226,
+        "source": "databook-card:0969"
+      }
+    ],
+    "birthday": {
+      "value": "07-20"
+    },
+    "blood_type": {
+      "value": "S"
+    }
+  },
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "organization:inuarashi-musketeer-squad",
+      "qualifiers": {
+        "since": "manga-chapter:959"
+      }
+    }
+  ]
+}

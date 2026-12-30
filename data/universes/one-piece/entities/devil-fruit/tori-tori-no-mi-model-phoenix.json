@@ -9,24 +9,24 @@
       {
         "value_key": "devil-fruit.tori-tori-no-mi-model-phoenix.name.common",
         "name_type": "common",
-        "since": "manga-chapter:553"
+        "since": "manga-chapter:1024"
       },
       {
         "value_key": "devil-fruit.tori-tori-no-mi-model-phoenix.name.literal-meaning",
         "name_type": "literal_meaning",
-        "since": "manga-chapter:553"
+        "since": "manga-chapter:1024"
       }
     ],
     "classification": [
       {
         "value": "mythical_zoan",
-        "since": "manga-chapter:553"
+        "since": "manga-chapter:1024"
       }
     ],
     "zoan_model": [
       {
         "value": "Phoenix",
-        "since": "manga-chapter:553"
+        "since": "manga-chapter:1024"
       }
     ]
   },
