@@ -66,10 +66,6 @@
     },
     {
       "type": "features",
-      "target": "character:risky-brothers"
-    },
-    {
-      "type": "features",
       "target": "character:oars",
       "qualifiers": {
         "appearance_type": "flashback"

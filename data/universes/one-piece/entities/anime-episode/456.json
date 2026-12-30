@@ -83,10 +83,6 @@
     },
     {
       "type": "features",
-      "target": "character:perona"
-    },
-    {
-      "type": "features",
       "target": "character:sentomaru",
       "qualifiers": {
         "appearance_type": "flashback"

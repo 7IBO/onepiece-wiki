@@ -78,10 +78,6 @@
     },
     {
       "type": "features",
-      "target": "character:risky-brothers"
-    },
-    {
-      "type": "features",
       "target": "character:laboon",
       "qualifiers": {
         "appearance_type": "flashback"

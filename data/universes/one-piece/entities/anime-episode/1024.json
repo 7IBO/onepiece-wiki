@@ -102,13 +102,6 @@
     },
     {
       "type": "features",
-      "target": "character:kouzuki-hiyori",
-      "qualifiers": {
-        "appearance_type": "flashback"
-      }
-    },
-    {
-      "type": "features",
       "target": "character:kouzuki-toki",
       "qualifiers": {
         "appearance_type": "flashback"

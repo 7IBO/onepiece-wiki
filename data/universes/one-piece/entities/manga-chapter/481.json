@@ -89,10 +89,6 @@
     },
     {
       "type": "features",
-      "target": "character:risky-brothers"
-    },
-    {
-      "type": "features",
       "target": "character:oars"
     },
     {
@@ -129,7 +125,7 @@
     },
     {
       "type": "features",
-      "target": "character:cerberus"
+      "target": "character:risky-brothers"
     }
   ],
   "slug_history": [

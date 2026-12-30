@@ -171,10 +171,6 @@
     },
     {
       "type": "features",
-      "target": "character:tonoyasu"
-    },
-    {
-      "type": "features",
       "target": "character:sarahebi",
       "qualifiers": {
         "appearance_type": "flashback"

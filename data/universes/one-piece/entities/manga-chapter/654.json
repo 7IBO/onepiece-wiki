@@ -76,13 +76,6 @@
     },
     {
       "type": "features",
-      "target": "character:risky-brothers",
-      "qualifiers": {
-        "appearance_type": "cover_story"
-      }
-    },
-    {
-      "type": "features",
       "target": "character:mozu-and-kiwi",
       "qualifiers": {
         "appearance_type": "cover_story"

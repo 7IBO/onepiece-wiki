@@ -63,10 +63,6 @@
     {
       "type": "features",
       "target": "character:gecko-moria"
-    },
-    {
-      "type": "features",
-      "target": "character:risky-brothers"
     }
   ],
   "slug_history": [

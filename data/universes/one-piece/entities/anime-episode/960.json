@@ -110,13 +110,6 @@
     },
     {
       "type": "features",
-      "target": "character:tenguyama-hitetsu",
-      "qualifiers": {
-        "appearance_type": "flashback"
-      }
-    },
-    {
-      "type": "features",
       "target": "character:mountain-god",
       "qualifiers": {
         "appearance_type": "flashback"

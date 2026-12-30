@@ -68,13 +68,6 @@
     },
     {
       "type": "features",
-      "target": "character:perona",
-      "qualifiers": {
-        "appearance_type": "cover_story"
-      }
-    },
-    {
-      "type": "features",
       "target": "character:smoker"
     },
     {

@@ -100,10 +100,6 @@
     },
     {
       "type": "features",
-      "target": "character:cerberus"
-    },
-    {
-      "type": "features",
       "target": "character:enel",
       "qualifiers": {
         "appearance_type": "cover_story"

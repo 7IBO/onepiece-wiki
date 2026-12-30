@@ -105,10 +105,6 @@
     },
     {
       "type": "features",
-      "target": "character:scopper-gaban"
-    },
-    {
-      "type": "features",
       "target": "character:iceburg",
       "qualifiers": {
         "appearance_type": "flashback"

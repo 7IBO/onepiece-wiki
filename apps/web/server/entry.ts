@@ -327,8 +327,8 @@ export function isEntityIdVisible(id: string, cursor: ProgressCursor): boolean {
  * How far, in chapters, a debut on one axis may sit from the other's:
  * the anime reorders what it adapts, so a true pair can be twenty
  * chapters apart. Past that the two are not the same moment: the links
- * of the other axis miss their start (Clover: ch. 391, but linked to no
- * episode before 1119), or the page opens at a name given long after
+ * of the other axis miss their start (Anjo: ch. 1, but linked to no
+ * episode before 400), or the page opens at a name given long after
  * the first drawing (A.O.: ep. 460, named by a book closed at ch. 594).
  */
 const DEBUT_DRIFT = 20;

@@ -24,12 +24,12 @@ describe.skipIf(!existsSync(resolveDbPath()))('the bar of a page drawn at both d
   });
 
   test('a page with one debut is drawn at it alone', async () => {
-    const asashichi = await loadFiche('characters', 'asashichi', nobody, null);
-    expect(asashichi?.drawnBoth).toBeNull();
-    const sight = asashichi?.drawnAt;
+    const anjo = await loadFiche('characters', 'anjo', nobody, null);
+    expect(anjo?.drawnBoth).toBeNull();
+    const sight = anjo?.drawnAt;
     expect(sight !== null && sight !== 'undated' ? [sight?.axis, sight?.n] : null).toEqual([
       'manga',
-      1024,
+      1,
     ]);
   });
 });

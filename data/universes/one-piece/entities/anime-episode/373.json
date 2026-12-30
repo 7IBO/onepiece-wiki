@@ -74,14 +74,6 @@
     },
     {
       "type": "features",
-      "target": "character:risky-brothers"
-    },
-    {
-      "type": "features",
-      "target": "character:cerberus"
-    },
-    {
-      "type": "features",
       "target": "character:cindry"
     },
     {
@@ -111,6 +103,10 @@
     {
       "type": "features",
       "target": "character:inuppe"
+    },
+    {
+      "type": "features",
+      "target": "character:risky-brothers"
     }
   ],
   "slug_history": [

@@ -170,13 +170,6 @@
     },
     {
       "type": "features",
-      "target": "character:kaidou",
-      "qualifiers": {
-        "appearance_type": "cover_story"
-      }
-    },
-    {
-      "type": "features",
       "target": "character:akainu",
       "qualifiers": {
         "appearance_type": "cover_story"

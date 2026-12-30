@@ -19,11 +19,16 @@ this file is the current status + the open threads.
 
 ## 2026-12-30 : qui apparaît dans chaque chapitre
 
-- Les apparitions n'étaient comptées que pour 350 personnages. Elles le sont
+- Les apparitions n'étaient comptées que pour 381 personnages. Elles le sont
   pour près de 1 000, sur les chapitres et les épisodes de la copie officielle :
-  Law 207 chapitres, Vivi 143, Crocodile 94, Garp 78.
-- Un personnage listé masqué, en silhouette ou sous un autre nom que le
-  lecteur ne relie pas encore à lui n'est pas compté : Blueno masqué, Kamazo.
+  Law 207 chapitres, Vivi 143, Crocodile 93, Garp 77.
+- N'est pas compté un personnage listé masqué, en silhouette, ou sous une
+  identité que le chapitre cache encore : Kamazo, Sukiyaki avant le 1053,
+  Komurasaki avant le 938, la silhouette du 1138. Blueno masqué ne reste
+  compté qu'au 325, comme avant.
+- Deux homonymes de la copie sont écartés : le chien Cerberus de Thriller
+  Bark (la fiche est l'épée) et les frères Risky pirates (la fiche est les
+  écureuils zombies).
 - Les chapitres 1193 à 1202 n'ont pas de liste dans la copie : ils gardent
   ce qu'ils avaient.
 - 69 capitaines portent leur rôle, dont 24 liens d'équipage qui manquaient.

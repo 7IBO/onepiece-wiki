@@ -903,9 +903,11 @@ describe.skipIf(!hasArtifact)('where a page is drawn for a reader with no positi
 
   test('an episode is no debut when the adaptation puts it far past the first chapter', async () => {
     const { firstSightOf } = await import('../views.ts');
-    // The ninja Asashichi is drawn in episode 924, and named by a book closed at ch. 1024.
-    const sight = await firstSightOf('characters', 'asashichi');
-    expect(sight).toEqual({ axis: 'manga', n: 1024, besides: null });
+    // Anjo is drawn in chapter 1 and first linked to episode 400; the ninja
+    // Asashichi is drawn in episode 924 and named by a book closed at 1024.
+    for (const [slug, n] of [['anjo', 1], ['asashichi', 1024]] as const) {
+      expect(await firstSightOf('characters', slug)).toEqual({ axis: 'manga', n, besides: null });
+    }
     const late = await entity('characters', 'asashichi', 'en', cursor(1100, 1150));
     expect(late.firstBesides).toBeNull();
     const aggie = await entity('characters', 'aggie-68', 'en', cursor(1100, 1150));

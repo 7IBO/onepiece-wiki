@@ -43,10 +43,6 @@
     {
       "type": "features",
       "target": "character:queen"
-    },
-    {
-      "type": "features",
-      "target": "character:kouzuki-hiyori"
     }
   ],
   "slug_history": [

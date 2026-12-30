@@ -75,10 +75,6 @@
     },
     {
       "type": "features",
-      "target": "character:cerberus"
-    },
-    {
-      "type": "features",
       "target": "character:hildon"
     },
     {
