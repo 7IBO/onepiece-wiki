@@ -28,6 +28,13 @@
       "target": "volume:13"
     },
     {
+      "type": "has-cover-story",
+      "target": "arc:diary-of-koby-meppo",
+      "qualifiers": {
+        "installment_number": 24
+      }
+    },
+    {
       "type": "adapted-by",
       "target": "anime-episode:68"
     },

@@ -28,6 +28,13 @@
       "target": "volume:63"
     },
     {
+      "type": "has-cover-story",
+      "target": "arc:from-the-decks-of-the-world",
+      "qualifiers": {
+        "installment_number": 7
+      }
+    },
+    {
       "type": "adapted-by",
       "target": "anime-episode:539"
     },

@@ -28,6 +28,13 @@
       "target": "volume:28"
     },
     {
+      "type": "has-cover-story",
+      "target": "arc:wapol-s-omnivorous-hurrah",
+      "qualifiers": {
+        "installment_number": 19
+      }
+    },
+    {
       "type": "adapted-by",
       "target": "anime-episode:778"
     },

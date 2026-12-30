@@ -1,0 +1,20 @@
+{
+  "id": "arc:gang-bege-s-oh-my-family",
+  "type": "arc",
+  "schema_version": 1,
+  "slug": "gang-bege-s-oh-my-family",
+  "canonical_name_key": "arc.gang-bege-s-oh-my-family.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "arc.gang-bege-s-oh-my-family.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:948"
+      }
+    ],
+    "arc_subtype": {
+      "value": "cover_story"
+    }
+  },
+  "relations": []
+}

@@ -1,0 +1,20 @@
+{
+  "id": "arc:oni-child-yamato-s-golden-harvest-surrogate-pilgrimage",
+  "type": "arc",
+  "schema_version": 1,
+  "slug": "oni-child-yamato-s-golden-harvest-surrogate-pilgrimage",
+  "canonical_name_key": "arc.oni-child-yamato-s-golden-harvest-surrogate-pilgrimage.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "arc.oni-child-yamato-s-golden-harvest-surrogate-pilgrimage.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:1109"
+      }
+    ],
+    "arc_subtype": {
+      "value": "cover_story"
+    }
+  },
+  "relations": []
+}

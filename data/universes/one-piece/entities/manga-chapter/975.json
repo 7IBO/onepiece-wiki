@@ -28,6 +28,13 @@
       "target": "volume:97"
     },
     {
+      "type": "has-cover-story",
+      "target": "arc:gang-bege-s-oh-my-family",
+      "qualifiers": {
+        "installment_number": 23
+      }
+    },
+    {
       "type": "adapted-by",
       "target": "anime-episode:978"
     },

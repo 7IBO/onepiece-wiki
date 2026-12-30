@@ -1,0 +1,20 @@
+{
+  "id": "arc:hatchan-s-sea-floor-stroll",
+  "type": "arc",
+  "schema_version": 1,
+  "slug": "hatchan-s-sea-floor-stroll",
+  "canonical_name_key": "arc.hatchan-s-sea-floor-stroll.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "arc.hatchan-s-sea-floor-stroll.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:182"
+      }
+    ],
+    "arc_subtype": {
+      "value": "cover_story"
+    }
+  },
+  "relations": []
+}

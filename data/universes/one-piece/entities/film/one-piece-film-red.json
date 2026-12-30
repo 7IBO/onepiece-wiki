@@ -1,0 +1,28 @@
+{
+  "id": "film:one-piece-film-red",
+  "type": "film",
+  "schema_version": 1,
+  "slug": "one-piece-film-red",
+  "properties": {
+    "title_key": {
+      "value_key": "film.one-piece-film-red.title"
+    },
+    "film_number": {
+      "value": 15
+    },
+    "released_at": {
+      "value": "2022-08-06",
+      "territory": "jp"
+    },
+    "runtime_minutes": {
+      "value": 115
+    },
+    "canon_scope": {
+      "value": "film_non_canon"
+    },
+    "oda_supervised": {
+      "value": true
+    }
+  },
+  "relations": []
+}

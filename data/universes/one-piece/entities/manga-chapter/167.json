@@ -28,6 +28,13 @@
       "target": "volume:19"
     },
     {
+      "type": "has-cover-story",
+      "target": "arc:jango-s-dance-paradise",
+      "qualifiers": {
+        "installment_number": 32
+      }
+    },
+    {
       "type": "adapted-by",
       "target": "anime-episode:105"
     },

@@ -15,8 +15,8 @@ Every source declares a `canon_scope` from the enum in
 | `manga`          | Manga, Oda's hand. The hardest canon.                            |
 | `anime`          | Anime adapting the manga; canon within its medium                |
 | `anime_filler`   | Filler episodes; non-canon                                       |
-| `film_canon`     | Films supervised by Oda (e.g. Strong World, Z, Stampede credits) |
-| `film_non_canon` | Standalone films with no enforced canon link                     |
+| `film_canon`     | A film whose story belongs to the manga's; none so far (ADR-158) |
+| `film_non_canon` | Every other film, supervised by Oda or not                       |
 | `sbs`            | Question corners in volumes; canon for facts but non-narrative   |
 | `databook`       | Vivre Card, One Piece Magazine, official guides                  |
 | `live_action`    | Netflix adaptation and follow-ups; alternate canon               |
@@ -113,8 +113,9 @@ semi-canon). The former hand-set `canonicity` property and `canonicity-tiers`
 vocabulary were removed: a manual tier duplicated (and could drift from) the
 scope it summarizes.
 
-Example: Shiki (the Lion) is a `film_canon` character. His entity has
-`primary_canon_scope: film_canon`. He won't appear in manga-only mode.
+Example: Gasparde exists only in the film Dead End Adventure. His scope is
+`film_non_canon`, so he won't appear in manga-only mode. Shiki leads a film too,
+but the manga names him: his scope is `manga`.
 
 ## Live-action
 

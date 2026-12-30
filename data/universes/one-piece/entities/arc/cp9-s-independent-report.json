@@ -1,0 +1,20 @@
+{
+  "id": "arc:cp9-s-independent-report",
+  "type": "arc",
+  "schema_version": 1,
+  "slug": "cp9-s-independent-report",
+  "canonical_name_key": "arc.cp9-s-independent-report.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "arc.cp9-s-independent-report.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:491"
+      }
+    ],
+    "arc_subtype": {
+      "value": "cover_story"
+    }
+  },
+  "relations": []
+}

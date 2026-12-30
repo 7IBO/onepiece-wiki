@@ -1,0 +1,20 @@
+{
+  "id": "arc:germa-66-s-ahh-an-emotionless-excursion",
+  "type": "arc",
+  "schema_version": 1,
+  "slug": "germa-66-s-ahh-an-emotionless-excursion",
+  "canonical_name_key": "arc.germa-66-s-ahh-an-emotionless-excursion.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "arc.germa-66-s-ahh-an-emotionless-excursion.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:1035"
+      }
+    ],
+    "arc_subtype": {
+      "value": "cover_story"
+    }
+  },
+  "relations": []
+}

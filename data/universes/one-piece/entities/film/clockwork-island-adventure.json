@@ -1,0 +1,28 @@
+{
+  "id": "film:clockwork-island-adventure",
+  "type": "film",
+  "schema_version": 1,
+  "slug": "clockwork-island-adventure",
+  "properties": {
+    "title_key": {
+      "value_key": "film.clockwork-island-adventure.title"
+    },
+    "film_number": {
+      "value": 2
+    },
+    "released_at": {
+      "value": "2001-03-03",
+      "territory": "jp"
+    },
+    "runtime_minutes": {
+      "value": 55
+    },
+    "canon_scope": {
+      "value": "film_non_canon"
+    },
+    "oda_supervised": {
+      "value": false
+    }
+  },
+  "relations": []
+}

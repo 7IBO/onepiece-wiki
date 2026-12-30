@@ -28,6 +28,13 @@
       "target": "volume:102"
     },
     {
+      "type": "has-cover-story",
+      "target": "arc:germa-66-s-ahh-an-emotionless-excursion",
+      "qualifiers": {
+        "installment_number": 1
+      }
+    },
+    {
       "type": "adapted-by",
       "target": "anime-episode:1061"
     },

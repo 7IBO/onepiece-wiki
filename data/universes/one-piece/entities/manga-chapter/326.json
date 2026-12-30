@@ -28,6 +28,13 @@
       "target": "volume:34"
     },
     {
+      "type": "has-cover-story",
+      "target": "arc:gedatsu-s-accidental-blue-sea-life",
+      "qualifiers": {
+        "installment_number": 12
+      }
+    },
+    {
       "type": "adapted-by",
       "target": "anime-episode:231"
     },

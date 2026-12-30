@@ -1,0 +1,20 @@
+{
+  "id": "arc:solo-journey-of-jinbe-knight-of-the-sea",
+  "type": "arc",
+  "schema_version": 1,
+  "slug": "solo-journey-of-jinbe-knight-of-the-sea",
+  "canonical_name_key": "arc.solo-journey-of-jinbe-knight-of-the-sea.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "arc.solo-journey-of-jinbe-knight-of-the-sea.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:751"
+      }
+    ],
+    "arc_subtype": {
+      "value": "cover_story"
+    }
+  },
+  "relations": []
+}

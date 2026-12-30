@@ -15,7 +15,19 @@ this file is the current status + the open threads.
 > consciemment, pas à les interdire. Casser + migrer le corpus d'un
 > coup est le mode normal.
 
-**Last updated**: 2026-12-30 (techniques)
+**Last updated**: 2026-12-30 (films et mini-aventures)
+
+## 2026-12-30 : mini-aventures de couverture et films
+
+- Les 20 mini-aventures des couvertures ont leur page, un arc de sous-type
+  `cover_story` daté de son premier chapitre, et 665 chapitres disent laquelle
+  ils portent et son numéro. Un épisode à part (l'équipage de Richie, un
+  « hors-numéro ») n'a pas de numéro.
+- Les 15 films sortis ont leur page : titre, date, durée, numéro, canon. Les deux
+  annoncés (2027, 2029) attendent leur sortie. Aucun personnage n'y est encore
+  relié : un tel lien ouvrirait trop tôt la page de ceux qu'un film invente.
+- Une page de film ne se montre qu'à un lecteur à jour ou sans position, comme
+  toute page que rien ne date (ADR-143). À revoir avec la refonte des pages.
 
 ## 2026-12-30 : techniques
 

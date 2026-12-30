@@ -1,0 +1,20 @@
+{
+  "id": "arc:ace-s-great-blackbeard-search",
+  "type": "arc",
+  "schema_version": 1,
+  "slug": "ace-s-great-blackbeard-search",
+  "canonical_name_key": "arc.ace-s-great-blackbeard-search.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "arc.ace-s-great-blackbeard-search.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:272"
+      }
+    ],
+    "arc_subtype": {
+      "value": "cover_story"
+    }
+  },
+  "relations": []
+}

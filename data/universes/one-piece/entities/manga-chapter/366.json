@@ -28,6 +28,10 @@
       "target": "volume:38"
     },
     {
+      "type": "has-cover-story",
+      "target": "arc:miss-goldenweek-s-operation-meet-baroque-works"
+    },
+    {
       "type": "adapted-by",
       "target": "anime-episode:256"
     },

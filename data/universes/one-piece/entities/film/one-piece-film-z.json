@@ -1,0 +1,28 @@
+{
+  "id": "film:one-piece-film-z",
+  "type": "film",
+  "schema_version": 1,
+  "slug": "one-piece-film-z",
+  "properties": {
+    "title_key": {
+      "value_key": "film.one-piece-film-z.title"
+    },
+    "film_number": {
+      "value": 12
+    },
+    "released_at": {
+      "value": "2012-12-15",
+      "territory": "jp"
+    },
+    "runtime_minutes": {
+      "value": 107
+    },
+    "canon_scope": {
+      "value": "film_non_canon"
+    },
+    "oda_supervised": {
+      "value": true
+    }
+  },
+  "relations": []
+}

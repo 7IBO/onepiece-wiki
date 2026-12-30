@@ -1,0 +1,20 @@
+{
+  "id": "arc:from-the-decks-of-the-world",
+  "type": "arc",
+  "schema_version": 1,
+  "slug": "from-the-decks-of-the-world",
+  "canonical_name_key": "arc.from-the-decks-of-the-world.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "arc.from-the-decks-of-the-world.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:613"
+      }
+    ],
+    "arc_subtype": {
+      "value": "cover_story"
+    }
+  },
+  "relations": []
+}

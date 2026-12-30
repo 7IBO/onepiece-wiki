@@ -28,6 +28,13 @@
       "target": "volume:90"
     },
     {
+      "type": "has-cover-story",
+      "target": "arc:stories-of-the-self-proclaimed-straw-hat-grand-fleet",
+      "qualifiers": {
+        "installment_number": 40
+      }
+    },
+    {
       "type": "adapted-by",
       "target": "anime-episode:891"
     },

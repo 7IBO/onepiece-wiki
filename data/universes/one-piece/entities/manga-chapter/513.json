@@ -28,6 +28,13 @@
       "target": "volume:53"
     },
     {
+      "type": "has-cover-story",
+      "target": "arc:cp9-s-independent-report",
+      "qualifiers": {
+        "installment_number": 21
+      }
+    },
+    {
       "type": "adapted-by",
       "target": "anime-episode:405"
     },

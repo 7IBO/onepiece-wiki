@@ -1,0 +1,20 @@
+{
+  "id": "arc:buggy-s-crew-adventure-chronicles",
+  "type": "arc",
+  "schema_version": 1,
+  "slug": "buggy-s-crew-adventure-chronicles",
+  "canonical_name_key": "arc.buggy-s-crew-adventure-chronicles.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "arc.buggy-s-crew-adventure-chronicles.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:35"
+      }
+    ],
+    "arc_subtype": {
+      "value": "cover_story"
+    }
+  },
+  "relations": []
+}

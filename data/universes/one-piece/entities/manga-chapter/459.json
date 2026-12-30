@@ -28,6 +28,13 @@
       "target": "volume:47"
     },
     {
+      "type": "has-cover-story",
+      "target": "arc:enel-s-great-space-operations",
+      "qualifiers": {
+        "installment_number": 25
+      }
+    },
+    {
       "type": "adapted-by",
       "target": "anime-episode:353"
     },

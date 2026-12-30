@@ -1,0 +1,20 @@
+{
+  "id": "arc:wapol-s-omnivorous-hurrah",
+  "type": "arc",
+  "schema_version": 1,
+  "slug": "wapol-s-omnivorous-hurrah",
+  "canonical_name_key": "arc.wapol-s-omnivorous-hurrah.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "arc.wapol-s-omnivorous-hurrah.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:236"
+      }
+    ],
+    "arc_subtype": {
+      "value": "cover_story"
+    }
+  },
+  "relations": []
+}
