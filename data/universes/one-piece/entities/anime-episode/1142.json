@@ -113,6 +113,14 @@
     {
       "type": "features",
       "target": "character:vegapunk"
+    },
+    {
+      "type": "features",
+      "target": "character:urban"
+    },
+    {
+      "type": "features",
+      "target": "character:hound"
     }
   ],
   "slug_history": [

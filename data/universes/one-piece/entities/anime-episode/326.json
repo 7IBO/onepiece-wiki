@@ -71,6 +71,13 @@
     {
       "type": "features",
       "target": "character:roronoa-zoro"
+    },
+    {
+      "type": "features",
+      "target": "character:pandaman",
+      "qualifiers": {
+        "appearance_type": "wanted_poster"
+      }
     }
   ],
   "slug_history": [

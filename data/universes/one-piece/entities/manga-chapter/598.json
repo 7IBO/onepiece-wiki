@@ -144,6 +144,18 @@
     {
       "type": "features",
       "target": "character:momonga"
+    },
+    {
+      "type": "features",
+      "target": "character:manjaro"
+    },
+    {
+      "type": "features",
+      "target": "character:mounblutain"
+    },
+    {
+      "type": "features",
+      "target": "character:turco"
     }
   ],
   "slug_history": [

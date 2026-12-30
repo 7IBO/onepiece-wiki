@@ -155,6 +155,22 @@
     {
       "type": "features",
       "target": "character:mcguy"
+    },
+    {
+      "type": "features",
+      "target": "character:haruta"
+    },
+    {
+      "type": "features",
+      "target": "character:fossa"
+    },
+    {
+      "type": "features",
+      "target": "character:kingdew"
+    },
+    {
+      "type": "features",
+      "target": "character:rakuyo"
     }
   ],
   "slug_history": [

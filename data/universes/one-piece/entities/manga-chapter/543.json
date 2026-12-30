@@ -127,6 +127,18 @@
       "qualifiers": {
         "appearance_type": "flashback"
       }
+    },
+    {
+      "type": "features",
+      "target": "character:minokoala"
+    },
+    {
+      "type": "features",
+      "target": "character:minorhinoceros"
+    },
+    {
+      "type": "features",
+      "target": "character:minozebra"
     }
   ],
   "slug_history": [

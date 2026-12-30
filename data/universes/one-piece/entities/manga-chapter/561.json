@@ -114,6 +114,10 @@
     {
       "type": "features",
       "target": "character:mr-3"
+    },
+    {
+      "type": "features",
+      "target": "character:palms"
     }
   ],
   "slug_history": [

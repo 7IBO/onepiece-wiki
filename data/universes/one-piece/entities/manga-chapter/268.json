@@ -78,6 +78,10 @@
     {
       "type": "features",
       "target": "character:nola"
+    },
+    {
+      "type": "features",
+      "target": "character:holy"
     }
   ],
   "slug_history": [

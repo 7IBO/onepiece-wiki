@@ -132,6 +132,10 @@
     {
       "type": "features",
       "target": "character:pappag"
+    },
+    {
+      "type": "features",
+      "target": "character:totts"
     }
   ],
   "slug_history": [

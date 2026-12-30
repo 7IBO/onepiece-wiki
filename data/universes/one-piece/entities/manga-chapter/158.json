@@ -92,6 +92,10 @@
     {
       "type": "features",
       "target": "character:karoo"
+    },
+    {
+      "type": "features",
+      "target": "character:mashikaku"
     }
   ],
   "slug_history": [

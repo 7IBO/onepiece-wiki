@@ -178,6 +178,39 @@
       "qualifiers": {
         "appearance_type": "cover_story"
       }
+    },
+    {
+      "type": "features",
+      "target": "character:nozdon",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:sunbell",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:doringo",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:kazekage"
+    },
+    {
+      "type": "features",
+      "target": "character:himuro"
+    },
+    {
+      "type": "features",
+      "target": "character:gangaru"
     }
   ],
   "slug_history": [

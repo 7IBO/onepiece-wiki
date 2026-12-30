@@ -178,6 +178,27 @@
     {
       "type": "features",
       "target": "character:emet"
+    },
+    {
+      "type": "features",
+      "target": "character:limejuice",
+      "qualifiers": {
+        "appearance_type": "cover_story"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:monster",
+      "qualifiers": {
+        "appearance_type": "cover_story"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:gab",
+      "qualifiers": {
+        "appearance_type": "cover_story"
+      }
     }
   ],
   "slug_history": [

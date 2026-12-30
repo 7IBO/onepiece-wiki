@@ -151,6 +151,14 @@
     {
       "type": "features",
       "target": "character:tamagon"
+    },
+    {
+      "type": "features",
+      "target": "character:kop"
+    },
+    {
+      "type": "features",
+      "target": "character:schollzo"
     }
   ],
   "slug_history": [

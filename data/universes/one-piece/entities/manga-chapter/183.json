@@ -94,6 +94,10 @@
     {
       "type": "features",
       "target": "character:karoo"
+    },
+    {
+      "type": "features",
+      "target": "character:ivan-x"
     }
   ],
   "slug_history": [

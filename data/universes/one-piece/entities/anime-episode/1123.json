@@ -280,6 +280,18 @@
     {
       "type": "features",
       "target": "character:shepherd-ju-peter"
+    },
+    {
+      "type": "features",
+      "target": "character:urban"
+    },
+    {
+      "type": "features",
+      "target": "character:hound"
+    },
+    {
+      "type": "features",
+      "target": "character:pandaman"
     }
   ],
   "slug_history": [

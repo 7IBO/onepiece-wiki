@@ -294,6 +294,27 @@
     {
       "type": "features",
       "target": "character:bartholomew-kuma"
+    },
+    {
+      "type": "features",
+      "target": "character:uni",
+      "qualifiers": {
+        "appearance_type": "photograph"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:ikkaku",
+      "qualifiers": {
+        "appearance_type": "photograph"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:clione",
+      "qualifiers": {
+        "appearance_type": "photograph"
+      }
     }
   ],
   "slug_history": [

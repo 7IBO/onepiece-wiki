@@ -157,6 +157,14 @@
     {
       "type": "features",
       "target": "character:shishilian"
+    },
+    {
+      "type": "features",
+      "target": "character:gama-pyonnosuke"
+    },
+    {
+      "type": "features",
+      "target": "character:tsugaru-umi"
     }
   ],
   "slug_history": [

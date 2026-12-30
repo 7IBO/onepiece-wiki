@@ -141,6 +141,22 @@
     {
       "type": "features",
       "target": "character:mr-3"
+    },
+    {
+      "type": "features",
+      "target": "character:palms"
+    },
+    {
+      "type": "features",
+      "target": "character:rakuyo"
+    },
+    {
+      "type": "features",
+      "target": "character:haruta"
+    },
+    {
+      "type": "features",
+      "target": "character:fossa"
     }
   ],
   "slug_history": [

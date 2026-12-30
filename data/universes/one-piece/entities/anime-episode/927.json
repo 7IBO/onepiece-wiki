@@ -167,6 +167,10 @@
     {
       "type": "features",
       "target": "character:raijin"
+    },
+    {
+      "type": "features",
+      "target": "character:kazekage"
     }
   ],
   "slug_history": [

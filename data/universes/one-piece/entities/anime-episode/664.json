@@ -195,6 +195,10 @@
     {
       "type": "features",
       "target": "character:suleiman"
+    },
+    {
+      "type": "features",
+      "target": "character:nubon"
     }
   ],
   "slug_history": [

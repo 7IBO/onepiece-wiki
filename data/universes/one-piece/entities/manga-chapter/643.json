@@ -138,6 +138,13 @@
     {
       "type": "features",
       "target": "character:octopako"
+    },
+    {
+      "type": "features",
+      "target": "character:utan-divers",
+      "qualifiers": {
+        "appearance_type": "cover_story"
+      }
     }
   ],
   "slug_history": [

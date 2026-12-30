@@ -194,6 +194,30 @@
     {
       "type": "features",
       "target": "character:boa-hancock"
+    },
+    {
+      "type": "features",
+      "target": "character:palms"
+    },
+    {
+      "type": "features",
+      "target": "character:epoida"
+    },
+    {
+      "type": "features",
+      "target": "character:rakuyo"
+    },
+    {
+      "type": "features",
+      "target": "character:kingdew"
+    },
+    {
+      "type": "features",
+      "target": "character:haruta"
+    },
+    {
+      "type": "features",
+      "target": "character:fossa"
     }
   ],
   "slug_history": [

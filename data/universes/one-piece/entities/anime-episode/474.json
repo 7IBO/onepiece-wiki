@@ -155,6 +155,14 @@
     {
       "type": "features",
       "target": "character:squard"
+    },
+    {
+      "type": "features",
+      "target": "character:heat"
+    },
+    {
+      "type": "features",
+      "target": "character:rakuyo"
     }
   ],
   "slug_history": [

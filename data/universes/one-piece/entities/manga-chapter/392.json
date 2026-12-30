@@ -68,6 +68,34 @@
     {
       "type": "features",
       "target": "character:jaguar-d-saul"
+    },
+    {
+      "type": "features",
+      "target": "character:laskey"
+    },
+    {
+      "type": "features",
+      "target": "character:tsumonsieur-kamaya"
+    },
+    {
+      "type": "features",
+      "target": "character:gram"
+    },
+    {
+      "type": "features",
+      "target": "character:hocha"
+    },
+    {
+      "type": "features",
+      "target": "character:rint"
+    },
+    {
+      "type": "features",
+      "target": "character:zadie"
+    },
+    {
+      "type": "features",
+      "target": "character:roche"
     }
   ],
   "slug_history": [

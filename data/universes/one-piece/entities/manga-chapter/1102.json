@@ -155,6 +155,10 @@
       "qualifiers": {
         "appearance_type": "flashback"
       }
+    },
+    {
+      "type": "features",
+      "target": "character:totts"
     }
   ],
   "slug_history": [

@@ -216,6 +216,18 @@
     {
       "type": "features",
       "target": "character:hakugan"
+    },
+    {
+      "type": "features",
+      "target": "character:ukon"
+    },
+    {
+      "type": "features",
+      "target": "character:ikkaku"
+    },
+    {
+      "type": "features",
+      "target": "character:uni"
     }
   ],
   "slug_history": [

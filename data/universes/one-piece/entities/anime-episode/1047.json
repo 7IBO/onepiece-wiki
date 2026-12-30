@@ -264,6 +264,22 @@
     {
       "type": "features",
       "target": "character:shinobu"
+    },
+    {
+      "type": "features",
+      "target": "character:heat"
+    },
+    {
+      "type": "features",
+      "target": "character:uni"
+    },
+    {
+      "type": "features",
+      "target": "character:ikkaku"
+    },
+    {
+      "type": "features",
+      "target": "character:clione"
     }
   ],
   "slug_history": [

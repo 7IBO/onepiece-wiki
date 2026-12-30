@@ -105,6 +105,14 @@
     {
       "type": "features",
       "target": "character:jeet"
+    },
+    {
+      "type": "features",
+      "target": "character:totts"
+    },
+    {
+      "type": "features",
+      "target": "character:shanba"
     }
   ],
   "slug_history": [

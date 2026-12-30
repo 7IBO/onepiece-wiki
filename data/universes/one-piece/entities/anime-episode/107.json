@@ -108,6 +108,10 @@
     {
       "type": "features",
       "target": "character:farafra"
+    },
+    {
+      "type": "features",
+      "target": "character:kebi"
     }
   ],
   "slug_history": [

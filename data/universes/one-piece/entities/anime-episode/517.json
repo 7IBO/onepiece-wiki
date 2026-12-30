@@ -111,6 +111,26 @@
     {
       "type": "features",
       "target": "character:coribou"
+    },
+    {
+      "type": "features",
+      "target": "character:nerine"
+    },
+    {
+      "type": "features",
+      "target": "character:ran"
+    },
+    {
+      "type": "features",
+      "target": "character:turco"
+    },
+    {
+      "type": "features",
+      "target": "character:mounblutain"
+    },
+    {
+      "type": "features",
+      "target": "character:pandaman"
     }
   ],
   "slug_history": [

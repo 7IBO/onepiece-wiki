@@ -114,6 +114,10 @@
     {
       "type": "features",
       "target": "character:noland"
+    },
+    {
+      "type": "features",
+      "target": "character:holy"
     }
   ],
   "slug_history": [

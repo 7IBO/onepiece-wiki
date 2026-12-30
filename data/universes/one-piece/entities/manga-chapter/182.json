@@ -92,6 +92,10 @@
     {
       "type": "features",
       "target": "character:matsuge"
+    },
+    {
+      "type": "features",
+      "target": "character:kebi"
     }
   ],
   "slug_history": [

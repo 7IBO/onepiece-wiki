@@ -85,6 +85,13 @@
     {
       "type": "features",
       "target": "character:matsuge"
+    },
+    {
+      "type": "features",
+      "target": "character:sea-boar",
+      "qualifiers": {
+        "appearance_type": "cover_story"
+      }
     }
   ],
   "slug_history": [

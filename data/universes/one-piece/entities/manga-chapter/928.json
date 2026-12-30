@@ -105,6 +105,10 @@
     {
       "type": "features",
       "target": "character:hyougoro"
+    },
+    {
+      "type": "features",
+      "target": "character:gama-pyonnosuke"
     }
   ],
   "slug_history": [

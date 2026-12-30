@@ -15,7 +15,20 @@ this file is the current status + the open threads.
 > consciemment, pas à les interdire. Casser + migrer le corpus d'un
 > coup est le mode normal.
 
-**Last updated**: 2026-12-30 (navires, armes, fruits et capitaines)
+**Last updated**: 2026-12-30 (120 personnages absents)
+
+## 2026-12-30 : 120 personnages absents
+
+- 120 des 133 personnages du manga vus dans cinq chapitres ou plus et sans
+  page en ont une, avec leur statut, leur genre, leur groupe, leur âge quand
+  un livre le donne, et 2 345 apparitions. La plupart n'ont de nom que dans un
+  livre : leur page ouvre au dernier chapitre que ce livre couvre.
+- Laissés de côté : cinq dont l'adresse est déjà prise par un homonyme (Daisy
+  des Kuja, Hack d'Ohara, l'automate Macro, les Risky Brothers vivants, et le
+  chien Cerberus), sept nommés seulement au générique de l'anime ou dans ses
+  sous-titres (Killkhan, Jericho, Mottled, Ginko, Topknot, Scales, Emil), et
+  Uta, nommée par un film.
+- Restent 358 personnages vus dans un à quatre chapitres.
 
 ## 2026-12-30 : navires, armes, fruits et capitaines
 

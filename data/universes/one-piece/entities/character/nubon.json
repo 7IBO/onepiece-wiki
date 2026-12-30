@@ -1,0 +1,26 @@
+{
+  "id": "character:nubon",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "nubon",
+  "canonical_name_key": "character.nubon.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.nubon.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:731"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:731"
+      }
+    ],
+    "gender": {
+      "value": "male"
+    }
+  },
+  "relations": []
+}

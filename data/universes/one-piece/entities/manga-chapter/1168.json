@@ -140,6 +140,13 @@
     {
       "type": "features",
       "target": "character:umit"
+    },
+    {
+      "type": "features",
+      "target": "character:mato",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
     }
   ],
   "slug_history": [

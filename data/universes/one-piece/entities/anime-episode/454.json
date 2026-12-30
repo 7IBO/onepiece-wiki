@@ -102,6 +102,10 @@
       "qualifiers": {
         "appearance_type": "photograph"
       }
+    },
+    {
+      "type": "features",
+      "target": "character:shanba"
     }
   ],
   "slug_history": [

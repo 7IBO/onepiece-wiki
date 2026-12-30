@@ -1,0 +1,36 @@
+{
+  "id": "character:ikkaku",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "ikkaku",
+  "canonical_name_key": "character.ikkaku.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.ikkaku.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:838"
+      }
+    ],
+    "status": [
+      {
+        "value": "unknown"
+      }
+    ],
+    "birthday": {
+      "value": "12-07"
+    },
+    "gender": {
+      "value": "female"
+    }
+  },
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "crew:heart-pirates",
+      "qualifiers": {
+        "since": "manga-chapter:838"
+      }
+    }
+  ]
+}

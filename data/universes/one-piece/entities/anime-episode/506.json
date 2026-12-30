@@ -83,6 +83,14 @@
     {
       "type": "features",
       "target": "character:taroimo"
+    },
+    {
+      "type": "features",
+      "target": "character:shanba"
+    },
+    {
+      "type": "features",
+      "target": "character:kitton"
     }
   ],
   "slug_history": [

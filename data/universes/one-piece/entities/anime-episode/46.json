@@ -51,6 +51,14 @@
     {
       "type": "features",
       "target": "character:gaimon"
+    },
+    {
+      "type": "features",
+      "target": "character:usagihebi"
+    },
+    {
+      "type": "features",
+      "target": "character:lionbuta"
     }
   ],
   "slug_history": [

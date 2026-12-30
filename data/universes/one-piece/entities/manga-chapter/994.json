@@ -169,6 +169,22 @@
     {
       "type": "features",
       "target": "character:omasa"
+    },
+    {
+      "type": "features",
+      "target": "character:scorpionlady"
+    },
+    {
+      "type": "features",
+      "target": "character:saitank"
+    },
+    {
+      "type": "features",
+      "target": "character:jigoku-benten"
+    },
+    {
+      "type": "features",
+      "target": "character:gangaru"
     }
   ],
   "slug_history": [

@@ -76,6 +76,10 @@
     {
       "type": "features",
       "target": "character:raki"
+    },
+    {
+      "type": "features",
+      "target": "character:holy"
     }
   ],
   "slug_history": [

@@ -192,6 +192,28 @@
     {
       "type": "features",
       "target": "character:hakugan"
+    },
+    {
+      "type": "features",
+      "target": "character:heat",
+      "qualifiers": {
+        "appearance_type": "imagined"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:wire",
+      "qualifiers": {
+        "appearance_type": "imagined"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:mosh"
+    },
+    {
+      "type": "features",
+      "target": "character:clione"
     }
   ],
   "slug_history": [

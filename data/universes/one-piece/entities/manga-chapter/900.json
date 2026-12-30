@@ -301,6 +301,13 @@
     {
       "type": "features",
       "target": "character:vinsmoke-yonji"
+    },
+    {
+      "type": "features",
+      "target": "character:milky",
+      "qualifiers": {
+        "appearance_type": "cover_story"
+      }
     }
   ],
   "slug_history": [

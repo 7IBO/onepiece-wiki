@@ -90,6 +90,18 @@
     {
       "type": "features",
       "target": "character:kalifa"
+    },
+    {
+      "type": "features",
+      "target": "character:schollzo"
+    },
+    {
+      "type": "features",
+      "target": "character:kop"
+    },
+    {
+      "type": "features",
+      "target": "character:footbianco"
     }
   ],
   "slug_history": [

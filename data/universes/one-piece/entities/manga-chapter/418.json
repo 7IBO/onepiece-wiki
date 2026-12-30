@@ -117,6 +117,10 @@
     {
       "type": "features",
       "target": "character:yokozuna"
+    },
+    {
+      "type": "features",
+      "target": "character:kop"
     }
   ],
   "slug_history": [

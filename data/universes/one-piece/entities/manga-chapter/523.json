@@ -132,6 +132,22 @@
     {
       "type": "features",
       "target": "character:haredas"
+    },
+    {
+      "type": "features",
+      "target": "character:ran"
+    },
+    {
+      "type": "features",
+      "target": "character:rindo"
+    },
+    {
+      "type": "features",
+      "target": "character:nerine"
+    },
+    {
+      "type": "features",
+      "target": "character:kitton"
     }
   ],
   "slug_history": [

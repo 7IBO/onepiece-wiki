@@ -240,6 +240,22 @@
       "qualifiers": {
         "appearance_type": "flashback"
       }
+    },
+    {
+      "type": "features",
+      "target": "character:haruta"
+    },
+    {
+      "type": "features",
+      "target": "character:kingdew"
+    },
+    {
+      "type": "features",
+      "target": "character:rakuyo"
+    },
+    {
+      "type": "features",
+      "target": "character:fossa"
     }
   ],
   "slug_history": [

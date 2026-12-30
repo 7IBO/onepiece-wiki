@@ -163,6 +163,22 @@
     {
       "type": "features",
       "target": "character:stainless"
+    },
+    {
+      "type": "features",
+      "target": "character:haruta"
+    },
+    {
+      "type": "features",
+      "target": "character:fossa"
+    },
+    {
+      "type": "features",
+      "target": "character:rakuyo"
+    },
+    {
+      "type": "features",
+      "target": "character:kingdew"
     }
   ],
   "slug_history": [

@@ -61,6 +61,18 @@
     {
       "type": "features",
       "target": "character:jaguar-d-saul"
+    },
+    {
+      "type": "features",
+      "target": "character:laskey"
+    },
+    {
+      "type": "features",
+      "target": "character:tsumonsieur-kamaya"
+    },
+    {
+      "type": "features",
+      "target": "character:gram"
     }
   ],
   "slug_history": [

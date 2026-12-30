@@ -183,6 +183,10 @@
     {
       "type": "features",
       "target": "character:hattori"
+    },
+    {
+      "type": "features",
+      "target": "character:clione"
     }
   ],
   "slug_history": [

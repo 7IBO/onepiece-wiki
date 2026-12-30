@@ -1,0 +1,37 @@
+{
+  "id": "character:monster",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "monster",
+  "canonical_name_key": "character.monster.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.monster.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:226"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:226"
+      }
+    ],
+    "birthday": {
+      "value": "10-31"
+    },
+    "gender": {
+      "value": "male"
+    }
+  },
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "crew:red-hair-pirates",
+      "qualifiers": {
+        "since": "manga-chapter:1025"
+      }
+    }
+  ]
+}

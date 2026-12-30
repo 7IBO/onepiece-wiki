@@ -1,0 +1,22 @@
+{
+  "id": "character:dragon-number-twenty-one",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "dragon-number-twenty-one",
+  "canonical_name_key": "character.dragon-number-twenty-one.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.dragon-number-twenty-one.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:1024"
+      }
+    ],
+    "status": [
+      {
+        "value": "unknown"
+      }
+    ]
+  },
+  "relations": []
+}

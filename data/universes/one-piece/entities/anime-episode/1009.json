@@ -131,6 +131,18 @@
     {
       "type": "features",
       "target": "character:hatcha"
+    },
+    {
+      "type": "features",
+      "target": "character:saitank"
+    },
+    {
+      "type": "features",
+      "target": "character:nokokuwa-police"
+    },
+    {
+      "type": "features",
+      "target": "character:scorpionlady"
     }
   ],
   "slug_history": [

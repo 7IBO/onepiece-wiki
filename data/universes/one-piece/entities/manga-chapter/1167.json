@@ -212,6 +212,26 @@
     {
       "type": "features",
       "target": "character:morgans"
+    },
+    {
+      "type": "features",
+      "target": "character:erio"
+    },
+    {
+      "type": "features",
+      "target": "character:spencer"
+    },
+    {
+      "type": "features",
+      "target": "character:max-marx"
+    },
+    {
+      "type": "features",
+      "target": "character:mugren"
+    },
+    {
+      "type": "features",
+      "target": "character:mato"
     }
   ],
   "slug_history": [

@@ -323,6 +323,75 @@
       "qualifiers": {
         "appearance_type": "flashback"
       }
+    },
+    {
+      "type": "features",
+      "target": "character:erio"
+    },
+    {
+      "type": "features",
+      "target": "character:taro"
+    },
+    {
+      "type": "features",
+      "target": "character:nozdon"
+    },
+    {
+      "type": "features",
+      "target": "character:petermoo"
+    },
+    {
+      "type": "features",
+      "target": "character:doringo"
+    },
+    {
+      "type": "features",
+      "target": "character:sunbell"
+    },
+    {
+      "type": "features",
+      "target": "character:spencer"
+    },
+    {
+      "type": "features",
+      "target": "character:rowing"
+    },
+    {
+      "type": "features",
+      "target": "character:donquino"
+    },
+    {
+      "type": "features",
+      "target": "character:millet-pine"
+    },
+    {
+      "type": "features",
+      "target": "character:gangaru"
+    },
+    {
+      "type": "features",
+      "target": "character:himuro"
+    },
+    {
+      "type": "features",
+      "target": "character:gama-pyonnosuke",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:kurosawa",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:milky",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
     }
   ],
   "slug_history": [

@@ -179,6 +179,22 @@
       "qualifiers": {
         "appearance_type": "flashback"
       }
+    },
+    {
+      "type": "features",
+      "target": "character:clione"
+    },
+    {
+      "type": "features",
+      "target": "character:uni"
+    },
+    {
+      "type": "features",
+      "target": "character:ikkaku"
+    },
+    {
+      "type": "features",
+      "target": "character:mosh"
     }
   ],
   "slug_history": [

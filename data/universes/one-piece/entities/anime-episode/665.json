@@ -127,6 +127,10 @@
     {
       "type": "features",
       "target": "character:rampo"
+    },
+    {
+      "type": "features",
+      "target": "character:pellini"
     }
   ],
   "slug_history": [

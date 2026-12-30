@@ -108,6 +108,27 @@
     {
       "type": "features",
       "target": "character:caesar-clown"
+    },
+    {
+      "type": "features",
+      "target": "character:minorhinoceros",
+      "qualifiers": {
+        "appearance_type": "cover_story"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:minokoala",
+      "qualifiers": {
+        "appearance_type": "cover_story"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:minozebra",
+      "qualifiers": {
+        "appearance_type": "cover_story"
+      }
     }
   ],
   "slug_history": [

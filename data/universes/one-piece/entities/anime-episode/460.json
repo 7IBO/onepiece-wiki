@@ -164,6 +164,10 @@
     {
       "type": "features",
       "target": "character:squard"
+    },
+    {
+      "type": "features",
+      "target": "character:ramba"
     }
   ],
   "slug_history": [

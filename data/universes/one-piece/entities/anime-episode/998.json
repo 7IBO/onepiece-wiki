@@ -156,6 +156,10 @@
     {
       "type": "features",
       "target": "character:sasaki"
+    },
+    {
+      "type": "features",
+      "target": "character:kojuro"
     }
   ],
   "slug_history": [

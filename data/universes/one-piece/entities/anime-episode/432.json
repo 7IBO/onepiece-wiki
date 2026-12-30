@@ -126,6 +126,10 @@
     {
       "type": "features",
       "target": "character:saldeath"
+    },
+    {
+      "type": "features",
+      "target": "character:minokoala"
     }
   ],
   "slug_history": [

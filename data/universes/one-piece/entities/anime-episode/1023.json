@@ -151,6 +151,18 @@
     {
       "type": "features",
       "target": "character:inuarashi"
+    },
+    {
+      "type": "features",
+      "target": "character:kazekage"
+    },
+    {
+      "type": "features",
+      "target": "character:gangaru"
+    },
+    {
+      "type": "features",
+      "target": "character:himuro"
     }
   ],
   "slug_history": [

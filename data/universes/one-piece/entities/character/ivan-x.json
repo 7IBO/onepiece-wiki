@@ -1,0 +1,52 @@
+{
+  "id": "character:ivan-x",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "ivan-x",
+  "canonical_name_key": "character.ivan-x.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.ivan-x.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:186"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:186"
+      }
+    ],
+    "age": [
+      {
+        "value": 16,
+        "source": "databook-card:207"
+      }
+    ],
+    "height": [
+      {
+        "value": 228,
+        "source": "databook-card:207"
+      }
+    ],
+    "birthday": {
+      "value": "01-08"
+    },
+    "blood_type": {
+      "value": "S"
+    },
+    "gender": {
+      "value": "male"
+    }
+  },
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "organization:super-spot-billed-duck-troops",
+      "qualifiers": {
+        "since": "manga-chapter:186"
+      }
+    }
+  ]
+}

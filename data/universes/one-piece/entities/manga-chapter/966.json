@@ -166,6 +166,70 @@
     {
       "type": "features",
       "target": "character:kouzuki-hiyori"
+    },
+    {
+      "type": "features",
+      "target": "character:rakuyo"
+    },
+    {
+      "type": "features",
+      "target": "character:epoida"
+    },
+    {
+      "type": "features",
+      "target": "character:nozdon"
+    },
+    {
+      "type": "features",
+      "target": "character:taro"
+    },
+    {
+      "type": "features",
+      "target": "character:petermoo"
+    },
+    {
+      "type": "features",
+      "target": "character:doringo"
+    },
+    {
+      "type": "features",
+      "target": "character:ganryu"
+    },
+    {
+      "type": "features",
+      "target": "character:millet-pine"
+    },
+    {
+      "type": "features",
+      "target": "character:mr-momora"
+    },
+    {
+      "type": "features",
+      "target": "character:donquino"
+    },
+    {
+      "type": "features",
+      "target": "character:rangram"
+    },
+    {
+      "type": "features",
+      "target": "character:sunbell"
+    },
+    {
+      "type": "features",
+      "target": "character:spencer"
+    },
+    {
+      "type": "features",
+      "target": "character:mugren"
+    },
+    {
+      "type": "features",
+      "target": "character:max-marx"
+    },
+    {
+      "type": "features",
+      "target": "character:moon-isaac-jr"
     }
   ],
   "slug_history": [

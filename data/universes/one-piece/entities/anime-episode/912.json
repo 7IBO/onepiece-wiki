@@ -133,6 +133,10 @@
     {
       "type": "features",
       "target": "character:komachiyo"
+    },
+    {
+      "type": "features",
+      "target": "character:gama-pyonnosuke"
     }
   ],
   "slug_history": [

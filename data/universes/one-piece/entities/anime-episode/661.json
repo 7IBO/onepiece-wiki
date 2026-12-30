@@ -145,6 +145,10 @@
     {
       "type": "features",
       "target": "character:issho"
+    },
+    {
+      "type": "features",
+      "target": "character:nubon"
     }
   ],
   "slug_history": [

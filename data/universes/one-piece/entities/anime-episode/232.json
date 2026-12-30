@@ -83,6 +83,14 @@
     {
       "type": "features",
       "target": "character:zambai"
+    },
+    {
+      "type": "features",
+      "target": "character:schollzo"
+    },
+    {
+      "type": "features",
+      "target": "character:kop"
     }
   ],
   "slug_history": [

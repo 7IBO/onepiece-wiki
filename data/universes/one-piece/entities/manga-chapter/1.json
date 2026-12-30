@@ -115,6 +115,14 @@
     {
       "type": "features",
       "target": "character:higuma"
+    },
+    {
+      "type": "features",
+      "target": "character:limejuice"
+    },
+    {
+      "type": "features",
+      "target": "character:monster"
     }
   ],
   "slug_history": [

@@ -46,6 +46,10 @@
     {
       "type": "features",
       "target": "character:hildon"
+    },
+    {
+      "type": "features",
+      "target": "character:mocdonald"
     }
   ],
   "slug_history": [

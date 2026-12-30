@@ -107,6 +107,18 @@
     {
       "type": "features",
       "target": "character:lassoo"
+    },
+    {
+      "type": "features",
+      "target": "character:ivan-x"
+    },
+    {
+      "type": "features",
+      "target": "character:kentauros"
+    },
+    {
+      "type": "features",
+      "target": "character:hikoichi"
     }
   ],
   "slug_history": [

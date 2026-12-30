@@ -67,6 +67,18 @@
     {
       "type": "features",
       "target": "character:minotaurus"
+    },
+    {
+      "type": "features",
+      "target": "character:minorhinoceros"
+    },
+    {
+      "type": "features",
+      "target": "character:minokoala"
+    },
+    {
+      "type": "features",
+      "target": "character:minozebra"
     }
   ],
   "slug_history": [

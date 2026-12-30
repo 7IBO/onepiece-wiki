@@ -58,6 +58,10 @@
       "qualifiers": {
         "appearance_type": "flashback"
       }
+    },
+    {
+      "type": "features",
+      "target": "character:mashikaku"
     }
   ],
   "slug_history": [

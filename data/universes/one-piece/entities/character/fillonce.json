@@ -1,0 +1,26 @@
+{
+  "id": "character:fillonce",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "fillonce",
+  "canonical_name_key": "character.fillonce.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.fillonce.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:646"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:646"
+      }
+    ],
+    "gender": {
+      "value": "female"
+    }
+  },
+  "relations": []
+}

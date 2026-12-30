@@ -1,0 +1,36 @@
+{
+  "id": "character:wire",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "wire",
+  "canonical_name_key": "character.wire.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.wire.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:646"
+      }
+    ],
+    "status": [
+      {
+        "value": "unknown"
+      }
+    ],
+    "birthday": {
+      "value": "07-18"
+    },
+    "gender": {
+      "value": "male"
+    }
+  },
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "crew:kid-pirates",
+      "qualifiers": {
+        "since": "manga-chapter:646"
+      }
+    }
+  ]
+}

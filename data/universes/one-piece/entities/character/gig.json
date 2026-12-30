@@ -1,0 +1,33 @@
+{
+  "id": "character:gig",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "gig",
+  "canonical_name_key": "character.gig.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.gig.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:1035"
+      }
+    ],
+    "status": [
+      {
+        "value": "unknown"
+      }
+    ],
+    "gender": {
+      "value": "male"
+    }
+  },
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "crew:kid-pirates",
+      "qualifiers": {
+        "since": "manga-chapter:1035"
+      }
+    }
+  ]
+}

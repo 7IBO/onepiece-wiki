@@ -97,6 +97,10 @@
     {
       "type": "features",
       "target": "character:momonga"
+    },
+    {
+      "type": "features",
+      "target": "character:minokoala"
     }
   ],
   "slug_history": [

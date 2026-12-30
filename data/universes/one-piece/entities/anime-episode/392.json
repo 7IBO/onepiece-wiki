@@ -107,6 +107,10 @@
     {
       "type": "features",
       "target": "character:x-drake"
+    },
+    {
+      "type": "features",
+      "target": "character:totts"
     }
   ],
   "slug_history": [

@@ -197,6 +197,10 @@
     {
       "type": "features",
       "target": "character:rabiyan"
+    },
+    {
+      "type": "features",
+      "target": "character:pandaman"
     }
   ],
   "slug_history": [

@@ -1,0 +1,34 @@
+{
+  "id": "character:pellini",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "pellini",
+  "canonical_name_key": "character.pellini.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.pellini.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:731"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:731"
+      }
+    ],
+    "gender": {
+      "value": "male"
+    }
+  },
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "crew:tontatta-pirates",
+      "qualifiers": {
+        "since": "manga-chapter:731"
+      }
+    }
+  ]
+}

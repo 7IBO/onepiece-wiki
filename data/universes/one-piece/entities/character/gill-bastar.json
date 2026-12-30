@@ -1,0 +1,34 @@
+{
+  "id": "character:gill-bastar",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "gill-bastar",
+  "canonical_name_key": "character.gill-bastar.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.gill-bastar.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:1165"
+      }
+    ],
+    "status": [
+      {
+        "value": "dead",
+        "since": "manga-chapter:1165"
+      }
+    ],
+    "gender": {
+      "value": "male"
+    }
+  },
+  "relations": [
+    {
+      "type": "ate-fruit",
+      "target": "devil-fruit:horo-horo-no-mi",
+      "qualifiers": {
+        "since": "manga-chapter:1165"
+      }
+    }
+  ]
+}

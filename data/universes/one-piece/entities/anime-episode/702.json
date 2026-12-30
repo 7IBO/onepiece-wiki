@@ -82,6 +82,13 @@
     {
       "type": "features",
       "target": "character:pica"
+    },
+    {
+      "type": "features",
+      "target": "character:pandaman",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
     }
   ],
   "slug_history": [

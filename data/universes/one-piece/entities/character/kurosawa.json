@@ -1,0 +1,48 @@
+{
+  "id": "character:kurosawa",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "kurosawa",
+  "canonical_name_key": "character.kurosawa.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.kurosawa.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:1024"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:1024"
+      }
+    ],
+    "gender": {
+      "value": "male"
+    }
+  },
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "organization:kouzuki-family",
+      "qualifiers": {
+        "since": "manga-chapter:1024"
+      }
+    },
+    {
+      "type": "resides-in",
+      "target": "location:wano-country",
+      "qualifiers": {
+        "since": "manga-chapter:1024"
+      }
+    },
+    {
+      "type": "member-of",
+      "target": "organization:ninja-pirate-mink-samurai-alliance",
+      "qualifiers": {
+        "since": "manga-chapter:1024"
+      }
+    }
+  ]
+}

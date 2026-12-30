@@ -109,6 +109,10 @@
     {
       "type": "features",
       "target": "character:momonosuke"
+    },
+    {
+      "type": "features",
+      "target": "character:sarutobi"
     }
   ],
   "slug_history": [

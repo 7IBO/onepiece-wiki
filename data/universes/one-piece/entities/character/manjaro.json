@@ -1,0 +1,52 @@
+{
+  "id": "character:manjaro",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "manjaro",
+  "canonical_name_key": "character.manjaro.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.manjaro.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:646"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:646"
+      }
+    ],
+    "age": [
+      {
+        "value": 25,
+        "source": "databook-card:0684"
+      }
+    ],
+    "height": [
+      {
+        "value": 202,
+        "source": "databook-card:0684"
+      }
+    ],
+    "birthday": {
+      "value": "09-09"
+    },
+    "blood_type": {
+      "value": "S"
+    },
+    "gender": {
+      "value": "male"
+    }
+  },
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "crew:fake-straw-hat-crew",
+      "qualifiers": {
+        "since": "manga-chapter:646"
+      }
+    }
+  ]
+}

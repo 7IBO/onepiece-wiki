@@ -90,6 +90,14 @@
     {
       "type": "features",
       "target": "character:ganzui"
+    },
+    {
+      "type": "features",
+      "target": "character:mocdonald"
+    },
+    {
+      "type": "features",
+      "target": "character:gill-bastar"
     }
   ],
   "slug_history": [

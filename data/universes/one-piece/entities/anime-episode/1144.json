@@ -131,6 +131,10 @@
     {
       "type": "features",
       "target": "character:rob-lucci"
+    },
+    {
+      "type": "features",
+      "target": "character:hound"
     }
   ],
   "slug_history": [

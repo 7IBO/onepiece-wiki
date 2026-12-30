@@ -173,6 +173,14 @@
     {
       "type": "features",
       "target": "character:helmeppo"
+    },
+    {
+      "type": "features",
+      "target": "character:kop"
+    },
+    {
+      "type": "features",
+      "target": "character:schollzo"
     }
   ],
   "slug_history": [

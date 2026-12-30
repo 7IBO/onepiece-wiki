@@ -275,6 +275,34 @@
     {
       "type": "features",
       "target": "character:perona"
+    },
+    {
+      "type": "features",
+      "target": "character:pandaman"
+    },
+    {
+      "type": "features",
+      "target": "character:schollzo"
+    },
+    {
+      "type": "features",
+      "target": "character:kop"
+    },
+    {
+      "type": "features",
+      "target": "character:rindo"
+    },
+    {
+      "type": "features",
+      "target": "character:ran"
+    },
+    {
+      "type": "features",
+      "target": "character:nerine"
+    },
+    {
+      "type": "features",
+      "target": "character:kitton"
     }
   ],
   "slug_history": [

@@ -101,6 +101,10 @@
     {
       "type": "features",
       "target": "character:mckinley"
+    },
+    {
+      "type": "features",
+      "target": "character:shandia-chief"
     }
   ],
   "slug_history": [

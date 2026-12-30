@@ -250,6 +250,34 @@
       "qualifiers": {
         "appearance_type": "imagined"
       }
+    },
+    {
+      "type": "features",
+      "target": "character:wire"
+    },
+    {
+      "type": "features",
+      "target": "character:heat"
+    },
+    {
+      "type": "features",
+      "target": "character:pandaman"
+    },
+    {
+      "type": "features",
+      "target": "character:tabuhachiro"
+    },
+    {
+      "type": "features",
+      "target": "character:kurosawa"
+    },
+    {
+      "type": "features",
+      "target": "character:uni"
+    },
+    {
+      "type": "features",
+      "target": "character:kojuro"
     }
   ],
   "slug_history": [

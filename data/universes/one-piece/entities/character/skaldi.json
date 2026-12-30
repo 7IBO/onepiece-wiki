@@ -1,0 +1,40 @@
+{
+  "id": "character:skaldi",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "skaldi",
+  "canonical_name_key": "character.skaldi.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.skaldi.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:1144"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:1144"
+      }
+    ],
+    "age": [
+      {
+        "value": 34,
+        "source": "sbs:volume-115"
+      }
+    ],
+    "gender": {
+      "value": "male"
+    }
+  },
+  "relations": [
+    {
+      "type": "resides-in",
+      "target": "location:elbaph",
+      "qualifiers": {
+        "since": "manga-chapter:1144"
+      }
+    }
+  ]
+}

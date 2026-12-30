@@ -137,6 +137,10 @@
     {
       "type": "features",
       "target": "character:rebecca"
+    },
+    {
+      "type": "features",
+      "target": "character:nubon"
     }
   ],
   "slug_history": [

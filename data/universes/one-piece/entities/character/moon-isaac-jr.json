@@ -1,0 +1,33 @@
+{
+  "id": "character:moon-isaac-jr",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "moon-isaac-jr",
+  "canonical_name_key": "character.moon-isaac-jr.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.moon-isaac-jr.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:974"
+      }
+    ],
+    "status": [
+      {
+        "value": "unknown"
+      }
+    ],
+    "gender": {
+      "value": "male"
+    }
+  },
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "crew:roger-pirates",
+      "qualifiers": {
+        "since": "manga-chapter:974"
+      }
+    }
+  ]
+}

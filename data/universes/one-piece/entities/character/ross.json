@@ -1,0 +1,33 @@
+{
+  "id": "character:ross",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "ross",
+  "canonical_name_key": "character.ross.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.ross.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:226"
+      }
+    ],
+    "status": [
+      {
+        "value": "unknown"
+      }
+    ],
+    "gender": {
+      "value": "male"
+    }
+  },
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "crew:bellamy-pirates",
+      "qualifiers": {
+        "since": "manga-chapter:226"
+      }
+    }
+  ]
+}

@@ -161,6 +161,18 @@
     {
       "type": "features",
       "target": "character:nekomamushi"
+    },
+    {
+      "type": "features",
+      "target": "character:gorishiro"
+    },
+    {
+      "type": "features",
+      "target": "character:scorpionlady"
+    },
+    {
+      "type": "features",
+      "target": "character:saitank"
     }
   ],
   "slug_history": [

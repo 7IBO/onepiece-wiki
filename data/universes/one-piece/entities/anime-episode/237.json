@@ -103,6 +103,10 @@
     {
       "type": "features",
       "target": "character:kokoro"
+    },
+    {
+      "type": "features",
+      "target": "character:kop"
     }
   ],
   "slug_history": [

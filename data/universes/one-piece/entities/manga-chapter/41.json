@@ -115,6 +115,13 @@
     {
       "type": "features",
       "target": "character:tamanegi"
+    },
+    {
+      "type": "features",
+      "target": "character:limejuice",
+      "qualifiers": {
+        "appearance_type": "cover_story"
+      }
     }
   ],
   "slug_history": [

@@ -1,0 +1,41 @@
+{
+  "id": "character:kojuro",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "kojuro",
+  "canonical_name_key": "character.kojuro.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.kojuro.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:1024"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:1024"
+      }
+    ],
+    "gender": {
+      "value": "male"
+    }
+  },
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "organization:kouzuki-family",
+      "qualifiers": {
+        "since": "manga-chapter:1024"
+      }
+    },
+    {
+      "type": "member-of",
+      "target": "organization:ninja-pirate-mink-samurai-alliance",
+      "qualifiers": {
+        "since": "manga-chapter:1024"
+      }
+    }
+  ]
+}

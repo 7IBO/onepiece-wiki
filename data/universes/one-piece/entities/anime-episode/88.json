@@ -70,6 +70,10 @@
     {
       "type": "features",
       "target": "character:nefertari-vivi"
+    },
+    {
+      "type": "features",
+      "target": "character:pandaman"
     }
   ],
   "slug_history": [

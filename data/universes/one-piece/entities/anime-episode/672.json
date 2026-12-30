@@ -153,6 +153,10 @@
       "qualifiers": {
         "appearance_type": "flashback"
       }
+    },
+    {
+      "type": "features",
+      "target": "character:nubon"
     }
   ],
   "slug_history": [

@@ -235,6 +235,22 @@
     {
       "type": "features",
       "target": "character:morgans"
+    },
+    {
+      "type": "features",
+      "target": "character:utan-divers"
+    },
+    {
+      "type": "features",
+      "target": "character:hound"
+    },
+    {
+      "type": "features",
+      "target": "character:urban"
+    },
+    {
+      "type": "features",
+      "target": "character:mero"
     }
   ],
   "slug_history": [

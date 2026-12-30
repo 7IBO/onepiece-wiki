@@ -127,6 +127,18 @@
     {
       "type": "features",
       "target": "character:jaguar-d-saul"
+    },
+    {
+      "type": "features",
+      "target": "character:ikkaku"
+    },
+    {
+      "type": "features",
+      "target": "character:uni"
+    },
+    {
+      "type": "features",
+      "target": "character:clione"
     }
   ],
   "slug_history": [

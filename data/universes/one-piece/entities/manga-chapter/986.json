@@ -202,6 +202,22 @@
       "qualifiers": {
         "appearance_type": "cover_story"
       }
+    },
+    {
+      "type": "features",
+      "target": "character:jigoku-benten"
+    },
+    {
+      "type": "features",
+      "target": "character:kazekage"
+    },
+    {
+      "type": "features",
+      "target": "character:himuro"
+    },
+    {
+      "type": "features",
+      "target": "character:gangaru"
     }
   ],
   "slug_history": [

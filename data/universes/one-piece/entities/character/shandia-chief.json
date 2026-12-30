@@ -1,0 +1,38 @@
+{
+  "id": "character:shandia-chief",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "shandia-chief",
+  "canonical_name_key": "character.shandia-chief.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.shandia-chief.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:275"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:275"
+      }
+    ],
+    "height": [
+      {
+        "value": 179,
+        "source": "databook-card:0314"
+      }
+    ],
+    "birthday": {
+      "value": "10-04"
+    },
+    "blood_type": {
+      "value": "X"
+    },
+    "gender": {
+      "value": "male"
+    }
+  },
+  "relations": []
+}

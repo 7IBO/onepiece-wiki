@@ -1,0 +1,37 @@
+{
+  "id": "character:epoida",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "epoida",
+  "canonical_name_key": "character.epoida.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.epoida.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:594"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:594"
+      }
+    ],
+    "birthday": {
+      "value": "06-04"
+    },
+    "gender": {
+      "value": "male"
+    }
+  },
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "crew:whitebeard-pirates",
+      "qualifiers": {
+        "since": "manga-chapter:594"
+      }
+    }
+  ]
+}

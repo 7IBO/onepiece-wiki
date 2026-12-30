@@ -162,6 +162,34 @@
     {
       "type": "features",
       "target": "character:x-drake"
+    },
+    {
+      "type": "features",
+      "target": "character:himuro"
+    },
+    {
+      "type": "features",
+      "target": "character:gangaru"
+    },
+    {
+      "type": "features",
+      "target": "character:gama-pyonnosuke"
+    },
+    {
+      "type": "features",
+      "target": "character:pandaman"
+    },
+    {
+      "type": "features",
+      "target": "character:uni"
+    },
+    {
+      "type": "features",
+      "target": "character:clione"
+    },
+    {
+      "type": "features",
+      "target": "character:ikkaku"
     }
   ],
   "slug_history": [

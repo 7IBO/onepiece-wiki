@@ -1,0 +1,34 @@
+{
+  "id": "character:milky",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "milky",
+  "canonical_name_key": "character.milky.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.milky.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:827"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:827"
+      }
+    ],
+    "gender": {
+      "value": "female"
+    }
+  },
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "organization:guardians",
+      "qualifiers": {
+        "since": "manga-chapter:827"
+      }
+    }
+  ]
+}

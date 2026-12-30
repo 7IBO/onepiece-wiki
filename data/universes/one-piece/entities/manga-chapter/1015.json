@@ -197,6 +197,22 @@
     {
       "type": "features",
       "target": "character:roddy"
+    },
+    {
+      "type": "features",
+      "target": "character:ikkaku"
+    },
+    {
+      "type": "features",
+      "target": "character:uni"
+    },
+    {
+      "type": "features",
+      "target": "character:ukon"
+    },
+    {
+      "type": "features",
+      "target": "character:kakunoshin"
     }
   ],
   "slug_history": [

@@ -67,6 +67,10 @@
     {
       "type": "features",
       "target": "character:tashigi"
+    },
+    {
+      "type": "features",
+      "target": "character:mashikaku"
     }
   ],
   "slug_history": [

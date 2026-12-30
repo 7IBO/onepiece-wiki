@@ -87,6 +87,14 @@
       "qualifiers": {
         "appearance_type": "cover_story"
       }
+    },
+    {
+      "type": "features",
+      "target": "character:kentauros"
+    },
+    {
+      "type": "features",
+      "target": "character:hikoichi"
     }
   ],
   "slug_history": [

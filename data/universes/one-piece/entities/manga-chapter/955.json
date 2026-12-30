@@ -169,6 +169,18 @@
     {
       "type": "features",
       "target": "character:wanda"
+    },
+    {
+      "type": "features",
+      "target": "character:hidayu"
+    },
+    {
+      "type": "features",
+      "target": "character:jujiro"
+    },
+    {
+      "type": "features",
+      "target": "character:kojuro"
     }
   ],
   "slug_history": [

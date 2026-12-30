@@ -132,6 +132,10 @@
     {
       "type": "features",
       "target": "character:sugar"
+    },
+    {
+      "type": "features",
+      "target": "character:dragon-number-twenty-one"
     }
   ],
   "slug_history": [

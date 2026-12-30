@@ -1,0 +1,23 @@
+{
+  "id": "character:gorishiro",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "gorishiro",
+  "canonical_name_key": "character.gorishiro.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.gorishiro.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:997"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:997"
+      }
+    ]
+  },
+  "relations": []
+}

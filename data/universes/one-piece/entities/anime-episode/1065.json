@@ -113,6 +113,18 @@
     {
       "type": "features",
       "target": "character:jean-bart"
+    },
+    {
+      "type": "features",
+      "target": "character:mosh"
+    },
+    {
+      "type": "features",
+      "target": "character:ikkaku"
+    },
+    {
+      "type": "features",
+      "target": "character:uni"
     }
   ],
   "slug_history": [

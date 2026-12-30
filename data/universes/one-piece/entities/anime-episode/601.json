@@ -115,6 +115,10 @@
     {
       "type": "features",
       "target": "character:kin-emon"
+    },
+    {
+      "type": "features",
+      "target": "character:dragon-number-twenty-one"
     }
   ],
   "slug_history": [

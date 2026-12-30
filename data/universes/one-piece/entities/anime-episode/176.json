@@ -111,6 +111,10 @@
     {
       "type": "features",
       "target": "character:enel"
+    },
+    {
+      "type": "features",
+      "target": "character:holy"
     }
   ],
   "slug_history": [

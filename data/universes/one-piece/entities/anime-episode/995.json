@@ -193,6 +193,26 @@
       "qualifiers": {
         "appearance_type": "flashback"
       }
+    },
+    {
+      "type": "features",
+      "target": "character:jigoku-benten"
+    },
+    {
+      "type": "features",
+      "target": "character:kazekage"
+    },
+    {
+      "type": "features",
+      "target": "character:gangaru"
+    },
+    {
+      "type": "features",
+      "target": "character:himuro"
+    },
+    {
+      "type": "features",
+      "target": "character:kojuro"
     }
   ],
   "slug_history": [

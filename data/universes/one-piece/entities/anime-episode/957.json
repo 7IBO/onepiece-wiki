@@ -608,6 +608,18 @@
     {
       "type": "features",
       "target": "character:enishida"
+    },
+    {
+      "type": "features",
+      "target": "character:nerine"
+    },
+    {
+      "type": "features",
+      "target": "character:rindo"
+    },
+    {
+      "type": "features",
+      "target": "character:ran"
     }
   ],
   "slug_history": [

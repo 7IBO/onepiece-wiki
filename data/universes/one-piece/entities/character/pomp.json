@@ -1,0 +1,33 @@
+{
+  "id": "character:pomp",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "pomp",
+  "canonical_name_key": "character.pomp.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.pomp.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:1035"
+      }
+    ],
+    "status": [
+      {
+        "value": "unknown"
+      }
+    ],
+    "gender": {
+      "value": "male"
+    }
+  },
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "crew:kid-pirates",
+      "qualifiers": {
+        "since": "manga-chapter:1035"
+      }
+    }
+  ]
+}

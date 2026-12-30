@@ -215,6 +215,18 @@
     {
       "type": "features",
       "target": "character:napoleon"
+    },
+    {
+      "type": "features",
+      "target": "character:gama-pyonnosuke"
+    },
+    {
+      "type": "features",
+      "target": "character:kojuro"
+    },
+    {
+      "type": "features",
+      "target": "character:jujiro"
     }
   ],
   "slug_history": [

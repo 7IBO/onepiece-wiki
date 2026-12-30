@@ -135,6 +135,50 @@
       "qualifiers": {
         "appearance_type": "imagined"
       }
+    },
+    {
+      "type": "features",
+      "target": "character:donquino"
+    },
+    {
+      "type": "features",
+      "target": "character:spencer"
+    },
+    {
+      "type": "features",
+      "target": "character:erio"
+    },
+    {
+      "type": "features",
+      "target": "character:sunbell"
+    },
+    {
+      "type": "features",
+      "target": "character:nozdon"
+    },
+    {
+      "type": "features",
+      "target": "character:petermoo"
+    },
+    {
+      "type": "features",
+      "target": "character:millet-pine"
+    },
+    {
+      "type": "features",
+      "target": "character:doringo"
+    },
+    {
+      "type": "features",
+      "target": "character:taro"
+    },
+    {
+      "type": "features",
+      "target": "character:moon-isaac-jr"
+    },
+    {
+      "type": "features",
+      "target": "character:pandaman"
     }
   ],
   "slug_history": [

@@ -135,6 +135,22 @@
     {
       "type": "features",
       "target": "character:igaram"
+    },
+    {
+      "type": "features",
+      "target": "character:stomp"
+    },
+    {
+      "type": "features",
+      "target": "character:ivan-x"
+    },
+    {
+      "type": "features",
+      "target": "character:kentauros"
+    },
+    {
+      "type": "features",
+      "target": "character:hikoichi"
     }
   ],
   "slug_history": [

@@ -194,6 +194,27 @@
     {
       "type": "features",
       "target": "character:dracule-mihawk"
+    },
+    {
+      "type": "features",
+      "target": "character:nerine",
+      "qualifiers": {
+        "appearance_type": "imagined"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:rindo",
+      "qualifiers": {
+        "appearance_type": "imagined"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:ran",
+      "qualifiers": {
+        "appearance_type": "imagined"
+      }
     }
   ],
   "slug_history": [

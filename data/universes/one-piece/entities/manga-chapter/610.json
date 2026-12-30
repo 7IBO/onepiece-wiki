@@ -92,6 +92,14 @@
       "qualifiers": {
         "appearance_type": "flashback"
       }
+    },
+    {
+      "type": "features",
+      "target": "character:seira"
+    },
+    {
+      "type": "features",
+      "target": "character:mero"
     }
   ],
   "slug_history": [

@@ -103,6 +103,14 @@
     {
       "type": "features",
       "target": "character:mozu-and-kiwi"
+    },
+    {
+      "type": "features",
+      "target": "character:schollzo"
+    },
+    {
+      "type": "features",
+      "target": "character:kop"
     }
   ],
   "slug_history": [

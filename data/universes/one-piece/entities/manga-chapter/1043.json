@@ -120,6 +120,10 @@
     {
       "type": "features",
       "target": "character:zunesha"
+    },
+    {
+      "type": "features",
+      "target": "character:kurosawa"
     }
   ],
   "slug_history": [

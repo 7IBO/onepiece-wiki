@@ -211,6 +211,14 @@
     {
       "type": "features",
       "target": "character:york"
+    },
+    {
+      "type": "features",
+      "target": "character:hound"
+    },
+    {
+      "type": "features",
+      "target": "character:urban"
     }
   ],
   "slug_history": [

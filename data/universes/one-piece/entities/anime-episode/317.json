@@ -107,6 +107,14 @@
     {
       "type": "features",
       "target": "character:gomorrah"
+    },
+    {
+      "type": "features",
+      "target": "character:pandaman"
+    },
+    {
+      "type": "features",
+      "target": "character:kop"
     }
   ],
   "slug_history": [

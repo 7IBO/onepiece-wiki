@@ -126,6 +126,10 @@
     {
       "type": "features",
       "target": "character:shachi"
+    },
+    {
+      "type": "features",
+      "target": "character:tsugaru-umi"
     }
   ],
   "slug_history": [

@@ -1,0 +1,29 @@
+{
+  "id": "character:shanba",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "shanba",
+  "canonical_name_key": "character.shanba.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.shanba.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:646"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:646"
+      }
+    ],
+    "birthday": {
+      "value": "11-08"
+    },
+    "gender": {
+      "value": "male"
+    }
+  },
+  "relations": []
+}

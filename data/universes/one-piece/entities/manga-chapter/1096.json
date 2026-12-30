@@ -137,6 +137,26 @@
     {
       "type": "features",
       "target": "character:gyogyo"
+    },
+    {
+      "type": "features",
+      "target": "character:sunbell"
+    },
+    {
+      "type": "features",
+      "target": "character:millet-pine"
+    },
+    {
+      "type": "features",
+      "target": "character:spencer"
+    },
+    {
+      "type": "features",
+      "target": "character:gill-bastar"
+    },
+    {
+      "type": "features",
+      "target": "character:totts"
     }
   ],
   "slug_history": [

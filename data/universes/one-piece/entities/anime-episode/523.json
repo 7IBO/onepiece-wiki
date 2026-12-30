@@ -122,6 +122,18 @@
       "qualifiers": {
         "appearance_type": "flashback"
       }
+    },
+    {
+      "type": "features",
+      "target": "character:turco"
+    },
+    {
+      "type": "features",
+      "target": "character:mounblutain"
+    },
+    {
+      "type": "features",
+      "target": "character:manjaro"
     }
   ],
   "slug_history": [

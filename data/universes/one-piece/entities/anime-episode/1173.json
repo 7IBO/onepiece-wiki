@@ -158,6 +158,18 @@
       "qualifiers": {
         "appearance_type": "flashback"
       }
+    },
+    {
+      "type": "features",
+      "target": "character:skaldi"
+    },
+    {
+      "type": "features",
+      "target": "character:karin"
+    },
+    {
+      "type": "features",
+      "target": "character:mag"
     }
   ],
   "slug_history": [

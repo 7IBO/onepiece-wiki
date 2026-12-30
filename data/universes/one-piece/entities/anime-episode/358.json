@@ -87,6 +87,10 @@
       "qualifiers": {
         "appearance_type": "flashback"
       }
+    },
+    {
+      "type": "features",
+      "target": "character:mocdonald"
     }
   ],
   "slug_history": [

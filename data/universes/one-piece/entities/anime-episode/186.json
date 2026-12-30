@@ -87,6 +87,10 @@
     {
       "type": "features",
       "target": "character:su"
+    },
+    {
+      "type": "features",
+      "target": "character:shandia-chief"
     }
   ],
   "slug_history": [

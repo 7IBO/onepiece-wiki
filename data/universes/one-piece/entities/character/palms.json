@@ -1,0 +1,29 @@
+{
+  "id": "character:palms",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "palms",
+  "canonical_name_key": "character.palms.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.palms.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:594"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:594"
+      }
+    ],
+    "birthday": {
+      "value": "03-11"
+    },
+    "gender": {
+      "value": "male"
+    }
+  },
+  "relations": []
+}

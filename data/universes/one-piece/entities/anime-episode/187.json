@@ -71,6 +71,17 @@
     {
       "type": "features",
       "target": "character:kashigami"
+    },
+    {
+      "type": "features",
+      "target": "character:shandia-chief",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:honner"
     }
   ],
   "slug_history": [

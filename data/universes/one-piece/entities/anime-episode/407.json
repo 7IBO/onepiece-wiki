@@ -135,6 +135,10 @@
     {
       "type": "features",
       "target": "character:hatchan"
+    },
+    {
+      "type": "features",
+      "target": "character:pandaman"
     }
   ],
   "slug_history": [

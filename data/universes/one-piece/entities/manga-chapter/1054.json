@@ -188,6 +188,18 @@
       "qualifiers": {
         "appearance_type": "flashback"
       }
+    },
+    {
+      "type": "features",
+      "target": "character:limejuice"
+    },
+    {
+      "type": "features",
+      "target": "character:monster"
+    },
+    {
+      "type": "features",
+      "target": "character:gab"
     }
   ],
   "slug_history": [

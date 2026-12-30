@@ -108,6 +108,13 @@
     {
       "type": "features",
       "target": "character:doberman"
+    },
+    {
+      "type": "features",
+      "target": "character:totts",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
     }
   ],
   "slug_history": [

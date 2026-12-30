@@ -159,6 +159,14 @@
     {
       "type": "features",
       "target": "character:tsunagoro"
+    },
+    {
+      "type": "features",
+      "target": "character:kojuro"
+    },
+    {
+      "type": "features",
+      "target": "character:tabuhachiro"
     }
   ],
   "slug_history": [

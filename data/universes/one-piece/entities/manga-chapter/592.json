@@ -94,6 +94,13 @@
     {
       "type": "features",
       "target": "character:sancrin"
+    },
+    {
+      "type": "features",
+      "target": "character:kitton",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
     }
   ],
   "slug_history": [

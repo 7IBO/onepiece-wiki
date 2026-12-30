@@ -175,6 +175,10 @@
     {
       "type": "features",
       "target": "character:damask"
+    },
+    {
+      "type": "features",
+      "target": "character:nubon"
     }
   ],
   "slug_history": [

@@ -90,6 +90,14 @@
     {
       "type": "features",
       "target": "character:mr-3"
+    },
+    {
+      "type": "features",
+      "target": "character:minokoala"
+    },
+    {
+      "type": "features",
+      "target": "character:usakkov"
     }
   ],
   "slug_history": [

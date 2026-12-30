@@ -1,0 +1,37 @@
+{
+  "id": "character:rindo",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "rindo",
+  "canonical_name_key": "character.rindo.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.rindo.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:532"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:532"
+      }
+    ],
+    "birthday": {
+      "value": "09-16"
+    },
+    "gender": {
+      "value": "female"
+    }
+  },
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "crew:kuja-pirates",
+      "qualifiers": {
+        "since": "manga-chapter:532"
+      }
+    }
+  ]
+}

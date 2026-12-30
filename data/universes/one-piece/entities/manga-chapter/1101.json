@@ -112,6 +112,10 @@
     {
       "type": "features",
       "target": "character:dragon"
+    },
+    {
+      "type": "features",
+      "target": "character:totts"
     }
   ],
   "slug_history": [

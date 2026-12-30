@@ -184,6 +184,14 @@
     {
       "type": "features",
       "target": "character:hack"
+    },
+    {
+      "type": "features",
+      "target": "character:nubon"
+    },
+    {
+      "type": "features",
+      "target": "character:pellini"
     }
   ],
   "slug_history": [

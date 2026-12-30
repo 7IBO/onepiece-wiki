@@ -87,6 +87,10 @@
     {
       "type": "features",
       "target": "character:tonjit"
+    },
+    {
+      "type": "features",
+      "target": "character:pandaman"
     }
   ],
   "slug_history": [

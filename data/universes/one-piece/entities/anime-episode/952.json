@@ -163,6 +163,10 @@
     {
       "type": "features",
       "target": "character:kaidou"
+    },
+    {
+      "type": "features",
+      "target": "character:gama-pyonnosuke"
     }
   ],
   "slug_history": [

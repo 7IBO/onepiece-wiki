@@ -79,6 +79,14 @@
     {
       "type": "features",
       "target": "character:momonga"
+    },
+    {
+      "type": "features",
+      "target": "character:ran"
+    },
+    {
+      "type": "features",
+      "target": "character:rindo"
     }
   ],
   "slug_history": [

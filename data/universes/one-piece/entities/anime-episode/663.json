@@ -133,6 +133,10 @@
     {
       "type": "features",
       "target": "character:koala"
+    },
+    {
+      "type": "features",
+      "target": "character:nubon"
     }
   ],
   "slug_history": [

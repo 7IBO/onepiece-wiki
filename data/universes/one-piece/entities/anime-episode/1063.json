@@ -194,6 +194,10 @@
     {
       "type": "features",
       "target": "character:shachi"
+    },
+    {
+      "type": "features",
+      "target": "character:clione"
     }
   ],
   "slug_history": [

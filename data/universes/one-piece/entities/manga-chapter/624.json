@@ -131,6 +131,10 @@
     {
       "type": "features",
       "target": "character:hody-jones"
+    },
+    {
+      "type": "features",
+      "target": "character:pisaro"
     }
   ],
   "slug_history": [

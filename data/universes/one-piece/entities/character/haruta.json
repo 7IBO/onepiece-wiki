@@ -1,0 +1,37 @@
+{
+  "id": "character:haruta",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "haruta",
+  "canonical_name_key": "character.haruta.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.haruta.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:573"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:573"
+      }
+    ],
+    "birthday": {
+      "value": "02-04"
+    },
+    "gender": {
+      "value": "male"
+    }
+  },
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "crew:whitebeard-pirates",
+      "qualifiers": {
+        "since": "manga-chapter:573"
+      }
+    }
+  ]
+}

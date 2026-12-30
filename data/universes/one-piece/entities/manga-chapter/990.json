@@ -247,6 +247,30 @@
     {
       "type": "features",
       "target": "character:giovanni"
+    },
+    {
+      "type": "features",
+      "target": "character:monjiro"
+    },
+    {
+      "type": "features",
+      "target": "character:jujiro"
+    },
+    {
+      "type": "features",
+      "target": "character:kojuro"
+    },
+    {
+      "type": "features",
+      "target": "character:kakunoshin"
+    },
+    {
+      "type": "features",
+      "target": "character:kazekage"
+    },
+    {
+      "type": "features",
+      "target": "character:gangaru"
     }
   ],
   "slug_history": [

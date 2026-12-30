@@ -66,6 +66,10 @@
     {
       "type": "features",
       "target": "character:ririka"
+    },
+    {
+      "type": "features",
+      "target": "character:ripper"
     }
   ],
   "slug_history": [

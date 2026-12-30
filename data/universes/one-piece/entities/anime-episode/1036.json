@@ -221,6 +221,14 @@
     {
       "type": "features",
       "target": "character:napoleon"
+    },
+    {
+      "type": "features",
+      "target": "character:kakunoshin"
+    },
+    {
+      "type": "features",
+      "target": "character:ukon"
     }
   ],
   "slug_history": [

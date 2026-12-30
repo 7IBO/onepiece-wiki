@@ -133,6 +133,10 @@
     {
       "type": "features",
       "target": "character:konbu"
+    },
+    {
+      "type": "features",
+      "target": "character:dragon-number-twenty-one"
     }
   ],
   "slug_history": [

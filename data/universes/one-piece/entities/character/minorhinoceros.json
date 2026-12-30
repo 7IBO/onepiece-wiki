@@ -1,0 +1,37 @@
+{
+  "id": "character:minorhinoceros",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "minorhinoceros",
+  "canonical_name_key": "character.minorhinoceros.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.minorhinoceros.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:646"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:646"
+      }
+    ],
+    "birthday": {
+      "value": "03-01"
+    },
+    "gender": {
+      "value": "male"
+    }
+  },
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "organization:world-government",
+      "qualifiers": {
+        "since": "manga-chapter:646"
+      }
+    }
+  ]
+}

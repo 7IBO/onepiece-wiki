@@ -281,6 +281,10 @@
     {
       "type": "features",
       "target": "character:thormann"
+    },
+    {
+      "type": "features",
+      "target": "character:hound"
     }
   ],
   "slug_history": [

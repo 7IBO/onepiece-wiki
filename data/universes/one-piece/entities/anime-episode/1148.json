@@ -283,6 +283,10 @@
     {
       "type": "features",
       "target": "character:stussy"
+    },
+    {
+      "type": "features",
+      "target": "character:hound"
     }
   ],
   "slug_history": [

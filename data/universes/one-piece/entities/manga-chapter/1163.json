@@ -109,6 +109,38 @@
     {
       "type": "features",
       "target": "character:blackbeard"
+    },
+    {
+      "type": "features",
+      "target": "character:donquino"
+    },
+    {
+      "type": "features",
+      "target": "character:millet-pine"
+    },
+    {
+      "type": "features",
+      "target": "character:rowing"
+    },
+    {
+      "type": "features",
+      "target": "character:erio"
+    },
+    {
+      "type": "features",
+      "target": "character:taro"
+    },
+    {
+      "type": "features",
+      "target": "character:doringo"
+    },
+    {
+      "type": "features",
+      "target": "character:mr-momora"
+    },
+    {
+      "type": "features",
+      "target": "character:mugren"
     }
   ],
   "slug_history": [

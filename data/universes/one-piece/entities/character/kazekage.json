@@ -1,0 +1,52 @@
+{
+  "id": "character:kazekage",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "kazekage",
+  "canonical_name_key": "character.kazekage.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.kazekage.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:984"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:984"
+      }
+    ],
+    "age": [
+      {
+        "value": 43,
+        "source": "databook-card:1350"
+      }
+    ],
+    "height": [
+      {
+        "value": 192,
+        "source": "sbs:volume-97"
+      }
+    ],
+    "birthday": {
+      "value": "02-28"
+    },
+    "blood_type": {
+      "value": "F"
+    },
+    "gender": {
+      "value": "male"
+    }
+  },
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "crew:beasts-pirates",
+      "qualifiers": {
+        "since": "manga-chapter:986"
+      }
+    }
+  ]
+}

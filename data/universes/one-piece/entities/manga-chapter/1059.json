@@ -223,6 +223,24 @@
     {
       "type": "features",
       "target": "character:shakky"
+    },
+    {
+      "type": "features",
+      "target": "character:ran",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:rindo",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:monster"
     }
   ],
   "slug_history": [

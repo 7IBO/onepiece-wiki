@@ -106,6 +106,22 @@
     {
       "type": "features",
       "target": "character:inazuma"
+    },
+    {
+      "type": "features",
+      "target": "character:usakkov"
+    },
+    {
+      "type": "features",
+      "target": "character:minozebra"
+    },
+    {
+      "type": "features",
+      "target": "character:minorhinoceros"
+    },
+    {
+      "type": "features",
+      "target": "character:minokoala"
     }
   ],
   "slug_history": [

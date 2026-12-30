@@ -137,6 +137,14 @@
       "qualifiers": {
         "appearance_type": "flashback"
       }
+    },
+    {
+      "type": "features",
+      "target": "character:tsugaru-umi"
+    },
+    {
+      "type": "features",
+      "target": "character:kakunoshin"
     }
   ],
   "slug_history": [

@@ -307,6 +307,14 @@
     {
       "type": "features",
       "target": "character:morgans"
+    },
+    {
+      "type": "features",
+      "target": "character:manjaro"
+    },
+    {
+      "type": "features",
+      "target": "character:turco"
     }
   ],
   "slug_history": [

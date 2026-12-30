@@ -240,6 +240,10 @@
     {
       "type": "features",
       "target": "character:joy-boy"
+    },
+    {
+      "type": "features",
+      "target": "character:usagihebi"
     }
   ],
   "slug_history": [

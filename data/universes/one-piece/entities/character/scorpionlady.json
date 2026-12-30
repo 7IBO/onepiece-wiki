@@ -1,0 +1,41 @@
+{
+  "id": "character:scorpionlady",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "scorpionlady",
+  "canonical_name_key": "character.scorpionlady.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.scorpionlady.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:1024"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:1024"
+      }
+    ],
+    "gender": {
+      "value": "female"
+    }
+  },
+  "relations": [
+    {
+      "type": "ate-fruit",
+      "target": "devil-fruit:smile",
+      "qualifiers": {
+        "since": "manga-chapter:1024"
+      }
+    },
+    {
+      "type": "member-of",
+      "target": "crew:beasts-pirates",
+      "qualifiers": {
+        "since": "manga-chapter:1024"
+      }
+    }
+  ]
+}

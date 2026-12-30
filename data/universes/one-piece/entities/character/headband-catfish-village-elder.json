@@ -1,0 +1,34 @@
+{
+  "id": "character:headband-catfish-village-elder",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "headband-catfish-village-elder",
+  "canonical_name_key": "character.headband-catfish-village-elder.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.headband-catfish-village-elder.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:1024"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:1024"
+      }
+    ],
+    "gender": {
+      "value": "male"
+    }
+  },
+  "relations": [
+    {
+      "type": "resides-in",
+      "target": "location:headband-catfish-village",
+      "qualifiers": {
+        "since": "manga-chapter:1024"
+      }
+    }
+  ]
+}

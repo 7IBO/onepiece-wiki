@@ -154,6 +154,14 @@
     {
       "type": "features",
       "target": "character:wicca"
+    },
+    {
+      "type": "features",
+      "target": "character:nubon"
+    },
+    {
+      "type": "features",
+      "target": "character:pellini"
     }
   ],
   "slug_history": [

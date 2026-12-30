@@ -166,6 +166,14 @@
     {
       "type": "features",
       "target": "character:wanda"
+    },
+    {
+      "type": "features",
+      "target": "character:tabuhachiro"
+    },
+    {
+      "type": "features",
+      "target": "character:kurosawa"
     }
   ],
   "slug_history": [

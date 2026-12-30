@@ -1,0 +1,51 @@
+{
+  "id": "character:mounblutain",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "mounblutain",
+  "canonical_name_key": "character.mounblutain.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.mounblutain.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:646"
+      }
+    ],
+    "status": [
+      {
+        "value": "unknown"
+      }
+    ],
+    "age": [
+      {
+        "value": 30,
+        "source": "databook-card:0683"
+      }
+    ],
+    "height": [
+      {
+        "value": 294,
+        "source": "databook-card:0683"
+      }
+    ],
+    "birthday": {
+      "value": "01-09"
+    },
+    "blood_type": {
+      "value": "XF"
+    },
+    "gender": {
+      "value": "male"
+    }
+  },
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "crew:fake-straw-hat-crew",
+      "qualifiers": {
+        "since": "manga-chapter:646"
+      }
+    }
+  ]
+}

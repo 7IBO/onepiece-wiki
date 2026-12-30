@@ -220,6 +220,22 @@
     {
       "type": "features",
       "target": "character:giovanni"
+    },
+    {
+      "type": "features",
+      "target": "character:tabuhachiro"
+    },
+    {
+      "type": "features",
+      "target": "character:kurosawa"
+    },
+    {
+      "type": "features",
+      "target": "character:hidayu"
+    },
+    {
+      "type": "features",
+      "target": "character:monjiro"
     }
   ],
   "slug_history": [

@@ -184,6 +184,18 @@
     {
       "type": "features",
       "target": "character:hihimaru"
+    },
+    {
+      "type": "features",
+      "target": "character:scorpionlady"
+    },
+    {
+      "type": "features",
+      "target": "character:nokokuwa-police"
+    },
+    {
+      "type": "features",
+      "target": "character:saitank"
     }
   ],
   "slug_history": [

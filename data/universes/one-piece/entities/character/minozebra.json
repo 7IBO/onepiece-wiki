@@ -1,0 +1,37 @@
+{
+  "id": "character:minozebra",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "minozebra",
+  "canonical_name_key": "character.minozebra.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.minozebra.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:646"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:646"
+      }
+    ],
+    "birthday": {
+      "value": "03-07"
+    },
+    "gender": {
+      "value": "male"
+    }
+  },
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "organization:world-government",
+      "qualifiers": {
+        "since": "manga-chapter:646"
+      }
+    }
+  ]
+}

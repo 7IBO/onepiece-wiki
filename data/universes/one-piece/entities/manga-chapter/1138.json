@@ -133,6 +133,10 @@
     {
       "type": "features",
       "target": "character:gunko"
+    },
+    {
+      "type": "features",
+      "target": "character:skaldi"
     }
   ],
   "slug_history": [

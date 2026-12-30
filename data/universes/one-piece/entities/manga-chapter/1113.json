@@ -205,6 +205,14 @@
     {
       "type": "features",
       "target": "character:ishilly"
+    },
+    {
+      "type": "features",
+      "target": "character:kitton"
+    },
+    {
+      "type": "features",
+      "target": "character:shanba"
     }
   ],
   "slug_history": [

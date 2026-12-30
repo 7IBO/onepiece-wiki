@@ -280,6 +280,14 @@
     {
       "type": "features",
       "target": "character:bartholomew-kuma"
+    },
+    {
+      "type": "features",
+      "target": "character:urban"
+    },
+    {
+      "type": "features",
+      "target": "character:hound"
     }
   ],
   "slug_history": [

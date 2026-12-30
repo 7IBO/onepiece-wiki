@@ -222,6 +222,18 @@
     {
       "type": "features",
       "target": "character:komachiyo"
+    },
+    {
+      "type": "features",
+      "target": "character:gangaru"
+    },
+    {
+      "type": "features",
+      "target": "character:wire"
+    },
+    {
+      "type": "features",
+      "target": "character:heat"
     }
   ],
   "slug_history": [

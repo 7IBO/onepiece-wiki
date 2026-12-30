@@ -176,6 +176,10 @@
     {
       "type": "features",
       "target": "character:ulti"
+    },
+    {
+      "type": "features",
+      "target": "character:kojuro"
     }
   ],
   "slug_history": [

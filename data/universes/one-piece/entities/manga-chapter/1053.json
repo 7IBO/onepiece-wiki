@@ -281,6 +281,46 @@
     {
       "type": "features",
       "target": "character:morgans"
+    },
+    {
+      "type": "features",
+      "target": "character:ikkaku"
+    },
+    {
+      "type": "features",
+      "target": "character:uni"
+    },
+    {
+      "type": "features",
+      "target": "character:clione"
+    },
+    {
+      "type": "features",
+      "target": "character:heat"
+    },
+    {
+      "type": "features",
+      "target": "character:wire"
+    },
+    {
+      "type": "features",
+      "target": "character:gig"
+    },
+    {
+      "type": "features",
+      "target": "character:pomp"
+    },
+    {
+      "type": "features",
+      "target": "character:mosh"
+    },
+    {
+      "type": "features",
+      "target": "character:ukon"
+    },
+    {
+      "type": "features",
+      "target": "character:kakunoshin"
     }
   ],
   "slug_history": [

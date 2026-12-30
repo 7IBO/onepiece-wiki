@@ -170,6 +170,17 @@
     {
       "type": "features",
       "target": "character:karoo"
+    },
+    {
+      "type": "features",
+      "target": "character:ikkaku",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:milky"
     }
   ],
   "slug_history": [

@@ -163,6 +163,21 @@
     {
       "type": "features",
       "target": "character:sentomaru"
+    },
+    {
+      "type": "features",
+      "target": "character:jorge",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:heat"
+    },
+    {
+      "type": "features",
+      "target": "character:wire"
     }
   ],
   "slug_history": [

@@ -157,6 +157,18 @@
     {
       "type": "features",
       "target": "character:rimoshifu-killingham"
+    },
+    {
+      "type": "features",
+      "target": "character:skaldi"
+    },
+    {
+      "type": "features",
+      "target": "character:mag"
+    },
+    {
+      "type": "features",
+      "target": "character:karin"
     }
   ],
   "slug_history": [

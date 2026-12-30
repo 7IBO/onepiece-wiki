@@ -112,6 +112,18 @@
     {
       "type": "features",
       "target": "character:shakky"
+    },
+    {
+      "type": "features",
+      "target": "character:manjaro"
+    },
+    {
+      "type": "features",
+      "target": "character:mounblutain"
+    },
+    {
+      "type": "features",
+      "target": "character:turco"
     }
   ],
   "slug_history": [

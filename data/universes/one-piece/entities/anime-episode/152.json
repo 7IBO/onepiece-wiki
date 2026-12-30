@@ -96,6 +96,20 @@
     {
       "type": "features",
       "target": "character:van-augur"
+    },
+    {
+      "type": "features",
+      "target": "character:rivers",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
+    },
+    {
+      "type": "features",
+      "target": "character:eddy",
+      "qualifiers": {
+        "appearance_type": "flashback"
+      }
     }
   ],
   "slug_history": [

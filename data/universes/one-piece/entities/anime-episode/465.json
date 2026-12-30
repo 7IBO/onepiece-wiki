@@ -162,6 +162,14 @@
     {
       "type": "features",
       "target": "character:aokiji"
+    },
+    {
+      "type": "features",
+      "target": "character:rakuyo"
+    },
+    {
+      "type": "features",
+      "target": "character:fossa"
     }
   ],
   "slug_history": [

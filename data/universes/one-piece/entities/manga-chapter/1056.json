@@ -240,6 +240,14 @@
     {
       "type": "features",
       "target": "character:zunesha"
+    },
+    {
+      "type": "features",
+      "target": "character:ikkaku"
+    },
+    {
+      "type": "features",
+      "target": "character:gig"
     }
   ],
   "slug_history": [

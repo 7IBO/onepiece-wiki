@@ -139,6 +139,14 @@
     {
       "type": "features",
       "target": "character:toko"
+    },
+    {
+      "type": "features",
+      "target": "character:kojuro"
+    },
+    {
+      "type": "features",
+      "target": "character:gama-pyonnosuke"
     }
   ],
   "slug_history": [

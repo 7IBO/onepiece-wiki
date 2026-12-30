@@ -122,6 +122,10 @@
     {
       "type": "features",
       "target": "character:minatomo"
+    },
+    {
+      "type": "features",
+      "target": "character:gama-pyonnosuke"
     }
   ],
   "slug_history": [

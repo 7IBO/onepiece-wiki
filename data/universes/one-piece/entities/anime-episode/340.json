@@ -74,6 +74,14 @@
     {
       "type": "features",
       "target": "character:hogback"
+    },
+    {
+      "type": "features",
+      "target": "character:mocdonald"
+    },
+    {
+      "type": "features",
+      "target": "character:pandaman"
     }
   ],
   "slug_history": [

@@ -148,6 +148,10 @@
     {
       "type": "features",
       "target": "character:miss-doublefinger"
+    },
+    {
+      "type": "features",
+      "target": "character:kebi"
     }
   ],
   "slug_history": [

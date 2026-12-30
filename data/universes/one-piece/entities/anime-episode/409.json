@@ -122,6 +122,10 @@
     {
       "type": "features",
       "target": "character:salome"
+    },
+    {
+      "type": "features",
+      "target": "character:nerine"
     }
   ],
   "slug_history": [

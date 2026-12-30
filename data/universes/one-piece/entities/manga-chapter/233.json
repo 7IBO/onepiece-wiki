@@ -122,6 +122,30 @@
     {
       "type": "features",
       "target": "character:shepherd-ju-peter"
+    },
+    {
+      "type": "features",
+      "target": "character:ross"
+    },
+    {
+      "type": "features",
+      "target": "character:eddy"
+    },
+    {
+      "type": "features",
+      "target": "character:hewitt"
+    },
+    {
+      "type": "features",
+      "target": "character:rivers"
+    },
+    {
+      "type": "features",
+      "target": "character:mani"
+    },
+    {
+      "type": "features",
+      "target": "character:muret"
     }
   ],
   "slug_history": [

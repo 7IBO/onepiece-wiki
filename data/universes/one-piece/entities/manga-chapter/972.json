@@ -184,6 +184,14 @@
     {
       "type": "features",
       "target": "character:kaidou"
+    },
+    {
+      "type": "features",
+      "target": "character:sarutobi"
+    },
+    {
+      "type": "features",
+      "target": "character:tsugaru-umi"
     }
   ],
   "slug_history": [

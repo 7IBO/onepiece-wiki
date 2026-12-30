@@ -155,6 +155,18 @@
     {
       "type": "features",
       "target": "character:yokozuna"
+    },
+    {
+      "type": "features",
+      "target": "character:ottoland"
+    },
+    {
+      "type": "features",
+      "target": "character:footbianco"
+    },
+    {
+      "type": "features",
+      "target": "character:schollzo"
     }
   ],
   "slug_history": [

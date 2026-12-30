@@ -169,6 +169,14 @@
     {
       "type": "features",
       "target": "character:zunesha"
+    },
+    {
+      "type": "features",
+      "target": "character:uni"
+    },
+    {
+      "type": "features",
+      "target": "character:ikkaku"
     }
   ],
   "slug_history": [

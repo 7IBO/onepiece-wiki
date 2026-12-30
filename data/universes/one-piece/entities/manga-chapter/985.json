@@ -152,6 +152,14 @@
     {
       "type": "features",
       "target": "character:nekomamushi"
+    },
+    {
+      "type": "features",
+      "target": "character:himuro"
+    },
+    {
+      "type": "features",
+      "target": "character:gangaru"
     }
   ],
   "slug_history": [

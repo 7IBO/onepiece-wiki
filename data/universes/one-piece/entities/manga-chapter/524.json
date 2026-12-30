@@ -187,6 +187,14 @@
     {
       "type": "features",
       "target": "character:heracles"
+    },
+    {
+      "type": "features",
+      "target": "character:mashikaku"
+    },
+    {
+      "type": "features",
+      "target": "character:shanba"
     }
   ],
   "slug_history": [

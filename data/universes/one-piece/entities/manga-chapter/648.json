@@ -210,6 +210,14 @@
       "qualifiers": {
         "appearance_type": "cover_story"
       }
+    },
+    {
+      "type": "features",
+      "target": "character:fillonce"
+    },
+    {
+      "type": "features",
+      "target": "character:lulis"
     }
   ],
   "slug_history": [

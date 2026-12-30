@@ -148,6 +148,18 @@
     {
       "type": "features",
       "target": "character:akainu"
+    },
+    {
+      "type": "features",
+      "target": "character:fossa"
+    },
+    {
+      "type": "features",
+      "target": "character:haruta"
+    },
+    {
+      "type": "features",
+      "target": "character:kingdew"
     }
   ],
   "slug_history": [

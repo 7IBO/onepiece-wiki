@@ -102,6 +102,22 @@
     {
       "type": "features",
       "target": "character:kouzuki-toki"
+    },
+    {
+      "type": "features",
+      "target": "character:rakuyo"
+    },
+    {
+      "type": "features",
+      "target": "character:fossa"
+    },
+    {
+      "type": "features",
+      "target": "character:kingdew"
+    },
+    {
+      "type": "features",
+      "target": "character:epoida"
     }
   ],
   "slug_history": [
