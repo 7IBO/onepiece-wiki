@@ -17,6 +17,15 @@
         "value": "unknown"
       }
     ],
+    "occupation": [
+      {
+        "value": [
+          "pirate",
+          "navigator"
+        ],
+        "since": "manga-chapter:1064"
+      }
+    ],
     "gender": {
       "value": "male"
     }

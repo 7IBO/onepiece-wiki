@@ -12,6 +12,12 @@
         "since": "manga-chapter:853"
       }
     ],
+    "epithet": [
+      {
+        "value_key": "character.zeus.epithet.zeus-the-thundercloud",
+        "since": "manga-chapter:1024"
+      }
+    ],
     "status": [
       {
         "value": "alive",

@@ -12,6 +12,12 @@
         "since": "manga-chapter:561"
       }
     ],
+    "epithet": [
+      {
+        "value_key": "character.vista.epithet.vista-of-the-flower-swords",
+        "since": "manga-chapter:561"
+      }
+    ],
     "status": [
       {
         "value": "alive",
@@ -42,6 +48,14 @@
           "armament"
         ],
         "since": "manga-chapter:597"
+      }
+    ],
+    "occupation": [
+      {
+        "value": [
+          "pirate"
+        ],
+        "since": "manga-chapter:561"
       }
     ],
     "gender": {

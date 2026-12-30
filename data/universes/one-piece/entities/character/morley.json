@@ -12,6 +12,12 @@
         "since": "manga-chapter:904"
       }
     ],
+    "epithet": [
+      {
+        "value_key": "character.morley.epithet.morley-of-fur",
+        "since": "manga-chapter:1024"
+      }
+    ],
     "status": [
       {
         "value": "alive",
@@ -35,7 +41,15 @@
     },
     "blood_type": {
       "value": "F"
-    }
+    },
+    "occupation": [
+      {
+        "value": [
+          "revolutionary"
+        ],
+        "since": "manga-chapter:904"
+      }
+    ]
   },
   "relations": [
     {

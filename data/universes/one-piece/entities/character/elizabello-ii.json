@@ -42,6 +42,14 @@
     "blood_type": {
       "value": "F"
     },
+    "occupation": [
+      {
+        "value": [
+          "royalty"
+        ],
+        "since": "manga-chapter:704"
+      }
+    ],
     "gender": {
       "value": "male"
     }

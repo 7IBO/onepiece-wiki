@@ -50,6 +50,14 @@
         "since": "manga-chapter:1008"
       }
     ],
+    "occupation": [
+      {
+        "value": [
+          "royalty"
+        ],
+        "since": "manga-chapter:1051"
+      }
+    ],
     "gender": {
       "value": "male"
     }

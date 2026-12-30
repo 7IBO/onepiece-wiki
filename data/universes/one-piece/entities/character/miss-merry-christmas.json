@@ -12,6 +12,12 @@
         "since": "manga-chapter:160"
       }
     ],
+    "epithet": [
+      {
+        "value_key": "character.miss-merry-christmas.epithet.town-collapser",
+        "since": "manga-chapter:1024"
+      }
+    ],
     "status": [
       {
         "value": "alive",

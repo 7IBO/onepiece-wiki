@@ -12,6 +12,12 @@
         "since": "manga-chapter:615"
       }
     ],
+    "epithet": [
+      {
+        "value_key": "character.otohime.epithet.incarnation-of-love",
+        "since": "manga-chapter:1024"
+      }
+    ],
     "status": [
       {
         "value": "dead",
@@ -34,6 +40,14 @@
       {
         "value": [
           "observation"
+        ],
+        "since": "manga-chapter:621"
+      }
+    ],
+    "occupation": [
+      {
+        "value": [
+          "royalty"
         ],
         "since": "manga-chapter:621"
       }

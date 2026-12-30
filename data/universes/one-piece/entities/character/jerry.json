@@ -36,6 +36,14 @@
         "source": "databook-card:0396"
       }
     ],
+    "occupation": [
+      {
+        "value": [
+          "government_official"
+        ],
+        "since": "manga-chapter:362"
+      }
+    ],
     "gender": {
       "value": "male"
     }

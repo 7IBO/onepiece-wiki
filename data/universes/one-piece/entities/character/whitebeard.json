@@ -17,6 +17,16 @@
         "since": "manga-chapter:552"
       }
     ],
+    "epithet": [
+      {
+        "value_key": "character.whitebeard.epithet.strongest-man-in-the-world",
+        "since": "manga-chapter:233"
+      },
+      {
+        "value_key": "character.whitebeard.epithet.man-closest-to-one-piece",
+        "since": "manga-chapter:233"
+      }
+    ],
     "status": [
       {
         "value": "alive",

@@ -17,6 +17,14 @@
         "value": "alive",
         "since": "manga-chapter:1130"
       }
+    ],
+    "occupation": [
+      {
+        "value": [
+          "pirate"
+        ],
+        "since": "manga-chapter:1130"
+      }
     ]
   },
   "relations": [

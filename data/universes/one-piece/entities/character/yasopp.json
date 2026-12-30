@@ -12,6 +12,12 @@
         "since": "manga-chapter:25"
       }
     ],
+    "epithet": [
+      {
+        "value_key": "character.yasopp.epithet.chaser",
+        "since": "manga-chapter:1024"
+      }
+    ],
     "status": [
       {
         "value": "alive",
@@ -52,6 +58,15 @@
           "observation"
         ],
         "since": "manga-chapter:1079"
+      }
+    ],
+    "occupation": [
+      {
+        "value": [
+          "pirate",
+          "sniper"
+        ],
+        "since": "manga-chapter:25"
       }
     ],
     "gender": {

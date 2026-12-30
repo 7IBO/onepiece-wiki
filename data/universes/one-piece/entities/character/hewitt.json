@@ -17,6 +17,15 @@
         "value": "unknown"
       }
     ],
+    "occupation": [
+      {
+        "value": [
+          "cook",
+          "pirate"
+        ],
+        "since": "manga-chapter:226"
+      }
+    ],
     "gender": {
       "value": "male"
     }

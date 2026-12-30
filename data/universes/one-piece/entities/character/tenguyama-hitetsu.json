@@ -41,6 +41,14 @@
     "blood_type": {
       "value": "F"
     },
+    "occupation": [
+      {
+        "value": [
+          "blacksmith"
+        ],
+        "since": "manga-chapter:912"
+      }
+    ],
     "gender": {
       "value": "male"
     }

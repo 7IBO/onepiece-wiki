@@ -62,6 +62,14 @@
         "since": "manga-chapter:1055"
       }
     ],
+    "occupation": [
+      {
+        "value": [
+          "marine"
+        ],
+        "since": "manga-chapter:713"
+      }
+    ],
     "gender": {
       "value": "male"
     }

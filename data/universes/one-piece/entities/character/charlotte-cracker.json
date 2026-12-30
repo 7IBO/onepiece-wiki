@@ -56,6 +56,14 @@
         "since": "manga-chapter:837"
       }
     ],
+    "occupation": [
+      {
+        "value": [
+          "pirate"
+        ],
+        "since": "manga-chapter:835"
+      }
+    ],
     "gender": {
       "value": "male"
     }

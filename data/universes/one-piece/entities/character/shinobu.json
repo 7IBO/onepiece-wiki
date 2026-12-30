@@ -12,6 +12,12 @@
         "since": "manga-chapter:921"
       }
     ],
+    "epithet": [
+      {
+        "value_key": "character.shinobu.epithet.shinobu-the-man-killer",
+        "since": "manga-chapter:933"
+      }
+    ],
     "status": [
       {
         "value": "alive",

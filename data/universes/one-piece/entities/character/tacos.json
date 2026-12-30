@@ -21,6 +21,14 @@
     "birthday": {
       "value": "12-09"
     },
+    "occupation": [
+      {
+        "value": [
+          "royalty"
+        ],
+        "since": "manga-chapter:905"
+      }
+    ],
     "gender": {
       "value": "male"
     }

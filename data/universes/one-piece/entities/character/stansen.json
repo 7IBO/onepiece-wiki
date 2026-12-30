@@ -34,6 +34,14 @@
         "source": "sbs:volume-112"
       }
     ],
+    "occupation": [
+      {
+        "value": [
+          "pirate"
+        ],
+        "since": "manga-chapter:897"
+      }
+    ],
     "gender": {
       "value": "male"
     }

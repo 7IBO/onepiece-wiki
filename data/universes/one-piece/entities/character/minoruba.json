@@ -21,6 +21,14 @@
     "birthday": {
       "value": "02-18"
     },
+    "occupation": [
+      {
+        "value": [
+          "bounty_hunter"
+        ],
+        "since": "manga-chapter:646"
+      }
+    ],
     "gender": {
       "value": "male"
     }

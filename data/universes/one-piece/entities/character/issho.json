@@ -7,6 +7,11 @@
   "properties": {
     "name": [
       {
+        "value_key": "character.issho.name.fujitora",
+        "name_type": "alias",
+        "since": "manga-chapter:705"
+      },
+      {
         "value_key": "character.issho.name.common",
         "name_type": "common",
         "since": "manga-chapter:705"

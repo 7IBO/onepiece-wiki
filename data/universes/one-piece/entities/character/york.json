@@ -30,6 +30,14 @@
     "blood_type": {
       "value": "S"
     },
+    "occupation": [
+      {
+        "value": [
+          "noble"
+        ],
+        "since": "manga-chapter:1179"
+      }
+    ],
     "gender": {
       "value": "female"
     }

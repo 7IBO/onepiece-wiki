@@ -18,6 +18,15 @@
         "since": "manga-chapter:1024"
       }
     ],
+    "occupation": [
+      {
+        "value": [
+          "samurai",
+          "pirate"
+        ],
+        "since": "manga-chapter:1024"
+      }
+    ],
     "gender": {
       "value": "male"
     }

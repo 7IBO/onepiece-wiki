@@ -17,6 +17,12 @@
         "since": "manga-chapter:532"
       }
     ],
+    "epithet": [
+      {
+        "value_key": "character.mr-3.epithet.loan-shark",
+        "since": "manga-chapter:1024"
+      }
+    ],
     "status": [
       {
         "value": "alive",
@@ -53,6 +59,14 @@
         "value": 37,
         "since": "manga-chapter:803",
         "source": "databook-card:0147"
+      }
+    ],
+    "occupation": [
+      {
+        "value": [
+          "pirate"
+        ],
+        "since": "manga-chapter:803"
       }
     ],
     "gender": {

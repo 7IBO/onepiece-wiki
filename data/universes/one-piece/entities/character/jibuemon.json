@@ -18,6 +18,14 @@
         "since": "manga-chapter:959"
       }
     ],
+    "occupation": [
+      {
+        "value": [
+          "samurai"
+        ],
+        "since": "manga-chapter:959"
+      }
+    ],
     "gender": {
       "value": "male"
     }

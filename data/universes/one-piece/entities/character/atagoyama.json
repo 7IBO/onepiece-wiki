@@ -18,6 +18,14 @@
         "since": "manga-chapter:915"
       }
     ],
+    "occupation": [
+      {
+        "value": [
+          "martial_artist"
+        ],
+        "since": "manga-chapter:915"
+      }
+    ],
     "gender": {
       "value": "male"
     }

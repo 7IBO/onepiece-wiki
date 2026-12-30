@@ -17,6 +17,21 @@
         "value": "unknown"
       }
     ],
+    "occupation": [
+      {
+        "value": [
+          "pirate"
+        ],
+        "since": "manga-chapter:226"
+      },
+      {
+        "value": [
+          "swordsman",
+          "pirate"
+        ],
+        "since": "manga-chapter:231"
+      }
+    ],
     "gender": {
       "value": "male"
     }

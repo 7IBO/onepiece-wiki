@@ -18,6 +18,14 @@
         "since": "manga-chapter:934"
       }
     ],
+    "occupation": [
+      {
+        "value": [
+          "pirate"
+        ],
+        "since": "manga-chapter:934"
+      }
+    ],
     "gender": {
       "value": "male"
     }

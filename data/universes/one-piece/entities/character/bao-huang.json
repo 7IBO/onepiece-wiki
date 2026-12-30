@@ -18,6 +18,14 @@
         "since": "manga-chapter:979"
       }
     ],
+    "occupation": [
+      {
+        "value": [
+          "pirate"
+        ],
+        "since": "manga-chapter:979"
+      }
+    ],
     "gender": {
       "value": "female"
     }

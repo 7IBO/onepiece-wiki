@@ -12,6 +12,12 @@
         "since": "manga-chapter:226"
       }
     ],
+    "epithet": [
+      {
+        "value_key": "character.shoujou.epithet.sonar-king",
+        "since": "manga-chapter:226"
+      }
+    ],
     "status": [
       {
         "value": "alive",
@@ -46,6 +52,14 @@
         "value": 27,
         "since": "manga-chapter:643",
         "source": "databook-card:0251"
+      }
+    ],
+    "occupation": [
+      {
+        "value": [
+          "pirate"
+        ],
+        "since": "manga-chapter:226"
       }
     ],
     "gender": {

@@ -18,6 +18,14 @@
         "since": "manga-chapter:905"
       }
     ],
+    "occupation": [
+      {
+        "value": [
+          "royalty"
+        ],
+        "since": "manga-chapter:905"
+      }
+    ],
     "gender": {
       "value": "female"
     }

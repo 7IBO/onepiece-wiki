@@ -37,6 +37,14 @@
         "source": "databook-card:1189"
       }
     ],
+    "occupation": [
+      {
+        "value": [
+          "revolutionary"
+        ],
+        "since": "manga-chapter:904"
+      }
+    ],
     "gender": {
       "value": "male"
     }

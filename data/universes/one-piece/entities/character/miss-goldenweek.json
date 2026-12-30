@@ -12,6 +12,12 @@
         "since": "manga-chapter:117"
       }
     ],
+    "epithet": [
+      {
+        "value_key": "character.miss-goldenweek.epithet.flag-bearer-of-freedom",
+        "since": "manga-chapter:1024"
+      }
+    ],
     "status": [
       {
         "value": "alive",

@@ -17,6 +17,14 @@
         "value": "dead"
       }
     ],
+    "occupation": [
+      {
+        "value": [
+          "royalty"
+        ],
+        "since": "manga-chapter:1024"
+      }
+    ],
     "gender": {
       "value": "male"
     }

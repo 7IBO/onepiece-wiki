@@ -12,6 +12,12 @@
         "since": "manga-chapter:44"
       }
     ],
+    "epithet": [
+      {
+        "value_key": "character.krieg.epithet.pirate-fleet-admiral",
+        "since": "manga-chapter:46"
+      }
+    ],
     "status": [
       {
         "value": "alive",
@@ -45,6 +51,14 @@
         "value": 44,
         "since": "manga-chapter:1117",
         "source": "sbs:volume-84"
+      }
+    ],
+    "occupation": [
+      {
+        "value": [
+          "pirate"
+        ],
+        "since": "manga-chapter:45"
       }
     ],
     "gender": {

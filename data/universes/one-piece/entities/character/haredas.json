@@ -41,6 +41,14 @@
         "source": "databook-card:0564"
       }
     ],
+    "occupation": [
+      {
+        "value": [
+          "scientist"
+        ],
+        "since": "manga-chapter:592"
+      }
+    ],
     "gender": {
       "value": "male"
     }

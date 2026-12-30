@@ -34,6 +34,14 @@
     "blood_type": {
       "value": "F"
     },
+    "occupation": [
+      {
+        "value": [
+          "doctor"
+        ],
+        "since": "manga-chapter:140"
+      }
+    ],
     "gender": {
       "value": "male"
     }

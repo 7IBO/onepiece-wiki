@@ -26,7 +26,15 @@
     ],
     "birthday": {
       "value": "12-02"
-    }
+    },
+    "occupation": [
+      {
+        "value": [
+          "pirate"
+        ],
+        "since": "manga-chapter:845"
+      }
+    ]
   },
   "relations": [
     {

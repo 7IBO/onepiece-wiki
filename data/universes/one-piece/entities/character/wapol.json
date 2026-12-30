@@ -47,6 +47,14 @@
         "source": "sbs:volume-84"
       }
     ],
+    "occupation": [
+      {
+        "value": [
+          "royalty"
+        ],
+        "since": "manga-chapter:133"
+      }
+    ],
     "gender": {
       "value": "male"
     }

@@ -34,6 +34,14 @@
     "blood_type": {
       "value": "F"
     },
+    "occupation": [
+      {
+        "value": [
+          "revolutionary"
+        ],
+        "since": "manga-chapter:1097"
+      }
+    ],
     "gender": {
       "value": "female"
     }

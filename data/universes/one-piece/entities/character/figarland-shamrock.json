@@ -28,6 +28,14 @@
     "birthday": {
       "value": "03-09"
     },
+    "occupation": [
+      {
+        "value": [
+          "noble"
+        ],
+        "since": "manga-chapter:1137"
+      }
+    ],
     "gender": {
       "value": "male"
     }

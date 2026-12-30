@@ -17,6 +17,12 @@
         "since": "manga-chapter:228"
       }
     ],
+    "epithet": [
+      {
+        "value_key": "character.noland.epithet.liar-noland",
+        "since": "manga-chapter:227"
+      }
+    ],
     "status": [
       {
         "value": "dead",
@@ -35,6 +41,14 @@
     "blood_type": {
       "value": "S"
     },
+    "occupation": [
+      {
+        "value": [
+          "explorer"
+        ],
+        "since": "manga-chapter:227"
+      }
+    ],
     "gender": {
       "value": "male"
     }

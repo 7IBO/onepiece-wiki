@@ -18,6 +18,14 @@
         "since": "manga-chapter:1086"
       }
     ],
+    "occupation": [
+      {
+        "value": [
+          "noble"
+        ],
+        "since": "manga-chapter:1086"
+      }
+    ],
     "gender": {
       "value": "male"
     }

@@ -35,6 +35,14 @@
     "blood_type": {
       "value": "X"
     },
+    "occupation": [
+      {
+        "value": [
+          "ninja"
+        ],
+        "since": "manga-chapter:931"
+      }
+    ],
     "gender": {
       "value": "male"
     }

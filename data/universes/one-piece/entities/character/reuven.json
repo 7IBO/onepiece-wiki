@@ -22,6 +22,14 @@
         "since": "manga-chapter:1186"
       }
     ],
+    "occupation": [
+      {
+        "value": [
+          "royalty"
+        ],
+        "since": "manga-chapter:1183"
+      }
+    ],
     "gender": {
       "value": "male"
     }

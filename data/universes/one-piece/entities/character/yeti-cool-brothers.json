@@ -42,6 +42,21 @@
     "blood_type": {
       "value": "S"
     },
+    "occupation": [
+      {
+        "value": [
+          "mercenary"
+        ],
+        "since": "manga-chapter:665"
+      },
+      {
+        "value": [
+          "mercenary",
+          "assassin"
+        ],
+        "since": "manga-chapter:666"
+      }
+    ],
     "gender": {
       "value": "male"
     }

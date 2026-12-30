@@ -12,6 +12,12 @@
         "since": "manga-chapter:853"
       }
     ],
+    "epithet": [
+      {
+        "value_key": "character.prometheus.epithet.prometheus-the-sun",
+        "since": "manga-chapter:1024"
+      }
+    ],
     "status": [
       {
         "value": "unknown"
