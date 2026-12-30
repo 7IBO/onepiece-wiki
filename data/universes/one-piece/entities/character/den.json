@@ -51,7 +51,10 @@
   "relations": [
     {
       "type": "resides-in",
-      "target": "location:sea-forest"
+      "target": "location:sea-forest",
+      "qualifiers": {
+        "since": "manga-chapter:616"
+      }
     },
     {
       "type": "depicted-by",

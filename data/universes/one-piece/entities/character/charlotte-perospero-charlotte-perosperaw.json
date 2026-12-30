@@ -76,7 +76,10 @@
     },
     {
       "type": "ate-fruit",
-      "target": "devil-fruit:pero-pero-no-mi"
+      "target": "devil-fruit:pero-pero-no-mi",
+      "qualifiers": {
+        "since": "manga-chapter:834"
+      }
     },
     {
       "type": "depicted-by",

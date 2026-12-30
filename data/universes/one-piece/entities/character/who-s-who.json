@@ -63,7 +63,10 @@
   "relations": [
     {
       "type": "ate-fruit",
-      "target": "devil-fruit:neko-neko-no-mi-model-saber-tiger"
+      "target": "devil-fruit:neko-neko-no-mi-model-saber-tiger",
+      "qualifiers": {
+        "since": "manga-chapter:998"
+      }
     },
     {
       "type": "member-of",
@@ -79,6 +82,16 @@
       "target": "image:portrait-who-s-who",
       "qualifiers": {
         "role": "primary_portrait"
+      }
+    },
+    {
+      "type": "member-of",
+      "target": "crew:who-s-who-pirates",
+      "qualifiers": {
+        "role": "captain",
+        "since": "manga-chapter:1024",
+        "until": "manga-chapter:1024",
+        "loyalty_status": "former_member"
       }
     }
   ]

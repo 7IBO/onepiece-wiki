@@ -61,6 +61,13 @@
       "qualifiers": {
         "role": "primary_portrait"
       }
+    },
+    {
+      "type": "ate-fruit",
+      "target": "devil-fruit:tori-tori-no-mi-model-albatross",
+      "qualifiers": {
+        "since": "manga-chapter:860"
+      }
     }
   ]
 }

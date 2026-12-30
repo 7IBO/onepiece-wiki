@@ -124,6 +124,13 @@
       "qualifiers": {
         "role": "primary_portrait"
       }
+    },
+    {
+      "type": "wields-weapon",
+      "target": "weapon:murakumogiri",
+      "qualifiers": {
+        "since": "manga-chapter:942"
+      }
     }
   ]
 }

@@ -32,7 +32,10 @@
     },
     {
       "type": "ate-fruit",
-      "target": "devil-fruit:inu-inu-no-mi-model-tanuki"
+      "target": "devil-fruit:inu-inu-no-mi-model-tanuki",
+      "qualifiers": {
+        "since": "manga-chapter:911"
+      }
     },
     {
       "type": "depicted-by",

@@ -85,7 +85,10 @@
     },
     {
       "type": "resides-in",
-      "target": "location:karai-bari-island"
+      "target": "location:karai-bari-island",
+      "qualifiers": {
+        "since": "manga-chapter:803"
+      }
     },
     {
       "type": "member-of",

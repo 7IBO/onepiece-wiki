@@ -16,5 +16,13 @@
       "value": "unknown"
     }
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "held-by",
+      "target": "character:gaimon",
+      "qualifiers": {
+        "since": "manga-chapter:1024"
+      }
+    }
+  ]
 }

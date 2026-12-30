@@ -63,7 +63,10 @@
     },
     {
       "type": "ate-fruit",
-      "target": "devil-fruit:hoya-hoya-no-mi"
+      "target": "devil-fruit:hoya-hoya-no-mi",
+      "qualifiers": {
+        "since": "manga-chapter:864"
+      }
     },
     {
       "type": "depicted-by",

@@ -63,7 +63,10 @@
     },
     {
       "type": "ate-fruit",
-      "target": "devil-fruit:netsu-netsu-no-mi"
+      "target": "devil-fruit:netsu-netsu-no-mi",
+      "qualifiers": {
+        "since": "manga-chapter:864"
+      }
     },
     {
       "type": "depicted-by",

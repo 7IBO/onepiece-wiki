@@ -57,6 +57,7 @@
   ],
   "allowed_relations": [
     "crewed-by",
+    "held-by",
     "flies-flag",
     "replaces",
     "made-of",

@@ -83,6 +83,13 @@
       "qualifiers": {
         "role": "primary_portrait"
       }
+    },
+    {
+      "type": "ate-fruit",
+      "target": "devil-fruit:ryu-ryu-no-mi-model-pteranodon",
+      "qualifiers": {
+        "since": "manga-chapter:930"
+      }
     }
   ]
 }

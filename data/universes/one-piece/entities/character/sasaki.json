@@ -68,6 +68,16 @@
       "qualifiers": {
         "role": "primary_portrait"
       }
+    },
+    {
+      "type": "member-of",
+      "target": "crew:sasaki-pirates",
+      "qualifiers": {
+        "role": "captain",
+        "since": "manga-chapter:1024",
+        "until": "manga-chapter:1024",
+        "loyalty_status": "former_member"
+      }
     }
   ]
 }

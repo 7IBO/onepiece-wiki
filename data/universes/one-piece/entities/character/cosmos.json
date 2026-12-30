@@ -36,7 +36,10 @@
   "relations": [
     {
       "type": "resides-in",
-      "target": "location:amazon-lily"
+      "target": "location:amazon-lily",
+      "qualifiers": {
+        "since": "manga-chapter:532"
+      }
     },
     {
       "type": "depicted-by",

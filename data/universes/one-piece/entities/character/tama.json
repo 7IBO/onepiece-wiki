@@ -52,6 +52,13 @@
       "qualifiers": {
         "since": "manga-chapter:1065"
       }
+    },
+    {
+      "type": "ate-fruit",
+      "target": "devil-fruit:kibi-kibi-no-mi",
+      "qualifiers": {
+        "since": "manga-chapter:911"
+      }
     }
   ]
 }

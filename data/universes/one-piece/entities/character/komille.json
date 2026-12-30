@@ -38,7 +38,10 @@
   "relations": [
     {
       "type": "resides-in",
-      "target": "location:g-2"
+      "target": "location:g-2",
+      "qualifiers": {
+        "since": "manga-chapter:289"
+      }
     },
     {
       "type": "member-of",

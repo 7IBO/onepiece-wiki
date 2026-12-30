@@ -55,6 +55,13 @@
       "qualifiers": {
         "since": "manga-chapter:970"
       }
+    },
+    {
+      "type": "ate-fruit",
+      "target": "devil-fruit:juku-juku-no-mi",
+      "qualifiers": {
+        "since": "manga-chapter:924"
+      }
     }
   ]
 }

@@ -68,6 +68,13 @@
         "relation_kind": "mother",
         "since": "manga-chapter:646"
       }
+    },
+    {
+      "type": "wields-weapon",
+      "target": "weapon:burn-blade",
+      "qualifiers": {
+        "since": "manga-chapter:264"
+      }
     }
   ]
 }

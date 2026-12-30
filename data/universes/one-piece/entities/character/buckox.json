@@ -28,7 +28,10 @@
   "relations": [
     {
       "type": "resides-in",
-      "target": "location:island-of-rare-animals"
+      "target": "location:island-of-rare-animals",
+      "qualifiers": {
+        "since": "manga-chapter:22"
+      }
     },
     {
       "type": "depicted-by",

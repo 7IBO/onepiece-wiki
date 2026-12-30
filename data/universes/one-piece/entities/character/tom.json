@@ -43,6 +43,7 @@
       "type": "member-of",
       "target": "organization:tom-s-workers",
       "qualifiers": {
+        "role": "leader",
         "since": "manga-chapter:346"
       }
     }

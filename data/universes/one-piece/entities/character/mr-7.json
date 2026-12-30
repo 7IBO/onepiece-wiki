@@ -37,6 +37,13 @@
       "qualifiers": {
         "role": "primary_portrait"
       }
+    },
+    {
+      "type": "wields-weapon",
+      "target": "weapon:yellow-gun",
+      "qualifiers": {
+        "since": "manga-chapter:205"
+      }
     }
   ]
 }

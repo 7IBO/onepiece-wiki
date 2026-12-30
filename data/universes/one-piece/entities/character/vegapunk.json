@@ -80,6 +80,7 @@
       "type": "member-of",
       "target": "organization:ssg",
       "qualifiers": {
+        "role": "leader",
         "since": "manga-chapter:1066"
       }
     },

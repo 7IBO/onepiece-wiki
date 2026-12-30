@@ -22,7 +22,10 @@
   "relations": [
     {
       "type": "resides-in",
-      "target": "location:elbaph"
+      "target": "location:elbaph",
+      "qualifiers": {
+        "since": "manga-chapter:1134"
+      }
     },
     {
       "type": "ate-fruit",

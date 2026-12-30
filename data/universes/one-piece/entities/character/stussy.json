@@ -77,6 +77,13 @@
       "qualifiers": {
         "role": "primary_portrait"
       }
+    },
+    {
+      "type": "ate-fruit",
+      "target": "devil-fruit:batto-batto-no-mi",
+      "qualifiers": {
+        "since": "manga-chapter:1072"
+      }
     }
   ]
 }

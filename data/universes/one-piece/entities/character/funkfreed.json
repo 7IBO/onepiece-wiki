@@ -33,7 +33,10 @@
   "relations": [
     {
       "type": "ate-fruit",
-      "target": "devil-fruit:zou-zou-no-mi"
+      "target": "devil-fruit:zou-zou-no-mi",
+      "qualifiers": {
+        "since": "manga-chapter:400"
+      }
     },
     {
       "type": "depicted-by",

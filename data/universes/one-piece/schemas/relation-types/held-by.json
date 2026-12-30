@@ -14,7 +14,8 @@
   },
   "valid_from_types": [
     "devil-fruit",
-    "document"
+    "document",
+    "ship"
   ],
   "valid_to_types": [
     "character",

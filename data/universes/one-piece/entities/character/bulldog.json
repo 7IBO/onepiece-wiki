@@ -25,7 +25,10 @@
   "relations": [
     {
       "type": "resides-in",
-      "target": "location:sorbet-kingdom"
+      "target": "location:sorbet-kingdom",
+      "qualifiers": {
+        "since": "manga-chapter:1099"
+      }
     },
     {
       "type": "depicted-by",

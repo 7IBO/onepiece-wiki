@@ -117,6 +117,20 @@
         "relation_kind": "daughter",
         "since": "manga-chapter:955"
       }
+    },
+    {
+      "type": "wields-weapon",
+      "target": "weapon:ame-no-habakiri",
+      "qualifiers": {
+        "since": "manga-chapter:954"
+      }
+    },
+    {
+      "type": "wields-weapon",
+      "target": "weapon:enma",
+      "qualifiers": {
+        "since": "manga-chapter:954"
+      }
     }
   ]
 }

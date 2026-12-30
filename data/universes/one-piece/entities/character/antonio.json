@@ -28,7 +28,10 @@
   "relations": [
     {
       "type": "resides-in",
-      "target": "location:sabaody-archipelago"
+      "target": "location:sabaody-archipelago",
+      "qualifiers": {
+        "since": "manga-chapter:497"
+      }
     },
     {
       "type": "depicted-by",

@@ -27,6 +27,7 @@
       "type": "member-of",
       "target": "crew:silver-pirate-alliance",
       "qualifiers": {
+        "role": "captain",
         "since": "anime-episode:746"
       }
     },

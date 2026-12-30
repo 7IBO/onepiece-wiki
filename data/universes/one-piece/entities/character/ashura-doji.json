@@ -85,6 +85,7 @@
       "type": "member-of",
       "target": "organization:mt-atama-thieves",
       "qualifiers": {
+        "role": "leader",
         "since": "manga-chapter:920"
       }
     },

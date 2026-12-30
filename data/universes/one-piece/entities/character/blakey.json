@@ -25,7 +25,10 @@
   "relations": [
     {
       "type": "resides-in",
-      "target": "location:ryugu-kingdom"
+      "target": "location:ryugu-kingdom",
+      "qualifiers": {
+        "since": "manga-chapter:649"
+      }
     },
     {
       "type": "depicted-by",

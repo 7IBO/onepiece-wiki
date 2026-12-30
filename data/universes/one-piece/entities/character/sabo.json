@@ -124,6 +124,13 @@
         "relation_kind": "sworn_brother",
         "since": "manga-chapter:585"
       }
+    },
+    {
+      "type": "ate-fruit",
+      "target": "devil-fruit:mera-mera-no-mi",
+      "qualifiers": {
+        "since": "manga-chapter:744"
+      }
     }
   ]
 }

@@ -83,6 +83,13 @@
         "relation_kind": "son",
         "since": "manga-chapter:1154"
       }
+    },
+    {
+      "type": "wields-weapon",
+      "target": "weapon:eclipse",
+      "qualifiers": {
+        "since": "manga-chapter:1166"
+      }
     }
   ]
 }

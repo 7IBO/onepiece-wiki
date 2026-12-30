@@ -64,7 +64,10 @@
     },
     {
       "type": "ate-fruit",
-      "target": "devil-fruit:memo-memo-no-mi"
+      "target": "devil-fruit:memo-memo-no-mi",
+      "qualifiers": {
+        "since": "manga-chapter:851"
+      }
     },
     {
       "type": "depicted-by",

@@ -773,6 +773,7 @@
         "crewed-by",
         "depicted-by",
         "flies-flag",
+        "held-by",
         "made-of",
         "replaces"
       ]
@@ -2924,7 +2925,8 @@
     "held-by": {
       "valid_from_types": [
         "devil-fruit",
-        "document"
+        "document",
+        "ship"
       ],
       "valid_to_types": [
         "character",

@@ -52,7 +52,10 @@
   "relations": [
     {
       "type": "resides-in",
-      "target": "location:flower-capital"
+      "target": "location:flower-capital",
+      "qualifiers": {
+        "since": "manga-chapter:931"
+      }
     },
     {
       "type": "member-of",

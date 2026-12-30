@@ -32,7 +32,10 @@
   "relations": [
     {
       "type": "resides-in",
-      "target": "location:hachinosu"
+      "target": "location:hachinosu",
+      "qualifiers": {
+        "since": "manga-chapter:1096"
+      }
     },
     {
       "type": "depicted-by",

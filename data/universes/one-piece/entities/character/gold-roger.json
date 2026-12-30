@@ -109,6 +109,13 @@
         "relation_kind": "partner",
         "since": "manga-chapter:550"
       }
+    },
+    {
+      "type": "wields-weapon",
+      "target": "weapon:ace",
+      "qualifiers": {
+        "since": "manga-chapter:1024"
+      }
     }
   ]
 }

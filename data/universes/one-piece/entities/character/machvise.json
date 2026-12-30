@@ -54,6 +54,13 @@
       "qualifiers": {
         "role": "primary_portrait"
       }
+    },
+    {
+      "type": "ate-fruit",
+      "target": "devil-fruit:ton-ton-no-mi",
+      "qualifiers": {
+        "since": "manga-chapter:735"
+      }
     }
   ]
 }

@@ -362,7 +362,7 @@ Allowed relations: `wielded-by`, `forged-by`, `depicted-by`.
 | `destroyed_at`    | no       | no         | no          | source_ref              |
 | `description_key` | no       | no         | yes         |                         |
 
-Allowed relations: `crewed-by`, `flies-flag`,
+Allowed relations: `crewed-by`, `held-by`, `flies-flag`,
 `replaced-by`, `replaces`, `depicted-by`.
 
 ---
@@ -779,7 +779,8 @@ vocabulary, § 5.53.)
 | `replaces`   | `ship`         | `ship`  | `replaced-by` | since        |
 
 (ADR-099 removed `captains`: ship↔people routes through the crew,
-`crewed-by` + incoming `member-of` roles.)
+`crewed-by` + incoming `member-of` roles. A ship with no crew names its
+owner with `held-by`, ADR-154.)
 
 ### 4.8 Source ↔ entity
 
@@ -839,7 +840,8 @@ the character's narrative `role` in the arc.)
 | ----------- | ---------- | --------------------------------- | -------- | ------------ |
 | `issued-by` | `document` | `organization`/`crew`/`character` | `Issued` | since, until |
 
-`profiles`, `held-by` and `depicted-by` accept `document` as source since ADR-094.
+`profiles`, `held-by` and `depicted-by` accept `document` as source since ADR-094,
+and `held-by` accepts `ship` since ADR-154.
 
 ### 4.14 Cast & staff (real-world)
 

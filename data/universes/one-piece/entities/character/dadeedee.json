@@ -25,7 +25,10 @@
   "relations": [
     {
       "type": "resides-in",
-      "target": "location:cocoyasi-village"
+      "target": "location:cocoyasi-village",
+      "qualifiers": {
+        "since": "manga-chapter:79"
+      }
     },
     {
       "type": "depicted-by",

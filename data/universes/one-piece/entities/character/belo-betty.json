@@ -49,7 +49,10 @@
   "relations": [
     {
       "type": "ate-fruit",
-      "target": "devil-fruit:kobu-kobu-no-mi"
+      "target": "devil-fruit:kobu-kobu-no-mi",
+      "qualifiers": {
+        "since": "manga-chapter:904"
+      }
     },
     {
       "type": "member-of",

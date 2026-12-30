@@ -54,6 +54,13 @@
       "qualifiers": {
         "since": "manga-chapter:1061"
       }
+    },
+    {
+      "type": "wields-weapon",
+      "target": "weapon:flower-bullets",
+      "qualifiers": {
+        "since": "manga-chapter:1080"
+      }
     }
   ]
 }

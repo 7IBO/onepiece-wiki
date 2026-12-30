@@ -33,6 +33,13 @@
         "since": "manga-chapter:205",
         "until": "manga-chapter:218"
       }
+    },
+    {
+      "type": "wields-weapon",
+      "target": "weapon:gero-gero-gun",
+      "qualifiers": {
+        "since": "manga-chapter:205"
+      }
     }
   ]
 }

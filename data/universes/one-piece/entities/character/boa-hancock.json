@@ -100,6 +100,7 @@
       "type": "member-of",
       "target": "organization:gorgon-sisters",
       "qualifiers": {
+        "role": "leader",
         "since": "manga-chapter:517"
       }
     },

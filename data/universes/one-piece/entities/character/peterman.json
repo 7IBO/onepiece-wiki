@@ -30,6 +30,7 @@
       "type": "member-of",
       "target": "organization:hound-pets",
       "qualifiers": {
+        "role": "leader",
         "since": "manga-chapter:501"
       }
     }

@@ -55,6 +55,76 @@
       "qualifiers": {
         "since": "manga-chapter:1179"
       }
+    },
+    {
+      "type": "wields-weapon",
+      "target": "weapon:stigma",
+      "qualifiers": {
+        "since": "manga-chapter:1187"
+      }
+    },
+    {
+      "type": "wields-weapon",
+      "target": "weapon:axe-of-xingtian",
+      "qualifiers": {
+        "since": "manga-chapter:1189"
+      }
+    },
+    {
+      "type": "wields-weapon",
+      "target": "weapon:honebami-toshiro",
+      "qualifiers": {
+        "since": "manga-chapter:1189"
+      }
+    },
+    {
+      "type": "wields-weapon",
+      "target": "weapon:longinus",
+      "qualifiers": {
+        "since": "manga-chapter:1189"
+      }
+    },
+    {
+      "type": "wields-weapon",
+      "target": "weapon:fragarach",
+      "qualifiers": {
+        "since": "manga-chapter:1189"
+      }
+    },
+    {
+      "type": "wields-weapon",
+      "target": "weapon:tohu",
+      "qualifiers": {
+        "since": "manga-chapter:1189"
+      }
+    },
+    {
+      "type": "wields-weapon",
+      "target": "weapon:gram",
+      "qualifiers": {
+        "since": "manga-chapter:1189"
+      }
+    },
+    {
+      "type": "wields-weapon",
+      "target": "weapon:muramasa",
+      "qualifiers": {
+        "since": "manga-chapter:1189"
+      }
+    },
+    {
+      "type": "wields-weapon",
+      "target": "weapon:nemesis",
+      "qualifiers": {
+        "since": "manga-chapter:1181"
+      }
+    },
+    {
+      "type": "wields-weapon",
+      "target": "weapon:bohu",
+      "qualifiers": {
+        "since": "manga-chapter:1188"
+      }
     }
   ]
 }

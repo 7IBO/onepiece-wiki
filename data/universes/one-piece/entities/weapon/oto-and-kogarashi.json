@@ -9,12 +9,12 @@
       {
         "value_key": "weapon.oto-and-kogarashi.name.common",
         "name_type": "common",
-        "since": "manga-chapter:0"
+        "since": "manga-chapter:1166"
       },
       {
         "value_key": "weapon.oto-and-kogarashi.name.literal-meaning",
         "name_type": "literal_meaning",
-        "since": "manga-chapter:0"
+        "since": "manga-chapter:1166"
       }
     ],
     "weapon_type": {

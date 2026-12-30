@@ -50,6 +50,13 @@
         "relation_kind": "grandfather",
         "since": "manga-chapter:974"
       }
+    },
+    {
+      "type": "wields-weapon",
+      "target": "weapon:wado-ichimonji",
+      "qualifiers": {
+        "since": "manga-chapter:97"
+      }
     }
   ]
 }

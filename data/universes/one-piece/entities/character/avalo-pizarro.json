@@ -61,7 +61,10 @@
     },
     {
       "type": "ate-fruit",
-      "target": "devil-fruit:shima-shima-no-mi"
+      "target": "devil-fruit:shima-shima-no-mi",
+      "qualifiers": {
+        "since": "manga-chapter:1080"
+      }
     },
     {
       "type": "depicted-by",

@@ -16,5 +16,20 @@
       "value": "unknown"
     }
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "held-by",
+      "target": "character:yosaku",
+      "qualifiers": {
+        "since": "manga-chapter:624"
+      }
+    },
+    {
+      "type": "held-by",
+      "target": "character:johnny",
+      "qualifiers": {
+        "since": "manga-chapter:624"
+      }
+    }
+  ]
 }
