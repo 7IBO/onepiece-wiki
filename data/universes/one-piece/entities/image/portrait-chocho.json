@@ -1,0 +1,41 @@
+{
+  "id": "image:portrait-chocho",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-chocho",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-chocho-a5dd7b269327.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/8d808af4-b3b9-4915-89b0-008e56aa707a"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 640
+    },
+    "image_height": {
+      "value": 475
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:921"
+    }
+  },
+  "relations": []
+}

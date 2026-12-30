@@ -1,0 +1,41 @@
+{
+  "id": "image:portrait-kalifa",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-kalifa",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-kalifa-34ebce8c7ac3.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/6bd2c831-eefd-4a93-bb59-f777a221bd2f"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 453
+    },
+    "image_height": {
+      "value": 994
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:1100"
+    }
+  },
+  "relations": []
+}

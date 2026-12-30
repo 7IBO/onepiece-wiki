@@ -55,6 +55,13 @@
       "qualifiers": {
         "since": "manga-chapter:674"
       }
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-browndros-beardriguez",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

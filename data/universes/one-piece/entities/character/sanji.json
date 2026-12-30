@@ -70,6 +70,13 @@
       "qualifiers": {
         "since": "manga-chapter:812"
       }
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-sanji",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

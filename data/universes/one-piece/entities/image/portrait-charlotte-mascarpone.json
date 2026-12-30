@@ -1,0 +1,44 @@
+{
+  "id": "image:portrait-charlotte-mascarpone",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-charlotte-mascarpone",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-charlotte-mascarpone-e46d28cbd5c9.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/a8eb930c-be19-4556-8698-cee6a5cf1f81"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 424
+    },
+    "image_height": {
+      "value": 768
+    },
+    "image_hue": {
+      "value": 273
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:845"
+    }
+  },
+  "relations": []
+}

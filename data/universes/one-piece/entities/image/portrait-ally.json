@@ -1,0 +1,44 @@
+{
+  "id": "image:portrait-ally",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-ally",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-ally-54d4efae31a3.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/67b4d88b-9af4-46aa-9306-248b99ddbad5"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 230
+    },
+    "image_height": {
+      "value": 345
+    },
+    "image_hue": {
+      "value": 42
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:658"
+    }
+  },
+  "relations": []
+}

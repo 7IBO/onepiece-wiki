@@ -1,0 +1,44 @@
+{
+  "id": "image:portrait-uweshall-notpass",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-uweshall-notpass",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-uweshall-notpass-14e0d7a2de16.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/52195b2f-727d-4a5a-ac68-f8f8dab5b8a4"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 640
+    },
+    "image_height": {
+      "value": 532
+    },
+    "image_hue": {
+      "value": 212
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:548"
+    }
+  },
+  "relations": []
+}

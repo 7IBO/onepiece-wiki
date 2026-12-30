@@ -64,6 +64,13 @@
       "qualifiers": {
         "since": "manga-chapter:900"
       }
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-charlotte-smoothie",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

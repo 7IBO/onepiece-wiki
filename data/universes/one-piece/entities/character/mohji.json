@@ -59,6 +59,13 @@
       "qualifiers": {
         "since": "manga-chapter:1058"
       }
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-mohji",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

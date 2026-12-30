@@ -23,6 +23,13 @@
     {
       "type": "resides-in",
       "target": "location:dressrosa"
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-demoni-aiyo",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

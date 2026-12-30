@@ -65,6 +65,13 @@
       "qualifiers": {
         "since": "manga-chapter:859"
       }
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-capone-bege",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

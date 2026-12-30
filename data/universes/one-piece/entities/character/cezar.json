@@ -23,6 +23,13 @@
     {
       "type": "resides-in",
       "target": "location:ilisia-kingdom"
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-cezar",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

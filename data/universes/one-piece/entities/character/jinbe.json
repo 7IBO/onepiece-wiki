@@ -72,6 +72,13 @@
         "since": "manga-chapter:528",
         "until": "manga-chapter:557"
       }
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-jinbe",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

@@ -36,5 +36,13 @@
       "value": "S"
     }
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-carne",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
+    }
+  ]
 }

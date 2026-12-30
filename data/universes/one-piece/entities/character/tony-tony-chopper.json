@@ -66,6 +66,13 @@
       "qualifiers": {
         "since": "manga-chapter:139"
       }
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-tony-tony-chopper",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

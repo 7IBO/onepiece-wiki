@@ -1,0 +1,41 @@
+{
+  "id": "image:portrait-charlotte-compote",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-charlotte-compote",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-charlotte-compote-bbe7ef736849.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/a7e2358e-73b1-4e17-9c5f-ef9012ac48b1"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 640
+    },
+    "image_height": {
+      "value": 626
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:860"
+    }
+  },
+  "relations": []
+}

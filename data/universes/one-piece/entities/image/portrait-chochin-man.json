@@ -1,0 +1,41 @@
+{
+  "id": "image:portrait-chochin-man",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-chochin-man",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-chochin-man-75446e7a98e6.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-manga"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/0eb2cdaa-449a-45e4-8723-2f8b3640a9c6"
+    },
+    "source_origin": {
+      "value": "manga_panel"
+    },
+    "image_width": {
+      "value": 172
+    },
+    "image_height": {
+      "value": 370
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:980"
+    }
+  },
+  "relations": []
+}

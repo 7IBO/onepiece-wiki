@@ -72,6 +72,13 @@
       "qualifiers": {
         "since": "manga-chapter:708"
       }
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-cavendish",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

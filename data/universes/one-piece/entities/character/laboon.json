@@ -34,6 +34,13 @@
         "until": "manga-chapter:486",
         "loyalty_status": "former_member"
       }
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-laboon",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

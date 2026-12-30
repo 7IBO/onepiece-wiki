@@ -1,0 +1,44 @@
+{
+  "id": "image:portrait-amadob",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-amadob",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-amadob-43f3b1317ceb.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/52c8d558-85fc-470f-893c-7ca8d1c23ef6"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 640
+    },
+    "image_height": {
+      "value": 407
+    },
+    "image_hue": {
+      "value": 227
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:558"
+    }
+  },
+  "relations": []
+}

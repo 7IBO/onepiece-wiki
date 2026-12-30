@@ -1,0 +1,41 @@
+{
+  "id": "image:portrait-dadeedee",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-dadeedee",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-dadeedee-9922134be2af.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/f7896a27-b4ba-408b-a6ee-67b71676f38a"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 490
+    },
+    "image_height": {
+      "value": 935
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:79"
+    }
+  },
+  "relations": []
+}

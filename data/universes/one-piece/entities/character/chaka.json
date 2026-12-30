@@ -44,6 +44,13 @@
       "qualifiers": {
         "since": "manga-chapter:196"
       }
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-chaka",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

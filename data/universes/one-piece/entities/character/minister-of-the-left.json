@@ -37,5 +37,13 @@
       "value": "X"
     }
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-minister-of-the-left",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
+    }
+  ]
 }

@@ -1,0 +1,44 @@
+{
+  "id": "image:portrait-dadan",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-dadan",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-dadan-c87a5818a56c.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/ff41ce97-e355-4abb-a9fd-a6fac3d65b15"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 640
+    },
+    "image_height": {
+      "value": 542
+    },
+    "image_hue": {
+      "value": 68
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:440"
+    }
+  },
+  "relations": []
+}

@@ -35,5 +35,13 @@
       "value": "F"
     }
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-nefertari-cobra",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
+    }
+  ]
 }

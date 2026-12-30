@@ -1,0 +1,44 @@
+{
+  "id": "image:portrait-mr-7",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-mr-7",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-mr-7-f680ad0d241a.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/82cb3ceb-eaa6-4d95-9352-25070c28d6ee"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 397
+    },
+    "image_height": {
+      "value": 810
+    },
+    "image_hue": {
+      "value": 281
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:205"
+    }
+  },
+  "relations": []
+}

@@ -1,0 +1,41 @@
+{
+  "id": "image:portrait-elizabello-ii",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-elizabello-ii",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-elizabello-ii-15ba6dc8509d.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/712175b9-8379-4eb2-be69-0c2a3ce09106"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 640
+    },
+    "image_height": {
+      "value": 893
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:704"
+    }
+  },
+  "relations": []
+}

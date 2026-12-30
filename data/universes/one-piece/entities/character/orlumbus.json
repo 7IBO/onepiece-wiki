@@ -55,6 +55,13 @@
       "qualifiers": {
         "since": "manga-chapter:733"
       }
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-orlumbus",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

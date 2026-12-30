@@ -45,6 +45,13 @@
     {
       "type": "resides-in",
       "target": "location:totto-land"
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-charlotte-custard",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

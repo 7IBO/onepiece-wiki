@@ -1,0 +1,44 @@
+{
+  "id": "image:portrait-kouzuki-oden",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-kouzuki-oden",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-kouzuki-oden-16139138dee0.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/b21d04a6-f070-48e3-95ee-27cfac5a1d7f"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 640
+    },
+    "image_height": {
+      "value": 630
+    },
+    "image_hue": {
+      "value": 268
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:920"
+    }
+  },
+  "relations": []
+}

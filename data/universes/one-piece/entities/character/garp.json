@@ -55,6 +55,13 @@
       "qualifiers": {
         "since": "manga-chapter:112"
       }
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-garp",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

@@ -1,0 +1,44 @@
+{
+  "id": "image:portrait-andre",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-andre",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-andre-b63b5bc5e21a.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/0698acb9-9878-400f-a675-d095ab0a7fbd"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 640
+    },
+    "image_height": {
+      "value": 607
+    },
+    "image_hue": {
+      "value": 249
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:558"
+    }
+  },
+  "relations": []
+}

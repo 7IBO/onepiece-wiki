@@ -60,6 +60,13 @@
         "since": "manga-chapter:154",
         "until": "manga-chapter:211"
       }
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-bentham",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

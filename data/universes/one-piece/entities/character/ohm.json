@@ -43,6 +43,13 @@
       "qualifiers": {
         "since": "manga-chapter:440"
       }
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-ohm",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

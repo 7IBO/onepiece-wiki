@@ -29,6 +29,13 @@
       "qualifiers": {
         "since": "manga-chapter:551"
       }
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-decalvan-brothers",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

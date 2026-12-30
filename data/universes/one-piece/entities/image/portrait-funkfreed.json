@@ -1,0 +1,44 @@
+{
+  "id": "image:portrait-funkfreed",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-funkfreed",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-funkfreed-c56b132e36f8.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/d7c83df4-4878-4eff-8d03-a04da658f7da"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 640
+    },
+    "image_height": {
+      "value": 367
+    },
+    "image_hue": {
+      "value": 271
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:430"
+    }
+  },
+  "relations": []
+}

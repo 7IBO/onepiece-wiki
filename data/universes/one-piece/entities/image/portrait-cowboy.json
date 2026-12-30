@@ -1,0 +1,41 @@
+{
+  "id": "image:portrait-cowboy",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-cowboy",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-cowboy-ea033be3eb01.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/e1a9dce1-4eaf-41b2-8378-5a1a0898d6bc"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 305
+    },
+    "image_height": {
+      "value": 305
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:180"
+    }
+  },
+  "relations": []
+}

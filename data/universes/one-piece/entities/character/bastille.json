@@ -49,6 +49,13 @@
       "qualifiers": {
         "since": "manga-chapter:553"
       }
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-bastille",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

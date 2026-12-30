@@ -1,0 +1,41 @@
+{
+  "id": "image:portrait-bellamy",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-bellamy",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-bellamy-9a29663f977d.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/9b105a13-d864-43c1-98f6-f391aaa810a3"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 417
+    },
+    "image_height": {
+      "value": 1200
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:706"
+    }
+  },
+  "relations": []
+}

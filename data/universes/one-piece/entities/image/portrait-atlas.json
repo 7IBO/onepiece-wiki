@@ -1,0 +1,44 @@
+{
+  "id": "image:portrait-atlas",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-atlas",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-atlas-73cfea0762a3.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/00d5238c-cc35-42a1-b40f-48e83cf0da21"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 548
+    },
+    "image_height": {
+      "value": 1021
+    },
+    "image_hue": {
+      "value": 214
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:1062"
+    }
+  },
+  "relations": []
+}

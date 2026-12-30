@@ -1,0 +1,44 @@
+{
+  "id": "image:portrait-shishilian",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-shishilian",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-shishilian-e3bc4550878e.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/f566e0b8-3534-4120-aa4d-ba85eeb6199c"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 640
+    },
+    "image_height": {
+      "value": 846
+    },
+    "image_hue": {
+      "value": 88
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:808"
+    }
+  },
+  "relations": []
+}

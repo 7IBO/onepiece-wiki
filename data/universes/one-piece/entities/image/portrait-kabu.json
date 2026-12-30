@@ -1,0 +1,44 @@
+{
+  "id": "image:portrait-kabu",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-kabu",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-kabu-de707edf2485.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/c1482cb5-11c5-4ab0-ae5a-92880a3b1a3c"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 505
+    },
+    "image_height": {
+      "value": 659
+    },
+    "image_hue": {
+      "value": 103
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:711"
+    }
+  },
+  "relations": []
+}

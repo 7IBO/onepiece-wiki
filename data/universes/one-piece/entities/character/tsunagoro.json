@@ -25,5 +25,13 @@
       }
     ]
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-tsunagoro",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
+    }
+  ]
 }

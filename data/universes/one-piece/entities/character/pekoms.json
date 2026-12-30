@@ -56,6 +56,13 @@
       "qualifiers": {
         "since": "manga-chapter:822"
       }
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-pekoms",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

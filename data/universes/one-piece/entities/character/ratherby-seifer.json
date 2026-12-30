@@ -28,5 +28,13 @@
       "value": "01-31"
     }
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-ratherby-seifer",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
+    }
+  ]
 }

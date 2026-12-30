@@ -1,0 +1,41 @@
+{
+  "id": "image:portrait-vinsmoke-judge",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-vinsmoke-judge",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-vinsmoke-judge-2783414f4036.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/511fc4b5-802e-4ee3-a754-c7c99e1e6f34"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 640
+    },
+    "image_height": {
+      "value": 1025
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:832"
+    }
+  },
+  "relations": []
+}

@@ -78,6 +78,13 @@
         "role": "captain",
         "since": "manga-chapter:516"
       }
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-boa-hancock",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

@@ -63,13 +63,6 @@
       }
     },
     {
-      "type": "member-of",
-      "target": "crew:beasts-pirates",
-      "qualifiers": {
-        "since": "manga-chapter:498"
-      }
-    },
-    {
       "type": "ate-fruit",
       "target": "devil-fruit:wara-wara-no-mi",
       "qualifiers": {
@@ -81,6 +74,20 @@
       "target": "weapon:warabide-sword",
       "qualifiers": {
         "since": "manga-chapter:913"
+      }
+    },
+    {
+      "type": "member-of",
+      "target": "crew:beasts-pirates",
+      "qualifiers": {
+        "since": "manga-chapter:911"
+      }
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-basil-hawkins",
+      "qualifiers": {
+        "role": "primary_portrait"
       }
     }
   ]

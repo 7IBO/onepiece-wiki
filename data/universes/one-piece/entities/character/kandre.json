@@ -29,6 +29,13 @@
       "qualifiers": {
         "since": "manga-chapter:557"
       }
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-kandre",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

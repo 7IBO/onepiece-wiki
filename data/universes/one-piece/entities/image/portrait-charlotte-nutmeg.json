@@ -1,0 +1,44 @@
+{
+  "id": "image:portrait-charlotte-nutmeg",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-charlotte-nutmeg",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-charlotte-nutmeg-e1769c565b0b.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/b66eb6aa-3375-46a7-afc7-e9e047748c63"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 640
+    },
+    "image_height": {
+      "value": 768
+    },
+    "image_hue": {
+      "value": 278
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:894"
+    }
+  },
+  "relations": []
+}

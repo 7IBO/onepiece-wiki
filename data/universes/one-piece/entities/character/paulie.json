@@ -38,6 +38,13 @@
       "qualifiers": {
         "since": "manga-chapter:324"
       }
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-paulie",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

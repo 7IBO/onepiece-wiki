@@ -45,6 +45,13 @@
         "since": "manga-chapter:638",
         "until": "manga-chapter:641"
       }
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-hody-jones",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

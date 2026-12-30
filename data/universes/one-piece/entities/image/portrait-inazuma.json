@@ -1,0 +1,41 @@
+{
+  "id": "image:portrait-inazuma",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-inazuma",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-inazuma-7d8ea2bcc53c.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/e45abc65-9044-4198-9ed9-553b8ea86f2a"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 509
+    },
+    "image_height": {
+      "value": 1200
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:537"
+    }
+  },
+  "relations": []
+}

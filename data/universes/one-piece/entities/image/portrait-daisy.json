@@ -1,0 +1,44 @@
+{
+  "id": "image:portrait-daisy",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-daisy",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-daisy-f88c35e59b6e.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/2c2c12be-ba4a-4037-9791-6fe11ceedc33"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 339
+    },
+    "image_height": {
+      "value": 579
+    },
+    "image_hue": {
+      "value": 48
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:516"
+    }
+  },
+  "relations": []
+}

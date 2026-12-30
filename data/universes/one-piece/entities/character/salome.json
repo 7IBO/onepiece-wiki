@@ -29,6 +29,13 @@
       "qualifiers": {
         "since": "manga-chapter:575"
       }
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-salome",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

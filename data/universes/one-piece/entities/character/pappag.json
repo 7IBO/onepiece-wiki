@@ -31,5 +31,13 @@
       "value": "XF"
     }
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-pappag",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
+    }
+  ]
 }

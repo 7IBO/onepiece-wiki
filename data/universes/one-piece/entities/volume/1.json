@@ -23,6 +23,13 @@
         "external_id": "2723488527",
         "verified_at": "2026-08-08"
       }
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:cover-volume-1",
+      "qualifiers": {
+        "role": "cover"
+      }
     }
   ],
   "slug_history": [

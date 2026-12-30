@@ -1,0 +1,41 @@
+{
+  "id": "image:portrait-bian",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-bian",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-bian-1a1c1621bb79.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/eee88a78-5e47-4503-b1e1-1bb77a2f9ad3"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 545
+    },
+    "image_height": {
+      "value": 675
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:717"
+    }
+  },
+  "relations": []
+}

@@ -1,0 +1,44 @@
+{
+  "id": "image:portrait-sarquiss",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-sarquiss",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-sarquiss-2870c152f63a.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/2529d046-8aba-4d38-9dff-e3ba747b9d18"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 461
+    },
+    "image_height": {
+      "value": 480
+    },
+    "image_hue": {
+      "value": 64
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:222"
+    }
+  },
+  "relations": []
+}

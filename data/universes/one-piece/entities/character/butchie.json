@@ -48,5 +48,13 @@
       "value": "X"
     }
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-butchie",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
+    }
+  ]
 }

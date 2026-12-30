@@ -1,0 +1,41 @@
+{
+  "id": "image:portrait-manboshi",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-manboshi",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-manboshi-159476737a54.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/ba52b864-925d-4c18-a89e-ff528229c8b7"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 453
+    },
+    "image_height": {
+      "value": 697
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:610"
+    }
+  },
+  "relations": []
+}

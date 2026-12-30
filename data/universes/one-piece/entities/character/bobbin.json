@@ -41,6 +41,13 @@
     {
       "type": "resides-in",
       "target": "location:whole-cake-island"
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-bobbin",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

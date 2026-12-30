@@ -52,6 +52,13 @@
       "qualifiers": {
         "since": "manga-chapter:1083"
       }
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-fukurou",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

@@ -1,0 +1,44 @@
+{
+  "id": "image:portrait-bulldog",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-bulldog",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-bulldog-f1b995d88979.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/7b75b618-c8dd-49d1-89fa-cd7239a3b299"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 403
+    },
+    "image_height": {
+      "value": 861
+    },
+    "image_hue": {
+      "value": 126
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:1099"
+    }
+  },
+  "relations": []
+}

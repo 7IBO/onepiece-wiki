@@ -1,0 +1,41 @@
+{
+  "id": "image:portrait-bean-washing-hag",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-bean-washing-hag",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-bean-washing-hag-4bdd6ccba3df.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/9e61d221-6731-463a-865d-91caf0a8e357"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 640
+    },
+    "image_height": {
+      "value": 558
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:940"
+    }
+  },
+  "relations": []
+}

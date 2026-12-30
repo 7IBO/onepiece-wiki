@@ -58,6 +58,13 @@
       "qualifiers": {
         "since": "manga-chapter:799"
       }
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-blue-gilly",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

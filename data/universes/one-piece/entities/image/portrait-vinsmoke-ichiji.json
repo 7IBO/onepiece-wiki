@@ -1,0 +1,44 @@
+{
+  "id": "image:portrait-vinsmoke-ichiji",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-vinsmoke-ichiji",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-vinsmoke-ichiji-5d7615b79e78.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/1494e3d5-c9e7-47b0-9fba-e39d7d2721a0"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 263
+    },
+    "image_height": {
+      "value": 480
+    },
+    "image_hue": {
+      "value": 271
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:838"
+    }
+  },
+  "relations": []
+}

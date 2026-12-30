@@ -45,6 +45,13 @@
         "until": "manga-chapter:228",
         "loyalty_status": "former_member"
       }
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-noland",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

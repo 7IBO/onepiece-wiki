@@ -1,0 +1,44 @@
+{
+  "id": "image:portrait-tsunagoro",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-tsunagoro",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-tsunagoro-bc317c5f5dcb.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/2bc2baf0-0828-47d1-a765-edc740a19bd5"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 640
+    },
+    "image_height": {
+      "value": 1041
+    },
+    "image_hue": {
+      "value": 90
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:952"
+    }
+  },
+  "relations": []
+}

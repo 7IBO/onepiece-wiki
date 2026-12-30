@@ -1,0 +1,44 @@
+{
+  "id": "image:portrait-akudai-kanzaburo",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-akudai-kanzaburo",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-akudai-kanzaburo-1c6efa5557fd.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/3020b9ec-c799-477e-83b1-43dc840e8b5a"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 640
+    },
+    "image_height": {
+      "value": 667
+    },
+    "image_hue": {
+      "value": 63
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:926"
+    }
+  },
+  "relations": []
+}

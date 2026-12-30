@@ -1,0 +1,44 @@
+{
+  "id": "image:portrait-dracule-mihawk",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-dracule-mihawk",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-dracule-mihawk-dfd50c34b188.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/d83161be-b332-4f69-984e-5f5635dde6a8"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 640
+    },
+    "image_height": {
+      "value": 995
+    },
+    "image_hue": {
+      "value": 237
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:50"
+    }
+  },
+  "relations": []
+}

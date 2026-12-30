@@ -1,0 +1,44 @@
+{
+  "id": "image:portrait-zunesha",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-zunesha",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-zunesha-e666d4b32762.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/97c6ec86-d4af-4373-be46-5a8844a19fa9"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 640
+    },
+    "image_height": {
+      "value": 403
+    },
+    "image_hue": {
+      "value": 237
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:806"
+    }
+  },
+  "relations": []
+}

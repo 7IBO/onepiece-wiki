@@ -1,0 +1,44 @@
+{
+  "id": "image:portrait-beeyo",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-beeyo",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-beeyo-b9e41f5a7ff2.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/48903992-7621-438b-83db-f3ce0854704d"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 230
+    },
+    "image_height": {
+      "value": 344
+    },
+    "image_hue": {
+      "value": 187
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:658"
+    }
+  },
+  "relations": []
+}

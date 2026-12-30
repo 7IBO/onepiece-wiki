@@ -1,0 +1,44 @@
+{
+  "id": "image:portrait-boa-hancock",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-boa-hancock",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-boa-hancock-fe1178537ae3.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/abc09974-91df-49b6-b056-9d1e59297d94"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 582
+    },
+    "image_height": {
+      "value": 1200
+    },
+    "image_hue": {
+      "value": 58
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:516"
+    }
+  },
+  "relations": []
+}

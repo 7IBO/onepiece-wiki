@@ -34,6 +34,13 @@
       "qualifiers": {
         "since": "manga-chapter:569"
       }
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-cans",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

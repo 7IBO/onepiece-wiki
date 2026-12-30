@@ -1,0 +1,41 @@
+{
+  "id": "image:portrait-charlotte-panna",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-charlotte-panna",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-charlotte-panna-e60b5f5783f8.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-manga"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/6b574d77-a54b-4e20-9fd6-b2a23c3413ae"
+    },
+    "source_origin": {
+      "value": "manga_panel"
+    },
+    "image_width": {
+      "value": 270
+    },
+    "image_height": {
+      "value": 428
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:897"
+    }
+  },
+  "relations": []
+}

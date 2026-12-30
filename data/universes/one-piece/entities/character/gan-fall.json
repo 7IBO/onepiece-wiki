@@ -37,5 +37,13 @@
       "value": "X"
     }
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-gan-fall",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
+    }
+  ]
 }

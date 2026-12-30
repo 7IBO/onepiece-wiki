@@ -60,6 +60,13 @@
       "qualifiers": {
         "since": "manga-chapter:879"
       }
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-shanks",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

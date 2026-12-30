@@ -1,0 +1,44 @@
+{
+  "id": "image:portrait-shaka",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-shaka",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-shaka-dd98dbfaa50e.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/5f96da37-36cd-48db-a92f-91887b9aaba5"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 379
+    },
+    "image_height": {
+      "value": 986
+    },
+    "image_hue": {
+      "value": 247
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:1062"
+    }
+  },
+  "relations": []
+}

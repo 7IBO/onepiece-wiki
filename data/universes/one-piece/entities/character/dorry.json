@@ -56,6 +56,13 @@
       "qualifiers": {
         "since": "manga-chapter:117"
       }
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-dorry",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

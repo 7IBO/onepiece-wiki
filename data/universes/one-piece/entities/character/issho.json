@@ -57,6 +57,13 @@
       "qualifiers": {
         "since": "manga-chapter:1110"
       }
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-issho",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

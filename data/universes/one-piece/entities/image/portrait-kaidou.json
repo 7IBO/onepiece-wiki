@@ -1,0 +1,44 @@
+{
+  "id": "image:portrait-kaidou",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-kaidou",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-kaidou-6b55e292ff7d.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/d6bd3dbe-778a-415c-8887-c3afb1db8f4a"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 640
+    },
+    "image_height": {
+      "value": 663
+    },
+    "image_hue": {
+      "value": 271
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:795"
+    }
+  },
+  "relations": []
+}

@@ -1,0 +1,44 @@
+{
+  "id": "image:portrait-denjiro",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-denjiro",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-denjiro-50d20a8b8728.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/fc82ce7f-1e1f-4993-931e-368b50c35295"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 640
+    },
+    "image_height": {
+      "value": 993
+    },
+    "image_hue": {
+      "value": 2
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:973"
+    }
+  },
+  "relations": []
+}

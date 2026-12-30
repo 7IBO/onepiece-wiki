@@ -30,6 +30,13 @@
         "since": "manga-chapter:308",
         "until": "manga-chapter:1115"
       }
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-itomimizu",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

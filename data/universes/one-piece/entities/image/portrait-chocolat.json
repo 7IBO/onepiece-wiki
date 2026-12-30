@@ -1,0 +1,44 @@
+{
+  "id": "image:portrait-chocolat",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-chocolat",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-chocolat-8ea61da55c99.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/ddfc7c38-e156-4310-a8e4-d0cc1cf1b787"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 230
+    },
+    "image_height": {
+      "value": 344
+    },
+    "image_hue": {
+      "value": 64
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:598"
+    }
+  },
+  "relations": []
+}

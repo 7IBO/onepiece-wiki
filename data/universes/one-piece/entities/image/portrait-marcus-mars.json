@@ -1,0 +1,44 @@
+{
+  "id": "image:portrait-marcus-mars",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-marcus-mars",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-marcus-mars-267af7559510.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/46cdda29-d58c-43bf-a17a-09f700aee916"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 569
+    },
+    "image_height": {
+      "value": 1031
+    },
+    "image_hue": {
+      "value": 276
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:1086"
+    }
+  },
+  "relations": []
+}

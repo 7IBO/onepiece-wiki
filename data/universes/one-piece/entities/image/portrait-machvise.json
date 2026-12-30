@@ -1,0 +1,44 @@
+{
+  "id": "image:portrait-machvise",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-machvise",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-machvise-8a91a8f98a86.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/0daa862b-ed81-48ae-a593-571e73c09927"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 518
+    },
+    "image_height": {
+      "value": 603
+    },
+    "image_hue": {
+      "value": 59
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:702"
+    }
+  },
+  "relations": []
+}

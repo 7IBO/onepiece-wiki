@@ -30,6 +30,13 @@
       "qualifiers": {
         "since": "manga-chapter:1183"
       }
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-candelle",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

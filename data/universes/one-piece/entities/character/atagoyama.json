@@ -23,6 +23,13 @@
     {
       "type": "resides-in",
       "target": "location:wano-country"
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-atagoyama",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

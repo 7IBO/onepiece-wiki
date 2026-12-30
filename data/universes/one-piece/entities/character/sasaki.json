@@ -58,6 +58,13 @@
       "qualifiers": {
         "since": "manga-chapter:1019"
       }
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-sasaki",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

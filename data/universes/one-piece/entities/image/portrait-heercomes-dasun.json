@@ -1,0 +1,44 @@
+{
+  "id": "image:portrait-heercomes-dasun",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-heercomes-dasun",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-heercomes-dasun-7dbda61fb142.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/22b7aeb4-19d7-4986-a76f-42fec1ffc3a9"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 640
+    },
+    "image_height": {
+      "value": 371
+    },
+    "image_hue": {
+      "value": 76
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:483"
+    }
+  },
+  "relations": []
+}

@@ -1,0 +1,44 @@
+{
+  "id": "image:portrait-salome",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-salome",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-salome-9cce658b3155.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/a3a906d7-84d1-431b-b00d-6cff3c650675"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 640
+    },
+    "image_height": {
+      "value": 908
+    },
+    "image_hue": {
+      "value": 74
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:575"
+    }
+  },
+  "relations": []
+}

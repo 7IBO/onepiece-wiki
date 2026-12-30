@@ -56,6 +56,13 @@
       "qualifiers": {
         "since": "manga-chapter:504"
       }
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-borsalino",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

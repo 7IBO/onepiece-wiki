@@ -26,6 +26,13 @@
       "qualifiers": {
         "since": "manga-chapter:594"
       }
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-choi",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

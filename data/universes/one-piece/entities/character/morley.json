@@ -51,6 +51,13 @@
       "qualifiers": {
         "since": "manga-chapter:904"
       }
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-morley",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

@@ -44,6 +44,13 @@
       "qualifiers": {
         "since": "manga-chapter:637"
       }
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-kureha",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

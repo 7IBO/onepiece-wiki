@@ -58,6 +58,16 @@ this file is the current status + the open threads.
   copie ne dit pas quel chapitre les donne.
 - Kaku du pays des Wa attend : son adresse est celle de Kaku du CP9.
 
+## 2026-12-30 : cartes, listes et grilles du site public
+
+- Une carte garde la même forme avec ou sans image ; un équipage montre ses
+  membres, un fruit son détenteur, à la position du lecteur (`facesOf`).
+- « ฿ » remplace « Berry » ; les listes vont côte à côte ; filtres et ordre sur
+  une ligne ; l'ordre par présence dès qu'un quart de la liste est compté.
+- Sans position, un fruit porte sa classe du premier regard. Restent à dater de
+  même les noms et les filtres d'une liste sans position (« Mort », une classe
+  révélée tard).
+
 ## 2026-12-30 : encore 118 personnages
 
 - Fisher Tiger, Hiriluk, Tom, Nico Olvia, Makino, Woop Slap, Kalgara, Gaimon,
@@ -215,13 +225,15 @@ this file is the current status + the open threads.
   leurs crédits et leur retrait, les pages d'histoire, puis
   l'atelier.
 
-## 2026-12-29 : les images de l'œuvre, prêtes et éteintes
+## 2026-12-29 : les images de l'œuvre
 
 - Le site sait montrer une image en haut d'une fiche, dans les listes et
   dans la bande du bas, avec son crédit (ADR-152, `IMAGES.md`). `/credits`
   et `/takedown` sont en ligne avant la première image.
-- Le réglage est sur `off` : il passe à `on` avec les premières vraies
-  images (portraits et couvertures de tomes), dans la PR suivante.
+- 627 portraits et 115 couvertures de tomes sont décrits et datés dans
+  `data/`, liste des fichiers dans `data/import/images.json`. Le réglage
+  passe à `on` dans cette PR, qui ne se fusionne qu'une fois
+  les fichiers présents dans R2.
 
 ## 2026-12-29 : le suivi de Fandom écrit, à la main
 

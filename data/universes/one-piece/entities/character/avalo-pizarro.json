@@ -48,6 +48,13 @@
     {
       "type": "ate-fruit",
       "target": "devil-fruit:shima-shima-no-mi"
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-avalo-pizarro",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

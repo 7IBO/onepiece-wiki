@@ -1,0 +1,41 @@
+{
+  "id": "image:portrait-mohji",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-mohji",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-mohji-281d7d809984.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/559b603e-3c97-4f42-9467-68654dc437db"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 405
+    },
+    "image_height": {
+      "value": 352
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:12"
+    }
+  },
+  "relations": []
+}

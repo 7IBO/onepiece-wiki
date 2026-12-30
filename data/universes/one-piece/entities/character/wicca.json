@@ -26,5 +26,13 @@
       }
     ]
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-wicca",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
+    }
+  ]
 }

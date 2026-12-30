@@ -34,6 +34,13 @@
       "qualifiers": {
         "since": "sbs:volume-73"
       }
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-baxcon",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

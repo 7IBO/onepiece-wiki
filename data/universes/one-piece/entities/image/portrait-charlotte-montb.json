@@ -1,0 +1,44 @@
+{
+  "id": "image:portrait-charlotte-montb",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-charlotte-montb",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-charlotte-montb-ace5e0032ffc.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/2c64fe43-49da-4cf1-ad6c-010be488a103"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 197
+    },
+    "image_height": {
+      "value": 258
+    },
+    "image_hue": {
+      "value": 322
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:897"
+    }
+  },
+  "relations": []
+}

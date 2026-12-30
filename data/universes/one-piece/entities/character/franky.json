@@ -92,6 +92,13 @@
       "qualifiers": {
         "since": "manga-chapter:636"
       }
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-franky",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

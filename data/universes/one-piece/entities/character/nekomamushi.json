@@ -64,6 +64,13 @@
       "qualifiers": {
         "since": "manga-chapter:939"
       }
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-nekomamushi",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

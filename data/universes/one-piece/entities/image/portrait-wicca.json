@@ -1,0 +1,41 @@
+{
+  "id": "image:portrait-wicca",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-wicca",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-wicca-57c55c9d645f.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/3a67d303-3403-402c-9d21-9c7172de308f"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 380
+    },
+    "image_height": {
+      "value": 420
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:711"
+    }
+  },
+  "relations": []
+}

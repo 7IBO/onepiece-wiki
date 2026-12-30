@@ -43,6 +43,13 @@
       "qualifiers": {
         "since": "manga-chapter:1063"
       }
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-stronger",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

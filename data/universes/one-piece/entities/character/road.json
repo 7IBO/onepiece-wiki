@@ -34,5 +34,13 @@
       "value": "02-19"
     }
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-road",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
+    }
+  ]
 }

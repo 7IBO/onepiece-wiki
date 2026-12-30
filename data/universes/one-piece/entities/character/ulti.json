@@ -44,6 +44,13 @@
       "qualifiers": {
         "since": "manga-chapter:983"
       }
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-ulti",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

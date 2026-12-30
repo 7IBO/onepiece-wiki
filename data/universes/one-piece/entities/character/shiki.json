@@ -37,6 +37,13 @@
         "until": "manga-chapter:957",
         "loyalty_status": "former_member"
       }
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-shiki",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

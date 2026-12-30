@@ -65,6 +65,13 @@
         "until": "manga-chapter:1068",
         "loyalty_status": "former_member"
       }
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-queen",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

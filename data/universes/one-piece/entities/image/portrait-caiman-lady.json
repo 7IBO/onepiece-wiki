@@ -1,0 +1,44 @@
+{
+  "id": "image:portrait-caiman-lady",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-caiman-lady",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-caiman-lady-3ec6eda3d53f.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/698eb93b-f5a6-484c-8019-cac317636be1"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 630
+    },
+    "image_height": {
+      "value": 1062
+    },
+    "image_hue": {
+      "value": 353
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:1004"
+    }
+  },
+  "relations": []
+}

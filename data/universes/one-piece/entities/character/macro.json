@@ -38,6 +38,13 @@
       "qualifiers": {
         "since": "manga-chapter:197"
       }
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-macro",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

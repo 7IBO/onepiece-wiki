@@ -50,6 +50,13 @@
       "qualifiers": {
         "since": "manga-chapter:744"
       }
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-hack",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

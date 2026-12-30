@@ -59,6 +59,13 @@
       "qualifiers": {
         "since": "manga-chapter:709"
       }
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-bartolomeo",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

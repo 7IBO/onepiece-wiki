@@ -1,0 +1,41 @@
+{
+  "id": "image:portrait-baxcon",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-baxcon",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-baxcon-c66cbbfa77bc.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/cf3e4e2b-baa9-43bf-bb39-cad22527eae8"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 510
+    },
+    "image_height": {
+      "value": 566
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:718"
+    }
+  },
+  "relations": []
+}

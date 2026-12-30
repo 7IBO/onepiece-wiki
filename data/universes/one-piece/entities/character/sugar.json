@@ -45,6 +45,13 @@
       "qualifiers": {
         "since": "manga-chapter:731"
       }
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-sugar",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

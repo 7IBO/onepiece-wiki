@@ -1,0 +1,41 @@
+{
+  "id": "image:portrait-shepherd-sommers",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-shepherd-sommers",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-shepherd-sommers-b55985a0919b.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/89480411-0398-4fff-b5aa-5acf58e782ca"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 613
+    },
+    "image_height": {
+      "value": 1073
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:1140"
+    }
+  },
+  "relations": []
+}

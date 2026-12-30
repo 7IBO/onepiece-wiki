@@ -44,6 +44,13 @@
       "qualifiers": {
         "since": "manga-chapter:616"
       }
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-dosun",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

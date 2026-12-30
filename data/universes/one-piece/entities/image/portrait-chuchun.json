@@ -1,0 +1,44 @@
+{
+  "id": "image:portrait-chuchun",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-chuchun",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-chuchun-071940cf56e3.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/117f4b64-a9e9-4c51-b6d6-783fb03521a6"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 640
+    },
+    "image_height": {
+      "value": 367
+    },
+    "image_hue": {
+      "value": 242
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:306"
+    }
+  },
+  "relations": []
+}

@@ -35,6 +35,13 @@
       "qualifiers": {
         "since": "manga-chapter:1025"
       }
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-bonk-punch",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

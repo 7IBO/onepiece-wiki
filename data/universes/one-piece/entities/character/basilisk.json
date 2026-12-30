@@ -26,6 +26,13 @@
       "qualifiers": {
         "since": "manga-chapter:528"
       }
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-basilisk",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

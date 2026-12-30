@@ -48,6 +48,13 @@
       "qualifiers": {
         "since": "manga-chapter:96"
       }
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-brannew",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

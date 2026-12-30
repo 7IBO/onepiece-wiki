@@ -58,6 +58,13 @@
       "qualifiers": {
         "since": "manga-chapter:62"
       }
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-krieg",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

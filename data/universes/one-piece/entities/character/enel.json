@@ -51,6 +51,13 @@
       "qualifiers": {
         "since": "manga-chapter:440"
       }
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-enel",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

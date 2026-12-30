@@ -67,6 +67,13 @@
         "until": "manga-chapter:763",
         "loyalty_status": "former_member"
       }
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-donquixote-doflamingo",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

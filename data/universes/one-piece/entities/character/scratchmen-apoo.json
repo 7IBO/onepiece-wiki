@@ -54,6 +54,13 @@
       "qualifiers": {
         "since": "manga-chapter:1024"
       }
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-scratchmen-apoo",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

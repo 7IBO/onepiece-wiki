@@ -1,0 +1,44 @@
+{
+  "id": "image:portrait-bongoh",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-bongoh",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-bongoh-ee8037b8272e.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/7c2c6edb-d0da-4a34-90f1-e351430ee91b"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 640
+    },
+    "image_height": {
+      "value": 673
+    },
+    "image_hue": {
+      "value": 101
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:928"
+    }
+  },
+  "relations": []
+}

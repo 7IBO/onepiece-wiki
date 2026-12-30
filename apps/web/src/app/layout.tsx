@@ -9,6 +9,7 @@ import { buildNav, positionLabel } from '../lib/nav';
 import { readReader } from '../lib/reader';
 import { homeDescription, SITE_ORIGIN } from '../lib/seo';
 import './globals.css';
+import './lists.css';
 import './images.css';
 
 export async function generateMetadata(): Promise<Metadata> {

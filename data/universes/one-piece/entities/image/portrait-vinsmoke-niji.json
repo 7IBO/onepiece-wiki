@@ -1,0 +1,44 @@
+{
+  "id": "image:portrait-vinsmoke-niji",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-vinsmoke-niji",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-vinsmoke-niji-015035f3e417.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/a949e94e-cc65-49e3-b5fb-88241fb4830d"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 640
+    },
+    "image_height": {
+      "value": 871
+    },
+    "image_hue": {
+      "value": 250
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:838"
+    }
+  },
+  "relations": []
+}

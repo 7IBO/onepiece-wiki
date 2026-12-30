@@ -64,6 +64,13 @@
         "since": "manga-chapter:440",
         "until": "manga-chapter:690"
       }
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-smoker",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

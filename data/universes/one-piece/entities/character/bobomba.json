@@ -26,6 +26,13 @@
       "qualifiers": {
         "since": "manga-chapter:711"
       }
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-bobomba",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

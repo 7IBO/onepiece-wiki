@@ -94,6 +94,13 @@
         "since": "manga-chapter:23",
         "until": "manga-chapter:41"
       }
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-usopp",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

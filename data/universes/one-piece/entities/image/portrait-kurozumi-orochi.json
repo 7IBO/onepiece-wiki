@@ -1,0 +1,44 @@
+{
+  "id": "image:portrait-kurozumi-orochi",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-kurozumi-orochi",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-kurozumi-orochi-591c0267467d.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/49407b5f-4a6e-4e3e-a961-d20ebb84598e"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 640
+    },
+    "image_height": {
+      "value": 387
+    },
+    "image_hue": {
+      "value": 249
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:929"
+    }
+  },
+  "relations": []
+}

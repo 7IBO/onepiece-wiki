@@ -45,6 +45,13 @@
         "until": "manga-chapter:986",
         "role": "leader"
       }
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-fukurokuju",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

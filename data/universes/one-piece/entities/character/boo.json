@@ -41,6 +41,13 @@
       "qualifiers": {
         "since": "manga-chapter:704"
       }
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-boo",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

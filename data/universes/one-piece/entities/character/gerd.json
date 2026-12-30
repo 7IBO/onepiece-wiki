@@ -38,6 +38,13 @@
       "qualifiers": {
         "since": "manga-chapter:866"
       }
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-gerd",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

@@ -1,0 +1,41 @@
+{
+  "id": "image:portrait-kamakiri",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-kamakiri",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-kamakiri-0b7ec10e1810.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/b49ae997-0cbd-4d9a-a4cb-b733155b9e56"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 448
+    },
+    "image_height": {
+      "value": 528
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:253"
+    }
+  },
+  "relations": []
+}

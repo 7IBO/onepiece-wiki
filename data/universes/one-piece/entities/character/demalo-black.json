@@ -61,6 +61,13 @@
       "qualifiers": {
         "since": "manga-chapter:598"
       }
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-demalo-black",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

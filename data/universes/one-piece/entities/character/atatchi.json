@@ -29,5 +29,13 @@
       }
     ]
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-atatchi",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
+    }
+  ]
 }

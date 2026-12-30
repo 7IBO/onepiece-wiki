@@ -1,0 +1,41 @@
+{
+  "id": "image:portrait-bomba",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-bomba",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-bomba-22b79b31cec9.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/64ab4dca-f037-4962-a244-4ef21267b39e"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 530
+    },
+    "image_height": {
+      "value": 768
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:711"
+    }
+  },
+  "relations": []
+}

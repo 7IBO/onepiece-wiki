@@ -31,6 +31,13 @@
       "qualifiers": {
         "since": "manga-chapter:483"
       }
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-heercomes-dasun",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

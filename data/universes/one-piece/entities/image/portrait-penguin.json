@@ -1,0 +1,41 @@
+{
+  "id": "image:portrait-penguin",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-penguin",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-penguin-bdcba63d218d.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/bb132abb-63bc-46fa-8631-fe0ba397ba84"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 602
+    },
+    "image_height": {
+      "value": 1054
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:945"
+    }
+  },
+  "relations": []
+}

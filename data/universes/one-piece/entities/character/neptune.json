@@ -50,6 +50,13 @@
       "qualifiers": {
         "since": "manga-chapter:612"
       }
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-neptune",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

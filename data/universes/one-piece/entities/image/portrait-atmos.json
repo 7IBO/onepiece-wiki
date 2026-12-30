@@ -1,0 +1,41 @@
+{
+  "id": "image:portrait-atmos",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-atmos",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-atmos-13fc40567a56.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/b0efe704-47bb-401b-8fd3-3a79709d5f73"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 471
+    },
+    "image_height": {
+      "value": 580
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:553"
+    }
+  },
+  "relations": []
+}

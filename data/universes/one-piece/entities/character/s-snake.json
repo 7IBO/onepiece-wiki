@@ -35,6 +35,13 @@
       "qualifiers": {
         "since": "manga-chapter:1068"
       }
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-s-snake",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

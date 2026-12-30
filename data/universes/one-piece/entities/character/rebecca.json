@@ -51,6 +51,13 @@
       "qualifiers": {
         "since": "manga-chapter:726"
       }
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-rebecca",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

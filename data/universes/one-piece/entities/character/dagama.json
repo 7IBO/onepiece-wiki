@@ -22,5 +22,13 @@
       "value": "09-26"
     }
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-dagama",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
+    }
+  ]
 }

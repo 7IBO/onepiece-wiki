@@ -65,6 +65,13 @@
       "qualifiers": {
         "since": "manga-chapter:1024"
       }
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-shiryu",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

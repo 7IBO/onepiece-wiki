@@ -81,6 +81,13 @@
       "qualifiers": {
         "since": "manga-chapter:1015"
       }
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-kaidou",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

@@ -81,6 +81,13 @@
       "qualifiers": {
         "since": "manga-chapter:636"
       }
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-nami",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

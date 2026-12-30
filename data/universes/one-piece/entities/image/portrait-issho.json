@@ -1,0 +1,44 @@
+{
+  "id": "image:portrait-issho",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-issho",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-issho-f0dc1140e086.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/8db6ffbe-357d-4dcf-99e6-59d8b7319e75"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 640
+    },
+    "image_height": {
+      "value": 1040
+    },
+    "image_hue": {
+      "value": 140
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:705"
+    }
+  },
+  "relations": []
+}

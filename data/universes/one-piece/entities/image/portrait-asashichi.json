@@ -1,0 +1,44 @@
+{
+  "id": "image:portrait-asashichi",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-asashichi",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-asashichi-629e878aba73.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/8ea76aef-e785-4128-a6f1-50aca809f16b"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 640
+    },
+    "image_height": {
+      "value": 464
+    },
+    "image_hue": {
+      "value": 269
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:930"
+    }
+  },
+  "relations": []
+}

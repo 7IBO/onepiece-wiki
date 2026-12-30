@@ -51,6 +51,13 @@
       "qualifiers": {
         "since": "manga-chapter:737"
       }
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-trebol",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

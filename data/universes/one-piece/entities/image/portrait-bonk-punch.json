@@ -1,0 +1,41 @@
+{
+  "id": "image:portrait-bonk-punch",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-bonk-punch",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-bonk-punch-c7796636dc15.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/45af5395-1d63-4461-b18e-1951af59e019"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 395
+    },
+    "image_height": {
+      "value": 568
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:1054"
+    }
+  },
+  "relations": []
+}

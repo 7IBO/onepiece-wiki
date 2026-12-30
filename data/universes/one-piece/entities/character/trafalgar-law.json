@@ -90,6 +90,13 @@
       "qualifiers": {
         "since": "manga-chapter:711"
       }
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-trafalgar-law",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

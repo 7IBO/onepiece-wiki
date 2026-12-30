@@ -1,0 +1,41 @@
+{
+  "id": "image:portrait-jewelry-bonney",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-jewelry-bonney",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-jewelry-bonney-eb1c5f207c76.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/08f896e9-9e4a-40d6-a366-25aea1cd5575"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 640
+    },
+    "image_height": {
+      "value": 962
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:1061"
+    }
+  },
+  "relations": []
+}

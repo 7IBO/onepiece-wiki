@@ -1,0 +1,44 @@
+{
+  "id": "image:portrait-mr-11",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-mr-11",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-mr-11-8143e927ce19.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/af73e590-44c3-4f9b-ae87-f663b2f7fc4c"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 640
+    },
+    "image_height": {
+      "value": 826
+    },
+    "image_hue": {
+      "value": 79
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:128"
+    }
+  },
+  "relations": []
+}

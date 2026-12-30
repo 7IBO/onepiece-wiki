@@ -1,0 +1,44 @@
+{
+  "id": "image:portrait-wanyudo",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-wanyudo",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-wanyudo-1f5b8ec71234.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/a8f768d5-8bb6-4dfe-93d2-4527ca4456cb"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 640
+    },
+    "image_height": {
+      "value": 360
+    },
+    "image_hue": {
+      "value": 69
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:1005"
+    }
+  },
+  "relations": []
+}

@@ -38,6 +38,22 @@
   unicode-range: U+D, U+20, U+A0, U+100-113, U+116-127, U+12A-12B, U+12E-130, U+132-137, U+139-13E, U+141-148, U+14A-14D, U+150-151, U+154-161, U+164-165, U+16A-17E, U+1CD-1CE, U+218-21B, U+237, U+2C7, U+2DD, U+300-301, U+303-304, U+308, U+1E80-1E85, U+1E9E, U+1EF2-1EF3, U+2020, U+20B9;
 }
 
+/* The Berry sign: each family's own B crossed by a bar, one letter to a file. */
+@font-face {
+  font-family: 'Gabarito';
+  src: url('/fonts/Gabarito-berry.woff2') format('woff2');
+  font-weight: 400 900;
+  font-display: swap;
+  unicode-range: U+E3F;
+}
+@font-face {
+  font-family: 'Figtree';
+  src: url('/fonts/Figtree-berry.woff2') format('woff2');
+  font-weight: 300 900;
+  font-display: swap;
+  unicode-range: U+E3F;
+}
+
 /* `static`: every token is served, also one no rule uses yet (`/design` shows them all). */
 @theme static {
   --color-bg: #ffffff;
@@ -58,7 +74,7 @@
   --color-red: #b3261e;
   --font-sans: 'Figtree', system-ui, sans-serif;
   --font-title: 'Gabarito', 'Figtree', system-ui, sans-serif;
-  --font-jp: 'Hiragino Sans', 'Hiragino Kaku Gothic ProN', 'Noto Sans JP', 'Yu Gothic', 'Meiryo', sans-serif;
+  --font-jp: 'Hiragino Sans', 'Hiragino Kaku Gothic ProN', 'Noto Sans JP', 'Noto Sans CJK JP', 'Yu Gothic', 'Meiryo', sans-serif;
   --radius-sm: 8px;
   --radius-md: 12px;
   --radius-lg: 16px;
@@ -72,8 +88,11 @@
   --t2: 200ms;
   --hdr: 68px;
   --gut: 32px;
+  --page: 1200px;
   color-scheme: light;
 }
+
+@media (min-width: 1600px) { :root { --page: 1360px; } }
 
 /* The colour of a page or a card: set `--h`, read the four. */
 .hue { --hero: oklch(0.765 0.11 var(--h)); --soft: oklch(0.96 0.024 var(--h)); --edge: oklch(0.885 0.045 var(--h)); --deep: oklch(0.7 0.125 var(--h)); }

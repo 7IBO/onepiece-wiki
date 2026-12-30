@@ -40,6 +40,13 @@
       "qualifiers": {
         "since": "manga-chapter:1086"
       }
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-topman-warcury",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

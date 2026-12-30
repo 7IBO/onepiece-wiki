@@ -1,0 +1,41 @@
+{
+  "id": "image:portrait-ratherby-seifer",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-ratherby-seifer",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-ratherby-seifer-edf1f0eb7216.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/f8a26e36-1f4c-4fc8-96fb-392de4a0ead4"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 640
+    },
+    "image_height": {
+      "value": 702
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:528"
+    }
+  },
+  "relations": []
+}

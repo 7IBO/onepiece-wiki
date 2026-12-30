@@ -1,0 +1,44 @@
+{
+  "id": "image:portrait-charlotte-brulee",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-charlotte-brulee",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-charlotte-brulee-e46a57ffd864.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/10291642-1464-4a31-969d-1a5001803ac7"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 626
+    },
+    "image_height": {
+      "value": 1200
+    },
+    "image_hue": {
+      "value": 144
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:831"
+    }
+  },
+  "relations": []
+}

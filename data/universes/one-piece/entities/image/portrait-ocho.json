@@ -1,0 +1,44 @@
+{
+  "id": "image:portrait-ocho",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-ocho",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-ocho-8b84aca7051a.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/7c631fdd-2cbf-4a5d-b78b-00e3b43760db"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 638
+    },
+    "image_height": {
+      "value": 1200
+    },
+    "image_hue": {
+      "value": 69
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:952"
+    }
+  },
+  "relations": []
+}

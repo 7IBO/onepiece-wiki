@@ -1,0 +1,41 @@
+{
+  "id": "image:portrait-crocus",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-crocus",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-crocus-0fd7e6b0e103.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/e05cf768-7108-40ba-95dd-cdc6b0799a42"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 592
+    },
+    "image_height": {
+      "value": 412
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:102"
+    }
+  },
+  "relations": []
+}

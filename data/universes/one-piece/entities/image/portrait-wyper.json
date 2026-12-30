@@ -1,0 +1,41 @@
+{
+  "id": "image:portrait-wyper",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-wyper",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-wyper-4c90d9e68001.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-manga"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/20e7b99e-2bd6-4e53-839b-1e93ad3d7c05"
+    },
+    "source_origin": {
+      "value": "manga_panel"
+    },
+    "image_width": {
+      "value": 541
+    },
+    "image_height": {
+      "value": 1029
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:249"
+    }
+  },
+  "relations": []
+}

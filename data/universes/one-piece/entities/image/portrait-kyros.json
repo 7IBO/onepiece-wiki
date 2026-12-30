@@ -1,0 +1,44 @@
+{
+  "id": "image:portrait-kyros",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-kyros",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-kyros-be856f5e709b.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/daa2ff7d-d38b-4784-ba5e-18c860b3847f"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 549
+    },
+    "image_height": {
+      "value": 1200
+    },
+    "image_hue": {
+      "value": 24
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:742"
+    }
+  },
+  "relations": []
+}

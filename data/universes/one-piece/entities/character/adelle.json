@@ -23,6 +23,13 @@
     {
       "type": "resides-in",
       "target": "location:mermaid-cove"
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-adelle",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

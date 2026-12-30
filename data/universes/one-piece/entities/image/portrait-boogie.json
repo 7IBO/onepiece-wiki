@@ -1,0 +1,44 @@
+{
+  "id": "image:portrait-boogie",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-boogie",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-boogie-007316c92a89.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/3c6296d9-4400-49da-bfb2-84b5b586d55e"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 577
+    },
+    "image_height": {
+      "value": 798
+    },
+    "image_hue": {
+      "value": 70
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:1038"
+    }
+  },
+  "relations": []
+}

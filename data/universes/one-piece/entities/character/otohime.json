@@ -40,6 +40,13 @@
         "until": "manga-chapter:616",
         "loyalty_status": "former_member"
       }
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-otohime",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

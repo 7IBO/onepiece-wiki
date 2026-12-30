@@ -43,6 +43,13 @@
       "qualifiers": {
         "since": "manga-chapter:440"
       }
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-shura",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

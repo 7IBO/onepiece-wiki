@@ -58,6 +58,13 @@
         "until": "manga-chapter:899",
         "loyalty_status": "former_member"
       }
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-goldberg",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

@@ -1,0 +1,44 @@
+{
+  "id": "image:portrait-camie",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-camie",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-camie-5662a084410a.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/2f2ee473-3f7e-40f7-8b00-380623b0669a"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 640
+    },
+    "image_height": {
+      "value": 1140
+    },
+    "image_hue": {
+      "value": 137
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:195"
+    }
+  },
+  "relations": []
+}

@@ -51,5 +51,13 @@
       }
     ]
   },
-  "relations": []
+  "relations": [
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-bobby-funk",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
+    }
+  ]
 }

@@ -1,7 +1,7 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { notFound, permanentRedirect } from 'next/navigation';
-import { cache, type ReactElement } from 'react';
+import { cache, type ReactElement, type ReactNode } from 'react';
 import { buildTypeListView, type EntityListItem, type TypeListView } from '../../../server/views';
 import { ChevronDownIcon, SearchIcon } from '../../components/site/icons';
 import { Card, CardGrid } from '../../components/wiki/Cards';
@@ -38,6 +38,8 @@ const CARD_TYPES: ReadonlySet<string> = new Set([
   'organization',
   'devil-fruit',
   'location',
+  'volume',
+  'ship',
 ]);
 
 const SORT_LABEL = {
@@ -73,11 +75,13 @@ function ordinalLabel(view: TypeListView, item: EntityListItem, locale: Locale):
   return String(item.ordinal);
 }
 
-function Filters({ view, query, base, locale }: {
+/** The filters of the list, and its order at the end of the same line. */
+function Filters({ view, query, base, locale, children }: {
   readonly view: TypeListView;
   readonly query: ListQuery;
   readonly base: string;
   readonly locale: Locale;
+  readonly children: ReactNode;
 }): ReactElement {
   return (
     <div className='bar'>
@@ -137,6 +141,7 @@ function Filters({ view, query, base, locale }: {
             {t(locale, 'filterReset')}
           </Link>
         )}
+      {children}
     </div>
   );
 }
@@ -153,6 +158,11 @@ export default async function TypeListPage({ params, searchParams }: Props): Pro
   // With no position, a card says neither epithet nor status: the latest
   // one tells the story (ADR-134). What a fruit is stays.
   const told = (item: EntityListItem): string => {
+    // A cover says its title; its number is what a reader looks for.
+    if (view.type === 'volume' && item.ordinal !== null) {
+      const number = tf(locale, 'volumeTitle', { n: item.ordinal });
+      return item.name === number ? '' : number;
+    }
     const says = reader.positioned
       ? [item.secondary, item.tag]
       : [view.type === 'character' ? null : item.secondary];
@@ -168,7 +178,7 @@ export default async function TypeListPage({ params, searchParams }: Props): Pro
   const count = formatCount(locale, matching.length);
   return (
     <>
-      <Hero hue={typeHue(view.type)} title={view.label} large={sectionGlyph(base)}>
+      <Hero hue={typeHue(view.type)} title={view.label} large={sectionGlyph(base)} low>
         {/* With nothing to list, the line below says so once. */}
         {matching.length === 0 ? null : (
           <p className='lead'>
@@ -180,25 +190,28 @@ export default async function TypeListPage({ params, searchParams }: Props): Pro
           </p>
         )}
       </Hero>
-      {view.facets.length > 0 || view.items.length > 12
-        ? <Filters view={view} query={query} base={base} locale={locale} />
+      {view.facets.length > 0 || sorts.length > 1 || view.items.length > 12
+        ? (
+          <Filters view={view} query={query} base={base} locale={locale}>
+            {sorts.length < 2 || shown.length < 2
+              ? null
+              : (
+                <nav className='sorts' aria-label={t(locale, 'sortLabel')}>
+                  {sorts.map((option) => (
+                    <Link
+                      key={option}
+                      href={listHref(base, query, { sort: option })}
+                      aria-current={option === sort ? 'true' : undefined}
+                      scroll={false}
+                    >
+                      {t(locale, SORT_LABEL[option])}
+                    </Link>
+                  ))}
+                </nav>
+              )}
+          </Filters>
+        )
         : null}
-      {sorts.length < 2 || shown.length < 2
-        ? null
-        : (
-          <nav className='sorts' aria-label={t(locale, 'sortLabel')}>
-            {sorts.map((option) => (
-              <Link
-                key={option}
-                href={listHref(base, query, { sort: option })}
-                aria-current={option === sort ? 'true' : undefined}
-                scroll={false}
-              >
-                {t(locale, SORT_LABEL[option])}
-              </Link>
-            ))}
-          </nav>
-        )}
       <section className='sec lsec'>
         {shown.length === 0
           ? (
@@ -218,13 +231,15 @@ export default async function TypeListPage({ params, searchParams }: Props): Pro
                   name={item.name}
                   native={item.native}
                   image={item.image}
+                  faces={item.faces}
+                  number={item.ordinal}
                   detail={told(item)}
                 />
               ))}
             </CardGrid>
           )
           : (
-            <RowList>
+            <RowList cols>
               {shown.map((item) => (
                 <Row
                   key={item.slug}

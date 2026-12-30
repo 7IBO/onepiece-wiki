@@ -45,6 +45,13 @@
         "since": "manga-chapter:914",
         "until": "manga-chapter:919"
       }
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-speed",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

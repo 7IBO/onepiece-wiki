@@ -57,6 +57,13 @@
       "qualifiers": {
         "since": "manga-chapter:925"
       }
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-king",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

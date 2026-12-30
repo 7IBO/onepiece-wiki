@@ -1,0 +1,44 @@
+{
+  "id": "image:portrait-dumas-fayes",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-dumas-fayes",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-dumas-fayes-1ff431234491.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/22eeb373-e216-4f4e-b470-64064a870c26"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 196
+    },
+    "image_height": {
+      "value": 388
+    },
+    "image_hue": {
+      "value": 311
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:587"
+    }
+  },
+  "relations": []
+}

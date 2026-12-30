@@ -50,6 +50,13 @@
       "qualifiers": {
         "since": "manga-chapter:715"
       }
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-sai",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

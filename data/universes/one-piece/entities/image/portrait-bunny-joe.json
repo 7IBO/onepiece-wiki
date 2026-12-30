@@ -1,0 +1,44 @@
+{
+  "id": "image:portrait-bunny-joe",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-bunny-joe",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-bunny-joe-4f27812cadee.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/459023be-168f-4262-91fb-1f6b6d1fb8c0"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 510
+    },
+    "image_height": {
+      "value": 465
+    },
+    "image_hue": {
+      "value": 249
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:546"
+    }
+  },
+  "relations": []
+}

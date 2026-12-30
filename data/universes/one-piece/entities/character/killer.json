@@ -60,6 +60,13 @@
       "qualifiers": {
         "since": "manga-chapter:1001"
       }
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-killer",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

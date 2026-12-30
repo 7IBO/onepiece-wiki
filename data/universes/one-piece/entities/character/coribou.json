@@ -64,6 +64,13 @@
         "since": "manga-chapter:600",
         "until": "manga-chapter:601"
       }
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-coribou",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

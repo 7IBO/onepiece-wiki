@@ -1,0 +1,44 @@
+{
+  "id": "image:portrait-belle-mere",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-belle-mere",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-belle-mere-97c331c86ede.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/b67af5a8-77db-43b5-99cb-6d31e6640a1e"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 640
+    },
+    "image_height": {
+      "value": 1061
+    },
+    "image_hue": {
+      "value": 246
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:77"
+    }
+  },
+  "relations": []
+}

@@ -60,6 +60,13 @@
       "qualifiers": {
         "since": "manga-chapter:464"
       }
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-absalom",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

@@ -1,0 +1,41 @@
+{
+  "id": "image:portrait-tony-tony-chopper",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-tony-tony-chopper",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-tony-tony-chopper-b4314cec7172.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/e4990ff3-5448-4c72-8ff6-bed2665ae117"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 544
+    },
+    "image_height": {
+      "value": 697
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:598"
+    }
+  },
+  "relations": []
+}

@@ -1,0 +1,44 @@
+{
+  "id": "image:portrait-tank-lepanto",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-tank-lepanto",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-tank-lepanto-8e0e3545e90e.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/78529043-b004-4f37-bc20-1416d16db4b7"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 640
+    },
+    "image_height": {
+      "value": 868
+    },
+    "image_hue": {
+      "value": 81
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:708"
+    }
+  },
+  "relations": []
+}

@@ -31,6 +31,13 @@
     {
       "type": "resides-in",
       "target": "location:amazon-lily"
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-bacura",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

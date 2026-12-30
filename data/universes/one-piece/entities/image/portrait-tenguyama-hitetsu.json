@@ -1,0 +1,44 @@
+{
+  "id": "image:portrait-tenguyama-hitetsu",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-tenguyama-hitetsu",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-tenguyama-hitetsu-3a85ece65c82.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/6ed5b1e1-dd16-4d38-aa83-3eef45ed8bc9"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 640
+    },
+    "image_height": {
+      "value": 634
+    },
+    "image_hue": {
+      "value": 233
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:1053"
+    }
+  },
+  "relations": []
+}

@@ -1,0 +1,44 @@
+{
+  "id": "image:portrait-karoo",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-karoo",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-karoo-30b37bec27ed.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/f44e6c0a-b308-4ce5-9cd1-567a26e4c66e"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 640
+    },
+    "image_height": {
+      "value": 869
+    },
+    "image_hue": {
+      "value": 121
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:109"
+    }
+  },
+  "relations": []
+}

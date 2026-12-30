@@ -1,0 +1,44 @@
+{
+  "id": "image:portrait-bariete",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-bariete",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-bariete-419b5e443efb.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/e8fcc5a1-2d71-46f9-9615-d506bccc2e02"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 337
+    },
+    "image_height": {
+      "value": 534
+    },
+    "image_hue": {
+      "value": 269
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:804"
+    }
+  },
+  "relations": []
+}

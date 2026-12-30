@@ -72,6 +72,13 @@
         "since": "manga-chapter:956",
         "role": "leader"
       }
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-x-drake",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

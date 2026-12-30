@@ -31,6 +31,13 @@
     {
       "type": "ate-fruit",
       "target": "devil-fruit:zou-zou-no-mi"
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-funkfreed",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

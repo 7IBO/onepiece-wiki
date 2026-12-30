@@ -1,0 +1,44 @@
+{
+  "id": "image:portrait-bunchi",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-bunchi",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-bunchi-74ec8b97bc0c.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/b7c02473-e1b2-4176-9e39-f765d204117f"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 560
+    },
+    "image_height": {
+      "value": 480
+    },
+    "image_hue": {
+      "value": 239
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:114"
+    }
+  },
+  "relations": []
+}

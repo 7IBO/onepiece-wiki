@@ -1,0 +1,44 @@
+{
+  "id": "image:portrait-john",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-john",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-john-f64cbd5d3af5.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/3de38c9c-d094-49bb-b65d-6bbb7aeead7c"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 230
+    },
+    "image_height": {
+      "value": 317
+    },
+    "image_hue": {
+      "value": 281
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:451"
+    }
+  },
+  "relations": []
+}

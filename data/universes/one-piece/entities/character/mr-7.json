@@ -27,6 +27,13 @@
         "since": "manga-chapter:205",
         "until": "manga-chapter:211"
       }
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-mr-7",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

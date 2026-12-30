@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'bun:test';
-import { largeName } from '../native-name';
+import { bareName, largeName } from '../native-name';
 
 describe('largeName', () => {
   it.each([
@@ -15,5 +15,13 @@ describe('largeName', () => {
     expect(largeName(null)).toBeNull();
     expect(largeName('A・O')).toBeNull();
     expect(largeName('アルティメットバトルシップ')).toBeNull();
+  });
+});
+
+describe('bareName', () => {
+  it('keeps the first form, without its note, and nothing that is not Japanese', () => {
+    expect(bareName('珍獣島 (manga) 伝説の宝島 (anime)')).toBe('珍獣島');
+    expect(bareName('N/A')).toBeNull();
+    expect(bareName(null)).toBeNull();
   });
 });

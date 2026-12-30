@@ -52,6 +52,13 @@
         "since": "manga-chapter:933",
         "until": "manga-chapter:986"
       }
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-hanzo",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

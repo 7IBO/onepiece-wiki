@@ -64,6 +64,13 @@
       "qualifiers": {
         "since": "manga-chapter:948"
       }
+    },
+    {
+      "type": "depicted-by",
+      "target": "image:portrait-kawamatsu",
+      "qualifiers": {
+        "role": "primary_portrait"
+      }
     }
   ]
 }

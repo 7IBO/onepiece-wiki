@@ -1,6 +1,8 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import type { ReactElement } from 'react';
+import { getCatalogue } from '../../server/catalogue';
+import { homeImage } from '../../server/images';
 import { buildHomeView, type ProgressPickerView } from '../../server/views';
 import { Hero } from '../components/wiki/Hero';
 import { HomeActions } from '../components/wiki/HomeActions';
@@ -118,6 +120,12 @@ export default async function HomePage(): Promise<ReactElement> {
     buildNav(reader),
     progressPicker(locale),
   ]);
+  const cover = homeImage(
+    await getCatalogue(),
+    reader.gate,
+    locale,
+    (n) => tf(locale, 'volumeTitle', { n }),
+  );
   const axis = leadingAxis(reader.cursor);
   const at = axis === null ? null : reader.cursor[axis];
   const arc = axis === null || at === null ? null : arcAt(picker, axis, at);
@@ -127,6 +135,7 @@ export default async function HomePage(): Promise<ReactElement> {
       <Hero
         hue={232}
         large='冒険'
+        image={cover}
         title={axis === null || at === null
           ? t(locale, 'homeTitle')
           : arc === null
@@ -145,52 +154,54 @@ export default async function HomePage(): Promise<ReactElement> {
           : <Road picker={picker} axis={axis} at={at} last={reader.extent[axis]} locale={locale} />}
       </Hero>
 
-      {home.crossed.length === 0 ? null : (
-        <Section title={t(locale, 'homeCrossed')}>
-          <RowList>
-            {home.crossed.map((item) => (
-              <Row
-                key={`${item.sourceType}:${item.slug}`}
-                href={`/${item.urlSegment}/${item.slug}`}
-                name={item.title ?? `${item.typeLabel} ${item.number}`}
-                detail={item.title === null || item.title === `${item.typeLabel} ${item.number}`
-                  ? null
-                  : `${item.typeLabel} ${item.number}`}
-                image={item.image}
-              />
-            ))}
-          </RowList>
-        </Section>
-      )}
-
-      {!reader.positioned || home.releases.length === 0 ? null : (
-        <Section
-          title={t(locale, 'homeReleases')}
-          aside={home.releases.some((item) => item.title === null)
-            ? <p>{t(locale, 'homeTitlesPast')}</p>
-            : undefined}
-        >
-          <RowList>
-            {home.releases.map((item) => {
-              const work = item.number === null
-                ? item.typeLabel
-                : `${item.typeLabel} ${item.number}`;
-              const detail = [
-                item.title === null || item.title === work ? null : work,
-                item.releasedAt,
-              ].filter((part) => part !== null).join(' · ');
-              return (
+      <div className='duo'>
+        {home.crossed.length === 0 ? null : (
+          <Section title={t(locale, 'homeCrossed')}>
+            <RowList>
+              {home.crossed.map((item) => (
                 <Row
                   key={`${item.sourceType}:${item.slug}`}
                   href={`/${item.urlSegment}/${item.slug}`}
-                  name={item.title ?? work}
-                  detail={detail === '' ? null : detail}
+                  name={item.title ?? `${item.typeLabel} ${item.number}`}
+                  detail={item.title === null || item.title === `${item.typeLabel} ${item.number}`
+                    ? null
+                    : `${item.typeLabel} ${item.number}`}
+                  image={item.image}
                 />
-              );
-            })}
-          </RowList>
-        </Section>
-      )}
+              ))}
+            </RowList>
+          </Section>
+        )}
+
+        {!reader.positioned || home.releases.length === 0 ? null : (
+          <Section
+            title={t(locale, 'homeReleases')}
+            aside={home.releases.some((item) => item.title === null)
+              ? <p>{t(locale, 'homeTitlesPast')}</p>
+              : undefined}
+          >
+            <RowList>
+              {home.releases.map((item) => {
+                const work = item.number === null
+                  ? item.typeLabel
+                  : `${item.typeLabel} ${item.number}`;
+                const detail = [
+                  item.title === null || item.title === work ? null : work,
+                  item.releasedAt,
+                ].filter((part) => part !== null).join(' · ');
+                return (
+                  <Row
+                    key={`${item.sourceType}:${item.slug}`}
+                    href={`/${item.urlSegment}/${item.slug}`}
+                    name={item.title ?? work}
+                    detail={detail === '' ? null : detail}
+                  />
+                );
+              })}
+            </RowList>
+          </Section>
+        )}
+      </div>
 
       <Section title={t(locale, 'homeBrowse')}>
         <SectionTiles sections={featuredSections(nav)} locale={locale} />

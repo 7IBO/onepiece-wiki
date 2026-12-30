@@ -1,0 +1,44 @@
+{
+  "id": "image:portrait-daigin",
+  "type": "image",
+  "schema_version": 1,
+  "slug": "portrait-daigin",
+  "properties": {
+    "url": [
+      {
+        "value": "https://assets.one-piece.wiki/images/portrait-daigin-21a7705ec992.webp"
+      }
+    ],
+    "license": {
+      "value": "screenshot-anime"
+    },
+    "attribution": {
+      "value": "© Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "rights_holder": {
+      "value": "Eiichiro Oda / Shueisha, Toei Animation"
+    },
+    "source_url": {
+      "value": "https://www.onepieceapi.com/characters/a7e13c8a-52dd-4c98-a9fa-2b5e35fe90d9"
+    },
+    "source_origin": {
+      "value": "anime_screenshot"
+    },
+    "image_width": {
+      "value": 640
+    },
+    "image_height": {
+      "value": 566
+    },
+    "image_hue": {
+      "value": 263
+    },
+    "format": {
+      "value": "webp"
+    },
+    "spoiler_since": {
+      "value": "manga-chapter:531"
+    }
+  },
+  "relations": []
+}
