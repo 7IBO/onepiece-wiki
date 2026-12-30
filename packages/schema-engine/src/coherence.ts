@@ -468,10 +468,10 @@ export function checkCoherence(
       for (const rel of data.relations) {
         if (typeof rel?.type !== 'string' || typeof rel?.target !== 'string') continue;
         const rt = catalogue.relationTypes.get(rel.type);
-        // A required qualifier says what the target is to this side, so
-        // both sides are written (ADR-153). Else the pipeline generates
-        // the inverse, and a pair stored twice is a mistake.
-        if (rt === undefined || rt.qualifiers.some((q) => q.required)) continue;
+        // `inverse_inferred: false`: each side says what the other is to it,
+        // so both are written (ADR-153). Else the pipeline generates the
+        // inverse, and a pair stored twice is a mistake.
+        if (rt === undefined || rt.inverse_inferred === false) continue;
         const pair = [entity.id, rel.target].sort().join('|');
         const key = `${rel.type}|${pair}`;
         const first = seen.get(key);

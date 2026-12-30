@@ -50,7 +50,8 @@
     "haki_types": [
       {
         "value": [
-          "armament"
+          "armament",
+          "advanced_armament"
         ],
         "since": "manga-chapter:597"
       }

@@ -16,6 +16,7 @@ type RelationTypeLite = {
   valid_from_types: readonly string[];
   valid_to_types: readonly string[];
   qualifiers: readonly { id: string; required: boolean; }[];
+  inverse_inferred?: boolean;
 };
 
 function catalogue(
@@ -584,12 +585,13 @@ describe('checkCoherence — absent_properties (ADR-114)', () => {
 });
 
 describe('checkCoherence: a pair stored on both sides (ADR-153)', () => {
-  const codes = (required: boolean): readonly string[] => {
+  const codes = (inferred: boolean): readonly string[] => {
     const cat = catalogue({ character: { allowed_relations: ['family-of'] } }, {
       'family-of': {
         valid_from_types: ['character'],
         valid_to_types: ['character'],
-        qualifiers: [{ id: 'relation_kind', required }],
+        qualifiers: [{ id: 'relation_kind', required: true }],
+        inverse_inferred: inferred,
       },
     });
     const link = (target: string, kind: string): unknown => ({
@@ -607,10 +609,10 @@ describe('checkCoherence: a pair stored on both sides (ADR-153)', () => {
   };
 
   it('warns when the generated inverse would say the same', () => {
-    expect(codes(false)).toContain('SYMMETRIC_RELATION_STORED_TWICE');
+    expect(codes(true)).toContain('SYMMETRIC_RELATION_STORED_TWICE');
   });
 
   it('accepts both sides when each must say what the other is', () => {
-    expect(codes(true)).not.toContain('SYMMETRIC_RELATION_STORED_TWICE');
+    expect(codes(false)).not.toContain('SYMMETRIC_RELATION_STORED_TWICE');
   });
 });

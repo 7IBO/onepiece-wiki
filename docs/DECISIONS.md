@@ -9214,8 +9214,9 @@ stored.
 **Consequences**:
 
 - `check:coherence` no longer warns of a pair stored twice when the
-  relation type has a required qualifier. `family-of` is the only one
-  written this way today.
+  relation type says `inverse_inferred: false`. `family-of` is the only
+  one. The dashboard still notes such a pair as a duplicate, to correct
+  when that editor is next touched.
 - `child` and `sibling` join `family-relations`, for a character whose
   gender the story leaves open (Yamato, Kikunojo).
 - A kinship believed, then corrected, is two entries: the first ends

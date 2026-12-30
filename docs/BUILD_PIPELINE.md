@@ -90,7 +90,8 @@ directions, and the artifact never contains two rows for the same
 `inverse_inferred` on the relation type remains the editorial signal
 that editors maintain one side only (`check:coherence` reports
 double-storage as info); it no longer gates artifact materialization.
-The dashboard never asks editors to maintain both sides.
+The dashboard never asks editors to maintain both sides, but for
+`family-of` (ADR-153), which it still notes as a duplicate.
 
 ### 6. Derived field computation
 

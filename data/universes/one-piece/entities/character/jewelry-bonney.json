@@ -103,7 +103,7 @@
       "target": "character:bartholomew-kuma",
       "qualifiers": {
         "relation_kind": "father",
-        "since": "manga-chapter:1062",
+        "since": "manga-chapter:1063",
         "until": "manga-chapter:1098"
       }
     }

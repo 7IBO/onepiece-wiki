@@ -119,7 +119,7 @@
       "target": "character:jewelry-bonney",
       "qualifiers": {
         "relation_kind": "daughter",
-        "since": "manga-chapter:1062",
+        "since": "manga-chapter:1063",
         "until": "manga-chapter:1098"
       }
     },

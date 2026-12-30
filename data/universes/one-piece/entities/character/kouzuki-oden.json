@@ -57,6 +57,14 @@
           "conqueror"
         ],
         "since": "manga-chapter:963"
+      },
+      {
+        "value": [
+          "armament",
+          "advanced_armament",
+          "conqueror"
+        ],
+        "since": "manga-chapter:970"
       }
     ],
     "gender": {
