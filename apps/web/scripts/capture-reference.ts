@@ -32,24 +32,34 @@ const VIEWS: readonly View[] = [
   { id: 'home', path: '/' },
   { id: 'home-en', path: '/', locale: 'en' },
   { id: 'home-ch50', path: '/', chapter: 50 },
+  { id: 'home-ch700', path: '/', chapter: 700 },
   { id: 'progress-dialog', path: '/', open: 'progress' },
   { id: 'search-palette', path: '/', open: 'search' },
+  { id: 'credits', path: '/credits' },
+  { id: 'takedown', path: '/takedown' },
   { id: 'legal', path: '/legal' },
   { id: 'legal-en', path: '/legal', locale: 'en' },
   { id: 'list-character', path: '/character' },
   { id: 'list-character-ch50', path: '/character', chapter: 50 },
+  { id: 'list-character-ch700', path: '/character', chapter: 700 },
   { id: 'list-devil-fruit', path: '/devil-fruit' },
+  { id: 'list-devil-fruit-ch700', path: '/devil-fruit', chapter: 700 },
   { id: 'list-crew', path: '/crew' },
+  { id: 'list-crew-ch700', path: '/crew', chapter: 700 },
+  { id: 'list-organization-ch700', path: '/organization', chapter: 700 },
+  { id: 'list-ship', path: '/ship' },
   { id: 'list-location', path: '/location' },
   { id: 'list-arc', path: '/arc' },
   { id: 'list-saga', path: '/saga' },
   { id: 'list-volume', path: '/volume' },
+  { id: 'list-volume-ch700', path: '/volume', chapter: 700 },
   { id: 'list-manga-chapter', path: '/manga-chapter' },
   { id: 'list-anime-episode', path: '/anime-episode' },
   { id: 'list-weapon', path: '/weapon' },
   { id: 'character-full', path: '/character/monkey-d-luffy', upToDate: true },
   { id: 'character-first-visit', path: '/character/monkey-d-luffy' },
   { id: 'character-full-ch50', path: '/character/monkey-d-luffy', chapter: 50 },
+  { id: 'character-crocodile-ch700', path: '/character/crocodile', chapter: 700 },
   { id: 'character-sabo-ch50', path: '/character/sabo', chapter: 50 },
   { id: 'character-sparse', path: '/character/bit', upToDate: true },
   { id: 'character-unplaced-ch50', path: '/character/bit', chapter: 50 },
@@ -75,7 +85,7 @@ const VIEWS: readonly View[] = [
   { id: 'saga', path: '/saga/whole-cake-island', upToDate: true },
   { id: 'volume', path: '/volume/1', upToDate: true },
   { id: 'manga-chapter', path: '/manga-chapter/1', upToDate: true },
-  { id: 'manga-chapter-latest', path: '/manga-chapter/1192', upToDate: true },
+  { id: 'manga-chapter-latest', path: '/manga-chapter/1202', upToDate: true },
   { id: 'anime-episode', path: '/anime-episode/1', upToDate: true },
   { id: 'event', path: '/event/battle-of-marineford', upToDate: true },
   { id: 'sbs', path: '/sbs/volume-110', upToDate: true },
@@ -157,6 +167,12 @@ async function main(): Promise<void> {
         const response = await page.goto(base + view.path, { waitUntil: 'networkidle' });
         await page.evaluate(async () => {
           await document.fonts.ready;
+          // A capture takes the whole page at once: the images below the fold too.
+          await Promise.all([...document.images].map((image) => {
+            image.loading = 'eager';
+            image.decoding = 'sync';
+            return image.decode().catch(() => undefined);
+          }));
         });
         if (view.open === 'progress') {
           await page.locator('button.pos').click();
