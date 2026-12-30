@@ -192,12 +192,14 @@ export function resolveEntityImage(
 /** The links whose other end lends its face to a page (ADR-091: absent, no face). */
 const FACE_LINKS: ReadonlySet<string> = new Set(['member-of.inverse', 'ate-fruit.inverse']);
 const LEADERS: ReadonlySet<string> = new Set(['captain', 'leader']);
-const FACES_MAX = 4;
+const FACES_MAX = 3;
 
 /**
  * The faces a card shows for a page that has no image of its own: a
- * crew's members, its captain first, a fruit's eater. Only those there at
- * the reader's position; at the page's first sight, for one who gave none.
+ * crew's members, its captain first where the data names one, a fruit's
+ * eater. Only those there at the reader's position; at the page's first
+ * sight, for one who gave none. One member alone, who does not lead,
+ * would pass for the captain: the card keeps the name.
  */
 export function facesOf(
   id: string,
@@ -216,6 +218,7 @@ export function facesOf(
       rank(a) - rank(b) || arrivalOrder(a.since_source) - arrivalOrder(b.since_source)
     );
   const faces: ImageView[] = [];
+  let led = false;
   for (const edge of order) {
     const target = edge.target_entity_id;
     const face = resolveEntityImage(
@@ -227,10 +230,12 @@ export function facesOf(
       locale,
       '',
     );
-    if (face !== null) faces.push(face);
+    if (face === null) continue;
+    faces.push(face);
+    led ||= rank(edge) === 0 || edge.relation_type !== 'member-of.inverse';
     if (faces.length === FACES_MAX) break;
   }
-  return faces;
+  return led || faces.length > 1 ? faces : [];
 }
 
 type PageImagesInput = {

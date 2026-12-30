@@ -190,7 +190,7 @@ export default async function TypeListPage({ params, searchParams }: Props): Pro
           </p>
         )}
       </Hero>
-      {view.facets.length > 0 || view.items.length > 12
+      {view.facets.length > 0 || sorts.length > 1 || view.items.length > 12
         ? (
           <Filters view={view} query={query} base={base} locale={locale}>
             {sorts.length < 2 || shown.length < 2

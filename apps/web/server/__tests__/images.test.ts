@@ -57,6 +57,8 @@ describe.skipIf(!existsSync(DB_PATH))('images (real artifact)', () => {
     expect(await of('devil-fruits', 'gomu-gomu-no-mi', cursor(700))).toContain(LUFFY);
     // Nobody is shown before the chapter that opens their image.
     expect(await of('crews', 'straw-hat-pirates', cursor(1))).toBe('[]');
+    // One member alone would pass for the captain: the crew keeps its name.
+    expect(await of('crews', 'straw-hat-pirates', cursor(580))).toBe('[]');
   });
 
   test('with no position, a fruit is what it was thought to be when it was first seen', async () => {
@@ -64,6 +66,9 @@ describe.skipIf(!existsSync(DB_PATH))('images (real artifact)', () => {
     const list = await buildTypeListView('devil-fruits', 'en');
     const gomu = list?.items.find((item) => item.slug === 'gomu-gomu-no-mi');
     expect(gomu?.secondary).toBe('Paramecia');
+    // The filter reads the same moment: under another class it would tell what comes later.
+    expect(Object.values(gomu?.facets ?? {})).not.toContain('mythical_zoan');
+    expect(Object.values(gomu?.facets ?? {})).toContain('paramecia');
   });
 
   test('the switch sends no image and no address of one', async () => {

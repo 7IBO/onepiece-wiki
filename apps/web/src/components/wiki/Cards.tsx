@@ -29,12 +29,12 @@ type CardProps = {
 };
 
 /** The shape of the picture zone, by type (ADR-091: an unknown type takes the wide one). */
-type Shape = 'tall' | 'wide' | 'cover' | 'tile';
+type Shape = 'tall' | 'wide' | 'cover' | 'short';
 const SHAPES: Readonly<Record<string, Shape>> = {
   character: 'tall',
   volume: 'cover',
-  location: 'tile',
-  ship: 'tile',
+  location: 'short',
+  ship: 'short',
 };
 
 function Picture({ image }: { readonly image: ImageView; }): ReactElement {
@@ -49,13 +49,12 @@ export function Card(
 ): ReactElement {
   const shape = SHAPES[type] ?? 'wide';
   const glyph = sectionGlyph(`/${href.split('/')[1]}`);
-  const large = shape === 'tile' ? glyph : largeName(native) ?? glyph;
+  const large = shape === 'short' ? glyph : largeName(native) ?? glyph;
   // A place has no epithet: its Japanese name is what sets two of them apart.
-  const said = shape === 'tile' && (detail === null || detail === '')
+  const said = shape === 'short' && (detail === null || detail === '')
     ? <span className='jp' lang='ja'>{bareName(native)}</span>
     : detail;
-  // Four faces make a square; three would leave a hole.
-  const shown = image === null ? faces.slice(0, faces.length === 3 ? 2 : 4) : [image];
+  const shown = image === null ? faces : [image];
   const zone = ['im', image?.role === 'cover' ? 'whole' : '', shown.length > 1 ? 'many' : '']
     .filter((part) => part !== '').join(' ');
   return (

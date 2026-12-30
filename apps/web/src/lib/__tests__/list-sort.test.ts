@@ -25,6 +25,10 @@ function item(
   };
 }
 
+/** People seen once and never counted. */
+const crowd = (size: number): readonly EntityListItem[] =>
+  Array.from({ length: size }, (_, i) => item(`someone-${i}`, 0, 1));
+
 const slugs = (items: readonly EntityListItem[]): readonly string[] => items.map((i) => i.slug);
 
 describe('the order of a list', () => {
@@ -43,8 +47,9 @@ describe('the order of a list', () => {
   });
 
   it('offers presence only when it was counted, so only to a reader with a position', () => {
-    expect(sortsOf(people)).toEqual(['presence', 'arrival', 'name']);
-    expect(sortsOf(people.map((i) => ({ ...i, presence: 0 })))).toEqual(['arrival', 'name']);
+    const cast = [...people, ...crowd(12)];
+    expect(sortsOf(cast)).toEqual(['presence', 'arrival', 'name']);
+    expect(sortsOf(cast.map((i) => ({ ...i, presence: 0 })))).toEqual(['arrival', 'name']);
   });
 
   it('does not rank a type where few appearances were counted', () => {
@@ -56,8 +61,12 @@ describe('the order of a list', () => {
   });
 
   it('ranks a cast of which a quarter was counted: the known faces come first', () => {
-    const cast = [item('luffy', 9, 1), ...['a', 'b', 'c'].map((slug) => item(slug, 0, 1))];
-    expect(sortsOf(cast)[0]).toBe('presence');
+    expect(sortsOf([...people, ...crowd(12)])[0]).toBe('presence');
+    expect(sortsOf([...people, ...crowd(13)])[0]).toBe('arrival');
+  });
+
+  it('does not rank a short list, where one count weighs too much', () => {
+    expect(sortsOf(people)).toEqual(['arrival', 'name']);
   });
 
   it('leaves numbered works, and types nothing dates, in their own order', () => {

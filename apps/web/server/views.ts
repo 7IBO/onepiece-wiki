@@ -1723,7 +1723,7 @@ function buildFacets(
     const counts = new Map<string, number>();
     const values = new Map<string, string>();
     for (const row of rows) {
-      const raw = latestRawValue(row, declaration.id, cat, cursor);
+      const raw = latestRawValue(row, declaration.id, cat, sightOf(row.id, cursor) ?? cursor);
       if (typeof raw !== 'string' || raw === '') continue;
       values.set(row.id, raw);
       counts.set(raw, (counts.get(raw) ?? 0) + 1);
@@ -1758,7 +1758,7 @@ function buildFacets(
     const counts = new Map<string, number>();
     const values = new Map<string, string>();
     for (const row of rows) {
-      const raw = latestRawValue(row, declaration.id, cat, cursor);
+      const raw = latestRawValue(row, declaration.id, cat, sightOf(row.id, cursor) ?? cursor);
       if (typeof raw !== 'boolean') continue;
       const key = raw ? 'true' : 'false';
       values.set(row.id, key);

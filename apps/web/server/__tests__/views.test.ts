@@ -556,7 +556,10 @@ describe.skipIf(!hasArtifact)('reader view models (real artifact)', () => {
     const { buildTypeListView } = await import('../views.ts');
     const characters = await buildTypeListView('character', 'en');
     const luffy = characters?.items.find((i) => i.slug === 'monkey-d-luffy');
-    expect(luffy?.secondary).toBe('Straw Hat');
+    // With no position the line is the one of his first chapter: the epithet came later.
+    expect(luffy?.secondary).toBeNull();
+    const known = await buildTypeListView('character', 'en', cursor(1100));
+    expect(known?.items.find((i) => i.slug === 'monkey-d-luffy')?.secondary).toBe('Straw Hat');
     expect(luffy?.tag).toBeNull(); // alive = unremarkable, no tag
     const ace = characters?.items.find((i) => i.slug === 'portgas-d-ace');
     expect(ace?.tag).toBe('Dead');

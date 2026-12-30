@@ -41,9 +41,15 @@ export function headerSections(nav: readonly NavGroup[]): readonly Featured[] {
   return featuredSections(nav).filter((section) => !NOT_IN_HEADER.has(section.href));
 }
 
+/** The character of a section that the home does not put forward. */
+const OTHER_GLYPHS: Readonly<Record<string, string>> = {
+  '/organizations': '組',
+  '/weapons': '武',
+};
+
 /** The character drawn large on a section's own page, and on a card with no Japanese name. */
 export function sectionGlyph(href: string): string | null {
-  return SECTIONS.find((section) => section.href === href)?.glyph ?? null;
+  return SECTIONS.find((section) => section.href === href)?.glyph ?? OTHER_GLYPHS[href] ?? null;
 }
 
 /** The section that a path belongs to: the longest prefix wins, and `/` only matches itself. */

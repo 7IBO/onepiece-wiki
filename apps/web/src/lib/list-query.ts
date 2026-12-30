@@ -11,6 +11,7 @@ export const PAGE_SIZE = 100;
 /** The orders a list of pages can take; numbered works keep their own. */
 export const SORTS = ['presence', 'arrival', 'name'] as const;
 export type Sort = (typeof SORTS)[number];
+const RANKED_MIN = 12;
 
 export type ListQuery = {
   /** Null while the reader has not chosen: the first of `sortsOf` applies. */
@@ -77,9 +78,11 @@ export function sortsOf(items: readonly EntityListItem[]): readonly Sort[] {
   const share = (has: (item: EntityListItem) => boolean): number =>
     items.filter(has).length / items.length;
   if (items.length < 2 || share((item) => item.arrival !== null) < 1 / 2) return [];
-  // From a quarter: most of a cast is seen once and never counted, and the
-  // people a reader knows must come first. Crews and ships stay under it.
-  return share((item) => item.presence > 0) >= 1 / 4 ? SORTS : ['arrival', 'name'];
+  // From a quarter: most of a cast is seen once, and appearances are still
+  // counted for part of it only. A short list says too little to be ranked.
+  return items.length >= RANKED_MIN && share((item) => item.presence > 0) >= 1 / 4
+    ? SORTS
+    : ['arrival', 'name'];
 }
 
 export function sortItems(

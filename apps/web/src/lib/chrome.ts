@@ -293,6 +293,7 @@ const STRINGS = {
   tabAppearances: { en: 'Appearances', fr: 'Apparitions' },
   tabSources: { en: 'Sources', fr: 'Sources' },
   seeAll: { en: 'See all {n}', fr: 'Voir les {n}' },
+  seeFewer: { en: 'Show fewer', fr: 'Réduire' },
   labelled: { en: '{label}: {value}', fr: '{label} : {value}' },
   dataTitle: { en: 'Every value on this page', fr: 'Toutes les valeurs de la fiche' },
   colProperty: { en: 'Field', fr: 'Champ' },

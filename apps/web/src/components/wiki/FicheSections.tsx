@@ -115,14 +115,19 @@ function ThumbCards({ members, locale }: {
       detail={member.note ?? member.secondary}
     />
   );
-  const rest = members.slice(LIST_PREVIEW);
+  // One more row at most is shown at once: a button would take its place.
+  const cut = members.length > LIST_PREVIEW + 4 ? LIST_PREVIEW : members.length;
+  const rest = members.slice(cut);
   return (
     <>
-      <CardGrid>{members.slice(0, LIST_PREVIEW).map(card)}</CardGrid>
+      <CardGrid>{members.slice(0, cut).map(card)}</CardGrid>
       {rest.length === 0 ? null : (
         <details className='rest'>
           <summary>
-            {tf(locale, 'seeAll', { n: formatCount(locale, members.length) })}
+            <span className='more'>
+              {tf(locale, 'seeAll', { n: formatCount(locale, members.length) })}
+            </span>
+            <span className='less'>{t(locale, 'seeFewer')}</span>
           </summary>
           <CardGrid>{rest.map(card)}</CardGrid>
         </details>
