@@ -1,0 +1,38 @@
+{
+  "id": "character:juki",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "juki",
+  "canonical_name_key": "character.juki.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.juki.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:990"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:990"
+      }
+    ]
+  },
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "crew:beasts-pirates",
+      "qualifiers": {
+        "since": "manga-chapter:990"
+      }
+    },
+    {
+      "type": "member-of",
+      "target": "organization:numbers",
+      "qualifiers": {
+        "since": "manga-chapter:990"
+      }
+    }
+  ]
+}

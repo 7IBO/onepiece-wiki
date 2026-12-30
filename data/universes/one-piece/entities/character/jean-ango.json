@@ -1,0 +1,32 @@
+{
+  "id": "character:jean-ango",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "jean-ango",
+  "canonical_name_key": "character.jean-ango.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.jean-ango.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:706"
+      }
+    ],
+    "epithet": [
+      {
+        "value_key": "character.jean-ango.epithet.jean-the-bandit",
+        "since": "manga-chapter:715"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:706"
+      }
+    ],
+    "birthday": {
+      "value": "08-14"
+    }
+  },
+  "relations": []
+}

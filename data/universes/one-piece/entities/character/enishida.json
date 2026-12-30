@@ -1,0 +1,26 @@
+{
+  "id": "character:enishida",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "enishida",
+  "canonical_name_key": "character.enishida.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.enishida.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:517"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:517"
+      }
+    ],
+    "birthday": {
+      "value": "02-24"
+    }
+  },
+  "relations": []
+}

@@ -1,0 +1,55 @@
+{
+  "id": "character:sheepshead",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "sheepshead",
+  "canonical_name_key": "character.sheepshead.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.sheepshead.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:795"
+      }
+    ],
+    "status": [
+      {
+        "value": "unknown"
+      }
+    ],
+    "age": [
+      {
+        "value": 24,
+        "source": "databook-card:0961"
+      }
+    ],
+    "height": [
+      {
+        "value": 293,
+        "source": "databook-card:0961"
+      }
+    ],
+    "birthday": {
+      "value": "06-06"
+    },
+    "blood_type": {
+      "value": "F"
+    }
+  },
+  "relations": [
+    {
+      "type": "ate-fruit",
+      "target": "devil-fruit:smile",
+      "qualifiers": {
+        "since": "manga-chapter:808"
+      }
+    },
+    {
+      "type": "member-of",
+      "target": "crew:beasts-pirates",
+      "qualifiers": {
+        "since": "manga-chapter:808"
+      }
+    }
+  ]
+}

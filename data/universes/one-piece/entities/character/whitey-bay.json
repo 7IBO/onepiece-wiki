@@ -1,0 +1,40 @@
+{
+  "id": "character:whitey-bay",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "whitey-bay",
+  "canonical_name_key": "character.whitey-bay.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.whitey-bay.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:556"
+      }
+    ],
+    "epithet": [
+      {
+        "value_key": "character.whitey-bay.epithet.ice-witch",
+        "since": "manga-chapter:556"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:556"
+      }
+    ],
+    "birthday": {
+      "value": "10-31"
+    }
+  },
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "crew:whitebeard-pirates",
+      "qualifiers": {
+        "since": "manga-chapter:556"
+      }
+    }
+  ]
+}

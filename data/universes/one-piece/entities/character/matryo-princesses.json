@@ -1,0 +1,23 @@
+{
+  "id": "character:matryo-princesses",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "matryo-princesses",
+  "canonical_name_key": "character.matryo-princesses.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.matryo-princesses.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:905"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:905"
+      }
+    ]
+  },
+  "relations": []
+}

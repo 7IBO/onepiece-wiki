@@ -1,0 +1,26 @@
+{
+  "id": "character:tacos",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "tacos",
+  "canonical_name_key": "character.tacos.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.tacos.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:905"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:905"
+      }
+    ],
+    "birthday": {
+      "value": "12-09"
+    }
+  },
+  "relations": []
+}

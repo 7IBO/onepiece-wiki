@@ -1,0 +1,22 @@
+{
+  "id": "character:seki",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "seki",
+  "canonical_name_key": "character.seki.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.seki.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:1060"
+      }
+    ],
+    "status": [
+      {
+        "value": "unknown"
+      }
+    ]
+  },
+  "relations": []
+}

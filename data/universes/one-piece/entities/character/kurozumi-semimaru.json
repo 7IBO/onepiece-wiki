@@ -1,0 +1,49 @@
+{
+  "id": "character:kurozumi-semimaru",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "kurozumi-semimaru",
+  "canonical_name_key": "character.kurozumi-semimaru.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.kurozumi-semimaru.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:969"
+      }
+    ],
+    "status": [
+      {
+        "value": "dead"
+      }
+    ],
+    "height": [
+      {
+        "value": 227,
+        "source": "databook-card:1512"
+      }
+    ],
+    "birthday": {
+      "value": "08-23"
+    },
+    "blood_type": {
+      "value": "F"
+    }
+  },
+  "relations": [
+    {
+      "type": "ate-fruit",
+      "target": "devil-fruit:bari-bari-no-mi",
+      "qualifiers": {
+        "since": "manga-chapter:969"
+      }
+    },
+    {
+      "type": "member-of",
+      "target": "organization:kurozumi-family",
+      "qualifiers": {
+        "since": "manga-chapter:969"
+      }
+    }
+  ]
+}

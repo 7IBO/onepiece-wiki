@@ -1,0 +1,38 @@
+{
+  "id": "character:madilloman",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "madilloman",
+  "canonical_name_key": "character.madilloman.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.madilloman.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:939"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:939"
+      }
+    ]
+  },
+  "relations": [
+    {
+      "type": "ate-fruit",
+      "target": "devil-fruit:smile",
+      "qualifiers": {
+        "since": "manga-chapter:939"
+      }
+    },
+    {
+      "type": "member-of",
+      "target": "crew:beasts-pirates",
+      "qualifiers": {
+        "since": "manga-chapter:939"
+      }
+    }
+  ]
+}

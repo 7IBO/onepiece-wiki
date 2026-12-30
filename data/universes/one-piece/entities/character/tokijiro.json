@@ -1,0 +1,23 @@
+{
+  "id": "character:tokijiro",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "tokijiro",
+  "canonical_name_key": "character.tokijiro.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.tokijiro.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:929"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:929"
+      }
+    ]
+  },
+  "relations": []
+}

@@ -1,0 +1,40 @@
+{
+  "id": "character:mcguy",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "mcguy",
+  "canonical_name_key": "character.mcguy.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.mcguy.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:551"
+      }
+    ],
+    "epithet": [
+      {
+        "value_key": "character.mcguy.epithet.thunder-lord",
+        "since": "manga-chapter:551"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:551"
+      }
+    ],
+    "birthday": {
+      "value": "09-03"
+    }
+  },
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "crew:whitebeard-pirates",
+      "qualifiers": {
+        "since": "manga-chapter:551"
+      }
+    }
+  ]
+}

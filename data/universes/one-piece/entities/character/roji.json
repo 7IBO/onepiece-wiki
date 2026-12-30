@@ -1,0 +1,27 @@
+{
+  "id": "character:roji",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "roji",
+  "canonical_name_key": "character.roji.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.roji.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:391"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:391"
+      },
+      {
+        "value": "dead",
+        "since": "manga-chapter:397"
+      }
+    ]
+  },
+  "relations": []
+}

@@ -1,0 +1,36 @@
+{
+  "id": "character:yarisugi",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "yarisugi",
+  "canonical_name_key": "character.yarisugi.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.yarisugi.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:673"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:673"
+      }
+    ],
+    "height": [
+      {
+        "value": 220
+      }
+    ]
+  },
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "organization:marines",
+      "qualifiers": {
+        "since": "manga-chapter:673"
+      }
+    }
+  ]
+}

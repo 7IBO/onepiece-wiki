@@ -1,0 +1,41 @@
+{
+  "id": "character:very-good",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "very-good",
+  "canonical_name_key": "character.very-good.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.very-good.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:440"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:440"
+      }
+    ],
+    "birthday": {
+      "value": "09-10"
+    }
+  },
+  "relations": [
+    {
+      "type": "ate-fruit",
+      "target": "devil-fruit:beri-beri-no-mi",
+      "qualifiers": {
+        "since": "manga-chapter:440"
+      }
+    },
+    {
+      "type": "member-of",
+      "target": "organization:marines",
+      "qualifiers": {
+        "since": "manga-chapter:440"
+      }
+    }
+  ]
+}

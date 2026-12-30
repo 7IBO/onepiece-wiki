@@ -1,0 +1,33 @@
+{
+  "id": "character:donquixote-homing",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "donquixote-homing",
+  "canonical_name_key": "character.donquixote-homing.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.donquixote-homing.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:763"
+      }
+    ],
+    "status": [
+      {
+        "value": "dead",
+        "since": "manga-chapter:763"
+      }
+    ]
+  },
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "organization:world-nobles",
+      "qualifiers": {
+        "since": "manga-chapter:763",
+        "until": "manga-chapter:763",
+        "loyalty_status": "former_member"
+      }
+    }
+  ]
+}

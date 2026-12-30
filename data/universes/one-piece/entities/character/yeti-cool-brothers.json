@@ -1,0 +1,47 @@
+{
+  "id": "character:yeti-cool-brothers",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "yeti-cool-brothers",
+  "canonical_name_key": "character.yeti-cool-brothers.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.yeti-cool-brothers.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:665"
+      }
+    ],
+    "epithet": [
+      {
+        "value_key": "character.yeti-cool-brothers.epithet.killers-of-the-snowy-mountain",
+        "since": "manga-chapter:665"
+      }
+    ],
+    "status": [
+      {
+        "value": "unknown"
+      }
+    ],
+    "age": [
+      {
+        "value": 25,
+        "since": "manga-chapter:666",
+        "source": "manga-chapter:666"
+      }
+    ],
+    "height": [
+      {
+        "value": 4250,
+        "source": "databook-card:0798"
+      }
+    ],
+    "birthday": {
+      "value": "12-11"
+    },
+    "blood_type": {
+      "value": "S"
+    }
+  },
+  "relations": []
+}

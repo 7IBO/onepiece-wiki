@@ -1,0 +1,43 @@
+{
+  "id": "character:nezumi",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "nezumi",
+  "canonical_name_key": "character.nezumi.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.nezumi.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:69"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:69"
+      }
+    ],
+    "height": [
+      {
+        "value": 182,
+        "source": "databook-card:0093"
+      }
+    ],
+    "birthday": {
+      "value": "12-12"
+    },
+    "blood_type": {
+      "value": "XF"
+    }
+  },
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "organization:marines",
+      "qualifiers": {
+        "since": "manga-chapter:69"
+      }
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "id": "character:noble-croc",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "noble-croc",
+  "canonical_name_key": "character.noble-croc.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.noble-croc.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:849"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:849"
+      }
+    ],
+    "birthday": {
+      "value": "10-17"
+    }
+  },
+  "relations": [
+    {
+      "type": "resides-in",
+      "target": "location:whole-cake-island",
+      "qualifiers": {
+        "since": "manga-chapter:849"
+      }
+    },
+    {
+      "type": "member-of",
+      "target": "crew:big-mom-pirates",
+      "qualifiers": {
+        "since": "manga-chapter:849"
+      }
+    }
+  ]
+}

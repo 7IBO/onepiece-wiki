@@ -1,0 +1,47 @@
+{
+  "id": "character:porchemy",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "porchemy",
+  "canonical_name_key": "character.porchemy.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.porchemy.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:583"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:583"
+      },
+      {
+        "value": "dead",
+        "since": "manga-chapter:584"
+      }
+    ],
+    "height": [
+      {
+        "value": 320,
+        "source": "databook-card:0660"
+      }
+    ],
+    "birthday": {
+      "value": "04-03"
+    },
+    "blood_type": {
+      "value": "X"
+    }
+  },
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "crew:bluejam-pirates",
+      "qualifiers": {
+        "since": "manga-chapter:583"
+      }
+    }
+  ]
+}

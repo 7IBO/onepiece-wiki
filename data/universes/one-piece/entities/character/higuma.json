@@ -1,0 +1,41 @@
+{
+  "id": "character:higuma",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "higuma",
+  "canonical_name_key": "character.higuma.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.higuma.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:1"
+      }
+    ],
+    "status": [
+      {
+        "value": "dead",
+        "since": "manga-chapter:1"
+      }
+    ],
+    "bounty": [
+      {
+        "value": 8000000,
+        "since": "manga-chapter:1"
+      }
+    ],
+    "height": [
+      {
+        "value": 190,
+        "source": "databook-card:0023"
+      }
+    ],
+    "birthday": {
+      "value": "11-18"
+    },
+    "blood_type": {
+      "value": "X"
+    }
+  },
+  "relations": []
+}

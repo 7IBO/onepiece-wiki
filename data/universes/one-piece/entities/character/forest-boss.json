@@ -1,0 +1,26 @@
+{
+  "id": "character:forest-boss",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "forest-boss",
+  "canonical_name_key": "character.forest-boss.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.forest-boss.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:333"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:333"
+      }
+    ],
+    "birthday": {
+      "value": "04-10"
+    }
+  },
+  "relations": []
+}

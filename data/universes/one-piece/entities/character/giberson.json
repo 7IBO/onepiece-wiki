@@ -1,0 +1,32 @@
+{
+  "id": "character:giberson",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "giberson",
+  "canonical_name_key": "character.giberson.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.giberson.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:860"
+      }
+    ],
+    "epithet": [
+      {
+        "value_key": "character.giberson.epithet.the-concealer",
+        "since": "manga-chapter:860"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:860"
+      }
+    ],
+    "birthday": {
+      "value": "08-14"
+    }
+  },
+  "relations": []
+}

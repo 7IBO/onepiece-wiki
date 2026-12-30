@@ -1,0 +1,33 @@
+{
+  "id": "character:hotori-and-kotori",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "hotori-and-kotori",
+  "canonical_name_key": "character.hotori-and-kotori.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.hotori-and-kotori.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:261"
+      }
+    ],
+    "status": [
+      {
+        "value": "unknown"
+      }
+    ],
+    "height": [
+      {
+        "value": 179
+      }
+    ],
+    "birthday": {
+      "value": "03-10"
+    },
+    "blood_type": {
+      "value": "S"
+    }
+  },
+  "relations": []
+}

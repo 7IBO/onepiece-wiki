@@ -1,0 +1,34 @@
+{
+  "id": "character:rokkaku",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "rokkaku",
+  "canonical_name_key": "character.rokkaku.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.rokkaku.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:226"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:226"
+      }
+    ],
+    "birthday": {
+      "value": "06-19"
+    }
+  },
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "organization:marines",
+      "qualifiers": {
+        "since": "manga-chapter:226"
+      }
+    }
+  ]
+}

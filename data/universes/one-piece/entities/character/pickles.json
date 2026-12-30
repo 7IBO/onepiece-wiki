@@ -1,0 +1,41 @@
+{
+  "id": "character:pickles",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "pickles",
+  "canonical_name_key": "character.pickles.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.pickles.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:310"
+      }
+    ],
+    "epithet": [
+      {
+        "value_key": "character.pickles.epithet.tackle-machine",
+        "since": "manga-chapter:310"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:310"
+      }
+    ],
+    "birthday": {
+      "value": "01-09"
+    }
+  },
+  "relations": [
+    {
+      "type": "member-of",
+      "target": "crew:foxy-pirates",
+      "qualifiers": {
+        "since": "manga-chapter:310",
+        "until": "manga-chapter:1115"
+      }
+    }
+  ]
+}

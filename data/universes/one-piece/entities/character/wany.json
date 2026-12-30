@@ -1,0 +1,23 @@
+{
+  "id": "character:wany",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "wany",
+  "canonical_name_key": "character.wany.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.wany.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:805"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:805"
+      }
+    ]
+  },
+  "relations": []
+}
