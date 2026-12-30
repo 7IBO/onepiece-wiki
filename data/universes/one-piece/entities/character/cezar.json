@@ -9,13 +9,13 @@
       {
         "value_key": "character.cezar.name.common",
         "name_type": "common",
-        "since": "manga-chapter:823"
+        "since": "manga-chapter:1024"
       }
     ],
     "status": [
       {
         "value": "alive",
-        "since": "manga-chapter:823"
+        "since": "manga-chapter:1024"
       }
     ]
   },

@@ -9,13 +9,13 @@
       {
         "value_key": "character.choi.name.common",
         "name_type": "common",
-        "since": "manga-chapter:555"
+        "since": "manga-chapter:594"
       }
     ],
     "status": [
       {
         "value": "alive",
-        "since": "manga-chapter:555"
+        "since": "manga-chapter:594"
       }
     ]
   },
@@ -24,7 +24,7 @@
       "type": "member-of",
       "target": "crew:whitebeard-pirates",
       "qualifiers": {
-        "since": "manga-chapter:555"
+        "since": "manga-chapter:594"
       }
     }
   ]

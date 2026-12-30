@@ -9,13 +9,13 @@
       {
         "value_key": "character.charlotte-mascarpone.name.common",
         "name_type": "common",
-        "since": "manga-chapter:845"
+        "since": "manga-chapter:869"
       }
     ],
     "status": [
       {
         "value": "alive",
-        "since": "manga-chapter:845"
+        "since": "manga-chapter:869"
       }
     ],
     "age": [

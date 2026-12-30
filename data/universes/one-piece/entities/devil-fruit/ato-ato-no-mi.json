@@ -9,18 +9,18 @@
       {
         "value_key": "devil-fruit.ato-ato-no-mi.name.common",
         "name_type": "common",
-        "since": "manga-chapter:714"
+        "since": "manga-chapter:718"
       },
       {
         "value_key": "devil-fruit.ato-ato-no-mi.name.literal-meaning",
         "name_type": "literal_meaning",
-        "since": "manga-chapter:714"
+        "since": "manga-chapter:718"
       }
     ],
     "classification": [
       {
         "value": "paramecia",
-        "since": "manga-chapter:714"
+        "since": "manga-chapter:718"
       }
     ]
   },

@@ -51,7 +51,10 @@
   "relations": [
     {
       "type": "ate-fruit",
-      "target": "devil-fruit:supa-supa-no-mi"
+      "target": "devil-fruit:supa-supa-no-mi",
+      "qualifiers": {
+        "since": "manga-chapter:190"
+      }
     },
     {
       "type": "member-of",

@@ -9,18 +9,18 @@
       {
         "value_key": "devil-fruit.horo-horo-no-mi.name.common",
         "name_type": "common",
-        "since": "manga-chapter:442"
+        "since": "manga-chapter:461"
       },
       {
         "value_key": "devil-fruit.horo-horo-no-mi.name.literal-meaning",
         "name_type": "literal_meaning",
-        "since": "manga-chapter:442"
+        "since": "manga-chapter:461"
       }
     ],
     "classification": [
       {
         "value": "paramecia",
-        "since": "manga-chapter:442"
+        "since": "manga-chapter:461"
       }
     ]
   },

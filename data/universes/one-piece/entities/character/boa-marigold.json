@@ -44,7 +44,10 @@
     },
     {
       "type": "ate-fruit",
-      "target": "devil-fruit:hebi-hebi-no-mi-model-king-cobra"
+      "target": "devil-fruit:hebi-hebi-no-mi-model-king-cobra",
+      "qualifiers": {
+        "since": "manga-chapter:519"
+      }
     },
     {
       "type": "member-of",

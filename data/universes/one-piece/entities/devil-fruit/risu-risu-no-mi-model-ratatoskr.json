@@ -9,24 +9,24 @@
       {
         "value_key": "devil-fruit.risu-risu-no-mi-model-ratatoskr.name.common",
         "name_type": "common",
-        "since": "manga-chapter:1170"
+        "since": "manga-chapter:1182"
       },
       {
         "value_key": "devil-fruit.risu-risu-no-mi-model-ratatoskr.name.literal-meaning",
         "name_type": "literal_meaning",
-        "since": "manga-chapter:1170"
+        "since": "manga-chapter:1182"
       }
     ],
     "classification": [
       {
         "value": "mythical_zoan",
-        "since": "manga-chapter:1170"
+        "since": "manga-chapter:1182"
       }
     ],
     "zoan_model": [
       {
         "value": "Ratatoskr",
-        "since": "manga-chapter:1170"
+        "since": "manga-chapter:1182"
       }
     ]
   },

@@ -9,18 +9,18 @@
       {
         "value_key": "devil-fruit.pika-pika-no-mi.name.common",
         "name_type": "common",
-        "since": "manga-chapter:506"
+        "since": "manga-chapter:511"
       },
       {
         "value_key": "devil-fruit.pika-pika-no-mi.name.literal-meaning",
         "name_type": "literal_meaning",
-        "since": "manga-chapter:506"
+        "since": "manga-chapter:511"
       }
     ],
     "classification": [
       {
         "value": "logia",
-        "since": "manga-chapter:506"
+        "since": "manga-chapter:511"
       }
     ]
   },

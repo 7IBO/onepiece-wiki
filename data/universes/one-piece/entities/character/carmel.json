@@ -56,7 +56,10 @@
     },
     {
       "type": "ate-fruit",
-      "target": "devil-fruit:soru-soru-no-mi"
+      "target": "devil-fruit:soru-soru-no-mi",
+      "qualifiers": {
+        "since": "manga-chapter:867"
+      }
     }
   ]
 }

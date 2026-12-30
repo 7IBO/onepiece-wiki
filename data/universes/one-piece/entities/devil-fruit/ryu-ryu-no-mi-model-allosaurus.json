@@ -9,24 +9,24 @@
       {
         "value_key": "devil-fruit.ryu-ryu-no-mi-model-allosaurus.name.common",
         "name_type": "common",
-        "since": "manga-chapter:509"
+        "since": "manga-chapter:929"
       },
       {
         "value_key": "devil-fruit.ryu-ryu-no-mi-model-allosaurus.name.literal-meaning",
         "name_type": "literal_meaning",
-        "since": "manga-chapter:509"
+        "since": "manga-chapter:929"
       }
     ],
     "classification": [
       {
         "value": "ancient_zoan",
-        "since": "manga-chapter:509"
+        "since": "manga-chapter:929"
       }
     ],
     "zoan_model": [
       {
         "value": "Allosaurus",
-        "since": "manga-chapter:509"
+        "since": "manga-chapter:929"
       }
     ]
   },

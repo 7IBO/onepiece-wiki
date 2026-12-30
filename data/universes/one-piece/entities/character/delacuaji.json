@@ -9,13 +9,13 @@
       {
         "value_key": "character.delacuaji.name.common",
         "name_type": "common",
-        "since": "manga-chapter:551"
+        "since": "manga-chapter:594"
       }
     ],
     "status": [
       {
         "value": "alive",
-        "since": "manga-chapter:551"
+        "since": "manga-chapter:594"
       }
     ],
     "birthday": {
@@ -26,7 +26,7 @@
         "value": [
           "pirate"
         ],
-        "since": "manga-chapter:551"
+        "since": "manga-chapter:594"
       }
     ]
   },
@@ -35,7 +35,7 @@
       "type": "member-of",
       "target": "crew:whitebeard-pirates",
       "qualifiers": {
-        "since": "manga-chapter:551"
+        "since": "manga-chapter:594"
       }
     }
   ]

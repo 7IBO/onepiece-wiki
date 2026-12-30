@@ -45,7 +45,10 @@
   "relations": [
     {
       "type": "ate-fruit",
-      "target": "devil-fruit:pika-pika-no-mi"
+      "target": "devil-fruit:pika-pika-no-mi",
+      "qualifiers": {
+        "since": "manga-chapter:511"
+      }
     },
     {
       "type": "member-of",
