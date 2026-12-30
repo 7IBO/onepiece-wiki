@@ -1,0 +1,23 @@
+{
+  "id": "character:yamenahare",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "yamenahare",
+  "canonical_name_key": "character.yamenahare.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.yamenahare.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:657"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:657"
+      }
+    ]
+  },
+  "relations": []
+}

@@ -1,0 +1,22 @@
+{
+  "id": "character:kazenbo",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "kazenbo",
+  "canonical_name_key": "character.kazenbo.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.kazenbo.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:1030"
+      }
+    ],
+    "status": [
+      {
+        "value": "dead"
+      }
+    ]
+  },
+  "relations": []
+}

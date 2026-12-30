@@ -6849,6 +6849,160 @@
           "why": "Brogy fights him."
         }
       ]
+    },
+    {
+      "page": "Gyoro, Nin, and Bao",
+      "names": [
+        {
+          "text": "Gyoro, Nin, and Bao",
+          "since": "manga-chapter:486",
+          "why": "Hogback repeats what the three told him."
+        }
+      ],
+      "death": "manga-chapter:486"
+    },
+    {
+      "page": "Ipponume",
+      "names": [
+        {
+          "text": "Ipponume",
+          "since": "manga-chapter:630",
+          "why": "The chapter shows the wife of the smith again."
+        }
+      ]
+    },
+    {
+      "page": "Hakowan",
+      "names": [
+        {
+          "text": "Hakowan",
+          "since": "manga-chapter:646",
+          "why": "The databook Blue Deep names the character, dated at the end of the volume of its time."
+        }
+      ]
+    },
+    {
+      "page": "Erik",
+      "names": [
+        {
+          "text": "Erik",
+          "since": "manga-chapter:638",
+          "why": "He is seen again in Alabasta."
+        }
+      ]
+    },
+    {
+      "page": "Maidy",
+      "names": [
+        {
+          "text": "Maidy",
+          "since": "manga-chapter:639",
+          "why": "She is seen again in Alabasta."
+        }
+      ]
+    },
+    {
+      "page": "Kiev",
+      "names": [
+        {
+          "text": "Kiev",
+          "since": "manga-chapter:657",
+          "why": "He is seen again with the Franky Family."
+        }
+      ]
+    },
+    {
+      "page": "Marumieta",
+      "names": [
+        {
+          "text": "Marumieta",
+          "since": "manga-chapter:657",
+          "why": "He is seen again with the Franky Family."
+        }
+      ]
+    },
+    {
+      "page": "Yamenahare",
+      "names": [
+        {
+          "text": "Yamenahare",
+          "since": "manga-chapter:657",
+          "why": "He is seen again with the Franky Family."
+        }
+      ]
+    },
+    {
+      "page": "Giovanni",
+      "names": [
+        {
+          "text": "Giovanni",
+          "since": "manga-chapter:959",
+          "why": "He speaks of the full moon."
+        }
+      ]
+    },
+    {
+      "page": "Kazenbo",
+      "names": [
+        {
+          "text": "Kazenbo",
+          "since": "manga-chapter:1030",
+          "why": "The drawn specter sets the fortress ablaze."
+        }
+      ]
+    },
+    {
+      "page": "Some",
+      "names": [
+        {
+          "text": "O-Some",
+          "since": "manga-chapter:1034",
+          "why": "She looks for her mouse."
+        }
+      ]
+    },
+    {
+      "page": "Fugetsu Omusubi",
+      "names": [
+        {
+          "text": "Fugetsu Omusubi",
+          "since": "manga-chapter:1048",
+          "why": "The four lords attack Kaidou."
+        }
+      ],
+      "death": "manga-chapter:1048"
+    },
+    {
+      "page": "Uzuki Tempura",
+      "names": [
+        {
+          "text": "Uzuki Tempura",
+          "since": "manga-chapter:1048",
+          "why": "The four lords attack Kaidou."
+        }
+      ],
+      "death": "manga-chapter:1048"
+    },
+    {
+      "page": "Sarahebi",
+      "names": [
+        {
+          "text": "Sarahebi",
+          "since": "manga-chapter:1052",
+          "why": "A new teacher replaces her."
+        }
+      ],
+      "fruit": "manga-chapter:1052"
+    },
+    {
+      "page": "Nash",
+      "names": [
+        {
+          "text": "Nash",
+          "since": "manga-chapter:1145",
+          "why": "The shield blocks the bite."
+        }
+      ]
     }
   ]
 }

@@ -1,0 +1,23 @@
+{
+  "id": "character:maidy",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "maidy",
+  "canonical_name_key": "character.maidy.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.maidy.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:639"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:639"
+      }
+    ]
+  },
+  "relations": []
+}

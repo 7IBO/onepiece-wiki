@@ -1,0 +1,23 @@
+{
+  "id": "character:marumieta",
+  "type": "character",
+  "schema_version": 1,
+  "slug": "marumieta",
+  "canonical_name_key": "character.marumieta.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "character.marumieta.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:657"
+      }
+    ],
+    "status": [
+      {
+        "value": "alive",
+        "since": "manga-chapter:657"
+      }
+    ]
+  },
+  "relations": []
+}
