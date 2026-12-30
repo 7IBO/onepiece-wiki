@@ -9,13 +9,13 @@
       {
         "value_key": "character.catacombo.name.common",
         "name_type": "common",
-        "since": "manga-chapter:602"
+        "since": "manga-chapter:646"
       }
     ],
     "status": [
       {
         "value": "alive",
-        "since": "manga-chapter:602"
+        "since": "manga-chapter:646"
       }
     ],
     "bounty": [

@@ -15,7 +15,17 @@ this file is the current status + the open threads.
 > consciemment, pas à les interdire. Casser + migrer le corpus d'un
 > coup est le mode normal.
 
-**Last updated**: 2026-12-30 (encore 68 personnages)
+**Last updated**: 2026-12-30 (pages qui s'ouvraient trop tôt)
+
+## 2026-12-30 : des pages qui s'ouvraient trop tôt
+
+- 85 fruits s'ouvraient au premier usage du pouvoir. Ils attendent le chapitre
+  qui dit qui l'a mangé, ou celui qui nomme le fruit : Ito Ito 724 (au lieu de
+  234), Ope Ope 661, Soru Soru 835, Okuchi no Makami 1020.
+- 49 personnages nommés seulement par un livre ou une SBS s'ouvraient à leur
+  premier dessin. Ils attendent la fin du livre : Benn Beckman et Lucky Roux
+  44, Onigumo 440.
+- Quatre fruits retrouvent leur mangeur : Buggy, Raizo, Kid et Apoo.
 
 ## 2026-12-30 : encore 68 personnages
 

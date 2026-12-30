@@ -9,18 +9,18 @@
       {
         "value_key": "devil-fruit.gunyo-gunyo-no-mi.name.common",
         "name_type": "common",
-        "since": "manga-chapter:966"
+        "since": "manga-chapter:1080"
       },
       {
         "value_key": "devil-fruit.gunyo-gunyo-no-mi.name.literal-meaning",
         "name_type": "literal_meaning",
-        "since": "manga-chapter:966"
+        "since": "manga-chapter:1080"
       }
     ],
     "classification": [
       {
         "value": "unknown",
-        "since": "manga-chapter:966"
+        "since": "manga-chapter:1080"
       }
     ]
   },

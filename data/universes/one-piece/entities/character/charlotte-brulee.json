@@ -67,7 +67,10 @@
     },
     {
       "type": "ate-fruit",
-      "target": "devil-fruit:mira-mira-no-mi"
+      "target": "devil-fruit:mira-mira-no-mi",
+      "qualifiers": {
+        "since": "manga-chapter:835"
+      }
     }
   ]
 }

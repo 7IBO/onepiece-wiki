@@ -9,24 +9,24 @@
       {
         "value_key": "devil-fruit.hito-hito-no-mi-model-daibutsu.name.common",
         "name_type": "common",
-        "since": "manga-chapter:571"
+        "since": "manga-chapter:594"
       },
       {
         "value_key": "devil-fruit.hito-hito-no-mi-model-daibutsu.name.literal-meaning",
         "name_type": "literal_meaning",
-        "since": "manga-chapter:571"
+        "since": "manga-chapter:594"
       }
     ],
     "classification": [
       {
         "value": "mythical_zoan",
-        "since": "manga-chapter:571"
+        "since": "manga-chapter:594"
       }
     ],
     "zoan_model": [
       {
         "value": "Daibutsu",
-        "since": "manga-chapter:571"
+        "since": "manga-chapter:594"
       }
     ]
   },

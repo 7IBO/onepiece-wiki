@@ -9,24 +9,24 @@
       {
         "value_key": "devil-fruit.ryu-ryu-no-mi-model-kirin.name.common",
         "name_type": "common",
-        "since": "manga-chapter:1140"
+        "since": "manga-chapter:1143"
       },
       {
         "value_key": "devil-fruit.ryu-ryu-no-mi-model-kirin.name.literal-meaning",
         "name_type": "literal_meaning",
-        "since": "manga-chapter:1140"
+        "since": "manga-chapter:1143"
       }
     ],
     "classification": [
       {
         "value": "mythical_zoan",
-        "since": "manga-chapter:1140"
+        "since": "manga-chapter:1143"
       }
     ],
     "zoan_model": [
       {
         "value": "Kirin",
-        "since": "manga-chapter:1140"
+        "since": "manga-chapter:1143"
       }
     ]
   },

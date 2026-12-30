@@ -9,13 +9,13 @@
       {
         "value_key": "character.guernika.name.common",
         "name_type": "common",
-        "since": "manga-chapter:1053"
+        "since": "manga-chapter:1055"
       }
     ],
     "status": [
       {
         "value": "dead",
-        "since": "manga-chapter:1053"
+        "since": "manga-chapter:1055"
       }
     ],
     "height": [
@@ -36,7 +36,7 @@
       "type": "member-of",
       "target": "organization:cp0",
       "qualifiers": {
-        "since": "manga-chapter:1053"
+        "since": "manga-chapter:1055"
       }
     }
   ]

@@ -9,24 +9,24 @@
       {
         "value_key": "devil-fruit.hebi-hebi-no-mi-model-anaconda.name.common",
         "name_type": "common",
-        "since": "manga-chapter:518"
+        "since": "manga-chapter:519"
       },
       {
         "value_key": "devil-fruit.hebi-hebi-no-mi-model-anaconda.name.literal-meaning",
         "name_type": "literal_meaning",
-        "since": "manga-chapter:518"
+        "since": "manga-chapter:519"
       }
     ],
     "classification": [
       {
         "value": "zoan",
-        "since": "manga-chapter:518"
+        "since": "manga-chapter:519"
       }
     ],
     "zoan_model": [
       {
         "value": "Anaconda",
-        "since": "manga-chapter:518"
+        "since": "manga-chapter:519"
       }
     ]
   },
@@ -35,7 +35,7 @@
       "type": "held-by",
       "target": "character:boa-sandersonia",
       "qualifiers": {
-        "since": "manga-chapter:518"
+        "since": "manga-chapter:519"
       }
     }
   ]

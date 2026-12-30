@@ -9,13 +9,13 @@
       {
         "value_key": "character.bunny-joe.name.common",
         "name_type": "common",
-        "since": "manga-chapter:546"
+        "since": "manga-chapter:646"
       }
     ],
     "status": [
       {
         "value": "alive",
-        "since": "manga-chapter:546"
+        "since": "manga-chapter:646"
       }
     ],
     "occupation": [
@@ -23,7 +23,7 @@
         "value": [
           "revolutionary"
         ],
-        "since": "manga-chapter:546"
+        "since": "manga-chapter:646"
       }
     ]
   },
@@ -32,7 +32,7 @@
       "type": "member-of",
       "target": "organization:revolutionary-army",
       "qualifiers": {
-        "since": "manga-chapter:546"
+        "since": "manga-chapter:646"
       }
     }
   ]

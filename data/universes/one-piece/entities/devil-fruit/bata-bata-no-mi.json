@@ -9,18 +9,18 @@
       {
         "value_key": "devil-fruit.bata-bata-no-mi.name.common",
         "name_type": "common",
-        "since": "manga-chapter:846"
+        "since": "manga-chapter:921"
       },
       {
         "value_key": "devil-fruit.bata-bata-no-mi.name.literal-meaning",
         "name_type": "literal_meaning",
-        "since": "manga-chapter:846"
+        "since": "manga-chapter:921"
       }
     ],
     "classification": [
       {
         "value": "paramecia",
-        "since": "manga-chapter:846"
+        "since": "manga-chapter:921"
       }
     ]
   },
@@ -29,7 +29,7 @@
       "type": "held-by",
       "target": "character:charlotte-galette",
       "qualifiers": {
-        "since": "manga-chapter:846"
+        "since": "manga-chapter:921"
       }
     }
   ]

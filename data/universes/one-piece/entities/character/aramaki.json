@@ -51,7 +51,10 @@
   "relations": [
     {
       "type": "ate-fruit",
-      "target": "devil-fruit:mori-mori-no-mi"
+      "target": "devil-fruit:mori-mori-no-mi",
+      "qualifiers": {
+        "since": "manga-chapter:1054"
+      }
     },
     {
       "type": "member-of",

@@ -34,7 +34,10 @@
   "relations": [
     {
       "type": "ate-fruit",
-      "target": "devil-fruit:doa-doa-no-mi"
+      "target": "devil-fruit:doa-doa-no-mi",
+      "qualifiers": {
+        "since": "manga-chapter:343"
+      }
     },
     {
       "type": "member-of",

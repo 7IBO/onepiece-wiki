@@ -9,18 +9,18 @@
       {
         "value_key": "devil-fruit.kuri-kuri-no-mi.name.common",
         "name_type": "common",
-        "since": "manga-chapter:846"
+        "since": "manga-chapter:910"
       },
       {
         "value_key": "devil-fruit.kuri-kuri-no-mi.name.literal-meaning",
         "name_type": "literal_meaning",
-        "since": "manga-chapter:846"
+        "since": "manga-chapter:910"
       }
     ],
     "classification": [
       {
         "value": "paramecia",
-        "since": "manga-chapter:846"
+        "since": "manga-chapter:910"
       }
     ]
   },
@@ -29,7 +29,7 @@
       "type": "held-by",
       "target": "character:charlotte-opera",
       "qualifiers": {
-        "since": "manga-chapter:846"
+        "since": "manga-chapter:910"
       }
     }
   ]

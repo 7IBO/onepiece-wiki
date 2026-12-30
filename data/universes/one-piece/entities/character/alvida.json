@@ -45,7 +45,10 @@
   "relations": [
     {
       "type": "ate-fruit",
-      "target": "devil-fruit:sube-sube-no-mi"
+      "target": "devil-fruit:sube-sube-no-mi",
+      "qualifiers": {
+        "since": "manga-chapter:98"
+      }
     },
     {
       "type": "member-of",

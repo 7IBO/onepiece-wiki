@@ -83,6 +83,11 @@ characters: read the chapter in the copy, add their names, run without
 - **A fruit is linked from the chapter that says who ate it** (`fruit` in
   the table, or the box's reference), never from its first use: a power
   is often shown long before it is explained. `without` refuses a fact.
+  The fruit's own page opens there too, or at the chapter that names the
+  fruit when that is told apart.
+- **A name given only by a book** waits for the last chapter it covers: Blue
+  226, Yellow 440, Green 594, Blue Deep 646, an SBS the end of its volume, a
+  Vivre Card 1024 (the last set the copy lists, September 2021).
 - **Left out for now**: occupations (the box mixes covers, past and
   present jobs), ended memberships, and which chapters a character appears in. A chapter's
   list names people behind a mask, so it waits for its own review.

@@ -9,24 +9,24 @@
       {
         "value_key": "devil-fruit.uo-uo-no-mi-model-seiryu.name.common",
         "name_type": "common",
-        "since": "manga-chapter:921"
+        "since": "manga-chapter:999"
       },
       {
         "value_key": "devil-fruit.uo-uo-no-mi-model-seiryu.name.literal-meaning",
         "name_type": "literal_meaning",
-        "since": "manga-chapter:921"
+        "since": "manga-chapter:999"
       }
     ],
     "classification": [
       {
         "value": "mythical_zoan",
-        "since": "manga-chapter:921"
+        "since": "manga-chapter:999"
       }
     ],
     "zoan_model": [
       {
         "value": "Seiryu",
-        "since": "manga-chapter:921"
+        "since": "manga-chapter:999"
       }
     ]
   },

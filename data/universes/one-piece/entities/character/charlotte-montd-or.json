@@ -70,7 +70,10 @@
     },
     {
       "type": "ate-fruit",
-      "target": "devil-fruit:buku-buku-no-mi"
+      "target": "devil-fruit:buku-buku-no-mi",
+      "qualifiers": {
+        "since": "manga-chapter:910"
+      }
     }
   ]
 }

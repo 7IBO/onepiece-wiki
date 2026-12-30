@@ -9,13 +9,13 @@
       {
         "value_key": "character.daigin.name.common",
         "name_type": "common",
-        "since": "manga-chapter:531"
+        "since": "manga-chapter:646"
       }
     ],
     "status": [
       {
         "value": "alive",
-        "since": "manga-chapter:531"
+        "since": "manga-chapter:646"
       }
     ],
     "bounty": [
@@ -32,7 +32,7 @@
       "type": "member-of",
       "target": "organization:marines",
       "qualifiers": {
-        "since": "manga-chapter:531"
+        "since": "manga-chapter:646"
       }
     }
   ]

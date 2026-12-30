@@ -39,6 +39,13 @@
   },
   "relations": [
     {
+      "type": "ate-fruit",
+      "target": "devil-fruit:maki-maki-no-mi",
+      "qualifiers": {
+        "since": "manga-chapter:992"
+      }
+    },
+    {
       "type": "member-of",
       "target": "organization:kouzuki-family",
       "qualifiers": {

@@ -52,6 +52,13 @@
   },
   "relations": [
     {
+      "type": "ate-fruit",
+      "target": "devil-fruit:jiki-jiki-no-mi",
+      "qualifiers": {
+        "since": "manga-chapter:1004"
+      }
+    },
+    {
       "type": "member-of",
       "target": "crew:kid-pirates",
       "qualifiers": {

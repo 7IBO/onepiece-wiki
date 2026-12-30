@@ -39,7 +39,10 @@
   "relations": [
     {
       "type": "ate-fruit",
-      "target": "devil-fruit:ushi-ushi-no-mi-model-bison"
+      "target": "devil-fruit:ushi-ushi-no-mi-model-bison",
+      "qualifiers": {
+        "since": "manga-chapter:136"
+      }
     }
   ]
 }

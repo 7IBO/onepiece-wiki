@@ -53,7 +53,10 @@
     },
     {
       "type": "ate-fruit",
-      "target": "devil-fruit:kumo-kumo-no-mi-model-rosamygale-grauvogeli"
+      "target": "devil-fruit:kumo-kumo-no-mi-model-rosamygale-grauvogeli",
+      "qualifiers": {
+        "since": "manga-chapter:998"
+      }
     }
   ]
 }

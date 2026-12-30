@@ -44,7 +44,10 @@
     },
     {
       "type": "ate-fruit",
-      "target": "devil-fruit:hebi-hebi-no-mi-model-anaconda"
+      "target": "devil-fruit:hebi-hebi-no-mi-model-anaconda",
+      "qualifiers": {
+        "since": "manga-chapter:519"
+      }
     },
     {
       "type": "member-of",

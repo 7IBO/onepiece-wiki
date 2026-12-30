@@ -9,13 +9,13 @@
       {
         "value_key": "character.momonga.name.common",
         "name_type": "common",
-        "since": "manga-chapter:427"
+        "since": "manga-chapter:440"
       }
     ],
     "status": [
       {
         "value": "alive",
-        "since": "manga-chapter:427"
+        "since": "manga-chapter:440"
       }
     ],
     "height": [
@@ -36,7 +36,7 @@
       "type": "member-of",
       "target": "organization:marines",
       "qualifiers": {
-        "since": "manga-chapter:427"
+        "since": "manga-chapter:440"
       }
     }
   ]
