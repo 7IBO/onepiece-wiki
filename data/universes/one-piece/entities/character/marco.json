@@ -126,6 +126,13 @@
     },
     {
       "type": "uses-technique",
+      "target": "technique:bluebird",
+      "qualifiers": {
+        "since": "manga-chapter:1006"
+      }
+    },
+    {
+      "type": "uses-technique",
       "target": "technique:ongle",
       "qualifiers": {
         "since": "manga-chapter:1006"

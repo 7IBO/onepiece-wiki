@@ -19,7 +19,7 @@ this file is the current status + the open threads.
 
 ## 2026-12-30 : techniques
 
-- 1 359 techniques ont leur page, reliées à 262 personnages par 1 444 liens
+- 1 363 techniques ont leur page, reliées à 263 personnages par 1 448 liens
   (ADR-157). Une attaque montrée d'abord sans nom attend le chapitre qui la nomme ;
   un lien attend aussi que son utilisateur soit nommé, ce qui en décale douze.
 - Le lien vers le fruit attend le chapitre qui nomme le fruit et son mangeur.

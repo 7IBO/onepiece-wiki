@@ -218,13 +218,6 @@
     },
     {
       "type": "uses-technique",
-      "target": "technique:tornado-tempo",
-      "qualifiers": {
-        "since": "manga-chapter:191"
-      }
-    },
-    {
-      "type": "uses-technique",
       "target": "technique:rain-tempo",
       "qualifiers": {
         "since": "manga-chapter:192"
@@ -242,6 +235,13 @@
       "target": "technique:thunderbolt-tempo",
       "qualifiers": {
         "since": "manga-chapter:192"
+      }
+    },
+    {
+      "type": "uses-technique",
+      "target": "technique:tornado-tempo",
+      "qualifiers": {
+        "since": "manga-chapter:193"
       }
     },
     {

@@ -141,6 +141,13 @@
     },
     {
       "type": "uses-technique",
+      "target": "technique:hell-wink",
+      "qualifiers": {
+        "since": "manga-chapter:542"
+      }
+    },
+    {
+      "type": "uses-technique",
       "target": "technique:newkama-kenpo-44-no-aesthe-ogi-mudage-shori-ken",
       "qualifiers": {
         "since": "manga-chapter:545"

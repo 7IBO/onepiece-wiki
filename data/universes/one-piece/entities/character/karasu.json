@@ -80,6 +80,13 @@
     },
     {
       "type": "uses-technique",
+      "target": "technique:karasu-renkon",
+      "qualifiers": {
+        "since": "manga-chapter:1083"
+      }
+    },
+    {
+      "type": "uses-technique",
       "target": "technique:karasusu",
       "qualifiers": {
         "since": "manga-chapter:1083"

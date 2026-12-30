@@ -1,0 +1,20 @@
+{
+  "id": "technique:hell-wink",
+  "type": "technique",
+  "schema_version": 1,
+  "slug": "hell-wink",
+  "canonical_name_key": "technique.hell-wink.name.common",
+  "properties": {
+    "name": [
+      {
+        "value_key": "technique.hell-wink.name.common",
+        "name_type": "common",
+        "since": "manga-chapter:542"
+      }
+    ],
+    "technique_type": {
+      "value": "hand_to_hand"
+    }
+  },
+  "relations": []
+}

@@ -18,7 +18,7 @@
       }
     ],
     "technique_type": {
-      "value": "devil_fruit_based"
+      "value": "signature"
     }
   },
   "relations": [
@@ -26,7 +26,7 @@
       "type": "enabled-by-fruit",
       "target": "devil-fruit:maki-maki-no-mi",
       "qualifiers": {
-        "since": "manga-chapter:992"
+        "since": "manga-chapter:1022"
       }
     }
   ]
